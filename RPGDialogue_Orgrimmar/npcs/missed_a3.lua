@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "The centaur raid the caravans that often?", next = "w2stock2" },
         { text = "Bake it yourself, then.", next = "w2stock2" },
-        { text = "Something else, Asoran.", next = "BACK" },
+        { text = "Can we turn to something else, Asoran?", next = "BACK" },
       },
     },
     w2stock2 = {
@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "mg_asoran2_l", text = "We do, without ever having agreed to it. A shaman comes to me for an ankh, and Asoran sells him bread on the way out, and a hungry grunt buys bread and sees my flash powder and wonders what it does, which is how half my sales begin." } },
       choices = {
         { text = "And what does flash powder do?", next = "mg_asoran3" },
-        { text = "Something else, Magenius.", next = "BACK" },
+        { text = "Let's speak of something else, Magenius.", next = "BACK" },
       },
     },
     mg_asoran3 = {
@@ -350,7 +350,7 @@ P:NPC {
       lines = { { id = "bs_hunt2_l", text = "Some mornings, when the smoke is thick and the Drag is loud. But a pit is a good place to grow old, and the meat tastes better when I am not the one who had to drag it home across a mile of red rock." } },
       choices = {
         { text = "That's honest of you.", next = "BACK" },
-        { text = "Something else, Borstan.", next = "BACK" },
+        { text = "I had something else on my mind, Borstan.", next = "BACK" },
       },
     },
     bs_grunts = {
@@ -471,7 +471,7 @@ P:NPC {
       choices = {
         { text = "How many survive the journey?", next = "w2vial2" },
         { text = "You could blow the glass yourself.", next = "w2vial2" },
-        { text = "Something else, Kor'geld.", next = "BACK" },
+        { text = "Let me ask you about something else, Kor'geld.", next = "BACK" },
       },
     },
     w2vial2 = {
@@ -493,7 +493,7 @@ P:NPC {
       lines = { { id = "kg_shelves2_l", text = "With a ladder that Yelmak borrows and never brings back, so most days I climb the shelves like a troll up a palm tree. My father would be ashamed, but my father never sold a vial in his life." } },
       choices = {
         { text = "Then ask Yelmak for the ladder back.", next = "BACK" },
-        { text = "Something else, Kor'geld.", next = "BACK" },
+        { text = "Can we turn to something else, Kor'geld?", next = "BACK" },
       },
     },
     kg_cust = {
@@ -608,7 +608,7 @@ P:NPC {
       choices = {
         { text = "Do your hands still shake?", next = "w2dream2" },
         { text = "Godan's right to make you wait.", next = "w2dream2" },
-        { text = "Something else, Jhag.", next = "BACK" },
+        { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
     w2dream2 = {
@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "jh_kithas2_l", text = "Fewer than I did, which Godan says is a sign I'm learning. When I began I burned through a copper rod a day, and now it takes a week, and Kithas has started asking if I'm feeling well." } },
       choices = {
         { text = "That's progress you can measure.", next = "BACK" },
-        { text = "Something else, Jhag.", next = "BACK" },
+        { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
     jh_first = {
@@ -786,7 +786,7 @@ P:NPC {
       choices = {
         { text = "Do you still check it for tricks?", next = "w2scale2" },
         { text = "So that's why you weigh things twice.", next = "w2scale2" },
-        { text = "Something else, Kithas.", next = "BACK" },
+        { text = "Let's speak of something else, Kithas.", next = "BACK" },
       },
     },
     w2scale2 = {

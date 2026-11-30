@@ -257,7 +257,7 @@ P:NPC {
         { text = "Nobody would miss a few crates from stores this big.", next = "BACK", reply = "I would, an' I'd know exactly which crates, an' exactly who to blame.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'm proud of it all the same. I've earned it.", next = "BACK", fx = { align = { honor = -1 } } },
         { text = "Fair enough. I'll be careful and keep at it.", next = "BACK", fx = { align = { honor = 1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "I have another question for you, Quartermaster.", next = "BACK" },
       },
     },
     hello = {

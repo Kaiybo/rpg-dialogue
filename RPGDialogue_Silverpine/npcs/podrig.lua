@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "I'll bring back any I find. Every blade counts.", next = "BACK", reply = "That's the sort of thing a quartermaster likes to hear, and I don't hear it often. I'll leave a space in the ledger.", fx = { align = { order = 1 } } },
         { text = "Whatever I find on a gnoll, I'm keeping.", next = "BACK", reply = "Then I'll mark it as lost to the field, which is what it was anyway. I'd rather not know more than that.", fx = { align = { order = -1 } } },
-        { text = "Something else, Podrig.", next = "BACK" },
+        { text = "Let me ask you about something else, Podrig.", next = "BACK" },
       },
     },
 

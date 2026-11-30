@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Where is this post of theirs?", next = "post" },
         { text = "Why would they strike a peaceful camp?", next = "why" },
-        { text = "Something else, Makaba.", next = "BACK" },
+        { text = "Let me take this another way, Makaba.", next = "BACK" },
       },
     },
     post = {
@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Has no one in Thunder Bluff answered for this?", next = "answer" },
-        { text = "Something else, Makaba.", next = "BACK" },
+        { text = "Let's speak of something else, Makaba.", next = "BACK" },
       },
     },
     answer = {
@@ -125,7 +125,7 @@ P:NPC {
     },
     alone = {
       lines = { { id = "al_default", text = "Perhaps not, and Sun Rock would take me in gladly. But the dead of Aparaje are not yet properly mourned, and I will not turn my back on this road while the ones who lit the fire still camp beside it." } },
-      choices = { { text = "Something else, Makaba.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Makaba.", next = "BACK" } },
     },
   },
   topics = {

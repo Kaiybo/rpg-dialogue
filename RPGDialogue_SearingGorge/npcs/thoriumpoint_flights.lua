@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Old ways are good ways. I'll fly.", next = "BACK", reply = "Good, and the birds will be glad of the company. Morgan's Vigil it is, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Spells are faster. Your birds are a luxury.", next = "BACK", reply = "A luxury that'll carry you over the Burning Steppes, which your spell won't. Suit yourself, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Trust them, Lanie. They broke with the mountain.", next = "BACK", reply = "I do, mostly, but the knife stays in my boot. My grandmother would rise from her cairn if I took it out.", fx = { align = { light = 1 } } },
         { text = "Keep the knife. Old enemies stay enemies.", next = "BACK", reply = "Aye, they might, and they might not. I'll keep watching and keep the knife where it is.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lanie.", next = "BACK" },
+        { text = "Can we turn to something else, Lanie?", next = "BACK" },
       },
     },
     xapriest = {
@@ -273,7 +273,7 @@ P:NPC {
       choices = {
         { text = "Power is power, whoever forged it first.", next = "BACK", reply = "Then you'll carry Ragnaros's work home on your back, mage. Mind what it whispers.", fx = { align = { light = -1 } } },
         { text = "Nothing made for Ragnaros belongs in Horde hands.", next = "BACK", reply = "Good, that's a mage with sense. The Warchief would agree with you.", fx = { align = { light = 1 } } },
-        { text = "Something else, Grisha.", next = "BACK" },
+        { text = "Let's speak of something else, Grisha.", next = "BACK" },
       },
     },
     xlock = {

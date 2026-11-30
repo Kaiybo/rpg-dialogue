@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Have you spoken to Proudmoore about it?", next = "hu_view2" },
         { text = "Respect and resentment, both at once, General?", next = "hu_view2" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I had something else on my mind, General.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -144,7 +144,7 @@ P:NPC {
         { id = "op_tyrande_r1", text = "She is, and it is good to hear an outsider say it plainly. Remember it when you see her in the Temple of the Moon." },
       },
       choices = {
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Can we turn to something else, General?", next = "BACK" },
       },
     },
     op_tyrande_r2 = {
@@ -152,7 +152,7 @@ P:NPC {
         { id = "op_tyrande_r2", text = "Cold? She held our people together through the War of the Ancients and the Third War both. Be glad you have never needed to know how." },
       },
       choices = {
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I had something else on my mind, General.", next = "BACK" },
       },
     },
     op_tyrande_r3 = {
@@ -160,7 +160,7 @@ P:NPC {
         { id = "op_tyrande_r3", text = "It is, and she does it anyway, because Malfurion sleeps and someone must. I will not pretend that costs her nothing." },
       },
       choices = {
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Can we turn to something else, General?", next = "BACK" },
       },
     },
     op_tyrande_r4 = {
@@ -168,7 +168,7 @@ P:NPC {
         { id = "op_tyrande_r4", text = "Then we share a vow, kaldorei, and you are welcome at my side whenever the naga come up out of the water." },
       },
       choices = {
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me take this another way, General.", next = "BACK" },
       },
     },
     op_tyrande_r5 = {
@@ -176,7 +176,7 @@ P:NPC {
         { id = "op_tyrande_r5", text = "That is more grace than I expected from the Horde. I will not return it in Ashenvale, but I will remember it here." },
       },
       choices = {
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me take this another way, General.", next = "BACK" },
       },
     },
     xpt_shandris = {
@@ -214,7 +214,7 @@ P:NPC {
       lines = {
         { id = "ssh2_default", text = "The Highborne who stayed, or what's left of them, and whatever power they've been drinking for ten thousand years. Your people left before it got that bad, and I'd count that in their favour, if anyone asks me." },
       },
-      choices = { { text = "Something else, General.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I have another question for you, General.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     druid_sh = {
       lines = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "I wanted to see that the isle still holds.", next = "BACK", fx = { affinity = 1, standing = { feathermoon = 1 } } },
         { text = "The world felt too small without the sea around it.", next = "BACK" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me take this another way, General.", next = "BACK" },
       },
     },
     troubles = {
@@ -695,7 +695,7 @@ P:NPC {
         { id = "op_silver_hand_r1", text = "I'd like to think so, and I'd like to be there when it does, if my knees agree. Thank you for saying it." },
       },
       choices = {
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "Let me take this another way, Pratt.", next = "BACK" },
       },
     },
     op_silver_hand_r2 = {
@@ -703,7 +703,7 @@ P:NPC {
         { id = "op_silver_hand_r2", text = "That stings, friend, and it stings because there's truth in it. The Crusade grew out of our grief, and we never pulled the weeds in time." },
       },
       choices = {
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "I have another question for you, Pratt.", next = "BACK" },
       },
     },
     op_silver_hand_r3 = {
@@ -711,7 +711,7 @@ P:NPC {
         { id = "op_silver_hand_r3", text = "Now that's the sort of thing Uther used to say, more or less. You'd have liked him, I think, and he'd have liked you." },
       },
       choices = {
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "I'd like to talk about something else, Pratt.", next = "BACK" },
       },
     },
     op_silver_hand_r4 = {
@@ -719,7 +719,7 @@ P:NPC {
         { id = "op_silver_hand_r4", text = "Then the Hand isn't gone, is it? Mind your knees and keep your boots mended, and I'll call that a fine career." },
       },
       choices = {
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "Let me ask you about something else, Pratt.", next = "BACK" },
       },
     },
     xdsham = {
@@ -775,7 +775,7 @@ P:NPC {
       choices = {
         { text = "SI:7 did the dirty work that kept us safe.", next = "BACK", reply = "They did, and they paid for it in ways nobody saw, so I sewed their kit as quietly as they wore it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spies and cutthroats, the lot of them.", next = "BACK", reply = "Some were, I won't deny it, but the ones I mended bled for the kingdom same as any knight.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "Let's speak of something else, Pratt.", next = "BACK" },
       },
     },
     xapriest = {
@@ -840,7 +840,7 @@ P:NPC {
       choices = {
         { text = "Armor is armor. Where it came from doesn't matter.", next = "BACK", reply = "That's a soldier's answer, and I gave it myself once. It keeps a Sentinel alive, and I suppose that's blessing enough.", fx = { align = { light = -1 } } },
         { text = "They were elves once. That should give us pause.", next = "BACK", reply = "It gives me pause every time I cut a piece, friend. The Light taught me that, even if it didn't teach me to stop.", fx = { align = { light = 1 } } },
-        { text = "Something else, Pratt.", next = "BACK" },
+        { text = "Let me ask you about something else, Pratt.", next = "BACK" },
       },
     },
     retire = {
@@ -975,7 +975,7 @@ P:NPC {
       choices = {
         { text = "I'll announce myself. Your guests deserve their rest.", next = "BACK", reply = "Thank you, that is very kind. One of the archers put an arrow through my door frame last spring when a gnome came in quietly, and I would rather not need another door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Being unheard keeps me alive. I won't change.", next = "BACK", reply = "Then please keep away from the archers' quarters, because I would rather not clean blood off my floor.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xapriest = {
@@ -1061,7 +1061,7 @@ P:NPC {
       choices = {
         { text = "It wasn't his fault. The coast is dangerous.", next = "BACK", reply = "I've told him so, and so has the General, but grief doesn't listen to Sentinels any more than to innkeepers. Perhaps he'll hear it from you.", fx = { align = { light = 1 } } },
         { text = "He'll want whoever did it found and punished.", next = "BACK", reply = "He does, and he's said as much to Quintis. Feathermoon doesn't forget its dead, and the gnolls of the south may learn that the hard way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shyria.", next = "BACK" },
+        { text = "I had something else on my mind, Shyria.", next = "BACK" },
       },
     },
     talk = {
@@ -1146,7 +1146,7 @@ P:NPC {
         { id = "op_warchief_r1", text = "Ha! Now that's a proper answer. Go tell it to the ogres, they need to hear it most." },
       },
       choices = {
-        { text = "Something else, Rok.", next = "BACK" },
+        { text = "Can we turn to something else, Rok?", next = "BACK" },
       },
     },
     op_warchief_r2 = {
@@ -1154,7 +1154,7 @@ P:NPC {
         { id = "op_warchief_r2", text = "Soft? I've seen him put a hammer through things you couldn't lift. He keeps the peace because he's strong enough to choose it, and you'd do well to learn the difference." },
       },
       choices = {
-        { text = "Something else, Rok.", next = "BACK" },
+        { text = "Let's speak of something else, Rok.", next = "BACK" },
       },
     },
     op_warchief_r3 = {
@@ -1162,7 +1162,7 @@ P:NPC {
         { id = "op_warchief_r3", text = "Nor I, friend, because every orc remembers those walls, whether they stood inside them or only heard the stories. Lok'tar!" },
       },
       choices = {
-        { text = "Something else, Rok.", next = "BACK" },
+        { text = "Let me ask you about something else, Rok.", next = "BACK" },
       },
     },
     op_warchief_r4 = {
@@ -1170,7 +1170,7 @@ P:NPC {
         { id = "op_warchief_r4", text = "It's worth something. Don't tell the braves I said so, but I'll take fair over friendly any day." },
       },
       choices = {
-        { text = "Something else, Rok.", next = "BACK" },
+        { text = "I have another question for you, Rok.", next = "BACK" },
       },
     },
     xpt_rokorhan = {
@@ -1903,7 +1903,7 @@ P:NPC {
       choices = {
         { text = "The Earth Mother gives us the rain for a reason.", next = "BACK", reply = "She does, little one, and I think the forest would agree, though the braves complain about their boots.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No one should suffer rain that magic can stop.", next = "BACK", reply = "Then you are welcome to try, little one, and I will make you an extra bowl if you succeed.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xlock = {
@@ -1966,7 +1966,7 @@ P:NPC {
       choices = {
         { text = "The Grimtotem chose their side. The bounty is fair.", next = "BACK", reply = "Krueg would agree with you, and so would most of the braves. I only ask you not to wave the horns around near the elders' fire.", fx = { align = { honor = -1 } } },
         { text = "Trophies from kin are a hard thing. I understand.", next = "BACK", reply = "Thank you for that; it's more than Krueg ever said. The orcs are good allies, but they don't always see what we see.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Greul.", next = "BACK" },
+        { text = "Let me ask you about something else, Greul.", next = "BACK" },
       },
     },
     camp = {

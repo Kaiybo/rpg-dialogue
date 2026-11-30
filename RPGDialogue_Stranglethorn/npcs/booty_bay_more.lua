@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "I'll walk up loud and slow, then. Respect the beasts.", next = "BACK", reply = "That's all I ask, and the birds'll thank ye wi' fewer bites. Clear yer throat a good ways off and they'll settle.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A gryphon should learn not to startle.", next = "BACK", reply = "Ye try teaching that to a gryphon, and I'll sell tickets. They've been startling at shadows since the titans made 'em.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gyll.", next = "BACK" },
+        { text = "Let me take this another way, Gyll.", next = "BACK" },
       },
     },
     xmage = {
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "The beast had the right of it. Thieves earn their bites.", next = "BACK", reply = "The beast thought so, and it got a good meal of fingers for its trouble. I never fed it so well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Saddlebags left open are an invitation.", next = "BACK", reply = "An invitation, maybe, but the beast decides who's welcome. It's never once let a thief go without a souvenir.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gringer.", next = "BACK" },
+        { text = "I have another question for you, Gringer.", next = "BACK" },
       },
     },
     xlock = {
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "Then I'll trust your vault with my gold.", next = "BACK", reply = "A wise decision, friend, and you won't regret it. The Cartel's never lost a deposit, and it never will while I'm counting.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every ward has a weakness. I'll keep my gold close.", next = "BACK", reply = "Your gold, your risk, friend, and I'll not argue. But the alleys of this town are full of determined people too.", fx = { align = { order = -1 } } },
-        { text = "Something else, Viznik.", next = "BACK" },
+        { text = "Let me ask you about something else, Viznik.", next = "BACK" },
       },
     },
     xlock = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "A good blade is enough. I don't need the story.", next = "BACK", reply = "A practical buyer, and they're rarer than you'd think. Take the blade, and I'll save the story for the next fellow.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The story makes the blade. I'll pay for both.", next = "BACK", reply = "That's my favorite kind of customer! Blade and story together, and both of them sharpened.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jutak.", next = "BACK" },
+        { text = "Let me take this another way, Jutak.", next = "BACK" },
       },
     },
     xmage = {
@@ -877,7 +877,7 @@ P:NPC {
       choices = {
         { text = "New steel, then. Quality is worth the price.", next = "BACK", reply = "Good choice, and you'll thank me the first time a panther hits your shield. New steel, no surprises.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A dead pirate's cutlass is free. I'll take my chances.", next = "BACK", reply = "Free, until it breaks in your hand at the worst moment. Take your chances, but don't come crying to me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Zarena.", next = "BACK" },
+        { text = "Let's speak of something else, Zarena.", next = "BACK" },
       },
     },
     xlock = {
@@ -1082,7 +1082,7 @@ P:NPC {
       choices = {
         { text = "Selling to the tourists is honest work. Good on you.", next = "BACK", reply = "It is, pal, and it pays better than piracy, which surprises everybody. Tourists are the real treasure.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Selling fakes to fools is fine business too.", next = "BACK", reply = "Fakes? Pal, these are genuine costumes, I never once claimed they were real pirate gear. It's all in the sales pitch.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Narkk.", next = "BACK" },
+        { text = "I have another question for you, Narkk.", next = "BACK" },
       },
     },
     xmage = {
@@ -1286,7 +1286,7 @@ P:NPC {
       choices = {
         { text = "That's thoughtful of you. I'll buy a few days' worth.", next = "BACK", reply = "Smart buyer, pal, and quiet food for quiet work. Nobody hears dried fish, even in a vault.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A real rogue eats before the job, not during.", next = "BACK", reply = "A real rogue eats before, during and after if he's smart, pal. I'll pack it anyway, just in case.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nixxrax.", next = "BACK" },
+        { text = "Let's speak of something else, Nixxrax.", next = "BACK" },
       },
     },
     xmage = {
@@ -1442,7 +1442,7 @@ P:NPC {
         { text = "Personally? He came home safe.", next = "w8_fine2" },
         { text = "You must have charged him a fortune.", next = "w8_fine2" },
         { text = "I'm a tailor too. Gold thread on silk is murder.", next = "w8_fine2", when = { profession = "Tailoring" } },
-        { text = "Something else, Xizk.", next = "BACK" },
+        { text = "I had something else on my mind, Xizk.", next = "BACK" },
       },
     },
     w8_fine2 = {
@@ -1494,7 +1494,7 @@ P:NPC {
       choices = {
         { text = "Good seams make good work. I'll buy the oiled wool.", next = "BACK", reply = "Smart choice, pal, and it'll last longer than most of your marks. Quiet seams for quiet work.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Any cloth works if you're skilled enough.", next = "BACK", reply = "Skill helps, sure, but a snag on a thorn gives you away every time. Good cloth's the rogue's best friend, pal.", fx = { align = { order = -1 } } },
-        { text = "Something else, Xizk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Xizk.", next = "BACK" },
       },
     },
     xdruid = {

@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "Let them come. Ironforge's gates have never fallen.", next = "BACK", reply = "Aye, that's what the guards say, an' I want tae believe them. It's no' the gates I worry about, it's the gullies in between.", fx = { align = { honor = 1 } } },
         { text = "Saean sold you out for coin. Watch your own first.", next = "BACK", reply = "That's the hard truth o' it, an' it's what keeps me up. A dwarf sellin' dwarves tae the Dark Irons, an' I trusted him wi' my lunch.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Miran.", next = "BACK" },
+        { text = "I have another question for you, Miran.", next = "BACK" },
       },
     },
     hello = {
@@ -136,7 +136,7 @@ P:NPC {
     saean_fate = {
       lines = { { id = "sf_default", text = "If he lived through it, he's run tae his Dark Iron friends in the Wetlands or somewhere worse. Mountaineer Kadrell has his name on a list now, an' Kadrell doesnae forget a name." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I have another question for you, then.", next = "BACK" } },
     },
 
     why = {
@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my back to the wall.", next = "BACK" },
-        { text = "Something else, Lina.", next = "BACK" },
+        { text = "I have another question for you, Lina.", next = "BACK" },
       },
     },
     lh_ride = {

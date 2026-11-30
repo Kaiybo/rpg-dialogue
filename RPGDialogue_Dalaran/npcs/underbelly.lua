@@ -39,7 +39,7 @@ P:NPC {
         { text = "Glowing rat on a stick?", next = "w8_sew2" },
         { text = "So you're the queen of the sewers.", next = "w8_sew2" },
         { text = "I'm a rogue. I could sell maps down here too.", next = "w8_sew2", when = { class = "ROGUE" } },
-        { text = "Something else, Rexxie.", next = "BACK" },
+        { text = "Can we turn to something else, Rexxie?", next = "BACK" },
       },
     },
     w8_sew2 = {
@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Glowing puddle?", next = "rex_pipe2" },
-        { text = "Something else, Rexxie.", next = "BACK" },
+        { text = "Let me ask you about something else, Rexxie.", next = "BACK" },
       },
     },
     rex_pipe2 = {

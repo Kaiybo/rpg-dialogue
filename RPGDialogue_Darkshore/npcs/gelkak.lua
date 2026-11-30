@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "What did you tell the harbourmaster?", next = "hu_view2" },
         { text = "Perhaps it was the size of the hat, Captain.", next = "hu_view2" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I have another question for you, Captain.", next = "BACK" },
       },
     },
     hu_view2 = {

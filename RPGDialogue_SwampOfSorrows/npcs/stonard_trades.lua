@@ -79,7 +79,7 @@ P:NPC {
         { text = "Will the hunter come back?", next = "w8_trbl2" },
         { text = "Poor beast.", next = "w8_trbl2" },
         { text = "I'm a hunter. Would he come with me?", next = "w8_trbl2", when = { class = "HUNTER" } },
-        { text = "Something else, Hekkru.", next = "BACK" },
+        { text = "I had something else on my mind, Hekkru.", next = "BACK" },
       },
     },
     w8_trbl2 = {
@@ -134,7 +134,7 @@ P:NPC {
     },
     dry_stone = {
       lines = { { id = "drs_default", text = "Aye, there's footings under this town older than any of us, laid when the Horde first came through the Portal. Somebody built them well, and I don't know his name, but I thank him every time it rains." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I have another question for you, then.", next = "BACK" } },
     },
     dry_rot = {
       lines = { { id = "drr_default", text = "Then the swamp gets into the feet, and a wolf with foot rot is a wolf that limps for a month and bites whoever tries to help. I lost a good worg to it my first season here, and I haven't missed a day since." } },
@@ -387,7 +387,7 @@ P:NPC {
         { text = "Was it Greshka's doing?", next = "w8_odd2" },
         { text = "Some questions aren't worth asking.", next = "w8_odd2" },
         { text = "I'm a tailor. Forty yards of silk is a fortune.", next = "w8_odd2", when = { profession = "Tailoring" } },
-        { text = "Something else, Banalash.", next = "BACK" },
+        { text = "I'd like to talk about something else, Banalash.", next = "BACK" },
       },
     },
     w8_odd2 = {
@@ -407,7 +407,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Thralosh complain about?", next = "ban_cr2" },
-        { text = "Something else, Banalash.", next = "BACK" },
+        { text = "Let's speak of something else, Banalash.", next = "BACK" },
       },
     },
     ban_cr2 = {
@@ -424,7 +424,7 @@ P:NPC {
         { id = "ban_cr3_1", text = "We're traders, which is better than friends, because a friend can let you down and a trader always has to come back. I'd stand with him if the ogres came over the wall, mind, and he'd pretend he hadn't seen me there." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     ban_car1 = {

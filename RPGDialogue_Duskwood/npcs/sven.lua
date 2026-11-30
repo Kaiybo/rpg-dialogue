@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "I'll clear them out and give you back your farm, Sven.", next = "BACK", reply = "Do that, and I'll stand in my wife's garden one more time and tell her it's ours again. That's all I want from this life.", fx = { align = { order = 1 } } },
         { text = "Your farm's lost. Find somewhere new to live.", next = "BACK", reply = "Somewhere new, you say, as if I could plant my memories somewhere else. No, I'll stay here till I'm dust.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sven.", next = "BACK" },
+        { text = "Let me take this another way, Sven.", next = "BACK" },
       },
     },
     xrogue = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Fel will answer for it, by the law and the Light.", next = "BACK", reply = "The law and the Light have had years and done nothing. But if you mean it, I'll take your word for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then let me be your vengeance, Sven. No law needed.", next = "BACK", reply = "That's the first honest offer I've had since the riders came. Bring me back his name, and his head if you can.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sven.", next = "BACK" },
+        { text = "I have another question for you, Sven.", next = "BACK" },
       },
     },
     hello = {

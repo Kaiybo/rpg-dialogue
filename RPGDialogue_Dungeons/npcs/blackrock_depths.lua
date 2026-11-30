@@ -43,7 +43,7 @@ P:NPC {
         { text = "Could the Brotherhood build its own forge?", next = "w8_frg2" },
         { text = "A forge is only as good as its master.", next = "w8_frg2" },
         { text = "I'm a blacksmith. What makes Dark Iron fire different?", next = "w8_frg2", when = { profession = "Blacksmithing" } },
-        { text = "Something else, Lokhtos.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lokhtos.", next = "BACK" },
       },
     },
     w8_frg2 = {
@@ -234,7 +234,7 @@ P:NPC {
         { text = "She's probably still there.", next = "w8_if2" },
         { text = "The forge still rings, Kharan.", next = "w8_if2" },
         { text = "I drank at the Stonefire last month.", next = "w8_if2", when = { race = "Dwarf" } },
-        { text = "Something else, Kharan.", next = "BACK" },
+        { text = "I have another question for you, Kharan.", next = "BACK" },
       },
     },
     w8_if2 = {
@@ -409,7 +409,7 @@ P:NPC {
         { text = "Do the others in the cells drill with you?", next = "w8_str2" },
         { text = "That's real discipline, Marshal.", next = "w8_str2" },
         { text = "I'm a warrior. Stormwind trains its soldiers well.", next = "w8_str2", when = { class = "WARRIOR" } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     w8_str2 = {
@@ -576,7 +576,7 @@ P:NPC {
       choices = {
         { text = "Tell me their names.", next = "w8_sct2" },
         { text = "They died with honour.", next = "w8_sct2" },
-        { text = "Something else, commander.", next = "BACK" },
+        { text = "Can we turn to something else, commander?", next = "BACK" },
       },
     },
     w8_sct2 = {
@@ -729,7 +729,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look for the carved fish.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, spirit.", next = "BACK" },
+        { text = "Let's speak of something else, spirit.", next = "BACK" },
       },
     },
     w8_prd = {
@@ -737,7 +737,7 @@ P:NPC {
       choices = {
         { text = "Your name still lives in this city.", next = "w8_prd2" },
         { text = "Pride is what doomed this place.", next = "w8_prd2" },
-        { text = "Something else, spirit.", next = "BACK" },
+        { text = "Can we turn to something else, spirit?", next = "BACK" },
       },
     },
     w8_prd2 = {
@@ -911,7 +911,7 @@ P:NPC {
       choices = {
         { text = "Why does the recipe matter so much?", next = "w8_reg2" },
         { text = "Sounds like a lively crowd.", next = "w8_reg2" },
-        { text = "Something else, Nagmara.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nagmara.", next = "BACK" },
       },
     },
     w8_reg2 = {
@@ -1070,7 +1070,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's make sure they don't.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Dughal.", next = "BACK" },
+        { text = "I have another question for you, Dughal.", next = "BACK" },
       },
     },
     w8_gry = {
@@ -1078,7 +1078,7 @@ P:NPC {
       choices = {
         { text = "A gryphon is hard to kill.", next = "w8_gry2" },
         { text = "I'm sorry, Dughal.", next = "w8_gry2" },
-        { text = "Something else, Dughal.", next = "BACK" },
+        { text = "I had something else on my mind, Dughal.", next = "BACK" },
       },
     },
     w8_gry2 = {
@@ -1235,7 +1235,7 @@ P:NPC {
       },
       choices = {
         { text = "It stands. Hold on to that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tobias.", next = "BACK" },
+        { text = "Let me ask you about something else, Tobias.", next = "BACK" },
       },
     },
     w8_food = {
@@ -1382,7 +1382,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest killers. A strange comfort.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w8_ring = {
@@ -1684,7 +1684,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a terrible thing to remember.", next = "BACK" },
-        { text = "Something else, Crusader.", next = "BACK" },
+        { text = "Let me ask you about something else, Crusader.", next = "BACK" },
       },
     },
     w8_win = {

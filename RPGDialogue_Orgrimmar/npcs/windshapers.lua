@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "It came. I fear it's growing weaker, though.", next = "x_skysight" },
-        { text = "Something else, Windshaper.", next = "BACK" },
+        { text = "I had something else on my mind, Windshaper.", next = "BACK" },
       },
     },
     x_skysight = {
@@ -265,7 +265,7 @@ P:NPC {
       lines = { { id = "ae_corswyn2_l", text = "She trusts that he listens, which she says is the beginning of trust and not the end of it. The Earthen Ring vouched for us to the Horde, and Corswyn means to deserve it, one conversation at a time." } },
       choices = {
         { text = "Then she's doing well.", next = "BACK" },
-        { text = "Something else, Aeigelyges.", next = "BACK" },
+        { text = "Can we turn to something else, Aeigelyges?", next = "BACK" },
       },
     },
     ae_camp = {
@@ -487,7 +487,7 @@ P:NPC {
     },
     cult_leave = {
       lines = { { id = "cl_default", text = "Rohash of the Conclave said he would tell the Windlord what we were, so we left before anyone could find out what that meant. The High Elder thought we might have years, but I would rather not test an elemental lord's patience from his own doorstep." } },
-      choices = { { text = "Something else, Yiyo.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Yiyo.", next = "BACK" } },
     },
     who = {
       lines = {

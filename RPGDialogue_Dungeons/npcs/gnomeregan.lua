@@ -179,7 +179,7 @@ P:NPC {
       choices = {
         { text = "You'll be out of here soon.", next = "w8_hold2" },
         { text = "Why didn't you leave with the others?", next = "w8_hold2" },
-        { text = "Something else, Emi.", next = "BACK" },
+        { text = "Let me ask you about something else, Emi.", next = "BACK" },
       },
     },
     w8_hold2 = {
@@ -342,7 +342,7 @@ P:NPC {
         { text = "Does the puddle work?", next = "w8_stk2" },
         { text = "Selling glowing parts seems risky.", next = "w8_stk2" },
         { text = "I'm an engineer. Your gauge needs recalibrating.", next = "w8_stk2", when = { profession = "Engineering" } },
-        { text = "Something else, Tink.", next = "BACK" },
+        { text = "I have another question for you, Tink.", next = "BACK" },
       },
     },
     w8_stk2 = {

@@ -77,7 +77,7 @@ P:NPC {
       lines = {
         { id = "dd_berton_f2a", text = "Aye, well, the law in Lakeshire is one tired magistrate and a stack of paper, and the gnolls can't read. I'll take results, and you've brought me one." },
       },
-      choices = { { text = "Something else, Berton.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Berton.", next = "BACK" } },
     },
 
     hello = {

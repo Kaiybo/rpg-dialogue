@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "Fewer elves in Darnassus, then?", next = "BACK", reply = "Fewer, and more outlanders, and the columns show both." },
-        { text = "Something else, Golothas.", next = "BACK" },
+        { text = "I'd like to talk about something else, Golothas.", next = "BACK" },
       },
     },
     go_others = {
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "A good partnership, then.", next = "BACK" },
-        { text = "Something else, Golothas.", next = "BACK" },
+        { text = "Let me ask you about something else, Golothas.", next = "BACK" },
       },
     },
     count = {
@@ -448,7 +448,7 @@ P:NPC {
       },
       choices = {
         { text = "Clever of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Cazarez.", next = "BACK" },
+        { text = "Let me ask you about something else, Cazarez.", next = "BACK" },
       },
     },
     cz_sentinels = {
@@ -466,7 +466,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a grim trophy.", next = "BACK", fx = { learn = { "warsong" } } },
-        { text = "Something else, Cazarez.", next = "BACK" },
+        { text = "I have another question for you, Cazarez.", next = "BACK" },
       },
     },
     collect = {
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "It's good steel, wherever it's from.", next = "BACK" },
-        { text = "Something else, Ealyshia.", next = "BACK" },
+        { text = "Can we turn to something else, Ealyshia?", next = "BACK" },
       },
     },
     hello = {
@@ -734,7 +734,7 @@ P:NPC {
       },
       choices = {
         { text = "Old allies can still be enemies.", next = "BACK" },
-        { text = "Something else, Ealyshia.", next = "BACK" },
+        { text = "Can we turn to something else, Ealyshia?", next = "BACK" },
       },
     },
   },
@@ -1011,7 +1011,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon with a bad history.", next = "BACK" },
-        { text = "Something else, Kieran.", next = "BACK" },
+        { text = "I had something else on my mind, Kieran.", next = "BACK" },
       },
     },
     ki_outlanders = {
@@ -1029,7 +1029,7 @@ P:NPC {
       },
       choices = {
         { text = "Send them to the Temple. Sensible.", next = "BACK" },
-        { text = "Something else, Kieran.", next = "BACK" },
+        { text = "Let me ask you about something else, Kieran.", next = "BACK" },
       },
     },
     rivals = {
@@ -1107,7 +1107,7 @@ P:NPC {
       },
       choices = {
         { text = "That's honest sense.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Kieran.", next = "BACK" },
+        { text = "Let's speak of something else, Kieran.", next = "BACK" },
       },
     },
   },
@@ -1191,7 +1191,7 @@ P:NPC {
       },
       choices = {
         { text = "A good business model.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Turian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Turian.", next = "BACK" },
       },
     },
     tu_sentinels = {
@@ -1209,7 +1209,7 @@ P:NPC {
       },
       choices = {
         { text = "Balance and the hip. I'll remember.", next = "BACK" },
-        { text = "Something else, Turian.", next = "BACK" },
+        { text = "Let me take this another way, Turian.", next = "BACK" },
       },
     },
     knot = {
@@ -1290,7 +1290,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll practise where she can't see.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Turian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Turian.", next = "BACK" },
       },
     },
   },
@@ -1566,7 +1566,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a beautiful custom.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Mythidan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mythidan.", next = "BACK" },
       },
     },
     my_fight = {
@@ -1584,7 +1584,7 @@ P:NPC {
       },
       choices = {
         { text = "A gentle rule.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     edge = {
@@ -1663,7 +1663,7 @@ P:NPC {
       },
       choices = {
         { text = "Courage often comes with tears.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Mythidan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mythidan.", next = "BACK" },
       },
     },
   },
@@ -1724,7 +1724,7 @@ P:NPC {
       },
       choices = {
         { text = "Young wood needs time. You're both right.", next = "BACK" },
-        { text = "Something else, Andrus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Andrus.", next = "BACK" },
       },
     },
     x5_ask = {
@@ -1858,7 +1858,7 @@ P:NPC {
       },
       choices = {
         { text = "She'll treasure it.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Andrus.", next = "BACK" },
+        { text = "Let me take this another way, Andrus.", next = "BACK" },
       },
     },
   },
@@ -2237,7 +2237,7 @@ P:NPC {
       },
       choices = {
         { text = "You did what you could.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Melea.", next = "BACK" },
+        { text = "I have another question for you, Melea.", next = "BACK" },
       },
     },
   },
@@ -2324,7 +2324,7 @@ P:NPC {
       },
       choices = {
         { text = "Colours for the place you wear them. Wise.", next = "BACK" },
-        { text = "Something else, Vinasia.", next = "BACK" },
+        { text = "Can we turn to something else, Vinasia?", next = "BACK" },
       },
     },
     vi_buys = {
@@ -2342,7 +2342,7 @@ P:NPC {
       },
       choices = {
         { text = "High collar, no shine. Noted.", next = "BACK" },
-        { text = "Something else, Vinasia.", next = "BACK" },
+        { text = "Can we turn to something else, Vinasia?", next = "BACK" },
       },
     },
     company = {
@@ -2507,7 +2507,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Anadyia.", next = "BACK" },
+        { text = "Let me take this another way, Anadyia.", next = "BACK" },
       },
     },
     an_ceremony = {
@@ -2525,7 +2525,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine friendship.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     pattern = {
@@ -2605,7 +2605,7 @@ P:NPC {
       },
       choices = {
         { text = "There's comfort in a careful hand.", next = "BACK" },
-        { text = "Something else, Anadyia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Anadyia.", next = "BACK" },
       },
     },
   },
@@ -2690,7 +2690,7 @@ P:NPC {
       },
       choices = {
         { text = "Rut'theran must be full of lost coins.", next = "BACK" },
-        { text = "Something else, Yldan.", next = "BACK" },
+        { text = "Let's speak of something else, Yldan.", next = "BACK" },
       },
     },
     yl_strange = {
@@ -2708,7 +2708,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my bags shut near Dolanaar.", next = "BACK", fx = { learn = { "furbolgs" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     character = {
@@ -2787,7 +2787,7 @@ P:NPC {
       },
       choices = {
         { text = "She sounds like she knew you well.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Yldan.", next = "BACK" },
+        { text = "Let me ask you about something else, Yldan.", next = "BACK" },
       },
     },
   },
@@ -2847,7 +2847,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and see her.", next = "BACK" },
-        { text = "Something else, Ellandrieth.", next = "BACK" },
+        { text = "I had something else on my mind, Ellandrieth.", next = "BACK" },
       },
     },
     x5_ask = {
@@ -2988,7 +2988,7 @@ P:NPC {
       },
       choices = {
         { text = "Some questions are worth asking.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Ellandrieth.", next = "BACK" },
+        { text = "Let me ask you about something else, Ellandrieth.", next = "BACK" },
       },
     },
   },
@@ -3188,7 +3188,7 @@ P:NPC {
       },
       choices = {
         { text = "Grief needs a quiet place.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Dendrythis.", next = "BACK" },
+        { text = "I had something else on my mind, Dendrythis.", next = "BACK" },
       },
     },
   },
@@ -3248,7 +3248,7 @@ P:NPC {
       },
       choices = {
         { text = "Discretion is a virtue in your trade.", next = "BACK", reply = "It is the whole of my trade, friend." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     x5_ask = {
@@ -3484,7 +3484,7 @@ P:NPC {
       },
       choices = {
         { text = "A good balance.", next = "BACK" },
-        { text = "Something else, Cyroen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Cyroen.", next = "BACK" },
       },
     },
     promise = {
@@ -3564,7 +3564,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things should be remembered.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Cyroen.", next = "BACK" },
+        { text = "Let's speak of something else, Cyroen.", next = "BACK" },
       },
     },
   },
@@ -3644,7 +3644,7 @@ P:NPC {
       choices = {
         { text = "Rules keep things orderly.", next = "BACK", reply = "They do, and Lysheana keeps the rules.", fx = { align = { order = 1 } } },
         { text = "She sounds like a petty tyrant.", next = "BACK", reply = "She is, and a fair one, and the two are not as different as you would think.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ellaercia.", next = "BACK" },
+        { text = "Can we turn to something else, Ellaercia?", next = "BACK" },
       },
     },
     hello = {

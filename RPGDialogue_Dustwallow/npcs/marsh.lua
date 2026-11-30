@@ -39,7 +39,7 @@ P:NPC {
     },
     tb_book = {
       lines = { { id = "tbb_default", text = "Rituals of Power, by Magus Tirth, and there isn't a copy in any great library in the world, because Tirth was too proud to let one be made. If you want your wand, you'll have to ask him for it yourself, and he spends his days at the racing flats in Thousand Needles now, poor dear." } },
-      choices = { { text = "Something else, Tabetha.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Tabetha.", next = "BACK" } },
     },
     tb_tirth = {
       big = true,
@@ -47,21 +47,21 @@ P:NPC {
       choices = {
         { text = "Poor man. Somebody ought to help him.", next = "BACK", reply = "Somebody should, and I write to him every winter, and every winter he bets the stamp.", fx = { align = { light = 1 } } },
         { text = "A scholar who gambles away his life's work deserves it.", next = "BACK", reply = "Perhaps he does, though I'd not say it to his face, because he still knows a hex or two.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "I had something else on my mind, Tabetha.", next = "BACK" },
       },
     },
     tb_scarlet = {
       lines = { { id = "tbs_default", text = "Of all the libraries in the world, he sold it to a Scarlet cleric, and now it sits in their monastery in Tirisfal behind a great many zealots with swords. They'll be burning it for heresy by midsummer if you don't hurry, so take friends, go quickly, and don't let them preach at you on the way in." } },
       choices = {
         { text = "I'll fetch it, zealots or not.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Let me ask you about something else, Tabetha.", next = "BACK" },
       },
     },
     tb_done = {
       lines = { { id = "tbd_default", text = "A little of everything I could spare, dear, and a little of you, because the bramble remembers whose hand planted it. It'll serve you best when you're empty and cross, which is the mood I made it in, so you'll get along famously." } },
       choices = {
         { text = "I'll use it well. Thank you, Tabetha.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Let me ask you about something else, Tabetha.", next = "BACK" },
       },
     },
     tb_tiara = {
@@ -70,14 +70,14 @@ P:NPC {
       choices = {
         { text = "I'll bring it back to you, Tabetha.", next = "BACK", reply = "Bless you, dear, and bring a priest along too, because Velratha fights dirty and so do her friends.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "First I'll want to know what it's worth to you.", next = "BACK", reply = "A good deal, dear, and you'll be paid in what I have, which is mostly shoulder pads and gratitude.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Let me ask you about something else, Tabetha.", next = "BACK" },
       },
     },
     tb_gnome = {
       lines = { { id = "tbg_default", text = "Oh, I'm sure it could, and I'm sure it would hum and tick and do something unexpected on a Tuesday. A gnome wand is welcome in my hut so long as it doesn't frighten the frog, but the bramble and the jade go in first, gears or no gears." } },
       choices = {
         { text = "Gears second, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Let me ask you about something else, Tabetha.", next = "BACK" },
       },
     },
     tb_nelf = {
@@ -86,14 +86,14 @@ P:NPC {
       choices = {
         { text = "A cupful at a time. I'll remember.", next = "BACK", reply = "Good, and come back for tea whenever the thirst gets bad. I've kept a good few mages honest that way.", fx = { align = { order = 1 } } },
         { text = "My people drank once. I won't fear the water forever.", next = "BACK", reply = "No, and you shouldn't, dear, but fear and respect are different things, and the marsh only asks for the second.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "I had something else on my mind, Tabetha.", next = "BACK" },
       },
     },
     tb_dal = {
       lines = { { id = "tbd2_default", text = "Not yet, dear, because they've no room for anyone who wasn't there before, and they've shut the gates while they put the towers back together. Go and learn from the world instead, which is what I did, and the Kirin Tor will come and find you when they're ready, if you're any good." } },
       choices = {
         { text = "I'll learn from the world, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Let me ask you about something else, Tabetha.", next = "BACK" },
       },
     },
     tb_nonmage = {
@@ -105,7 +105,7 @@ P:NPC {
     },
     tb_nonmage2 = {
       lines = { { id = "tbnm2_default", text = "Some do, the ones who never leave their towers, and I think they're fools, because the raptors don't care who's read what. I've been rescued by a fisherman with an oar more often than by any archmage, and it's the fisherman's name I remember." } },
-      choices = { { text = "Something else, Tabetha.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Tabetha.", next = "BACK" } },
     },
     xwarcl = {
       big = true,
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Then be a quiet neighbor, Tabetha. The spirits deserve that.", next = "BACK", reply = "I try, and I like to think they've noticed. It's the ogres they ought to be complaining about.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The spirits can adapt. Your research matters more.", next = "BACK", reply = "Spoken like a Kirin Tor apprentice, and I'll take it as a compliment. Still, I'll keep my voice down, just in case.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "Can we turn to something else, Tabetha?", next = "BACK" },
       },
     },
     druid_q = {
@@ -213,7 +213,7 @@ P:NPC {
       choices = {
         { text = "Theramore needs mages like you, Tabetha, not hermits.", next = "BACK", reply = "Maybe it does, and the Lady would agree with you. But I serve it better from here, I think.", fx = { align = { order = 1 } } },
         { text = "Good for you. The wild suits a free mind.", next = "BACK", reply = "It does, and I'm glad someone understands. Come back if you ever need a quiet place to think.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Tabetha.", next = "BACK" },
+        { text = "I have another question for you, Tabetha.", next = "BACK" },
       },
     },
     xapala = {
@@ -407,7 +407,7 @@ P:NPC {
       choices = {
         { text = "That's a fool's mistake. I'd make it right with you.", next = "BACK", reply = "That's decent of you, and I'll not forget it. Just keep your fire away from my turnips.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A few turnips is the price of living near Theramore.", next = "BACK", reply = "Then the price is too high, and I'm the one paying it. Mind your spells around my garden, please.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jarl.", next = "BACK" },
+        { text = "I have another question for you, Jarl.", next = "BACK" },
       },
     },
     xlock = {
@@ -428,7 +428,7 @@ P:NPC {
       choices = {
         { text = "Deserters should be reported to Theramore. That's the law.", next = "BACK", reply = "Maybe so, but I'm not the one who'll do it. Report them yourself, if you must.", fx = { align = { order = 1 } } },
         { text = "Leave them be. A man has the right to walk away.", next = "BACK", reply = "That's my thinking, and I've never once reported one. The marsh will judge them, if anyone does.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jarl.", next = "BACK" },
+        { text = "Let me take this another way, Jarl.", next = "BACK" },
       },
     },
     xapala = {
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "Magic should help people, Ogron, not rule them.", next = "BACK", reply = "Ogron think so too. Magic should help, like a good friend.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Someone has to guide the strong ones. Better a clever guide.", next = "BACK", reply = "Ogron not like that, because clever guide always end up boss. Ogron rather ask with own mouth.", fx = { align = { order = 1 } } },
-        { text = "Something else, Ogron.", next = "BACK" },
+        { text = "Let's speak of something else, Ogron.", next = "BACK" },
       },
     },
     xlock = {
@@ -771,7 +771,7 @@ P:NPC {
       choices = {
         { text = "Then I'll report the gaps to Theramore, properly.", next = "BACK", reply = "Good. Address it to Captain Vimes, and he might even read it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A tower that can be slipped past is no tower. Fix it yourself.", next = "BACK", reply = "With three men and one brazier? I'd fix it if I could, believe me, but the Lady sends what she sends.", fx = { align = { order = -1 } } },
-        { text = "Something else, Private.", next = "BACK" },
+        { text = "Let me ask you about something else, Private.", next = "BACK" },
       },
     },
     xmage = {
@@ -992,7 +992,7 @@ P:NPC {
       choices = {
         { text = "A wise boss listens to his advisor. Trust Draz'Zilb.", next = "BACK", reply = "Hmph. Mok'Morokk listen, sometimes, when Draz'Zilb say food things. Other times, Mok'Morokk hit.", fx = { align = { order = 1 } } },
         { text = "Watch him closely. Clever ones always want the throne.", next = "BACK", reply = "Yes, yes, Mok'Morokk do that already. Small one smart.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Overlord.", next = "BACK" },
+        { text = "Let me ask you about something else, Overlord.", next = "BACK" },
       },
     },
     xlock = {
@@ -1080,7 +1080,7 @@ P:NPC {
       choices = {
         { text = "I'll smash them for the Stonemaul, Overlord.", next = "BACK", reply = "Ha, that is good! Mok'Morokk will tell the ogres you are almost an ogre yourself, which is very big praise.", fx = { align = { honor = 1 } } },
         { text = "I didn't do it for you. I did it for the loot.", next = "BACK", reply = "Hmph, that is rude, but it is honest. Mok'Morokk likes loot too, so maybe you are a little bit ogre after all.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Overlord.", next = "BACK" },
+        { text = "I had something else on my mind, Overlord.", next = "BACK" },
       },
     },
     b1_1 = {
@@ -1204,7 +1204,7 @@ P:NPC {
       choices = {
         { text = "Keep your secrets. A wise advisor always holds something back.", next = "BACK", reply = "Spoken like a true advisor, small one. Keep a little back, and you will always have something to trade.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Share everything with your allies. Secrets rot alliances.", next = "BACK", reply = "A noble idea, and an expensive one. I share most things, and keep a little, and the alliance holds.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Draz'Zilb.", next = "BACK" },
+        { text = "I had something else on my mind, Draz'Zilb.", next = "BACK" },
       },
     },
     xlock = {

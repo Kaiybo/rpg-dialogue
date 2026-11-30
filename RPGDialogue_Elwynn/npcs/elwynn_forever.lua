@@ -269,7 +269,7 @@ P:NPC {
         { text = "Which aspect should I use?", next = "hp_aspect" },
         { text = "When do I put on mail?", next = "hp_mail", when = { minLevel = 30 } },
         { text = "What's at the very end of the road?", next = "hp_end", when = { minLevel = 50 } },
-        { text = "Something else, Josephine.", next = "hello" },
+        { text = "I'd like to talk about something else, Josephine.", next = "hello" },
       },
     },
     hp_loyal = {
@@ -527,7 +527,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take care with my powder.", next = "BACK" },
         { text = "Where do your arrows come from?", next = "d6_dry3" },
-        { text = "Something else, Nordun.", next = "BACK" },
+        { text = "Can we turn to something else, Nordun?", next = "BACK" },
       },
     },
 
@@ -905,7 +905,7 @@ P:NPC {
       lines = { { id = "d6_vine3_a", text = "Deputy Willem says the bandits are thick as weeds up there and his men are needed at the mine, so it falls to the young ones. If you do go, bring me back a sprig of the silverleaf by the far wall, would you? It's the best in the valley, and I haven't seen it since spring." } },
       choices = {
         { text = "I'll bring you a sprig if I can.", next = "BACK", fx = { learn = { "defias" } } },
-        { text = "Something else, Nancy.", next = "BACK" },
+        { text = "I had something else on my mind, Nancy.", next = "BACK" },
       },
     },
     d6_abbey = {
@@ -930,7 +930,7 @@ P:NPC {
       lines = { { id = "d6_abbey3_a", text = "The young novices do, when Brother Sammuel lets them out of the training yard, and I show them which leaf is which. One of them ate a whole handful of mageroyal to see what would happen, and nothing did, except he was very sorry about it afterwards." } },
       choices = {
         { text = "Some lessons are learned the hard way.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
 
@@ -1084,7 +1084,7 @@ P:NPC {
       lines = { { id = "d6_sell3_a", text = "Clean wolf hides with no holes in them, which is why I'm hard on the young ones about the knife. A tanner in the city will pay double for a hide that's whole, and he'll know at a glance whether you rushed it." } },
       choices = {
         { text = "Then I'll take my time with the knife.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Riley.", next = "BACK" },
+        { text = "I had something else on my mind, Riley.", next = "BACK" },
       },
     },
     d6_bold = {
@@ -1280,7 +1280,7 @@ P:NPC {
       choices = {
         { text = "What should I learn first?", next = "hp_first" },
         { text = "Why does a hunter need a beast?", next = "hp_why" },
-        { text = "Something else, Tordrin.", next = "hello" },
+        { text = "Can we turn to something else, Tordrin?", next = "hello" },
       },
     },
     hp_first = {

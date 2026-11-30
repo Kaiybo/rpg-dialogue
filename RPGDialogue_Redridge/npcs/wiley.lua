@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "I'll fight for Stoutmantle. The Defias get nothing from me.", next = "BACK", reply = "Good, because Gryan saved my neck once and I'd hate to see you sold for less than he paid. Just keep your eyes open at Sentinel Hill.", fx = { align = { honor = 1 } } },
         { text = "Sooner pay sounds better. I'll hear their offer.", next = "BACK", reply = "Of course you will, and they'll be glad of the sword. I'll be sure to tell Gryan which side of the ledger you landed on.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Let's speak of something else, Wiley.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "I'll take what I learn to the Marshal, not to you.", next = "BACK", reply = "The Marshal, eh? Then you're honest, and honest men are cheap to read. I'll hear it from him eventually anyway.", fx = { align = { honor = 1 } } },
         { text = "If the price is right, I'll tell you everything.", next = "BACK", reply = "Now we're talking the same language, hunter. Bring me the camps and the counts, and we'll see what they're worth.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Let me take this another way, Wiley.", next = "BACK" },
       },
     },
     xmage = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for you anyway, Wiley. No one's beyond it.", next = "BACK", reply = "Waste it on me if you like, priest, but don't expect me to feel any better for it. The ale does that job well enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some men aren't worth the breath. I'll save mine.", next = "BACK", reply = "Finally, a priest with some sense of thrift. You and I might get along after all.", fx = { align = { light = -1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Let me ask you about something else, Wiley.", next = "BACK" },
       },
     },
     xapala = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Then tell the Magistrate too. The law deserves the whole truth.", next = "BACK", reply = "The Magistrate would have me hanged before he finished reading it. Gryan gets the truth, and the law gets whatever Gryan decides it can stomach.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep your secrets, Wiley. Some things the law needn't hear.", next = "BACK", reply = "You'd make a poor paladin and a fine friend, and I don't say that often. Leave the parts I keep to me, and we'll both sleep better.", fx = { align = { order = -1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wiley.", next = "BACK" },
       },
     },
     hello = {

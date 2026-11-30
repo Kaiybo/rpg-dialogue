@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "Did the hat work?", next = "w2odd2" },
         { text = "Goblins will try anything for a sale.", next = "w2odd2" },
-        { text = "Something else, Takrin.", next = "BACK" },
+        { text = "Let me ask you about something else, Takrin.", next = "BACK" },
       },
     },
     w2odd2 = {
@@ -213,7 +213,7 @@ P:NPC {
       choices = {
         { text = "If I see smoke, I'll put it out myself.", next = "BACK", reply = "Spoken like someone Kargal would like. Just come back and tell me afterwards, so I know where to look next.", fx = { align = { order = -1 } } },
         { text = "I'll bring word to you first, then.", next = "BACK", reply = "Good. A scout who reports is worth three who don't, and Gar'Thok will hear your name from me.", fx = { align = { order = 1 } } },
-        { text = "Something else, Takrin.", next = "BACK" },
+        { text = "I have another question for you, Takrin.", next = "BACK" },
       },
     },
     hello = {
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Does a beast ever wait longer?", next = "w2left2" },
         { text = "A year is generous for a stable.", next = "w2left2" },
-        { text = "Something else, Shoja'my.", next = "BACK" },
+        { text = "Let me take this another way, Shoja'my.", next = "BACK" },
       },
     },
     w2left2 = {
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "sj_wolves2_l", text = "Every evenin', de old songs from de Echo Isles, about de sea and de hunt. De orc wolf riders laughed de first time, but now dey ask me to sing to dere own wolves before a long ride, and dey pretend it be my idea." } },
       choices = {
         { text = "Then the orcs have learned something from you.", next = "BACK", reply = "Dey learned a little, mon, and dey won't admit it, which be how orcs learn everything.", fx = { affinity = 1 } },
-        { text = "Something else, Shoja'my.", next = "BACK" },
+        { text = "I had something else on my mind, Shoja'my.", next = "BACK" },
       },
     },
     sj_torka = {
@@ -412,7 +412,7 @@ P:NPC {
       choices = {
         { text = "No. Food is food, and the grunts were hungry.", next = "BACK", reply = "Spoken like an orc, even if you not be one. Torka will love you, and my raptors will forgive you eventually.", fx = { align = { light = -1 } } },
         { text = "A little. I'll leave the next nest alone.", next = "BACK", reply = "Ah, dat be a good heart talkin'. The raptors don't know it, but I do, and I'll tell them anyway.", fx = { align = { light = 1 } } },
-        { text = "Something else, Shoja'my.", next = "BACK" },
+        { text = "Let me take this another way, Shoja'my.", next = "BACK" },
       },
     },
     hello = {

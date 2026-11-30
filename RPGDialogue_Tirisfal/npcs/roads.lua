@@ -317,7 +317,7 @@ P:NPC {
       lines = {
         { id = "li_default", text = "He says the Light watched us die and did nothing, so the Forsaken look to the shadow, which at least answers. I think he may be right, and I wish he weren't." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     priest = {
       lines = { { id = "pr_default", text = "For some of us it does, faintly, and Sarvis pretends not to notice. Try it, when you're alone, and tell me what you hear." } },
@@ -700,7 +700,7 @@ P:NPC {
       lines = {
         { id = "so_default", text = "Research, for the Dark Lady, in the Undercity's deepest halls. They study the plague and the Scourge, and how to turn both against the Lich King, or so they say to juniors like me." },
       },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { learn = "new_plague" } } },
+      choices = { { text = "I have another question for you, then.", next = "BACK", fx = { learn = "new_plague" } } },
     },
     herb = {
       lines = { { id = "hb_default", text = "Could it? Johaan would weep, if he still could! Bring the doom weed first, and then talk to him, and please mention I found you." } },

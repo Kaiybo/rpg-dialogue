@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Burn the peak to the rock and salt the ashes.", next = "BACK", reply = "If I had the grunts, I'd do just that. I'll pass it on to Thork, though he'll laugh at me again.", fx = { align = { light = -1 } } },
         { text = "Ask the shaman to cleanse the land, not just kill.", next = "BACK", reply = "Thun'grim would like that answer, and maybe you're right. The spirits might know better than my axe does.", fx = { align = { light = 1 } } },
-        { text = "Something else, Kargal.", next = "BACK" },
+        { text = "Can we turn to something else, Kargal?", next = "BACK" },
       },
     },
     prej_kargal = {

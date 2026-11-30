@@ -71,7 +71,7 @@ P:NPC {
         { text = "How do I know if my beast is unhappy?", next = "hp_happy" },
         { text = "What can you teach it?", next = "hp_teach" },
         { text = "What happens if it dies?", next = "hp_die" },
-        { text = "Something else, Karrina.", next = "hello" },
+        { text = "Let's speak of something else, Karrina.", next = "hello" },
       },
     },
     hp_happy = {
@@ -119,7 +119,7 @@ P:NPC {
     },
     miss = {
       lines = { { id = "m_default", text = "Every winter, when the snow doesn't come. But there's good ale in the district and a forge on every corner, so it's near enough to home that I only grumble on feast days." } },
-      choices = { { text = "Something else, Karrina.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Karrina.", next = "BACK" } },
     },
     good = {
       lines = {
@@ -975,7 +975,7 @@ P:NPC {
     },
     renato = {
       lines = { { id = "r_default", text = "Tickets for tastings, yes, and Suzetta has a fit every time he does it. He says it brings in customers, and he's not wrong, but most of them never buy a thing." } },
-      choices = { { text = "Something else, Julia.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Julia.", next = "BACK" } },
     },
     waste = {
       big = true,
@@ -1676,7 +1676,7 @@ P:NPC {
       choices = {
         { text = "A cloak's mostly for hiding in, if you ask me.", next = "d6_cloak2", when = { class = "ROGUE" } },
         { text = "Why does a cloak matter to an officer?", next = "d6_cloak2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     d6_cloak2 = {
@@ -1848,7 +1848,7 @@ P:NPC {
       },
       choices = {
         { text = "May Elune bring you home soon.", next = "BACK", fx = { learn = { "sentinels" } } },
-        { text = "Something else, Sergeant Major.", next = "BACK" },
+        { text = "Let me ask you about something else, Sergeant Major.", next = "BACK" },
       },
     },
     d6_humans = {
@@ -2027,7 +2027,7 @@ P:NPC {
       choices = {
         { text = "It feels a low thing, striking the healers first.", next = "BACK", reply = "It is, and I've done it, and the soldiers who came home because of it don't think it low. Carry it anyway.", fx = { align = { honor = 1 } } },
         { text = "It's efficient. I'll aim for them first.", next = "BACK", reply = "Efficient is the word, and I'm sorry it's the right one. Don't let it become the only word you know.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let's speak of something else, Archmage.", next = "BACK" },
       },
     },
     ga_blackrock = {
@@ -2191,7 +2191,7 @@ P:NPC {
       lines = { { id = "d6_hammon2_a", text = "A duke's son asked me where the officers' lounge was, and I told him, and then I asked him where he'd served. He hadn't, and he complained, and Hammon told the duke's man that I'd been asking on his orders, which wasn't true and which I've never forgotten." } },
       choices = {
         { text = "Hammon looks after his own.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Quine.", next = "BACK" },
+        { text = "Let's speak of something else, Quine.", next = "BACK" },
       },
     },
     d6_alterac = {
@@ -2362,7 +2362,7 @@ P:NPC {
       choices = {
         { text = "Thirty years to earn a stripe?", next = "d6_best2" },
         { text = "That's the kind of thing that keeps you here.", next = "d6_best2" },
-        { text = "Something else, Hammon.", next = "BACK" },
+        { text = "Let me ask you about something else, Hammon.", next = "BACK" },
       },
     },
     d6_best2 = {
@@ -2922,7 +2922,7 @@ P:NPC {
       },
       choices = {
         { text = "A sound bit of business, Reese.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     d6_oldtown = {
@@ -4190,7 +4190,7 @@ P:NPC {
       lines = { { id = "d6_forge2_a", text = "Ash is lighter and forgives a tired arm, and oak is heavier and wants a strong one, though the old priests insist on it anyway. As for the prayer, I don't know that the Light hears it, but I know I sell a mace more carefully for having said it." } },
       choices = {
         { text = "That's honest of you, Gregory.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     d6_orphans = {
@@ -4922,7 +4922,7 @@ P:NPC {
       },
       choices = {
         { text = "A cold comfort, but a comfort.", next = "BACK", fx = { learn = { "defias" } } },
-        { text = "Something else, Sloan.", next = "BACK" },
+        { text = "I had something else on my mind, Sloan.", next = "BACK" },
       },
     },
     d6_plants = {
@@ -5671,7 +5671,7 @@ P:NPC {
       },
       choices = {
         { text = "The cat chose well.", next = "BACK" },
-        { text = "Something else, Maria.", next = "BACK" },
+        { text = "Let me ask you about something else, Maria.", next = "BACK" },
       },
     },
     d6_buyers = {
@@ -5686,7 +5686,7 @@ P:NPC {
       lines = { { id = "d6_buyers2_a", text = "The barracks, because the quartermaster wants a discount for patriotism and I give him one for promptness, and we've never yet agreed which of us is being generous. I keep the books for the whole shop, and if the elves did it, we'd be paid in leaves and good wishes." } },
       choices = {
         { text = "Then it's lucky they have you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
 

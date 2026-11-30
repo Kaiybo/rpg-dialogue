@@ -34,7 +34,7 @@ P:NPC {
       choices = {
         { text = "A seeming is a lie. I'll stick to the truth.", next = "BACK", reply = "The truth, is it? The truth got me thrown out of the Crusade, dearie, and it'll get you killed in Hearthglen. Suit yourself.", fx = { align = { honor = 1 } } },
         { text = "Deceiving the dead is fair. Teach me, then.", next = "BACK", reply = "Ah, now there's a sensible one. Sit down, dearie, and let old Myranda show you how to wear a face.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Myranda.", next = "BACK" },
+        { text = "Let me take this another way, Myranda.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "I'd rather walk in under my own colours and fight.", next = "BACK", reply = "Brave, and the Crusade will love you for it, all the way to the pyre. Your colours, your funeral, dearie.", fx = { align = { honor = 1 } } },
         { text = "A disguise wins more fights than a charge. I'll take it.", next = "BACK", reply = "It does, and it leaves fewer widows besides. Come back when you're ready, and bring a good swagger.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Myranda.", next = "BACK" },
+        { text = "I'd like to talk about something else, Myranda.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Then I'll trust my beast's nose over any seeming.", next = "BACK", reply = "Wise, dearie, and the beast will thank you. A nose never lies, which is more than I can say for myself.", fx = { align = { honor = 1 } } },
         { text = "Good to know. I'll keep my disguises downwind of their dogs.", next = "BACK", reply = "Clever thing! Downwind and quiet, and you'll walk past half of Hearthglen.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Myranda.", next = "BACK" },
+        { text = "I'd like to talk about something else, Myranda.", next = "BACK" },
       },
     },
     xhsham = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "A lie that stops a zealot is no great sin.", next = "BACK", reply = "None at all, dearie, and I sleep like a babe on it. The zealots can confess it for me.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Deceit is deceit, Myranda, whoever it fools.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the fools I fool would burn you for less, so I'll keep at it.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Myranda.", next = "BACK" },
+        { text = "I have another question for you, Myranda.", next = "BACK" },
       },
     },
     hello = {
@@ -154,7 +154,7 @@ P:NPC {
       lines = {
         { id = "il_default", text = "A seeming is only a story the eye tells the mind, and I tell it very convincingly. It won't fool a hound or a clever child, and it won't last long, so do your business in Hearthglen quickly." },
       },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     tirion = {
       lines = {
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "Help them remember. Then let them rest.", next = "BACK", reply = "That's exactly what I hoped you'd say. Remembering first, resting after, and the order matters very much.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The past is past. Let them all rest now.", next = "BACK", reply = "Some of them, yes, and gladly. But the ones who want remembering will wait a long time if nobody asks.", fx = { align = { light = -1 } } },
-        { text = "Something else, Chromie.", next = "BACK" },
+        { text = "Let's speak of something else, Chromie.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Holding the square to the last is a warrior's whole duty.", next = "BACK", reply = "It was, and he did it, and it cost him everything. I'll make sure it's written down rightly.", fx = { align = { order = 1 } } },
         { text = "Better to fall back and live to fight another day.", next = "BACK", reply = "Perhaps, and some of the townsfolk who lived would agree. But somebody had to hold the square.", fx = { align = { order = -1 } } },
-        { text = "Something else, Chromie.", next = "BACK" },
+        { text = "Let me take this another way, Chromie.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "The past deserves the truth, Chromie, however sad it is.", next = "BACK", reply = "It does, and I'm glad you think so. A sad truth is still better than a happy muddle.", fx = { align = { honor = 1 } } },
         { text = "Some trails are kinder left muddied. Let the past lie.", next = "BACK", reply = "Some trails, perhaps, but not this one. Darrowshire deserves to be remembered properly.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Chromie.", next = "BACK" },
+        { text = "Can we turn to something else, Chromie?", next = "BACK" },
       },
     },
     xapala = {
@@ -257,7 +257,7 @@ P:NPC {
       choices = {
         { text = "Then we honour the dead by remembering them as they were.", next = "BACK", reply = "Yes, exactly! As they were, and not as they ended. The ground remembers, and so should we.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The past is gone, Chromie. Only today matters.", next = "BACK", reply = "Today matters very much, but so does yesterday, and I'd hate for anyone to lose either. I'll keep remembering for you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Chromie.", next = "BACK" },
+        { text = "I'd like to talk about something else, Chromie.", next = "BACK" },
       },
     },
     xlock = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my bargains in check, Chromie. I promise.", next = "BACK", reply = "Good! I'd very much like your story to end well, and I'm usually right about these things.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My story is mine to write, ending and all.", next = "BACK", reply = "It is, and I'll be interested to see how it goes. Do be careful with the ending.", fx = { align = { light = -1 } } },
-        { text = "Something else, Chromie.", next = "BACK" },
+        { text = "Let me ask you about something else, Chromie.", next = "BACK" },
       },
     },
     hello = {
@@ -358,7 +358,7 @@ P:NPC {
       lines = {
         { id = "an_default", text = "Because Andorhal remembers everything, even the parts it would like to forget. The Scourge doesn't bother me much; I'm terribly uninteresting to them, you see." },
       },
-      choices = { { text = "Something else, Chromie.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Chromie.", next = "BACK" } },
     },
     gnome = {
       lines = { { id = "gn_default", text = "Everyone's hiding something, cousin, and mine is only bigger than most. Help me with Darrowshire, and perhaps one day I'll tell you over tea." } },

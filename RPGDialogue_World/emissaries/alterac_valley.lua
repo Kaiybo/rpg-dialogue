@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Troggs? In Alterac too?", next = "valley_troggs", fx = { learn = { "troggs" } } },
         { text = "There must be relics buried up there too.", next = "valley_relics" },
-        { text = "Something else, Emissary.", next = "BACK" },
+        { text = "Let me take this another way, Emissary.", next = "BACK" },
       },
     },
     valley_troggs = {
@@ -142,7 +142,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "With an old power of our own, as it happens, for the druids among us can call Ivus the Forest Lord out of the valley's woods. I'll not claim to understand it, but I've watched him walk over the Field of Strife, and I slept well that night." } },
       choices = {
         { text = "Both sides calling on the valley's spirits. Who does it belong to?", next = "foe_claim" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     foe_claim = {

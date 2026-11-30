@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "Quiet, then, always. I'll remember.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else, Mennet.", next = "BACK" },
+        { text = "Let me ask you about something else, Mennet.", next = "BACK" },
       },
     },
   },

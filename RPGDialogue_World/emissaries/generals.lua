@@ -133,7 +133,7 @@ P:NPC {
         { text = "Have you tried bringing them to one table?", next = "fronts_table" },
         { text = "They don't seem to trust each other much.", next = "fronts_trust" },
         { text = "Does Stormwind's regent back this war, General?", next = "regent" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me ask you about something else, General.", next = "BACK" },
       },
     },
     fronts_trust = {
@@ -172,19 +172,19 @@ P:NPC {
     },
     regent_war = {
       lines = { { id = "rgw_default", text = "That's the soldier's answer, and I've given it myself to more than one marshal. Just remember that every inch has a name on it, and I'm the one who writes the letters home." } },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, General.", next = "BACK" } },
     },
     regent_peace = {
       lines = { { id = "rgp_default", text = "I'd not say that in Stormwind Keep, but I'll not have you flogged for saying it here. The truth is that I hope she's right, and I fight as though she isn't." } },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, General.", next = "BACK" } },
     },
     regent_bolvar = {
       lines = { { id = "rgb_default", text = "He is, and I'll drink to that in any company. I served under him once, and he learned every one of our names before the week was out." } },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, General?", next = "BACK" } },
     },
     regent_dwarf = {
       lines = { { id = "rgd_default", text = "Ironforge would have dug under it and blown it up, more likely, and called it finished. But the Stormpike are doing their part, and I'll not hear a word against them from anyone but a dwarf." } },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, General.", next = "BACK" } },
     },
     fronts_who = {
       lines = { { id = "fw_default", text = "Not me, if that's what you're asking, because I'm a desk officer and I know it. I'd want someone all three would follow, and the day I find such a person I'll pin every medal I own on their chest." } },
@@ -293,7 +293,7 @@ P:NPC {
       choices = {
         { text = "Fight worse? How so?", next = "ranks_worse" },
         { text = "Who decides the standings?", next = "ranks_tally" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me ask you about something else, General.", next = "BACK" },
       },
     },
     ranks_worse = {
@@ -463,7 +463,7 @@ P:NPC {
         { text = "Who are we proving it to?", next = "proof_who" },
         { text = "Does the Warchief want this war at all?", next = "chief" },
         { text = "The camps are over. Why still prove anything?", next = "proof_why" },
-        { text = "Something else, Warbringer.", next = "BACK" },
+        { text = "I have another question for you, Warbringer.", next = "BACK" },
       },
     },
     -- Opinion pass: the warbringer asks what the player thinks of the Warchief's peace.
@@ -483,19 +483,19 @@ P:NPC {
     },
     chief_trust = {
       lines = { { id = "cht_default", text = "Good. I've seen what the Horde becomes when it fights for nothing but the fighting, and I'd not see it again. Bring that sense to the battlegrounds, warrior." } },
-      choices = { { text = "Something else, Warbringer.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Warbringer.", next = "BACK" } },
     },
     chief_soft = {
       lines = { { id = "chs_default", text = "Plenty of grunts agree with you, and I fought beside some of them. But the last time the Horde raised its axe without thinking, it woke up in chains, so don't confuse the Warchief's patience with fear." } },
-      choices = { { text = "Something else, Warbringer.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Warbringer.", next = "BACK" } },
     },
     chief_jaina = {
       lines = { { id = "chj_default", text = "Her king is missing, as it happens, and the boy and the regent who sit in his place have no love for us. You're right about her, though; she chose us over her own father, and orcs remember that." } },
-      choices = { { text = "Something else, Warbringer.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Warbringer.", next = "BACK" } },
     },
     chief_lady = {
       lines = { { id = "chl_default", text = "She does, and she fights them in her own fashion and keeps her own counsel about it. The Warchief trusts her to keep her word, and I trust the Warchief, so we'll leave it there." } },
-      choices = { { text = "Something else, Warbringer.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Warbringer.", next = "BACK" } },
     },
     proof_why = {
       lines = { { id = "pw_default", text = "Because the Alliance still remembers the orcs who burned Stormwind, not the orcs who broke free and built Durotar. Until they learn the difference, they'll keep sending soldiers into Ashenvale and Alterac to finish what their camps began." } },
@@ -567,7 +567,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with chasing rank?", next = "ranks_chase" },
-        { text = "Something else, Warbringer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warbringer.", next = "BACK" },
       },
     },
     ranks_chase = {

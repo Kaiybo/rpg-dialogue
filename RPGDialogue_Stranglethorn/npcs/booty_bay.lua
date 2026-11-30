@@ -62,7 +62,7 @@ P:NPC {
       lines = {
         { id = "dd_rev_ex2a", text = "Ha! Spoken like somebody who's spent time on my docks, and I like both answers, because both of them keep you coming back. Now go and spend some of that coin in my port before the Cartel thinks I'm going soft." },
       },
-      choices = { { text = "Something else, Baron.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Baron?", next = "BACK" } },
     },
 
     op_venture = {
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "My craft is worth what I say it is, Baron.", next = "BACK", reply = "And I'll pay you what you say, friend, after my accountant has said what he says. We'll meet somewhere in the middle, near my side.", fx = { align = { order = -1 } } },
         { text = "A fair price for fair work. I'll match your ledger.", next = "BACK", reply = "A mage who matches the ledger is a mage I'll hire twice. Come and see me when the next fish cargo needs freezing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "I had something else on my mind, Baron.", next = "BACK" },
       },
     },
     xapala = {
@@ -196,7 +196,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep your peace, Baron, and the Light will do the rest.", next = "BACK", reply = "Splendid, a paladin who keeps the peace is worth three Bruisers on a busy night. The Light can send me the invoice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I serve the Light, Baron, not your ledger.", next = "BACK", reply = "Of course, friend, and the Light is welcome to dock here too, at the usual fee. The ledger doesn't mind who you serve.", fx = { align = { order = -1 } } },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "Let me take this another way, Baron.", next = "BACK" },
       },
     },
     xalt_revilgaz = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Then why give them credit at all?", next = "hu_revilgaz_2" },
         { text = "The Bloodsail are mostly human, aren't they?", next = "hu_revilgaz_2" },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "Let me ask you about something else, Baron.", next = "BACK" },
       },
     },
     hu_revilgaz_2 = {
@@ -234,7 +234,7 @@ P:NPC {
         { text = "Never trust a human's promise. Take the coin up front.", next = "BACK",
           reply = "Now that's a philosophy I could hang over the door. Don't tell my human customers I agreed with you; they still think I'm charming.",
           fx = { affinity = 1, align = { honor = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "Let me take this another way, Baron.", next = "BACK" },
       },
     },
     hu_revilgaz_x = {
@@ -248,7 +248,7 @@ P:NPC {
         { text = "Judge me by my coin, Baron, not some lord's ledger.", tag = "Persuade", next = "hu_revilgaz_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "witty" } } } },
           fail = { next = "hu_revilgaz_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "I had something else on my mind, Baron.", next = "BACK" },
       },
     },
     hu_revilgaz_soft = {
@@ -258,7 +258,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "Let me take this another way, Baron.", next = "BACK" },
       },
     },
     hu_revilgaz_fail = {
@@ -267,7 +267,7 @@ P:NPC {
           text = "Everybody says that, friend, and then the ledger fills up with their names. Spend a little more in my town and say it again." },
       },
       choices = {
-        { text = "Something else, Baron.", next = "BACK" },
+        { text = "I have another question for you, Baron.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -783,7 +783,7 @@ P:NPC {
       choices = {
         { text = "I'll keep your secrets and hunt the Bloodsail spies.", next = "BACK", reply = "That's the kind of rogue I want aboard, friend! Keep our secrets and find theirs, and the fleet will drink to you every night.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll work for whoever pays best, Fleet Master.", next = "BACK", reply = "Then you'll have my coin, friend, and the Bloodsail's coin too if you're careless. Just remember who pays your share.", fx = { align = { order = -1 } } },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "I'd like to talk about something else, Fleet Master.", next = "BACK" },
       },
     },
     xmage = {
@@ -801,7 +801,7 @@ P:NPC {
       choices = {
         { text = "Even a forgotten prayer is heard. The Light remembers your crews.", next = "BACK", reply = "Then I hope it remembers, friend, because I've forgotten more prayers than I've said. The Earth Mother hears them too, I'm sure of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then trust the guns. Prayer won't sink a Bloodsail ship.", next = "BACK", reply = "Ha! Guns it is, friend, and the guns never need a priest. Still, a prayer or two before the cannons never hurt.", fx = { align = { light = -1 } } },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "Can we turn to something else, Fleet Master?", next = "BACK" },
       },
     },
     xapala = {
@@ -842,7 +842,7 @@ P:NPC {
       choices = {
         { text = "What became of your navigator?", next = "hu_seahorn_2" },
         { text = "Why do so many humans turn pirate?", next = "hu_seahorn_2" },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "Let's speak of something else, Fleet Master.", next = "BACK" },
       },
     },
     hu_seahorn_2 = {
@@ -858,7 +858,7 @@ P:NPC {
         { text = "Your navigator proves it. Judge the sailor, not the flag.", next = "BACK",
           reply = "Aye, and she'd have clipped my horn for saying otherwise. I'll drink to that, matey, and to her, and to the next honest human who climbs these stairs.",
           fx = { align = { honor = 1 }, opinion = { humans = "respect" } } },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "Let me take this another way, Fleet Master.", next = "BACK" },
       },
     },
     hu_seahorn_x = {
@@ -872,7 +872,7 @@ P:NPC {
         { text = "Would a Bloodsail spy walk up and say so to your face?", tag = "Persuade", next = "hu_seahorn_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "brave" } } } },
           fail = { next = "hu_seahorn_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "I'd like to talk about something else, Fleet Master.", next = "BACK" },
       },
     },
     hu_seahorn_soft = {
@@ -882,7 +882,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "I have another question for you, Fleet Master.", next = "BACK" },
       },
     },
     hu_seahorn_fail = {
@@ -891,7 +891,7 @@ P:NPC {
           text = "That's exactly what a clever one would say, matey, and the Bloodsail have a few clever ones. Come back when I've seen you drink." },
       },
       choices = {
-        { text = "Something else, Fleet Master.", next = "BACK" },
+        { text = "Can we turn to something else, Fleet Master?", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -1352,7 +1352,7 @@ P:NPC {
       lines = {
         { id = "bspn_default", text = "Ha! A good try, and I like the nerve of it, but I've known you about as long as I've known this rum. Sink a few Bloodsail first, and then we'll see about secrets." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
     baron_pay = {
       big = true,
@@ -1535,7 +1535,7 @@ P:NPC {
         { text = "A good secret's worth gold. I see your point.", next = "BACK", reply = "See? See? You get it, pal! A good secret's worth more than all the winches in Ratchet.", fx = { align = { honor = -1 } } },
         { text = "Fine. I promise not to take apart your pen.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Is it really just about business?", next = "prej_why" },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let me ask you about something else, Krazek.", next = "BACK" },
       },
     },
     prej_why = {
@@ -1543,13 +1543,13 @@ P:NPC {
       choices = {
         { text = "Your uncle should have built a better winch.", next = "BACK", reply = "A better winch? Pal, it was a napkin! You can't build a better winch than a napkin, it's impossible to compete with free.", fx = { align = { order = -1 } } },
         { text = "Fair trade needs rules. I'd be sore too.", next = "BACK", reply = "Exactly, pal, that's all I'm sayin'! Fair trade needs rules, and the first rule is don't give it away for free.", fx = { align = { order = 1 } } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let's speak of something else, Krazek.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Ha! That's a deal I'll take, and I'll even throw in the chair at no extra charge. Don't tell Skindle." } },
       choices = {
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "I have another question for you, Krazek.", next = "BACK" },
       },
     },
     op_bay = {
@@ -1636,7 +1636,7 @@ P:NPC {
       choices = {
         { text = "I'll examine one carefully, and leave the cursed ones alone.", next = "BACK", reply = "Smart mage, pal, the cursed ones are bad for business. Pick carefully and I'll give you a good price.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll take the whole crate. Power is worth the risk.", next = "BACK", reply = "The whole crate? Pal, I love you already! Mind the one that hums, though, it bit the last guy.", fx = { align = { light = -1 } } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "I'd like to talk about something else, Krazek.", next = "BACK" },
       },
     },
     xlock = {
@@ -1657,7 +1657,7 @@ P:NPC {
       choices = {
         { text = "I'll tend them without charge. The Light doesn't send bills.", next = "BACK", reply = "No bills? Pal, that's the worst business model I ever heard, but the sailors will love you. Go on, the docks are full of 'em.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Rum works quicker than prayer on sailors. Let them be.", next = "BACK", reply = "Rum's cheaper too, pal, and it sells. Let 'em drink, and I'll sell 'em the rum.", fx = { align = { light = -1 } } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let's speak of something else, Krazek.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1688,7 +1688,7 @@ P:NPC {
       choices = {
         { text = "What do humans want to know most?", next = "hu_krazek_2" },
         { text = "Why only half true?", next = "hu_krazek_2" },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Can we turn to something else, Krazek?", next = "BACK" },
       },
     },
     hu_krazek_2 = {
@@ -1704,7 +1704,7 @@ P:NPC {
         { text = "Humans are a nation of busybodies. Fleece them, Krazek.", next = "BACK",
           reply = "Now that's the spirit, pal! I'll put you down as a business consultant, unpaid, which is the best kind for me.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let's speak of something else, Krazek.", next = "BACK" },
       },
     },
     hu_krazek_x = {
@@ -1718,7 +1718,7 @@ P:NPC {
         { text = "I've never called a goblin a swindler. Treat me fair.", tag = "Persuade", next = "hu_krazek_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "witty" } } } },
           fail = { next = "hu_krazek_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "I'd like to talk about something else, Krazek.", next = "BACK" },
       },
     },
     hu_krazek_soft = {
@@ -1728,7 +1728,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "I had something else on my mind, Krazek.", next = "BACK" },
       },
     },
     hu_krazek_fail = {
@@ -1737,7 +1737,7 @@ P:NPC {
           text = "That's what the last human said, right before he told the whole Salty Sailor I sold him a fake treasure map. Which I did, pal, but that's beside the point." },
       },
       choices = {
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let me ask you about something else, Krazek.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -1832,7 +1832,7 @@ P:NPC {
           fx = { affinity = 1, align = { honor = -1 } } },
         { text = "We don't need anything you're selling, Krazek.", next = "BACK", when = { race = "NightElf" },
           reply = "Everybody says that until they need it, sweetheart. The day a Sentinel wants to know which crew is cutting where, she comes to Krazek, and she pays like anybody else." },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let me ask you about something else, Krazek.", next = "BACK" },
       },
     },
     ne_krazek_buy = {
@@ -1842,7 +1842,7 @@ P:NPC {
       choices = {
         { text = "So you sell out other goblins?", next = "BACK",
           reply = "The Venture Company ain't goblins, pal, they're a business plan with teeth. Selling them out is just what we call a market correction." },
-        { text = "Something else, Krazek.", next = "BACK" },
+        { text = "Let me ask you about something else, Krazek.", next = "BACK" },
       },
     },
     word = {
@@ -2053,7 +2053,7 @@ P:NPC {
       choices = {
         { text = "Cheating is cheating. He got what he deserved.", next = "BACK", reply = "He did, and he paid it back with interest, which is the sweetest thing a cheat can do. I still have his dice.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If you didn't catch him for three games, he earned the winnings.", next = "BACK", reply = "Three games, aye, and I let him win them to see how he did it. The fourth cost him everything he'd taken and his boots besides.", fx = { align = { honor = -1 } } },
-        { text = "Something else, MacKinley.", next = "BACK" },
+        { text = "Let me ask you about something else, MacKinley.", next = "BACK" },
       },
     },
     xlock = {
@@ -2292,7 +2292,7 @@ P:NPC {
       choices = {
         { text = "I'll do your work, but I want the full truth first.", next = "BACK", reply = "The full truth, buddy? That's the most expensive thing you could ask for. Fine, they were careless, and I was cheap.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sounds like they were careless. I'm not.", next = "BACK", reply = "Careless, sure, and dead. Prove you're not, and I'll pay double what I paid them, which wasn't much.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kebok.", next = "BACK" },
+        { text = "Can we turn to something else, Kebok?", next = "BACK" },
       },
     },
     xlock = {
@@ -2557,7 +2557,7 @@ P:NPC {
       choices = {
         { text = "You're a clever innkeeper. I'll keep my voice down.", next = "BACK", reply = "Clever, and paid by the Baron to be clever. Keep your voice down, and enjoy the rum.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the Baron listen. I've nothing to hide.", next = "BACK", reply = "Nobody's got nothing to hide in Booty Bay, friend. The Baron will find something, he always does.", fx = { align = { order = -1 } } },
-        { text = "Something else, Skindle.", next = "BACK" },
+        { text = "Let me take this another way, Skindle.", next = "BACK" },
       },
     },
     xmage = {
@@ -2777,7 +2777,7 @@ P:NPC {
       choices = {
         { text = "Vengeance will eat you alive, Captain. Let it go.", next = "BACK", reply = "Maybe it will, but it's all I've got left. Let it eat me, as long as the giants go first.", fx = { align = { light = 1 } } },
         { text = "Then let's sink them. I'll bring the storm.", next = "BACK", reply = "A storm! Now that's what I've been dreaming of every night. Bring it, and I'll stand at the bow.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     xlock = {
@@ -2807,7 +2807,7 @@ P:NPC {
       choices = {
         { text = "The Light stands with you, Captain, giants or no.", next = "BACK", reply = "Then I hope it's a strong Light, because those giants are very strong. Thank you, paladin.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then leave the Light out of it and keep your harpoon sharp.", next = "BACK", reply = "My harpoon's sharp, friend, and I'll keep it that way. The Light can catch up when it's ready.", fx = { align = { light = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },
     xrogue = {
@@ -2816,7 +2816,7 @@ P:NPC {
       choices = {
         { text = "Your things are yours. I'll fetch them back untouched.", next = "BACK", reply = "Untouched, aye, and I'll thank you twice for it. Bring them back and I'll be a happy man again.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll fetch them, and keep whatever else I find.", next = "BACK", reply = "Keep whatever else you like, friend, the giants won't miss it. Just bring me that cutlass, because it was my father's.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     hello = {
@@ -3027,7 +3027,7 @@ P:NPC {
       choices = {
         { text = "Then pay him back. Running only makes it worse.", next = "BACK", reply = "Back? I'd love to pay him back, I dream about it, but my purse has other ideas. It's always been a very stubborn purse.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hide well. Debts are only real if he finds you.", next = "BACK", reply = "Hide well, yes, that's what I'm trying, but he always finds me. Maybe I'm not hiding well enough.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Shaky.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shaky.", next = "BACK" },
       },
     },
     xlock = {
@@ -3287,7 +3287,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hunt her down and end her.", next = "BACK", reply = "End her, and the whole fleet will owe you. Her curses have sunk more of our sails than any cannon.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll stop her, but I won't drown anyone.", next = "BACK", reply = "Stop her without drowning, eh? You're a kind one, friend, but I'll not complain if it works.", fx = { align = { light = 1 } } },
-        { text = "Something else, Crazz.", next = "BACK" },
+        { text = "Let me ask you about something else, Crazz.", next = "BACK" },
       },
     },
     xlock = {
@@ -3718,7 +3718,7 @@ P:NPC {
       choices = {
         { text = "Cheating the Baron is a fool's game. I'll stay honest.", next = "BACK", reply = "Honest, buddy? In Booty Bay? You'll starve, but you'll starve proud. I respect it, a little.", fx = { align = { order = 1 } } },
         { text = "The Baron has enough gold. I'll take the deal.", next = "BACK", reply = "That's the spirit, buddy! The Baron won't miss a few shards, and we'll both be richer.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Crank.", next = "BACK" },
+        { text = "Let me ask you about something else, Crank.", next = "BACK" },
       },
     },
     xlock = {
@@ -3957,7 +3957,7 @@ P:NPC {
       choices = {
         { text = "Every drop, cask and seal intact. You have my word.", next = "BACK", reply = "Intact! Bless you, friend, I'll not even ask how you open the door. Just get it here before I'm too old to taste it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Finders keepers, Slim. Whoever has it now owns it.", next = "BACK", reply = "Then I'll pay whoever has it, friend, every copper I've got. Finders keepers, aye, but drinkers are weepers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Slim.", next = "BACK" },
+        { text = "Can we turn to something else, Slim?", next = "BACK" },
       },
     },
     xmage = {
@@ -4145,7 +4145,7 @@ P:NPC {
         { text = "What does a sailor want from a pair of boots?", next = "w8_pir2" },
         { text = "Sea water must ruin good leather.", next = "w8_pir2" },
         { text = "I work leather myself. How do you seal it against salt?", next = "w8_pir2", when = { profession = "Leatherworking" } },
-        { text = "Something else, Drizzlik.", next = "BACK" },
+        { text = "Can we turn to something else, Drizzlik?", next = "BACK" },
       },
     },
     w8_pir2 = {
@@ -4206,7 +4206,7 @@ P:NPC {
       choices = {
         { text = "Good work deserves good pay. I'll pay your price.", next = "BACK", reply = "Good, pal, and the oil'll keep you quiet in the shadows. Honest money for honest work, that's rare in this town.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take the trick and skip the price.", next = "BACK", reply = "Nice try, pal, but the trick costs extra, and it's not for sale. Some secrets I'm takin' with me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Drizzlik.", next = "BACK" },
+        { text = "Let me ask you about something else, Drizzlik.", next = "BACK" },
       },
     },
     xlock = {
@@ -4385,7 +4385,7 @@ P:NPC {
       choices = {
         { text = "You survived together. That's a bond worth keeping.", next = "BACK", reply = "We did, me and the captain, and it's the only thing that keeps me by his side. A barrel of salt pork, and a bond for life.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You were lucky, because most aren't.", next = "BACK", reply = "Lucky, aye, and I've wondered every day why it was me. I'll take your word that luck's all it was.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sprogger.", next = "BACK" },
+        { text = "Let's speak of something else, Sprogger.", next = "BACK" },
       },
     },
     xlock = {
@@ -4570,7 +4570,7 @@ P:NPC {
       choices = {
         { text = "I'll find the cure for you, Fin. Hang on.", next = "BACK", reply = "Thanks, buddy, I'll hang on as long as I can. My shirts can't take much more.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You swam where you were warned not to. Live with it.", next = "BACK", reply = "Yeah, yeah, I know, buddy, everybody tells me that. Doesn't make the fever any cooler.", fx = { align = { light = -1 } } },
-        { text = "Something else, Fin.", next = "BACK" },
+        { text = "Let's speak of something else, Fin.", next = "BACK" },
       },
     },
     xmage = {
@@ -4870,7 +4870,7 @@ P:NPC {
       choices = {
         { text = "Keep your list. I'll prove I belong off it.", next = "BACK", reply = "Prove it, then, friend, and I'll cross your name off with a smile. It's a long list.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your list won't stop me if I want something.", next = "BACK", reply = "Maybe not, friend, but the Bruisers will, and so will the sharks. Think about that.", fx = { align = { order = -1 } } },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "I have another question for you, Wharfmaster.", next = "BACK" },
       },
     },
     xlock = {

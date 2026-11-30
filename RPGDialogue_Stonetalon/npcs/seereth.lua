@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Then the kobolds should be driven out of the ravine.", next = "BACK", reply = "Perhaps, though the spirits don't hate the kobolds as they hate the goblins. The kobolds only dig; the goblins devour.", fx = { align = { order = 1 } } },
         { text = "The kobolds only dig. Let the spirits judge them.", next = "BACK", reply = "Wisely spoken, and the spirits would agree. Save your anger for the Venture Company, who deserve it more.", fx = { align = { order = -1 } } },
-        { text = "Something else, Seereth.", next = "BACK" },
+        { text = "I'd like to talk about something else, Seereth.", next = "BACK" },
       },
     },
     hello = {

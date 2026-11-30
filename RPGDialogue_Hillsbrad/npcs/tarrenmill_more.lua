@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Then we go when you're ordered, and not before.", next = "BACK", reply = "You speak like a grunt who has lived long. I hate the waiting, but I would hate a second ambush more.", fx = { align = { order = 1 } } },
         { text = "Forget orders. Your brothers deserve vengeance now.", next = "BACK", reply = "My heart says the same, every night. But my brothers would not thank me for dying alone in that courtyard a second time.", fx = { align = { order = -1 } } },
-        { text = "Something else, Krusk.", next = "BACK" },
+        { text = "Let me take this another way, Krusk.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Let me find who betrayed you. They should answer for it.", next = "BACK", reply = "Someone told them we were coming, I'm sure of it. Find that one, and I'll see they answer to Krusk.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The past is done. Fight for the living now.", next = "BACK", reply = "For the living, yes. Drull and Tog'thar may still live, and they are the reason I'm still standing here.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Krusk.", next = "BACK" },
+        { text = "Let me take this another way, Krusk.", next = "BACK" },
       },
     },
     xlock = {
@@ -273,7 +273,7 @@ P:NPC {
       choices = {
         { text = "Old men with pitchforks aren't worth my blade.", next = "BACK", reply = "Not worth it to you, perhaps, but they were worth it to my master once. I'll remember that you said so.", fx = { align = { light = 1 } } },
         { text = "They chose the mob. Let them face what they made.", next = "BACK", reply = "Exactly what I've been saying! They made a monster of him in their stories, and now they'll get the real thing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thaivand.", next = "BACK" },
+        { text = "I'd like to talk about something else, Thaivand.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -303,7 +303,7 @@ P:NPC {
       choices = {
         { text = "Your vengeance isn't my business. I'll keep out of it.", next = "BACK", reply = "It's very much your business if you want to stay friends with the Mill. Still, I'll find someone with more spine.", fx = { align = { light = 1 } } },
         { text = "The mob deserves what's coming. I'll help you.", next = "BACK", reply = "Bring me the flame and his remains, then, and we'll see the mob's faces when he walks into their inn.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Thaivand.", next = "BACK" },
+        { text = "I'd like to talk about something else, Thaivand.", next = "BACK" },
       },
     },
     hello = {
@@ -447,7 +447,7 @@ P:NPC {
       choices = {
         { text = "Report it truthfully and take your punishment. That's a soldier's way.", next = "BACK", reply = "Easy for you to say. The High Executor would have me scrubbing cauldrons for Lydon until the Dark Lady's next birthday.", fx = { align = { order = 1 } } },
         { text = "Forget the report. Raid Dun Garok and take it back.", next = "BACK", reply = "Raid Dun Garok? On my own? I'd like to keep what's left of my head, thank you, though I appreciate the sentiment.", fx = { align = { order = -1 } } },
-        { text = "Something else, Humbert.", next = "BACK" },
+        { text = "Let me take this another way, Humbert.", next = "BACK" },
       },
     },
     xhcast = {
@@ -474,7 +474,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take it back from them, quietly.", next = "BACK", reply = "You'd do that for me? I'll owe you a debt, and I always pay my debts, eventually.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A guard who loses his gear deserves the jokes.", next = "BACK", reply = "Thank you, that's very helpful. I'll be sure to tell Samsa you've joined his side.", fx = { align = { order = -1 } } },
-        { text = "Something else, Humbert.", next = "BACK" },
+        { text = "I'd like to talk about something else, Humbert.", next = "BACK" },
       },
     },
     xlock = {
@@ -636,7 +636,7 @@ P:NPC {
       choices = {
         { text = "A hunter honors the kill. Skulls on a gate are mockery.", next = "BACK", reply = "Mockery? I suppose it is, but they mocked us first, and they did it with fire.", fx = { align = { honor = 1 } } },
         { text = "Trophies remind the enemy who's winning. Keep collecting.", next = "BACK", reply = "That's exactly how I see it. When Southshore's scouts see my gate, they know which side's winning.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Samsa.", next = "BACK" },
+        { text = "Let me take this another way, Samsa.", next = "BACK" },
       },
     },
     xhcast = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "Collecting skulls is no way to honor a fight.", next = "BACK", reply = "Maybe not, but it's the only fight I'm allowed. Come back when you've stood at this post for a month.", fx = { align = { honor = 1 } } },
         { text = "A trophy is a trophy. I'll bring you more.", next = "BACK", reply = "There's a friend! I'll keep a space on the shelf for whatever you bring.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Samsa.", next = "BACK" },
+        { text = "I'd like to talk about something else, Samsa.", next = "BACK" },
       },
     },
     xmage = {
@@ -819,7 +819,7 @@ P:NPC {
       choices = {
         { text = "Send help that can survive, Tallow. Lives aren't cheap.", next = "BACK", reply = "I'll send whoever walks through that door, and the ones who survive are the ones who help. That's the only sorting I can do.", fx = { align = { honor = 1 } } },
         { text = "Good. The weak ones only slow the rest down.", next = "BACK", reply = "Glad you understand. Go to Hammerfall and prove you're not one of them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tallow.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tallow.", next = "BACK" },
       },
     },
     xhcast = {
@@ -846,7 +846,7 @@ P:NPC {
       choices = {
         { text = "I'll find their plans and bring them back.", next = "BACK", reply = "Good. Bring me something worth reading, and I'll make sure it gets to someone who can use it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the orcs handle Hammerfall themselves.", next = "BACK", reply = "Then the orcs will die, and the Alliance will come for Tarren Mill next. Think that through before you walk away.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tallow.", next = "BACK" },
+        { text = "I had something else on my mind, Tallow.", next = "BACK" },
       },
     },
     xlock = {
@@ -1004,7 +1004,7 @@ P:NPC {
       choices = {
         { text = "I'll treat your bats with respect. They're carrying me, after all.", next = "BACK", reply = "They are, and they'll remember it. You'll have a gentle flight, I promise you that.", fx = { align = { honor = 1 } } },
         { text = "A mount is a mount. It'll carry me whatever I do.", next = "BACK", reply = "It will carry you, but it may decide to carry you through a tree. Bats remember.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Zarise.", next = "BACK" },
+        { text = "Let's speak of something else, Zarise.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1043,7 +1043,7 @@ P:NPC {
       choices = {
         { text = "I'll treat them gently. They deserve a quiet rider.", next = "BACK", reply = "Then you'll be their favourite rider today. Bats remember a gentle hand.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A mount is a mount. It goes where I say.", next = "BACK", reply = "It goes where you say until it doesn't. Hold on tight over Lordamere.", fx = { align = { light = -1 } } },
-        { text = "Something else, Zarise.", next = "BACK" },
+        { text = "Let's speak of something else, Zarise.", next = "BACK" },
       },
     },
     xmage = {
@@ -1191,7 +1191,7 @@ P:NPC {
       choices = {
         { text = "A good soldier carries supplies. Readiness wins wars.", next = "BACK", reply = "That's what I keep telling the Deathguards. They nod, and then they come back missing an arm.", fx = { align = { order = 1 } } },
         { text = "Real warriors fight through it. Bandages are for later.", next = "BACK", reply = "Then you'll come back to me for them afterwards, I expect. I'll keep the shelf stocked.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kayren.", next = "BACK" },
+        { text = "Let's speak of something else, Kayren.", next = "BACK" },
       },
     },
     xhcast = {
@@ -1218,7 +1218,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you a story worth keeping.", next = "BACK", reply = "Good. I'll put it on the shelf with the others, and remember who told it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stories are worthless. Just sell me the powder.", next = "BACK", reply = "Fair enough, then. The powder's on the shelf, and the stories are free.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kayren.", next = "BACK" },
+        { text = "Let me take this another way, Kayren.", next = "BACK" },
       },
     },
     xmage = {

@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "I'll remember it, Marshal, and use it against our enemies.", next = "BACK", reply = "Good, that's what I'd hoped you'd say. Turn it on the orcs if they ever come back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Power isn't to blame for who used it.", next = "BACK", reply = "Maybe not, but I watched what it did in careless hands the year Goldshire burned, so be careful with yours.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
     xdruid = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for them, and for you, Marshal.", next = "BACK", reply = "Thank you, friend, and I'll take every word. The lads would be glad of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Eyes fail with age, Haggard. Prayer won't change that.", next = "BACK", reply = "No, I suppose it won't, and I've made my peace with it, mostly. Kind of you to be honest.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     xapala = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "The law must be kept in small things too.", next = "BACK", reply = "Spoken like a young one with a new oath. Wait till you've held a badge for forty years.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some small sins aren't worth the chain. Mercy keeps the peace.", next = "BACK", reply = "That's the lesson, and you've learned it faster than most. You'd have made a good marshal.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I have another question for you, Marshal.", next = "BACK" },
       },
     },
     hello = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "The dead would want their blades used.", next = "BACK", reply = "That's what Burlguard says too. I'll try to believe it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A blade's a blade. Don't trouble yourself.", next = "BACK", reply = "Spoken like a young soldier. You'll trouble yourself too, one day.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
     noble = {

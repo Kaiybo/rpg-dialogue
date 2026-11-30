@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "Because the Thunderbrews think they own beer, that's why. Every caravan out o' Ironforge carries their name on the casks, an' every traveller in Kharanos drinks at their distillery, an' nobody ever stops at Brewnall to see what real brewin' tastes like." } },
       choices = {
         { text = "Has it always been this bad?", next = "feud_old" },
-        { text = "Something else, Marleth.", next = "BACK" },
+        { text = "I have another question for you, Marleth.", next = "BACK" },
       },
     },
     feud_old = {
@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "d0br_default", text = "Worse every month. Mountaineer Kadrell keeps the far end safe at Thelsamar, but between the South Gate an' Kharanos there's only the odd patrol, an' my last wagon came in wi' a trogg's tooth stuck in the axle." } },
       choices = {
         { text = "I'll keep an eye out for your wagons.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "Let's speak of something else, Rejold.", next = "BACK" },
       },
     },
     d0_town = {
@@ -465,7 +465,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "Dark as a mine shaft, smooth as a polished anvil, an' with a taste at the back that ye can't quite name, so ye have to keep drinkin' to work it out. My da said it couldn't be done, an' I mean to prove him wrong over his grave with a mug in my hand." } },
       choices = {
         { text = "Your father didn't believe in you?", next = "father" },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rejold.", next = "BACK" },
       },
     },
     father = {
@@ -516,7 +516,7 @@ P:NPC {
       choices = {
         { text = "An oath's an oath. Brew until you win.", next = "BACK", reply = "That's what I tell myself every mornin', an' then I taste yesterday's batch an' tell myself again. Thank ye, friend, I needed hearin' it from somebody else.", fx = { align = { honor = 1 } } },
         { text = "Your father's oath shouldn't cost you your life's joy.", next = "BACK", reply = "Joy? Brewin' is the joy, friend, it's the losin' I could do without. Still, there's sense in that, an' my wife would kiss ye for sayin' it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "Let me ask you about something else, Rejold.", next = "BACK" },
       },
     },
   },
@@ -622,7 +622,7 @@ P:NPC {
       choices = {
         { text = "I'll help with the cure, then, not just the killing.", next = "BACK", reply = "Oh, wonderful! Every helper raises our odds by at least four percent, and I've done the sums.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're past saving. Mercy is a quick blade.", next = "BACK", reply = "I hope you're wrong. I'll keep working as if you are, if that's all right with you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ozzie.", next = "BACK" },
+        { text = "Can we turn to something else, Ozzie?", next = "BACK" },
       },
     },
     hello = {

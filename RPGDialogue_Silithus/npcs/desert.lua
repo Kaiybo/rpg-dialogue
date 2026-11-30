@@ -319,7 +319,7 @@ P:NPC {
       choices = {
         { text = "I'm free enough as I am. Leave my soul be.", next = "BACK", reply = "Then I will leave it be, and gladly. I tend those who ask for rest, and you are not asking.", fx = { align = { light = -1 } } },
         { text = "Perhaps one day I'll ask you for that rest.", next = "BACK", reply = "Then I will be here, and I will not refuse you, whatever banner you walked under in your life before.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Something else, Layo.", next = "BACK" },
+        { text = "Can we turn to something else, Layo?", next = "BACK" },
       },
     },
     x_warlock = {
@@ -1249,7 +1249,7 @@ P:NPC {
       choices = {
         { text = "The League should go home. These ruins are cursed.", next = "BACK", reply = "After what happened to Natalia, I'd not argue too hard. But the League never went home from anywhere in its life.", fx = { align = { order = 1 } } },
         { text = "If the titans built it, dwarves have a right to know.", next = "BACK", reply = "Aye, that's how we see it. Whatever's under those walls, I'd sooner a dwarf found it than a silithid.", fx = { align = { order = -1 } } },
-        { text = "Something else, Frankal.", next = "BACK" },
+        { text = "I have another question for you, Frankal.", next = "BACK" },
       },
     },
     xapala = {
@@ -1429,7 +1429,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like shadow, not arcane.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Frankal.", next = "BACK" },
+        { text = "Let's speak of something else, Frankal.", next = "BACK" },
       },
     },
   },

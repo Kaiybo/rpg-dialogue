@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Your pa sounds like a hard man to please.", next = "BACK", reply = "Hardest in Darkshore. He used to say a murloc's just a fisherman who gave up on manners, and he'd have laughed to hear Murkdeep's gone." },
-        { text = "Something else, Gubber.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gubber.", next = "BACK" },
       },
     },
     hello = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Some dwarves here say they're cold and proud.", next = "elves_proud" },
         { text = "That was kind of her.", next = "BACK", reply = "It was! I gave her a crab after, a real big one, and she looked at it a long time and then she said thank you real polite.", fx = { affinity = 1 } },
-        { text = "Something else, Gubber.", next = "BACK" },
+        { text = "Can we turn to something else, Gubber?", next = "BACK" },
       },
     },
     elves_proud = {

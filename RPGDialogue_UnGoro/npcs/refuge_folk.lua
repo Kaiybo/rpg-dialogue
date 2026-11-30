@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Conjured food spares your stores. That's good for everyone.", next = "BACK", reply = "Spares my stores, aye, and my pride's the only thing it costs. I'll grumble, but I'll no' turn ye away.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Honest food should be paid for, magic or no.", next = "BACK", reply = "Now that's a mage after my own heart! Honest food for honest coin, and the goblin who hauled it up gets paid too.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "The Refuge needs to stop leaving supplies in the mud.", next = "BACK", reply = "It does, and I've told Williden as much, politely. The camps fell fast, though, and nobody stops to pack when a devilsaur's coming through the tents.", fx = { align = { order = 1 } } },
         { text = "Out here, you take what the crater leaves you.", next = "BACK", reply = "That's the truth of it. Plan all you like, and Un'Goro will still eat half your plans before supper.", fx = { align = { order = -1 } } },
-        { text = "Something else, Nergal.", next = "BACK" },
+        { text = "Let's speak of something else, Nergal.", next = "BACK" },
       },
     },
     crater_food = {

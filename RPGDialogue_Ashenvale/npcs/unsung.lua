@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "I'll drive them out, not slaughter them all.", next = "BACK", reply = "Driving them out would be enough, I suppose. But they'll not go easily.", fx = { align = { honor = 1 } } },
         { text = "Every orc in this forest dies. No exceptions.", next = "BACK", reply = "Then I'll forge you something long and sharp. Astranaar won't mourn them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -609,7 +609,7 @@ P:NPC {
       choices = {
         { text = "Green, then. I'll learn from the Sentinels' scouts.", next = "BACK", reply = "Good, and the scouts will help you choose. Green is the colour of Ashenvale.", fx = { align = { order = 1 } } },
         { text = "I'll wear what I like. A dark night does the rest.", next = "BACK", reply = "Your choice, of course, but the Sentinels will spot you a mile off. Be careful.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -780,7 +780,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll eat before I fight.", next = "BACK", reply = "Good, dear, and come back for seconds. You'll fight better for it.", fx = { align = { order = 1 } } },
         { text = "Hunger keeps me sharp. I'll eat later.", next = "BACK", reply = "You'll fight slower, dear, and that's the truth. Take a roll at least.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {

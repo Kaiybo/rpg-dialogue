@@ -33,7 +33,7 @@ P:NPC {
       choices = {
         { text = "Did the sprout survive?", next = "w2newcomer2" },
         { text = "A plant? That's a strange thing to carry.", next = "w2newcomer2" },
-        { text = "Something else, Magga.", next = "BACK" },
+        { text = "I had something else on my mind, Magga.", next = "BACK" },
       },
     },
     w2newcomer2 = {
@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "mg_back2_l", text = "I hope they've gone far, to the Barrens and Ashenvale and beyond. I don't ask Gar'Thok about the others, because he'd tell me, and some things I would rather not know." } },
       choices = {
         { text = "Then I'll come back and show you my scars.", next = "BACK", reply = "You'd better, {class}. I'll be right here with the basket.", fx = { affinity = 1 } },
-        { text = "Something else, Magga.", next = "BACK" },
+        { text = "I'd like to talk about something else, Magga.", next = "BACK" },
       },
     },
     mg_inn = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Why hasn't Razor Hill taken it?", next = "w2keep2" },
         { text = "They sound more stubborn than dangerous.", next = "w2keep2" },
-        { text = "Something else, grunt.", next = "BACK" },
+        { text = "I had something else on my mind, grunt.", next = "BACK" },
       },
     },
     w2keep2 = {
@@ -203,7 +203,7 @@ P:NPC {
       lines = { { id = "kj_road2_l", text = "Razormane scouts from the south, and the odd cultist pretending to be a trader. Goblin carts too, bound for Ratchet, and they pay me no toll, which I've told Gar'Thok is a mistake." } },
       choices = {
         { text = "Every road should have its toll.", next = "BACK" },
-        { text = "Something else, grunt.", next = "BACK" },
+        { text = "Let me take this another way, grunt.", next = "BACK" },
       },
     },
     kj_father = {

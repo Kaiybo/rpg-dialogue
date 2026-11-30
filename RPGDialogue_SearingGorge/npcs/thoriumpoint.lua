@@ -159,7 +159,7 @@ P:NPC {
       choices = {
         { text = "I'll free the slaves first, Overseer, then the plans.", next = "BACK", reply = "That's the right order, an' I'll see ye well paid for both. Bless ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll take whatever pays best, Overseer.", next = "BACK", reply = "Then ye'll get paid, an' I'll no' ask. Just don't sell tae the Cauldron.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Overseer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Overseer.", next = "BACK" },
       },
     },
     xcl_mc = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "Your Brotherhood has earned my trust in return.", next = "BACK", reply = "Then we're square, an' that's the best a Dark Iron can say tae anyone. Mind ye keep it so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I came for the recipes. Trust is a bonus.", next = "BACK", reply = "Ha! Honest, at least, an' the Brotherhood respects a good bargain more than a sweet word.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Overseer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Overseer.", next = "BACK" },
       },
     },
     hello = {
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "She was taken against her will. No dwarf would choose that.", next = "BACK", reply = "Maybe so, an' maybe Thaurissan's sorcerers did somethin' tae her mind. I'd no' put it past them; they did plenty tae mine.", fx = { align = { light = 1 } } },
         { text = "Maybe she chose it. Princesses have their own minds.", next = "BACK", reply = "Careful sayin' that this side o' the Gorge. Ironforge would string ye up for it, an' half the Brotherhood would buy ye a drink.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hansel.", next = "BACK" },
+        { text = "Let's speak of something else, Hansel.", next = "BACK" },
       },
     },
     prej = {
@@ -456,7 +456,7 @@ P:NPC {
       choices = {
         { text = "You've earned your rest, Hansel. Drink up.", next = "BACK", reply = "I'll drink tae ye, then, an' tae the chair. Thank ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Freedom's wasted on a dwarf who only sits.", next = "BACK", reply = "Then I'll waste it gladly, friend, for I've earned every minute.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xpriest = {
@@ -646,7 +646,7 @@ P:NPC {
       choices = {
         { text = "We're all dwarves under the soot, Captain.", next = "BACK", reply = "Aye, that's what the Brotherhood believes, or we'd never have walked out. Tell it tae yer King, would ye; he's no' listenin' tae us.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A Dark Iron is a Dark Iron, Brotherhood or not.", next = "BACK", reply = "An' there it is, the Ironforge welcome. Ye'll find we're used tae it out here.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     dw_why = {
@@ -663,7 +663,7 @@ P:NPC {
         { id = "dw_why2_default", text = "The first one burned, they say, the moment the Firelord broke the mountain open. His blood still sits on the throne in Blackrock, an' the Emperor there now bows tae fire an' calls it glory, an' I'd rather be blind on a hill than sighted in his hall." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },
     xpt_hunter = {
@@ -714,7 +714,7 @@ P:NPC {
       choices = {
         { text = "It obeys me. Your bairns are safe.", next = "BACK", reply = "I'll hold ye tae that, an' so will the mothers. Keep it on a short leash.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It goes where it likes. Cruelty is its nature.", next = "BACK", reply = "Then its nature had best keep clear o' the bairns, or my nature will meet it at the gate. Mind me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lolo.", next = "BACK" },
       },
     },
     xapala = {
@@ -732,7 +732,7 @@ P:NPC {
       choices = {
         { text = "A priest should keep clear of the bottle, Captain.", next = "BACK", reply = "Aye, they should, an' I'll no' tell ye which ones don't. Keep yer own clear, an' we'll get on.", fx = { align = { order = 1 } } },
         { text = "A drop of brandy never hurt anyone's faith.", next = "BACK", reply = "Now there's a priest after my own heart! I'll pour ye one, if ye've a cup.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     xhsham = {
@@ -741,7 +741,7 @@ P:NPC {
       choices = {
         { text = "I'll speak for the land, Captain, and heed its answer.", next = "BACK", reply = "Then ye're braver than me, an' I'll be glad tae hear the answer. Tell me if it ever smells green.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "This land's past saving, Captain. Just guard the walls.", next = "BACK", reply = "Aye, the walls, I'll guard those till I drop. But I'd still like tae smell grass again.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     dd_ll_hear = {
@@ -751,7 +751,7 @@ P:NPC {
       choices = {
         { text = "Good. Let them learn to fear the name.", next = "BACK", reply = "Fear's a fine lookout, I'll grant ye. Just dinnae let it make ye careless.", fx = { align = { light = -1 } } },
         { text = "I'd rather they surrendered than cursed me.", next = "BACK", reply = "So would I, an' some might, one day. The Brotherhood did, after all, in its way.", fx = { align = { light = 1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me take this another way, Captain.", next = "BACK" },
       },
     },
     hello = {

@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave it to honest hands, Theodore.", next = "BACK", reply = "That's the right of it, and Verna would thank you for saying so. Somebody honest will come along, I keep telling myself.", fx = { align = { light = 1 } } },
         { text = "Honest hands lost it. Mine could bring it back.", next = "BACK", reply = "Maybe so, maybe so, and I'll not ask how. Just don't tell Verna it was me who said yes.", fx = { align = { light = -1 } } },
-        { text = "Something else, Theodore.", next = "BACK" },
+        { text = "Let's speak of something else, Theodore.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "The law will reach Westfall again. I'll see that it does.", next = "BACK", reply = "Do that, and I'll believe in the king again, and I'll even tell Verna I was wrong. That's a rare thing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the law, Theodore. Take your farm back by force.", next = "BACK", reply = "By force, me? I couldn't take back a hen from a fox, friend. I'll leave that to braver men.", fx = { align = { order = -1 } } },
-        { text = "Something else, Theodore.", next = "BACK" },
+        { text = "Let's speak of something else, Theodore.", next = "BACK" },
       },
     },
     hello = {

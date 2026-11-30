@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "I'll do my duty and keep quiet about it.", next = "BACK", reply = "Then your name will reach Darnassus, and it will be one I'm proud to send. Quietly.", fx = { align = { order = 1 } } },
         { text = "If I earn glory, I'll let people know.", next = "BACK", reply = "Then you'll find Astranaar is not the place for it. We remember deeds, not boasts.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "They're soldiers like us, following orders.", next = "BACK", reply = "Perhaps. It is still our forest they cut, whoever gives the orders. Keep your sympathy, but keep your blade sharp too.", fx = { align = { honor = 1 } } },
         { text = "Then we hit their camps before they hit ours.", next = "BACK", reply = "You think like Raene on a bad night. I would not say no to it, if Darnassus ever sends us the numbers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
     hello = {

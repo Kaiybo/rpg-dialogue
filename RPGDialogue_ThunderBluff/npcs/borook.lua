@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Every one of them chose to fight. I don't lose sleep.", next = "BACK", reply = "Dat be the right way to carry it, mon. De ones who lose sleep be the ones who make mistakes in the next fight.", fx = { align = { honor = -1 } } },
         { text = "I fight them, but I don't hate them, Borook.", next = "BACK", reply = "Hmph, Borook heard tauren say that, and a few orcs too. Maybe you be right, but keep your axe sharp while you be not hating them.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Borook.", next = "BACK" },
+        { text = "Let me ask you about something else, Borook.", next = "BACK" },
       },
     },
     bluff = {

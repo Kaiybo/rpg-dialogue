@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "r2_default", text = "Maximillion saw me bully the little wretch into fetching my shroud, and said I'd a better hand with demons than with students. He was right, which he enjoys being, and I've trained the demons of every warlock who's risen here since." } },
       choices = {
         { text = "Do you remember anything of your life?", next = "risen3" },
-        { text = "Something else, Kayla.", next = "BACK" },
+        { text = "Let me take this another way, Kayla.", next = "BACK" },
       },
     },
     risen3 = {

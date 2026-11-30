@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "Thundris knows something.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Heldan.", next = "BACK" },
+        { text = "Let me take this another way, Heldan.", next = "BACK" },
       },
     },
   },
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "Old grudges can soften.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Fiora.", next = "BACK" },
+        { text = "I have another question for you, Fiora.", next = "BACK" },
       },
     },
   },
@@ -536,7 +536,7 @@ P:NPC {
       },
       choices = {
         { text = "I will remember.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     es_living = {
@@ -554,7 +554,7 @@ P:NPC {
       },
       choices = {
         { text = "The moon remains. That's a comfort.", next = "BACK" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     shore = {
@@ -599,7 +599,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe next year it will come.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
   },

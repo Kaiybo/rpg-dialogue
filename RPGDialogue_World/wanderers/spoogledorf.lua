@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Does anyone ever get it wrong?", next = "name_wrong" },
         { text = "Have you ever thought of changing it?", next = "name_change" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     name_wrong = {

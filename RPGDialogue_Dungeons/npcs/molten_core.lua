@@ -38,7 +38,7 @@ P:NPC {
         { text = "Do you hate us for it?", next = "w8_house2" },
         { text = "You're a servant, nothing more.", next = "w8_house2" },
         { text = "I'm a shaman. Fire should not serve only rage.", next = "w8_house2", when = { class = "SHAMAN" } },
-        { text = "Something else, Executus.", next = "BACK" },
+        { text = "Can we turn to something else, Executus?", next = "BACK" },
       },
     },
     w8_house2 = {

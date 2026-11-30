@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Why do your sisters disagree?", next = "hu_view2" },
         { text = "That sounds like admiration and pity in one breath.", next = "hu_view2" },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for the glade's creatures as well.", next = "BACK", reply = "Thank you, {class}, for they deserve it as much as anyone. I pray for them too, every night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts don't need prayers, Conservator, and the balance is enough.", next = "BACK", reply = "Perhaps they do not, but I need them, after the cull. The balance does not ease my conscience.", fx = { align = { light = -1 } } },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let me ask you about something else, Conservator.", next = "BACK" },
       },
     },
     xapala = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "Then you are exactly the help the glade needs. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it threatens your young ones, I'll judge it myself.", next = "BACK", reply = "Then judge carefully, and come to me first if you are unsure. The young ones are my charge as well as yours.", fx = { align = { order = -1 } } },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound unsure of it.", next = "ne_why_tree2" },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "I have another question for you, Conservator.", next = "BACK" },
       },
     },
     ne_why_tree2 = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "I'll sheathe it as I pass. A courtesy costs nothing.", next = "BACK", reply = "Courtesy is never wasted on an old tree, warrior, and Aldrassil remembers more than you would guess. You have my gratitude, and perhaps its as well.", fx = { align = { order = 1 } } },
         { text = "A tree can't hear steel. I'll train where I like.", next = "BACK", reply = "Perhaps it cannot, but it remembers the war all the same. Train somewhere else, please.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -430,7 +430,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my spells quiet beneath its roots.", next = "BACK", reply = "Patience is easier to keep when it is not tested, and you have spared it a test today. Aldrassil and I are both grateful, mage.", fx = { align = { order = 1 } } },
         { text = "A tree can't mind magic, Melithar.", next = "BACK", reply = "Perhaps it cannot, but I would rather not find out. The High Priestess would not like it either.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xlock = {
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "Homesick for a mountain it never saw.", next = "ne_remember2" },
-        { text = "Something else, Melithar.", next = "BACK" },
+        { text = "Let's speak of something else, Melithar.", next = "BACK" },
       },
     },
     ne_remember2 = {
@@ -684,7 +684,7 @@ P:NPC {
       lines = {
         { id = "wtn2_default", text = "Elanaria trains warriors on the terrace in Darnassus, and she's a proud one who'll test you before she teaches you, which is the right way round. From up here I've watched a great many young warriors run down that path, and the ones who came back were never the fastest." },
       },
-      choices = { { text = "Something else, Tenaron.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Tenaron.", next = "BACK" } },
     },
     hunter_tn = {
       lines = {
@@ -913,7 +913,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does no one tell the young ones this?", next = "ne_were2" },
-        { text = "Something else, Tenaron.", next = "BACK" },
+        { text = "Let me take this another way, Tenaron.", next = "BACK" },
       },
     },
     ne_were2 = {
@@ -1310,7 +1310,7 @@ P:NPC {
       choices = {
         { text = "I'll learn what you know first, then go in.", next = "BACK", reply = "I will tell you everything I know, warrior, though it is not much, and most of it is about how much the bites hurt. Listen well, then go.", fx = { align = { order = 1 } } },
         { text = "I'll go in. The studying can come after.", next = "BACK", reply = "Then go quickly, and keep your mouth closed. I will be here when you come back.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1360,7 +1360,7 @@ P:NPC {
       choices = {
         { text = "It wants what I tell it to want. Nothing more.", next = "BACK", reply = "I hope so, for both our sakes. The spiders at least are honest about it.", fx = { align = { order = 1 } } },
         { text = "You're wise to fear it, scholar.", next = "BACK", reply = "Thank you, and I will go on fearing it, from a respectful distance. The spiders are quite enough.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     hello = {

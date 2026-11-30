@@ -356,7 +356,7 @@ P:NPC {
       choices = {
         { text = "Poison is a coward's weapon, whoever it's aimed at.", next = "BACK", reply = "Then I sell coward's weapons, and I sleep well enough. Against the silithid, I think even the Earth Mother would forgive a little venom.", fx = { align = { honor = 1 } } },
         { text = "Whatever kills the silithid is a good weapon.", next = "BACK", reply = "That is what Dirk says, and what my purse says too. I only wish I could trust the hand that holds the vial.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Khur.", next = "BACK" },
+        { text = "I'd like to talk about something else, Khur.", next = "BACK" },
       },
     },
     poison = {

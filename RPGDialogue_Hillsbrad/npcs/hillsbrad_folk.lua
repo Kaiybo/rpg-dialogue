@@ -50,7 +50,7 @@ P:NPC {
       lines = { { id = "x7_found2_l", text = "He didn't; he drove every road in Tirisfal asking after a woman with a crooked front tooth. The others laughed at us, two corpses still pretending to be married, and we let them laugh, because we were the only ones who weren't alone." } },
       choices = {
         { text = "Then he'll drive every road to get back to you.", next = "BACK", reply = "I hope so. I tell myself so every night, and some nights I believe it.", fx = { affinity = 1 } },
-        { text = "Something else, Monika.", next = "BACK" },
+        { text = "I'd like to talk about something else, Monika.", next = "BACK" },
       },
     },
     x7_dstalk = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "The Dark Lady keeps faith with her servants.", next = "BACK", reply = "You sound like Vorrel. I hope you're both right.", fx = { align = { order = 1 } } },
         { text = "Don't wait on them. Ask travellers instead.", next = "BACK", reply = "I've started to, as it happens. You're the eleventh I've asked, and the first who sounded like you meant it.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     w3_camp = {
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "x7_krusk2_l", text = "He does, and he did not, and I tell him so each morning while I sharpen. He listens to the stone more than to me, but by the time the edge is done his shoulders have come down a little." } },
       choices = {
         { text = "That's a good thing you do for him.", next = "BACK", reply = "It is only sharpening. The rest he does himself." },
-        { text = "Something else, Ott.", next = "BACK" },
+        { text = "Let me ask you about something else, Ott.", next = "BACK" },
       },
     },
     x7_name = {
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "x7_name2_l", text = "Whatever you say, the blade will remember how you treated it. I named the axe above my anvil Patience, because it took me three winters to make, and it has never once been used in anger." } },
       choices = {
         { text = "Patience, for an orc's axe. I like it.", next = "BACK", reply = "Most orcs laugh. The wise ones stop laughing after a moment." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w3_taught = {
@@ -736,7 +736,7 @@ P:NPC {
       lines = { { id = "x7_gryphon2_l", text = "I sing to them, very badly, so they're more worried about me than the gryphons. And yes, I'm frightened of the gryphons, a bit, though I'd never say so to their master; she already thinks I'm a boy who jumps at shadows, and she's right." } },
       choices = {
         { text = "Jumping at shadows keeps you alive out here.", next = "BACK", reply = "That's what I keep telling myself! It's nice to hear somebody else say it." },
-        { text = "Something else, Wesley.", next = "BACK" },
+        { text = "I have another question for you, Wesley.", next = "BACK" },
       },
     },
     x7_fav = {
@@ -754,7 +754,7 @@ P:NPC {
       lines = { { id = "x7_fav2_l", text = "I think she can't see them well enough to be scared, which is a lesson, maybe. When she does stamp, I know something's out there, and I ring the bell for the militia, and she's been right twice." } },
       choices = {
         { text = "Then Bramble's earned her oats.", next = "BACK", reply = "Double oats! I give her double, and don't tell the Magistrate.", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w3_attack = {
@@ -922,7 +922,7 @@ P:NPC {
       lines = { { id = "x7_rooms2_l", text = "I've told the Marshal about the wool man, and he says half of Southshore is suspicious these days. The mage told me he watches the lake because Dalaran used to be on the other side of it, and he's waiting to see it again; I didn't have the heart to ask what he meant." } },
       choices = {
         { text = "You notice a great deal, Neema.", next = "BACK", reply = "A barmaid who doesn't notice things doesn't stay a barmaid long, love." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     x7_from = {

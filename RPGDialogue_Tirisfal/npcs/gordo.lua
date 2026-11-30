@@ -126,7 +126,7 @@ P:NPC {
         { id = "ma_done", when = { questDone = TODO_QUEST("Gordo's Task") }, text = "Master Holland, who shouts. Gordo brought the wrong weeds, and you brought the wrong weeds for Gordo, so now us and you is in trouble together." } },
       choices = {
         { text = "Does he treat you well?", next = "master_kind" },
-        { text = "Something else, Gordo.", next = "BACK" },
+        { text = "Let me ask you about something else, Gordo.", next = "BACK" },
       },
     },
     master_kind = {
@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "us_default", text = "Because Gordo is lots of people stitched together, and it is rude to only talk for one. Sometimes the arm on the left wants to go home, but us does not know where home was." } },
       choices = {
         { text = "Do you remember any of them?", next = "us_remember" },
-        { text = "Something else, Gordo.", next = "BACK" },
+        { text = "Let me ask you about something else, Gordo.", next = "BACK" },
       },
     },
     us_remember = {

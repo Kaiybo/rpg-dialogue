@@ -342,7 +342,7 @@ P:NPC {
       choices = {
         { text = "I thank the Earth Mother for each one I take.", next = "BACK", reply = "Then you hunt as the tauren hunt, whatever your blood. The crater will remember you kindly, and so will I.", fx = { align = { light = 1 } } },
         { text = "A kill is a kill. The beast doesn't care.", next = "BACK", reply = "The beast doesn't, perhaps, but the land does. Walk lightly in Un'Goro, friend, because it is older than either of us and it keeps count.", fx = { align = { light = -1 } } },
-        { text = "Something else, Torwa.", next = "BACK" },
+        { text = "Let's speak of something else, Torwa.", next = "BACK" },
       },
     },
     t_hunt = {
@@ -887,7 +887,7 @@ P:NPC {
       choices = {
         { text = "Magic isn't for peddling bathwater.", next = "BACK", reply = "Bathwater? Friend, it's premium mineral water, and it's worth every copper. But suit yourself.", fx = { align = { order = 1 } } },
         { text = "A spell's worth whatever someone will pay for it.", next = "BACK", reply = "Now we're talkin'! Name your price, friend, and I'll name a lower one, and we'll meet somewhere in the steam.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Krakle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Krakle.", next = "BACK" },
       },
     },
     xapriest = {

@@ -46,7 +46,7 @@ P:NPC {
         { text = "Some Forsaken would deserve that look. Keep it handy.", next = "BACK", reply = "Some would, and I'll keep it, but I'll try to aim it more carefully. Thank you for your honesty.", fx = { align = { honor = -1 } } },
         { text = "Your head will win the argument. Give it time.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Have you looked for them among the Forsaken?", next = "prej_why" },
-        { text = "Something else, Duke.", next = "BACK" },
+        { text = "Can we turn to something else, Duke?", next = "BACK" },
       },
     },
     prej_why = {
@@ -54,13 +54,13 @@ P:NPC {
       choices = {
         { text = "Maybe they found rest. That's a mercy.", next = "BACK", reply = "I hope so, truly. A mercy would be more than Stratholme ever gave them.", fx = { align = { light = 1 } } },
         { text = "Maybe they're still out there, in the Plaguelands.", next = "BACK", reply = "Perhaps they are, and that's what keeps me up at night. If you find them, give them rest.", fx = { align = { light = -1 } } },
-        { text = "Something else, Duke.", next = "BACK" },
+        { text = "I had something else on my mind, Duke.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "You're kinder to me than I deserve. Come, sit, and tell me something that has nothing to do with the dead." } },
       choices = {
-        { text = "Something else, Duke.", next = "BACK" },
+        { text = "Can we turn to something else, Duke?", next = "BACK" },
       },
     },
     op_scarlet_crusade = {
@@ -77,15 +77,15 @@ P:NPC {
     },
     op_scarlet_crusade_r1 = {
       lines = { { id = "opsc_r1", text = "That's my hope as well, and I keep writing my letters. They're rarely answered, but now and then a squire slips away from Hearthglen and comes to us." } },
-      choices = { { text = "Something else, Duke.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Duke?", next = "BACK" } },
     },
     op_scarlet_crusade_r2 = {
       lines = { { id = "opsc_r2", text = "I can't argue with the graves, and I won't try. Bring proof of what you do to them, though, so the Dawn knows where the line was crossed." } },
-      choices = { { text = "Something else, Duke.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Duke.", next = "BACK" } },
     },
     op_scarlet_crusade_r3 = {
       lines = { { id = "opsc_r3", text = "I'd be unpersuaded too, in your place. The Dawn won't ask you to love them, only to remember that some of them might still be saved." } },
-      choices = { { text = "Something else, Duke.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Duke.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "st_rep", when = { reputation = { faction = "Argent Dawn", min = "revered" } }, text = "You know very well what they are, having brought us a sackful yourself. Each one is a Scourge soldier the Plaguelands won't see again." } },
       choices = {
         { text = "What are the tokens good for?", next = "stones_token" },
-        { text = "Something else, Duke.", next = "BACK", fx = { learn = { "argent_dawn" } } },
+        { text = "Can we turn to something else, Duke?", next = "BACK", fx = { learn = { "argent_dawn" } } },
       },
     },
     stones_token = {

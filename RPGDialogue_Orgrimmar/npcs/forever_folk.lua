@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Would you ever buy a wolf from Ogunaro?", next = "w2pack2" },
         { text = "A bought wolf is still a good wolf.", next = "w2pack2" },
-        { text = "Something else, An'drak.", next = "BACK" },
+        { text = "I had something else on my mind, An'drak.", next = "BACK" },
       },
     },
     w2pack2 = {
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "an_stare2_l", text = "Twenty-three that I know of, and every one of them came from something that was trying to reach me. A child asked me once which one hurt the most, and I told him the one he got pulling me out of the Stagnant Oasis." } },
       choices = {
         { text = "What happened at the oasis?", next = "an_stare3" },
-        { text = "Something else, An'drak.", next = "BACK" },
+        { text = "Let me ask you about something else, An'drak.", next = "BACK" },
       },
     },
     an_stare3 = {
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "Will you teach me the song?", next = "w2song2" },
         { text = "Singing seems a poor way to sneak up on Theramore.", next = "w2song2" },
-        { text = "Something else, Gruga.", next = "BACK" },
+        { text = "I have another question for you, Gruga.", next = "BACK" },
       },
     },
     w2song2 = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "Did it work?", next = "w2cust2" },
         { text = "That seems like an odd thing to hide.", next = "w2cust2" },
-        { text = "Something else, Mon'ye.", next = "BACK" },
+        { text = "Let's speak of something else, Mon'ye.", next = "BACK" },
       },
     },
     w2cust2 = {
@@ -530,7 +530,7 @@ P:NPC {
     },
     suggest_cost = {
       lines = { { id = "sc_default", text = "Less than you fear and more than you'd like, which be the honest price of anything worth having. Some folk spend more on looking good than on staying alive, and Mon'ye takes their coin and tells them to visit the smith after." } },
-      choices = { { text = "Something else, Mon'ye.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Mon'ye.", next = "BACK" } },
     },
     witch = {
       lines = { { id = "wi_default", text = "Some did, and one old witch doctor told Mon'ye the loa would sour my weaving for selling a sacred thing. I asked Bwonsamdi myself, by way of a very long night and a very strong drink, and he didn't seem to mind, so here I be." } },

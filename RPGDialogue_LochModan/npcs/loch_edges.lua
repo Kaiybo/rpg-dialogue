@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "A good partnership.", next = "wd_partner" },
-        { text = "Something else, Warg.", next = "BACK" },
+        { text = "I had something else on my mind, Warg.", next = "BACK" },
       },
     },
     wd_partner = {
@@ -425,7 +425,7 @@ P:NPC {
       choices = {
         { text = "Why so stubborn about one gate?", next = "gate_why" },
         { text = "What if I said the king sent me?", next = "gate_king" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     gate_why = {

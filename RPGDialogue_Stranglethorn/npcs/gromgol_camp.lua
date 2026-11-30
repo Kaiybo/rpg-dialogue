@@ -43,7 +43,7 @@ P:NPC {
         { text = "What does Thysta do about the damp?", next = "w8_wr2" },
         { text = "A wyvern is no harder than a raptor, surely.", next = "w8_wr2" },
         { text = "My people raise kodo. These beasts are strange to me.", next = "w8_wr2", when = { race = "Tauren" } },
-        { text = "Something else, Durik.", next = "BACK" },
+        { text = "I had something else on my mind, Durik.", next = "BACK" },
       },
     },
     w8_wr2 = {
@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Which beast here do you fear most?", next = "d6_mok2" },
         { text = "The Far Seer's work matters more than a few bites.", next = "d6_mok2" },
-        { text = "Something else, Durik.", next = "BACK" },
+        { text = "Let's speak of something else, Durik.", next = "BACK" },
       },
     },
     d6_mok2 = {
@@ -143,7 +143,7 @@ P:NPC {
       lines = { { id = "ju_default", text = "Clean water, shade, and a fence the panthers cannot climb, which took three tries to build. The heat kills more beasts than the tigers do, and the fever that comes off the swamp water kills more than both." } },
       choices = {
         { text = "Three tries? What happened to the first two?", next = "fence" },
-        { text = "Something else, Durik.", next = "BACK" },
+        { text = "Let me ask you about something else, Durik.", next = "BACK" },
       },
     },
     fence = {
@@ -175,7 +175,7 @@ P:NPC {
       lines = { { id = "ne_default", text = "They kill the jungle's beasts for trophies and leave the meat for the flies, and I have no love for that. Still, every tiger they shoot is one less that comes sniffing at my fence at night, so I do not curse them as loudly as I could." } },
       choices = {
         { text = "Hunting for sport is a waste of good meat.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else, Durik.", next = "BACK" },
+        { text = "Let me ask you about something else, Durik.", next = "BACK" },
       },
     },
   },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "x7_trolls2_l", text = "One, once, and it stuck in the cargo net and rode all the way to Tirisfal, and a Forsaken apothecary bought it off me at the tower for six silver as a curiosity. So on my books, pal, the Bloodscalp are technically suppliers." } },
       choices = {
         { text = "Only a goblin would profit from an attack.", next = "BACK", reply = "Only a goblin would think not to! Write that down, it's free advice, the only free thing on this tower." },
-        { text = "Something else, Squibby.", next = "BACK" },
+        { text = "I'd like to talk about something else, Squibby.", next = "BACK" },
       },
     },
     x7_nerves = {
@@ -260,7 +260,7 @@ P:NPC {
         { text = "What was in the crates?", next = "w8_crg2" },
         { text = "You fly for the Apothecaries? That's a risk.", next = "w8_crg2" },
         { text = "The Apothecaries pay well for discretion, goblin.", next = "w8_crg2", when = { race = "Scourge" } },
-        { text = "Something else, Squibby.", next = "BACK" },
+        { text = "Let's speak of something else, Squibby.", next = "BACK" },
       },
     },
     w8_crg2 = {
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "uc_default", text = "Cold, quiet and very particular about the paperwork, which I respect, being a goblin. The Forsaken pay on time to the copper, and they never haggle, and then they look at you with those eyes and you start offering discounts just to make 'em stop." } },
       choices = {
         { text = "They frighten you, then.", next = "uc_fear" },
-        { text = "Something else, Squibby.", next = "BACK" },
+        { text = "Let me take this another way, Squibby.", next = "BACK" },
       },
     },
     uc_fear = {
@@ -422,7 +422,7 @@ P:NPC {
         { text = "Does Mudduk ever catch you at it?", next = "w8_rust2" },
         { text = "A good warrior oils their own blade.", next = "w8_rust2" },
         { text = "I smith too. Fat or oil, which is better?", next = "w8_rust2", when = { profession = "Blacksmithing" } },
-        { text = "Something else, Vharr.", next = "BACK" },
+        { text = "I had something else on my mind, Vharr.", next = "BACK" },
       },
     },
     w8_rust2 = {
@@ -451,7 +451,7 @@ P:NPC {
       lines = {
         { id = "dd_vharr_b2a", text = "Talk to the Darkspear about that, not to me, because I only sell steel and keep it sharp. Whatever you choose, carry a good blade while you choose it." },
       },
-      choices = { { text = "Something else, Vharr.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Vharr.", next = "BACK" } },
     },
 
     hello = {
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "x7_nargatt2_l", text = "That is true, and it is why I send him a bowl every night, and he sends me a loaf every morning, and we tell everyone we cannot stand each other. The grunts believe it, which keeps them entertained." } },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", reply = "Good. If Nargatt hears that I told you, I will deny everything and put more pepper in his bowl." },
-        { text = "Something else, Mudduk.", next = "BACK" },
+        { text = "Let me ask you about something else, Mudduk.", next = "BACK" },
       },
     },
     x7_help = {
@@ -617,7 +617,7 @@ P:NPC {
       },
       choices = {
         { text = "Kindness given is kindness kept.", next = "BACK", reply = "That is what the pot teaches, if you stand over it long enough." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     w8_dur = {
@@ -626,7 +626,7 @@ P:NPC {
         { text = "Could you get scorpid on the zeppelin?", next = "w8_dur2" },
         { text = "Raptor is good enough for any orc.", next = "w8_dur2" },
         { text = "My mother cooked scorpid every harvest festival.", next = "w8_dur2", when = { race = "Orc" } },
-        { text = "Something else, Mudduk.", next = "BACK" },
+        { text = "Let's speak of something else, Mudduk.", next = "BACK" },
       },
     },
     w8_dur2 = {
@@ -675,7 +675,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Raptor, mostly, and river crocolisk when the hunters bring it, and a root the Darkspear showed me that makes your tongue go numb for a moment. Nobody has died of it yet, so I keep using it." } },
       choices = {
         { text = "Yet?", next = "yet" },
-        { text = "Something else, Mudduk.", next = "BACK" },
+        { text = "I have another question for you, Mudduk.", next = "BACK" },
       },
     },
     yet = {
@@ -783,7 +783,7 @@ P:NPC {
       lines = { { id = "x7_squibby2_l", text = "I think every crate that passes through a goblin's hands comes out a little lighter, the way a river comes out of a mountain a little colder. I count what lands, I write down what is missing, and the commander reads it every month and sighs." } },
       choices = {
         { text = "Honest counting is its own victory.", next = "BACK", reply = "It is the only kind of victory a quartermaster gets, so I take it." },
-        { text = "Something else, Nerrist.", next = "BACK" },
+        { text = "I have another question for you, Nerrist.", next = "BACK" },
       },
     },
     x7_after = {
@@ -801,7 +801,7 @@ P:NPC {
       },
       choices = {
         { text = "Then save a corner of the Drag for yourself.", next = "BACK", reply = "I will. A small one, by a window." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w8_thf = {
@@ -810,7 +810,7 @@ P:NPC {
         { text = "Why would a monkey want salt?", next = "w8_thf2" },
         { text = "Set a trap, and the problem's solved.", next = "w8_thf2" },
         { text = "The jungle monkeys are clever, mon. Don't fight them.", next = "w8_thf2", when = { race = "Troll" } },
-        { text = "Something else, Nerrist.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nerrist.", next = "BACK" },
       },
     },
     w8_thf2 = {

@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep coming back until the Timbermaw call me friend.", next = "BACK", reply = "Then you will be called friend in time, and Grazle will be the first to say it. Grazle has waited longer for less.", fx = { align = { honor = 1 } } },
         { text = "I'll kill enough Deadwood to buy your trust quickly.", next = "BACK", reply = "Quick trust is thin trust, outsider. The Timbermaw do not sell it by the feather.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grazle.", next = "BACK" },
+        { text = "I had something else on my mind, Grazle.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "The Deadwood were your kin. I'm sorry for it.", next = "BACK", reply = "Grazle thanks you. We grieve them as we fight them, and it is good to hear an outsider say so.", fx = { affinity = 1 } },
-        { text = "Something else, Grazle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Grazle.", next = "BACK" },
       },
     },
     hello = {
@@ -306,7 +306,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand firm and end it quickly for them.", next = "BACK", reply = "Good, outsider, and Nafien thanks you for it. They have suffered long enough in those camps.", fx = { align = { light = 1 } } },
         { text = "Then I'll stand and let them break. Pity won't save them.", next = "BACK", reply = "Pity won't save them, Nafien knows, but it costs nothing. Nafien will pity them for both of us.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nafien.", next = "BACK" },
+        { text = "Let me take this another way, Nafien.", next = "BACK" },
       },
     },
     xhsham = {
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "I'll look for a cure. They were furbolgs once, like you.", next = "BACK", reply = "Nafien hopes you find one, druid, and Nafien will help however he can. They were Nafien's cousins.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mercy is too late for them. Protect your people, Nafien.", next = "BACK", reply = "Nafien does, every day, and it is all Nafien can do. Thank you, druid.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nafien.", next = "BACK" },
+        { text = "I had something else on my mind, Nafien.", next = "BACK" },
       },
     },
     hello = {
@@ -440,7 +440,7 @@ P:NPC {
         { id = "felwood_default", text = "The places the druids guard, and our hold, and little else. Even the rain here tastes wrong, and Nafien remembers when it did not." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hunterq = {
@@ -495,7 +495,7 @@ P:NPC {
       choices = {
         { text = "I don't fight for warlocks, little or almighty.", next = "BACK", reply = "Then you are a fool, and a large one, and Niby will remember it when he rules everything. Off you go.", fx = { align = { honor = 1 } } },
         { text = "I'll fight for anyone who pays, even a very small warlock.", next = "BACK", reply = "Splendid! Niby will pay you in glory, and possibly a shiny thing Impsy found. Mostly glory.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Niby.", next = "BACK" },
+        { text = "I had something else on my mind, Niby.", next = "BACK" },
       },
     },
     xhuntcl = {

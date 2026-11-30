@@ -91,7 +91,7 @@ P:NPC {
     },
     southwind_layo = {
       lines = { { id = "sl_default", text = "Layo Starstrike, the young druid from Valor's Rest, tries to. He is kind, and he means well, and some of them go gladly with him. I am not ready to go, and he has the grace not to insist." } },
-      choices = { { text = "Something else, Aendel.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Aendel.", next = "BACK" } },
     },
     chitin = {
       lines = { { id = "c_default", text = "I have had a long time to watch the silithid, and much of their deadliness is in their shells: light and very strong. Worked properly, it sits on leather like a second hide, and the creatures would hate to know it." } },
@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "hd2_default", text = "Ahn'Qiraj, and the things that sleep beneath it. My people sealed them away a long time ago, and the silithid are only the smallest of them. If the druids have come back to watch the wall, I think they know something is stirring, and they are right to be afraid." } },
       choices = {
         { text = "I'm a druid. The Circle won't let the wall fall.", next = "BACK", reply = "Then guard it well, child. Southwind was a watch post too, and we thought the same.", when = { class = "DRUID" } },
-        { text = "Something else, Aendel.", next = "BACK" },
+        { text = "Let me take this another way, Aendel.", next = "BACK" },
       },
     },
   },

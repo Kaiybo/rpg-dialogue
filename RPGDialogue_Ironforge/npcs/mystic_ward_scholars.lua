@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "d0gb_default", text = "Dreadfully. There are ogres in the hills and Dark Irons at the edge of every map, and a caravan that comes back at all comes back with half its cargo, which is why a good ruby costs what it does and why I wept over the three in that necklace." } },
       choices = {
         { text = "Then the necklace was worth recovering.", next = "BACK" },
-        { text = "Something else, Talvash.", next = "BACK" },
+        { text = "Let me ask you about something else, Talvash.", next = "BACK" },
       },
     },
     d0_cases = {
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "ru_default", text = "A paladin bought one of my finest necklaces and went down into Uldaman wearing it, and he never came back up. Then a competitor of mine started telling everyone that my necklace cursed him, and nobody, but nobody, buys cursed jewelry." } },
       choices = {
         { text = "Could it have been cursed?", next = "curse" },
-        { text = "Something else, Talvash.", next = "BACK" },
+        { text = "Let me ask you about something else, Talvash.", next = "BACK" },
       },
     },
     curse = {
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "d0le_default", text = "One Sentinel, passin' through on her way tae Stormwind, who looked at my notes, laughed, an' corrected nine words in a minute. She wouldnae tell me the tenth, for she said it was a word for somethin' best forgotten." } },
       choices = {
         { text = "What do you think the word was?", next = "d0_learn_word" },
-        { text = "Something else, Tymor.", next = "BACK" },
+        { text = "Let me ask you about something else, Tymor.", next = "BACK" },
       },
     },
     d0_learn_word = {
@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "wy_default", text = "Because the Explorers' League digs up our past, an' our past keeps bumpin' into everybody else's. The Titans, the elves, the old empires, they're all tangled together, an' I'd like to understand the knot before somebody pulls it too hard." } },
       choices = {
         { text = "That's a dangerous knot to pick at.", next = "danger" },
-        { text = "Something else, Tymor.", next = "BACK" },
+        { text = "Let me ask you about something else, Tymor.", next = "BACK" },
       },
     },
     danger = {

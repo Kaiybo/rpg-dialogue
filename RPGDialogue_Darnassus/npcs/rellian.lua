@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "Hope is worth planting.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Rellian.", next = "BACK" },
+        { text = "I have another question for you, Rellian.", next = "BACK" },
       },
     },
   },

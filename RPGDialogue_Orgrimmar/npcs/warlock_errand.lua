@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "Why not thank him?", next = "w2bowl2" },
         { text = "Kindness in the Cleft is rare.", next = "w2bowl2" },
-        { text = "Something else, Cazul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Cazul.", next = "BACK" },
       },
     },
     w2bowl2 = {
@@ -227,7 +227,7 @@ P:NPC {
       lines = { { id = "cz_hear2_l", text = "That the Searing Blade gather in the depths beneath the city, and that their master Bazzalan grows bolder. The guards know already, {class}, and the Warchief knows too, so I sit here and wait to hear whose footsteps come back up." } },
       choices = {
         { text = "Then I'll go down and see for myself.", next = "BACK", fx = { learn = { "burning_blade" } } },
-        { text = "Something else, Cazul.", next = "BACK" },
+        { text = "Can we turn to something else, Cazul?", next = "BACK" },
       },
     },
     hello = {
@@ -263,7 +263,7 @@ P:NPC {
     },
     blind2 = {
       lines = { { id = "b2_default", text = "I learned in one moment what took my teachers a lifetime, and I have never been sure since what I lost and what I gained. Ask me again when you're old, and I'll ask you the same." } },
-      choices = { { text = "Something else, Cazul.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Cazul.", next = "BACK" } },
     },
     price = {
       big = true,
@@ -287,7 +287,7 @@ P:NPC {
     },
     succubus = {
       lines = { { id = "su_default", text = "Because a succubus feeds on wanting, and nothing in this world is wanted so badly as the beloved who isn't there. Bring her a token of love that's real, and she will come to it like a moth to a lamp." } },
-      choices = { { text = "Something else, Cazul.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Cazul?", next = "BACK" } },
     },
     dark = {
       lines = { { id = "dk_default", text = "Light and dark are all the same to me now, {class}, and the Cleft is quieter than the Valley of Strength. The young ones come to me for answers, and I'm too old to go looking for them anywhere else." } },
@@ -335,7 +335,7 @@ P:NPC {
       choices = {
         { text = "That sounds like a good friendship.", next = "w2others2" },
         { text = "Does it help, waiting together?", next = "w2others2" },
-        { text = "Something else, Zankaja.", next = "BACK" },
+        { text = "Can we turn to something else, Zankaja?", next = "BACK" },
       },
     },
     w2others2 = {
@@ -354,7 +354,7 @@ P:NPC {
       lines = { { id = "zk_riders2_l", text = "Doras keeps the tower, and he lets me stand nearby so long as I don't get in the way of the landings. He doesn't say much to me, but he always tells me which ones came from the Crossroads." } },
       choices = {
         { text = "That's kind of him.", next = "BACK" },
-        { text = "Something else, Zankaja.", next = "BACK" },
+        { text = "Let's speak of something else, Zankaja.", next = "BACK" },
       },
     },
     zk_work = {
@@ -405,7 +405,7 @@ P:NPC {
     },
     pendant = {
       lines = { { id = "pe_default", text = "Nothing, he's useless at gifts, but I gave him one, a little pendant I bought in the Drag with a season's savings. He promised he'd wear it under his armour, where nobody could tease him for it." } },
-      choices = { { text = "Something else, Zankaja.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Zankaja.", next = "BACK" } },
     },
     barrens = {
       big = true,

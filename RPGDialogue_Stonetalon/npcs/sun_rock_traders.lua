@@ -368,7 +368,7 @@ P:NPC {
       lines = { { id = "vn2_default", text = "Maggran sends braves when he can, and the night elves at the Peak fight them too, in their own way. It is strange to share an enemy with the Sentinels and not a single word, but the mountain does not care which of us saves it." } },
       choices = {
         { text = "I'm an enchanter. I'll look for good wood on the way.", next = "BACK", reply = "Then bring me ash from above the tree line, and I will turn it into rods for Hgarth's students.", when = { profession = "Enchanting" } },
-        { text = "Something else, Kulwia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kulwia.", next = "BACK" },
       },
     },
   },
@@ -512,7 +512,7 @@ P:NPC {
       lines = { { id = "hw2_default", text = "I miss the noise of it, and the stories round the fire, but I don't miss the marching. Up here the braves come back with goats and tales about harpies, and Maggran lets me sit in when they talk about the Venture Company. It's a warband, just a slower one." } },
       choices = {
         { text = "And the tauren? Do they eat your cooking?", next = "how3" },
-        { text = "Something else, Krond.", next = "BACK" },
+        { text = "Let me ask you about something else, Krond.", next = "BACK" },
       },
     },
     how3 = {
@@ -531,7 +531,7 @@ P:NPC {
       lines = { { id = "lk2_default", text = "I told him the day I tasted it, and he went very quiet, which with Maggran means he's angry. He's sent word to the druids, and I'm told the night elves at the Peak are just as unhappy, which is the first thing we've agreed on." } },
       choices = {
         { text = "I'm tauren. The water's sacred to us.", next = "lake3", when = { race = "Tauren" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     lake3 = {
@@ -677,7 +677,7 @@ P:NPC {
       lines = { { id = "hp2_default", text = "You don't teach it, you wear it out of them. I take the young braves to the rocks above the camp and let them get screamed at until it's just noise, and then they shoot. The ones who still flinch after a week go back to the axe." } },
       choices = {
         { text = "I'm a hunter. The scream doesn't bother me.", next = "harpies3", when = { class = "HUNTER" } },
-        { text = "Something else, Borand.", next = "BACK" },
+        { text = "I'd like to talk about something else, Borand.", next = "BACK" },
       },
     },
     harpies3 = {
@@ -696,7 +696,7 @@ P:NPC {
       lines = { { id = "sm2_default", text = "Cursing and rivets, and the rivets do most of it. A grunt from the Barrens once walked up here with his chest plate split down the front, and I sewed it back together with kodo leather and wire. He's still alive, so I call it a success, though it looked terrible." } },
       choices = {
         { text = "Alive and terrible beats dead and handsome.", next = "smith3" },
-        { text = "Something else, Borand.", next = "BACK" },
+        { text = "Let me ask you about something else, Borand.", next = "BACK" },
       },
     },
     smith3 = {

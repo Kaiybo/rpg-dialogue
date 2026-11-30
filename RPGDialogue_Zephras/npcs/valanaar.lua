@@ -437,7 +437,7 @@ P:NPC {
       choices = {
         { text = "Do the Peacekeeper and the Windshaper ever settle it?", next = "w8_reg2" },
         { text = "You've a soft heart, taking in refugees.", next = "w8_reg2" },
-        { text = "Something else, Donaal.", next = "BACK" },
+        { text = "Let's speak of something else, Donaal.", next = "BACK" },
       },
     },
     w8_reg2 = {
@@ -599,7 +599,7 @@ P:NPC {
         { text = "Could I help gather apples?", next = "w8_dish2" },
         { text = "Smaller tarts still taste of home.", next = "w8_dish2" },
         { text = "I cook. What's the secret to the crust?", next = "w8_dish2", when = { profession = "Cooking" } },
-        { text = "Something else, Nyalah.", next = "BACK" },
+        { text = "I had something else on my mind, Nyalah.", next = "BACK" },
       },
     },
     w8_dish2 = {

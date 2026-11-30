@@ -144,7 +144,7 @@ P:NPC {
       lines = {
         { id = "hmr2_default", text = "Maybe, and maybe one day I'll meet one. Until then I'll judge them by what reaches Astranaar, which is smoke and stumps and the bodies of my scouts." },
       },
-      choices = { { text = "Something else, Raene.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Raene.", next = "BACK" } },
     },
     xapala = {
       big = true,
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Why can't you spare the Sentinels?", next = "dd_sarilus2" },
-        { text = "Something else, Raene.", next = "BACK" },
+        { text = "Can we turn to something else, Raene?", next = "BACK" },
       },
     },
     dd_sarilus2 = {
@@ -446,7 +446,7 @@ P:NPC {
       lines = { { id = "kho_d", text = "He didn't, truly. No orc could have stood against Cenarius in his own wood, so Hellscream went back to the pit lord and drank again, and what swung that axe had the Legion's fire for a heart. Cenarius had walked these woods since before the Sundering, yet he fell, and the forest has not sounded the same since." } },
       choices = {
         { text = "And Hellscream? What became of him?", next = "kal_first2" },
-        { text = "Something else, Raene.", next = "BACK" },
+        { text = "Can we turn to something else, Raene?", next = "BACK" },
       },
     },
     kal_first2 = {
@@ -668,7 +668,7 @@ P:NPC {
       choices = {
         { text = "I'll go to the lake and find what she needs.", next = "BACK", reply = "Thank you. She'll know a stranger cared, and that matters more than you know.", fx = { align = { honor = 1 } } },
         { text = "I hunt for coin, not for cures.", next = "BACK", reply = "I'll pay, then, whatever I have. She's worth more than every coin I own.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xrogue = {
@@ -1254,7 +1254,7 @@ P:NPC {
       choices = {
         { text = "I'll eat and rest, then back to the line.", next = "BACK", reply = "Eat well, then, and I'll keep the stew warm for your return. Elune guard you.", fx = { align = { order = 1 } } },
         { text = "No rest for me. I'm going straight back.", next = "BACK", reply = "At least take a loaf with you. The line will still be there in an hour.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1327,7 +1327,7 @@ P:NPC {
       choices = {
         { text = "The Sentinels can't be everywhere. Don't blame them.", next = "BACK", reply = "I don't, truly. I only wish the High Priestess would send more of them south, and I say so to anyone who will listen.", fx = { align = { order = 1 } } },
         { text = "Then Astranaar should stop waiting for Sentinels and act.", next = "BACK", reply = "Spoken like someone who has never had to keep an inn full of frightened travellers calm. Still, you're not wrong, and that's what worries me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kimlya.", next = "BACK" },
+        { text = "Let's speak of something else, Kimlya.", next = "BACK" },
       },
     },
     hello = {

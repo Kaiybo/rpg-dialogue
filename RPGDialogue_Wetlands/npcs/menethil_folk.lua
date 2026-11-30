@@ -43,7 +43,7 @@ P:NPC {
         { text = "Who's the dwarf working for?", next = "w8_dng2" },
         { text = "And where do you rank, Slim?", next = "w8_dng2" },
         { text = "A rogue would sit by the fire too.", next = "w8_dng2", when = { class = "ROGUE" } },
-        { text = "Something else, Slim.", next = "BACK" },
+        { text = "Can we turn to something else, Slim?", next = "BACK" },
       },
     },
     w8_dng2 = {
@@ -216,7 +216,7 @@ P:NPC {
         { text = "Pliers? That sounds painful.", next = "w8_wst2" },
         { text = "He's lucky you were here.", next = "w8_wst2" },
         { text = "I'm a gnome too. What did you adjust on the pliers?", next = "w8_wst2", when = { race = "Gnome" } },
-        { text = "Something else, Fremal.", next = "BACK" },
+        { text = "Let me ask you about something else, Fremal.", next = "BACK" },
       },
     },
     w8_wst2 = {
@@ -422,7 +422,7 @@ P:NPC {
         { text = "Why does waiting matter?", next = "w8_tch2" },
         { text = "It does sound a little foolish.", next = "w8_tch2" },
         { text = "I've done it the druid's way since I was young.", next = "w8_tch2", when = { class = "DRUID" } },
-        { text = "Something else, Telurinon.", next = "BACK" },
+        { text = "I have another question for you, Telurinon.", next = "BACK" },
       },
     },
     w8_tch2 = {
@@ -614,7 +614,7 @@ P:NPC {
       choices = {
         { text = "That wasn't your fault.", next = "w8_lost2" },
         { text = "What did the hunter say?", next = "w8_lost2" },
-        { text = "Something else, Bethaine.", next = "BACK" },
+        { text = "Let's speak of something else, Bethaine.", next = "BACK" },
       },
     },
     w8_lost2 = {
@@ -807,7 +807,7 @@ P:NPC {
         { text = "A murloc tried to sell you fish?", next = "w8_mrl2" },
         { text = "Gulls worse than murlocs?", next = "w8_mrl2" },
         { text = "I fish. Do the murlocs scare off the bass?", next = "w8_mrl2", when = { profession = "Fishing" } },
-        { text = "Something else, Stuart.", next = "BACK" },
+        { text = "Let me take this another way, Stuart.", next = "BACK" },
       },
     },
     w8_mrl2 = {
@@ -1002,7 +1002,7 @@ P:NPC {
         { text = "Do they listen to you?", next = "w8_mtn2" },
         { text = "A strap's a small thing to fuss over.", next = "w8_mtn2" },
         { text = "I'm a warrior. My straps take a beating too.", next = "w8_mtn2", when = { class = "WARRIOR" } },
-        { text = "Something else, Brahnmar.", next = "BACK" },
+        { text = "Let's speak of something else, Brahnmar.", next = "BACK" },
       },
     },
     w8_mtn2 = {

@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "Why is the light the whole of the job?", next = "cal_lan2" },
         { text = "A dwarf would call that a fine lantern.", next = "cal_lan3", when = { race = "Dwarf" } },
-        { text = "Something else, Callahan.", next = "BACK" },
+        { text = "I had something else on my mind, Callahan.", next = "BACK" },
       },
     },
     cal_lan2 = {
@@ -744,7 +744,7 @@ P:NPC {
       choices = {
         { text = "Does she get on with her father?", next = "kee_alt2" },
         { text = "She sounds hard to serve under.", next = "kee_alt3" },
-        { text = "Something else, Keefer.", next = "BACK" },
+        { text = "Let's speak of something else, Keefer.", next = "BACK" },
       },
     },
     kee_alt2 = {
@@ -771,7 +771,7 @@ P:NPC {
       choices = {
         { text = "Why was the name changed?", next = "kee_gh2" },
         { text = "Hard to picture the sun here.", next = "kee_gh2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     kee_gh2 = {
@@ -916,7 +916,7 @@ P:NPC {
       choices = {
         { text = "Dodds really prefers a pitchfork to a sword?", next = "moc_mate2" },
         { text = "Hartin's prayers seem to steady you.", next = "moc_mate3" },
-        { text = "Something else, Mocarski.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mocarski.", next = "BACK" },
       },
     },
     moc_mate2 = {
@@ -1263,7 +1263,7 @@ P:NPC {
       choices = {
         { text = "Is that a prayer you learned in Stormwind?", next = "har_lamp2" },
         { text = "I'm a priest. That's a sound instinct you have.", next = "har_lamp3", when = { class = "PRIEST" } },
-        { text = "Something else, Hartin.", next = "BACK" },
+        { text = "Let me ask you about something else, Hartin.", next = "BACK" },
       },
     },
     har_lamp2 = {
@@ -1600,7 +1600,7 @@ P:NPC {
       },
       choices = {
         { text = "Which lamp do you light last?", next = "jan_round2" },
-        { text = "Something else, Jan.", next = "BACK" },
+        { text = "Let me take this another way, Jan.", next = "BACK" },
       },
     },
     jan_round2 = {
@@ -1776,7 +1776,7 @@ P:NPC {
       choices = {
         { text = "Nearer, even after a good hunt?", next = "pet_bw2" },
         { text = "I'll take a look at those oaks myself.", next = "pet_bw3", when = { class = { "HUNTER", "DRUID" } } },
-        { text = "Something else, Petras.", next = "BACK" },
+        { text = "Let me take this another way, Petras.", next = "BACK" },
       },
     },
     pet_bw2 = {
@@ -1942,7 +1942,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do they get the iron?", next = "buk_gn2" },
-        { text = "Something else, Bukouris.", next = "BACK" },
+        { text = "I have another question for you, Bukouris.", next = "BACK" },
       },
     },
     buk_gn2 = {
@@ -1959,7 +1959,7 @@ P:NPC {
         { id = "buk_gn3_1", text = "That's what Dodds says, every time he refuses one, and it's the one time I can't argue with him. A man fighting with his own plough blade fights harder, I've noticed, even if he doesn't say why." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     buk_led1 = {
@@ -2118,7 +2118,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the council ever act on them?", next = "kel_mil2" },
-        { text = "Something else, Keller.", next = "BACK" },
+        { text = "I had something else on my mind, Keller.", next = "BACK" },
       },
     },
     kel_mil2 = {
@@ -2286,7 +2286,7 @@ P:NPC {
       choices = {
         { text = "Did you tell the Commander?", next = "fra_pale2" },
         { text = "I'm sure there's an innocent reason.", next = "fra_pale2" },
-        { text = "Something else, Fraizer.", next = "BACK" },
+        { text = "Let me take this another way, Fraizer.", next = "BACK" },
       },
     },
     fra_pale2 = {
@@ -2454,7 +2454,7 @@ P:NPC {
       choices = {
         { text = "Who decides when the rows are clean?", next = "wol_carry2" },
         { text = "I'll help clear them for you.", next = "wol_carry3", when = { faction = "Alliance", minLevel = 20 } },
-        { text = "Something else, Wollpert.", next = "BACK" },
+        { text = "I have another question for you, Wollpert.", next = "BACK" },
       },
     },
     wol_carry2 = {
@@ -2620,7 +2620,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens when the yew runs out?", next = "ave_wood2" },
-        { text = "Something else, Avette.", next = "BACK" },
+        { text = "I had something else on my mind, Avette.", next = "BACK" },
       },
     },
     ave_wood2 = {
@@ -2788,7 +2788,7 @@ P:NPC {
       },
       choices = {
         { text = "Did your mother keep the shop before you?", next = "loh_say2" },
-        { text = "Something else, Lohgan.", next = "BACK" },
+        { text = "Let me take this another way, Lohgan.", next = "BACK" },
       },
     },
     loh_say2 = {
@@ -2953,7 +2953,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you two get on?", next = "bli_kz2" },
-        { text = "Something else, Bliztik.", next = "BACK" },
+        { text = "I had something else on my mind, Bliztik.", next = "BACK" },
       },
     },
     bli_kz2 = {
@@ -3677,7 +3677,7 @@ P:NPC {
         { text = "No door keeps me out forever, ghost.", next = "BACK",
           reply = "Many have said so, and I have swept up after a few of them. I do hope you're not one, because the house is not as forgiving as I am.",
           fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else, Hastings.", next = "BACK" },
+        { text = "Let me ask you about something else, Hastings.", next = "BACK" },
       },
     },
 
@@ -3688,7 +3688,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a caretaker do in a place like this?", next = "ha_duties" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     ha_duties = {
@@ -3707,7 +3707,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave the household's troubles to you.", next = "BACK" },
-        { text = "Something else, Hastings.", next = "BACK" },
+        { text = "Let's speak of something else, Hastings.", next = "BACK" },
       },
     },
 
@@ -3730,7 +3730,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is this courier you're waiting for?", next = "ha_whowait" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     ha_lie = {
@@ -3760,7 +3760,7 @@ P:NPC {
       choices = {
         { text = "How long have you served here?", next = "ha_years" },
         { text = "That's a grim sort of employment.", next = "ha_years" },
-        { text = "Something else, Hastings.", next = "BACK" },
+        { text = "I'd like to talk about something else, Hastings.", next = "BACK" },
       },
     },
     ha_years = {
@@ -3774,7 +3774,7 @@ P:NPC {
         { text = "You should have moved on. This place has you trapped.", next = "BACK",
           reply = "Perhaps it has, and perhaps I prefer it. Moving on would mean leaving the house to look after itself, and I've seen what it gets up to.",
           fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
 
@@ -3787,7 +3787,7 @@ P:NPC {
         { text = "Then the Kirin Tor can wait like everyone else.", next = "BACK",
           reply = "Just so, and they're quite good at waiting, I've found. Better than most.",
           fx = { affinity = 1 } },
-        { text = "Something else, Hastings.", next = "BACK" },
+        { text = "Can we turn to something else, Hastings?", next = "BACK" },
       },
     },
   },

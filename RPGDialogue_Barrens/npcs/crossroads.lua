@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "Keep the walls tight. The Crossroads matters most.", next = "BACK", reply = "That's what my gut says, and you've just agreed with my gut. The caravans will have to travel in bigger groups.", fx = { align = { order = 1 } } },
         { text = "Send riders. Strike the Kolkar before they regroup.", next = "BACK", reply = "Bold, and maybe right. I'll think on it, though I don't like leaving my gate thin with the Razormane still watching.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "I had something else on my mind, Thork.", next = "BACK" },
       },
     },
     xalt_thork = {
@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "The Crossroads needs people who hold the wall, no questions.", next = "BACK", reply = "It does, and they're harder to find than you'd think. Your friend knew that, and so do you, it seems, so you're welcome on my wall.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to ride out and hunt them than wait at the wall.", next = "BACK", reply = "Ride out and you leave a gap behind you, and the Kolkar always find the gap. Hunt them if you like, but someone has to hold the wall while you're gone.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "Let's speak of something else, Thork.", next = "BACK" },
       },
     },
     xpt_thork = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "We'll go where we're needed. The Crossroads comes first.", next = "BACK", reply = "Then you're the kind of company I can use. Take the southern road first, and I'll have the caravans moving by the week's end.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We'll go wherever the pay is best, Thork.", next = "BACK", reply = "The pay is a bowl of stew and my thanks, and both are better than nothing. If you want gold, go to Ratchet, but the road still needs clearing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "Let me ask you about something else, Thork.", next = "BACK" },
       },
     },
     xcl_wc = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend your wounded before my own business.", next = "BACK", reply = "Good, because my grunts can't wait on your business. Do that, and they'll learn your name, and the Crossroads remembers who stitched it together.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your grunts chose the wall. Their wounds are their own affair.", next = "BACK", reply = "They chose the wall, and the wall chose them back, which makes them mine to care for. If you won't tend them, at least stay out of the way of someone who will.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "I had something else on my mind, Thork.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "I'll stand the wall at dusk and answer to your sergeant.", next = "BACK", reply = "Good, because my sergeant has been yelling himself hoarse for a mage. Keep your fire off the grass and the grunts will cheer you.", fx = { align = { order = 1 } } },
         { text = "I'll go where my spells are needed, not where I'm posted.", next = "BACK", reply = "Then go, but don't expect the wall to wait for you. If you find where you're needed is somewhere else, at least tell me before the Razormane do.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "Let me take this another way, Thork.", next = "BACK" },
       },
     },
     hu_view = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "Isn't there a truce with Theramore?", next = "hu_stance" },
         { text = "Northwatch looks like Durnholde's little brother.", next = "BACK", reply = "Ha! I've said the same, and I never saw Durnholde from the outside. A human fort is a human fort, {class}, all walls and arrogance.", fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else, Thork.", next = "BACK" },
+        { text = "I had something else on my mind, Thork.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -377,7 +377,7 @@ P:NPC {
       choices = {
         { text = "The Horde is strongest when its peoples fight side by side.", next = "BACK", reply = "That's what Thrall believes, and it's what I've built this post on. Go out with whoever will stand beside you, and come back together.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Trust is earned by blood. Kin come first, always.", next = "BACK", reply = "Kin first, and kin last, and that's how the old Horde thought before it nearly died. I'll not stop you, but don't expect me to follow.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sergra.", next = "BACK" },
+        { text = "Can we turn to something else, Sergra?", next = "BACK" },
       },
     },
     xfpala = {
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "I'll keep your people breathing, whatever's out there.", next = "BACK", reply = "That's the answer I wanted, priest. Keep them breathing, and I'll keep them fed.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I go out to test myself, not to nurse grunts.", next = "BACK", reply = "Then test yourself, but don't leave a grunt to die while you do it. The Barrens tests everyone, and some of them don't get a second try.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sergra.", next = "BACK" },
+        { text = "Let me ask you about something else, Sergra.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -680,7 +680,7 @@ P:NPC {
       choices = {
         { text = "When she's found, she'll have her rites. You have my word.", next = "BACK", reply = "Then you have my thanks, and I don't give that often. Speak loud over her, so the quilboar know who she was.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring her back. Vengeance at least feels like something.", next = "BACK", reply = "It does, and I've been feeling it for weeks. Find her first, though, because vengeance can wait a little longer than she can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mankrik.", next = "BACK" },
+        { text = "Let's speak of something else, Mankrik.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -910,7 +910,7 @@ P:NPC {
       choices = {
         { text = "Then someone has to go down and wake him.", next = "BACK", reply = "Someone does, and his disciples wait at the cavern mouth for brave ones. Speak to them, if your heart is ready for it.", fx = { align = { order = -1 } } },
         { text = "I'll keep thinning them until the druids find a cure.", next = "BACK", reply = "Patient work, and good work. The Earth Mother sees what is done for her, even the small things.", fx = { align = { order = 1 } } },
-        { text = "Something else, Tonga.", next = "BACK" },
+        { text = "Can we turn to something else, Tonga?", next = "BACK" },
       },
     },
     xpt_tonga = {
@@ -919,7 +919,7 @@ P:NPC {
       choices = {
         { text = "They were healers once, and they deserve a chance to be saved.", next = "BACK", reply = "They were, and some part of them may still be. If you find one who wakes from it, bring him to me, and I will try.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stop them before they poison any more of the land.", next = "BACK", reply = "Then stop them, though it grieves me to say it. The land must come first, even before those who once tended it.", fx = { align = { order = 1 } } },
-        { text = "Something else, Tonga.", next = "BACK" },
+        { text = "I have another question for you, Tonga.", next = "BACK" },
       },
     },
     xcl_wc = {
@@ -950,7 +950,7 @@ P:NPC {
       choices = {
         { text = "Then I'll mend whatever crawls out of those waters sick.", next = "BACK", reply = "Bless you, then, because the beasts suffer as much as we do. The Earth Mother will see your kindness.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the land is poisoned, let it burn clean instead.", next = "BACK", reply = "Fire leaves ash, and ash grows nothing for a long while. I'd rather heal what I can, and burn only what I must.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tonga.", next = "BACK" },
+        { text = "Let me take this another way, Tonga.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1006,7 +1006,7 @@ P:NPC {
       choices = {
         { text = "I'll watch them first and judge them after.", next = "BACK", reply = "That's wise, and it's more than many would offer. Watch, listen, and tell me what they still remember.", fx = { align = { light = 1 } } },
         { text = "If they've fallen, I'll put them down quietly.", next = "BACK", reply = "If they've fallen past saving, quietly is the kindest way. But be sure before you strike, because I would hate to lose one who might have come back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tonga.", next = "BACK" },
+        { text = "I have another question for you, Tonga.", next = "BACK" },
       },
     },
     hello = {
@@ -1089,11 +1089,11 @@ P:NPC {
     },
     d_gazelle2 = {
       lines = { { id = "dr_tg2_default", text = "Because every poison wants its own antidote, and finding it is slow, dirty work with earthroot and kodo horn and boiled water. Moonglade wants you to know that before you ever purge a poison with a word, so you'll never take the word for granted. I think about that every time I grind a kodo horn." } },
-      choices = { { text = "Something else, Tonga.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Can we turn to something else, Tonga?", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     d_stone = {
       lines = { { id = "dr_ts_default", text = "I passed it on my way out from Mulgore, a carved stone just south of the road where the Barrens turn to grassland, and the moonkin that guards it watched me the whole way by. Turak sends his young ones there to earn the bear, so if that's your road, root it early and don't let it reach you." } },
-      choices = { { text = "Something else, Tonga.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Tonga.", next = "BACK" } },
     },
     shaman = {
       lines = { { id = "sh_default", text = "They are, and I can only feel it as a wrongness in the green, while you hear it in words. Tell me what they say, friend, and I'll write it down for Hamuul; he'll want the spirits' account beside mine." } },
@@ -1229,7 +1229,7 @@ P:NPC {
       choices = {
         { text = "Trust is earned slowly, and you're earning it.", next = "BACK", reply = "Slowly, yes, one stitched grunt at a time. It's the only experiment I've ever been in no hurry to finish.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Can you blame them? The dead are hard to trust.", next = "BACK", reply = "No, I can't, and I wouldn't trust a grunt who trusted me too quickly. Suspicion keeps both of us honest, after a fashion.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let's speak of something else, Apothecary.", next = "BACK" },
       },
     },
     xcl_rfd = {
@@ -1260,7 +1260,7 @@ P:NPC {
       choices = {
         { text = "I'd keep anyone alive for the Society, whatever the reason.", next = "BACK", reply = "Spoken like someone who understands the work. Master Faranell will want to hear about you, I suspect.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Healing isn't a tool for your experiments, Apothecary.", next = "BACK", reply = "Isn't it? Every tool is a tool, priest, but I'll respect your principles, since I have so few of my own left.", fx = { align = { light = 1 } } },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "I'd like to talk about something else, Apothecary.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1528,7 +1528,7 @@ P:NPC {
       choices = {
         { text = "A priest heals anyone who needs it, paying or not.", next = "BACK", reply = "Then you've got a better heart than I have, and I'll remember it next time I'm bleeding. The troll would have liked you.", fx = { align = { light = 1 } } },
         { text = "I'll heal who I like, and let the rest bleed.", next = "BACK", reply = "Fair enough, as long as I'm on the right list. Remind me to stay in your good graces, priest.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Darsok.", next = "BACK" },
+        { text = "Can we turn to something else, Darsok?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1704,7 +1704,7 @@ P:NPC {
       choices = {
         { text = "Thanking the beast is a good habit. Keep it.", next = "BACK", reply = "I will, though I'll never say it out loud to the tauren. The kodo don't seem to mind it either.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Meat is meat. Prayers won't make it any tenderer.", next = "BACK", reply = "No, but they don't make it tougher, either, and the tauren like it. I'll keep muttering, and you keep eating.", fx = { align = { light = -1 } } },
-        { text = "Something else, Zargh.", next = "BACK" },
+        { text = "I had something else on my mind, Zargh.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1885,7 +1885,7 @@ P:NPC {
       choices = {
         { text = "He should take his revenge on the Kolkar now.", next = "BACK", reply = "He will, I expect, and nobody here will stop him. But revenge is a long road, and I've seen it lead orcs further from home than they meant to go.", fx = { align = { light = -1 } } },
         { text = "I hope he can grieve her properly now, and heal.", next = "BACK", reply = "So do I, and I've told him my door is open whenever he needs it. You have a gentle heart, and the Barrens can use more of those.", fx = { align = { light = 1 } } },
-        { text = "Something else, Boorand.", next = "BACK" },
+        { text = "Can we turn to something else, Boorand?", next = "BACK" },
       },
     },
     xpt_boorand = {
@@ -1912,7 +1912,7 @@ P:NPC {
       choices = {
         { text = "I'll speak to Mankrik. Grief shouldn't sit alone.", next = "BACK", reply = "Thank you, friend, because he won't take bread from me any more. Be gentle, and don't expect him to be.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man who wants to grieve alone has earned that.", next = "BACK", reply = "Maybe he has, and I won't push. But a man who grieves alone too long forgets how to come back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Boorand.", next = "BACK" },
+        { text = "Let me take this another way, Boorand.", next = "BACK" },
       },
     },
     xwarcl = {

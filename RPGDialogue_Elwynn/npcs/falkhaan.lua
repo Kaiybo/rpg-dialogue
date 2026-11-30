@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Nobody upstairs will come to harm from me, Falkhaan.", next = "BACK", reply = "I'll hold you to that, and so will Farley. Go on down.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What happens in the cellar isn't their business.", next = "BACK", reply = "Maybe not, but they sleep above it, friend. Keep it quiet.", fx = { align = { light = -1 } } },
-        { text = "Something else, Falkhaan.", next = "BACK" },
+        { text = "Can we turn to something else, Falkhaan?", next = "BACK" },
       },
     },
     xdruid = {
@@ -151,7 +151,7 @@ P:NPC {
       choices = {
         { text = "Rest is a duty too. I'll take it when it's due.", next = "BACK", reply = "That's the right way to see it, and I'd like Sammuel to hear you say it one day.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll rest when the work is done, and not before.", next = "BACK", reply = "The work's never done, paladin, and they'll carry you down this road if you're not careful. Rest a little.", fx = { align = { order = -1 } } },
-        { text = "Something else, Falkhaan.", next = "BACK" },
+        { text = "I have another question for you, Falkhaan.", next = "BACK" },
       },
     },
     hello = {

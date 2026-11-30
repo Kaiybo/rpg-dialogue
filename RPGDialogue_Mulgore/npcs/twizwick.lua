@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "Kodo came up the hill on their own?", next = "w7_buy2" },
         { text = "That doesn't sound like business.", next = "w7_buy3" },
-        { text = "Something else, Twizwick.", next = "BACK" },
+        { text = "Let me ask you about something else, Twizwick.", next = "BACK" },
       },
     },
     w7_buy2 = {

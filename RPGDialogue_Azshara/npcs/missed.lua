@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Keep watching. Someone must.", next = "BACK", fx = { align = { order = 1 } }, reply = "I will, until there's nothing left to watch, or no one left to watch it." },
         { text = "It's Xylem's tower, not yours.", next = "BACK", fx = { align = { order = -1 } }, reply = "It was ours before it was his. That's rather the point." },
-        { text = "Something else, Coral.", next = "BACK" },
+        { text = "I have another question for you, Coral.", next = "BACK" },
       },
     },
   },
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Never give your name.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Nyrill.", next = "BACK" },
+        { text = "I had something else on my mind, Nyrill.", next = "BACK" },
       },
     },
   },

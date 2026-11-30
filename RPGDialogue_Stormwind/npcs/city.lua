@@ -580,7 +580,7 @@ P:NPC {
         { text = "A spell stolen from another's notes burns just as hot.", next = "BACK", reply = "It does, right up until it burns you, because you never learned why it works.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll practise it until it's instinct.", next = "BACK", reply = "Good, and then practise it some more, because instinct fades if you don't feed it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather have the statue, Magus.", next = "BACK", reply = "Then you'll have to die heroically for it, and I'd much rather you didn't, so practise the counterspell anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
     je_evoc = {
@@ -589,26 +589,26 @@ P:NPC {
       choices = {
         { text = "I'll respect the hollow. It's a warning.", next = "BACK", reply = "It is, and the mages who stop feeling it are the ones I worry about. Keep feeling it.", fx = { align = { order = 1 } } },
         { text = "Hollow or not, I'll use it whenever I'm dry.", next = "BACK", reply = "Then use it, and eat twice as much, and don't come crying to me when your hands shake at forty.", fx = { align = { order = -1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "I have another question for you, Magus.", next = "BACK" },
       },
     },
     je_school = {
       lines = { { id = "jes_default", text = "Study all three until one of them answers you more readily than the others, and then go deep, but never so deep that you can't climb out again. A frost mage who can't throw fire at a frozen thing has only half finished the job." } },
       choices = {
         { text = "Fire, frost and the arcane, then. I'll learn them all.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
     },
     je_tabetha = {
       lines = { { id = "jet_default", text = "She studied in Dalaran, quarrelled with half the faculty and left before they could quarrel back, and she makes the finest wands I've ever held. She'll set you to gather the makings yourself, jade and a bramble charged by lightning among other things, and she'll be right to." } },
       choices = {
         { text = "Lightning? How does anyone charge a bramble?", next = "je_bramble" },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let me take this another way, Magus.", next = "BACK" },
       },
     },
     je_bramble = {
       lines = { { id = "jeb_default", text = "You'll have to ask her, because she's never told me, and I suspect it involves standing somewhere foolish in a storm. Take a healing potion with you, and a friend who doesn't mind the smell of singed hair." } },
-      choices = { { text = "Something else, Magus.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Magus.", next = "BACK" } },
     },
     je_wand = {
       big = true,
@@ -616,7 +616,7 @@ P:NPC {
       choices = {
         { text = "The wand's for the empty moments. I understand.", next = "BACK", reply = "Good, and I'll write to Tabetha that you listened, which will annoy her enormously.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll use whatever works first, Magus.", next = "BACK", reply = "Then you'll be a very good wand and a rather poor mage. I'd hoped for the other way round.", fx = { align = { order = -1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
     je_human = {
@@ -625,14 +625,14 @@ P:NPC {
       choices = {
         { text = "Then I'll serve Stormwind with spells instead of a sword.", next = "BACK", reply = "And serve it better, I'd wager, though don't tell the Champions' Hall I said so.", fx = { align = { order = 1 } } },
         { text = "I didn't become a mage for Stormwind's sake.", next = "BACK", reply = "No, nor did I, at first. The city has a way of claiming you anyway, so be ready for it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
     },
     je_dwarf = {
       lines = { { id = "jed_default", text = "They think very highly of stone, so you'll do better than most. Your people came late to the arcane, and I've noticed that dwarf mages make up for it with the most careful notes in the Alliance." } },
       choices = {
         { text = "We measure twice, Magus.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
     },
     xdsham = {
@@ -961,7 +961,7 @@ P:NPC {
       choices = {
         { text = "I'd stand for anyone who fought on our side.", next = "BACK", reply = "Good, and remember you said so when the thing standing beside you has horns.", fx = { align = { light = 1 } } },
         { text = "I'd never stand for a warlock. Find your own shield.", next = "BACK", reply = "Then you'll fall alone, warrior, and so will I, and at least we'll both know why.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1411,7 +1411,7 @@ P:NPC {
       choices = {
         { text = "No circles on your floorboards, Allison. You have my word.", next = "BACK", reply = "Then you're welcome here, love, and I'll thank you not to prove me wrong.", fx = { align = { order = 1 } } },
         { text = "Your floorboards will survive, Allison. Probably.", next = "BACK", reply = "Probably, is it? Mind you're right, love, because I'll be checking under the rug in the morning.", fx = { align = { order = -1 } } },
-        { text = "Something else, Allison.", next = "BACK" },
+        { text = "I have another question for you, Allison.", next = "BACK" },
       },
     },
     xdruid = {

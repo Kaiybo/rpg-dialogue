@@ -60,19 +60,19 @@ P:NPC {
     },
     op_bolvar_1 = {
       lines = { { id = "op_bolvar_r1", text = "I've told myself the same on bad nights, and it helps a little. If you see him again, tell him the hill still holds, and that we'd hold better with fifty spears." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Commander.", next = "BACK" } },
     },
     op_bolvar_2 = {
       lines = { { id = "op_bolvar_r2", text = "Careful, now; I said that once in Stormwind and they've not asked me back since. You're not wrong, mind, and that's the part that stings." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Commander.", next = "BACK" } },
     },
     op_bolvar_3 = {
       lines = { { id = "op_bolvar_r3", text = "No, and I can't either, and that's why I've a captain and a scout and a hill full of farmers. I'll give him that much, and grudge him the rest." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Commander.", next = "BACK" } },
     },
     op_bolvar_4 = {
       lines = { { id = "op_bolvar_r4", text = "Then I'll trust your judgement, since it's the Order's judgement too. Light keep him honest in that chair, because it's a heavier one than any armour." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Commander.", next = "BACK" } },
     },
     xcl_stocks = {
       big = true,
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "And the House of Nobles let it happen?", next = "hu_famine2" },
-        { text = "Something else, Stoutmantle.", next = "BACK" },
+        { text = "I have another question for you, Stoutmantle.", next = "BACK" },
       },
     },
     hu_famine2 = {
@@ -165,7 +165,7 @@ P:NPC {
           text = "To my mind it means you don't get long, so you'd best spend it on someone else. My farmers have nothing, and still they stand watch on this hill for neighbours who've already fled, and if that isn't what we're for, I don't know what is." },
       },
       choices = {
-        { text = "Something else, Stoutmantle.", next = "BACK" },
+        { text = "Let me take this another way, Stoutmantle.", next = "BACK" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -721,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever meet Lord Uther?", next = "gr_uther" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     gr_uther = {
@@ -784,7 +784,7 @@ P:NPC {
       },
       choices = {
         { text = "And the scout who never sleeps?", next = "gr_galiaan" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Commander.", next = "BACK" },
       },
     },
     gr_galiaan = {
@@ -890,7 +890,7 @@ P:NPC {
         { id = "gxl3_default", text = "Then I was wrong, and I'll say so in front of the whole hill, and it'll cost me. That's the price of mercy out here, and I'd sooner pay it now and then than become the sort of man who never has to." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
 

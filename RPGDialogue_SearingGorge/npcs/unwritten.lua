@@ -109,7 +109,7 @@ P:NPC {
     },
     mail = {
       lines = { { id = "m_default", text = "Light, aye, an' riveted loose so the air can move through it, or ye'll faint before ye ever reach Blackrock. I learned that the hard way my first summer here." } },
-      choices = { { text = "Something else, Graw.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Graw.", next = "BACK" } },
     },
     ywhy = {
       lines = {

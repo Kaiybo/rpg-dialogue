@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it leashed and your trees safe, Daphne.", next = "BACK", reply = "I'd be obliged, love, because those trees are older than our marriage. The Defias are welcome to whatever comes up the hill, though.", fx = { align = { order = 1 } } },
         { text = "Let them come up the hill. It hasn't fed in days.", next = "BACK", reply = "Hungry for Defias, I hope, and not for my hens. Keep it out of the orchard either way, if you please.", fx = { align = { order = -1 } } },
-        { text = "Something else, Daphne.", next = "BACK" },
+        { text = "Let me ask you about something else, Daphne.", next = "BACK" },
       },
     },
     xwarcl = {

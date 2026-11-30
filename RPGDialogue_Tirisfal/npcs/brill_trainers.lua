@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "pp2_default", text = "I take them out to the Scarlet tower on the west road and let them watch what the Crusade does with a Forsaken it catches. After that they listen. The ones who do well I send down to Mennet Carkad in the Undercity, and I don't ask what he does with them." } },
       choices = {
         { text = "A hard lesson, but it sticks.", next = "BACK", reply = "The soft ones don't. I've buried pupils twice, and I'd like not to make it three times." },
-        { text = "Something else, Marion.", next = "BACK" },
+        { text = "I had something else on my mind, Marion.", next = "BACK" },
       },
     },
     fix = {

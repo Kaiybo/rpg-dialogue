@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "We should storm it and drive them out entirely.", next = "BACK", reply = "With what men? But I agree, and if Stormwind ever sends reinforcements, that's the first place I'll aim them.", fx = { align = { order = -1 } } },
         { text = "Watch them closely. Don't waste men on a siege.", next = "BACK", reply = "That's my thinking too, sadly. We hold what we can and watch the rest, until Stormwind remembers we're out here.", fx = { align = { order = 1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     xdsham = {
@@ -513,7 +513,7 @@ P:NPC {
       choices = {
         { text = "The Light can reach even here, Keeper. I'll prove it.", next = "BACK", reply = "Prove it, then, and I will be glad. I have long hoped the Light and the land could work together here, and so far I have only hoped.", fx = { align = { light = 1 } } },
         { text = "Some places are past saving. Spend the effort where it counts.", next = "BACK", reply = "Perhaps they are. But I have watched one green shoot come up through the grey dust near Nijel's Point, and I am not ready to stop watering it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Keeper.", next = "BACK" },
+        { text = "Let me take this another way, Keeper.", next = "BACK" },
       },
     },
     xapala = {
@@ -679,7 +679,7 @@ P:NPC {
       choices = {
         { text = "Those things should go back to their clans.", next = "BACK", reply = "Back tae their clans? For a fee, maybe, an' only if the clan asks. Reclaimers aren't a charity.", fx = { align = { honor = 1 } } },
         { text = "Finders keepers. That's fair trade.", next = "BACK", reply = "Now ye're talkin' like a Reclaimer! I'll make a {g:businessman|businesswoman} o' ye yet.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kreldig.", next = "BACK" },
+        { text = "I had something else on my mind, Kreldig.", next = "BACK" },
       },
     },
     xdsham = {
@@ -727,7 +727,7 @@ P:NPC {
       choices = {
         { text = "Lost or taken, it's all salvage once it's in Desolace.", next = "BACK", reply = "Steady, friend, steady, that's a line I'd rather not cross, so let's keep it tae the wrecks.", fx = { align = { order = -1 } } },
         { text = "Right, then. I'll stick to wrecks and ruins.", next = "BACK", reply = "Good, an' I'll pay ye fair for anything ye find in either, no questions asked about the wreck.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xmage = {
@@ -754,7 +754,7 @@ P:NPC {
       choices = {
         { text = "Bury them properly, and I'll say the words with you.", next = "BACK", reply = "Bless ye, an' I'll be glad o' the company, because I never know the right words.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead don't need their gear. Take it and don't look back.", next = "BACK", reply = "Aye, I take it, but I'll not stop lookin' back, because somebody ought tae.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kreldig.", next = "BACK" },
+        { text = "I had something else on my mind, Kreldig.", next = "BACK" },
       },
     },
     xapala = {
@@ -949,7 +949,7 @@ P:NPC {
       choices = {
         { text = "The Crusade's zeal frightens me more than the Scourge.", next = "BACK", reply = "I hear that more often than I would like, and I am beginning to wonder whether you are right.", fx = { align = { light = -1 } } },
         { text = "Fire against the Scourge is a fine use for my craft.", next = "BACK", reply = "You're welcome among us, and the brothers would be glad of you, whatever some of them mutter about magic.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I had something else on my mind, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1156,7 +1156,7 @@ P:NPC {
       choices = {
         { text = "The dead don't need cargo. The living do.", next = "BACK", reply = "Perhaps you're right, and the sea takes what it takes. I'll leave a candle in the window for them anyway.", fx = { align = { light = -1 } } },
         { text = "Someone should. I'll say a word for them.", next = "BACK", reply = "Thank you; that's kind of you, and rarer than it should be. Elune keep them, wherever they are now.", fx = { align = { light = 1 } } },
-        { text = "Something else, Lyshaerya.", next = "BACK" },
+        { text = "Let me take this another way, Lyshaerya.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1350,7 +1350,7 @@ P:NPC {
       choices = {
         { text = "Yes. You use every weapon you have against the Blade.", next = "BACK", reply = "That's what Keldran says, and maybe he's right. I'll keep watching, but I'll keep using him too.", fx = { align = { light = -1 } } },
         { text = "No. Some weapons cost more than the victory.", next = "BACK", reply = "Then we agree, though I can't send him home without Keldran's leave. Watch him for me when I'm not around.", fx = { align = { light = 1 } } },
-        { text = "Something else, Takata.", next = "BACK" },
+        { text = "I had something else on my mind, Takata.", next = "BACK" },
       },
     },
     xfpala = {
@@ -1591,7 +1591,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the elves admit what the satyrs were?", next = "taint_admit" },
-        { text = "Something else, Takata.", next = "BACK" },
+        { text = "Let me ask you about something else, Takata.", next = "BACK" },
       },
     },
     taint_admit = {
@@ -1855,7 +1855,7 @@ P:NPC {
       },
       choices = {
         { text = "They come home to the earth. That's reason enough.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Nataka.", next = "BACK" },
+        { text = "Can we turn to something else, Nataka?", next = "BACK" },
       },
     },
     druid_q = {
@@ -1881,7 +1881,7 @@ P:NPC {
       choices = {
         { text = "Their fire is a tool. I don't answer to the Legion.", next = "BACK", reply = "Perhaps not, but the land does not know that, and it will remember you all the same.", fx = { align = { light = -1 } } },
         { text = "I'll leave the land as I found it. You have my word.", next = "BACK", reply = "Thank you, and the land will thank you, in its slow way, which is by not getting worse.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Nataka.", next = "BACK" },
+        { text = "Let's speak of something else, Nataka.", next = "BACK" },
       },
     },
     xcl_mara = {

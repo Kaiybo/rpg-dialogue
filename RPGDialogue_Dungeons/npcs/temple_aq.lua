@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them sooner.", next = "BACK", reply = "Perhaps. You mortals always say that, as if time were short. For you, it is." },
-        { text = "Something else, Vethsera.", next = "BACK" },
+        { text = "Let's speak of something else, Vethsera.", next = "BACK" },
       },
     },
     w8_rest = {
@@ -336,7 +336,7 @@ P:NPC {
         { text = "That sounds exhausting.", next = "w8_rest2" },
         { text = "Can the Old God really reach into dreams?", next = "w8_rest2" },
         { text = "A druid guards their dreams too.", next = "w8_rest2", when = { class = "DRUID" } },
-        { text = "Something else, Vethsera.", next = "BACK" },
+        { text = "I had something else on my mind, Vethsera.", next = "BACK" },
       },
     },
     w8_rest2 = {

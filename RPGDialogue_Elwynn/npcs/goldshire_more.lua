@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "You're right. Nothing beats a proper meal.", next = "BACK", reply = "There's a customer who knows good food! Sit, and I'll prove it with the stew.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Conjured food fills me just the same, Tomas.", next = "BACK", reply = "It fills the belly, aye, but it doesn't fill the heart. Come back when you're tired of eating clouds.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tomas.", next = "BACK" },
+        { text = "Let me take this another way, Tomas.", next = "BACK" },
       },
     },
     xdruid = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "A warm stew, then, and I'll mind the chili.", next = "BACK", reply = "Wise choice, and the chili will still be here after. Come back hungry.", fx = { align = { order = 1 } } },
         { text = "I'll eat whatever's quick and get moving.", next = "BACK", reply = "Then you'll be hungry again by Fargodeep, and you'll wish you'd sat. Take a roll at least.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tomas.", next = "BACK" },
+        { text = "Let me take this another way, Tomas.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "That's holy work, Tomas, whatever you call it.", next = "BACK", reply = "I call it soup, and it's nobody's business but mine. Kind of you to say, all the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed them once and they'll never leave the stable.", next = "BACK", reply = "They'll leave when they've somewhere to go, and not before. Until then, they'll have barley.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tomas.", next = "BACK" },
+        { text = "Can we turn to something else, Tomas?", next = "BACK" },
       },
     },
     xapala = {
@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "That was kind, Kira. He'll remember it.", next = "BACK", reply = "I hope so, and I hope he's eating better now. The farms have hard winters.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You'll have every boy in Elwynn robbing you now.", next = "BACK", reply = "They'd have to be quicker than that one, and most of them aren't. I'll risk it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kira.", next = "BACK" },
+        { text = "Let's speak of something else, Kira.", next = "BACK" },
       },
     },
     xdruid = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "A little sweetness for the novices is a kindness, Kira.", next = "BACK", reply = "I think so too, and so does Brother Danil, even if he'll not say it. Have a bun.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Novices should learn to live on hard bread.", next = "BACK", reply = "Danil would agree with you, right up until he's eating my buns. Hard bread builds walls, not novices.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kira.", next = "BACK" },
+        { text = "I had something else on my mind, Kira.", next = "BACK" },
       },
     },
     xapala = {
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "Start with helping people, Bo. The armour comes later.", next = "BACK", reply = "I'll help people first, I promise, and then I'll get the shiniest armour in all of Goldshire.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Do it for the shiny armour. That's reason enough.", next = "BACK", reply = "I knew it! Shiny armour is the best reason of all.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bo.", next = "BACK" },
+        { text = "I have another question for you, Bo.", next = "BACK" },
       },
     },
     hello = {
@@ -659,7 +659,7 @@ P:NPC {
       choices = {
         { text = "Keep your line in, Matt. You'll catch something.", next = "BACK", reply = "I will, and they'll bite, they have to. I'll catch the biggest one ever.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A little nudge wouldn't hurt anyone. I'll think on it.", next = "BACK", reply = "Really? Don't tell Lee Brown. He says cheating makes the fish angry.", fx = { align = { light = -1 } } },
-        { text = "Something else, Matt.", next = "BACK" },
+        { text = "Can we turn to something else, Matt?", next = "BACK" },
       },
     },
     xdruid = {
@@ -716,7 +716,7 @@ P:NPC {
       choices = {
         { text = "It helps, Matt. Keep saying it.", next = "BACK", reply = "I'll keep saying it, every night. Ma says it's what you do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring them back, Matt. Best not to hope.", next = "BACK", reply = "But Ma says it helps, and Ma's always right. I'll keep saying it anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, Matt.", next = "BACK" },
+        { text = "I have another question for you, Matt.", next = "BACK" },
       },
     },
     xapala = {

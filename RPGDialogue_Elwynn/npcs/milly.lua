@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "I'll bring back every crate, Milly.", next = "BACK", reply = "Every one, and I'll count them twice when you do. Thank you, truly.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll clear the bandits first. The grapes come second.", next = "BACK", reply = "Clear them however you like, so long as the crates come back in one piece. I've a winter to feed.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Milly.", next = "BACK" },
+        { text = "I'd like to talk about something else, Milly.", next = "BACK" },
       },
     },
     xdruid = {

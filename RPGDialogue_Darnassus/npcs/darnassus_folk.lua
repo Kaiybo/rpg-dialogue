@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "A warrior should learn the bow as well.", next = "BACK", reply = "So I tell them, and they groan, and they learn it anyway." },
-        { text = "Something else, Bladesinger.", next = "BACK" },
+        { text = "Let me ask you about something else, Bladesinger.", next = "BACK" },
       },
     },
     x5_ask = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "Getting up is the real lesson.", next = "BACK", fx = { align = { honor = 1 } }, reply = "It is, and any warrior who forgets it is only a fighter." },
         { text = "Better not to fall at all.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Then you have not met anyone worth fighting yet. You will." },
-        { text = "Something else, Darnath.", next = "BACK" },
+        { text = "Can we turn to something else, Darnath?", next = "BACK" },
       },
     },
   },
@@ -472,7 +472,7 @@ P:NPC {
       },
       choices = {
         { text = "A stable master's discretion.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Alassin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Alassin.", next = "BACK" },
       },
     },
   },
@@ -525,7 +525,7 @@ P:NPC {
     },
     ed_anchor2 = {
       lines = { { id = "eda2_default", text = "Three winters of tea with the priestesses, and one very long evening explaining that a portal folds this world onto itself and calls nothing in from outside it. I think it was the tea that did it in the end." } },
-      choices = { { text = "Something else, Elissa.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Elissa.", next = "BACK" } },
     },
     ed_nelf = {
       big = true,
@@ -535,20 +535,20 @@ P:NPC {
         { text = "Portals are just a mage's shortcut.", next = "BACK", reply = "Then walk to Stormwind.", fx = { align = { order = -1 } } },
         { text = "I'll show them the arcane can be kept gently.", next = "BACK", reply = "Then you'll do more for mages in this city than I have in all my years here.", fx = { align = { order = 1 } } },
         { text = "Let them watch. I won't hide what I am.", next = "BACK", reply = "Good, though hide it a little during prayers, for my sake if not for theirs.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elissa.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elissa.", next = "BACK" },
       },
     },
     ed_gnome = {
       lines = { { id = "edg_default", text = "Mind them? They're fascinated, in a frightened sort of way, because a gnome mage looks to them like a child holding a lit lamp in a hayloft. Keep your sleeves tidy and your voice low, and you'll find them kinder than they look." } },
-      choices = { { text = "Something else, Elissa.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Elissa.", next = "BACK" } },
     },
     ed_dumas = {
       lines = { { id = "edd_default", text = "Everyone asks, and the honest answer is that Dumas is a common enough name in Stormwind. He did once write to me, though, to say I should be wary of magic, which I've decided to take as family feeling." } },
-      choices = { { text = "Something else, Elissa.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this another way, Elissa.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     ed_nonmage = {
       lines = { { id = "ednm_default", text = "I could, and I'm afraid I'm not allowed to, because every portal I open here is counted by the Temple. If you've silver for the fare, though, the boat from Auberdine sails to Menethil, and the sea air is very good for you, or so everyone tells me who's never been seasick." } },
-      choices = { { text = "Something else, Elissa.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Elissa.", next = "BACK" } },
     },
     hello = {
       hub = true,
@@ -785,7 +785,7 @@ P:NPC {
       choices = {
         { text = "A vault should keep its secrets.", next = "BACK", fx = { align = { order = 1 } }, reply = "It should, and mine shall, for as long as I keep the keys." },
         { text = "Someone should tell her it's waiting.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps someone will. It will not be me, though I should be glad of it." },
-        { text = "Something else, Lairn.", next = "BACK" },
+        { text = "Can we turn to something else, Lairn?", next = "BACK" },
       },
     },
   },
@@ -931,7 +931,7 @@ P:NPC {
       },
       choices = {
         { text = "Some tools deserve to be remembered.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Landria.", next = "BACK" },
+        { text = "I'd like to talk about something else, Landria.", next = "BACK" },
       },
     },
   },

@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Will you be as hard as he is?", next = "w2after2" },
         { text = "You'll need to stop getting stung first.", next = "w2after2" },
-        { text = "Something else, Rhinag.", next = "BACK" },
+        { text = "Let's speak of something else, Rhinag.", next = "BACK" },
       },
     },
     w2after2 = {
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "rh_rituals2_l", text = "You thank de beast and you take a piece of it to carry, a tusk or a tail, so de spirit know you didn't kill it for nothin'. Kor'ghan say de shadow hunters of de old days carried a hundred pieces, and I carry nine so far." } },
       choices = {
         { text = "Nine is a good start.", next = "BACK" },
-        { text = "Something else, Rhinag.", next = "BACK" },
+        { text = "Let me take this another way, Rhinag.", next = "BACK" },
       },
     },
     rh_quiet = {

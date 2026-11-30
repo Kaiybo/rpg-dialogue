@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "How did you lift it?", next = "w7_curse2" },
         { text = "Some things should stay buried.", next = "w7_curse3" },
-        { text = "Something else, Quintis.", next = "BACK" },
+        { text = "Can we turn to something else, Quintis?", next = "BACK" },
       },
     },
     w7_curse2 = {

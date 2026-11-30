@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of him?", next = "eye_end" },
-        { text = "Something else, Gorn.", next = "BACK" },
+        { text = "Let me ask you about something else, Gorn.", next = "BACK" },
       },
     },
     eye_end = {
@@ -445,7 +445,7 @@ P:NPC {
       },
       choices = {
         { text = "Their prayers aren't lost.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Kernda.", next = "BACK" },
+        { text = "Can we turn to something else, Kernda?", next = "BACK" },
       },
     },
   },
@@ -597,7 +597,7 @@ P:NPC {
       lines = { { id = "gt2_default", text = "The Deadwood wear headdresses of feathers when they go to war, and a feather is easy to carry and hard to lie about. The elders count them, and every feather means one Deadwood who will not come against the hold. Meilosh does not like counting, but he likes fewer Deadwood." } },
       choices = {
         { text = "I'm a druid. I'll bring feathers, and remember the Deadwood kindly.", next = "BACK", reply = "Hm. Meilosh did not expect a furless to say that. Good. Maybe you are a friend after all.", when = { class = "DRUID" } },
-        { text = "Something else, Meilosh.", next = "BACK" },
+        { text = "Let's speak of something else, Meilosh.", next = "BACK" },
       },
     },
     w_long = {
@@ -617,7 +617,7 @@ P:NPC {
       choices = {
         { text = "Some work isn't for sale.", next = "BACK", fx = { align = { order = 1 } }, reply = "Yes. Meilosh is glad an outsider understands." },
         { text = "Good work should be shared.", next = "BACK", fx = { align = { order = -1 } }, reply = "Meilosh shares it, with the hold. That is enough sharing." },
-        { text = "Something else, Meilosh.", next = "BACK" },
+        { text = "Let me take this another way, Meilosh.", next = "BACK" },
       },
     },
   },

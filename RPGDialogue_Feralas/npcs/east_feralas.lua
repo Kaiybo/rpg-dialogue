@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "Would you do it again?", next = "w7_after2" },
         { text = "You should have asked first.", next = "w7_after3" },
-        { text = "Something else, Jer'kai.", next = "BACK" },
+        { text = "Can we turn to something else, Jer'kai?", next = "BACK" },
       },
     },
     w7_after2 = {

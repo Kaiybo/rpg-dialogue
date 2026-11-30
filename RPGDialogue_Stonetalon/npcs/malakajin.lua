@@ -253,7 +253,7 @@ P:NPC {
       choices = {
         { text = "Any magic that helps the Horde is good magic.", next = "BACK", reply = "Spoken like Jin'Zil himself, mon. I just hunt, so I leave the magic to the ones who don't mind the smell.", fx = { align = { light = -1 } } },
         { text = "Some spirits are better left sleeping, I think.", next = "BACK", reply = "Dat be what my mother used to say, and she be a wise woman. I'll tell Jin'Zil, but he won't listen.", fx = { align = { light = 1 } } },
-        { text = "Something else, Xen'Zilla.", next = "BACK" },
+        { text = "Let me take this another way, Xen'Zilla.", next = "BACK" },
       },
     },
     hello = {
@@ -441,7 +441,7 @@ P:NPC {
       choices = {
         { text = "Always. Somebody has to, and it might as well be me.", next = "BACK", reply = "Then you keep me in business, and the spirit healers too. I'll have a draught ready when you come back.", fx = { align = { order = -1 } } },
         { text = "Not anymore. I've learned to wait for my moment.", next = "BACK", reply = "Good, dat be wisdom, and wisdom cost less than my draughts. Come back anyway, mon, because I like the company.", fx = { align = { order = 1 } } },
-        { text = "Something else, Ken'zigla.", next = "BACK" },
+        { text = "Let's speak of something else, Ken'zigla.", next = "BACK" },
       },
     },
     hello = {

@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "No. He hexed his own people. He earned that end.", next = "BACK", reply = "He did, mon, and the Darkspear sleep easier for it. I only wish the hexed ones could wake up as easy as he die.", fx = { align = { light = -1 } } },
         { text = "A little. He was someone's student once.", next = "BACK", reply = "You got a kind heart, and Gadrin would thank you for it, though he never say so. Keep it, because dis world take kindness off people quick.", fx = { align = { light = 1 } } },
-        { text = "Something else, Master Vornal.", next = "BACK" },
+        { text = "I had something else on my mind, Master Vornal.", next = "BACK" },
       },
     },
     hello = {
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "apd_default", text = "Maybe so. Gadrin teach two boys with the spark, and one of them be Vol'jin and the other be Zalazane, so you tell me if teachin' everybody be so wise. Vornal would rather the knowledge die than see it walk off to the Echo Isles in a hexed troll's pocket." } },
       choices = {
         { text = "Zalazane learned from Gadrin?", next = "ap_zal", fx = { learn = { "echo_isles" } } },
-        { text = "Something else, Master.", next = "BACK" },
+        { text = "I have another question for you, Master.", next = "BACK" },
       },
     },
     ap_zal = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "Where is the fur now?", next = "w2fur2" },
         { text = "Three days watching seems a long hunt.", next = "w2fur2" },
-        { text = "Something else, Vel'rin.", next = "BACK" },
+        { text = "Let's speak of something else, Vel'rin.", next = "BACK" },
       },
     },
     w2fur2 = {
@@ -255,7 +255,7 @@ P:NPC {
       choices = {
         { text = "Better boars on the road than raptors at the gate.", next = "BACK", reply = "True enough, mon, a boar never take a child off the beach. I just say it so you know the land keeps its own books.", fx = { align = { order = -1 } } },
         { text = "I'll take only what Sen'jin needs, then.", next = "BACK", reply = "Then you hunt the way my father taught me, and the spirits of the beasts will not hold it against you. Go well.", fx = { align = { order = 1 } } },
-        { text = "Something else, Vel'rin.", next = "BACK" },
+        { text = "I have another question for you, Vel'rin.", next = "BACK" },
       },
     },
     hello = {
@@ -408,7 +408,7 @@ P:NPC {
       choices = {
         { text = "How did you change its mind?", next = "w2hardest2" },
         { text = "Iron doesn't remember anything.", next = "w2hardest2" },
-        { text = "Something else, Ula'elek.", next = "BACK" },
+        { text = "Let's speak of something else, Ula'elek.", next = "BACK" },
       },
     },
     w2hardest2 = {

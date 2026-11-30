@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "I'll investigate carefully and report back.", next = "BACK", reply = "Thank you, hunter. Careful eyes are what I need most.", fx = { align = { order = 1 } } },
         { text = "I'll burn their camps and be done with it.", next = "BACK", reply = "That would be quick, I'll grant, but I'd still want to know what was in them. Bring me something first.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it well away. Your craft deserves that.", next = "BACK", reply = "Thank you. You'll get a better bow for it, I promise you.", fx = { align = { honor = 1 } } },
         { text = "Wood is wood. You're superstitious, bowyer.", next = "BACK", reply = "Superstitious, yes, and alive. I'll keep my staves away from that creature.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -388,7 +388,7 @@ P:NPC {
         { id = "alone_default", text = "It's peaceful, which isn't the same thing, though people in Astranaar never seem to understand that. The orcs cut on the far side of the river and leave me be, mostly." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hunter = {
@@ -415,7 +415,7 @@ P:NPC {
       },
       choices = {
         { text = "The wood will choose.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Bhaldaran.", next = "BACK" },
+        { text = "I had something else on my mind, Bhaldaran.", next = "BACK" },
       },
     },
   },
@@ -650,7 +650,7 @@ P:NPC {
       choices = {
         { text = "I'll spare any I can, for your sake.", next = "BACK", reply = "Then you fight the way my father taught me to. The herd remembers that kind of warrior.", fx = { align = { honor = 1 } } },
         { text = "They'll come, and they'll die. That's the way of it.", next = "BACK", reply = "That is the way of it, as you say. I will still ask the Earth Mother to receive them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {

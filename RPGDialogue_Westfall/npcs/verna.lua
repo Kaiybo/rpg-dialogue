@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "I'll help where I can, Verna, and keep it gentle.", next = "BACK", reply = "That's all anyone could ask, dear, and more than most have offered. Blanchy might even let you near her, if you're very gentle.", fx = { align = { light = 1 } } },
         { text = "Theodore's right. Choosy folk don't keep their farms.", next = "BACK", reply = "He'll be insufferable now, you know, if he hears you agreeing with him. Still, it's the truth, and I'll not argue with it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Verna.", next = "BACK" },
+        { text = "Let's speak of something else, Verna.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "That's wise faith, Verna. Hold on to it.", next = "BACK", reply = "I'll try, dear, though some nights it's harder than others. Thank you for saying so, it helps more than you'd think.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your Light let it happen. I'd blame it a little.", next = "BACK", reply = "Perhaps a little, on the bad nights. But blame doesn't fill a pot, and the stew needs stirring.", fx = { align = { light = -1 } } },
-        { text = "Something else, Verna.", next = "BACK" },
+        { text = "Let me ask you about something else, Verna.", next = "BACK" },
       },
     },
     xapala = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "I'll bring back what's yours, Verna. That's a promise.", next = "BACK", reply = "Oh, the pocket watch, really? He'd weep, you know, though he'd pretend it was the dust. Thank you, dear.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some things are better left lost, Verna.", next = "BACK", reply = "Maybe so, but that watch was my father's. Still, I'd rather have you back whole than the watch.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Verna.", next = "BACK" },
+        { text = "Let's speak of something else, Verna.", next = "BACK" },
       },
     },
     hu_home = {
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "Does losing a home ever get easier?", next = "hu_home2" },
-        { text = "Something else, Verna.", next = "BACK" },
+        { text = "I had something else on my mind, Verna.", next = "BACK" },
       },
     },
     hu_home2 = {

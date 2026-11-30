@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "d6_oldest2_a", text = "Nobody knows, and that's the best part. There's a name written inside the cover, just one word, and Brother Paxton says it's a novice who died on the road, and I like to think it was someone who just walked out of the fire holding it and kept going." } },
       choices = {
         { text = "That's a good thing to believe.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Daniel.", next = "BACK" },
+        { text = "Let me ask you about something else, Daniel.", next = "BACK" },
       },
     },
     d6_life = {

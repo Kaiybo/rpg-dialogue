@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Same as Thaddeus Brillyard, our other dwarf, more or less: came for a job and stayed for the company, and the company keeps needing walls. Ironforge has a thousand masons; Farholde has me, and that's a better count for a craftsman." } },
       choices = {
         { text = "You must miss the mountain.", next = "how_miss" },
-        { text = "Something else, Bertrand.", next = "BACK" },
+        { text = "Let me take this another way, Bertrand.", next = "BACK" },
       },
     },
     how_miss = {

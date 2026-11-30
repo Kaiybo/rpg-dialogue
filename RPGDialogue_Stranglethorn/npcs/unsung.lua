@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "A clean knockout is kinder than a blade. I'll take one.", next = "BACK", reply = "Kinder and quieter, friend, and a lot less laundry for you afterward. One tap and your mark wakes up with a headache and no purse.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mess is a message. I'll stick with the dagger.", next = "BACK", reply = "A message, huh? Well, the Bruisers read messages too, pal, and they answer with clubs. Mine, as it happens.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kizz.", next = "BACK" },
+        { text = "Let's speak of something else, Kizz.", next = "BACK" },
       },
     },
     xlock = {
@@ -281,7 +281,7 @@ P:NPC {
       choices = {
         { text = "Fair trade is fair trade. No names needed.", next = "BACK", reply = "My kind of customer, pal! Hides don't have names, and neither do half the hunters who sell them.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "You should know who you're dealing with. It matters.", next = "BACK", reply = "Maybe it does, friend, but if I asked every hunter where his hides came from, I'd be out of hunters. Quality's my only question.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Rikqiz.", next = "BACK" },
+        { text = "I have another question for you, Rikqiz.", next = "BACK" },
       },
     },
     xmage = {
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "A clean vial means a clean kill. I'll take care of them.", next = "BACK", reply = "A professional, I see! Clean vials, clean kills, and I don't ask whose.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little residue never hurt a poison.", next = "BACK", reply = "It does, pal, it hurts the poisoner when the vial explodes in his pocket. Wash your vials, trust me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Glyx.", next = "BACK" },
+        { text = "I had something else on my mind, Glyx.", next = "BACK" },
       },
     },
     xmage = {
@@ -711,7 +711,7 @@ P:NPC {
       choices = {
         { text = "Honest work is honest work. Good on you.", next = "BACK", reply = "It is, friend, and I'm glad to have it. Stormwind had too many hammers and too few anvils.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No questions asked is the best place to work.", next = "BACK", reply = "No questions, aye, and no answers either, which suits most people here. I just sell iron.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jansen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jansen.", next = "BACK" },
       },
     },
     xmage = {
@@ -929,7 +929,7 @@ P:NPC {
       choices = {
         { text = "Your caution is wise. I'll keep my hands to myself.", next = "BACK", reply = "You're a rare sort of rogue, friend, and the vault appreciates it. I'll still count after you leave, mind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Counting twice won't stop a good thief.", next = "BACK", reply = "No, but it'll tell me how much he stole, friend, which is half the battle. The sharks handle the other half.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rickle.", next = "BACK" },
+        { text = "Can we turn to something else, Rickle?", next = "BACK" },
       },
     },
     xmage = {
@@ -1128,7 +1128,7 @@ P:NPC {
       choices = {
         { text = "Silk it is, then. You know your trade.", next = "BACK", reply = "I do, dear, and you'll be grateful in the heat. Mind the sleeves near open flames.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A mage wears the robes of their order, heat or no heat.", next = "BACK", reply = "Oh, sweetie, your order can sweat if it likes, but you'll faint by noon. I'll make you a lighter version in the same colors.", fx = { align = { order = -1 } } },
-        { text = "Something else, Qixdi.", next = "BACK" },
+        { text = "I'd like to talk about something else, Qixdi.", next = "BACK" },
       },
     },
     xlock = {
@@ -1321,7 +1321,7 @@ P:NPC {
       choices = {
         { text = "I'll learn to hold it right. Teach me.", next = "BACK", reply = "Good, then pay attention, because I won't say it twice. Hands apart, thumb over, and let the weight do the work.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll hold it however I like.", next = "BACK", reply = "Then the jungle will teach you, and it's a harder teacher than me. I'll be here when you're ready to listen.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jaquilina.", next = "BACK" },
+        { text = "Let me take this another way, Jaquilina.", next = "BACK" },
       },
     },
     xlock = {
@@ -1537,7 +1537,7 @@ P:NPC {
       choices = {
         { text = "I'll try them. A good meal matters on the road.", next = "BACK", reply = "You won't regret it, friend. A good meal on the road is worth its weight in pepper.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take my chances with whatever I find.", next = "BACK", reply = "Then you'll eat whatever you find, and some of it will eat you back. My clams are safer.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kelsey.", next = "BACK" },
+        { text = "Can we turn to something else, Kelsey?", next = "BACK" },
       },
     },
     xmage = {
@@ -1742,7 +1742,7 @@ P:NPC {
       choices = {
         { text = "I'll pay well for it. Good work deserves gold.", next = "BACK", reply = "Good, pal, and you'll get every copper's worth. Good work's worth paying for.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Tell me the trick and skip the price.", next = "BACK", reply = "Ha! Nice try, pal, but a trade secret told for free stops bein' a trade and starts bein' gossip, and gossip doesn't pay my rent.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gnaz.", next = "BACK" },
+        { text = "Can we turn to something else, Gnaz?", next = "BACK" },
       },
     },
     xmage = {

@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "d0rc_default", text = "Frostmane, holed up at the north end o' the valley, wi' Grik'nir the Cold sittin' in the back o' the cave like he owns the mountain. Grelin's been watchin' them for weeks, an' they've had his journal off him, which he's no' happy about." } },
       choices = {
         { text = "Then Grik'nir can expect a visit.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Balir.", next = "BACK" },
+        { text = "Let me ask you about something else, Balir.", next = "BACK" },
       },
     },
     d0_valley = {
@@ -111,7 +111,7 @@ P:NPC {
       },
       choices = {
         { text = "You couldn't have known they'd come.", next = "camp_blame" },
-        { text = "Something else, Balir.", next = "BACK" },
+        { text = "Let's speak of something else, Balir.", next = "BACK" },
       },
     },
     camp_blame = {

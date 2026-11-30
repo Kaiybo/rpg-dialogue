@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "Will the families come back?", next = "w2_farms2" },
-        { text = "Something else, Field Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Field Marshal.", next = "BACK" },
       },
     },
     w2_farms2 = {
@@ -63,7 +63,7 @@ P:NPC {
         { id = "w2_farms2_l1", when = { race = "Human" }, text = "Some are already writing from Southshore and Menethil, asking after their fields by name. If your own folk ever held land in Arathi, soldier, write to me, and I'll see the claim is heard." },
       },
       choices = {
-        { text = "Something else, Field Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Field Marshal.", next = "BACK" },
       },
     },
     dd_rep = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "I fight for Arathor's memory, Field Marshal, not for the rolls.", next = "BACK", reply = "Then you're the sort the rolls were made for. Keep fighting, and keep your head down at the stables.", fx = { align = { honor = 1 } } },
         { text = "I fight for the League's gear. The memory is a bonus.", next = "BACK", reply = "Honest, at least, and the quartermaster won't argue. Just make sure you earn it in the Basin.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Field Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Field Marshal.", next = "BACK" },
       },
     },
 
@@ -613,7 +613,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good man's choice.", next = "BACK" },
-        { text = "Something else, Narj.", next = "BACK" },
+        { text = "Can we turn to something else, Narj?", next = "BACK" },
       },
     },
     nd_kitchen = {
@@ -640,7 +640,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you a boar.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Narj.", next = "BACK" },
+        { text = "Let me take this another way, Narj.", next = "BACK" },
       },
     },
     meat = {
@@ -773,7 +773,7 @@ P:NPC {
       },
       choices = {
         { text = "He's earned his place.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tharlidun.", next = "BACK" },
+        { text = "Let me take this another way, Tharlidun.", next = "BACK" },
       },
     },
     th_forsaken = {
@@ -800,7 +800,7 @@ P:NPC {
       },
       choices = {
         { text = "High praise from you.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     bites = {
@@ -932,7 +932,7 @@ P:NPC {
       },
       choices = {
         { text = "A good customer is a good friend.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Keena.", next = "BACK" },
+        { text = "I had something else on my mind, Keena.", next = "BACK" },
       },
     },
     ke_fight = {
@@ -959,7 +959,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     supply = {

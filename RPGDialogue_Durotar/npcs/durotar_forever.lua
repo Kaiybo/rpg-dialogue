@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Who taught you to waste nothing?", next = "w2scraps2" },
         { text = "Seems a lot of trouble for a boar.", next = "w2scraps2" },
-        { text = "Something else, Kagil.", next = "BACK" },
+        { text = "Let me ask you about something else, Kagil.", next = "BACK" },
       },
     },
     w2scraps2 = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Who takes the hides once they're dry?", next = "kg_racks2" },
         { text = "So the sun does half your work.", next = "kg_racks2" },
-        { text = "Something else, Kagil.", next = "BACK" },
+        { text = "I have another question for you, Kagil.", next = "BACK" },
       },
     },
     kg_racks2 = {
@@ -88,7 +88,7 @@ P:NPC {
       lines = { { id = "kg_pet_l", text = "Then teach it to bring the kill down clean, hunter, because a wolf that worries a boar for a quarter hour leaves me nothing but holes. A throat bite is best, and a beast that's been chased to death has a stiff hide and sour meat." } },
       choices = {
         { text = "I'll train it to finish quickly.", next = "BACK" },
-        { text = "Something else, Kagil.", next = "BACK" },
+        { text = "I had something else on my mind, Kagil.", next = "BACK" },
       },
     },
     hello = {
@@ -122,7 +122,7 @@ P:NPC {
         { text = "The boars should be culled carefully, not slaughtered.", next = "BACK", reply = "Aye. Kill them all now and there's no leather next season.", fx = { align = { order = 1 } } },
         { text = "Kill every boar in the valley. There's always more.", next = "BACK", reply = "There won't be, if every recruit thinks like you.", fx = { align = { order = -1 } } },
         { text = "Scorpids? Is there even leather on those?", next = "scorpids" },
-        { text = "Something else, Kagil.", next = "BACK" },
+        { text = "Let me ask you about something else, Kagil.", next = "BACK" },
       },
     },
     scorpids = {
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "You never sold it?", next = "w2find2" },
         { text = "A wolf's head? You must squint hard.", next = "w2find2" },
-        { text = "Something else, Norzsh.", next = "BACK" },
+        { text = "Let's speak of something else, Norzsh.", next = "BACK" },
       },
     },
     w2find2 = {
@@ -223,7 +223,7 @@ P:NPC {
       lines = { { id = "nz_dawn_l", text = "Since before dawn, recruit, because the rock is cooler then and so am I. By noon the cliff walls of this valley are hot enough to cook on, and a miner who works through the heat doesn't work long." } },
       choices = {
         { text = "What do you do when the sun is up?", next = "nz_dawn2" },
-        { text = "Something else, Norzsh.", next = "BACK" },
+        { text = "I had something else on my mind, Norzsh.", next = "BACK" },
       },
     },
     nz_dawn2 = {
@@ -376,7 +376,7 @@ P:NPC {
       lines = { { id = "th_everyone2_l", text = "Gornek, if you haven't, and then Galgar by the cactus patch, because he'll give you a recipe for cactus apples and you'll learn cooking without spending a copper. After that, Zureetha's always looking for someone to deal with the scorpids." } },
       choices = {
         { text = "Cactus apples first, then.", next = "th_everyone3" },
-        { text = "Something else, Thedda.", next = "BACK" },
+        { text = "Can we turn to something else, Thedda?", next = "BACK" },
       },
     },
     th_everyone3 = {
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "So the angry ones heal better?", next = "w2angry2" },
         { text = "Plants don't get angry.", next = "w2angry2" },
-        { text = "Something else, Zor'la.", next = "BACK" },
+        { text = "I have another question for you, Zor'la.", next = "BACK" },
       },
     },
     w2angry2 = {
@@ -1107,7 +1107,7 @@ P:NPC {
       choices = {
         { text = "Is that wise, just the two of you?", next = "w2ride2" },
         { text = "Revenge makes a poor saddle.", next = "w2ride2" },
-        { text = "Something else, Slizzy.", next = "BACK" },
+        { text = "I had something else on my mind, Slizzy.", next = "BACK" },
       },
     },
     w2ride2 = {

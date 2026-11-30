@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Love will find its way, Tommy Joe. Go to her.", next = "BACK", reply = "Her? I never said her! Oh, well, never mind, you've worked it out, and I'll go as soon as the coast's clear.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Your family's feud deserves more respect than that.", next = "BACK", reply = "Respect? Nobody even remembers what it was about, only that we're meant to hate each other. I'd sooner respect Maybell.", fx = { align = { order = 1 } } },
-        { text = "Something else, Tommy Joe.", next = "BACK" },
+        { text = "Let's speak of something else, Tommy Joe.", next = "BACK" },
       },
     },
     xdruid = {

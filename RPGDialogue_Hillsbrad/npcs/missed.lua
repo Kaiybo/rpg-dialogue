@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "x7_goldir2_l", text = "He was in the camps longer than any of us, and he swore no human would cage him again, and they enjoy proving him wrong. If you go north, look for a camp where they set orcs digging; that is where they will have put him." } },
       choices = {
         { text = "I'll look for him in the hills.", next = "BACK", reply = "Then my chains are lighter already. Lok'tar, {class}.", fx = { affinity = 1 } },
-        { text = "Something else, Tog'thar.", next = "BACK" },
+        { text = "I had something else on my mind, Tog'thar.", next = "BACK" },
       },
     },
     x7_cells = {
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "When you get out, take them with you.", next = "BACK", reply = "The farmer, yes, if he will stop singing. The dead one will go where he likes; nobody here stops him." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     w3_miss = {
@@ -276,7 +276,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to the wall, then.", next = "BACK" },
-        { text = "Something else, Tog'thar.", next = "BACK" },
+        { text = "Let me take this another way, Tog'thar.", next = "BACK" },
       },
     },
     hello = {
@@ -400,7 +400,7 @@ P:NPC {
       },
       choices = {
         { text = "Go by night, and stay off the road.", next = "BACK" },
-        { text = "Something else, Elysa.", next = "BACK" },
+        { text = "Let me take this another way, Elysa.", next = "BACK" },
       },
     },
     hello = {
@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "x7_lake2_l", text = "Books, mostly, and some of them were not quite finished being written when the city fell. On still nights the surface glows where a spellbook has settled on the bottom, and the fishermen have learned to row round it." } },
       choices = {
         { text = "Someone should recover them.", next = "BACK", reply = "Someone will, when the Council can spare a mage who does not mind drowning." },
-        { text = "Something else, Warden.", next = "BACK" },
+        { text = "Let's speak of something else, Warden.", next = "BACK" },
       },
     },
     x7_judge = {
@@ -660,7 +660,7 @@ P:NPC {
       lines = { { id = "x7_judge2_l", text = "Notes on the weather over Lordamere for thirty years, and a pressed flower on every page. I have read every one of them twice, looking for the danger in it, and I have not found it yet." } },
       choices = {
         { text = "Then give him his book back.", next = "BACK", reply = "I have been thinking the same. The Council moves slowly, and so, it seems, do I." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     w3_prisoner = {
@@ -801,7 +801,7 @@ P:NPC {
       lines = { { id = "x7_stock2_l", text = "They noticed once, and grabbed the rope, and the whole crate went down on the chieftain's tent. Turned out it was full of sneezing powder, so for a week every ogre in Alterac was sneezing, and nobody came up the ramp. Best quiet week I ever had." } },
       choices = {
         { text = "So it was an accident that paid off.", next = "BACK", reply = "In my line of work, pal, there's no such thing as an accident, only an unbudgeted opportunity." },
-        { text = "Something else, Bro'kin.", next = "BACK" },
+        { text = "Let me take this another way, Bro'kin.", next = "BACK" },
       },
     },
     x7_rizz = {
@@ -967,7 +967,7 @@ P:NPC {
       lines = { { id = "x7_brokin2_l", text = "At cost? Goblin cost or real cost? Never mind, it's irrelevant, because a crowbar would need a lever ratio of roughly eight to one against these bars, and my arms are a gnome's arms, which is to say they are optimised for precision, not demolition." } },
       choices = {
         { text = "So a crowbar wouldn't help.", next = "BACK", reply = "Not on its own! With a fulcrum and a very patient ogre, perhaps." },
-        { text = "Something else, Rizz.", next = "BACK" },
+        { text = "Let's speak of something else, Rizz.", next = "BACK" },
       },
     },
     x7_cage = {
@@ -985,7 +985,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I hope it rains, Rizz.", next = "BACK", reply = "So do I! Well, I hope for precipitation in the statistical sense." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w3_escape = {
@@ -1127,7 +1127,7 @@ P:NPC {
       lines = { { id = "x7_yeti2_l", text = "Once, a young one that didnae know better, an' I gave it a fright wi' a burning branch. As for Bartolo, I've heard o' him, an' I'll nae sell him a single hair; a beast that leaves me be has earned the same from me." } },
       choices = {
         { text = "A fair rule for a quiet life.", next = "BACK", reply = "It's the only rule I keep, an' it's kept me breathin'." },
-        { text = "Something else, Rousch.", next = "BACK" },
+        { text = "Let's speak of something else, Rousch.", next = "BACK" },
       },
     },
     x7_ghost = {
@@ -1145,7 +1145,7 @@ P:NPC {
       },
       choices = {
         { text = "Go anyway. She might be glad of a friend.", next = "BACK", reply = "Aye, maybe. Maybe I'll take a bottle an' a set o' knucklebones, an' let her win." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     w3_eat = {
@@ -1295,7 +1295,7 @@ P:NPC {
       lines = { { id = "x7_rousch2_l", text = "Blame him? He'd have died wi' the rest of us, an' then there'd be two ghosts in this hall arguin' over the score. Tell him tae come up, an' bring his bones, for I've had nae decent game in years." } },
       choices = {
         { text = "I'll tell him, Tamra.", next = "BACK", reply = "Good. An' tell him I still say he cheated.", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     x7_clan = {
@@ -1313,7 +1313,7 @@ P:NPC {
       },
       choices = {
         { text = "Stand easy, Tamra. Your kin remember you.", next = "BACK", reply = "Do they? That's a kind lie or a kind truth, an' either'll do." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w3_full = {

@@ -1408,7 +1408,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope you get it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Ozmok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ozmok.", next = "BACK" },
       },
     },
     w2_think = {

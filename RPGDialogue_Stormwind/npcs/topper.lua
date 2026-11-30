@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "A good lie beats a dull truth. I'll allow it.", next = "BACK", reply = "You're a generous soul, friend, and a rare one in this square. The cows thank you too, wherever they wandered.", fx = { align = { honor = -1 } } },
         { text = "A story told for coin should be an honest one.", next = "BACK", reply = "Honest? In the Trade District? You'd have me starve by Thursday, friend, but I'll give you a truer one next time for your trouble.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Topper.", next = "BACK" },
+        { text = "Let me ask you about something else, Topper.", next = "BACK" },
       },
     },
     f_wager = {
@@ -524,7 +524,7 @@ P:NPC {
     },
     lv_work2 = {
       lines = { { id = "lw2_default", text = "Maybe there is, friend, and I'll think on it in the morning, which is when I do all my thinking. You've a decent way of putting hard things, and I don't meet many folk who bother." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, then.", next = "BACK" } },
     },
     lv_militia = {
       lines = { { id = "lm_default", text = "Gryan Stoutmantle's lot at Sentinel Hill? They'd have me, I expect, because they take anyone who can hold a stick. But I've seen the red masks up close, friend, and I'm not a stick man, I'm a pumpkin man." } },

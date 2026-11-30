@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "d0ww_default", text = "The old families in the Commons, and the Explorers' League, oddly enough, for Karnik reads the old tale aloud in the Hall of Explorers every year. Myra Tyrngaarde bakes the spice loaves the way her grandmother did, and I buy every one she'll sell me." } },
       choices = {
         { text = "I'll look for Myra's spice loaves.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Goli.", next = "BACK" },
+        { text = "Let's speak of something else, Goli.", next = "BACK" },
       },
     },
     d0_love = {
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "d0nh_default", text = "I was very small when we left, so I mostly remember the lifts and a lamp that hummed over my mother's bench. Fimble remembers everything, and sometimes when he's stitching he stops and looks at nothing, and I know he's back there." } },
       choices = {
         { text = "He'll stitch there again someday.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Gretta.", next = "BACK" },
+        { text = "Let me ask you about something else, Gretta.", next = "BACK" },
       },
     },
     camp = {

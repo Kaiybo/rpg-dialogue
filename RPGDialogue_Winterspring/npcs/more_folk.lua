@@ -141,7 +141,7 @@ P:NPC {
       lines = { { id = "rn2_default", text = "Fur trappers, ore hunters, folks lookin' for the Winterfall furbolgs or the frostsabers, and lately some real strange types askin' about Darkwhisper Gorge, which nobody sensible goes near. They all pay, though, pal. Everlook don't ask questions, it just counts." } },
       choices = {
         { text = "I'm a goblin's friend. Everlook knows my name.", next = "BACK", reply = "Then you're one of the good ones, pal, and you'll never need me. Keep it that way, will ya?", when = { reputation = { faction = "Everlook", min = "honored" } } },
-        { text = "Something else, Bronn.", next = "BACK" },
+        { text = "I had something else on my mind, Bronn.", next = "BACK" },
       },
     },
   },

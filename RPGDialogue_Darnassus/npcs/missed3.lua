@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the Warsong from that grove.", next = "BACK" },
         { text = "I'll ask the druids at Raynewood when I pass.", next = "BACK" },
-        { text = "Something else, before you walk on.", next = "BACK" },
+        { text = "I'd like to talk about something else, before you walk on.", next = "BACK" },
       },
     },
     hello = {
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "Eat before you climb. I'll remember.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Alaindia.", next = "BACK" },
+        { text = "Can we turn to something else, Alaindia?", next = "BACK" },
       },
     },
   },
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would they avoid it?", next = "BACK" },
-        { text = "Something else, Corand.", next = "BACK" },
+        { text = "I'd like to talk about something else, Corand.", next = "BACK" },
       },
     },
   },
@@ -875,7 +875,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the loaf.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Fyrenna.", next = "BACK" },
+        { text = "Let me ask you about something else, Fyrenna.", next = "BACK" },
       },
     },
   },
@@ -1019,7 +1019,7 @@ P:NPC {
       },
       choices = {
         { text = "I've earned my scars honestly.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "Let me take this another way, Huntress.", next = "BACK" },
       },
     },
   },
@@ -1165,7 +1165,7 @@ P:NPC {
       },
       choices = {
         { text = "Fish is a fine reward.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "I have another question for you, Huntress.", next = "BACK" },
       },
     },
   },
@@ -1523,7 +1523,7 @@ P:NPC {
       },
       choices = {
         { text = "Better watchful than surprised.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Sarin.", next = "BACK" },
+        { text = "I have another question for you, Sarin.", next = "BACK" },
       },
     },
   },
@@ -1686,7 +1686,7 @@ P:NPC {
       choices = {
         { text = "Knowing your limits takes courage.", next = "BACK", fx = { align = { order = 1 } }, reply = "It does, and it takes more than I had at first. The High Priestess lent me some." },
         { text = "I'd rather fall fighting.", next = "BACK", fx = { align = { order = -1 } }, reply = "So did I, once. The women I would have taken with me did not agree." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -1774,7 +1774,7 @@ P:NPC {
       },
       choices = {
         { text = "Fandral Staghelm is in a hurry?", next = "BACK", reply = "Hmmm, he is always in a hurry, little one, for a druid." },
-        { text = "Something else, old one.", next = "BACK" },
+        { text = "Let me ask you about something else, old one.", next = "BACK" },
       },
     },
     dp_before = {
@@ -1846,7 +1846,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen for you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, protector.", next = "BACK" },
+        { text = "Let me take this another way, protector.", next = "BACK" },
       },
     },
   },

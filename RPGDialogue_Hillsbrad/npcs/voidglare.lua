@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Monstrous. Some secrets should stay with them.", next = "BACK", reply = "Spoken like a priest. I'll take your squeamishness under advisement and ignore it entirely.", fx = { align = { light = 1 } } },
         { text = "Elegant. I want to learn it too.", next = "BACK", reply = "Then fetch me more bracers, and we'll learn it together, though I'll be taking the credit.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
     },
     m_kin = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did they build the dome?", next = "dalaran_dome" },
-        { text = "Something else, Magus.", next = "BACK" },
+        { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
     dalaran_dome = {
@@ -165,7 +165,7 @@ P:NPC {
         { id = "rg_warm", when = { disposition = { min = 65 } },
           text = "No, and it galls me. I was a fair student in life and I'm a better one in death, but they have libraries I could study for a hundred years and never finish, and I have a mill." },
       },
-      choices = { { text = "Something else, Magus.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Magus.", next = "BACK" } },
     },
 
     mote = {
@@ -362,7 +362,7 @@ P:NPC {
       lines = {
         { id = "mw_default", text = "He wants into Dalaran, and not as a thief, though he'll be one if he must. He wants them to look at him as one of their own, and I don't think he knows that's what he wants." },
       },
-      choices = { { text = "Something else, Keeper.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Keeper.", next = "BACK" } },
     },
 
     timing = {

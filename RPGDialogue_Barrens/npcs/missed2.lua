@@ -712,7 +712,7 @@ P:NPC {
     },
     guards = {
       lines = { { id = "g2_default", text = "Fewer than I landed with, and not a one of them has slept a full night since. General Twinbraid holds the command, and he's a hard dwarf with a hard grudge, so we'll be here as long as there's powder." } },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Captain.", next = "BACK" } },
     },
     home = {
       lines = { { id = "ho_default", text = "Whether King Magni remembers he's got dwarves on this side of the sea, to begin with. A cask of proper Thunderbrew would do as much for this garrison as a company of riflemen, and I'm only half joking." } },
@@ -872,7 +872,7 @@ P:NPC {
     },
     stop = {
       lines = { { id = "s_default", text = "Wherever there's something that powder would ruin, which is a fight I have with the blasting crews every morning. They'd have the whole hill down by supper, and then we'd be sieving titan relics out of gravel for a hundred years." } },
-      choices = { { text = "Something else, Digger.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Digger.", next = "BACK" } },
     },
     seam = {
       lines = { { id = "se_default", text = "Red sandstone on top, then a band of pale rock that has no business being this far south. Under that there's something dense that rings like a bell when ye tap it, and that's the layer that keeps me up at night." } },
@@ -1035,7 +1035,7 @@ P:NPC {
     },
     fly = {
       lines = { { id = "f_default", text = "They're how we get powder and post without marching it through the whole of the Horde's back garden. A flying machine's a temperamental beast at the best of times, and the heat coming off these rocks tosses them about like leaves." } },
-      choices = { { text = "Something else, Heggin.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Heggin.", next = "BACK" } },
     },
     parts = {
       lines = { { id = "p_default", text = "Copper tubing, bronze fittings, and any sort of sealed bearing ye can lay hands on. I'd not turn away a decent wrench either, for mine have a way of walking off with the digging crews." } },
@@ -1195,7 +1195,7 @@ P:NPC {
     },
     name = {
       lines = { { id = "n_default", text = "It is, and there's a whole clan of us scattered about with taps in our hands. I'm the only Barleybrew daft enough to set up in a desert, and my kin write to remind me of it every winter." } },
-      choices = { { text = "Something else, Malgin.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Malgin?", next = "BACK" } },
     },
     drink = {
       lines = { { id = "d_default", text = "Whatever came on the last flight, and be grateful for it. I've a wee keg of the real Dun Morogh stout set by for the day the dig strikes something grand, and half the camp digs harder for knowing it's there." } },

@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "sy2_default", text = "She waxes her strings with tallow and I use beeswax, when I can get it, and each of us thinks the other is a savage. That's as far as it goes. There are too few people in this forest who can tiller a bow for any of them to fall out." } },
       choices = {
         { text = "Beeswax, in Silverpine?", next = "BACK", reply = "Andrew Hilbert gets it in with his trade goods, twice a year if the cart survives. I've been known to be civil to him around those dates." },
-        { text = "Something else, Nadia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nadia.", next = "BACK" },
       },
     },
     fletch = {
@@ -649,7 +649,7 @@ P:NPC {
       lines = { { id = "kp2_default", text = "The hunters bring me what they can spare, and I look at the liver before I let anything eat it. Gwyn Farrow sends her spoiled mushrooms for the bedding, and Edwin Harly puts aside salt for me, so the whole crypt feeds my animals a little, whether it knows it or not." } },
       choices = {
         { text = "They've good neighbours, your beasts.", next = "BACK", reply = "Better than they know. I tell them so, on the quiet nights, and I think the old bear half understands.", fx = { affinity = 1 } },
-        { text = "Something else, Sarah.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sarah.", next = "BACK" },
       },
     },
     bats = {

@@ -232,7 +232,7 @@ P:NPC {
       lines = {
         { id = "han2_default", text = "Once, on the back of a Sentinel captain coming through Astranaar, and the wood of it looked alive. She said it hummed when she drew it, and she said it with the look of someone who had paid a great deal for the right to say so." },
       },
-      choices = { { text = "Something else, Dorion.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Dorion.", next = "BACK" } },
     },
     ne_old_hunt = {
       lines = {
@@ -240,7 +240,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we're the ones who remembered.", next = "BACK", fx = { affinity = 1, learn = { "highborne" } } },
-        { text = "Something else, Dorion.", next = "BACK" },
+        { text = "I have another question for you, Dorion.", next = "BACK" },
       },
     },
   },

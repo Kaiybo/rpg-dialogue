@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "I strike only when I must. Patience is everything.", next = "BACK", reply = "Then you'd make a fine fisher, if you ever tired of pockets. Patience does most of the work, and the strike does the rest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A grudge is fine, so long as they never see me coming.", next = "BACK", reply = "Ha! Mind you don't grudge the wrong fish, then, because some of 'em bite back. Patience still matters, even for the angry ones.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Heming.", next = "BACK" },
+        { text = "I have another question for you, Heming.", next = "BACK" },
       },
     },
     xmage = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Patience and discipline, that's the whole of faith.", next = "BACK", reply = "You've said it better than most priests I've met. Sit on a dock for a few years and you'll find there's not much more to it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather follow the tide wherever it takes me.", next = "BACK", reply = "The tide takes you to the fish sometimes, and sometimes it takes you to the rocks. Go and see which, and come back with a story.", fx = { align = { order = -1 } } },
-        { text = "Something else, Heming.", next = "BACK" },
+        { text = "Let me take this another way, Heming.", next = "BACK" },
       },
     },
     xdruid = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Why don't you enter yourself?", next = "tourney_why" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     tourney_why = {
@@ -275,7 +275,7 @@ P:NPC {
         { text = "Why would he buy two more?", next = "w8_boom2" },
         { text = "You should be ashamed to sell faulty guns.", next = "w8_boom2" },
         { text = "I build guns myself. Bad powder, or a cracked barrel?", next = "w8_boom2", when = { profession = "Engineering" } },
-        { text = "Something else, Mazk.", next = "BACK" },
+        { text = "Let's speak of something else, Mazk.", next = "BACK" },
       },
     },
     w8_boom2 = {
@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "I'd sell to Booty Bay, not the Bloodsail. Pick a side.", next = "BACK", reply = "Pick a side? Pal, that's the dumbest thing a merchant could do, the side you pick loses half your customers. I'll stay neutral and stay rich.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Gold's gold. Sell to whoever has it.", next = "BACK", reply = "You're a rogue after my own heart, pal. Gold's the only side that never surrenders.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Mazk.", next = "BACK" },
+        { text = "I had something else on my mind, Mazk.", next = "BACK" },
       },
     },
     xlock = {
@@ -524,7 +524,7 @@ P:NPC {
       choices = {
         { text = "Guns are for goblins who like the noise. I'll take a bow.", next = "BACK", reply = "My thinking too, and the goblins here think I'm mad for it. A quiet bow has saved more lives than any blunderbuss I've seen.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Noise has its uses. Sometimes you want them to hear.", next = "BACK", reply = "Sometimes, I'll grant you, if you want the whole jungle on your heels. I prefer leaving the tigers guessing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Haren.", next = "BACK" },
+        { text = "I had something else on my mind, Haren.", next = "BACK" },
       },
     },
     xmage = {

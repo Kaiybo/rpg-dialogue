@@ -343,7 +343,7 @@ P:NPC {
       choices = {
         { text = "My companion stays outside, then. Teach me properly.", next = "BACK", reply = "Good. Pick up a knife, and let's see what you've got.", fx = { align = { order = 1 } } },
         { text = "What follows me goes where I go, Maris.", next = "BACK", reply = "Then it can sit in the street, and you can learn from the doorway. My hides, my rules.", fx = { align = { order = -1 } } },
-        { text = "Something else, Maris.", next = "BACK" },
+        { text = "Let's speak of something else, Maris.", next = "BACK" },
       },
     },
     xdruid = {
@@ -519,7 +519,7 @@ P:NPC {
       choices = {
         { text = "I'll pay the price you set, Jillian.", next = "BACK", reply = "Good. You'll find it's fair, and you'll find it's the same tomorrow.", fx = { align = { honor = 1 } } },
         { text = "The goblins would have given me a better deal.", next = "BACK", reply = "Then go to the goblins, and come back when their thread snaps. It always does.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jillian.", next = "BACK" },
+        { text = "I had something else on my mind, Jillian.", next = "BACK" },
       },
     },
     xrogue = {
@@ -810,7 +810,7 @@ P:NPC {
       choices = {
         { text = "A lined bag, then, Alyssa. I'll take your advice.", next = "BACK", reply = "Good choice. Nobody likes a customer who rattles.", fx = { align = { order = 1 } } },
         { text = "I'll carry what I like, however it rattles.", next = "BACK", reply = "Then you'll be heard a mile off. Your choice, love.", fx = { align = { order = -1 } } },
-        { text = "Something else, Alyssa.", next = "BACK" },
+        { text = "Let's speak of something else, Alyssa.", next = "BACK" },
       },
     },
     xdruid = {
@@ -986,7 +986,7 @@ P:NPC {
       choices = {
         { text = "Then sell me the Westfall recipe, Kendor, at your price.", next = "BACK", reply = "For you, my friend, a fair price, and a warning about the garlic.", fx = { align = { honor = 1 } } },
         { text = "I'll just take what I need from the kitchen.", next = "BACK", reply = "Then I'll be watching my kitchen, my friend. Recipes taste better when they're bought.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kendor.", next = "BACK" },
+        { text = "Let's speak of something else, Kendor.", next = "BACK" },
       },
     },
     xdruid = {

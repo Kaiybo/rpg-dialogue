@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Put my name on it. I'll stand with the Watch.", next = "BACK", reply = "Gladly, and I'll write it neatly, which is the closest thing to bravery I possess. The commander will be very pleased to have a real fighter on the roll.", fx = { align = { order = 1 } } },
         { text = "Keep my name off it. I fight for my own reasons.", next = "BACK", reply = "As you like; I'll leave the line blank and say nothing. Just don't end up in my other ledger, the one with the wolves in it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Daltry.", next = "BACK" },
+        { text = "I'd like to talk about something else, Daltry.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt the worgs down and balance your ledger.", next = "BACK", reply = "That's the finest offer my ledger's had in a year, and I mean that as a clerk and a coward both. Do mind the eastern trails, though.", fx = { align = { honor = 1 } } },
         { text = "The worgs are the wood's business. I hunt what pays.", next = "BACK", reply = "Practical of you, and practicality is something I respect, from behind a nice thick door. I'll keep counting, then, and hoping.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Daltry.", next = "BACK" },
+        { text = "Can we turn to something else, Daltry?", next = "BACK" },
       },
     },
     xrogue = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Keep writing. Proper channels matter, even slow ones.", next = "BACK", reply = "I will, though my red ink is running low and my patience lower. Someone in Stormwind must read them eventually, if only to complain about the color.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stop writing, Daltry. I'll deal with Raven Hill myself.", next = "BACK", reply = "You'd do that? I'll make a note of it, and I'll make a note of you, in the good ledger, which is very short. Do come back to be counted.", fx = { align = { order = -1 } } },
-        { text = "Something else, Daltry.", next = "BACK" },
+        { text = "I have another question for you, Daltry.", next = "BACK" },
       },
     },
     hello = {

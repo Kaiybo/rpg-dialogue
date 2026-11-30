@@ -468,7 +468,7 @@ P:NPC {
         { text = "Our peoples were enemies. Pretending otherwise helps no one.", next = "BACK", reply = "Honest, and refreshing, and quite right, I'm afraid. Our peoples were enemies long before either of us was born.", fx = { align = { honor = -1 } } },
         { text = "Revise your notes. I'll give you plenty of evidence.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What happened to your father?", next = "prej_why" },
-        { text = "Something else, Bloodmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bloodmage.", next = "BACK" },
       },
     },
     prej_why = {
@@ -476,13 +476,13 @@ P:NPC {
       choices = {
         { text = "Then trust the texts over the old stories.", next = "BACK", reply = "I try to, and mostly I succeed, which is more than my shoulder can say. Texts don't ache in the rain.", fx = { align = { order = 1 } } },
         { text = "Old wounds teach lessons books can't.", next = "BACK", reply = "They do, and my shoulder teaches them every winter. I'll grant the old wounds their lessons, then.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bloodmage.", next = "BACK" },
+        { text = "Can we turn to something else, Bloodmage?", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Excellent, a cooperative subject! Er, a cooperative friend, I mean. Come back often; the data will be wonderful." } },
       choices = {
-        { text = "Something else, Bloodmage.", next = "BACK" },
+        { text = "Let me take this another way, Bloodmage.", next = "BACK" },
       },
     },
     xapriest = {
@@ -512,7 +512,7 @@ P:NPC {
       choices = {
         { text = "Fel in a bottle? That's madness, Drazial.", next = "BACK", reply = "Madness, yes, but very carefully measured madness. I'll take the risk, and the notes.", fx = { align = { light = 1 } } },
         { text = "Measure carefully, and the fel will serve.", next = "BACK", reply = "Precisely! I've had three bottles crack this year, and every one of them was a measuring error, not a fel error.", fx = { align = { light = -1 } } },
-        { text = "Something else, Drazial.", next = "BACK" },
+        { text = "I have another question for you, Drazial.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1113,7 +1113,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand against those who bargain here, Daio.", next = "BACK", reply = "Good, child, someone should. I'll not stop you, and I'll not help them.", fx = { align = { honor = 1 } } },
         { text = "Rot or not, power is power. Teach me, Daio.", next = "BACK", reply = "Power is power and rot is rot, and you'll find they come in the same sack. I'll teach you, but you'll pay for it the way I did.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, old man.", next = "BACK" },
+        { text = "I had something else on my mind, old man.", next = "BACK" },
       },
     },
     dd_kazzak = {
@@ -1126,7 +1126,7 @@ P:NPC {
       choices = {
         { text = "Then perhaps stop binding demons, old man.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Then bind them tighter. Fear is a fine leash.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Daio.", next = "BACK" },
+        { text = "Let me ask you about something else, Daio.", next = "BACK" },
       },
     },
     hello = {
@@ -1228,7 +1228,7 @@ P:NPC {
         text = "Because the demons are here, and the lessons are here, and nobody from Nethergarde will come this far to tell me to stop. The Scar has a lord, and the lord leaves an old man alone as long as he's no trouble." } },
       choices = {
         { text = "Who is its lord?", next = "scar_lord" },
-        { text = "Something else, old man.", next = "BACK" },
+        { text = "Let me take this another way, old man.", next = "BACK" },
       },
     },
     scar_lord = {
@@ -1340,7 +1340,7 @@ P:NPC {
         text = "Nethergarde knows, the way a man knows about the rot under his floorboards: they'd rather not look. Their mages have bigger demons to watch, and an old warlock teaching manners to young ones is not worth a patrol into the Scar." } },
       choices = {
         { text = "Someone should come and burn this altar down.", next = "keep_burn" },
-        { text = "Something else, old man.", next = "BACK" },
+        { text = "Let me take this another way, old man.", next = "BACK" },
       },
     },
     keep_burn = {

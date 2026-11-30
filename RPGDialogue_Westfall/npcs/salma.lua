@@ -71,19 +71,19 @@ P:NPC {
     },
     op_leave_1 = {
       lines = { { id = "op_leave_r1", text = "That's Saldean's answer, and I'll tell him a stranger agrees with him, which will make him unbearable for a week. Still, staying's easier for those with a pitchfork and a full larder." } },
-      choices = { { text = "Something else, Salma.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Salma.", next = "BACK" } },
     },
     op_leave_2 = {
       lines = { { id = "op_leave_r2", text = "Theodore will be glad to hear it, and Verna will cry, and I'll pretend I'm not. There's no shame in going, dear; there's only shame in what drove them out." } },
-      choices = { { text = "Something else, Salma.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Salma.", next = "BACK" } },
     },
     op_leave_3 = {
       lines = { { id = "op_leave_r3", text = "Now that's an answer I can cook to. Sit down, then, because the pot's on and nobody leaves my kitchen hungry, staying or going." } },
-      choices = { { text = "Something else, Salma.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Salma.", next = "BACK" } },
     },
     op_leave_4 = {
       lines = { { id = "op_leave_r4", text = "Are you, now? Then you'll eat here every night you're near, and I'll hear no argument. A Westfall child coming home is the best news this kitchen's had all year." } },
-      choices = { { text = "Something else, Salma.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Salma.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Then your rule is a good one, and I'll respect it.", next = "BACK", reply = "Thank you, dear, and I can tell you mean it. Mind you wipe your feet on the way in.", fx = { align = { honor = 1 } } },
         { text = "Fill them up, then. It makes them easier to rob.", next = "BACK", reply = "Oh, you cheeky thing, I've a wooden spoon for talk like that. Eat your stew and behave.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "I have another question for you, Salma.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Defias at your table should still answer to the law.", next = "BACK", reply = "They will answer, dear, someday, to someone. But they'll answer on a full belly in my house.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your house, your rules. The law can wait outside.", next = "BACK", reply = "That's right, and the law can have a bowl too, if it knocks politely.", fx = { align = { order = -1 } } },
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "I'd like to talk about something else, Salma.", next = "BACK" },
       },
     },
     xdruid = {
@@ -172,7 +172,7 @@ P:NPC {
         { text = "Nobody helps Westfall, and elves least of all.", next = "BACK",
           reply = "That's Gryan's talk, and he's earned it, but it sits sour in a kitchen. Eat something, and it'll pass.",
           fx = { align = { light = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "I had something else on my mind, Salma.", next = "BACK" },
       },
     },
     sm_xnelf = {
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Verna Furlbrow wants to come back, you know.", next = "hu_stay2" },
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "Let me ask you about something else, Salma.", next = "BACK" },
       },
     },
     hu_stay2 = {
@@ -224,7 +224,7 @@ P:NPC {
         { text = "Then I'll tell them otherwise in the city, Salma.", next = "BACK",
           reply = "Would you? Tell them about the stew, too, because nobody ever believes a farmer about the soup.",
           fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "Let's speak of something else, Salma.", next = "BACK" },
       },
     },
     hu_what = {
@@ -233,7 +233,7 @@ P:NPC {
           text = "Cling? I'd call it remembering. We don't live long enough to have a hundred homes, so we hold on to the one we've got and bury our people in it, and then we can't leave even when we ought to." },
       },
       choices = {
-        { text = "Something else, Salma.", next = "BACK" },
+        { text = "Let me take this another way, Salma.", next = "BACK" },
         { text = "I'd best be off.", next = "END" },
       },
     },

@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "And how many bolts come in each week?", next = "w2count2" },
         { text = "Forty seems like a great many.", next = "w2count2" },
-        { text = "Something else, Rashona.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rashona.", next = "BACK" },
       },
     },
     w2count2 = {
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "rs_strange2_l", text = "He laughed until I told him a wounded grunt would be wrapped in it, and then he went quiet. Cloth is cloth, {class}, and I don't care whose lion was on it so long as it stops the bleeding." } },
       choices = {
         { text = "Cloth is cloth. That's fair.", next = "BACK" },
-        { text = "Something else, Rashona.", next = "BACK" },
+        { text = "Can we turn to something else, Rashona?", next = "BACK" },
       },
     },
     rs_cities = {
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Bandages go to the healers and the barracks, and garments go to whoever needs them most. There are orcs in this city who came out of the internment camps with nothing, and trolls who left the isles with less, and winter on the Drag is colder than people think." } },
       choices = {
         { text = "People still need help, years after the camps.", next = "camps" },
-        { text = "Something else, Rashona.", next = "BACK" },
+        { text = "Can we turn to something else, Rashona?", next = "BACK" },
       },
     },
     camps = {

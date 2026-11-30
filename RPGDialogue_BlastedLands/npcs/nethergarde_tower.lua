@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "They should rest more. Overwork helps nobody.", next = "BACK", reply = "They should, and I tell them so with every crate I hand over. They never listen, and I keep brewing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Portal doesn't rest, so neither should they.", next = "BACK", reply = "No, it doesn't, and that's the problem. I'll keep the crates coming, but somebody should make them sleep.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nina.", next = "BACK" },
+        { text = "Let's speak of something else, Nina.", next = "BACK" },
       },
     },
     xrogue = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "If it keeps soldiers alive, I don't care how.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "You're right to be wary. Blood magic has a price.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, Nina.", next = "BACK" },
+        { text = "Let me ask you about something else, Nina.", next = "BACK" },
       },
     },
     hello = {

@@ -44,7 +44,7 @@ P:NPC {
         { id = "op_dwarves_r1", text = "I'll hope you're right, because the honest ones have never found their way to Mulgore. Perhaps you'll send me some." },
       },
       choices = {
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "I have another question for you, Morin.", next = "BACK" },
       },
     },
     op_dwarves_r2 = {
@@ -52,7 +52,7 @@ P:NPC {
         { id = "op_dwarves_r2", text = "That's what the earth tells me through my hooves every morning. Thank you for saying it plainly." },
       },
       choices = {
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "I have another question for you, Morin.", next = "BACK" },
       },
     },
     op_dwarves_r3 = {
@@ -60,7 +60,7 @@ P:NPC {
         { id = "op_dwarves_r3", text = "History, they call it, and our ancestors' bones lie under that history. I'd like to see them dig up their own grandfathers first." },
       },
       choices = {
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "Let me take this another way, Morin.", next = "BACK" },
       },
     },
     op_dwarves_r4 = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "op_dwarves_r4", text = "I didn't expect to hear that from a dwarf, and I'll not forget it. Walk freely on this road, friend." },
       },
       choices = {
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "Let's speak of something else, Morin.", next = "BACK" },
       },
     },
     xfpala = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll pray on that road, Morin, and stay until they rest.", next = "BACK", reply = "Thank you, friend, and the dead thank you, I hope. I'll stand watch beside you while you pray.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead have had their rites. Watch the living instead.", next = "BACK", reply = "I'll watch the living, as I always do, but the dead still watch me. If you change your mind, you know where the road is.", fx = { align = { light = -1 } } },
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "I have another question for you, Morin.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -207,7 +207,7 @@ P:NPC {
       choices = {
         { text = "Then ask them, and make them go if they refuse.", next = "BACK", reply = "That's my way too, and the braves would follow it. One fair warning, and then they'll learn what tauren horns are for.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Asking only warns them. Strike before they're ready.", next = "BACK", reply = "You sound like the young braves, and maybe you're right. But I'd rather ask once and be refused than strike first and be wrong.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else, Morin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Morin.", next = "BACK" },
       },
     },
     caravan = {
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "Then we're kin in the asking, Gennia.", next = "BACK", reply = "We are, and it's good to find kin in strange places. Ask kindly, and the land will answer us both.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers don't ask. They command.", next = "BACK", reply = "Then I hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gennia.", next = "BACK" },
+        { text = "Let me ask you about something else, Gennia.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -380,7 +380,7 @@ P:NPC {
     },
     d_thorns = {
       lines = { { id = "dr_gt_default", text = "They are a trick, the same one the briar plays on the boar that tries to eat it. A druid wears the thorns so the beast that bites learns its lesson without anyone having to teach it twice, and there's no shame in that; the Earth Mother is full of such tricks." } },
-      choices = { { text = "Something else, Gennia.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Gennia.", next = "BACK" } },
     },
     d_call = {
       lines = {
@@ -389,18 +389,18 @@ P:NPC {
       },
       choices = {
         { text = "What did the Great Bear Spirit say to you?", next = "d_call2" },
-        { text = "Something else, Gennia.", next = "BACK" },
+        { text = "I have another question for you, Gennia.", next = "BACK" },
       },
     },
     d_call2 = {
       lines = { { id = "dr_gc2_default", text = "Nothing at all, and everything. It looked at me for a long time, as my grandmother used to when I'd been foolish, and when I walked away I knew I'd never again strike anything only because I was strong enough to." } },
-      choices = { { text = "Something else, Gennia.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else, Gennia?", next = "BACK", fx = { affinity = 1 } } },
     },
     d_runetotem = {
       lines = { { id = "dr_gr_default", text = "Not all, but more than any other tribe, because Hamuul is one of us, and he taught his own people first. Turak and Sheal on Elder Rise, Tonga at the Crossroads, and me here at Bloodhoof; you can't throw a stone in Mulgore without hitting a Runetotem with moss on her hooves." } },
       choices = {
         { text = "Do the other tribes resent that?", next = "d_runetotem2" },
-        { text = "Something else, Gennia.", next = "BACK" },
+        { text = "Let me ask you about something else, Gennia.", next = "BACK" },
       },
     },
     d_runetotem2 = {
@@ -413,7 +413,7 @@ P:NPC {
         { text = "The Runetotem earned it. Hamuul did the work.", next = "BACK",
           reply = "That's kind of you, and he did, but he'd scold us both for saying it. Pride is a weed, child, even when it grows in good soil.",
           fx = { align = { order = 1 } } },
-        { text = "Something else, Gennia.", next = "BACK" },
+        { text = "Let me take this another way, Gennia.", next = "BACK" },
       },
     },
     elves = {
@@ -483,7 +483,7 @@ P:NPC {
       choices = {
         { text = "Every living thing deserves healing, beast or brave.", next = "BACK", reply = "It does, and I'm glad you see it. My cat would thank you, if she could, and I'll thank you for her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers are for people, not for pets.", next = "BACK", reply = "That's your choice, and I'll not argue with it. But my cat was a person to me, and the troll who mended her saw that.", fx = { align = { light = -1 } } },
-        { text = "Something else, Yaw.", next = "BACK" },
+        { text = "Let me ask you about something else, Yaw.", next = "BACK" },
       },
     },
     xwarcl = {

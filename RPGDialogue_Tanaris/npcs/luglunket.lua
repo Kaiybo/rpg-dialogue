@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Thieves are thieves. I'll keep after them.", next = "BACK", reply = "Huzzah! I'll put in a good word with the Company, and the Company remembers its friends, at least until the next budget.", fx = { align = { light = -1 } } },
         { text = "They're thirsty, Luglunket. It's a desert.", next = "BACK", reply = "Well, yes, but so am I, and I pay for my water like an honest goblin, or a mostly honest one, let's say.", fx = { align = { light = 1 } } },
-        { text = "Something else, Luglunket.", next = "BACK" },
+        { text = "Let me ask you about something else, Luglunket.", next = "BACK" },
       },
     },
     source = {

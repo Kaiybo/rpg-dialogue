@@ -81,19 +81,19 @@ P:NPC {
     },
     op_varian_1 = {
       lines = { { id = "op_varian_r1", text = "I'd like to think so, and I'd like it in writing from someone who knows. Until then I'll keep his peace for him, the same as if he were coming home tomorrow." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Marshal.", next = "BACK" } },
     },
     op_varian_2 = {
       lines = { { id = "op_varian_r2", text = "Keep your voice down in my office. You may be right, and that's exactly why it shouldn't be said where Remy can hear it and sell it by supper." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Marshal.", next = "BACK" } },
     },
     op_varian_3 = {
       lines = { { id = "op_varian_r3", text = "That's a soldier's answer, and the one I'd have given. Highlord Bolvar's a good man, and Goldshire will hold for the boy whether his father comes home or not." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Marshal.", next = "BACK" } },
     },
     op_varian_4 = {
       lines = { { id = "op_varian_r4", text = "That's the kind of thought that gets a marshal posted to the Burning Steppes. I didn't hear it, and you didn't say it, and we'll both sleep better." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Marshal.", next = "BACK" } },
     },
     xpt_dughan = {
       big = true,
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Let me help you write those letters, Marshal.", next = "BACK", reply = "That's kind of you, and I'll take you up on it. The words don't come easy any more.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Soldiers die, Marshal. That's what the uniform is for.", next = "BACK", reply = "Spoken like someone who's never had to write the letter. I'll thank you to keep that to yourself.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     xapala = {
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "I'll go where you send me, Marshal. That's the oath.", next = "BACK", reply = "That's what I hoped to hear. Westbrook first, and mind Hogger's lot on the way.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go where the Light leads me, not where you point.", next = "BACK", reply = "Then I hope the Light leads you to Westbrook, because that's where you're needed. Go well.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     xalt_dughan = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "I'll make my own name, Marshal, not borrow one.", next = "BACK", reply = "Good, and I'll be glad to see it. A name you earn yourself is worth ten borrowed ones.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the likeness gets me better work, I'll take it.", next = "BACK", reply = "It might, and I'll not stop you. But you'll have to earn it all the same once you're here.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     dg_nelf = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "Lordaeron took us in then. Now Lordaeron's gone.", next = "hu_war2" },
         { text = "What was it like, coming home?", next = "hu_war_home" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     hu_war_home = {
@@ -285,7 +285,7 @@ P:NPC {
       },
       choices = {
         { text = "Lordaeron paid for it, and now Lordaeron's gone.", next = "hu_war2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I have another question for you, Marshal.", next = "BACK" },
       },
     },
     hu_war2 = {
@@ -335,7 +335,7 @@ P:NPC {
           text = "On a bad night, when the reports come in from Westfall, I think a mason who builds a city ought to be paid for it, and I'll not apologise for thinking so. Then I read what they did to the farms out there, and the thought goes out like a candle." },
       },
       choices = {
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
         { text = "Good day, Marshal.", next = "END" },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "And what are your people bad at, Marshal?", next = "hu_what2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Can we turn to something else, Marshal?", next = "BACK" },
       },
     },
     hu_what2 = {
@@ -766,7 +766,7 @@ P:NPC {
     },
     warrior_worst = {
       lines = { { id = "warrior_worst_l", text = "Hogger, and don't go at him alone; I've buried two who thought a sword and a temper were enough. Bring a friend with a prayer, or come back taller." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me ask you about something else, Marshal.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     hunter = {
       lines = {
@@ -796,7 +796,7 @@ P:NPC {
       lines = { { id = "dwarf_l", text = "Now and then, on the way to the city with a cart full of Ironforge steel. They drink Farley out of ale and pay without arguing, which makes them the best guests in Elwynn." } },
       choices = {
         { text = "Any trouble with them?", next = "dwarf2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let's speak of something else, Marshal.", next = "BACK" },
       },
     },
     dwarf2 = {
@@ -859,7 +859,7 @@ P:NPC {
       },
       choices = {
         { text = "And before the war?", next = "dg_past2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let's speak of something else, Marshal.", next = "BACK" },
       },
     },
     dg_past2 = {
@@ -927,7 +927,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why play the Defias down, Marshal?", next = "confront" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let's speak of something else, Marshal.", next = "BACK" },
       },
     },
     dg_gryan = {

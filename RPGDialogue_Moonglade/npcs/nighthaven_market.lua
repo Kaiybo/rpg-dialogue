@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "A wise archdruid.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Geenia.", next = "BACK" },
+        { text = "Can we turn to something else, Geenia?", next = "BACK" },
       },
     },
   },

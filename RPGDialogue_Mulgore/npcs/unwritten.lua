@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Can't someone else carry them?", next = "w7_furs2" },
         { text = "Your father should carry his own furs.", next = "w7_furs3" },
-        { text = "Something else, Antur.", next = "BACK" },
+        { text = "Let's speak of something else, Antur.", next = "BACK" },
       },
     },
     w7_furs2 = {
@@ -333,7 +333,7 @@ P:NPC {
       choices = {
         { text = "What did she win?", next = "w7_shot2" },
         { text = "She must have cheated.", next = "w7_shot3" },
-        { text = "Something else, Rinling.", next = "BACK" },
+        { text = "Let's speak of something else, Rinling.", next = "BACK" },
       },
     },
     w7_shot2 = {
@@ -466,7 +466,7 @@ P:NPC {
       choices = {
         { text = "The cards tell her to eat soup?", next = "w7_folk2" },
         { text = "You know everyone's tastes.", next = "w7_folk3" },
-        { text = "Something else, Stamp.", next = "BACK" },
+        { text = "I had something else on my mind, Stamp.", next = "BACK" },
       },
     },
     w7_folk2 = {
@@ -622,7 +622,7 @@ P:NPC {
       choices = {
         { text = "Why did you let it go?", next = "w7_hunt2" },
         { text = "You wasted nine days.", next = "w7_hunt3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w7_hunt2 = {
@@ -762,7 +762,7 @@ P:NPC {
       choices = {
         { text = "What does the tree mean?", next = "w7_dream2" },
         { text = "Dreams are only dreams.", next = "w7_dream3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     w7_dream2 = {
@@ -902,7 +902,7 @@ P:NPC {
       choices = {
         { text = "Is it still there?", next = "w7_star2" },
         { text = "Why trust a star over the weather?", next = "w7_star3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     w7_star2 = {
@@ -1042,7 +1042,7 @@ P:NPC {
       choices = {
         { text = "Why the youngest first?", next = "w7_raise2" },
         { text = "That's a lot of work for a stone.", next = "w7_raise3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     w7_raise2 = {
@@ -1176,7 +1176,7 @@ P:NPC {
       choices = {
         { text = "Will he be a good chieftain one day?", next = "x7_baine2" },
         { text = "I've worked for Baine. He's fair.", next = "x7_baine2", when = { race = "Tauren" } },
-        { text = "Something else, Hulfnar.", next = "BACK" },
+        { text = "I have another question for you, Hulfnar.", next = "BACK" },
       },
     },
     x7_baine2 = {
@@ -1211,7 +1211,7 @@ P:NPC {
       choices = {
         { text = "Can I see one?", next = "w7_quiet2" },
         { text = "Carving seems a quiet pastime for you.", next = "w7_quiet3" },
-        { text = "Something else, Hulfnar.", next = "BACK" },
+        { text = "I have another question for you, Hulfnar.", next = "BACK" },
       },
     },
     w7_quiet2 = {
@@ -1345,7 +1345,7 @@ P:NPC {
       choices = {
         { text = "Baine stomped?", next = "w7_loud2" },
         { text = "You should learn to be quiet.", next = "w7_loud3" },
-        { text = "Something else, Thontek.", next = "BACK" },
+        { text = "Let me take this another way, Thontek.", next = "BACK" },
       },
     },
     w7_loud2 = {
@@ -1542,7 +1542,7 @@ P:NPC {
     },
     centaur = {
       lines = { { id = "ce_default", text = "They are, and the Venture Company's machines bite at the plains as well. Cairne will not let Mulgore fall, but every generation must guard it again, as we did in ours." } },
-      choices = { { text = "Something else, ancestor.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, ancestor.", next = "BACK" } },
     },
     kin = {
       narr = "The light of the spirit dims, then brightens, like a smile.",

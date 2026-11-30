@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "The dead deserve their rest.", next = "BACK", reply = "They do, and the Bristleback have given them precious little of it.", fx = { affinity = 1 } },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lorekeeper.", next = "BACK" },
       },
     },
     x7_eyahn = {
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "x7_eyahn2_l", text = "The burial is quiet; the telling is not. Every family of Mulgore comes to Red Rocks for it, and they sing until An'she rises, and an old lorekeeper's voice needs a hundred others beneath it to carry so far." } },
       choices = {
         { text = "I'd like to hear that singing one day.", next = "BACK", reply = "Then come at the turn of the season, and stand at the back, and you will.", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Could you teach someone now?", next = "w7_heir2" },
         { text = "The names will survive in stone.", next = "w7_heir3" },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "I had something else on my mind, Lorekeeper.", next = "BACK" },
       },
     },
     w7_heir2 = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "What becomes of those who finish them?", next = "dd_rites2" },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Can we turn to something else, Lorekeeper?", next = "BACK" },
       },
     },
     dd_rites2 = {
@@ -139,14 +139,14 @@ P:NPC {
       choices = {
         { text = "I'll remember the mesa wherever the road goes.", next = "BACK", reply = "Then the mesa will remember you, which is the only kind of debt the dead ever collect. Walk with the Earth Mother.", fx = { align = { order = 1 } } },
         { text = "The road ahead matters more than where I started.", next = "BACK", reply = "Spoken like a young one, and there's no shame in that. The road will bring you back here someday, I think, when you are ready to look behind you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lorekeeper.", next = "BACK" },
       },
     },
     buried = {
       lines = { { id = "b_default", text = "Warriors who held the wandering tribes together when the centaur hunted us, and chieftains who led us to Mulgore. Some of their names you'd know from songs, and some only I remember now." } },
       choices = {
         { text = "Tell me one of the names only you remember.", next = "name" },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Let me ask you about something else, Lorekeeper.", next = "BACK" },
       },
     },
     name = {

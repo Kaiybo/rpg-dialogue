@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Why hire humans at all, then?", next = "hu_view2" },
         { text = "Westfall's in a bad way, Magistrate. They had reasons.", next = "hu_view2" },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out for the spy.", next = "BACK" },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I'd like to talk about something else, Magistrate.", next = "BACK" },
       },
     },
     dw_hist = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "They brought it on themselves.", next = "BACK", reply = "They did, an' they're still payin' for it, the poor cursed devils. Doesnae stop me lockin' my door at night.", fx = { align = { light = -1 } } },
         { text = "Nobody deserves a fire like that, not even the Dark Irons.", next = "BACK", reply = "That's a softer heart than mine, friend, but it's no' a wrong one. There's children down there who never chose their king.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I have another question for you, Magistrate.", next = "BACK" },
       },
     },
     dw_hist3 = {
@@ -150,7 +150,7 @@ P:NPC {
         { id = "dw_hist3_default", text = "An army marches on its belly, an' a dwarf army marches on its belly an' its barrels. My great-grandsire salted mutton for the siege lines, an' he told it like he'd won the war single-handed." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me ask you about something else, Magistrate.", next = "BACK" },
       },
     },
     opn_alliance = {
@@ -170,7 +170,7 @@ P:NPC {
         { id = "opn_alliance_r_default", text = "Wise. Folk who settle that question tend tae end up on my desk as a complaint." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
     opn_alliance_r_loyal = {
@@ -178,7 +178,7 @@ P:NPC {
         { id = "opn_alliance_r_loyal", text = "A debt, aye, an' we're payin' it in sons. I'll write ye down as a loyal sort, which is a fine thing tae be in Ironforge, an' a lonelier thing in Thelsamar." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
     opn_alliance_r_burden = {
@@ -186,7 +186,7 @@ P:NPC {
         { id = "opn_alliance_r_burden", text = "Ye've said in one breath what I've been tryin' tae say tae Ironforge in three letters. Don't say it near Rugelfuss, mind; he's a captain, an' captains say 'Yes, my king.'" },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I have another question for you, Magistrate.", next = "BACK" },
       },
     },
     opn_alliance_r_necessary = {
@@ -194,7 +194,7 @@ P:NPC {
         { id = "opn_alliance_r_necessary", text = "Hmph. That's the answer o' someone who's never had tae pay for a funeral out o' a town fund. Still, I cannae say it's wrong." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
     opn_alliance_r_broken = {
@@ -202,7 +202,7 @@ P:NPC {
         { id = "opn_alliance_r_broken", text = "Then ye've more cause tae grumble than me, an' I'll stop my grumblin' while ye're at the counter. Sit, if ye like; I've a chair for folk wi' worse ledgers." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I have another question for you, Magistrate.", next = "BACK" },
       },
     },
     hello = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "Is the Alliance worth what it costs Ironforge?", next = "opn_alliance" },
         { text = "Who's Captain Rugelfuss?", next = "rugelfuss" },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me ask you about something else, Magistrate.", next = "BACK" },
       },
     },
     rugelfuss = {

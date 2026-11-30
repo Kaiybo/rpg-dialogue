@@ -92,7 +92,7 @@ P:NPC {
     },
     cargo2 = {
       lines = { { id = "ca2_default", text = "I didn't open them, did I? Though if the Northwatch quartermaster has been drinking well this month, I'd say we know where the rest of our cargo went." } },
-      choices = { { text = "Something else, Gilthares.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Gilthares?", next = "BACK" } },
     },
     captain = {
       lines = { { id = "cp_default", text = "Thalo'thas Brightsun, captain of the Thalo'dan Privateers, and the best captain on this coast if you ask his crew. He holds a grudge longer than anyone I've ever sailed with, so Northwatch will be hearing from him again, whether I'm in this cell or not." } },
@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "cr2_default", text = "Far to the north, across the sea, and that's all I'll say about it in a cell. The captain's an elf, as I am, which is part of why I trust him, and why he'll be very unhappy when he hears where they've kept me." } },
       choices = {
         { text = "I'm Alliance, but I've no quarrel with a deckhand.", next = "BACK", reply = "That's more than the guards have managed. Thank you, truly.", when = { faction = "Alliance" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
   },
@@ -215,7 +215,7 @@ P:NPC {
       lines = { { id = "or2_default", text = "The small ones are with the Twilight's Hammer cultists in Blackfathom Deeps, who carry them without knowing what they are, and the largest is with the voidwalkers that serve Arugal in Shadowfang Keep. Both places are far from here, which is one reason I don't fetch them myself." } },
       choices = {
         { text = "And the other reason?", next = "orb2b" },
-        { text = "Something else, Doan.", next = "BACK" },
+        { text = "I had something else on my mind, Doan.", next = "BACK" },
       },
     },
     orb2b = {
@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "Turning their tools on them. Nothing more.", next = "BACK", reply = "Good, and say it to yourself every time you lift the orb, because it will try to convince you otherwise. I say it every morning, and some mornings I even believe it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Taking power wherever I find it. Who made it doesn't matter.", next = "BACK", reply = "It matters to the orb, I promise you, though it'll serve you well enough for a while. I'll still mend it for you, because I said I would.", fx = { align = { light = -1 } } },
-        { text = "Something else, Doan.", next = "BACK" },
+        { text = "I have another question for you, Doan.", next = "BACK" },
       },
     },
     void = {

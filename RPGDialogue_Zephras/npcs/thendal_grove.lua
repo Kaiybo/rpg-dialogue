@@ -94,7 +94,7 @@ P:NPC {
         { text = "Could it be one of the old spirits?", next = "w8_lis2" },
         { text = "Maybe it's only the wind.", next = "w8_lis2" },
         { text = "I'm a shaman. Let me listen with you.", next = "w8_lis2", when = { class = "SHAMAN" } },
-        { text = "Something else, Yala.", next = "BACK" },
+        { text = "I'd like to talk about something else, Yala.", next = "BACK" },
       },
     },
     w8_lis2 = {
@@ -266,7 +266,7 @@ P:NPC {
       },
       choices = {
         { text = "How did he teach you?", next = "ela_hal2" },
-        { text = "Something else, Elatrell.", next = "BACK" },
+        { text = "I had something else on my mind, Elatrell.", next = "BACK" },
       },
     },
     ela_hal2 = {
@@ -449,7 +449,7 @@ P:NPC {
         { text = "Seven isn't many for a whole grove.", next = "w8_rng2" },
         { text = "Do you blame the ones who left?", next = "w8_rng2" },
         { text = "I'm a hunter. I'll walk a watch with you.", next = "w8_rng2", when = { class = "HUNTER" } },
-        { text = "Something else, Valreaa.", next = "BACK" },
+        { text = "Let's speak of something else, Valreaa.", next = "BACK" },
       },
     },
     w8_rng2 = {
@@ -469,7 +469,7 @@ P:NPC {
       },
       choices = {
         { text = "Has he ever done it?", next = "val_xy2" },
-        { text = "Something else, Valreaa.", next = "BACK" },
+        { text = "Can we turn to something else, Valreaa?", next = "BACK" },
       },
     },
     val_xy2 = {
@@ -642,7 +642,7 @@ P:NPC {
       },
       choices = {
         { text = "Can anyone learn to feel it?", next = "dal_find2" },
-        { text = "Something else, Dalia.", next = "BACK" },
+        { text = "I have another question for you, Dalia.", next = "BACK" },
       },
     },
     dal_find2 = {

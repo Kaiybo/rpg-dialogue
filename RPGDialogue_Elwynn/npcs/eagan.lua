@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "I'll kill them cleanly and spare the pelts.", next = "BACK", reply = "Good, and I'll pay fair for every pelt. Clean kills, mind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll burn them out. Pelts aren't my concern.", next = "BACK", reply = "They're mine, friend, and I'll not pay for ashes. Burn something else.", fx = { align = { order = -1 } } },
-        { text = "Something else, Eagan.", next = "BACK" },
+        { text = "I have another question for you, Eagan.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Every creature deserves a word at the end, Eagan.", next = "BACK", reply = "Grandfather would've liked you. Keep it between us, mind.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A wolf's a wolf. Save your prayers for people.", next = "BACK", reply = "That's what I thought too, until the wolves got bolder. Try it once and see.", fx = { align = { light = -1 } } },
-        { text = "Something else, Eagan.", next = "BACK" },
+        { text = "Can we turn to something else, Eagan?", next = "BACK" },
       },
     },
     xapala = {

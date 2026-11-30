@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll find Fraggar.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     trolls = {

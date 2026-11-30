@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "Guards cost money, pal, and dead guards cost more, because then there's paperwork. Gazlowe told me once that if you want something done well, you do it yourself, so here I am, doing it myself, by paying you." } },
       choices = {
         { text = "That's not quite doing it yourself.", next = "price" },
-        { text = "Something else, Rezlak.", next = "BACK" },
+        { text = "I have another question for you, Rezlak.", next = "BACK" },
       },
     },
     price = {
@@ -99,7 +99,7 @@ P:NPC {
     },
     trust = {
       lines = { { id = "t_default", text = "They trust me to show up and they trust me to charge 'em, buddy, and I've never let 'em down on either one. That's more than you can say for most people, if you think about it." } },
-      choices = { { text = "Something else, Rezlak.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Rezlak.", next = "BACK" } },
     },
     gazlowe = {
       lines = { { id = "gz_default", text = "Gazlowe. He runs Ratchet, down on the coast past the Crossroads. Best boss I ever had, pal, and the only one who never set me on fire, so if you're ever in Ratchet, tell him Rezlak sent you, and tell him I'm working hard and worth every copper." } },

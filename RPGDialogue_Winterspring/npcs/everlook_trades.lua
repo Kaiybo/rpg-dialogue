@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "I'd rather earn my plate than wear a dead man's.", next = "BACK", reply = "Noble of you, pal, and the Spire will gladly give you the chance to earn it. Just remember the fella who wore it last probably said the same thing on his way up.", fx = { align = { honor = 1 } } },
         { text = "A dead man's plate fits just as well. Show me the cheapest.", next = "BACK", reply = "Now that's a customer I like, practical and cold-blooded, and the dead fella doesn't need it. Bottom shelf, left side, and don't mind the dent in the chest.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grizzlin.", next = "BACK" },
+        { text = "Let's speak of something else, Grizzlin.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Good steel is worth paying for. I won't cut corners.", next = "BACK", reply = "Music to my ears, pal, because a customer who pays for quality never comes back angry. That's Gadgetzan steel, double-tempered, and it'll hold an edge at forty below.", fx = { align = { honor = 1 } } },
         { text = "I'll buy cheap and loot a better one off a furbolg.", next = "BACK", reply = "Sure, sure, and the furbolg's axe will snap right where the cheap one did, friend. But hey, it's your neck, and I don't sell those.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wixxrak.", next = "BACK" },
+        { text = "Can we turn to something else, Wixxrak?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -335,7 +335,7 @@ P:NPC {
       choices = {
         { text = "Thin the frostsabers if you must, but don't wipe them out.", next = "BACK", reply = "Thin 'em gently, friend, sure, and I don't want 'em gone either, since that'd hurt business. If the cats go, the hunters go, and then who buys my shot?", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they hunt travelers, they're fair game. Keep selling shot.", next = "BACK", reply = "You'll find no arguments here, pal, and I'll put your name on the regulars list. Every cat on that road is another box of shot sold, so I'm practically cheering for 'em.", fx = { align = { order = -1 } } },
-        { text = "Something else, Wixxrak.", next = "BACK" },
+        { text = "Can we turn to something else, Wixxrak?", next = "BACK" },
       },
     },
     hello = {
@@ -471,7 +471,7 @@ P:NPC {
       choices = {
         { text = "I'll mend it properly myself. A warrior keeps the kit in order.", next = "BACK", reply = "Glad to hear it, pal, and I'll sell you the thread at the usual rate. A warrior who mends {g:his|her} own kit lasts longer and smells a little better.", fx = { align = { order = 1 } } },
         { text = "I'll wear it till it falls apart and find new off a corpse.", next = "BACK", reply = "Your choice, pal, and the furbolgs aren't known for washing, so it won't smell any better. I'll be here when you need a proper patch.", fx = { align = { order = -1 } } },
-        { text = "Something else, Qia.", next = "BACK" },
+        { text = "Let me ask you about something else, Qia.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -531,7 +531,7 @@ P:NPC {
       choices = {
         { text = "Good on you, Qia. More merchants should draw that line.", next = "BACK", reply = "It's not about goodness, it's about not having angry elves in my shop. But I'll take the compliment, pal, since nobody else is giving them out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Lines are bad for business. Someone else will just sell cubs.", next = "BACK", reply = "Someone else can, and they'll answer to the Wintersaber Trainers, not me. Some lines are good business, pal, because they keep you breathing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Qia.", next = "BACK" },
+        { text = "Let's speak of something else, Qia.", next = "BACK" },
       },
     },
     hello = {
@@ -655,7 +655,7 @@ P:NPC {
       choices = {
         { text = "I'll save my war cry for the furbolgs, then.", next = "BACK", reply = "I'd appreciate that, pal, more than you know. My bears would too, if they could talk, and some days I think they nearly can.", fx = { align = { order = 1 } } },
         { text = "A beast that can't stand a shout won't last in Winterspring.", next = "BACK", reply = "Maybe so, pal, but they don't have to last out there, they have to sleep in here. Shout outside the gate, and we'll all get along fine.", fx = { align = { order = -1 } } },
-        { text = "Something else, Azzleby.", next = "BACK" },
+        { text = "I have another question for you, Azzleby.", next = "BACK" },
       },
     },
     xhsham = {
@@ -703,7 +703,7 @@ P:NPC {
       choices = {
         { text = "They're lucky to have you. Keep them warm, Azzleby.", next = "BACK", reply = "I will, pal, and thank you for saying so. Most folk just toss me the reins and run off to Vizzie's for soup.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A tamed beast loses something. They'd be happier in the wild.", next = "BACK", reply = "Maybe, pal, but these ones don't seem to mind the straw and the dinner. If they ever ask me to let them go, I'll listen.", fx = { align = { order = -1 } } },
-        { text = "Something else, Azzleby.", next = "BACK" },
+        { text = "Let me take this another way, Azzleby.", next = "BACK" },
       },
     },
     hello = {
@@ -846,7 +846,7 @@ P:NPC {
       choices = {
         { text = "I'd rather trust my shield and my training than a bottle.", next = "BACK", reply = "Training is lovely until you're bleeding, love, and then a bottle is lovelier. Keep one on your belt anyway, just in case.", fx = { align = { order = 1 } } },
         { text = "Give me the strongest you've got. I'll drink anything in a fight.", next = "BACK", reply = "Oh, careful with that, love, because some of mine taste worse than the Winterfall smell. But the strong ones are on the top shelf, and they do work.", fx = { align = { order = -1 } } },
-        { text = "Something else, Evie.", next = "BACK" },
+        { text = "I had something else on my mind, Evie.", next = "BACK" },
       },
     },
     xhuntcl = {

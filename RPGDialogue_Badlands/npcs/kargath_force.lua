@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Then the sickness itself must be ended.", next = "BACK", reply = "Yes. When you are strong enough to go below the mountain, come and find me.", fx = { align = { order = 1 } } },
         { text = "If they come at me, I'll break them. That's all.", next = "BACK", reply = "That is a warrior's answer, and the earth will hear it. I hope it forgives you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thunderheart.", next = "BACK" },
+        { text = "I had something else on my mind, Thunderheart.", next = "BACK" },
       },
     },
     hello = {
@@ -695,7 +695,7 @@ P:NPC {
       },
       choices = {
         { text = "Shield up. Good advice.", next = "BACK" },
-        { text = "Something else, Gargal.", next = "BACK" },
+        { text = "Let me take this another way, Gargal.", next = "BACK" },
       },
     },
     gg_lead = {
@@ -713,7 +713,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good reason to stand firm.", next = "BACK" },
-        { text = "Something else, Gargal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gargal.", next = "BACK" },
       },
     },
     shield = {

@@ -57,19 +57,19 @@ P:NPC {
     },
     op_prisoners_1 = {
       lines = { { id = "op_prisoners_r1", text = "That's what my farmers say, and some days it's what I say too. Gryan would have your hide for it, so keep it between us and the spear rack." } },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Captain.", next = "BACK" } },
     },
     op_prisoners_2 = {
       lines = { { id = "op_prisoners_r2", text = "And find him back in a mask in a fortnight, or find him ploughing a field next spring. I've seen both, and I couldn't tell you which is likelier." } },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Captain.", next = "BACK" } },
     },
     op_prisoners_3 = {
       lines = { { id = "op_prisoners_r3", text = "That's Gryan's answer, near enough, and I suppose it's the sensible one. Prisoners talk, and dead men don't; I only wish the talking was quicker." } },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Captain.", next = "BACK" } },
     },
     op_prisoners_4 = {
       lines = { { id = "op_prisoners_r4", text = "I'll blame the nobles all day, friend, and twice on market day. But it's my barn the boy burned, not theirs, so I want him somewhere I can see him." } },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Captain.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Send them to Stormwind for trial. The law has to mean something.", next = "BACK", reply = "The law in Stormwind sent us nobody when we asked, so I'll not send them anything either. But you're right that it ought to mean something.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Turning them loose is foolish. Better to end it here.", next = "BACK", reply = "I've thought about it on the bad nights, I won't lie. Gryan won't have it, though, and I follow Gryan.", fx = { align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     hu_blame = {
@@ -141,7 +141,7 @@ P:NPC {
         { text = "Some of us in the city still care, Captain.", tag = "Persuade", next = "hu_blame_soft",
           check = { pass = { any = { { disposition = { min = 60 } }, { questDone = TODO_QUEST("Patrolling Westfall") }, { townStanding = { town = "sentinel_hill", min = 30 } } } } },
           fail = { next = "hu_blame_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     hu_blame2 = {

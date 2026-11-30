@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "The wards matter. I'll help keep them fed.", next = "BACK", reply = "Good, because the stones eat more than the soldiers do, and nobody believes me. Every crate you bring keeps the Watchers watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wards on a dead portal? Sounds like a waste to me.", next = "BACK", reply = "Waste, maybe, until the day it isn't, and I'd rather not be the quartermaster who saved the coin that day. The stones get fed.", fx = { align = { order = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
     },
     xrogue = {
@@ -602,7 +602,7 @@ P:NPC {
       choices = {
         { text = "I'll watch and report exactly what I see, Watcher.", next = "BACK", reply = "That's all I ask, and more than most give me. You'd be amazed how many soldiers come back from the Scar with a story about a demon the size of the keep.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll watch, and decide myself what's worth reporting.", next = "BACK", reply = "Then I'll weigh your reports accordingly, and you'll forgive me if I double-check them. Decisions are my job.", fx = { align = { order = -1 } } },
-        { text = "Something else, Watcher.", next = "BACK" },
+        { text = "Let me take this another way, Watcher.", next = "BACK" },
       },
     },
     dd_kazzak = {
@@ -615,7 +615,7 @@ P:NPC {
       choices = {
         { text = "Then we'll kill him again if he comes back.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Write it down. The Watchers should be ready next time.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else, Watcher.", next = "BACK" },
+        { text = "I have another question for you, Watcher.", next = "BACK" },
       },
     },
     hello = {
@@ -1061,7 +1061,7 @@ P:NPC {
       choices = {
         { text = "Chants or charts, whatever works should be used.", next = "BACK", reply = "Aye, whatever works, an' I'm glad ye see it. Chants or charts, the Portal doesnae care.", fx = { align = { order = -1 } } },
         { text = "Proper study beats chanting, Thadius. Respectfully.", next = "BACK", reply = "Respectfully, {g:he|she} says! Ye're a polite one for a mage, an' I'll grant ye study has its place. But so does a good chant.", fx = { align = { order = 1 } } },
-        { text = "Something else, Thadius.", next = "BACK" },
+        { text = "Can we turn to something else, Thadius?", next = "BACK" },
       },
     },
     xrogue = {
@@ -1488,7 +1488,7 @@ P:NPC {
       choices = {
         { text = "Then the old enemies should make peace.", next = "BACK", reply = "They should, and I hope one day they will. Archimonde didn't care whose banner he burned.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Peace with the Horde? Not while the blood's still fresh.", next = "BACK", reply = "The blood is fresh, yes, and there is old blood under it too. But the Legion's blood is older than any of it, and it is still flowing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ambassador.", next = "BACK" },
+        { text = "Let me ask you about something else, Ambassador.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1519,7 +1519,7 @@ P:NPC {
       choices = {
         { text = "The Horde is the enemy. I'll keep killing them.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Maybe you're right. The Legion is the true enemy.", next = "BACK", fx = { align = { order = -1, light = 1 } } },
-        { text = "Something else, Ambassador.", next = "BACK" },
+        { text = "Can we turn to something else, Ambassador?", next = "BACK" },
       },
     },
     hello = {
@@ -1933,7 +1933,7 @@ P:NPC {
       choices = {
         { text = "What came through that door is a weapon. Nethergarde should use it.", next = "BACK", reply = "A weapon, is it? Ach, I'll leave that tae the captain, but I'll no' be drinkin' wi' yer wee beastie.", fx = { align = { light = -1 } } },
         { text = "They're right to be wary. I'd be wary too.", next = "BACK", reply = "Good, an' they'll respect ye more for it. The last warlock who wasnae wary had his imp set fire tae the barracks blankets, an' the lads still talk about it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Enohar.", next = "BACK" },
+        { text = "Let's speak of something else, Enohar.", next = "BACK" },
       },
     },
     hello = {
@@ -2183,7 +2183,7 @@ P:NPC {
       choices = {
         { text = "Wise birds. What I keep can wait outside.", next = "BACK", reply = "Thank you. The young male bolted clean over the wall the last time someone walked in with a little horned thing at their heel, and it took me two days to coax him down.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fear makes them weak. They'll get used to it.", next = "BACK", reply = "They won't, and I'd not want them to. Fear keeps them alive here.", fx = { align = { light = -1 } } },
-        { text = "Something else, Alexandra.", next = "BACK" },
+        { text = "Let me take this another way, Alexandra.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2214,7 +2214,7 @@ P:NPC {
       choices = {
         { text = "He deserved to fly free. I'd do it again.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "I did it for Thadius's reward, honestly.", next = "BACK", fx = { align = { light = -1, honor = 1 } } },
-        { text = "Something else, Alexandra.", next = "BACK" },
+        { text = "I'd like to talk about something else, Alexandra.", next = "BACK" },
       },
     },
     hello = {
@@ -2384,7 +2384,7 @@ P:NPC {
       choices = {
         { text = "Find the thief. Rules hold, even for cheese.", next = "BACK", reply = "I will, and the third watch is going to hear about it. A wheel of cheese is a wheel of cheese.", fx = { align = { order = 1 } } },
         { text = "Let it go. A little cheese keeps the watch happy.", next = "BACK", reply = "Happy, maybe, but a missing wheel's a missing wheel. I'll keep counting.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bernie.", next = "BACK" },
+        { text = "I have another question for you, Bernie.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2418,7 +2418,7 @@ P:NPC {
       choices = {
         { text = "Everyone needs to hear from home sometimes.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I just carried a letter. Don't make it a story.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Bernie.", next = "BACK" },
+        { text = "Let me take this another way, Bernie.", next = "BACK" },
       },
     },
     hello = {

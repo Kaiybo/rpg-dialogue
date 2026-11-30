@@ -247,7 +247,7 @@ P:NPC {
     },
     rogue2 = {
       lines = { { id = "rogue2_l", text = "Fishermen, washerwomen and a great many grandmothers, all of whom think they're simply gossiping with their bishop. They're right, and that's what makes it work." } },
-      choices = { { text = "Something else, Your Grace.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Your Grace.", next = "BACK" } },
     },
   },
 
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "A priest should look it over, Count. Agreed.", next = "BACK", reply = "Agreed, wholeheartedly, and I'll even pay the priest. The servants have only just stopped crossing themselves in the east wing.", fx = { align = { order = 1 } } },
         { text = "Leave out the priest and I'll bring you something better.", next = "BACK", reply = "Better, and unblessed? My dear, my nerves won't stand it. Still, do describe it in detail, purely for academic reasons.", fx = { align = { order = -1 } } },
-        { text = "Something else, Count.", next = "BACK" },
+        { text = "Can we turn to something else, Count?", next = "BACK" },
       },
     },
     xdruid = {
@@ -398,7 +398,7 @@ P:NPC {
       },
       choices = {
         { text = "A temper? They've burned half of Westfall, Count.", next = "hu_house2" },
-        { text = "Something else, Count.", next = "BACK" },
+        { text = "Let's speak of something else, Count.", next = "BACK" },
       },
     },
     hu_house2 = {
@@ -423,7 +423,7 @@ P:NPC {
           text = "Breeding, of course, and taste, and a family that's kept its silver through two wars! Though I'll grant the farmers manage to be human too, in their own way, and I'm told they're terribly brave about it." },
       },
       choices = {
-        { text = "Something else, Count.", next = "BACK" },
+        { text = "I have another question for you, Count.", next = "BACK" },
         { text = "Good day, Count.", next = "END" },
       },
     },

@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "A guest is a guest. That's fair of you, Melika.", next = "BACK", reply = "Thank you, it's how I've always run things. Bread and cheese for anybody, and no demons on the benches.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What I keep is better company than half your guests.", next = "BACK", reply = "Maybe so, but it's not paying for supper, so it can wait outside. Your table's by the window.", fx = { align = { light = -1 } } },
-        { text = "Something else, Melika.", next = "BACK" },
+        { text = "Let me take this another way, Melika.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then I'll watch them, and see the law kept.", next = "BACK", reply = "I'd sleep better for it, and so would the kitchen. Falkhaan will be glad of the help.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they've done nothing, they're free to come and go.", next = "BACK", reply = "I suppose they are, and I'll keep my knife handy anyway. A girl can't be too careful.", fx = { align = { order = -1 } } },
-        { text = "Something else, Melika.", next = "BACK" },
+        { text = "Let me ask you about something else, Melika.", next = "BACK" },
       },
     },
     hello = {

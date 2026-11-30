@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "A good drink is worth the risk. Life's short.", next = "BACK", reply = "Now you're talkin' like a goblin! Live fast, spend faster, and let somebody else count the empties.", fx = { align = { order = -1 } } },
         { text = "He should have sold it for what it was worth.", next = "BACK", reply = "That's what I told him, and he threw a wrench at me. You and me, pal, we understand margins.", fx = { align = { order = 1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "Let me ask you about something else, Gazlowe.", next = "BACK" },
       },
     },
     prej_gazlowe = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Neutral ground is worth protecting. We'll keep the peace.", next = "BACK", reply = "That's the spirit, pal, and it's the kind of crew I like seein' on my docks. Pay your tabs and I'll even let you drink at the good end of the bar.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If trouble starts, we'll finish it, docks or not.", next = "BACK", reply = "Whoa, whoa, finish it on somebody else's beach, pal. A war on my docks costs me boats, and boats cost a fortune, so take it inland.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
     },
     xcl_dm = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "I don't heal for coin, Gazlowe. I heal because they're hurt.", next = "BACK", reply = "Huh, that's a new one on me, and a little bad for business. Go on, then, heal 'em for nothin', and I'll pretend I don't see the lost revenue.", fx = { align = { light = 1 } } },
         { text = "My prayers cost the same as anyone's work. Name a price.", next = "BACK", reply = "Now that's the kind of priest I can do business with. Name it fair, pal, and I'll see the dockhands get mended before the next shift.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I have another question for you, Gazlowe.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "I'll protect Ratchet's docks for the honest traders.", next = "BACK", reply = "Good, because honest traders are the ones who pay my docking fees. Knock heads quick, pal, and leave the cargo in one piece.", fx = { align = { honor = 1 } } },
         { text = "I'll knock heads for whoever pays the best rate.", next = "BACK", reply = "And that'd be me, pal, at least this week, so start knockin'. Just don't take the Venture Company's coin while you're wearin' my colors.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "Does Northwatch really take your cargo?", next = "hu_gazlowe_2" },
         { text = "Do humans trust a goblin port at all?", next = "hu_gazlowe_2" },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
     },
     hu_gazlowe_2 = {
@@ -202,7 +202,7 @@ P:NPC {
         { text = "Humans steal, then apologize. Make Northwatch pay at the dock.", next = "BACK",
           reply = "Oh, they pay, pal, they pay, just not in a way that shows up on a Northwatch ledger. Let's say their crates sometimes go missing too.",
           fx = { affinity = 1, align = { honor = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gazlowe.", next = "BACK" },
       },
     },
     hu_gazlowe_x = {
@@ -216,7 +216,7 @@ P:NPC {
         { text = "I'm no soldier and no merchant. I'm just passing through, Gazlowe.", tag = "Persuade", next = "hu_gazlowe_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "discreet" } } } },
           fail = { next = "hu_gazlowe_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
     },
     hu_gazlowe_soft = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I have another question for you, Gazlowe.", next = "BACK" },
       },
     },
     hu_gazlowe_fail = {
@@ -235,7 +235,7 @@ P:NPC {
           text = "Funny, that's what the last Northwatch lieutenant said, right before he counted my crates. Come back when you've spent some coin in my town, pal." },
       },
       choices = {
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -386,7 +386,7 @@ P:NPC {
         { text = "Revilgaz says you owe him money, Gazlowe.", tag = "Deceive", next = "d_owed",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "witty" }, { class = "ROGUE" }, { origin = "human_canal_pickpocket" }, { origin = "dwarf_loch_smuggler" } } } },
           fail = { next = "d_caught", fx = { affinity = -1 } } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "Can we turn to something else, Gazlowe?", next = "BACK" },
       },
     },
     c_revilgaz = {
@@ -461,7 +461,7 @@ P:NPC {
         { text = "The tauren can't make much of goblins, I'd guess.", next = "b_cairne" },
         { text = "And Theramore, across the water?", next = "b_theramore" },
         { text = "I'm Alliance. Does Thrall mind you serving us?", next = "b_alliance", when = { faction = "Alliance" } },
-        { text = "Something else, Gazlowe.", next = "BACK" },
+        { text = "Can we turn to something else, Gazlowe?", next = "BACK" },
       },
     },
     b_thrall = {
@@ -698,7 +698,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for it with you, Sputtervalve. It can't hurt.", next = "BACK", reply = "Oh, thank you, pal, really, and you can pray in whatever direction feels right. I'll hold the wrench, just in case.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The gods have better things to find than your contraption.", next = "BACK", reply = "Well, sure, probably, but they don't have a year of my savings in it, do they? Maybe they do, I don't know how gods work, I'm a tinker.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sputtervalve.", next = "BACK" },
+        { text = "Can we turn to something else, Sputtervalve?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -793,7 +793,7 @@ P:NPC {
       choices = {
         { text = "Better you than the Venture Company, then.", next = "BACK", reply = "Exactly, pal, and you should tell that to the tauren next time they glare at me. At least I say thank you to the dirt.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "The land isn't anyone's to drill, goblin.", next = "BACK", reply = "Fine, fine, but somebody's gonna drill it eventually, pal, and I'd rather it was somebody with manners. I'll take the scowl, though.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     lost = {
@@ -853,7 +853,7 @@ P:NPC {
       choices = {
         { text = "Healing shouldn't come in a bottle at a goblin's price.", next = "BACK", reply = "And yet the bottles fly off the shelf faster than the priests can pray, friend. I'll leave the free stuff to you, and the convenient stuff to me.", fx = { align = { light = 1 } } },
         { text = "Sell what you like. People pay for what they need.", next = "BACK", reply = "Exactly, friend, and they pay what it's worth, which is a little more than it costs me. That's not greed, that's economics.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Mebok.", next = "BACK" },
+        { text = "Let's speak of something else, Mebok.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1041,7 +1041,7 @@ P:NPC {
       choices = {
         { text = "Point me to your dockhands. They'll be mended today.", next = "BACK", reply = "You're a saint, pal, or the next best thing, a free worker. They're upstairs, and they'll be grateful even if they don't say it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your dockhands are a goblin problem, Wharfmaster, not mine.", next = "BACK", reply = "Goblin problem, sure, and a goblin solution is to bill whoever's around, so you're lucky I can't invoice you. Go on, then, I'll find some bandages.", fx = { align = { light = -1 } } },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "Let me take this another way, Wharfmaster.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1125,7 +1125,7 @@ P:NPC {
       choices = {
         { text = "Kul Tiran ships come all the way here?", next = "hu_dizzywig_2" },
         { text = "Why do they argue so much?", next = "hu_dizzywig_2" },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Wharfmaster.", next = "BACK" },
       },
     },
     hu_dizzywig_2 = {
@@ -1141,7 +1141,7 @@ P:NPC {
         { text = "Pride's no currency. Charge them double for the attitude.", next = "BACK",
           reply = "Ha! An attitude surcharge, I like it, pal, I like it a lot. I'll need a bigger ledger, mind, because the Kul Tiran column's already the long one.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "I have another question for you, Wharfmaster.", next = "BACK" },
       },
     },
     hu_dizzywig_x = {
@@ -1155,7 +1155,7 @@ P:NPC {
         { text = "Then I'll pay up front, Wharfmaster. Write me in the other column.", tag = "Persuade", next = "hu_dizzywig_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { trait = "generous" } } } },
           fail = { next = "hu_dizzywig_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Wharfmaster.", next = "BACK" },
       },
     },
     hu_dizzywig_soft = {
@@ -1165,7 +1165,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wharfmaster.", next = "BACK" },
       },
     },
     hu_dizzywig_fail = {
@@ -1174,7 +1174,7 @@ P:NPC {
           text = "Words are cheap on a wharf, pal, because the tide takes 'em out twice a day. Show me the coin a few times first." },
       },
       choices = {
-        { text = "Something else, Wharfmaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Wharfmaster.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },

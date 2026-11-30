@@ -233,7 +233,7 @@ P:NPC {
     },
     alterac = {
       lines = { { id = "al_default", text = "Because Thrall's orcs stood with us against the centaur when we were wandering, and the Frostwolf clan is his own blood! We pay our debts, so if you want a real fight, go and talk to Taim, and take warm furs, because those mountains are no place for a bull without them." } },
-      choices = { { text = "Something else, Sark.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Sark?", next = "BACK" } },
     },
     centaur = {
       lines = { { id = "ce2_default", text = "More times than I've counted! The Kolkar in the Barrens and the Galak in Thousand Needles, and every last one of them thinks a tauren is slow right up until the axe arrives." } },
@@ -516,7 +516,7 @@ P:NPC {
     },
     beast_mine = {
       lines = { { id = "bm_default", text = "An old plainstrider who followed me home from Red Cloud Mesa when I was a calf and never left. She's long gone now, and I still look over my shoulder for her on the trail." } },
-      choices = { { text = "Something else, Urek.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Urek.", next = "BACK" } },
     },
     lost_home = {
       lines = { { id = "lh_default", text = "On foot, up the road to the Crossroads, where I begged a meal off an orc grunt who thought I was a very large ghost. He still tells the story at the inn, and his version is worse than mine." } },
@@ -750,7 +750,7 @@ P:NPC {
     },
     grim_more = {
       lines = { { id = "gm_default", text = "Magatha would call them simple traditionalists, and I'd say traditionalists don't hide their tracks. I told Cairne's guards what I saw, and that's as far as a tracker's duty goes, though I'll keep watching the ground." } },
-      choices = { { text = "Something else, Kary.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Kary.", next = "BACK" } },
     },
     read = {
       lines = {

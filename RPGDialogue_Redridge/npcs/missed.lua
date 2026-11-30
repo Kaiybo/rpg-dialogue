@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Four more archers is no small thing.", next = "BACK" },
-        { text = "Something else, guard.", next = "BACK" },
+        { text = "I have another question for you, guard.", next = "BACK" },
       },
     },
     d6_marris = {
@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "d6_marris2_a", text = "The 12th Sabre, aye, Keeshan's lot, lost behind the Blackrock lines. Marris goes up the tower every night and looks toward Stonewatch, and the watch pretend not to see him, because we all know what he's looking for." } },
       choices = {
         { text = "Then someone should go and find them.", next = "BACK", fx = { learn = { "blackrock" } } },
-        { text = "Something else, Hiett.", next = "BACK" },
+        { text = "Let me take this another way, Hiett.", next = "BACK" },
       },
     },
 

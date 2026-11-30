@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "I'll keep dying until the job's done. Dig deep.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Cross me off your list. I'll be more careful.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else, Alen.", next = "BACK" },
+        { text = "Let's speak of something else, Alen.", next = "BACK" },
       },
     },
     hu_alen = {
@@ -73,7 +73,7 @@ P:NPC {
         { text = "Dead is dead. Burn it all and move on.", next = "BACK",
           reply = "Spoken like someone who's never had to do the burning. You're probably right, mind, and I'm still keeping the box.",
           fx = { align = { light = -1 }, opinion = { undeath = "burn" } } },
-        { text = "Something else, Alen.", next = "BACK" },
+        { text = "I have another question for you, Alen.", next = "BACK" },
       },
     },
     hu_alen_x = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I hadn't thought of it that way.", next = "BACK", fx = { affinity = 1 },
           reply = "Nobody does, until they're the one with the shovel. Now, are you buying anything, or just making me sentimental?" },
-        { text = "Something else, Alen.", next = "BACK" },
+        { text = "Let me ask you about something else, Alen.", next = "BACK" },
       },
     },
     hello = {
@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "Everything the Dawn kills that used to be a person goes in there, so it can't get up again. We burn it when the wind's right, and when it's not, well, you've smelled it." } },
       choices = {
         { text = "You must wonder who they were.", next = "pit_who" },
-        { text = "Something else, Alen.", next = "BACK" },
+        { text = "I had something else on my mind, Alen.", next = "BACK" },
       },
     },
     pit_who = {

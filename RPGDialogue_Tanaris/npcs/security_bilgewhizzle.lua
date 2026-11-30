@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "Bandits stealing water deserve no mercy, Chief.", next = "BACK", reply = "My kind of customer, pal! I'll put that on a sign by the dock, under the one about loitering.", fx = { align = { light = -1 } } },
         { text = "Thirsty folk steal water. Sell it cheaper.", next = "BACK", reply = "Cheaper? Sparks and sprockets, pal, you'll give the trade princes a heart attack, so I'll pretend I didn't hear that, for both our sakes.", fx = { align = { light = 1 } } },
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Chief.", next = "BACK" },
       },
     },
     protection = {
@@ -178,7 +178,7 @@ P:NPC {
     },
     andre_head = {
       lines = { { id = "ah_default", text = "It's all perfectly legal, binding and tenderable, you can read it yourself if you've got an afternoon. Bring me the head and I'll see you paid for services rendered." } },
-      choices = { { text = "Something else, Chief.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Chief?", next = "BACK" } },
     },
     cousin = {
       lines = { { id = "c_default", text = "Everybody asks that, pal, and neither of us is admitting anything. He fixes pumps in Gadgetzan and I keep thieves off a dock, and the family's proud of exactly one of us, and it's whoever sent money home last." } },

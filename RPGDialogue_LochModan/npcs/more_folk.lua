@@ -253,7 +253,7 @@ P:NPC {
         { text = "How do I read the wind for a long shot?", next = "hp_wind" },
         { text = "Is playing dead worth learning?", next = "hp_feign", when = { minLevel = 20 } },
         { text = "What do the Farstriders' stories tell of?", next = "hp_end", when = { minLevel = 40 } },
-        { text = "Something else, Dargh.", next = "hello" },
+        { text = "I'd like to talk about something else, Dargh.", next = "hello" },
       },
     },
     hp_wind = {
@@ -957,7 +957,7 @@ P:NPC {
       },
       choices = {
         { text = "Loud has its uses.", next = "BACK" },
-        { text = "Something else, Irene.", next = "BACK" },
+        { text = "Let's speak of something else, Irene.", next = "BACK" },
       },
     },
     true_shot = {
@@ -1093,7 +1093,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is its own craft.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Cliff.", next = "BACK" },
+        { text = "I have another question for you, Cliff.", next = "BACK" },
       },
     },
     ch_south = {
@@ -1271,7 +1271,7 @@ P:NPC {
       },
       choices = {
         { text = "That's high praise.", next = "BACK" },
-        { text = "Something else, Kat.", next = "BACK" },
+        { text = "Let me take this another way, Kat.", next = "BACK" },
       },
     },
     hides = {
@@ -1400,7 +1400,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look in on Hinderweir.", next = "BACK", fx = { learn = { "stonewrought_dam" } } },
-        { text = "Something else, Aldren.", next = "BACK" },
+        { text = "Can we turn to something else, Aldren?", next = "BACK" },
       },
     },
     ac_cloth = {
@@ -1418,7 +1418,7 @@ P:NPC {
       },
       choices = {
         { text = "Warm when wet. That's the secret.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hunters = {
@@ -1552,7 +1552,7 @@ P:NPC {
       },
       choices = {
         { text = "A fitting truth for a fighting man.", next = "BACK" },
-        { text = "Something else, Gothor.", next = "BACK" },
+        { text = "Let's speak of something else, Gothor.", next = "BACK" },
       },
     },
     gb_shield = {
@@ -1571,7 +1571,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask Kadrell about the troggs.", next = "BACK", fx = { learn = { "troggs" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     mountaineers = {
@@ -1707,7 +1707,7 @@ P:NPC {
       },
       choices = {
         { text = "Testing by carrying. Clever.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Nillen.", next = "BACK" },
+        { text = "Let me take this another way, Nillen.", next = "BACK" },
       },
     },
     na_hinder = {

@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They were followers of a night elf druid named Naralex, who went into the caverns beneath the Barrens to heal the land through the Emerald Dream. Something went wrong down there, and Naralex fell into a sleep he can't wake from, and his followers turned." } },
       choices = {
         { text = "Turned how?", next = "turned", fx = { learn = { "wailing_caverns" } } },
-        { text = "Something else, Nara.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
+        { text = "Let me take this another way, Nara.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
       },
     },
     turned = {
@@ -170,7 +170,7 @@ P:NPC {
         { text = "Then I'll sing the herding song, foolish or not.", next = "BACK",
           reply = "Good! Hamuul will be delighted, and so will I, because it means I'm not the only grown druid humming to herself at night.",
           fx = { affinity = 1, align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "Something else, Nara.", next = "BACK" },
+        { text = "Let's speak of something else, Nara.", next = "BACK" },
       },
     },
     d_sleep2 = {

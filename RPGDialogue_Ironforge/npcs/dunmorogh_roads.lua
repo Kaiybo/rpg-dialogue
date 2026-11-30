@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Then I'll meet it at dusk, face to face, and end it.", next = "BACK", reply = "That's brave talk, an' I hope ye mean it, because Vagash doesnae wait for a fair fight, an' neither should ye if it comes tae that.", fx = { align = { honor = 1 } } },
         { text = "Bait it with a ram and take it from behind. Whatever works.", next = "BACK", reply = "Hmph, I'll no' be baitin' my rams for anybody, but if ye've a better plan for gettin' behind the brute, I'll hear it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rudra.", next = "BACK" },
+        { text = "Can we turn to something else, Rudra?", next = "BACK" },
       },
     },
     xlock = {
@@ -161,7 +161,7 @@ P:NPC {
     },
     yeti_end = {
       lines = { { id = "ye_default", text = "Bring me proof he's dead and I'll call ye a friend o' this ranch. That's worth more in Dun Morogh than ye'd think." } },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     rams = {
       lines = { { id = "r_default", text = "Bred for the snow and the mountain paths, with hooves like anvils and tempers to match. Veron sells them to the folk who've earned one, and every one starts here." } },
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "For the mountaineers. Rams that could charge a trogg line.", next = "dw_rams_war" },
         { text = "For milk and wool, mostly. Nothing grand.", next = "BACK", reply = "Nothing grand, says you! A good milk ewe's kept more dwarves alive through a Dun Morogh winter than every rifle in the Military Ward. Yer folk were doin' honest work.", fx = { affinity = 1 } },
-        { text = "Something else, Rudra.", next = "BACK" },
+        { text = "Can we turn to something else, Rudra?", next = "BACK" },
       },
     },
     dw_rams_war = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Then every ram here is a veteran's grandson.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Rudra.", next = "BACK" },
+        { text = "Let me take this another way, Rudra.", next = "BACK" },
       },
     },
   },
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Get the stash and spare the bear if I can. That's fair.", next = "BACK", reply = "That's a fair way tae do it, an' Ol' Sooty would thank ye if he had the manners, which he doesnae, but I'll thank ye for him.", fx = { align = { light = 1 } } },
         { text = "A beast that raids camps will raid them again. It dies.", next = "BACK", reply = "Maybe, an' I'll no' fight ye on it, but I've lived next tae that bear for years, an' I'll miss the old thief when he's gone.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tundra.", next = "BACK" },
+        { text = "Let me take this another way, Tundra.", next = "BACK" },
       },
     },
     xrogue = {
@@ -411,7 +411,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they ever find your camp?", next = "sw_hills_camp" },
-        { text = "Something else, Tundra.", next = "BACK" },
+        { text = "Let me take this another way, Tundra.", next = "BACK" },
       },
     },
     sw_hills_camp = {
@@ -420,7 +420,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the mountain has a good tenant.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tundra.", next = "BACK" },
+        { text = "Let me ask you about something else, Tundra.", next = "BACK" },
       },
     },
   },
@@ -530,7 +530,7 @@ P:NPC {
       choices = {
         { text = "Then I'll watch the depot while you load. That's my duty.", next = "BACK", reply = "Oh, thank you, that's very kind, and the depot guards will be glad of you too, though they'll pretend they had it all in hand.", fx = { align = { honor = 1 } } },
         { text = "Hire more guards. I can't stand watch over every depot.", next = "BACK", reply = "More guards, yes, if only I could pay them in stew, but I suppose I'll make do with the ones I have and a very loud whistle.", fx = { align = { honor = -1 } } },
-        { text = "Something else, pilot.", next = "BACK" },
+        { text = "I have another question for you, pilot.", next = "BACK" },
       },
     },
     xlock = {
@@ -542,7 +542,7 @@ P:NPC {
       choices = {
         { text = "Understood. It stays far from the fuel.", next = "BACK", reply = "Thank you, really, because I've done the sums, and the sums don't end well for anybody, least of all the flier.", fx = { align = { order = 1 } } },
         { text = "A little fire never hurt a flier.", next = "BACK", reply = "It has never hurt a flier, no, because every flier it touched was immediately unavailable for comment, so please keep it away.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hello = {
@@ -718,7 +718,7 @@ P:NPC {
       choices = {
         { text = "I'll face my foes in the open. That's how it should be.", next = "BACK", reply = "Then ye're braver than most, an' I'll no' laugh, but take a pistol in yer pack anyway, for the trolls dinnae read the rules o' honour.", fx = { align = { honor = 1 } } },
         { text = "A dead troll is a dead troll. Sell me the gun.", next = "BACK", reply = "Ha, a paladin wi' sense, an' that's rarer than ye'd think, so let's find ye somethin' that'll make a troll think twice.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Hegnar.", next = "BACK" },
+        { text = "I have another question for you, Hegnar.", next = "BACK" },
       },
     },
     xmage = {
@@ -805,7 +805,7 @@ P:NPC {
       },
       choices = {
         { text = "A gun's only as good as the eye behind it.", next = "BACK", reply = "Aye, an' every one o' my customers believes their eye's the best in Khaz Modan, so I sell them a better gun anyway, just in case.", fx = { affinity = 1 } },
-        { text = "Something else, Hegnar.", next = "BACK" },
+        { text = "Let's speak of something else, Hegnar.", next = "BACK" },
       },
     },
     dw_rifle = {
@@ -823,7 +823,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll treat it as an heirloom, Hegnar.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Hegnar.", next = "BACK" },
+        { text = "I had something else on my mind, Hegnar.", next = "BACK" },
       },
     },
   },

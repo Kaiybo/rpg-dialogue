@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Do you regret leaving?", next = "w7_old2" },
         { text = "You'll die out here, alone.", next = "w7_old3" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Let's speak of something else, elder.", next = "BACK" },
       },
     },
     w7_old2 = {
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Prince Tortheldrin keeps our people alive with the power of a demon bound beneath the city. He calls it survival, and I came to call it slavery, so I walked out of the gates before he could stop me." } },
       choices = {
         { text = "A demon, bound under the city?", next = "demon" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I have another question for you, elder.", next = "BACK" },
       },
     },
     demon = {
@@ -125,7 +125,7 @@ P:NPC {
     },
     forgive = {
       lines = { { id = "fo_default", text = "Your priestesses have been kinder to me than I deserve, child of Elune, and I will not argue theology with kindness. Whether the moon forgives us, I leave to the moon." } },
-      choices = { { text = "Something else, elder.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, elder.", next = "BACK" } },
     },
   },
   topics = {
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "Weren't you frightened?", next = "w7_camp2" },
         { text = "You're lucky to be alive.", next = "w7_camp3" },
-        { text = "Something else, Erik.", next = "BACK" },
+        { text = "I have another question for you, Erik.", next = "BACK" },
       },
     },
     w7_camp2 = {
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "What does my page say?", next = "w7_book2" },
         { text = "You could write a guide for travellers.", next = "w7_book3" },
-        { text = "Something else, Paige.", next = "BACK" },
+        { text = "I'd like to talk about something else, Paige.", next = "BACK" },
       },
     },
     w7_book2 = {
@@ -469,7 +469,7 @@ P:NPC {
       choices = {
         { text = "Is it worth all that?", next = "w7_ship2" },
         { text = "Seems simpler to sell locally.", next = "w7_ship3" },
-        { text = "Something else, Kristy.", next = "BACK" },
+        { text = "I have another question for you, Kristy.", next = "BACK" },
       },
     },
     w7_ship2 = {
@@ -888,7 +888,7 @@ P:NPC {
       choices = {
         { text = "What became of the cloak?", next = "w7_piece2" },
         { text = "That's a strange way to honour it.", next = "w7_piece3" },
-        { text = "Something else, Caryssia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Caryssia.", next = "BACK" },
       },
     },
     w7_piece2 = {
@@ -1034,7 +1034,7 @@ P:NPC {
       choices = {
         { text = "Is there no healing for it?", next = "w7_patrol2" },
         { text = "At least you're still serving.", next = "w7_patrol3" },
-        { text = "Something else, Rendow.", next = "BACK" },
+        { text = "I have another question for you, Rendow.", next = "BACK" },
       },
     },
     w7_patrol2 = {
@@ -1183,7 +1183,7 @@ P:NPC {
       choices = {
         { text = "Sing one about thread.", next = "w7_song2" },
         { text = "Elune hears every song.", next = "w7_song3" },
-        { text = "Something else, Brienna.", next = "BACK" },
+        { text = "Can we turn to something else, Brienna?", next = "BACK" },
       },
     },
     w7_song2 = {
@@ -1464,7 +1464,7 @@ P:NPC {
       choices = {
         { text = "What changed?", next = "w7_before2" },
         { text = "Some of your clan still sing.", next = "w7_before3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     w7_before2 = {

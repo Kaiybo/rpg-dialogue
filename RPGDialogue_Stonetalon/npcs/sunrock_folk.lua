@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "I'd rather climb my own way. Falling's part of it.", next = "BACK", reply = "Then you are as stubborn as the mountain, and the mountain is older than you. I suppose the spirit healer will see you again.", fx = { align = { order = -1 } } },
         { text = "Next time I'll pay for a wind rider.", next = "BACK", reply = "That is wise, and the riders will be glad of the work. They will only try to bite you once, as I said.", fx = { align = { order = 1 } } },
-        { text = "Something else, Tharm.", next = "BACK" },
+        { text = "I have another question for you, Tharm.", next = "BACK" },
       },
     },
     hello = {
@@ -342,7 +342,7 @@ P:NPC {
       lines = { { id = "kd2_default", text = "Ha! It does, and the tauren say the same about me. The caravan kodos stay with me a night before they go back down, and I rub their feet with fat and talk to them about the Barrens, which they seem to like. A beast misses the plains same as anyone." } },
       choices = {
         { text = "I'm an orc. We'd all sooner die than turn round.", next = "BACK", reply = "Then you and the kodos will get on fine. Go on, stubborn one.", when = { race = "Orc" } },
-        { text = "Something else, Gereck.", next = "BACK" },
+        { text = "I have another question for you, Gereck.", next = "BACK" },
       },
     },
   },

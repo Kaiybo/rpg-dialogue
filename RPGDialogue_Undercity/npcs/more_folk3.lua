@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll trust his judgement.", next = "BACK" },
-        { text = "Something else, Louis.", next = "BACK" },
+        { text = "Let's speak of something else, Louis.", next = "BACK" },
       },
     },
     d2_buyers = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Grim work in Silverpine.", next = "BACK" },
-        { text = "Something else, Lauren.", next = "BACK" },
+        { text = "Let me take this another way, Lauren.", next = "BACK" },
       },
     },
     d2_worst = {
@@ -546,7 +546,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll learn.", next = "BACK", reply = "He'll have to, or he'll be no use to anyone. Don't tell him I said he might." },
-        { text = "Something else, Walter.", next = "BACK" },
+        { text = "Can we turn to something else, Walter?", next = "BACK" },
       },
     },
     d2_vanbrunt = {
@@ -1412,7 +1412,7 @@ P:NPC {
       },
       choices = {
         { text = "Being right is cold comfort.", next = "BACK" },
-        { text = "Something else, Daniel.", next = "BACK" },
+        { text = "Let's speak of something else, Daniel.", next = "BACK" },
       },
     },
     d2_eng = {

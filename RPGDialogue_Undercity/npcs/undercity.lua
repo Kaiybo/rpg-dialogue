@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep collecting, my lady, as long as you need.", next = "BACK", reply = "Good. The Forsaken remember who stands with them, and so do I.", fx = { align = { order = 1 } } },
         { text = "Some of those farmers had done nothing to us, my lady.", next = "BACK", reply = "Neither had we, when the Crusade came with its torches. Keep your conscience if you like, but keep it quiet in my court.", fx = { align = { light = 1 }, affinity = -1 } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
 
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Whatever they were in life, they serve you now.", next = "BACK", reply = "So they do, and so do you. I will remember that you vouched for them, should either of you forget it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They belong to themselves, my Lady, not to any queen.", next = "BACK", reply = "Then they are Forsaken in the truest sense, and I would not have it otherwise. Freedom was the only gift I ever meant to give.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else, my Lady.", next = "BACK" },
+        { text = "Can we turn to something else, my Lady?", next = "BACK" },
       },
     },
     op_warchief = {
@@ -73,19 +73,19 @@ P:NPC {
     },
     op_warchief_r1 = {
       lines = { { id = "opwc_r1", text = "Honest, yes, and you say it as though honesty were armour. Believe it if it helps you, but keep your blade sharp as well, because honest kings make enemies faster than clever ones." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, my lady.", next = "BACK" } },
     },
     op_warchief_r2 = {
       lines = { { id = "opwc_r2", text = "Pity is a cheap coin, and he spends it on us freely, which suits me better than fear would. Say it in Orgrimmar, though, and you'll learn how soft his guards are." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, my lady.", next = "BACK" } },
     },
     op_warchief_r3 = {
       lines = { { id = "opwc_r3", text = "Then follow him, and know that I envy him that much. I had people once who would have said the same of me, and Arthas left me very few of them." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "I have another question for you, my lady.", next = "BACK" } },
     },
     op_warchief_r4 = {
       lines = { { id = "opwc_r4", text = "Spoken like one of mine. Useful is the highest praise I give anyone, the Warchief included, and it lasts precisely as long as he does." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, my lady.", next = "BACK" } },
     },
     xpt_sylvanas = {
       big = true,
@@ -94,7 +94,7 @@ P:NPC {
         { text = "The Forsaken have earned their place in the Horde, my lady.", next = "BACK", reply = "They have, with blood they no longer have to spare. See that the orcs remember it as well as you do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The Horde owes you nothing. You need it more than it needs you.", next = "BACK", reply = "Perhaps, but it is unwise to say so in Orgrimmar's hearing. Keep that thought for my court, where it belongs.", fx = { align = { honor = -1 } } },
         { text = "What do you want from the Horde, my lady?", next = "xpt_sylvanas2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me ask you about something else, my lady.", next = "BACK" },
       },
     },
     xpt_sylvanas2 = {
@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "Do you hate them, then, my lady?", next = "hu_sylvanas_2" },
         { text = "Arthas was human. Is that where it began?", next = "hu_sylvanas_2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me take this another way, my lady.", next = "BACK" },
       },
     },
     hu_sylvanas_2 = {
@@ -168,7 +168,7 @@ P:NPC {
         { text = "I owe them nothing. My loyalty is to you, my lady.", next = "BACK", when = { race = "Scourge" },
           reply = "Good. Grieve your old life if you must, but never mistake the people who buried you for the people who freed you.",
           fx = { affinity = 1, opinion = { humans = "rivals" } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me take this another way, my lady.", next = "BACK" },
       },
     },
     hello = {
@@ -427,7 +427,7 @@ P:NPC {
       lines = { { id = "va_default", text = "A dreadlord who ruled these ruins with his brothers while I was still learning to be free, and who begged for his life when I came for them, which his brothers lacked the wit to do. He knows every passage beneath this city and the Legion's secrets, so he lives, and serves, and calls me his queen very prettily." } },
       choices = {
         { text = "I'd not trust a demon, my lady.", next = "varimathras2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     varimathras2 = {
@@ -441,7 +441,7 @@ P:NPC {
       lines = { { id = "ap_default", text = "A new plague, made in the Apothecarium by Master Faranell and his society to do to the Scourge what the old plague did to us. The Lich King made us with a plague, and I find it fitting that we should answer him with one of our own.", fx = { learn = { "new_plague" } } } },
       choices = {
         { text = "A plague would frighten most rulers, my lady.", next = "apothecarium2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     apothecarium2 = {
@@ -454,7 +454,7 @@ P:NPC {
     },
     apothecarium3 = {
       lines = { { id = "ap3_default", text = "Then we agree, which should comfort you, and it is why my deathstalkers guard the Apothecarium as closely as they guard me. The Alliance would pay dearly to know what Faranell keeps in his cellars, and they will never learn it." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "I have another question for you, my lady.", next = "BACK" } },
     },
     scarlet = {
       lines = {
@@ -464,7 +464,7 @@ P:NPC {
       choices = {
         { text = "Should they be shown mercy, my lady?", next = "scarlet2" },
         { text = "I knew some of them, in life.", next = "scarlet_knew", when = { origin = { "forsaken_lordaeron_soldier", "forsaken_chapel_priest", "forsaken_risen_knight" } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     scarlet2 = {
@@ -473,7 +473,7 @@ P:NPC {
       choices = {
         { text = "Spare those who yield, my lady. We're better than them.", next = "BACK", reply = "Some of my people would agree, and I let them believe it. We are not the Crusade, and that matters a little.", fx = { align = { light = 1 }, opinion = { scarlet_crusade = "mercy" } } },
         { text = "They chose their war. Let them have all of it.", next = "BACK", reply = "Then they will have it, every bitter drop. The Crusade never once offered us a choice.", fx = { affinity = 1, align = { light = -1 }, opinion = { scarlet_crusade = "hardline" } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lady.", next = "BACK" },
       },
     },
     scarlet_knew = {
@@ -488,7 +488,7 @@ P:NPC {
       choices = {
         { text = "Why war on Hillsbrad's farmers, my lady?", next = "hillsbrad" },
         { text = "Who was Arugal?", next = "arugal" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
     hillsbrad = {
@@ -502,7 +502,7 @@ P:NPC {
       lines = { { id = "ag_default", text = "An archmage the Kirin Tor sent to deal with my people, who called worgen out of the shadows to do it and lost his wits to them in Shadowfang Keep. He sits there still among his wolves and calls them his children, and the fact that Dalaran sent him tells you everything you need to know about Dalaran." } },
       choices = {
         { text = "I knew Arugal's name in Dalaran, my lady.", next = "arugal_dal", when = { origin = "forsaken_dalaran_apprentice" } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     arugal_dal = {
@@ -531,7 +531,7 @@ P:NPC {
       },
       choices = {
         { text = "Waking must have been strange.", next = "freedom2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
     freedom2 = {
@@ -539,14 +539,14 @@ P:NPC {
       choices = {
         { text = "I still feel it, my lady.", next = "BACK", fx = { affinity = 1 }, when = { race = "Scourge" } },
         { text = "Then the work keeps you from thinking.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     dreadlords = {
       lines = { { id = "dl_default", text = "Three dreadlords of the Legion, left behind to rule the ruins, and they thought me a useful servant who'd forgotten to stay dead. I turned them against each other, and I allied with a human called Garithos, a Grand Marshal of the Alliance's leftovers who hated the dead, and together we drove the demons out of the capital." } },
       choices = {
         { text = "And what became of Garithos?", next = "garithos" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     garithos = {
@@ -560,7 +560,7 @@ P:NPC {
       lines = { { id = "am_default", text = "Once, when he passed back through Lordaeron on his way north to his master, weakened and with his own creatures turning on him. I put a poisoned arrow in him, and Kel'Thuzad's servants dragged him away before it could finish its work, and I have spent a great many nights thinking about how close it came." } },
       choices = {
         { text = "You'll have another chance, my lady.", next = "ambush2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     ambush2 = {
@@ -570,7 +570,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be there when you do.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     family = {
@@ -596,7 +596,7 @@ P:NPC {
         { text = "And Cairne Bloodhoof?", next = "cairne" },
         { text = "Should the Forsaken trust the Horde?", next = "horde_stance" },
         { text = "Would you hear what I think of Thrall, my lady?", next = "op_warchief" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     thrall_truth = {
@@ -618,12 +618,12 @@ P:NPC {
       lines = { { id = "ca_default", text = "Cairne and his Arch Druid spoke for my people when the orcs would have left us in the ruins, and the old bull speaks of curing us as though we were sick and not dead. I am wary of kind people, but I've never caught him lying, which is more than I can say of any king I knew in life." } },
       choices = {
         { text = "Do you want to be cured, my lady?", next = "cure" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     cure = {
       lines = { { id = "cz_default", text = "I want what was taken, and a cure won't give that back, because Silvermoon is still ash and my rangers are still dead. Let the tauren search, since their hope costs me nothing, and if they ever find something, I will decide then what I am willing to become." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, my lady.", next = "BACK" } },
     },
     horde_stance = {
       big = true,
@@ -631,7 +631,7 @@ P:NPC {
       choices = {
         { text = "The Horde has kept faith, my lady. Keep faith with it.", next = "BACK", reply = "Faith with the Horde is kept, for now, because it serves us both. I will decide when it no longer does.", fx = { align = { honor = 1 }, opinion = { forsaken_horde = "loyal" } } },
         { text = "Trust only your own, my lady. The living forget.", next = "BACK", reply = "The living do forget, and they forget quickest when it suits them. I will not let my people forget that.", fx = { affinity = 1, align = { honor = -1 }, opinion = { forsaken_horde = "wary" } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     ask_me = {
@@ -1248,7 +1248,7 @@ P:NPC {
       choices = {
         { text = "The living earned whatever the Society brews for them.", next = "BACK", reply = "Spoken like a true servant of the Dark Lady. Run along, and do send Lydon more of whatever he asks for.", fx = { align = { light = -1 } } },
         { text = "I fetched those reagents for Lydon. I didn't sign up for cruelty.", next = "BACK", reply = "You signed up the moment you handed him the first vial. Conscience is an expensive habit down here, {class}, and the Society does not cover it.", fx = { align = { light = 1 } } },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "I'd like to talk about something else, Master Apothecary.", next = "BACK" },
       },
     },
 
@@ -1267,19 +1267,19 @@ P:NPC {
     },
     op_undeath_r1 = {
       lines = { { id = "opud_r1", text = "How touchingly alive of you. Write to Thunder Bluff by all means, and I'll keep a jar ready for whatever comes back." } },
-      choices = { { text = "Something else, Master Apothecary.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Master Apothecary.", next = "BACK" } },
     },
     op_undeath_r2 = {
       lines = { { id = "opud_r2", text = "Precisely, and you'd be astonished how few of my colleagues will say it aloud. The living spend half their lives asleep and the other half dying, and we've been spared both." } },
-      choices = { { text = "Something else, Master Apothecary.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Master Apothecary.", next = "BACK" } },
     },
     op_undeath_r3 = {
       lines = { { id = "opud_r3", text = "A sensible subject, and the dead rarely bring me one. I'll note it down beside your name, which is a compliment, mostly." } },
-      choices = { { text = "Something else, Master Apothecary.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Master Apothecary.", next = "BACK" } },
     },
     op_undeath_r4 = {
       lines = { { id = "opud_r4", text = "Your elders are kind, and their letters are very polite. I've opened a great many of my people, though, and I've yet to find anything that wants mending." } },
-      choices = { { text = "Something else, Master Apothecary.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Master Apothecary.", next = "BACK" } },
     },
     xpt_faranell = {
       big = true,
@@ -1287,7 +1287,7 @@ P:NPC {
       choices = {
         { text = "Knowledge is worth having, whatever it costs your subjects.", next = "BACK", reply = "There's a mind after my own heart! I'll put you down as a supporter of the project, and do mind the stains.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Prayers aren't instruments for your experiments, Faranell.", next = "BACK", reply = "Instruments, reagents, hypotheses, it's all a matter of vocabulary, really. I'll find another priest who's less precious.", fx = { align = { light = 1 } } },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "Can we turn to something else, Master Apothecary?", next = "BACK" },
       },
     },
     xcl_sm = {
@@ -1345,7 +1345,7 @@ P:NPC {
       choices = {
         { text = "You speak of them like livestock.", next = "hu_faranell_2" },
         { text = "Weren't you human yourself once?", next = "hu_faranell_2" },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "I'd like to talk about something else, Master Apothecary.", next = "BACK" },
       },
     },
     hu_faranell_2 = {
@@ -1361,7 +1361,7 @@ P:NPC {
         { text = "They're people, Faranell, not reagents. Remember that.", next = "BACK",
           reply = "People, reagents; the distinction gets so blurry after the third distillation. Still, I've written your objection down, and I'll read it to the next zealot, if he's still listening.",
           fx = { affinity = -1, align = { light = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "Let me take this another way, Master Apothecary.", next = "BACK" },
       },
     },
     hello = {
@@ -1509,7 +1509,7 @@ P:NPC {
         { text = "They're right to guard it. Some notes are dangerous.", next = "BACK",
           reply = "Dangerous! Every note worth reading is dangerous, my friend, which is exactly why it ought to be read by professionals. Still, I respect a careful librarian, even an elven one.",
           fx = { align = { order = 1 }, opinion = { night_elves = "respect" } } },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "I'd like to talk about something else, Master Apothecary.", next = "BACK" },
       },
     },
     ne_faranell_fear = {
@@ -1519,7 +1519,7 @@ P:NPC {
       choices = {
         { text = "To them, the Forsaken and the Scourge look alike.", next = "BACK",
           reply = "A crude classification, but I suppose they've had very little opportunity to examine us closely. I'd volunteer for the study myself, if I could be sure of being let go afterward." },
-        { text = "Something else, Master Apothecary.", next = "BACK" },
+        { text = "Can we turn to something else, Master Apothecary?", next = "BACK" },
       },
     },
     making = {
@@ -1724,19 +1724,19 @@ P:NPC {
     },
     op_kirin_tor_r1 = {
       lines = { { id = "opkt_r1", text = "That's what I tell myself at night, and it helps less than you'd hope. Still, it's good to hear it from someone who wasn't there." } },
-      choices = { { text = "Something else, Bethor.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Bethor.", next = "BACK" } },
     },
     op_kirin_tor_r2 = {
       lines = { { id = "opkt_r2", text = "Careful, yes, and very slow to look at what's standing in front of them. Ask Antonidas how much good their caution did him, if you can find his grave." } },
-      choices = { { text = "Something else, Bethor.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Bethor.", next = "BACK" } },
     },
     op_kirin_tor_r3 = {
       lines = { { id = "opkt_r3", text = "So would I, some nights, and that's the trouble with Dalaran; it never quite lets go of you. Make your peace early with the fact that they won't." } },
-      choices = { { text = "Something else, Bethor.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Bethor?", next = "BACK" } },
     },
     op_kirin_tor_r4 = {
       lines = { { id = "opkt_r4", text = "They would, and they'd call it a mercy. I stopped writing to old friends in Dalaran when I noticed that none of them wrote back." } },
-      choices = { { text = "Something else, Bethor.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Bethor.", next = "BACK" } },
     },
     xpt_bethor = {
       big = true,
@@ -1744,7 +1744,7 @@ P:NPC {
       choices = {
         { text = "No one should tell a mage what to study.", next = "BACK", reply = "Nobody should, and Thule proved what happens when nobody does. Choose your studies, then, and choose them carefully.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Magic needs a council to govern it, or it runs wild.", next = "BACK", reply = "A council like Dalaran's? I watched it govern itself straight into the plague. Find a better one first.", fx = { align = { order = 1 } } },
-        { text = "Something else, Bethor.", next = "BACK" },
+        { text = "Can we turn to something else, Bethor?", next = "BACK" },
       },
     },
     xfpala = {
@@ -1782,7 +1782,7 @@ P:NPC {
       choices = {
         { text = "Burned? On purpose?", next = "hu_bethor_2" },
         { text = "Perhaps they were afraid of you.", next = "hu_bethor_2" },
-        { text = "Something else, Bethor.", next = "BACK" },
+        { text = "I had something else on my mind, Bethor.", next = "BACK" },
       },
     },
     hu_bethor_2 = {
@@ -1801,7 +1801,7 @@ P:NPC {
         { text = "My family would burn my letters too, if I sent any.", next = "BACK", when = { race = "Scourge" },
           reply = "Then don't send them. Write them, by all means, and keep them in a drawer; it costs nothing, and the dead have very few comforts.",
           fx = { opinion = { humans = "kin" } } },
-        { text = "Something else, Bethor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bethor.", next = "BACK" },
       },
     },
     hello = {
@@ -1973,7 +1973,7 @@ P:NPC {
       choices = {
         { text = "Good. Tell them I'm not finished with the Crusade.", next = "BACK", reply = "I'll tell them, and they'll like it. Just don't let the pyres take you as well; I'd hate to lose a regular.", fx = { align = { light = -1 } } },
         { text = "I'd rather they didn't. Killing isn't something to toast.", next = "BACK", reply = "That's an old living notion, and a decent one. I'll keep it behind the bar with the other things nobody asks for.", fx = { align = { light = 1 } } },
-        { text = "Something else, Norman.", next = "BACK" },
+        { text = "I'd like to talk about something else, Norman.", next = "BACK" },
       },
     },
 
@@ -2058,7 +2058,7 @@ P:NPC {
       choices = {
         { text = "Do you hate them for it?", next = "hu_norman_2" },
         { text = "Would you go back, if you could?", next = "hu_norman_2" },
-        { text = "Something else, Norman.", next = "BACK" },
+        { text = "Let me take this another way, Norman.", next = "BACK" },
       },
     },
     hu_norman_2 = {
@@ -2074,7 +2074,7 @@ P:NPC {
         { text = "Some of them grieve the dead too, Norman. Their dead are you.", next = "BACK",
           reply = "That's a strange kind of comfort, and I'll take it, because it's the only kind on the menu. Somewhere up north, perhaps, somebody's still setting out bread for me.",
           fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else, Norman.", next = "BACK" },
+        { text = "Let me ask you about something else, Norman.", next = "BACK" },
       },
     },
     hello = {

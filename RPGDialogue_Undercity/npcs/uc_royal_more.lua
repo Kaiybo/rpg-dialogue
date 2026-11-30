@@ -111,7 +111,7 @@ P:NPC {
     },
     crown2 = {
       lines = { { id = "c2_default", text = "That is exactly why it must be in her hands and nobody else's. Strange that something so simple could hold such power, and stranger that it fell to a creature as clumsy as an ogre." } },
-      choices = { { text = "Something else, Sharlindra.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Sharlindra?", next = "BACK" } },
     },
     mugthol = {
       lines = { { id = "mu_default", text = "The chieftain of the Crushridge ogres, whom we bound to our service and sent to fetch the crown from Alterac. He's an irritant now, and my lieutenant Melisara will deal with him quickly, thoroughly, and without incident." } },
@@ -144,7 +144,7 @@ P:NPC {
     },
     banshee = {
       lines = { { id = "ba_default", text = "The body was taken from me, and what remained was made into a weapon, so I became one. When the Dark Lady broke free, she gave the banshees back our minds, and nothing else she could have given would have meant as much." } },
-      choices = { { text = "Something else, Sharlindra.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Sharlindra?", next = "BACK" } },
     },
   },
 
@@ -218,7 +218,7 @@ P:NPC {
     },
     maps = {
       lines = { { id = "ma_default", text = "They show the roads, and the roads change every time the Scourge burns a village or the Crusade builds a wall. A map of Lordaeron is out of date before the ink dries, so I draw them in pencil now." } },
-      choices = { { text = "Something else, Jorah.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Jorah.", next = "BACK" } },
     },
     books = {
       big = true,
@@ -238,7 +238,7 @@ P:NPC {
     },
     tome2 = {
       lines = { { id = "t2_default", text = "Rumour says they fell into the hands of the centaur in Thousand Needles, who are hardly known for their libraries. Bring them back, and I'll put the tome together again, and read it, if you'll allow me a moment." } },
-      choices = { { text = "Something else, Jorah.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Jorah?", next = "BACK" } },
     },
     strahad = {
       lines = { { id = "st_default", text = "Strahad Farsan, who trains warlocks down in Ratchet, writes to me now and then, and his letters are the best reading I get. I've hinted that he might send me a copy of the tome when he's finished with it, and I'll keep hinting." } },

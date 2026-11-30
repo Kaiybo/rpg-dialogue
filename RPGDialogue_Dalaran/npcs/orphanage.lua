@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "Was Cody cross?", next = "w8_lost2" },
         { text = "The Count has good taste.", next = "w8_lost2" },
-        { text = "Something else, Dallas.", next = "BACK" },
+        { text = "I have another question for you, Dallas.", next = "BACK" },
       },
     },
     w8_lost2 = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "It really did happen, Josie.", next = "w8_scary2" },
         { text = "Brock's probably teasing.", next = "w8_scary2" },
-        { text = "Something else, Josie.", next = "BACK" },
+        { text = "Let me ask you about something else, Josie.", next = "BACK" },
       },
     },
     w8_scary2 = {
@@ -455,7 +455,7 @@ P:NPC {
       choices = {
         { text = "That's a good watch crew.", next = "w8_watch2" },
         { text = "Paige is right. You need sleep.", next = "w8_watch2" },
-        { text = "Something else, Korben.", next = "BACK" },
+        { text = "Let me ask you about something else, Korben.", next = "BACK" },
       },
     },
     w8_watch2 = {
@@ -601,7 +601,7 @@ P:NPC {
         { text = "Sounds like she's well fed.", next = "w8_eat2" },
         { text = "A wolf needs real meat, Liam.", next = "w8_eat2" },
         { text = "A hunter feeds a beast what it would hunt.", next = "w8_eat2", when = { class = "HUNTER" } },
-        { text = "Something else, Liam.", next = "BACK" },
+        { text = "I have another question for you, Liam.", next = "BACK" },
       },
     },
     w8_eat2 = {
@@ -732,7 +732,7 @@ P:NPC {
       choices = {
         { text = "The Countess counts.", next = "w8_frd2" },
         { text = "Josie sounds kind.", next = "w8_frd2" },
-        { text = "Something else, Lilly.", next = "BACK" },
+        { text = "I had something else on my mind, Lilly.", next = "BACK" },
       },
     },
     w8_frd2 = {
@@ -854,7 +854,7 @@ P:NPC {
       choices = {
         { text = "Which archmage?", next = "w8_buy2" },
         { text = "Everyone needs a cherry pie now and then.", next = "w8_buy2" },
-        { text = "Something else, Cody.", next = "BACK" },
+        { text = "Let me ask you about something else, Cody.", next = "BACK" },
       },
     },
     w8_buy2 = {
@@ -986,7 +986,7 @@ P:NPC {
         { text = "That smells wonderful.", next = "w8_stove2" },
         { text = "Twelve on one pot? That's thin soup.", next = "w8_stove2" },
         { text = "I cook. What's the trick to stretching a pot?", next = "w8_stove2", when = { profession = "Cooking" } },
-        { text = "Something else, Paige.", next = "BACK" },
+        { text = "Can we turn to something else, Paige?", next = "BACK" },
       },
     },
     w8_stove2 = {
@@ -1142,7 +1142,7 @@ P:NPC {
       choices = {
         { text = "Where have you watched them work?", next = "ra_why2" },
         { text = "Honest work, that.", next = "ra_why2" },
-        { text = "Something else, Randal.", next = "BACK" },
+        { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
     },
     ra_why2 = {
@@ -1156,7 +1156,7 @@ P:NPC {
       lines = { { id = "ra_wy3_l", text = "I don't know, and that's the worst part, because if it's him, he knows me already, and if it isn't, I have to start all over. Cody says I should tell whoever it is that I carry bread every morning without being asked, because that's what a mason wants, somebody who shows up." } },
       choices = {
         { text = "Cody's right. Showing up counts for a lot.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     ra_korben = {
@@ -1201,7 +1201,7 @@ P:NPC {
       lines = { { id = "ra_ru2_l", text = "I tried, but you can't watch the door from the ovens, and Cody burned a whole tray of buns because I kept asking him if that was a knock. He said I was more trouble than the wolf, and Luna once ate a whole loaf off the sill." } },
       choices = {
         { text = "Then keep walking, Randal.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     ra_dwarf = {

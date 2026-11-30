@@ -2488,7 +2488,7 @@ P:Pool {
       choices = {
         { text = "Then I'll keep climbing. I want what's at the top.", next = "BACK", reply = "Everyone who climbed before you wanted it too. Some of them are still up there, and some of them are what's up there now.", fx = { align = { light = -1 }, trait = { proud = 1 } } },
         { text = "I'll climb only as far as fighting the Legion needs.", next = "BACK", reply = "A sensible limit, and a hard one to keep. Write it down somewhere, and read it to yourself on the nights it whispers.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     master = {

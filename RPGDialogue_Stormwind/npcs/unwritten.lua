@@ -718,7 +718,7 @@ P:NPC {
       choices = {
         { text = "I mine. How much ore do you need?", next = "d6_tally2", when = { profession = "Mining" } },
         { text = "A race against the Horde, then.", next = "d6_tally2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let me take this another way, Sergeant.", next = "BACK" },
       },
     },
     d6_tally2 = {
@@ -1893,7 +1893,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair point, and a cold one.", next = "BACK", fx = { learn = { "dalaran" } } },
-        { text = "Something else, Porena.", next = "BACK" },
+        { text = "I had something else on my mind, Porena.", next = "BACK" },
       },
     },
 

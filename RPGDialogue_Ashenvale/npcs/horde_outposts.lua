@@ -44,7 +44,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should go into Blackfathom and end it.", next = "BACK", reply = "Brave talk, and maybe one day you do it. Go wit' friends, and listen to de water before you go too deep." },
-        { text = "Something else, Je'neu.", next = "BACK" },
+        { text = "Let me take this another way, Je'neu.", next = "BACK" },
       },
     },
     hello = {
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "The water needs a friend.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Je'neu.", next = "BACK" },
+        { text = "Let's speak of something else, Je'neu.", next = "BACK" },
       },
     },
   },
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "Pride keeps a post standing.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Maybe, mon. Or maybe it keep standin' right up until de day it fall over." },
         { text = "Pride gets people killed.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Dat's what I say, mon. Say it to Karang, and duck." },
-        { text = "Something else, Marukai.", next = "BACK" },
+        { text = "Can we turn to something else, Marukai?", next = "BACK" },
       },
     },
   },
@@ -497,7 +497,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand with you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Mitsuwa.", next = "BACK" },
+        { text = "Let's speak of something else, Mitsuwa.", next = "BACK" },
       },
     },
   },
@@ -645,7 +645,7 @@ P:NPC {
       choices = {
         { text = "You honoured him. Let it rest.", next = "BACK", fx = { align = { honor = 1 } }, reply = "I'm trying. The sea's quieter now, at least. So am I." },
         { text = "You owe the dead nothing more.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Maybe. But he'd have laughed at me for saying so." },
-        { text = "Something else, Muglash.", next = "BACK" },
+        { text = "I'd like to talk about something else, Muglash.", next = "BACK" },
       },
     },
   },
@@ -823,7 +823,7 @@ P:NPC {
       },
       choices = {
         { text = "Good to warn your runners.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Locke.", next = "BACK" },
+        { text = "I'd like to talk about something else, Locke.", next = "BACK" },
       },
     },
   },
@@ -875,7 +875,7 @@ P:NPC {
       choices = {
         { text = "We hit the elves where it hurt. Good.", next = "BACK", reply = "Good for the Horde, maybe, but every raid brings a reprisal, and they'll come for these walls next. I'd rather you were here when they do.", fx = { align = { light = -1 } } },
         { text = "I take no joy in killing elves for lumber.", next = "BACK", reply = "Then keep that to yourself in front of the Warsong. They'd not take it kindly, though I don't think you're wrong.", fx = { align = { light = 1 } } },
-        { text = "Something else, Kaylisk.", next = "BACK" },
+        { text = "Let's speak of something else, Kaylisk.", next = "BACK" },
       },
     },
     hello = {
@@ -1173,7 +1173,7 @@ P:NPC {
       },
       choices = {
         { text = "A brave beast for a brave keeper.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Vhulgra.", next = "BACK" },
+        { text = "I had something else on my mind, Vhulgra.", next = "BACK" },
       },
     },
   },
@@ -1313,7 +1313,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kindness.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Qeeju.", next = "BACK" },
+        { text = "I have another question for you, Qeeju.", next = "BACK" },
       },
     },
   },

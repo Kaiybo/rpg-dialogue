@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll not mistake a cleared hall for victory.", next = "BACK" },
-        { text = "Something else, Vaelan.", next = "BACK" },
+        { text = "Can we turn to something else, Vaelan?", next = "BACK" },
       },
     },
     w8_move = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Something smaller than you are?", next = "w8_move2" },
         { text = "You could teach me that trick.", next = "w8_move2" },
-        { text = "Something else, Vaelan.", next = "BACK" },
+        { text = "Let's speak of something else, Vaelan.", next = "BACK" },
       },
     },
     w8_move2 = {
@@ -251,7 +251,7 @@ P:NPC {
         { text = "And after the month?", next = "w8_hide2" },
         { text = "You'll be back at it in a week.", next = "w8_hide2" },
         { text = "I skin too. Any advice for big game?", next = "w8_hide2", when = { profession = "Skinning" } },
-        { text = "Something else, Finkle.", next = "BACK" },
+        { text = "I had something else on my mind, Finkle.", next = "BACK" },
       },
     },
     w8_hide2 = {

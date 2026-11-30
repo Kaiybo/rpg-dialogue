@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Do you ever tell them anything?", next = "w7_learn2" },
         { text = "That sounds like a heavy seat.", next = "w7_learn3" },
-        { text = "Something else, Magrin.", next = "BACK" },
+        { text = "Let me ask you about something else, Magrin.", next = "BACK" },
       },
     },
     w7_learn2 = {

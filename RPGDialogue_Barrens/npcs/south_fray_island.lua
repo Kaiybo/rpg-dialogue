@@ -111,7 +111,7 @@ P:NPC {
     },
     island2 = {
       lines = { { id = "is2_default", text = "Three that I know of. Two made it back to Ratchet, and the third we don't talk about, because the sharks off this coast are bigger than any challenger I've got." } },
-      choices = { { text = "Something else, Klannoc.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Klannoc.", next = "BACK" } },
     },
     will = {
       lines = { { id = "wi_default", text = "Big Will is the last fight and the worst, a brute who's been on this island longer than I have and won't leave it. Nobody's sure what he was before he came here, but he hits like a falling wall and he enjoys it." } },
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "A fighter's worth has nothing to do with banners.", next = "BACK", reply = "That's the spirit this grate was built for, and it's rarer than you'd think on this island. Step up when you're ready, and the crowd will judge you by your blade alone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "My banner comes first, arena or no arena.", next = "BACK", reply = "Then fight for your banner, and fight hard, but leave the grudges outside the ring. In there, the only side you're on is your own, and the other fellow's swinging just as hard.", fx = { align = { order = 1 } } },
-        { text = "Something else, Klannoc.", next = "BACK" },
+        { text = "Let me take this another way, Klannoc.", next = "BACK" },
       },
     },
     test = {
@@ -289,7 +289,7 @@ P:NPC {
       choices = {
         { text = "He's right. A fixed fight insults every fighter.", next = "BACK", reply = "You sound just like him, and I'll tell you what I told him, which is that I'm reformed now. Mostly reformed, anyway, and entirely reformed while Klannoc's watching, pal.", fx = { align = { honor = 1 } } },
         { text = "Shame he caught you. A little fixing hurts nobody.", next = "BACK", reply = "Ha! Now you're talkin' my language, friend, but keep your voice down because Klannoc has ears like a bat. A little fixing never hurt anybody who wasn't standing on the grate.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Twiggy.", next = "BACK" },
+        { text = "Let's speak of something else, Twiggy.", next = "BACK" },
       },
     },
     challengers = {
@@ -301,7 +301,7 @@ P:NPC {
     },
     will = {
       lines = { { id = "wi_default", text = "Nobody knows, pal, and I've stopped asking, because the last fella who asked him is still picking teeth out of his beard. I've got three stories on the book about where he came from, and I sell all three at the same price." } },
-      choices = { { text = "Something else, Twiggy.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Twiggy.", next = "BACK" } },
     },
     how = {
       lines = { { id = "ho_default", text = "Same way every goblin ends up anywhere, chum: I saw a crowd with nothing to bet on, and I fixed that. The Cartel took a little convincing, but blood sport has wonderful margins and nobody ever asks for a refund." } },
@@ -341,7 +341,7 @@ P:NPC {
       lines = { { id = "cw2_default", text = "Same ringside, opposite sides of it, and nobody starts anything, 'cause the only thing they hate more than each other is missin' the main event. Neutral ground, pal. Fray Island's the most peaceful place in the Barrens, apart from the fightin'." } },
       choices = {
         { text = "I'm a rogue. I'd watch the crowd more than the fights.", next = "BACK", reply = "Then you're my kinda customer, and also don't. The bruisers watch the folks who watch the crowd.", when = { class = "ROGUE" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
   },

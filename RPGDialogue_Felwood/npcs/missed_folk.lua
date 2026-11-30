@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Eleven is more than one.", next = "BACK", fx = { align = { order = -1 } }, reply = "It is, and Tenell will agree, after he counts them again." },
         { text = "Eleven plants won't save a forest.", next = "BACK", fx = { align = { order = 1 } }, reply = "Not yet. But nothing that saves a forest ever starts larger." },
-        { text = "Something else, Ivy.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ivy.", next = "BACK" },
       },
     },
   },
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "Every garden needs a guard.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Tenell.", next = "BACK" },
+        { text = "Let me take this another way, Tenell.", next = "BACK" },
       },
     },
   },
@@ -545,7 +545,7 @@ P:NPC {
       },
       choices = {
         { text = "Love heals, sometimes.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Nalesette.", next = "BACK" },
+        { text = "I have another question for you, Nalesette.", next = "BACK" },
       },
     },
   },

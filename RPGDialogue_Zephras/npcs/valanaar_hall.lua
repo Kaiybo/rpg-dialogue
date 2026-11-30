@@ -76,7 +76,7 @@ P:NPC {
         { text = "Which aspect should I learn first?", next = "hp_aspect" },
         { text = "How do I keep my companion's trust?", next = "hp_trust" },
         { text = "Will I ever come back to hunt here?", next = "hp_return" },
-        { text = "Something else, Quel'ana.", next = "hello" },
+        { text = "Let me take this another way, Quel'ana.", next = "hello" },
       },
     },
     hp_aspect = {
@@ -259,7 +259,7 @@ P:NPC {
       choices = {
         { text = "Who are you waiting for?", next = "w8_off2" },
         { text = "You never really stop working.", next = "w8_off2" },
-        { text = "Something else, Seena.", next = "BACK" },
+        { text = "I have another question for you, Seena.", next = "BACK" },
       },
     },
     w8_off2 = {
@@ -448,7 +448,7 @@ P:NPC {
         { text = "Could you wake it?", next = "w8_miss2" },
         { text = "It's only a machine, surely.", next = "w8_miss2" },
         { text = "I'm a shaman. There may still be wind in it.", next = "w8_miss2", when = { class = "SHAMAN" } },
-        { text = "Something else, Riaani.", next = "BACK" },
+        { text = "I had something else on my mind, Riaani.", next = "BACK" },
       },
     },
     w8_miss2 = {
@@ -634,7 +634,7 @@ P:NPC {
       choices = {
         { text = "That's a sweet story.", next = "w8_met2" },
         { text = "So she was a thief first.", next = "w8_met2" },
-        { text = "Something else, Alvarion.", next = "BACK" },
+        { text = "I had something else on my mind, Alvarion.", next = "BACK" },
       },
     },
     w8_met2 = {
@@ -817,7 +817,7 @@ P:NPC {
         { text = "You do what you can.", next = "w8_hard2" },
         { text = "Couldn't the Windshapers help?", next = "w8_hard2" },
         { text = "I'm a priest. Let me help with the refugees.", next = "w8_hard2", when = { class = "PRIEST" } },
-        { text = "Something else, Melasa.", next = "BACK" },
+        { text = "Let's speak of something else, Melasa.", next = "BACK" },
       },
     },
     w8_hard2 = {
@@ -837,7 +837,7 @@ P:NPC {
       },
       choices = {
         { text = "Will he mend?", next = "mel_alv2" },
-        { text = "Something else, Melasa.", next = "BACK" },
+        { text = "I have another question for you, Melasa.", next = "BACK" },
       },
     },
     mel_alv2 = {
@@ -1405,7 +1405,7 @@ P:NPC {
       choices = {
         { text = "Have you told her that?", next = "w8_stu2" },
         { text = "Indecision gets fighters killed.", next = "w8_stu2" },
-        { text = "Something else, Belarysa.", next = "BACK" },
+        { text = "I have another question for you, Belarysa.", next = "BACK" },
       },
     },
     w8_stu2 = {

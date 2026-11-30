@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "What kind of relics?", next = "claim_relics" },
         { text = "The Frostwolves were here first.", next = "claim_first" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Can we turn to something else, General?", next = "BACK" },
       },
     },
     claim_relics = {
@@ -87,7 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the valley is worth any price.", next = "claim_price" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Can we turn to something else, General?", next = "BACK" },
       },
     },
     claim_price = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "The King commands it. We hold the valley, whatever it costs.", next = "BACK", reply = "Spoken like a Stormpike, an' I'll hold ye tae it when the wolves come over the ridge.", fx = { align = { order = 1 } } },
         { text = "No relic is worth a dwarf's life. Fight for the soldiers instead.", next = "BACK", reply = "Hmph. Ye'd make a poor courtier an' a decent sergeant, an' I'll take a sergeant any day.", fx = { align = { order = -1 } } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I had something else on my mind, General.", next = "BACK" },
       },
     },
     claim_first = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Then we take it fairly, on the field, with honor.", next = "BACK", reply = "That's how I'd have it, an' how Drek'Thar would too, I'd wager, which is the one thing we agree on.", fx = { align = { honor = 1 } } },
         { text = "Claims don't matter. Whoever holds it, owns it.", next = "BACK", reply = "Hard words, but no' wrong ones up here, where the snow buries the argument along wi' the arguers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I have another question for you, General.", next = "BACK" },
       },
     },
 
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Blind, and he still commands the clan?", next = "enemy_blind" },
         { text = "They say the Warchief himself was born a Frostwolf.", next = "enemy_thrall" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me take this another way, General.", next = "BACK" },
       },
     },
     enemy_blind = {
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "You respect him.", next = "enemy_respect" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me ask you about something else, General.", next = "BACK" },
       },
     },
     enemy_respect = {
@@ -142,14 +142,14 @@ P:NPC {
       choices = {
         { text = "A worthy enemy deserves an honorable fight.", next = "BACK", reply = "Aye, an' he'll get one from my Guard, steel tae steel an' no knives in the dark.", fx = { align = { honor = 1 } } },
         { text = "Respect wins nothing. Strike him however we can.", next = "BACK", reply = "Ye've a cold head on ye, an' the valley rewards that more than I'd like.", fx = { align = { honor = -1 } } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Can we turn to something else, General?", next = "BACK" },
       },
     },
     enemy_thrall = {
       lines = {
         { id = "et_default", text = "Aye, Durotan's son, an' that's why the whole Horde comes runnin' every time we push south. Thrall would never let his father's clan lose its home, an' I cannae say I'd do different in his boots." },
       },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, General.", next = "BACK" } },
     },
 
     defense = {
@@ -159,20 +159,20 @@ P:NPC {
       choices = {
         { text = "Who are your marshals?", next = "defense_marshals" },
         { text = "And the gryphon riders?", next = "defense_air" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me ask you about something else, General.", next = "BACK" },
       },
     },
     defense_marshals = {
       lines = {
         { id = "dm_default", text = "Four good dwarves, one for each o' the Dun Baldar bunkers' approaches, an' they'll stand by me tae the last. Keep them alive, soldier, for the Frostwolves cannae reach me while they're standin'." },
       },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, General?", next = "BACK" } },
     },
     defense_air = {
       lines = {
         { id = "da_default", text = "Wing Commanders Ichman, Slidore an' Vipore, an' when the Frostwolves aren't holdin' them prisoner, their gryphons rain death on the south. Bring them the medals o' fallen Frostwolves an' they'll fly for ye." },
       },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, General.", next = "BACK" } },
     },
 
     hall = {
@@ -183,14 +183,14 @@ P:NPC {
       },
       choices = {
         { text = "It smells of forge smoke and bad beer.", next = "hall_beer" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I have another question for you, General.", next = "BACK" },
       },
     },
     hall_beer = {
       lines = {
         { id = "hb_default", text = "Ha! Bad beer's the only kind that survives the trip up from Dun Morogh, an' the smoke's Murgot Deepforge, who'd sooner sleep in his forge than in a bed. See him if yer armor's lookin' thin." },
       },
-      choices = { { text = "Something else, General.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, General.", next = "BACK" } },
     },
 
     orders = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take whatever work you have.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me ask you about something else, General.", next = "BACK" },
       },
     },
 
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep earning it, General.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I'd like to talk about something else, General.", next = "BACK" },
       },
     },
   },
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens when you guess wrong?", next = "w2_map2" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me take this another way, Commander.", next = "BACK" },
       },
     },
     w2_map2 = {
@@ -335,7 +335,7 @@ P:NPC {
         { id = "w2_map2_l", text = "Then soldiers march to a tower that's already burning, or past one that's already lost. I lost a company at Iceblood that way, last winter. I don't guess any more when I can help it. I go and look." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "Which matters most?", next = "orders_most" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     orders_most = {
@@ -377,7 +377,7 @@ P:NPC {
       },
       choices = {
         { text = "And if the Horde rushes past us?", next = "orders_rush" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     orders_rush = {
@@ -388,7 +388,7 @@ P:NPC {
       choices = {
         { text = "Fight for every yard. That's how soldiers win.", next = "BACK", reply = "My thinking exactly. Go and hold something, then.", fx = { align = { order = 1 } } },
         { text = "Forget the yards. Kill their general before they kill ours.", next = "BACK", reply = "Reckless, but not wrong. Just don't leave the General's bridge empty behind you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
 
@@ -398,7 +398,7 @@ P:NPC {
       },
       choices = {
         { text = "The Frostwolves have Spirit Healers too, I suppose.", next = "graveyards_horde" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
 
@@ -408,14 +408,14 @@ P:NPC {
       },
       choices = {
         { text = "Does it make sense, though?", next = "human_sense" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Commander.", next = "BACK" },
       },
     },
     human_sense = {
       lines = {
         { id = "hs_default", text = "More than fighting the Scourge in my own fields did, I can tell you that. Here the enemy has a face and a keep, and you can see where the line is." },
       },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Commander.", next = "BACK" } },
     },
 
     dying = {
@@ -423,7 +423,7 @@ P:NPC {
         { id = "dy_default", text = "It is, and you'll get back up at the graveyard and do it again, which is more than most soldiers in history could say. That's no excuse for carelessness, mind." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I have another question for you, Commander.", next = "BACK" },
         { text = "I've died a few times already.", next = "BACK", reply = "Then you've learned more than the ones who didn't. Back to the map.", when = { pvpRank = 3 } },
         { text = "The Light lifts the fallen, Commander. I'm not afraid.", next = "BACK", reply = "Good, though I'd still rather you came back on your own two feet.", when = { class = "PALADIN" } },
       },
@@ -434,7 +434,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you keep one, then?", next = "graveyards_hold" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     graveyards_hold = {
@@ -442,7 +442,7 @@ P:NPC {
         { id = "gd_default", text = "Leave three good soldiers on the flag and let the heroes chase glory elsewhere. Nobody sings about the soldier who stood on a hill all day, but the General notices, and so do I." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me take this another way, Commander.", next = "BACK" },
       },
     },
     lordaeron = {
@@ -459,7 +459,7 @@ P:NPC {
         { id = "lb_default", text = "Every night, soldier, but there's nothing to go back to that the Forsaken or the Crusade haven't claimed. So I hold the Alterac line for Ironforge instead, and I tell myself it's the same war by another road." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
   },
@@ -499,7 +499,7 @@ P:NPC {
       },
       choices = {
         { text = "Socks outsell swords?", next = "sqm_best2" },
-        { text = "Something else, quartermaster.", next = "BACK" },
+        { text = "I have another question for you, quartermaster.", next = "BACK" },
       },
     },
     sqm_best2 = {
@@ -648,7 +648,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she any good?", next = "w2_apprentice2" },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "I have another question for you, Murgot.", next = "BACK" },
       },
     },
     w2_apprentice2 = {
@@ -656,7 +656,7 @@ P:NPC {
         { id = "w2_apprentice2_l", text = "She will be. She hammers like she's angry at the iron, an' iron doesnae mind bein' shouted at, so long as ye hit it true. Give her ten years an' she'll be better than Regzar, an' I'll tell him so tae his face." },
       },
       choices = {
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "Let's speak of something else, Murgot.", next = "BACK" },
       },
     },
     mur_reg1 = {
@@ -665,7 +665,7 @@ P:NPC {
       },
       choices = {
         { text = "Smiths respect each other's work.", next = "mur_reg2" },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "I'd like to talk about something else, Murgot.", next = "BACK" },
       },
     },
     mur_reg2 = {
@@ -682,7 +682,7 @@ P:NPC {
         { id = "mur_reg3_1", text = "It's no' that unexpected, {g:lad|lass}, for a smith's the same everywhere, whatever colour his skin. We're all just folk who like hittin' hot things, an' the war is a poor excuse for no' sharin' a drink." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     mur_hot1 = {
@@ -734,7 +734,7 @@ P:NPC {
       },
       choices = {
         { text = "Wearing the enemy's armor seems wrong.", next = "scraps_wrong" },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "Can we turn to something else, Murgot?", next = "BACK" },
       },
     },
     scraps_wrong = {
@@ -745,7 +745,7 @@ P:NPC {
       choices = {
         { text = "Take what the dead don't need. That's war.", next = "BACK", reply = "Aye, an' the dead have never once complained about it.", fx = { align = { light = -1 } } },
         { text = "The dead deserve respect, even Frostwolf dead.", next = "BACK", reply = "Fair, fair. I'll say a word over the next load, if it makes ye feel better.", fx = { align = { light = 1 } } },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "Can we turn to something else, Murgot?", next = "BACK" },
       },
     },
 
@@ -755,7 +755,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bring you more.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "I had something else on my mind, Murgot.", next = "BACK" },
       },
     },
 
@@ -765,21 +765,21 @@ P:NPC {
       },
       choices = {
         { text = "You carried an anvil through the mountains?", next = "valley_anvil" },
-        { text = "Something else, Murgot.", next = "BACK" },
+        { text = "Let me ask you about something else, Murgot.", next = "BACK" },
       },
     },
     valley_anvil = {
       lines = {
         { id = "vn_default", text = "Well, half o' one, an' Regzar's lot stole the other half in the first raid, or so I tell the young ones. The truth's duller, but it doesnae make as good a story." },
       },
-      choices = { { text = "Something else, Murgot.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Murgot.", next = "BACK" } },
     },
 
     smith = {
       lines = {
         { id = "sm_default", text = "Real smithin'? I was beatin' iron in Ironforge's Great Forge while yer grandparents were learnin' tae walk. Mind yer tongue near the fire, {class}." },
       },
-      choices = { { text = "Something else, Murgot.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Murgot.", next = "BACK" } },
     },
   },
 
@@ -818,7 +818,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the General know?", next = "w2_seams2" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let's speak of something else, Prospector.", next = "BACK" },
       },
     },
     w2_seams2 = {
@@ -826,7 +826,7 @@ P:NPC {
         { id = "w2_seams2_l", text = "He knows I've a map. He doesnae know what's on it, an' he's polite enough no' tae ask. A general fights for land. A prospector fights for what's under it. Vanndar an' me get on fine because we want different halves o' the same hill." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     hello = {
@@ -859,7 +859,7 @@ P:NPC {
       },
       choices = {
         { text = "Troggs this far north?", next = "mines_troggs" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let's speak of something else, Prospector.", next = "BACK" },
       },
     },
     mines_troggs = {
@@ -868,7 +868,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe we should stop digging so deep.", next = "mines_deep" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     mines_deep = {
@@ -879,7 +879,7 @@ P:NPC {
       choices = {
         { text = "Dig. Whatever's down there belongs to Ironforge.", next = "BACK", reply = "That's the spirit, an' the King would say the same.", fx = { align = { order = 1 } } },
         { text = "Some things are buried for a reason. Leave them.", next = "BACK", reply = "Ye sound like an old priest, {g:lad|lass}, but I'll no' say ye're wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let's speak of something else, Prospector.", next = "BACK" },
       },
     },
 
@@ -889,7 +889,7 @@ P:NPC {
       },
       choices = {
         { text = "And who gets the crates once they're here?", next = "crates_who" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I'd like to talk about something else, Prospector.", next = "BACK" },
       },
     },
 
@@ -899,7 +899,7 @@ P:NPC {
       },
       choices = {
         { text = "You've already staked claims for after the war, haven't you?", next = "ore_claims" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let's speak of something else, Prospector.", next = "BACK" },
       },
     },
 
@@ -907,7 +907,7 @@ P:NPC {
       lines = {
         { id = "ga_default", text = "Ye might have; I'm up an' down that road more than the supply wagons. The gate's for gettin' soldiers in, though, an' in here's where the ore is." },
       },
-      choices = { { text = "Something else, Prospector.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Prospector.", next = "BACK" } },
     },
     crates_who = {
       lines = {
@@ -915,7 +915,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the Guard pay you for them?", next = "crates_pay" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     crates_pay = {
@@ -932,7 +932,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", reply = "Good {g:lad|lass}! There'll be a crate in it for ye someday, or a kind word at least." },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me take this another way, Prospector.", next = "BACK" },
       },
     },
     gnome = {
@@ -984,7 +984,7 @@ P:NPC {
       },
       choices = {
         { text = "Could they be freed?", next = "w2_beasts2" },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Can we turn to something else, Arch Druid?", next = "BACK" },
       },
     },
     w2_beasts2 = {
@@ -992,7 +992,7 @@ P:NPC {
         { id = "w2_beasts2_l", text = "Perhaps, if the orcs released them, but the wolves would only follow them home. They are bound by love as much as by leash. I have seen a frost wolf lie down beside its fallen rider and refuse to rise, and I did not have the heart to move it." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me take this another way, Arch Druid.", next = "BACK" },
       },
     },
     ren_dw1 = {
@@ -1001,7 +1001,7 @@ P:NPC {
       },
       choices = {
         { text = "What does it say?", next = "ren_dw2" },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Can we turn to something else, Arch Druid?", next = "BACK" },
       },
     },
     ren_dw2 = {
@@ -1070,7 +1070,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Frostwolves have their own spirit?", next = "ivus_lok" },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let's speak of something else, Arch Druid.", next = "BACK" },
       },
     },
     ivus_lok = {
@@ -1079,7 +1079,7 @@ P:NPC {
       },
       choices = {
         { text = "Using spirits for war seems dangerous.", next = "ivus_danger" },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me ask you about something else, Arch Druid.", next = "BACK" },
       },
     },
     ivus_danger = {
@@ -1090,7 +1090,7 @@ P:NPC {
       choices = {
         { text = "The forest should not be bent to war at all.", next = "BACK", reply = "Malfurion would agree with you, and perhaps one day so will I.", fx = { align = { light = 1 } } },
         { text = "Use every power we have. The enemy does.", next = "BACK", reply = "That is the reasoning that drove the Highborne to ruin, but it is also why I am here.", fx = { align = { light = -1 } } },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me take this another way, Arch Druid.", next = "BACK" },
       },
     },
 
@@ -1098,21 +1098,21 @@ P:NPC {
       lines = {
         { id = "cy_default", text = "Shards of the storm that gather in the Frostwolves' totems and on their dead, full of the valley's wild power. A great many of them are needed, for Ivus does not wake for a trickle." },
       },
-      choices = { { text = "Something else, Arch Druid.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Arch Druid.", next = "BACK" } },
     },
 
     why = {
       lines = {
         { id = "wh_default", text = "I do not fight for dwarves, I fight for the Alliance, and the Alliance's cause here happens to wear a beard. And the Frostwolves have bent this valley's spirits to their will, which I cannot ignore." },
       },
-      choices = { { text = "Something else, Arch Druid.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Arch Druid.", next = "BACK" } },
     },
 
     druid = {
       lines = {
         { id = "dr_default", text = "Then you will understand what I cannot say to the dwarves: that this valley hurts, and that every battle opens the wound a little wider. Walk gently, even here." },
       },
-      choices = { { text = "Something else, Arch Druid.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Arch Druid.", next = "BACK" } },
     },
   },
 
@@ -1156,7 +1156,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to him?", next = "w2_best2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I have another question for you, Sergeant.", next = "BACK" },
       },
     },
     w2_best2 = {
@@ -1164,7 +1164,7 @@ P:NPC {
         { id = "w2_best2_l", text = "He's put out tae pasture in Dun Morogh, fat an' grumpy. My cousin writes me that he still bites the postman. I'll ride him one more time before he goes, if this war ever lets me home for a week." },
       },
       choices = {
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
     dur_tr1 = {
@@ -1173,7 +1173,7 @@ P:NPC {
       },
       choices = {
         { text = "How long does it take?", next = "dur_tr2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
     dur_tr2 = {
@@ -1190,7 +1190,7 @@ P:NPC {
         { id = "dur_tr3_1", text = "Ha! Ye've the right o' it there, {g:lad|lass}. The General says the Ram Riders an' their mounts are the most bull-headed soldiers in the Guard, an' I take it as the finest compliment I've ever had." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     dur_wolf1 = {
@@ -1242,7 +1242,7 @@ P:NPC {
       },
       choices = {
         { text = "Killing the mounts was a cowardly thing.", next = "stables_cowardly" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I had something else on my mind, Sergeant.", next = "BACK" },
       },
     },
     stables_cowardly = {
@@ -1253,7 +1253,7 @@ P:NPC {
       choices = {
         { text = "Then do it. Kill their wolves and slow them.", next = "BACK", reply = "Hah, ye've a cold heart for a {race}, but ye'll do well up here.", fx = { align = { honor = -1 } } },
         { text = "Beasts don't choose sides. Fight the riders, not the mounts.", next = "BACK", reply = "Fair words, an' I'll try tae keep them, though I'll no' promise.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
 
@@ -1261,21 +1261,21 @@ P:NPC {
       lines = {
         { id = "ri_default", text = "Stormpike dwarves on ram-back, chargin' through the Frostwolf lines wi' axes swingin'. When the stables are full an' the harnesses made, I'll lead them out, an' the snow'll shake." },
       },
-      choices = { { text = "Something else, Sergeant.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Sergeant.", next = "BACK" } },
     },
 
     kin = {
       lines = {
         { id = "ki_default", text = "We're all Stormpikes up here, by clan if no' by close blood, an' the General's never asked me tae prove it. I'll say he's a fine dwarf an' leave the family tree tae the scribes." },
       },
-      choices = { { text = "Something else, Sergeant.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Sergeant.", next = "BACK" } },
     },
 
     hunter = {
       lines = {
         { id = "hu_default", text = "Then ye're more use tae me than ten warriors! Go gentle wi' the rams, an' if one takes a likin' tae ye, I'll no' tell the stables." },
       },
-      choices = { { text = "Something else, Sergeant.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Sergeant?", next = "BACK" } },
     },
   },
 
@@ -1313,7 +1313,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that make it harder to fight them?", next = "w2_cell2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_cell2 = {
@@ -1323,7 +1323,7 @@ P:NPC {
       choices = {
         { text = "Respect for the enemy is what separates soldiers from butchers.", next = "BACK", reply = "Aye. Ye've the right o' it, an' ye'd make a fine wing commander someday.", fx = { align = { honor = 1 } } },
         { text = "An orc is an orc. Don't go soft on them.", next = "BACK", reply = "Soft? I've burned more Frostwolf towers than ye've seen. Respect's no' mercy, soldier.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_wing = {
@@ -1332,7 +1332,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Wildhammer-trained ones fly differently?", next = "w2_wing2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_wing2 = {
@@ -1340,7 +1340,7 @@ P:NPC {
         { id = "w2_wing2_l", text = "Lower an' faster, an' they never use the reins. They talk tae the birds instead. I thought it was nonsense till I saw one bring his gryphon round in a turn I'd have broken my neck on. Now I'm tryin' it myself." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -1371,7 +1371,7 @@ P:NPC {
       },
       choices = {
         { text = "How did they treat you?", next = "prisoner_treat" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     prisoner_treat = {
@@ -1380,7 +1380,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe orcs aren't the brutes we think.", next = "prisoner_orcs" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
     prisoner_orcs = {
@@ -1391,7 +1391,7 @@ P:NPC {
       choices = {
         { text = "They showed mercy. We should do the same.", next = "BACK", reply = "Aye, if the chance comes, I'll try. No promises from the air, mind.", fx = { align = { light = 1 } } },
         { text = "They kept you alive for ransom. Show them nothing.", next = "BACK", reply = "Ye may be right, an' it'll make the strike easier tae fly.", fx = { align = { light = -1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -1401,7 +1401,7 @@ P:NPC {
       },
       choices = {
         { text = "And when you have enough, what does the strike hit?", next = "medals_strike" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
 
@@ -1411,7 +1411,7 @@ P:NPC {
       },
       choices = {
         { text = "You miss that gryphon of yours, coward or not.", next = "flying_miss" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     medals_strike = {
@@ -1419,7 +1419,7 @@ P:NPC {
         { id = "ms_default", text = "The towers first, Tower Point an' the Iceblood, where their archers have been pluckin' my riders out o' the air all season. Once they're burnin', the way tae Frostwolf Keep is open for everyone below." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
     flying_miss = {
@@ -1427,7 +1427,7 @@ P:NPC {
         { id = "fm_default", text = "Aye, I do, an' don't ye tell him. He was hatched in the Hinterlands an' came tae me half-wild, an' he's never once flown away from a fight before that day, so I suppose he'd earned one." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
     gryphon_train = {
@@ -1436,7 +1436,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I hope mine decides the same of me.", next = "BACK", reply = "If it's stayed this long, it already has. Look after it." },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
   },
@@ -1504,7 +1504,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think the war will end?", next = "w2_after2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     w2_after2 = {
@@ -1512,7 +1512,7 @@ P:NPC {
         { id = "w2_after2_l", text = "Nae idea, but I'll plan for it anyway. A rider who doesnae have somewhere tae fly when it's over has already lost. That's what I tell my lads, an' it's the only bit o' wisdom I've ever had." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     hello = {
@@ -1544,7 +1544,7 @@ P:NPC {
       },
       choices = {
         { text = "That was reckless.", next = "capture_reckless" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
     capture_reckless = {
@@ -1553,7 +1553,7 @@ P:NPC {
       },
       choices = {
         { text = "Was one rider worth your capture?", next = "capture_worth" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     capture_worth = {
@@ -1564,7 +1564,7 @@ P:NPC {
       choices = {
         { text = "Fight boldly. The valley rewards nerve.", next = "BACK", reply = "Ha! Ye'd make a good rider, so ye would.", fx = { align = { order = -1 } } },
         { text = "Follow orders, Commander. Others paid for your daring.", next = "BACK", reply = "Fair, fair, an' I'll fly higher next time.", fx = { align = { order = 1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -1574,7 +1574,7 @@ P:NPC {
       },
       choices = {
         { text = "You're very calm about going straight back out there.", next = "medals_calm" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -1584,7 +1584,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Frostwolf wing commanders?", next = "others_horde" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
     medals_calm = {
@@ -1592,7 +1592,7 @@ P:NPC {
         { id = "mc_default", text = "Calm? I'm terrified, soldier, but a rider who shows it makes his gryphon nervous, an' a nervous gryphon's how ye end up in a cell. So I grin, an' the beast thinks it's all a lark." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     others_horde = {
@@ -1601,7 +1601,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you respect them?", next = "others_respect" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     others_respect = {
@@ -1609,7 +1609,7 @@ P:NPC {
         { id = "or_default", text = "I'd no' say it in Vanndar's hearing, but aye, I do. Anyone who'll ride one o' those wyverns intae dwarven guns has more nerve than sense, an' I'd know." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     gnome_flight = {
@@ -1617,7 +1617,7 @@ P:NPC {
         { id = "gf_default", text = "An' I'll keep it, {g:lad|lass}, though ye'll need tae strap yerself down, for the last gnome I flew went sailin' off over Ironforge an' landed in a forge. He said it was the best day o' his life, so I count it a success." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
   },
@@ -1656,7 +1656,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the orcs ever catch on?", next = "w2_target2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     w2_target2 = {
@@ -1664,7 +1664,7 @@ P:NPC {
         { id = "w2_target2_l", text = "Some of them do. The Frostwolf lieutenants have started moving their guards at random, which is clever. It means I fly over four times now instead of two. I'd rather fight a clever enemy than a lucky one." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
     w2_before = {
@@ -1673,7 +1673,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the surveying?", next = "w2_before2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_before2 = {
@@ -1681,7 +1681,7 @@ P:NPC {
         { id = "w2_before2_l", text = "I miss knowing where everything was. A map doesn't move. Now every hill I fly over could have a tower on it by morning, and every pass a wolf rider. I still draw maps at night, mind, out of habit." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -1712,7 +1712,7 @@ P:NPC {
       },
       choices = {
         { text = "Hit and run. Not much honor in it.", next = "plan_honor" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     plan_honor = {
@@ -1723,7 +1723,7 @@ P:NPC {
       choices = {
         { text = "Winning matters. Strike however you can.", next = "BACK", reply = "Exactly, and you would make a fine strategist.", fx = { align = { honor = -1 } } },
         { text = "Even in war, we should face our enemy.", next = "BACK", reply = "Spoken like a true knight. I'll keep that in mind, though I'll keep flying, too.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -1733,7 +1733,7 @@ P:NPC {
       },
       choices = {
         { text = "You count soldiers the way a merchant counts coin.", next = "medals_coin" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -1743,7 +1743,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Aerie Peak send riders to this valley?", next = "wildhammer_aerie" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
     medals_coin = {
@@ -1751,7 +1751,7 @@ P:NPC {
         { id = "mc_default", text = "I do, and I'd sooner be called cold than careless. A merchant who loses count goes broke, and a wing commander who loses count sends his riders into arrows that weren't supposed to be there." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     wildhammer_aerie = {
@@ -1760,7 +1760,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Bronzebeards don't mind?", next = "wildhammer_mind" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     wildhammer_mind = {
@@ -1768,7 +1768,7 @@ P:NPC {
         { id = "wm_default", text = "They mind a great deal over ale and not at all in a battle, which is the right way round. When the Frostwolves are gone they'll go back to arguing about the Three Hammers, and I'll be glad to hear it." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     rogue = {
@@ -1777,7 +1777,7 @@ P:NPC {
       },
       choices = {
         { text = "Point me at a tower, then.", next = "BACK", reply = "Tower Point. Light the flag while they're looking up, and I'll do the rest." },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
   },
@@ -1862,7 +1862,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to Durotan?", next = "clan_durotan" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     clan_durotan = {
@@ -1871,7 +1871,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a heavy debt to carry.", next = "clan_debt" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     clan_debt = {
@@ -1882,7 +1882,7 @@ P:NPC {
       choices = {
         { text = "Honor his memory by fighting with honor.", next = "BACK", reply = "Spoken as a Frostwolf would. Durotan would have welcomed you.", fx = { align = { honor = 1 } } },
         { text = "Memory won't win the valley. Strength will.", next = "BACK", reply = "Strength, yes, but strength without memory is the Horde of Gul'dan, and we have seen where that leads.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
 
@@ -1892,7 +1892,7 @@ P:NPC {
       },
       choices = {
         { text = "What was he like then?", next = "thrall_young" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     thrall_young = {
@@ -1901,14 +1901,14 @@ P:NPC {
       },
       choices = {
         { text = "Does he still visit the valley?", next = "thrall_visit" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     thrall_visit = {
       lines = {
         { id = "tv_default", text = "He has a Horde to lead in Durotar, far from here. But he sends warriors, and he sends word, and he has not forgotten his father's clan." },
       },
-      choices = { { text = "Something else, Elder.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Elder.", next = "BACK" } },
     },
 
     stormpike = {
@@ -1917,7 +1917,7 @@ P:NPC {
       },
       choices = {
         { text = "Could there ever be peace with them?", next = "stormpike_peace" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     stormpike_peace = {
@@ -1928,7 +1928,7 @@ P:NPC {
       choices = {
         { text = "Then we fight until they leave. No terms.", next = "BACK", reply = "That is the Frostwolf way, and it has served us.", fx = { align = { order = -1 } } },
         { text = "Seek terms. Even dwarves can be reasoned with.", next = "BACK", reply = "You speak like Thrall. Perhaps one day the valley will listen.", fx = { align = { order = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
 
@@ -1938,14 +1938,14 @@ P:NPC {
       },
       choices = {
         { text = "And Lokholar, the Ice Lord?", next = "blind_lok" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     blind_lok = {
       lines = {
         { id = "bk_default", text = "The spirit of winter in these mountains, and Primalist Thurloga can wake him with the blood of fallen Stormpike. The dwarves have their forest lord, and we have the cold itself." },
       },
-      choices = { { text = "Something else, Elder.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Elder.", next = "BACK" } },
     },
 
     orders = {
@@ -1954,7 +1954,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll do what the clan needs.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
 
@@ -1962,7 +1962,7 @@ P:NPC {
       lines = {
         { id = "sh_default", text = "Listen to the land before you ask it for anything, young one, and never ask for more than it can give. The Stormpike forgot that rule, and the spirits remember." },
       },
-      choices = { { text = "Something else, Elder.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Elder.", next = "BACK" } },
     },
 
     alliance = {
@@ -2219,7 +2219,7 @@ P:NPC {
       },
       choices = {
         { text = "Could a Frostwolf smith learn to make ploughs?", next = "w2_peace2" },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "Let me take this another way, smith.", next = "BACK" },
       },
     },
     w2_peace2 = {
@@ -2227,7 +2227,7 @@ P:NPC {
         { id = "w2_peace2_l", text = "A plough is only a blade turned toward the earth instead of a throat. I could make one tomorrow. Whether I can make one without thinking of what else the iron could have been, that I do not yet know." },
       },
       choices = {
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "I'd like to talk about something else, smith.", next = "BACK" },
       },
     },
     reg_fa1 = {
@@ -2236,7 +2236,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to that blade?", next = "reg_fa2" },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "I'd like to talk about something else, smith.", next = "BACK" },
       },
     },
     reg_fa2 = {
@@ -2305,7 +2305,7 @@ P:NPC {
       },
       choices = {
         { text = "Wearing the enemy's armor seems wrong.", next = "scraps_wrong" },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "Let me take this another way, smith.", next = "BACK" },
       },
     },
     scraps_wrong = {
@@ -2316,7 +2316,7 @@ P:NPC {
       choices = {
         { text = "Use everything. The dead don't need it.", next = "BACK", reply = "You understand the clan's way, and the snow will not waste you either.", fx = { align = { light = -1 } } },
         { text = "The fallen should be respected, even dwarves.", next = "BACK", reply = "Drek'Thar would agree with you. I respect them by using their iron well.", fx = { align = { light = 1 } } },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "Can we turn to something else, smith?", next = "BACK" },
       },
     },
 
@@ -2326,28 +2326,28 @@ P:NPC {
       },
       choices = {
         { text = "You know Murgot Deepforge?", next = "dwarves_murgot" },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "I have another question for you, smith.", next = "BACK" },
       },
     },
     dwarves_murgot = {
       lines = {
         { id = "dm_default", text = "I know his work, from the armor we strip off his dead. He is a good smith, and I would like to break one of his anvils someday, to see if it is as strong as he thinks." },
       },
-      choices = { { text = "Something else, smith.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, smith.", next = "BACK" } },
     },
 
     forge = {
       lines = {
         { id = "fo_default", text = "Since Durotan led us here, and before I was born. My father kept it, and his father, and the fire has never gone out." },
       },
-      choices = { { text = "Something else, smith.", next = "BACK" } },
+      choices = { { text = "I have another question for you, smith.", next = "BACK" } },
     },
 
     work = {
       lines = {
         { id = "wo_default", text = "Look at this edge; it will cut through dwarven mail like snow. Fight well with steel like this, and the clan will notice." },
       },
-      choices = { { text = "Something else, smith.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, smith.", next = "BACK" } },
     },
   },
 
@@ -2413,7 +2413,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the officer come after it?", next = "w2_best2" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "Let me ask you about something else, Voggah.", next = "BACK" },
       },
     },
     w2_best2 = {
@@ -2421,7 +2421,7 @@ P:NPC {
         { id = "w2_best2_l", text = "He sent a messenger to Frostwolf Keep, offering ten crates of ore for its return. Drek'Thar laughed so hard he had to sit down. I kept the comb, and the clan kept its laughter, which was worth more than the ore." },
       },
       choices = {
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "I have another question for you, Voggah.", next = "BACK" },
       },
     },
     hello = {
@@ -2455,7 +2455,7 @@ P:NPC {
       },
       choices = {
         { text = "Troggs this far north?", next = "mine_troggs" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "Let me ask you about something else, Voggah.", next = "BACK" },
       },
     },
     mine_troggs = {
@@ -2464,7 +2464,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the dwarves brought this on themselves.", next = "mine_themselves" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "Let's speak of something else, Voggah.", next = "BACK" },
       },
     },
     mine_themselves = {
@@ -2475,7 +2475,7 @@ P:NPC {
       choices = {
         { text = "Let them dig. The land will punish them.", next = "BACK", reply = "That is patient of you, and Drek'Thar would like you for it.", fx = { align = { order = 1 } } },
         { text = "Push them in. Raid harder while they're busy.", next = "BACK", reply = "Ha! That is how I think too, and why the dwarves fear me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "Let me take this another way, Voggah.", next = "BACK" },
       },
     },
 
@@ -2485,7 +2485,7 @@ P:NPC {
       },
       choices = {
         { text = "The Stormpike would say the mountain is theirs.", next = "thief_claim" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "I had something else on my mind, Voggah.", next = "BACK" },
       },
     },
 
@@ -2495,7 +2495,7 @@ P:NPC {
       },
       choices = {
         { text = "And the scout? Did he live?", next = "name_scout" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "Let's speak of something else, Voggah.", next = "BACK" },
       },
     },
     thief_claim = {
@@ -2504,7 +2504,7 @@ P:NPC {
       },
       choices = {
         { text = "Then their crates are fair game.", next = "BACK", reply = "Now you speak like a Frostwolf. Go and fill your arms." },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "I had something else on my mind, Voggah.", next = "BACK" },
       },
     },
     name_scout = {
@@ -2512,7 +2512,7 @@ P:NPC {
         { id = "ns_default", text = "He lived, because I let go when Drek'Thar told me to, and the clan traded him back for three of ours. The dwarves call me Deathgrip as a curse now, and I like that even better." },
       },
       choices = {
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "I'd like to talk about something else, Voggah.", next = "BACK" },
       },
     },
     camps = {
@@ -2521,7 +2521,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is your father now?", next = "camps_father" },
-        { text = "Something else, Voggah.", next = "BACK" },
+        { text = "I have another question for you, Voggah.", next = "BACK" },
       },
     },
     camps_father = {
@@ -2573,7 +2573,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you tell him?", next = "w2_path2" },
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "I'd like to talk about something else, Primalist.", next = "BACK" },
       },
     },
     w2_path2 = {
@@ -2582,7 +2582,7 @@ P:NPC {
         { id = "w2_path2_l1", when = { class = "SHAMAN" }, text = "The truth, as you would have. Lokholar told me I would wake him one day, and that I should not be afraid. Drek'Thar taught me the old words, as your own teachers taught you, and I have not been warm since." },
       },
       choices = {
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "Let's speak of something else, Primalist.", next = "BACK" },
       },
     },
     thl_sh1 = {
@@ -2591,7 +2591,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you say to them?", next = "thl_sh2" },
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "Can we turn to something else, Primalist?", next = "BACK" },
       },
     },
     thl_sh2 = {
@@ -2660,7 +2660,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he serve the Frostwolves?", next = "lok_serve" },
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "I have another question for you, Primalist.", next = "BACK" },
       },
     },
     lok_serve = {
@@ -2669,7 +2669,7 @@ P:NPC {
       },
       choices = {
         { text = "Waking spirits for war is dangerous.", next = "lok_danger" },
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "Let's speak of something else, Primalist.", next = "BACK" },
       },
     },
     lok_danger = {
@@ -2680,7 +2680,7 @@ P:NPC {
       choices = {
         { text = "The spirits should be left to rest.", next = "BACK", reply = "Perhaps they should, and they will rest again when the dwarves leave.", fx = { align = { light = 1 } } },
         { text = "Use every weapon. The dwarves would.", next = "BACK", reply = "You think like a warrior, not a shaman, but this is a war.", fx = { align = { light = -1 } } },
-        { text = "Something else, Primalist.", next = "BACK" },
+        { text = "Can we turn to something else, Primalist?", next = "BACK" },
       },
     },
 
@@ -2688,21 +2688,21 @@ P:NPC {
       lines = {
         { id = "bl_default", text = "Blood is life, and life is what wakes the sleeping spirits. The Stormpike spill it on the snow every battle; I only gather it." },
       },
-      choices = { { text = "Something else, Primalist.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Primalist.", next = "BACK" } },
     },
 
     ivus = {
       lines = {
         { id = "iv_default", text = "Ivus, the Forest Lord, woken by the Kaldorei druid with storm crystals from our dead. When the forest and the winter meet, the valley shakes." },
       },
-      choices = { { text = "Something else, Primalist.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Primalist.", next = "BACK" } },
     },
 
     shaman = {
       lines = {
         { id = "sh_default", text = "Then listen to the cold here, young one. It is old and patient, and it remembers everything that has died in it." },
       },
-      choices = { { text = "Something else, Primalist.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Primalist.", next = "BACK" } },
     },
   },
 
@@ -2746,7 +2746,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you ride another?", next = "w2_wolf2" },
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "I have another question for you, Jotek.", next = "BACK" },
       },
     },
     w2_wolf2 = {
@@ -2754,7 +2754,7 @@ P:NPC {
         { id = "w2_wolf2_l", text = "When Grey-Ear goes to the spirits, I will take one of her pups. There is a black one in the last litter who already bites at harness straps. I think she knows what I do, and she does not approve of it yet." },
       },
       choices = {
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "Let me ask you about something else, Jotek.", next = "BACK" },
       },
     },
     jot_pup1 = {
@@ -2763,7 +2763,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the pups ever turn wild?", next = "jot_pup2" },
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "I had something else on my mind, Jotek.", next = "BACK" },
       },
     },
     jot_pup2 = {
@@ -2828,7 +2828,7 @@ P:NPC {
       lines = {
         { id = "hi_default", text = "They are tough, and the harnesses must hold a frost wolf in full charge. Nothing else in this valley is strong enough." },
       },
-      choices = { { text = "Something else, Jotek.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Jotek?", next = "BACK" } },
     },
 
     riders = {
@@ -2837,7 +2837,7 @@ P:NPC {
       },
       choices = {
         { text = "The wolves are more than mounts to you.", next = "riders_wolves" },
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "I have another question for you, Jotek.", next = "BACK" },
       },
     },
     riders_wolves = {
@@ -2846,7 +2846,7 @@ P:NPC {
       },
       choices = {
         { text = "The Stormpike kill your wolves in battle.", next = "riders_killed" },
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "I have another question for you, Jotek.", next = "BACK" },
       },
     },
     riders_killed = {
@@ -2857,7 +2857,7 @@ P:NPC {
       choices = {
         { text = "The beasts are innocent. Spare them when you can.", next = "BACK", reply = "Fair words, but war is not fair, and the rams will not thank you for them.", fx = { align = { honor = 1 } } },
         { text = "Kill their rams. Slow them down.", next = "BACK", reply = "Yes. Their cavalry is nothing without mounts.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jotek.", next = "BACK" },
+        { text = "Let me take this another way, Jotek.", next = "BACK" },
       },
     },
 
@@ -2865,14 +2865,14 @@ P:NPC {
       lines = {
         { id = "ra_default", text = "They do, and that is why we take the hides. Every ram we skin is one fewer for the Stormpike Ram Riders." },
       },
-      choices = { { text = "Something else, Jotek.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Jotek.", next = "BACK" } },
     },
 
     hunter = {
       lines = {
         { id = "hu_default", text = "Then bring many hides, and quickly. The riders are waiting." },
       },
-      choices = { { text = "Something else, Jotek.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Jotek.", next = "BACK" } },
     },
   },
 
@@ -2910,7 +2910,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the dwarves recognise the songs?", next = "w2_cell2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_cell2 = {
@@ -2918,7 +2918,7 @@ P:NPC {
         { id = "w2_cell2_l", text = "They do, and it makes them very angry. An angry dwarf aims badly. That is the one thing the cell taught me that I can use, and I am grateful to the Stormpike for the lesson." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_feed = {
@@ -2927,7 +2927,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the beasts care whose flesh it is?", next = "w2_feed2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     w2_feed2 = {
@@ -2937,7 +2937,7 @@ P:NPC {
       choices = {
         { text = "It's grim, but it's war. The beasts need feeding.", next = "BACK", reply = "Yes. It is grim, and I do not pretend it is not. That is the only honour left in it.", fx = { align = { honor = 1 } } },
         { text = "Make the dwarves watch. Fear is a weapon.", next = "BACK", reply = "Fear is a weapon, aye, but a blunt one. Use it too often and they stop fearing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -2968,7 +2968,7 @@ P:NPC {
       },
       choices = {
         { text = "They kept you alive, though.", next = "captured_alive" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     captured_alive = {
@@ -2977,7 +2977,7 @@ P:NPC {
       },
       choices = {
         { text = "Show them the same mercy?", next = "captured_mercy" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     captured_mercy = {
@@ -2988,7 +2988,7 @@ P:NPC {
       choices = {
         { text = "Spare him. Honor demands it.", next = "BACK", reply = "Perhaps you are right, and I will think on it more before I fly again.", fx = { align = { light = 1 } } },
         { text = "Kill him. Mercy is weakness here.", next = "BACK", reply = "That is the clan's way, in the snow.", fx = { align = { light = -1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -2998,7 +2998,7 @@ P:NPC {
       },
       choices = {
         { text = "Feeding the dead to beasts is a grim errand.", next = "flesh_grim" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -3008,7 +3008,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did the Frostwolves find such beasts?", next = "riders_where" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     flesh_grim = {
@@ -3016,7 +3016,7 @@ P:NPC {
         { id = "fg_default", text = "It is, and I do not ask you to enjoy it. But the dwarves fed my riders to their guns, so I feel no shame in feeding the dwarves to my riders." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     riders_where = {
@@ -3025,7 +3025,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they suffer for the clan, like the rest of us.", next = "BACK", reply = "Yes, and they suffer it better than some orcs I know." },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     orc_sky = {
@@ -3034,7 +3034,7 @@ P:NPC {
       },
       choices = {
         { text = "The wolves are still the clan's heart.", next = "BACK", reply = "They are, and I would never say otherwise in front of Drek'Thar." },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
   },
@@ -3102,7 +3102,7 @@ P:NPC {
       },
       choices = {
         { text = "How long have you waited, at most?", next = "w2_when2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_when2 = {
@@ -3110,7 +3110,7 @@ P:NPC {
         { id = "w2_when2_l", text = "Two days above Stonehearth, on a ledge, with my rider asleep beside me. The guard changed eleven times. On the twelfth, a dwarf dropped his gun to scratch his beard, and we burned the bunker before he picked it up." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
     hello = {
@@ -3142,7 +3142,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a cold way to fight.", next = "lieutenants_cold" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     lieutenants_cold = {
@@ -3151,7 +3151,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there no honor in it?", next = "lieutenants_honor" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Wing Commander.", next = "BACK" },
       },
     },
     lieutenants_honor = {
@@ -3162,7 +3162,7 @@ P:NPC {
       choices = {
         { text = "Strike hard and fast. Winning matters most.", next = "BACK", reply = "You understand the sky, and you would make a fine war rider.", fx = { align = { honor = -1 } } },
         { text = "Even from the sky, we fight with honor.", next = "BACK", reply = "Perhaps you are right, for Drek'Thar would say the same.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -3172,7 +3172,7 @@ P:NPC {
       },
       choices = {
         { text = "Dwarven songs can't be worse than a cell.", next = "capture_songs" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
 
@@ -3182,7 +3182,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the other two listen to you?", next = "calm_listen" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me take this another way, Wing Commander.", next = "BACK" },
       },
     },
     capture_songs = {
@@ -3190,7 +3190,7 @@ P:NPC {
         { id = "cs_default", text = "You have not heard forty dwarves sing about their beards until dawn. I counted every guard change between the verses, though, and if they take me again I will know the way out." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     calm_listen = {
@@ -3198,7 +3198,7 @@ P:NPC {
         { id = "cl_default", text = "Guse listens after he has shouted, and Mulverick listens after he has crashed. Between the two of them I am always right eventually, which is the only kind of right a commander can expect." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     troll_wait = {
@@ -3207,7 +3207,7 @@ P:NPC {
       },
       choices = {
         { text = "And if they never ride out?", next = "troll_never" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     troll_never = {
@@ -3215,7 +3215,7 @@ P:NPC {
         { id = "tn_default", text = "Then you wait longer than they do. The Darkspear hunted the jungle that way for a thousand years, so I think you will not find it hard." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
   },
@@ -3282,7 +3282,7 @@ P:NPC {
       },
       choices = {
         { text = "Was it worth the risk?", next = "w2_loud2" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     w2_loud2 = {
@@ -3290,7 +3290,7 @@ P:NPC {
         { id = "w2_loud2_l", text = "Ha! It was worth every arrow. The next morning, half their guards were asleep at their posts, because none of them had slept. Drek'Thar said it was foolish. Then he sent me back the next week to do it again." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -3322,7 +3322,7 @@ P:NPC {
       },
       choices = {
         { text = "Which commander falls first?", next = "commanders_first" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Wing Commander?", next = "BACK" },
       },
     },
 
@@ -3332,7 +3332,7 @@ P:NPC {
       },
       choices = {
         { text = "Why didn't they?", next = "baldar_why" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     baldar_why = {
@@ -3341,7 +3341,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe Vanndar has honor.", next = "baldar_honor" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     baldar_honor = {
@@ -3352,7 +3352,7 @@ P:NPC {
       choices = {
         { text = "Then respect him, and kill him cleanly.", next = "BACK", reply = "Ha! I will, and I will do it from the sky where he can see me coming.", fx = { align = { honor = 1 } } },
         { text = "He's a dwarf. Burn his hall and laugh.", next = "BACK", reply = "Yes, that is the way, and I will laugh loudest of all!", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I have another question for you, Wing Commander.", next = "BACK" },
       },
     },
 
@@ -3362,7 +3362,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone ought to worry about you, Wing Commander.", next = "enjoy_worry" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
     commanders_first = {
@@ -3370,7 +3370,7 @@ P:NPC {
         { id = "cf_default", text = "Balinda Stonehearth, the human mage in the bunker, because she has frozen more of our warriors than winter has! After her, whoever is foolish enough to stand in her place." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wing Commander.", next = "BACK" },
       },
     },
     enjoy_worry = {
@@ -3378,7 +3378,7 @@ P:NPC {
         { id = "ew_default", text = "Jeztor worries enough for all three of us, and Guse broods about it, so there is no worrying left for me! When I die, I will die laughing over Dun Baldar, and the clan will sing that it was loud." },
       },
       choices = {
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Wing Commander.", next = "BACK" },
       },
     },
     warrior = {
@@ -3387,7 +3387,7 @@ P:NPC {
       },
       choices = {
         { text = "Lok'tar ogar! They'll hear me in Ironforge.", next = "BACK", reply = "LOK'TAR! Ha, that was almost loud enough!" },
-        { text = "Something else, Wing Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Wing Commander.", next = "BACK" },
       },
     },
   },

@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "I'll fight your war openly, Duke, and stand by what I've done.", next = "BACK", reply = "Stand by it, then, and the sea will stand by you. Honesty is rare among land-folk.", fx = { align = { honor = 1 } } },
         { text = "I'll fight it for the reward, and keep my own counsel.", next = "BACK", reply = "Keep your counsel, mortal, and I will keep my rewards. That is a fair trade.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Duke.", next = "BACK" },
+        { text = "I'd like to talk about something else, Duke.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -619,7 +619,7 @@ P:NPC {
       choices = {
         { text = "Then I'll trust your eyes and strike where you tell me.", next = "BACK", reply = "Then you'll live, warrior, and the Legion's servants won't. That is all I ask.", fx = { align = { order = 1 } } },
         { text = "I'll trust my own blade. I don't take orders from anyone.", next = "BACK", reply = "Then your blade will swing at shadows while the real thing stands behind you. Your choice.", fx = { align = { order = -1 } } },
-        { text = "Something else, Loramus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Loramus.", next = "BACK" },
       },
     },
     hunter_lo = {
@@ -1115,7 +1115,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt it. A wrong thing has no place in the sea.", next = "BACK", reply = "Then the one will remember you, druid, and the deep folk will too. Hunt it well.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your sons are your affair. I keep to my own waters.", next = "BACK", reply = "Then keep to them, druid, and the one will keep to the one's. The tide remembers who stayed.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lord Arkkoroc.", next = "BACK" },
+        { text = "Let's speak of something else, Lord Arkkoroc.", next = "BACK" },
       },
     },
     hello = {

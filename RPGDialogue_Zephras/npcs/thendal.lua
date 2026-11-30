@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Who carried mine before me?", next = "relic_who" },
         { text = "What happens if a relic is lost?", next = "relic_lost" },
-        { text = "Something else, Rorian.", next = "BACK" },
+        { text = "Let's speak of something else, Rorian.", next = "BACK" },
       },
     },
     relic_who = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Loyalty to the Skyborne, not to either order.", next = "BACK", reply = "A good answer, and the one I'd hoped to hear. The Council could use more people like you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Caution. I'd keep that secret until I knew who wanted it.", next = "BACK", reply = "An honest answer, if a cold one. I'll remember both halves of it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     council = {
@@ -437,7 +437,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she rule well, though?", next = "ta_ask" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     -- Opinion pass: Aetheen turns the question into one of her trials.

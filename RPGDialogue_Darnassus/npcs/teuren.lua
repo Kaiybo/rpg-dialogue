@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "Did she come back for it?", next = "BACK" },
-        { text = "Something else, Teuren.", next = "BACK" },
+        { text = "I have another question for you, Teuren.", next = "BACK" },
       },
     },
   },

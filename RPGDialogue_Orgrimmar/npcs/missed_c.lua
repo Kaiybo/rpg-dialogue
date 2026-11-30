@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Does it ever make you doubt sending them?", next = "w2mourn2" },
         { text = "That is a heavy thing to carry alone.", next = "w2mourn2" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me ask you about something else, Chieftain.", next = "BACK" },
       },
     },
     w2mourn2 = {
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "w_default", text = "A debt, and a gladly paid one. The orcs stood with us against the centaur when we were a hunted people, and Mulgore is ours today because of it, so when Thrall's warriors march, ours march beside them." } },
       choices = {
         { text = "Where do your braves march now?", next = "braves" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I had something else on my mind, Chieftain.", next = "BACK" },
       },
     },
     braves = {
@@ -132,7 +132,7 @@ P:NPC {
     },
     others = {
       lines = { { id = "ot_default", text = "Advisor Willington speaks for the Forsaken, and he counts the cost of every plan aloud until the warlords growl at him. First Sergeant Hola'mahi keeps the champions' armor, and I have learned that she knows more of how our battles truly went than any report does." } },
-      choices = { { text = "Something else, Chieftain.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Chieftain?", next = "BACK" } },
     },
     xjoin = {
       lines = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Could an outsider ever earn one?", next = "w2wolf2" },
         { text = "Our raptors and kodos would be wasted in that snow.", next = "w2wolf2" },
-        { text = "Something else, Ambassador.", next = "BACK" },
+        { text = "Can we turn to something else, Ambassador?", next = "BACK" },
       },
     },
     w2wolf2 = {
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "Who leads the clan now?", next = "drekthar" },
         { text = "Why didn't the clan follow Thrall here?", next = "stayed" },
-        { text = "Something else, Ambassador.", next = "BACK" },
+        { text = "Can we turn to something else, Ambassador?", next = "BACK" },
       },
     },
     drekthar = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "How do I reach the valley?", next = "reach" },
         { text = "Dwarves have always dug where they pleased.", next = "dug" },
-        { text = "Something else, Ambassador.", next = "BACK" },
+        { text = "Let's speak of something else, Ambassador.", next = "BACK" },
       },
     },
     reach = {
@@ -323,7 +323,7 @@ P:NPC {
     },
     camps = {
       lines = { { id = "cp_default", text = "The Warchief himself was raised in human chains, and the clan took him in without asking where he had been. Come north and stand your watch in the snow, and no Frostwolf will care what pen you were born in." } },
-      choices = { { text = "Something else, Ambassador.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Ambassador?", next = "BACK" } },
     },
     furs = {
       lines = { { id = "f_default", text = "They are, and I will not take them off. I wear what my clan wears so that every orc who walks through this valley of merchants remembers there is a harder place, and kin who are fighting in it." } },

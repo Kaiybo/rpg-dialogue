@@ -701,7 +701,7 @@ P:NPC {
       choices = {
         { text = "Let me examine the ruins. Magic leaves a trace.", next = "BACK", reply = "Please do, and bring me back whatever you find. Magic leaves a trace, and so does poison, and I need both to know which is which.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn the ruins and be done with the curses.", next = "BACK", reply = "Burning them would be easier, but the curses might simply move into the smoke. I'd rather know what we're fighting first.", fx = { align = { order = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Can we turn to something else, Brother?", next = "BACK" },
       },
     },
     xlock = {
@@ -722,7 +722,7 @@ P:NPC {
       choices = {
         { text = "I'll leave it alone, Brother. It's your study.", next = "BACK", reply = "Thank you, friend, I'd rather it stayed in the flask than in someone's belly. Courage that comes from a bottle never lasts.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little courage in a bottle might be useful, Brother.", next = "BACK", reply = "That's what Kurzen's medicine men say too, and look what came of it. I'll keep it under lock, if it's all the same to you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     hello = {
@@ -959,7 +959,7 @@ P:NPC {
       choices = {
         { text = "Kurzen lied to them. Magic didn't do this.", next = "BACK", reply = "I've thought so myself, but saying it in that camp would have cost me my neck. Thank you for saying it aloud.", fx = { align = { order = -1 } } },
         { text = "He may have been right. Someone should investigate.", next = "BACK", reply = "Maybe, and I'd be the last to stop anyone looking. Just be careful, because whatever's out there doesn't like being looked at.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Thorsen.", next = "BACK" },
+        { text = "Can we turn to something else, Thorsen?", next = "BACK" },
       },
     },
     xlock = {

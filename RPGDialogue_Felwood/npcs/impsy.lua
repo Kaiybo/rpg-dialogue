@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "So you're building a stuffed one.", next = "build" },
-        { text = "Something else, Impsy.", next = "BACK" },
+        { text = "Let me take this another way, Impsy.", next = "BACK" },
       },
     },
     build = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the satyrs or the Shadow Council bother you?", next = "felwood_council" },
-        { text = "Something else, Impsy.", next = "BACK" },
+        { text = "I have another question for you, Impsy.", next = "BACK" },
       },
     },
     felwood_council = {

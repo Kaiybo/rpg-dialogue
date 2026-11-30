@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "What made the second season better?", next = "w2first2" },
         { text = "A winter of pebbles. That's devotion.", next = "w2first2" },
-        { text = "Something else, Rokar.", next = "BACK" },
+        { text = "I have another question for you, Rokar.", next = "BACK" },
       },
     },
     w2first2 = {
@@ -123,7 +123,7 @@ P:NPC {
     },
     name2 = {
       lines = { { id = "n2_default", text = "That a blade in the dark is a tool, like a hoe, and that the orc who comes to love it has already cut himself. Then I hand them a hoe, and most of them leave before the row is finished." } },
-      choices = { { text = "Something else, Rokar.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Rokar.", next = "BACK" } },
     },
     safe = {
       lines = { { id = "s_default", text = "Safe enough for an orc who listens. The harpies keep to Razorwind Canyon and the thunder lizards are too stupid to hold a grudge, so it's only the crocolisks along the river that Harroc has to be warned about, and I warn him weekly." } },
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Did you throw it in?", next = "w2dug2" },
         { text = "Why would Rokar care about an old knife?", next = "w2dug2" },
-        { text = "Something else, Harroc.", next = "BACK" },
+        { text = "Let me ask you about something else, Harroc.", next = "BACK" },
       },
     },
     w2dug2 = {
@@ -276,7 +276,7 @@ P:NPC {
     },
     rokar = {
       lines = { { id = "r_default", text = "He's quiet, and fair, and he hears everything. I dropped a bucket behind the house once, and he called out which bucket it was before I'd picked it up." } },
-      choices = { { text = "Something else, Harroc.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Harroc.", next = "BACK" } },
     },
     ygrew = {
       lines = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "Honey on boar sounds strange.", next = "w2dish2" },
         { text = "Who roasts the boar?", next = "w2dish2" },
-        { text = "Something else, Javnir.", next = "BACK" },
+        { text = "Let me take this another way, Javnir.", next = "BACK" },
       },
     },
     w2dish2 = {
@@ -387,7 +387,7 @@ P:NPC {
       lines = { { id = "jn_kin2_l", text = "One grunt did, on a dare, and he spoke to his ancestors for two days without a shaman's help. Next year I'll keep that cask further from the fire, and further from the grunts." } },
       choices = {
         { text = "A wise precaution.", next = "BACK" },
-        { text = "Something else, Javnir.", next = "BACK" },
+        { text = "Can we turn to something else, Javnir?", next = "BACK" },
       },
     },
     hello = {
@@ -425,7 +425,7 @@ P:NPC {
       lines = { { id = "g2_default", text = "Both, and we don't pretend otherwise. The Warchief has said that our curse began and ended with Grom, and I think that is why we honor him above orcs with cleaner hands, because he paid back everything he owed and then paid more." } },
       choices = {
         { text = "Did you know him?", next = "grom3" },
-        { text = "Something else, Javnir.", next = "BACK" },
+        { text = "I had something else on my mind, Javnir.", next = "BACK" },
       },
     },
     grom3 = {

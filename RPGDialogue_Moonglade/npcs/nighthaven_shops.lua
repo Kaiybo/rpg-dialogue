@@ -325,7 +325,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind craft.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Meliri.", next = "BACK" },
+        { text = "Let's speak of something else, Meliri.", next = "BACK" },
       },
     },
   },
@@ -375,7 +375,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever go up into the hold yourself?", next = "BACK", reply = "Once, by invitation, and I was made to eat something I still can't name. It was delicious, and I didn't ask." },
-        { text = "Something else, My'lanna.", next = "BACK" },
+        { text = "Can we turn to something else, My'lanna?", next = "BACK" },
       },
     },
     hello = {
@@ -664,7 +664,7 @@ P:NPC {
       },
       choices = {
         { text = "Red is a fine choice.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Darnall.", next = "BACK" },
+        { text = "I had something else on my mind, Darnall.", next = "BACK" },
       },
     },
   },

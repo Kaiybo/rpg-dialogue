@@ -497,7 +497,7 @@ P:NPC {
         { text = "How do you break them of it?", next = "w8_hab2" },
         { text = "That sounds like an old soldier's lesson.", next = "w8_hab2" },
         { text = "I'm a warrior. I watch the hips, not the shoulders.", next = "w8_hab2", when = { class = "WARRIOR" } },
-        { text = "Something else, Blademaster.", next = "BACK" },
+        { text = "Let me take this another way, Blademaster.", next = "BACK" },
       },
     },
     w8_hab2 = {
@@ -517,7 +517,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you disagree about?", next = "ren_ak2" },
-        { text = "Something else, Blademaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Blademaster.", next = "BACK" },
       },
     },
     ren_ak2 = {
@@ -535,7 +535,7 @@ P:NPC {
         { id = "ren_ak3_1", text = "They do, and that's the annoying part of it. When I'm old I'll admit Akeri was right half the time, and Akeri will admit nothing at all, which is the only way a rogue ever wins an argument." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     ren_emp1 = {
@@ -689,7 +689,7 @@ P:NPC {
       choices = {
         { text = "What do the smaller birds do?", next = "w8_trk2" },
         { text = "Patience is the hunter's real weapon.", next = "w8_trk2" },
-        { text = "Something else, Tai'ree.", next = "BACK" },
+        { text = "I had something else on my mind, Tai'ree.", next = "BACK" },
       },
     },
     w8_trk2 = {
@@ -746,7 +746,7 @@ P:NPC {
       choices = {
         { text = "Why the Serpent Sting first?", next = "hp_sting" },
         { text = "What makes a good hunter, in your eyes?", next = "hp_good" },
-        { text = "Something else, Tai'ree.", next = "hello" },
+        { text = "Let's speak of something else, Tai'ree.", next = "hello" },
       },
     },
     hp_sting = {
@@ -872,7 +872,7 @@ P:NPC {
         { text = "That's a fine tradition.", next = "w8_buy2" },
         { text = "Do the refugees buy from you?", next = "w8_buy2" },
         { text = "I smith. Your balance is unlike anything below.", next = "w8_buy2", when = { profession = "Blacksmithing" } },
-        { text = "Something else, Destin.", next = "BACK" },
+        { text = "I had something else on my mind, Destin.", next = "BACK" },
       },
     },
     w8_buy2 = {
@@ -892,7 +892,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the shape matter without the magic?", next = "des_forge2" },
-        { text = "Something else, Destin.", next = "BACK" },
+        { text = "Let's speak of something else, Destin.", next = "BACK" },
       },
     },
     des_forge2 = {
@@ -1348,7 +1348,7 @@ P:NPC {
       choices = {
         { text = "What did you see?", next = "w8_brv2" },
         { text = "That's not brave, that's foolish.", next = "w8_brv2" },
-        { text = "Something else, Haal.", next = "BACK" },
+        { text = "Let's speak of something else, Haal.", next = "BACK" },
       },
     },
     w8_brv2 = {
@@ -1482,7 +1482,7 @@ P:NPC {
       choices = {
         { text = "That sounds like an answer to me.", next = "w8_ans2" },
         { text = "Feathers fall all the time, Meeri.", next = "w8_ans2" },
-        { text = "Something else, Meeri.", next = "BACK" },
+        { text = "I have another question for you, Meeri.", next = "BACK" },
       },
     },
     w8_ans2 = {

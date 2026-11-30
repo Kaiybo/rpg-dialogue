@@ -36,7 +36,7 @@ P:NPC {
         { text = "Did they recover?", next = "w8_wst2" },
         { text = "Karakul would never let that happen.", next = "w8_wst2" },
         { text = "I cook. Crocolisk wants long smoking, not boiling.", next = "w8_wst2", when = { profession = "Cooking" } },
-        { text = "Something else, Thultash.", next = "BACK" },
+        { text = "Let me take this another way, Thultash.", next = "BACK" },
       },
     },
     w8_wst2 = {
@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose bread is better?", next = "thu_kar2" },
-        { text = "Something else, Thultash.", next = "BACK" },
+        { text = "Can we turn to something else, Thultash?", next = "BACK" },
       },
     },
     thu_kar2 = {
@@ -106,7 +106,7 @@ P:NPC {
         { text = "Hungry grunts will pay anything, so charge them double.", next = "BACK", reply = "And then the hungry grunts come for me with axes. I like my prices and my skull as they are.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll tell him. This feud is too much fun.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "You two should make peace before one of you dies.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else, Thultash.", next = "BACK" },
+        { text = "Can we turn to something else, Thultash?", next = "BACK" },
       },
     },
     hello = {
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Haromm worries for his students.", next = "thz_ank2" },
         { text = "I'm a shaman. I've needed a few.", next = "thz_ank2", when = { class = "SHAMAN" } },
-        { text = "Something else, Thultazor.", next = "BACK" },
+        { text = "I had something else on my mind, Thultazor.", next = "BACK" },
       },
     },
     thz_ank2 = {
@@ -402,7 +402,7 @@ P:NPC {
         { text = "Do you still have that hammer?", next = "w8_frg2" },
         { text = "That took courage.", next = "w8_frg2" },
         { text = "I was in the camps too, smith.", next = "w8_frg2", when = { race = "Orc" } },
-        { text = "Something else, Hartash.", next = "BACK" },
+        { text = "I'd like to talk about something else, Hartash.", next = "BACK" },
       },
     },
     w8_frg2 = {
@@ -422,7 +422,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever lifted it?", next = "har_axe2" },
-        { text = "Something else, Hartash.", next = "BACK" },
+        { text = "I have another question for you, Hartash.", next = "BACK" },
       },
     },
     har_axe2 = {
@@ -585,7 +585,7 @@ P:NPC {
         { text = "Tell a fool that leather's plate and he'll pay double.", next = "BACK", reply = "That's Thralosh's trade, not mine. I sell iron, and iron doesn't lie.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "You're right. I'll buy heavier armor.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Thralosh is right. Speed keeps you alive.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Grimnal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Grimnal.", next = "BACK" },
       },
     },
     hello = {
@@ -753,7 +753,7 @@ P:NPC {
         { text = "Will you go back one day?", next = "w8_bar2" },
         { text = "The swamp has its own beauty.", next = "w8_bar2" },
         { text = "I'm from Mulgore. The sky's even wider there.", next = "w8_bar2", when = { race = "Tauren" } },
-        { text = "Something else, Thralosh.", next = "BACK" },
+        { text = "Let me take this another way, Thralosh.", next = "BACK" },
       },
     },
     w8_bar2 = {

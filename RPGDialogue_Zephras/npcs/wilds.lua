@@ -42,7 +42,7 @@ P:NPC {
   nodes = {
     d_moonbear = {
       lines = { { id = "dr_ub_default", text = "The old one on the mountain by the lake, yes. I know of him the way one cloud knows another, from far off and by the shadow he casts. He teaches the heart before the body, I am told, and I teach the storm within before the storm without, and I suspect we say the same thing in two winds." } },
-      choices = { { text = "Something else, great spirit.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "I have another question for you, great spirit.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     d_dire = {
       big = true,
@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the heart larger than the shape.", next = "BACK", reply = "Good. That is the whole of my teaching, child, and it took you only a lifetime to arrive at it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The storms are bigger. The shape is what matters now.", next = "BACK", reply = "The storms are bigger, yes, and the bear must be large to meet them. Only do not forget that a large bear can still be lost.", fx = { align = { light = -1 } } },
-        { text = "Something else, great spirit.", next = "BACK" },
+        { text = "Let me ask you about something else, great spirit.", next = "BACK" },
       },
     },
     d_circle = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "We should join them, and carry the winds with us.", next = "BACK", reply = "Then carry them carefully, child, for the winds are lighter than they used to be. Tell the old bear by the lake I said so.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "united" } } },
         { text = "Our druids should keep the winds' ways, apart from theirs.", next = "BACK", reply = "Then someone will remember the winds, at least. Learn what the Circle offers, but bring it home to this sky.", fx = { align = { order = 1 }, opinion = { druids = "divided" } } },
-        { text = "Something else, great spirit.", next = "BACK" },
+        { text = "Let me ask you about something else, great spirit.", next = "BACK" },
       },
     },
     hello = {
@@ -244,7 +244,7 @@ P:NPC {
         { text = "You still could, one day.", next = "w8_sew2" },
         { text = "You chose grey over gold.", next = "w8_sew2" },
         { text = "I'm a tailor. Show me your feather stitch.", next = "w8_sew2", when = { profession = "Tailoring" } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     w8_sew2 = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "What will you do with them?", next = "zen_pile2" },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     zen_pile2 = {
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "And if they have?", next = "raa_spot2" },
-        { text = "Something else, Raan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Raan.", next = "BACK" },
       },
     },
     raa_spot2 = {
@@ -755,7 +755,7 @@ P:NPC {
         { text = "Flutterflies? Isn't that cruel?", next = "w8_bait2" },
         { text = "Sweet bait for sky fish. Makes sense.", next = "w8_bait2" },
         { text = "I fish below. We use worms.", next = "w8_bait2", when = { profession = "Fishing" } },
-        { text = "Something else, Baelann.", next = "BACK" },
+        { text = "Can we turn to something else, Baelann?", next = "BACK" },
       },
     },
     w8_bait2 = {

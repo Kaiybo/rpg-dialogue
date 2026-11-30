@@ -42,7 +42,7 @@ P:NPC {
         { text = "A few extra marks in the ledger never hurt anyone.", next = "BACK", reply = "They would hurt me, friend, because I'd find them, and I'd have to write a very stern report.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Deeds should be all that matter. The Dawn has it right.", next = "BACK", reply = "It does, and I'm glad you see it, because the ledger's only as fair as the people who trust it. Bring me Scourgestones and the column will speak for you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Belief matters, Quartermaster. A ledger can't see a heart.", next = "BACK", reply = "It can't, no, and I've never pretended it could. But a heart is very hard to audit, {class}, and a tally is very easy.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
     },
     xdruid = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "Earned trust is the only kind worth having. It's a fair rule.", next = "BACK", reply = "Exactly, and I'll show you the column whenever you like. It's very tidy.", fx = { align = { order = 1 } } },
         { text = "Ledgers in a war zone? Sell to whoever's still alive.", next = "BACK", reply = "And who'd decide who's still alive at the end of the week, {class}? The ledger keeps us honest, and honest keeps us fed.", fx = { align = { order = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "I have another question for you, Quartermaster.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll gather my arrows and keep an honest count of what I take.", next = "BACK", reply = "An honest count is all I ask, and you'd be astonished how rarely I get one. Thank you.", fx = { align = { honor = 1 } } },
         { text = "I'll take what I need off the dead and say nothing.", next = "BACK", reply = "Then the fletchers will work a little harder and the dead will be a little lighter. I'll pretend I didn't hear.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Quartermaster.", next = "BACK" },
       },
     },
     xapala = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "One enemy, one ledger. The Dawn has it right.", next = "BACK", reply = "It does, and I'm very pleased to hear you say so. One ledger, one tally, one enemy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The soldiers have a point. Old grudges run deep.", next = "BACK", reply = "They do, and I let them grumble, because grumbling is cheaper than fighting. The tally stays the same.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Quartermaster.", next = "BACK" },
       },
     },
     xlock = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Then let my deeds speak, and your ledger record them.", next = "BACK", reply = "They will, and I'll write every word of it down. That's what the pen is for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't need the Dawn's trust. Only its goods.", next = "BACK", reply = "The goods come with the trust, and the trust comes with the tally. Bring me Scourgestones and we'll talk.", fx = { align = { light = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "Let me take this another way, Quartermaster.", next = "BACK" },
       },
     },
     dd_scourge = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "I'll check my straps every night. Good advice, Leonard.", next = "BACK", reply = "Good. I mended a knight's plate last month after a strap gave way mid-swing, and he was lucky to keep the arm.", fx = { align = { order = 1 } } },
         { text = "If a strap snaps, I'll fight on without the plate.", next = "BACK", reply = "Brave, and you'll be lighter on your feet, but I'd still rather mend the strap. Check it anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, Leonard.", next = "BACK" },
+        { text = "Let me take this another way, Leonard.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave the last clean packs alone to breed.", next = "BACK", reply = "That's a hunter with sense. There'll be pelts next year, if we're careful.", fx = { align = { light = 1 } } },
         { text = "Clean pelts fetch the best price. I'll take them while they last.", next = "BACK", reply = "They do, and I'll buy them, but leave a few for next season, eh? There won't be any left otherwise.", fx = { align = { light = -1 } } },
-        { text = "Something else, Leonard.", next = "BACK" },
+        { text = "Can we turn to something else, Leonard?", next = "BACK" },
       },
     },
     xapala = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "Bring me the hides. I'll freeze them properly.", next = "BACK", reply = "Bless you, {class}, that'll save half my bundle. Bring them round the back and mind the salt.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn the doubtful ones. Fire's surer than frost.", next = "BACK", reply = "Fire's surer, aye, but it's dearer too. I'll burn the worst and freeze the rest.", fx = { align = { order = -1 } } },
-        { text = "Something else, Leonard.", next = "BACK" },
+        { text = "Can we turn to something else, Leonard?", next = "BACK" },
       },
     },
     dd_wildlife = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "I burned them. I'm not a fool.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I sold a few hides. Somebody downwind can worry about it.", next = "BACK", fx = { align = { order = -1, light = -1 } } },
-        { text = "Something else, Leonard.", next = "BACK" },
+        { text = "I'd like to talk about something else, Leonard.", next = "BACK" },
       },
     },
     hello = {

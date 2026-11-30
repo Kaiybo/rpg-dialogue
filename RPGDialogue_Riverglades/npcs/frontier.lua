@@ -724,7 +724,7 @@ P:NPC {
       choices = {
         { text = "You're not one of them?", next = "coast_pirates" },
         { text = "What's at Windstead?", next = "coast_windstead" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },
     coast_pirates = {

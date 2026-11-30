@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "You turned from murder. I'll guard you with my life for that.", next = "BACK", reply = "Light's mercy, I didn't expect that from a paladin. I'll walk straight and keep my hands where you can see them, all the way to Moonbrook.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A man who betrays once betrays twice. I'll be watching you.", next = "BACK", reply = "Watch me all you like, then, and I'll watch the hedges. Between us, we might both live to Moonbrook.", fx = { align = { honor = -1 } } },
-        { text = "Something else, before we go.", next = "BACK" },
+        { text = "Let's speak of something else, before we go.", next = "BACK" },
       },
     },
     xdruid = {

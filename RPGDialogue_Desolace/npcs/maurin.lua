@@ -114,7 +114,7 @@ P:NPC {
         { text = "The tool. Necromancy is rot, whoever holds it.", next = "ne_tool", fx = { affinity = -2, align = { light = 1 }, opinion = { necromancy = "wrong" } } },
         { text = "Both. I'll fight beside you, but I'll watch you.", next = "ne_both", fx = { affinity = 1, trait = { skeptical = 1 }, opinion = { necromancy = "dangerous" } } },
         { text = "It made us. We may as well master it.", next = "ne_undead", when = { race = "Scourge" }, fx = { affinity = 1, opinion = { necromancy = "master" } } },
-        { text = "Something else, Maurin.", next = "BACK" },
+        { text = "Let me ask you about something else, Maurin.", next = "BACK" },
       },
     },
     ne_hand = {

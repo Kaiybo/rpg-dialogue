@@ -89,7 +89,7 @@ P:NPC {
     },
     chest2 = {
       lines = { { id = "c2_default", text = "Do you think the bats will respect an ordinary broom? They won't, I've tried. They need to understand that they're dealing with a Garrett, and for that I need the family weapon." } },
-      choices = { { text = "Something else, Patrick.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Patrick.", next = "BACK" } },
     },
     uldaman = {
       lines = { { id = "ul_default", text = "We Garretts toiled there as diggers once, for the dwarves' Explorers, back when the Badlands were only bad and not yet unbearable. Honest labour, to be sure, but labour with a certain dignity to it, and we kept our chest in the common hall." } },
@@ -106,7 +106,7 @@ P:NPC {
     },
     michael = {
       lines = { { id = "mi_default", text = "Michael Garrett keeps the bats and I keep their floor, and whether that makes us family is a question I prefer not to answer in public. Let us say that all Garretts are distinguished, but some are more distinguished than others." } },
-      choices = { { text = "Something else, Patrick.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Patrick.", next = "BACK" } },
     },
     fond = {
       lines = { { id = "fo_default", text = "Like me? They tolerate me, as one tolerates a footman. Although there is one old grey with a torn ear who hangs above my stool, and I've fallen into the habit of telling him about the family, and he has never once interrupted." } },
@@ -250,7 +250,7 @@ P:NPC {
     },
     ring = {
       lines = { { id = "ri_default", text = "I gave it to her the summer I was made head cook at a lord's table in Lordaeron, and I meant every word I said that day. Keep it, if you want it, because it's a bauble now, and the hands are all I care to keep." } },
-      choices = { { text = "Something else, Raleigh.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Raleigh.", next = "BACK" } },
     },
     valdred = {
       lines = { { id = "va_default", text = "I don't know why, and I find I don't care why, which troubles me less than it should. He was my friend for twenty years, he ate at my table, and his hands did it, so it's his hands I want." } },
@@ -274,7 +274,7 @@ P:NPC {
     },
     chef = {
       lines = { { id = "cf_default", text = "Because I can't taste anything now, and a cook who can't taste is only a man who burns things. I still know every recipe, though, and sometimes I recite them in my head to remember what saffron was like." } },
-      choices = { { text = "Something else, Raleigh.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Raleigh.", next = "BACK" } },
     },
     kitchen = {
       lines = { { id = "ki_default", text = "By choice. Eunice Burch teaches cooking across the quarter, and she asked me to help with her students when I first came down. I lasted a morning, because I could see every mistake in the pot and couldn't taste a single one." } },
@@ -404,7 +404,7 @@ P:NPC {
       },
       choices = {
         { text = "A rat with a little hammer. That's a start.", next = "BACK" },
-        { text = "Something else, Velora.", next = "BACK" },
+        { text = "Let me take this another way, Velora.", next = "BACK" },
       },
     },
     hello = {
@@ -442,7 +442,7 @@ P:NPC {
     },
     jokes_kind = {
       lines = { { id = "jk_default", text = "You're laughing at me rather than at the joke, I can tell, but I'll take it. Kindness from the living is rarer down here than good iron." } },
-      choices = { { text = "Something else, Velora.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Velora.", next = "BACK" } },
     },
     jokes_honest = {
       lines = { { id = "jh_default", text = "Honest, at least, and that's worth more to an armorsmith than flattery. A smith who's lied to about a weak seam ends up burying the customer." } },
@@ -461,7 +461,7 @@ P:NPC {
     },
     before = {
       lines = { { id = "be_default", text = "Knights of the Silver Hand, lords of the court, and once a breastplate for a prince who wanted his initials worked into the steel. I'd rather not say which prince, since he's the reason I'm dead." } },
-      choices = { { text = "Something else, Velora.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Velora.", next = "BACK" } },
     },
     brutal = {
       lines = { { id = "br_default", text = "Thick plates, heavy bracing, and no decoration at all, because the whole point is to look like you'd survive anything. Thun'grim in the Barrens does the gauntlets, Orm Stonehoof in Thunder Bluff does the helm, and I do the legs, which is the best part." } },
@@ -469,7 +469,7 @@ P:NPC {
     },
     methods = {
       lines = { { id = "me_default", text = "Use the tongs for everything, even what you'd have held bare-handed in life, because you can't feel the heat any longer and you'll burn your fingers to the bone without noticing. That's a Forsaken smith's first lesson, and most of us learned it the hard way." } },
-      choices = { { text = "Something else, Velora.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Velora.", next = "BACK" } },
     },
   },
 

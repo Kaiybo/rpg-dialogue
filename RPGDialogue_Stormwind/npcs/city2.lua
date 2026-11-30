@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my discipline, my lord.", next = "BACK", reply = "See that you do. The Second War was won by mages who kept their heads, and the Third was lost by one who didn't.", fx = { align = { order = 1 } } },
         { text = "Discipline didn't save Lordaeron, my lord.", next = "BACK", reply = "No, it didn't, and I was there to watch it fail. But a lack of it lost Dalaran, and I'd not see Stormwind follow.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     xdruid = {
@@ -274,7 +274,7 @@ P:NPC {
     },
     practise_enjoy = {
       lines = { { id = "practise_enjoy_l", text = "Because the Scarlet Crusade enjoys it, and look at them. Judge as a surgeon cuts, and wash your hands after." } },
-      choices = { { text = "Something else, my lord.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
+      choices = { { text = "Let me take this another way, my lord.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
     weapon = {
       big = true,
@@ -495,7 +495,7 @@ P:NPC {
       choices = {
         { text = "Then I'll kneel a moment, Arthur, and listen.", next = "BACK", reply = "That's all it asks, friend. You'd be surprised how often a mage hears something in the quiet.", fx = { align = { light = 1 } } },
         { text = "I'll trust my study, Arthur. Prayer is for others.", next = "BACK", reply = "Then I'll pray for you quietly, and you needn't know. It's a habit, I'm afraid.", fx = { align = { light = -1 } } },
-        { text = "Something else, Arthur.", next = "BACK" },
+        { text = "Let me ask you about something else, Arthur.", next = "BACK" },
       },
     },
     xdruid = {
@@ -726,7 +726,7 @@ P:NPC {
       choices = {
         { text = "A plain dagger, then, Elmore, kept clean of anything I carry.", next = "BACK", reply = "That's a bargain, then. A clean dagger fer a clean hand, an' I'll make it the best in the District.", fx = { align = { light = 1 } } },
         { text = "That iron sang for a reason, Elmore. You should have listened.", next = "BACK", reply = "It sings, aye, like a drunk at closin', an' it ruins every anvil it touches. I'll nae listen, thank ye.", fx = { align = { light = -1 } } },
-        { text = "Something else, Elmore.", next = "BACK" },
+        { text = "I have another question for you, Elmore.", next = "BACK" },
       },
     },
     xdruid = {
@@ -962,7 +962,7 @@ P:NPC {
       choices = {
         { text = "The clerks were right to take them, Milton.", next = "BACK", reply = "I suppose they were, and I've told myself so every winter since. I still miss the bindings, mind you.", fx = { align = { order = 1 } } },
         { text = "Half a library is no library at all, Milton.", next = "BACK", reply = "That's what I said to the clerks, very quietly, after they'd left. You're a braver reader than I am.", fx = { align = { order = -1 } } },
-        { text = "Something else, Milton.", next = "BACK" },
+        { text = "I'd like to talk about something else, Milton.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1175,7 +1175,7 @@ P:NPC {
       choices = {
         { text = "Then you'll hear only good things from me, Elling.", next = "BACK", reply = "I'm sure I will, friend, though I'll be listening all the same. It's a cheesemaker's habit.", fx = { align = { order = 1 } } },
         { text = "Then I'll talk only where nobody's left to listen.", next = "BACK", reply = "Wise. Though you'd be surprised where a man buying cheddar can turn up, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elling.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elling.", next = "BACK" },
       },
     },
     xdruid = {

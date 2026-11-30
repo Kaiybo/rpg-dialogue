@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll put the dead back in their graves where they belong.", next = "BACK", reply = "Oh, splendid, splendid, though do leave the bodies in one piece if you can manage it. The Watch gets so upset about the mess.", fx = { align = { light = 1 } } },
         { text = "I'll cut them down, and I'll not ask what you want with the bones.", next = "BACK", reply = "Oh, it's just a hobby of mine, nothing to worry over, dear. You're very understanding for a fighting sort, you really are.", fx = { align = { light = -1 } } },
-        { text = "Something else, Abercrombie.", next = "BACK" },
+        { text = "Let's speak of something else, Abercrombie.", next = "BACK" },
       },
     },
     xrogue = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave you in peace. It isn't my place to pry.", next = "BACK", reply = "That's very decent of you, very decent. Most visitors poke about the shack as if I'd hidden something in it, which of course I haven't.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll look through those crates of yours before I go.", next = "BACK", reply = "Oh, must you? There's only sawdust and old thread, and I'd hate for you to get it on that lovely armor. Do take some tea first.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Abercrombie.", next = "BACK" },
+        { text = "I have another question for you, Abercrombie.", next = "BACK" },
       },
     },
     hello = {

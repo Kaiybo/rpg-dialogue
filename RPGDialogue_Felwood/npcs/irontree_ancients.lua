@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "dw2_default", text = "Hm, no. They drank from the water as the trees did, and the water was poisoned, and they went the way the water took them. The Timbermaw dug deep and drank from deeper springs, hm, and so they kept themselves. It was luck as much as wisdom, I think, though the Timbermaw would not like to hear it." } },
       choices = {
         { text = "I'm a hunter. I'll mind the Deadwood on the paths.", next = "BACK", reply = "Hm. Good. Shoot them cleanly if you must, small one. They have suffered enough without suffering slowly.", when = { class = "HUNTER" } },
-        { text = "Something else, Hastat.", next = "BACK" },
+        { text = "Let me take this another way, Hastat.", next = "BACK" },
       },
     },
     w_time = {
@@ -340,7 +340,7 @@ P:NPC {
       },
       choices = {
         { text = "Grey goose, never white.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Ancient.", next = "BACK" },
+        { text = "I had something else on my mind, Ancient.", next = "BACK" },
       },
     },
   },
@@ -460,7 +460,7 @@ P:NPC {
       lines = { { id = "fs_d", text = "Hrm. It tells me of poison, small one. The water in the streams runs green, the wolves have gone mad with it, and the roots of the old trees drink fel where once they drank rain." } },
       choices = {
         { text = "Who poisoned it?", next = "felrot" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     felrot = {
@@ -507,7 +507,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't carve mine.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Ancient.", next = "BACK" },
+        { text = "Can we turn to something else, Ancient?", next = "BACK" },
       },
     },
   },

@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "Then put my name in his file, too.", next = "BACK", fx = { align = { honor = -1 } } },
         { text = "Leave me out of SI:7's files, please.", next = "BACK", fx = { align = { honor = 1 } } },
-        { text = "Something else, Flint.", next = "BACK" },
+        { text = "Let's speak of something else, Flint.", next = "BACK" },
       },
     },
     hello = {

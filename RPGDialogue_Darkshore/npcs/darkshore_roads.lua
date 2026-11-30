@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "The Light keeps those who keep watch.", next = "BACK", fx = { align = { light = 1 } }, reply = "I hope so. On the worst nights, I am certain it does." },
         { text = "Prayer won't stop warlocks.", next = "BACK", fx = { align = { light = -1 } }, reply = "No, but it keeps me from running. Someone else can bring the swords." },
-        { text = "Something else, Balthule.", next = "BACK" },
+        { text = "Can we turn to something else, Balthule?", next = "BACK" },
       },
     },
   },

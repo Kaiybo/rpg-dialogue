@@ -1196,7 +1196,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember to stop.", next = "BACK" },
-        { text = "Something else, Maximillion.", next = "BACK" },
+        { text = "Let me ask you about something else, Maximillion.", next = "BACK" },
       },
     },
     hello = {
@@ -1359,7 +1359,7 @@ P:NPC {
       },
       choices = {
         { text = "You have my word on it.", next = "BACK" },
-        { text = "Something else, brother.", next = "BACK" },
+        { text = "Can we turn to something else, brother?", next = "BACK" },
       },
     },
     hello = {

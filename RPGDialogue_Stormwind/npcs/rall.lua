@@ -52,19 +52,19 @@ P:NPC {
     },
     op_silverhand_1 = {
       lines = { { id = "op_silverhand_r1", text = "That's where I'd send my best, if I could spare them. Mercy and a blade together; Uther would have recognised it." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, my lord?", next = "BACK" } },
     },
     op_silverhand_2 = {
       lines = { { id = "op_silverhand_r2", text = "I hear that from good recruits more often than I'd like. Go to Hearthglen if you must, but watch what they do to the living, because that's where they stopped being knights." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, my lord.", next = "BACK" } },
     },
     op_silverhand_3 = {
       lines = { { id = "op_silverhand_r3", text = "Westfall, Redridge, Duskwood; there's more work south of this city than the order has hands. Stay, then, and I'll keep you busy." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "I have another question for you, my lord.", next = "BACK" } },
     },
     op_silverhand_4 = {
       lines = { { id = "op_silverhand_r4", text = "Then you'll serve it alone, and alone is how good paladins become strange ones. I hope you prove me wrong, and I'll pray on it." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, my lord.", next = "BACK" } },
     },
     xpt_rall = {
       big = true,
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Then I'll choose carefully, Rall.", next = "BACK", reply = "Do. The choosing is the test, and it never ends, not for a mage and not for me.", fx = { align = { light = 1 } } },
         { text = "I choose by what works, Rall, not by tests.", next = "BACK", reply = "Everything works, for a while. It's what happens after that I'd have you think about.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rall.", next = "BACK" },
+        { text = "Let's speak of something else, Rall.", next = "BACK" },
       },
     },
     xdruid = {

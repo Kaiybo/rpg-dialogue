@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember you, Vaelastrasz.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, while there's time.", next = "BACK" },
+        { text = "Can we turn to something else, while there's time?", next = "BACK" },
       },
     },
     w8_how = {

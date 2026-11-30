@@ -687,7 +687,7 @@ P:NPC {
       lines = { { id = "d0bw_default", text = "Once, wi' a ring someone had enchanted badly a long while ago. It came apart in a flash an' my beard glowed blue for three days, an' Gimble wrote it all down an' said it was the most useful thing I'd done all year." } },
       choices = {
         { text = "So that's why your beard glows.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Thonys.", next = "BACK" },
+        { text = "Let me take this another way, Thonys.", next = "BACK" },
       },
     },
     d0_tilli = {
@@ -989,7 +989,7 @@ P:NPC {
       lines = { { id = "d0dw_default", text = "The guards, mostly, under their mail, an' the forge hands, who go through a shirt a month. A shirt under mail needs flat seams or it rubs a dwarf raw, so I've sewn about four hundred flat seams an' dreamed about the rest." } },
       choices = {
         { text = "Four hundred seams. Your master must notice.", next = "d0_days_notice" },
-        { text = "Something else, Uthrar.", next = "BACK" },
+        { text = "Let me take this another way, Uthrar.", next = "BACK" },
       },
     },
     d0_days_notice = {
