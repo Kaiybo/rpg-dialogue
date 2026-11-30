@@ -26,6 +26,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Azuregos speaks of Malygos and his grieving flight.
 - Itharius grieves for the four green dragons gone wrong in the Dream.
 - Eitrigg remembers marching under Orgrim Doomhammer.
+- Senator Barin Redstone grumbles about the cost of Stonewrought Dam.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
