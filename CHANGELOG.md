@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Marshal McBride tells how he came to command Northshire.
 - Innkeeper Farley talks about the green adventurers who pass through Goldshire.
 - Mazen Mac'Nadir speaks of the Academy's locked papers on Medivh.
 - No new files: /reload is enough.
