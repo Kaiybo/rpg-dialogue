@@ -32,6 +32,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Ask what you will. I have had a long silence." } },
       choices = {
+        { text = "What will you do, once you're free of this place?", next = "ce_after" },
         { text = "Who was Zaetar?", next = "zaetar" },
         { text = "Who is Princess Theradras?", next = "theradras" },
         { text = "What is the Scepter of Celebras?", next = "scepter" },
@@ -40,6 +41,54 @@ P:NPC {
         { text = "I walk with Cenarius too. What do you remember of him?", next = "cenarius", when = { class = "DRUID" } },
         { text = "My people still speak of the centaur's cruelty.", next = "tauren", when = { race = "Tauren" } },
         { text = "Rest now. I'll go on.", next = "END" },
+      },
+    },
+    ce_after = {
+      lines = {
+        { id = "cea_default", narr = "He looks up toward the cavern roof, as though he could see the sky of Desolace through the stone.", text = "I have not let myself think that far. For an age I have been a guardian of this place and then its prisoner, and Desolace has gone to dust above me. Perhaps I will walk it, and learn what is left." },
+      },
+      choices = {
+        { text = "The centaur rule much of Desolace now.", next = "ce_af_centaur" },
+        { text = "Will you go to Moonglade?", next = "ce_af_moon" },
+        { text = "You should guard Maraudon still. It is your duty.", next = "ce_af_duty", fx = { align = { order = 1 } } },
+        { text = "You've given enough. Go where you please.", next = "ce_af_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ce_af_centaur = {
+      lines = {
+        { id = "ceac_default", text = "The children of my brother's murder and the earth's grief. They are kin of a kind, cruel as they are, and I do not know whether to pity them or fear them. I suspect I will do a great deal of both." },
+      },
+      choices = {
+        { text = "Pity won't stop a raid, keeper.", next = "BACK", reply = "No. But it may stop me from becoming as hard as the stone that made them.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ce_af_moon = {
+      lines = {
+        { id = "ceam_default", text = "The druids of the Circle honor my father's name, I am told. I would like to stand in Moonglade once and hear it spoken kindly. After so long in the dark, I think I could bear a little kindness." },
+      },
+      choices = {
+        { text = "They'd welcome you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ce_af_duty = {
+      lines = {
+        { id = "cead_default", text = "You are not wrong, and that is what grieves me. Theradras still sleeps below, and Zaetar's spirit still wanders. A keeper does not stop being a keeper because he is tired." },
+      },
+      choices = {
+        { text = "Then rest a little, and come back.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ce_af_free = {
+      lines = {
+        { id = "ceaf_default", narr = "His great antlers dip in something like a bow.", text = "You are kind, mortal. I do not know whether I have given enough, but I have given all I had for a very long time. Perhaps that will have to do." },
+      },
+      choices = {
+        { text = "It's more than most would give.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     zaetar = {

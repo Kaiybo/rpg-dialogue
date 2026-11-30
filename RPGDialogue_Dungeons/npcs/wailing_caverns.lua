@@ -44,6 +44,7 @@ P:NPC {
         { id = "h_again", text = "Ask me what you will. Speaking helps me remember which world is which." },
       },
       choices = {
+        { text = "Why did you go into the caverns at all?", next = "nx_why" },
         { text = "What did you see in the Dream?", next = "nightmare" },
         { text = "Your disciples became the Druids of the Fang.", next = "fang" },
         { text = "Why did you come to the Barrens?", next = "barrens" },
@@ -53,6 +54,54 @@ P:NPC {
         { text = "How does a druid tell the Dream is turning?", next = "druid_warn", when = { class = "DRUID" } },
         { text = "Does Malfurion know what happened to you?", next = "malfurion", when = { race = "NightElf" } },
         { text = "Rest, Naralex. I'll go.", next = "END" },
+      },
+    },
+    nx_why = {
+      lines = {
+        { id = "nxw_default", narr = "He shifts on the stone, and for a moment he looks less like a dreamer and more like a tired young druid.", text = "Because the Barrens were dying, and the springs beneath them were the last green in the land. I thought that if I dreamed deep enough beside those waters, I could dream the whole plain back to life." },
+      },
+      choices = {
+        { text = "Did anyone try to stop you?", next = "nx_why_stop" },
+        { text = "Was it worth the risk?", next = "nx_why_worth" },
+        { text = "It was pride, Naralex. You should have waited for the Circle.", next = "nx_why_pride", fx = { align = { order = 1 } } },
+        { text = "Someone had to try. You were brave to go.", next = "nx_why_brave", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    nx_why_stop = {
+      lines = {
+        { id = "nxws_default", text = "My elders in the Circle told me to wait for a better season, and to take more druids with me. I took a handful of disciples and left before they could forbid it. Most of those disciples are the ones you fought on your way down." },
+      },
+      choices = {
+        { text = "That's a heavy thing to carry.", next = "BACK", reply = "It is. I will carry it out of these caverns and lay it before the Circle myself.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    nx_why_worth = {
+      lines = {
+        { id = "nxwo_default", text = "Ask me again when the Barrens bloom. If they never do, then no, and I will have traded my friends for a nightmare. I would like very much to be able to tell you yes, someday." },
+      },
+      choices = {
+        { text = "I hope you can.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    nx_why_pride = {
+      lines = {
+        { id = "nxwp_default", text = "You are not the first to tell me so, and you are right. I wanted to be the one who healed the land. A druid who wants to be remembered for his healing has already forgotten what healing is for." },
+      },
+      choices = {
+        { text = "At least you know it now.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    nx_why_brave = {
+      lines = {
+        { id = "nxwb_default", narr = "He smiles faintly, though it does not reach his eyes.", text = "Brave, or foolish, and in the end it is often the same deed. Thank you all the same. It is kinder than what I have been telling myself down here in the dark." },
+      },
+      choices = {
+        { text = "Then tell yourself something kinder.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     nightmare = {

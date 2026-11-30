@@ -343,6 +343,7 @@ P:NPC {
         { text = "Darnassus seems troubled, for all its beauty.", next = "troubles" },
         { text = "The Horde is in Ashenvale. What will you do?", next = "ashenvale" },
         { text = "Elune must ask much of her priestesses.", next = "elune" },
+        { text = "Tell me of Shandris Feathermoon, High Priestess.", next = "ty_shandris" },
         { text = "Every year since Hyjal feels borrowed, High Priestess.", next = "xborrowed", when = { origin = "nightelf_hyjal_survivor" } },
         { text = "They say you once had no use for humans.", next = "hyjal", when = { race = "Human" } },
         { text = "I serve the Light, High Priestess. Is that so different?", next = "light",
@@ -366,6 +367,63 @@ P:NPC {
         { text = "I feel the years now, High Priestess. I never did before.", next = "ne_years", when = { race = "NightElf" } },
         { text = "Some Highborne still live in Feralas, in Eldre'Thalas.", next = "ne_shen", when = { race = "NightElf", minLevel = 45 } },
         { text = "Elune be with you.", next = "END", fx = { affinity = 1 } },
+      },
+    },
+    ty_shandris = {
+      lines = {
+        { id = "tys_default", narr = "Something softer passes over her face, and she lowers her glaive a little.", text = "Shandris was an orphan of the Sundering, a child alone in a burning world, and I found her and would not leave her. She is a general now, holding Feathermoon Stronghold off the coast of Feralas, and I am prouder of her than of any battle I have won." },
+      },
+      choices = {
+        { text = "Why send her so far from Teldrassil?", next = "ty_sh_far" },
+        { text = "What was she like as a child?", next = "ty_sh_child" },
+        { text = "You were right to keep her close to the fight.", next = "ty_sh_fight", fx = { align = { honor = 1 } } },
+        { text = "A mother should keep her child out of harm's way.", next = "ty_sh_safe", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ty_sh_far = {
+      lines = {
+        { id = "tysf_default", text = "Because Feralas holds old ruins of our people, and the ogres and the Gordunni are picking at their bones. Someone must stand there, and I trust no one more. I will not pretend it is easy to read her letters from so far away." },
+      },
+      choices = {
+        { text = "Does she write often?", next = "ty_sh_letters" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ty_sh_letters = {
+      lines = {
+        { id = "tysl_default", text = "Every moon, without fail, and always short. Supplies, casualties, the tides. Only at the very end does she write that she is well, as if she thinks I might forget to wonder." },
+      },
+      choices = {
+        { text = "She sounds like you, High Priestess.", next = "BACK", reply = "Malfurion said the same, and laughed, and I did not speak to him for a day.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ty_sh_child = {
+      lines = {
+        { id = "tysc_default", text = "Fierce, and silent, and always where she had been told not to be. She stole a bow before she could draw it fully, and I let her keep it. The Sentinels say I spoiled her, and I suppose that is true." },
+      },
+      choices = {
+        { text = "A bow is a fine gift for a child.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ty_sh_fight = {
+      lines = {
+        { id = "tysfi_default", text = "I did not keep her close to it. She walked into it, and I chose to walk beside her rather than chain her. Our people have no shelter left to offer a child that is not also a battlefield." },
+      },
+      choices = {
+        { text = "Then she is lucky to have you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    ty_sh_safe = {
+      lines = {
+        { id = "tyss_default", narr = "Her eyes cool, though her voice stays even.", text = "Out of harm's way? Tell me where that is, and I will send every child of Teldrassil there tonight. I have watched too many safe places burn to believe in them." },
+      },
+      choices = {
+        { text = "Forgive me. I spoke too quickly.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xborrowed = {

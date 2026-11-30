@@ -1064,6 +1064,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of humans, Vol'jin?", next = "hu_view" },
+        { text = "Tell me of your father, Sen'jin.", next = "vj_senjin" },
         { text = { normal = "Zalazane's dead, Vol'jin. Will the Darkspear go back to the isles?", polite = "Zalazane is dead, chief. Will the Darkspear return to the isles, if I may ask?", blunt = "Zalazane's dead. Are the Darkspear going home to the isles?" }, next = "dd_zalazane", when = { questDone = TODO_QUEST("Zalazane") } },
         { text = { normal = "I'd guess the loa still listen to a priest, Vol'jin.", polite = "If I may guess, chief, the loa still listen to a priest.", blunt = "The loa still listen to priests, I'd bet." }, next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = { normal = "The loa and the Earth Mother can't agree on much.", polite = "With respect, chief, the loa and the Earth Mother can't agree on much.", blunt = "The loa and the Earth Mother don't agree on much." }, next = "druid_q", when = { class = "DRUID" } },
@@ -1089,6 +1090,54 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "All dis 'chief' and 'if I may', mon. You be talkin' to a troll, not a Silvermoon magister, so just say what you came to say." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "You talk straight, and Vol'jin like that. Somebody who say what he mean got nothing hidden behind his teeth." },
         { id = "h_tone_blunt2", when = { chance = 0.5, tone = "blunt" }, text = "Straight talk, the way my father Sen'jin liked it, mon. He used to say a crooked tongue be how the Gurubashi lost their way." },
+      },
+    },
+    vj_senjin = {
+      lines = {
+        { id = "vjs_default", narr = "He goes still, and the smoke from the brazier drifts between you.", text = "Sen'jin was the chief of the Darkspear before me, mon, and a better one than I be yet. He saw a vision of a great man come to free us from the sea, and when Thrall's ships came wrecked on our shore, he knew it at once." },
+      },
+      choices = {
+        { text = "How did he die?", next = "vj_sj_death" },
+        { text = "Did his vision come true?", next = "vj_sj_vision" },
+        { text = "He gave his life well. That is how a chief should go.", next = "vj_sj_well", fx = { align = { honor = 1 } } },
+        { text = "A chief should live. Dying helps no one.", next = "vj_sj_live", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    vj_sj_death = {
+      lines = {
+        { id = "vjsd_default", text = "The humans of the island took us in their cages, Sen'jin and Thrall's people both, and the sea witch's murlocs came for the rest. My father was taken to their altar and sacrificed before Thrall could reach him. He die believing, mon, and that be the only mercy in it." },
+      },
+      choices = {
+        { text = "I'm sorry, Vol'jin.", next = "BACK", reply = "Don't be sorry, mon. Be useful. That be what he'd want from you.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    vj_sj_vision = {
+      lines = {
+        { id = "vjsv_default", text = "Look around you, mon. The Darkspear have a home in Durotar, the orcs call us brothers, and we never bowed to the humans or the sea witch. Sen'jin saw true. I only wish he'd seen far enough to watch it." },
+      },
+      choices = {
+        { text = "He would be proud of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    vj_sj_well = {
+      lines = {
+        { id = "vjsw_default", text = "Maybe so. The loa remember them that die for the tribe, and I pour a little rum for him every night at the fire. But I been a son longer than I been a chief, and the son don't care how well he went." },
+      },
+      choices = {
+        { text = "Both of those can be true.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    vj_sj_live = {
+      lines = {
+        { id = "vjsl_default", narr = "He laughs, though there is little warmth in it.", text = "You sound like me, mon, the night after. I swore I'd never let the tribe pay for my pride. That be why I count every troll I send to the Echo Isles, and why I bring back as many as I can." },
+      },
+      choices = {
+        { text = "Then you learned the right lesson.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warlock = {

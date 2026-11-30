@@ -437,6 +437,7 @@ P:NPC {
         { text = "What troubles Gloomrise, Earthfury?", next = "mu_gloom" },
         { text = "How did the Earthen Ring come to know the Windshapers?", next = "mu_sky" },
         { text = "Shamans and skyborne sharing a camp. That's an odd herd.", next = "mu_camp" },
+        { text = "What is the Earthen Ring, Earthfury?", next = "mu_ring" },
         { text = "What did Valraxx turn out to be?", next = "mu_valraxx", when = { questDone = TODO_QUEST("The Broodmother") } },
         { text = "The elements near Gloomrise feel wrong to me, elder.", next = "mu_shaman", when = { class = "SHAMAN" } },
         { text = "My ancestors may lie at Gloomrise, Earthfury.", next = "mu_kin", when = { race = "Tauren" } },
@@ -451,6 +452,54 @@ P:NPC {
     },
 
     -- Gloomrise chain: hub -> gloom -> venom -> brood
+    mu_ring = {
+      lines = {
+        { id = "mu_ri_default", narr = "He feeds a stick to the fire and watches it catch.", text = "A circle of shamans who keep the balance between the elements and the world they shape. We are tauren, orcs and trolls, and we answer to no chieftain in this, only to the earth, the fire, the water and the wind." },
+      },
+      choices = {
+        { text = "Who leads the Ring?", next = "mu_ring_lead" },
+        { text = "What does 'balance' mean, to a shaman?", next = "mu_ring_bal" },
+        { text = "The Ring should serve the Horde first.", next = "mu_ring_horde", fx = { align = { order = 1 } } },
+        { text = "Good. The elements belong to no chieftain.", next = "mu_ring_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mu_ring_lead = {
+      lines = {
+        { id = "mu_rl_default", text = "No one leads it the way a chieftain leads. The eldest of us speak at the fire, and I am one of those, but the Ring moves when the elements move. Even the Warchief, shaman that he is, sends word when the earth troubles him." },
+      },
+      choices = {
+        { text = "The Warchief consults you, then?", next = "BACK", reply = "He consults the elements. When we are wise, they and we say the same thing.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mu_ring_bal = {
+      lines = {
+        { id = "mu_rb_default", text = "Fire that warms the lodge also burns the grass. Water that feeds the plains also drowns the calf. A shaman does not choose one spirit over another, but asks each to keep its place. When one grows too strong, as the earth beneath Gloomrise has, we go to it." },
+      },
+      choices = {
+        { text = "That's a heavy charge.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mu_ring_horde = {
+      lines = {
+        { id = "mu_rh_default", text = "The Ring serves the Horde best by serving the earth first, young one. An angry mountain does not care whose banner flies over it. But I understand you, and I would not send a shaman away from a Horde that needed him." },
+      },
+      choices = {
+        { text = "Fair enough, elder.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mu_ring_free = {
+      lines = {
+        { id = "mu_rf_default", narr = "He nods slowly.", text = "Free, and yet not wild. The elements belong to no one, but they will answer someone, and it is better they answer us than a warlock or a madman. That is why the Ring exists at all." },
+      },
+      choices = {
+        { text = "Then the Ring has my respect.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     mu_gloom = {
       lines = {
         { id = "mu_gl_default", text = "Gloomrise is a burial ground, sacred to the tauren since before Thunder Bluff was raised. Now spiders crawl among the graves, and where they bite, the dead get up and walk." },

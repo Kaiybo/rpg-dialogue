@@ -67,6 +67,7 @@ P:NPC {
         { id = "h_again3", when = { disposition = { min = 65 } }, text = "Go on, then. You're tolerable company, for a mortal." },
       },
       choices = {
+        { text = "Who do you answer to, dragon?", next = "az_master" },
         { text = "What are you guarding here?", next = "guard" },
         { text = "Why does everyone try to kill you?", next = "attackers" },
         { text = "This place must have been grand once.", next = "eldarath" },
@@ -76,6 +77,54 @@ P:NPC {
         { text = "About that fight. No hard feelings?", next = "killed", when = { killed = { name = "Azuregos" } } },
         { text = "I am a treasure hunter. Give me your artifacts.", next = "BUSINESS" },
         { text = "I'll leave you to your studies.", next = "END" },
+      },
+    },
+    az_master = {
+      lines = {
+        { id = "azm_default", narr = "The great blue head tilts, and frost drifts from his nostrils.", text = "Malygos, the Spell-Weaver, Aspect of Magic and father of my flight. Though answering him is a generous way to put it. He has not spoken to most of us in a very long time, and I am far from home." },
+      },
+      choices = {
+        { text = "Why hasn't he spoken to you?", next = "az_ma_silent" },
+        { text = "Where is your home?", next = "az_ma_home" },
+        { text = "A flight needs its master's word. You should go back.", next = "az_ma_back", fx = { align = { order = 1 } } },
+        { text = "Then you're free. Act on your own judgment.", next = "az_ma_own", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    az_ma_silent = {
+      lines = {
+        { id = "azms_default", text = "Grief, mortal. Ten thousand years ago, Deathwing turned on the other Aspects and slaughtered nearly all of Malygos's children. A dragon's sorrow is a long thing. He keeps to the cold north with what is left of us, and he broods." },
+      },
+      choices = {
+        { text = "That's a terrible loss.", next = "BACK", reply = "It is. Which is why I guard what magic I can find, rather than let it fall into careless hands.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    az_ma_home = {
+      lines = {
+        { id = "azmh_default", text = "Far to the north, across the sea, in lands of ice your kind rarely sees and seldom survives. I came south to watch over the old Highborne magic in these ruins. Someone had to, and I am very good at watching." },
+      },
+      choices = {
+        { text = "You must miss it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    az_ma_back = {
+      lines = {
+        { id = "azmb_default", narr = "He gives a low, rumbling laugh.", text = "You sound like my elder brood-kin. But Malygos gives no orders now, and a guard who leaves his post to ask whether he should keep guarding it is not much of a guard." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    az_ma_own = {
+      lines = {
+        { id = "azmo_default", text = "Free. What a mortal word. I like it, though I suspect you mean it more kindly than it deserves. Very well. My own judgment says you should stop poking at these ruins." },
+      },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     guard = {

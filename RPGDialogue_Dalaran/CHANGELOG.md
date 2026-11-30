@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.23.0 (2026-11-30): Something Else to Say
+- Back replies are whole sentences now; reply paging and warm/cold greetings for quest and service NPCs.
+
 ## 1.22.0 (2026-11-30): Promises Kept
 - Deeper conversations, fixes to small dialogue errors, and replies that no longer contradict quests you've finished. See the main changelog.
 

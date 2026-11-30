@@ -69,6 +69,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, then. I've nowhere else to be but here." },
       },
       choices = {
+        { text = "Does anyone still come here to pray?", next = "th_pilgrims" },
         { text = "You pray for the Scarlets I killed?", next = "dd_scarlet", when = { killed = { name = "Scarlet", min = 50 } } },
         { text = "Tell me about Uther.", next = "uther" },
         { text = "Why do you stay here, alone?", next = "stay" },
@@ -81,6 +82,54 @@ P:NPC {
       },
     },
 
+    th_pilgrims = {
+      lines = {
+        { id = "thp_default", narr = "He looks toward the tomb's doors, where the candles burn low.", text = "More than you would think. Argent Dawn riders on their way to the east, old soldiers of the Silver Hand with nothing left to guard, and once a farm girl from Southshore who walked the whole way alone. They come to remember that someone here was good." },
+      },
+      choices = {
+        { text = "What did the farm girl want?", next = "th_pi_girl" },
+        { text = "Do the Scarlets come?", next = "th_pi_scarlet" },
+        { text = "Anyone who seeks the Light should be welcomed here.", next = "th_pi_all", fx = { align = { light = 1 } } },
+        { text = "Some who come here don't deserve to.", next = "th_pi_some", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    th_pi_girl = {
+      lines = {
+        { id = "thpg_default", text = "Nothing at all. She laid a sprig of heather at the statue's feet, said her grandfather had served under Uther in the Second War, and walked home again. I think of her often. Faith is rarely louder than that." },
+      },
+      choices = {
+        { text = "That's a quiet sort of courage.", next = "BACK", reply = "The best sort, I think. The Lightbringer would have said the same.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    th_pi_scarlet = {
+      lines = {
+        { id = "thps_default", text = "Sometimes, at night, in their red tabards. They kneel, they pray, and they glare at me as though I were a ghoul in a priest's robe. I pray for them as well. They were Uther's people once." },
+      },
+      choices = {
+        { text = "That's generous of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    th_pi_all = {
+      lines = {
+        { id = "thpa_default", text = "So I believe, and so Uther believed. The doors of this tomb have never been barred to a pilgrim, whatever banner he walked under. Only the dead who walk without leave are turned away." },
+      },
+      choices = {
+        { text = "May the Light keep you here.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    th_pi_some = {
+      lines = {
+        { id = "thpso_default", narr = "He is quiet a moment, and then he sighs.", text = "Perhaps. It is not for me to judge who deserves to grieve. If the Light means to sort the worthy from the unworthy, it can do so without my help." },
+      },
+      choices = {
+        { text = "Fair enough, High Priest.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     uther = {
       lines = { { id = "ut_default", key = true, text = "The first of the Silver Hand, and the best of them. He trained the paladins of Lordaeron, and one of them was a prince who later came back with a cursed blade and killed him." } },
       choices = {

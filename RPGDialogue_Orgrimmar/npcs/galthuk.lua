@@ -69,6 +69,7 @@ P:NPC {
         { id = "h_tone_polite2", when = { chance = 0.5, tone = "polite" }, text = "All that bowing makes me wonder what you're after. Talk plain to me and I'll sell you plain steel, and we'll both be happier for it." },
       },
       choices = {
+        { text = "That old axe on the wall. Is it yours?", next = "ga_axe" },
         { text = { normal = "Tell me about your steel.", polite = "I'd like to hear about your steel, if you've a moment.", blunt = "Tell me about the steel." }, next = "trade" },
         { text = { normal = "You've no love for the Forsaken, have you?", polite = "With respect, you've no love for the Forsaken, have you?", blunt = "You don't like the Forsaken, do you?" }, next = "forsaken", when = { ["not"] = { race = "Scourge" } } },
         { text = { normal = "What do you have against the trolls?", polite = "If I may ask, what do you have against the trolls?", blunt = "What's your quarrel with the trolls?" }, next = "trolls", when = { ["not"] = { race = "Troll" } } },
@@ -80,6 +81,54 @@ P:NPC {
       },
     },
 
+    ga_axe = {
+      lines = {
+        { id = "gaa_default", narr = "He glances up at the notched blade above the counter and grunts.", text = "Carried it from the Dark Portal to the walls of Lordaeron's capital, and back to the camps when it all went to ash. The humans took it from me when they chained me. A Frostwolf scout found it in a ditch years later and brought it back. I don't sell that one." },
+      },
+      choices = {
+        { text = "How did the scout know it was yours?", next = "ga_axe_scout" },
+        { text = "Why not carry it again?", next = "ga_axe_carry" },
+        { text = "A warrior's blade belongs in a warrior's hand.", next = "ga_axe_hand", fx = { align = { honor = 1 } } },
+        { text = "Good. Let the old wars hang on the wall.", next = "ga_axe_wall", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ga_axe_scout = {
+      lines = {
+        { id = "gaas_default", text = "My clan mark's burned into the haft, under the leather. Most of the Horde's old axes are lost or melted down for human plows. Mine came home. I've never decided whether that's luck or a debt I owe somebody." },
+      },
+      choices = {
+        { text = "Maybe a bit of both.", next = "BACK", reply = "Maybe. Spirits know I've had little enough of either.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ga_axe_carry = {
+      lines = {
+        { id = "gaac_default", text = "Because my shoulder isn't what it was, and that axe deserves an arm that won't fail it. I sell steel to young grunts now. Every one of them gets told the same: don't buy a blade you can't swing on your worst day." },
+      },
+      choices = {
+        { text = "That's good advice.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ga_axe_hand = {
+      lines = {
+        { id = "gaah_default", text = "Hah. Spoken like a grunt. Maybe one day I'll find a pair of hands worth it, and then it comes down. Not today, and not for gold." },
+      },
+      choices = {
+        { text = "I'll earn it, then.", next = "BACK", reply = "Talk's cheap. Come back with a few scars and we'll see.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ga_axe_wall = {
+      lines = {
+        { id = "gaaw_default", narr = "His jaw works for a moment.", text = "You sound like the Warchief. Maybe you're both right. But there's a lot of my brothers in that steel, and I won't have it forgotten just because peace is easier to sell." },
+      },
+      choices = {
+        { text = "I meant no disrespect.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     trade = {
       lines = {
         { id = "t_default", text = "Great axes from the forges here in the city, two-handed swords, and a few mauls heavy enough to stop a charging kodo. Nothing fancy, nothing blessed, and nothing a witch doctor's waved a chicken foot over." },

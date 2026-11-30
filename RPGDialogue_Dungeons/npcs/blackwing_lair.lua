@@ -216,6 +216,7 @@ P:NPC {
         { id = "h_again3", text = "Another question? How very brave of you." },
       },
       choices = {
+        { text = "And the Dark Iron dwarves beneath your mountain?", next = "nf_darkiron" },
         { text = "Who are you, really?", next = "who" },
         { text = "What are you breeding up here?", next = "chromatic" },
         { text = "Your sister plays at being a noble too.", next = "onyxia" },
@@ -225,6 +226,54 @@ P:NPC {
         { text = "Bolvar will see through Lady Prestor in time.", next = "prestor", when = { faction = "Alliance" } },
         { text = "What spellwork binds a dragon's blood?", next = "mage_blood", when = { class = "MAGE" } },
         { text = "Enough talk. Face us.", next = "end_fight" },
+      },
+    },
+    nf_darkiron = {
+      lines = {
+        { id = "nfd_default", narr = "He smiles the thin, patient smile of a lord discussing his tenants.", text = "Thaurissan's children. Their ancestor called up the Firelord to win a petty war, and now they live in his furnace and call it a kingdom. They hold the lower depths for Ragnaros, and I hold the spire above them. We are not friends, but we share a staircase." },
+      },
+      choices = {
+        { text = "Do you fight them?", next = "nf_di_fight" },
+        { text = "What do you think of Emperor Thaurissan?", next = "nf_di_emperor" },
+        { text = "Strong rulers should bind lesser peoples to their will.", next = "nf_di_bind", fx = { align = { order = 1 } } },
+        { text = "Let the dwarves throw off both of you.", next = "nf_di_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    nf_di_fight = {
+      lines = {
+        { id = "nfdf_default", text = "Rend's orcs do the fighting, on the stairs and in the halls, and the dwarves die gloriously for their fiery master. I simply ensure the dead are useful afterwards. Waste is so unbecoming." },
+      },
+      choices = {
+        { text = "You're a monster.", next = "BACK", reply = "I am a dragon, little one. The difference is mostly one of scale.", fx = { affinity = -1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    nf_di_emperor = {
+      lines = {
+        { id = "nfde_default", text = "Dagran Thaurissan is a slave who believes he is a king, which is the most useful kind of fool. He has even taken a Bronzebeard princess for his bride, and he thinks it a great victory. I think it amusing." },
+      },
+      choices = {
+        { text = "Magni would not find it amusing.", next = "BACK", reply = "No. That is rather the point.", fx = { affinity = -1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    nf_di_bind = {
+      lines = {
+        { id = "nfdb_default", narr = "His eyes gleam with a light that is not quite human.", text = "How refreshingly honest. Most of your kind dress such thoughts in banners and speeches. You and I might understand each other, if you were not so very short-lived." },
+      },
+      choices = {
+        { text = "I'll take that as a compliment.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    nf_di_free = {
+      lines = {
+        { id = "nfdfr_default", text = "Throw off a Firelord and a son of Deathwing? With what, their hammers? How charming. Mortals always believe the chains will break if they only pull hard enough." },
+      },
+      choices = {
+        { text = "Some chains do break.", next = "BACK", reply = "Then come and pull on mine, and we shall see.", fx = { affinity = -1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     who = {
