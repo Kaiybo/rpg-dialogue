@@ -320,6 +320,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, but look busy while you do." },
       },
       choices = {
+        { text = "What's the hardest part of living a lie?", next = "fz_lie" },
         { text = "You're no Venture Company man.", next = "cover" },
         { text = "What does the Company do at this tower?", next = "tower" },
         { text = "A Dark Iron working for goblins?", next = "darkiron" },
@@ -328,6 +329,54 @@ P:NPC {
         { text = "What would happen if you were found out?", next = "yfound" },
         { text = "You must be a Shadowforge exile, then?", next = "yexile", when = { race = "Dwarf" } },
         { text = "I'll move along.", next = "END" },
+      },
+    },
+    fz_lie = {
+      lines = {
+        { id = "fzl_default", narr = "He cracks the whip at nothing, loud enough to carry, and speaks under the sound.", text = "The whip. I have to use it, or they'd know. Every crack lands on some poor fool who signed a Company contract because he was hungry. I tell myself the Horde will free them, when this is done. Most nights I believe it." },
+      },
+      choices = {
+        { text = "How long have you been undercover?", next = "fz_li_long" },
+        { text = "Do the miners know?", next = "fz_li_know" },
+        { text = "A lie in service of the Horde is no dishonor.", next = "fz_li_service", fx = { align = { honor = -1 } } },
+        { text = "Every lie costs something. Don't let it cost you yourself.", next = "fz_li_cost", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fz_li_long = {
+      lines = {
+        { id = "fzll_default", text = "Long enough that I answer to the Company name faster than my own. Long enough that the foreman trusts me with the keys. That's the danger, you see. The better the lie fits, the harder it is to take off." },
+      },
+      choices = {
+        { text = "Then let's finish this, and soon.", next = "BACK", reply = "Aye. Soon. Now look busy, the foreman's turning.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fz_li_know = {
+      lines = {
+        { id = "fzlk_default", text = "One does. An old orc with a bad leg who caught me slipping him extra water. He said nothing, and he winks at me when the foreman isn't looking. He's the reason I haven't quit." },
+      },
+      choices = {
+        { text = "Good to have a friend in there.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fz_li_service = {
+      lines = {
+        { id = "fzls_default", narr = "He nods, but his eyes stay on the miners.", text = "That's what Orgrimmar tells me, and I follow orders. Still, it's easy to say 'no dishonor' from the city. Harder to say it holding the whip." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fz_li_cost = {
+      lines = {
+        { id = "fzlc_default", text = "You sound like my grandmother. She'd have liked you. I'll remember that, the next time I catch myself enjoying the foreman's jokes." },
+      },
+      choices = {
+        { text = "Good.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cover = {
