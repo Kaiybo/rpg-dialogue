@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Corporal Sethman reads out the missing column of his ledger.
 - Balthule Shadowstrike tells the history of the Tower of Althalaxx.
 - Liladris Moonriver remembers how she met sleepy Kerlonian.
 - Je'neu Sancrea tells how a Darkspear came to the Earthen Ring.
