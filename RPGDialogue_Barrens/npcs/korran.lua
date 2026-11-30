@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "w5_notes_l", text = "Dey laugh, mon. A troll writin' about bugs, dey say, an' dey slap me on de back. But Thork, he reads every page. He don't laugh. He just ask me how many, an' how fast, an' write it down himself." } },
       choices = {
         { text = "Should Orgrimmar hear of this now?", next = "w5_notes2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_notes2 = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Wait for proof. A false alarm costs Belgrom his voice.", next = "BACK", reply = "Ya, I know it. Dat be what Belgrom say too. I just don't like waitin' wit' bugs.", fx = { align = { order = 1 } } },
         { text = "Send word now. Proof comes too late with things like these.", next = "BACK", reply = "You talk like me at night, mon, when I can't sleep. Maybe I send a letter anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     insects = {
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "o_default", text = "From under the earth, mon, that much be plain. But how deep under, and from where, I don't know, and the mounds keep getting bigger every week I measure them." } },
       choices = {
         { text = "What happens if they keep growing?", next = "origin_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     origin_end = {
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "Then burn the mounds before they spread.", next = "BACK", reply = "Dat's de kind of talk Korran likes to hear, mon. Fire be the only thing dem bugs understand, and the spirits won't mind a little smoke.", fx = { align = { order = 1 } } },
         { text = "Study them first. Burning teaches us nothing.", next = "BACK", reply = "You be braver than me, then, to go poking at dem mounds with a stick and a notebook. Study all you like, but keep a torch close, ya?", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     belgrom = {
       lines = { { id = "b_default", text = "Belgrom care about anything that might make him look wise to the Warchief, mon, and bugs be no different. He thought I was chasing beetles at first, but I been his loyal servant a long time, and now he read every letter, even the long ones about dung beetles." } },
       choices = {
         { text = "Belgrom doesn't seem to deserve your loyalty.", next = "loyal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     loyal = {
@@ -153,7 +153,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Moktar Krin always look out for me, mon. He be in Thousand Needles now, at the Rustmaul Dig Site, fighting the dwarves for Belgrom, and he say the same bugs crawl up out of the ground there too." } },
       choices = {
         { text = "Then they're spreading farther than anyone thinks.", next = "BACK", fx = { learn = { "silithid" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     study = {

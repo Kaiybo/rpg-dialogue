@@ -37,7 +37,7 @@ P:NPC {
         { text = "Water the potions down; nobody measures what they drink.", next = "BACK", reply = "Someone does, eventually, usually halfway through a fight. Not with my name on it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Careful measurement is wisdom, Mallory. I respect it.", next = "BACK", reply = "That's kind, and rarer than you'd think from someone who talks to the wind. I'll measure out a little respect for the spirits in return.", fx = { align = { order = 1 } } },
         { text = "The spirits don't measure. They just answer.", next = "BACK", reply = "Which is exactly why I'd never let one near my still. An answer without a measure is how you lose your eyebrows.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Herbs aren't sulky. Measure carefully and the potion follows.", next = "BACK", reply = "Finally, somebody on my side of the bench! I'll tell Pomeroy you said so, and she'll hum at me for a week out of spite.", fx = { align = { order = 1 } } },
         { text = "Trust Pomeroy's humming. The plants know what they need.", next = "BACK", reply = "Oh, don't encourage her, she'll start humming at the silverleaf too. Still, I suppose I can't argue with a better potion.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Three, then, and I'll drink when it's sensible.", next = "BACK", reply = "Good, because I'd rather sell you a fourth than hear you fell over with three full flasks. Drink early and you'll drink again.", fx = { align = { order = 1 } } },
         { text = "I'll keep them back for when I'm bleeding properly.", next = "BACK", reply = "Every warrior says that, and every warrior ends up on Brother Paxton's table clutching an unopened flask. Do me a kindness and prove me wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "I'll pick carefully and leave the roots.", next = "BACK", reply = "Bless you, that's how a patch lasts for years. Pomeroy will love you for it, and so will my stock.", fx = { align = { honor = 1 } } },
         { text = "I'll pull up the whole patch. It grows back.", next = "BACK", reply = "It grows back if you leave the root, and not otherwise, so you'll be pulling up bare dirt by next spring. Leave a little, please, for both our sakes.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Patience in the craft. I'll leave my spells out of it.", next = "BACK", reply = "Thank you, truly, because the still is only just repaired. A potion rewards patience the way a fireball never will.", fx = { align = { order = 1 } } },
         { text = "If a spell does it faster, the risk is worth it.", next = "BACK", reply = "Then do it at your own bench, a long way from mine. I've only just got the soot off the ceiling.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "That's a wise rule, Mallory. Keep the poisons high.", next = "BACK", reply = "I'm glad you see it, because not everyone with your sort of books does. Healing draughts are on the low shelf, and you're welcome to them.", fx = { align = { light = 1 } } },
         { text = "Nightshade has its uses. You're too careful by half.", next = "BACK", reply = "Uses, yes, and I've seen most of them, which is exactly why it's out of reach. You'll find me careful by a whole shelf, not by half.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Then I'll carry extra, for those who can't afford them.", next = "BACK", reply = "Then you're a better sort of paladin than most I've sold to. The farmers in Westfall could use every one of them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Potions are for me. Others can buy their own.", next = "BACK", reply = "They can, if they've the silver, and most of them haven't. Still, it's your coin, so I'll sell them to you and keep my opinions to myself.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -151,18 +151,18 @@ P:NPC {
       lines = { { id = "f_default", text = "A minor healing potion: peacebloom, silverleaf and a clean vial, and nothing else. Every alchemist makes a hundred of them before making anything clever, and the ones who skip ahead poison themselves." } },
       choices = {
         { text = "Where do I find the herbs?", next = "first_herbs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     first_herbs = {
       lines = { { id = "fh_default", text = "All over Elwynn, along the roads and under the trees, but ask Pomeroy, not me. She'll tell you more about peacebloom than you'll ever want to know, and she'll be right about all of it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     house = {
       lines = { { id = "h2_default", text = "Not this one, because the city's alchemists share a street, and my neighbours there complained about the smell every week. Out here there's only Pomeroy, the herbs grow up to the door, and the guards at the gate send their wounded to me when the Cathedral's too far." } },
       choices = {
         { text = "I'd guess the guards don't always pay you.", next = "house_guards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     house_guards = {
@@ -171,23 +171,23 @@ P:NPC {
       choices = {
         { text = "Healing shouldn't wait on coin. You're right.", next = "BACK", reply = "I'm glad you think so, though the barracks would prefer you didn't say it too loudly. A bleeding man doesn't carry a purse anyway.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Your work has value. Make them pay first.", next = "BACK", reply = "I'd love to, but you try asking a man with an arrow in his leg for silver first. The bill goes to the barracks and I keep hoping.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     brew = {
       lines = { { id = "b_default", text = "An elixir to steady a sword arm, for a sergeant at the gate who swears his hands shake only in the cold. I suspect it's the ale and not the cold, but he's paying, so I'm brewing." } },
       choices = {
         { text = "Will it help him?", next = "brew_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     brew_help = {
       lines = { { id = "bh_default", text = "It'll help him feel brave, which is most of what any elixir does. The rest is earthroot and patience, and I've plenty of both." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     camp = {
       lines = { { id = "c_default", text = "Then learn to mix something simple over an open fire, without a proper bench, because that's what a camp gives you. It's harder than it sounds, and it teaches you which steps you can't skip." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "camping" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "camping" } } } },
     },
   },
   topics = {
@@ -236,7 +236,7 @@ P:NPC {
         { text = "Pull up the whole earthroot; there's always more in the next field.", next = "BACK", reply = "There isn't, dear, not if everyone thinks the same. Leave a little in the ground.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The hills deserve gentle hands, Pomeroy. You have them.", next = "BACK", reply = "That's sweet of you to say, and the mint will be pleased to hear it too. Come by in spring and I'll show you the beds.", fx = { align = { light = 1 } } },
         { text = "Herbs are herbs. Gather them and move on.", next = "BACK", reply = "That's the way of it for most folk, and why the hills keep getting barer. I'll keep humming, and you keep moving.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -257,7 +257,7 @@ P:NPC {
       choices = {
         { text = "I'll carry the root. Every little help counts.", next = "BACK", reply = "It does, and it's a lot cheaper than a trip to the Abbey. Chew it slowly, mind, because it tastes like a cellar.", fx = { align = { order = 1 } } },
         { text = "I'll leave the roots to farmers.", next = "BACK", reply = "Suit yourself, though the farmers walk home on their own two feet more often than the warriors do. Mallory's potions will do you, I suppose.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "I'll gather as I go and leave the patches whole.", next = "BACK", reply = "Bless you for that, because the patches are thinning as it is. Your beast will make a fine herbalist with a bit of practice.", fx = { align = { honor = 1 } } },
         { text = "I'll take all I find. Another hunter would.", next = "BACK", reply = "Another hunter might, and the hills are the poorer for it. Leave a little, please, or there'll be nothing for anybody next year.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "Better you brew for mending than for poison. I respect that.", next = "BACK", reply = "Thank you, it's good to hear that from someone in your line. I'd sooner keep my conscience than fill my purse.", fx = { align = { light = 1 } } },
         { text = "Poison pays better, Pomeroy. You're leaving coin in the ground.", next = "BACK", reply = "It might, but I'd have to sleep next to it, and I sleep badly enough as it is. Let the Defias pay someone else.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "The guards come first. The second best will do me fine.", next = "BACK", reply = "That's a generous view from a mage, and I'll pick you the best of the second best. The guards will be grateful, even if they never know it.", fx = { align = { order = 1 } } },
         { text = "My research matters more than a guard's sore feet.", next = "BACK", reply = "Then I hope your research keeps the gate shut when the wolves come. Second best is still what you're getting, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -305,7 +305,7 @@ P:NPC {
       choices = {
         { text = "That's service, Pomeroy, as true as any oath.", next = "BACK", reply = "That's a kind thing to say, and I'll tell Mallory you said it. He'll pretend not to be pleased.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They should pay the Abbey. Healing isn't free.", next = "BACK", reply = "They should, and the Abbey should take them, but neither's going to happen any time soon, so Mallory and I make do.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -350,23 +350,23 @@ P:NPC {
       lines = { { id = "h2_default", text = "Peacebloom in the open meadows, silverleaf in the shade under the trees, and earthroot along the hills, where the soil is rocky. Learn those three and you'll never want for work in Elwynn." } },
       choices = {
         { text = "And beyond Elwynn?", next = "herbs_far" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     herbs_far = {
       lines = { { id = "hf_default", text = "Mageroyal and briarthorn further afield, in Westfall's ditches and the Redridge hills. Duskwood has some lovely things too, but you'll not catch me picking among the dead to find them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     mallory = {
       lines = { { id = "m_default", text = "Like an old married couple who were never married. He tells me my herbs are bruised, I tell him his potions smell like a wet dog, and then we have tea." } },
       choices = {
         { text = "His potions can't smell that bad.", next = "mallory_smell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mallory_smell = {
       lines = { { id = "ms_default", text = "Worse, some days. But I've seen him sit up all night with a guard's wound, and I'll forgive a man a good deal of smell for that." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     danger = {
       big = true,
@@ -374,12 +374,12 @@ P:NPC {
       choices = {
         { text = "The Guard should clear the woods for honest folk.", next = "BACK", reply = "They should, and I'd be first to thank them. Until then I'll keep to the long way round.", fx = { align = { order = 1 } } },
         { text = "Carry a knife and pick where you please.", next = "BACK", reply = "A knife won't stop a Defias arrow, friend, and I'm a herbalist, not a soldier. I'll take my long way and my sore feet.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
     camp = {
       lines = { { id = "c_default", text = "Then pick what you can by the roadside, and learn which leaves keep and which spoil by morning. A camp herbalist earns her keep before a camp cook does, though don't tell Tomas, the cook at the Lion's Pride, I said so, because he already salts the stew out of spite." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "camping" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "camping" } } } },
     },
   },
   topics = {

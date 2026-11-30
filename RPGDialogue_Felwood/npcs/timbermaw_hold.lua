@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "It was mercy. You spared the cousin you once knew.", next = "BACK", reply = "Gorn hopes so, and Gorn is glad you think it. Some nights the hoping is all Gorn has.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It was foolish. He's surely killed others since.", next = "BACK", reply = "Perhaps, and Gorn thinks of that too, and it weighs heavy. But Gorn could not do otherwise, not with that face.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hold = {
@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "Who leads the hold?", next = "hold_elders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hold_elders = {
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "So you're the hold's door-warden.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     deadwood = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Why the Timbermaw most of all?", next = "deadwood_hate" },
         { text = "Can they be saved?", next = "deadwood_save" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     deadwood_hate = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they still remember something.", next = "deadwood_save" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     deadwood_save = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "I'll do it quickly and without cruelty. They deserve that much.", next = "BACK", reply = "Gorn thanks you, outsider, and the shamans will hear of it. Some of those Deadwood once fished beside Gorn.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They're killers now. How they die doesn't matter.", next = "BACK", reply = "It matters to Gorn, and to the Timbermaw. Do it however you like, but do not tell Gorn about it after.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tunnels = {
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a lot of power over the road.", next = "tunnels_power" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tunnels_power = {
@@ -159,7 +159,7 @@ P:NPC {
       choices = {
         { text = "Guarding the road is your right. It's your home.", next = "BACK", reply = "It is, and Gorn is glad an outsider sees it. Most only see a toll they wish they did not have to pay.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Roads should be open to everyone, furbolg or not.", next = "BACK", reply = "Open roads are for those who have nothing to lose, outsider. The Timbermaw have lost enough.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trust = {
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do you need outsiders at all?", next = "trust_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trust_ask = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep coming back.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     winterfall = {
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's giving them the drink?", next = "winterfall_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     winterfall_who = {
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask Salfa.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xnelf = {
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "Then my people owe you. I'll help repay it.", next = "BACK", reply = "Gorn is glad to hear it, Kaldorei, and the elders will be too. They still tell stories of elves at our fires.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "My people had their own war to survive, Gorn.", next = "BACK", reply = "Gorn knows, and Gorn does not blame you, not much. But the forest remembers who left.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtauren = {
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "Then we mourn them and still do what must be done.", next = "BACK", reply = "Yes, tauren, and Gorn is glad you understand it. Mourn them, and do it anyway.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Family or not, the land comes first. They must go.", next = "BACK", reply = "Gorn knows you are right, and Gorn hates that you are right. Go, and be quick about it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "If there is, I'll look for it.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xshaman = {
@@ -246,7 +246,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll greet them with respect.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -331,7 +331,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Timbermaw still make them?", next = "timbermaw_totems" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     timbermaw_totems = {
@@ -339,7 +339,7 @@ P:NPC {
         { id = "tt_default", text = "We do, though fewer than we used to, because some of the young ones think it's the old carving that let the sickness in. I don't believe that, but I understand why they'd want something to blame that isn't a demon." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     carvings = {
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught them to carve that way?", next = "teacher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     teacher = {
@@ -357,7 +357,7 @@ P:NPC {
       },
       choices = {
         { text = "So the corruption is being taught?", next = "taught" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     taught = {
@@ -368,7 +368,7 @@ P:NPC {
       choices = {
         { text = "Then burn every totem you can find.", next = "BACK", reply = "Burning feels like the right answer, I know, but the ash still carries what was in it. Burn them if you must, {class}, but bury the ash deep.", fx = { align = { order = -1 } } },
         { text = "Study them first. You can't unlearn what you don't understand.", next = "BACK", reply = "Yes, and that's what the elders won't hear from me. If we don't understand them, we'll be making them again in a hundred years.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     where = {
@@ -377,7 +377,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do they carry them into fights?", next = "carry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     carry = {
@@ -386,7 +386,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you any I find.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     keeping = {
@@ -395,7 +395,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not simply destroy them?", next = "destroy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     destroy = {
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "You're right to keep them. Their makers deserve that much.", next = "BACK", reply = "Thank you, and I'll keep that in mind when the elders shout. Someone's grandmother carved these with her own hands.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Sentiment is how sickness spreads. Destroy them all.", next = "BACK", reply = "You sound like the elders, and they're not wrong, which is the worst part. I'll destroy the worst of them, at least.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xsham = {
@@ -417,7 +417,7 @@ P:NPC {
       choices = {
         { text = "Then the Timbermaw should cleanse them as tradition demands.", next = "BACK", reply = "Tradition is slow, but it holds, and that's why I trust it. I'll see it done the old way.", fx = { align = { order = 1 } } },
         { text = "Forget tradition. Break whatever's bound inside them.", next = "BACK", reply = "That's quicker, and maybe it's right, but whatever's bound inside might not stay broken. Be careful what you set loose.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xpriest = {
@@ -426,7 +426,7 @@ P:NPC {
       },
       choices = {
         { text = "Both are worth fighting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w_learn = {
@@ -521,7 +521,7 @@ P:NPC {
       },
       choices = {
         { text = "Why must it take so long?", next = "loyal_slow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     loyal_slow = {
@@ -532,7 +532,7 @@ P:NPC {
       choices = {
         { text = "A wise rule. Trust should be earned slowly.", next = "BACK", reply = "Meilosh is glad you see it, outsider. Come back often, and one day Meilosh will open his packs for you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules like that keep good friends waiting outside.", next = "BACK", reply = "They do, and Meilosh is sorry for it. But a good friend waits, and a false one does not.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     work = {
@@ -541,7 +541,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught the Timbermaw these patterns?", next = "work_old" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     work_old = {
@@ -550,7 +550,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect the work, Meilosh.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     deadwood = {
@@ -559,7 +559,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it hurt, fighting your own kind?", next = "deadwood_hurt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     deadwood_hurt = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Keep that hurt. It's what keeps you whole.", next = "BACK", reply = "Meilosh will, outsider, and thanks you for saying it. Meilosh still has a Deadwood belt, from before, that he cannot throw away.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Hurt makes your hand slow. Harden your heart to them.", next = "BACK", reply = "A hard heart is how the Deadwood began, outsider. Meilosh would rather be slow than lost.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hold = {
@@ -578,7 +578,7 @@ P:NPC {
       choices = {
         { text = "Why do the Timbermaw let us through at all?", next = "hold2" },
         { text = "I'm grateful. It's a long walk otherwise.", next = "hold2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hold2 = {
@@ -590,7 +590,7 @@ P:NPC {
       choices = {
         { text = "Why feathers?", next = "gate2" },
         { text = "Remembering everything is a fine trait in a guard.", next = "gate2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gate2 = {

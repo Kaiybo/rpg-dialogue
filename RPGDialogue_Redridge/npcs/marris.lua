@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Then count me among your numbers, Marshal.", next = "BACK", reply = "Then you're one more than I had this morning. Report to the barracks, and I'll find a place for you.", fx = { align = { order = 1 } } },
         { text = "Numbers don't win battles, Marshal. Courage does.", next = "BACK", reply = "Courage gets men killed, shaman, and I've buried plenty of brave ones. Numbers keep the rest of us alive.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -221,7 +221,7 @@ P:NPC {
       choices = {
         { text = "I'll bring him home.", next = "BACK", reply = "Then you'll have my thanks and the town's, and his mother's most of all. Bring him back alive if you can.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I won't risk my neck for one missing corporal.", next = "BACK", reply = "That's your right, and I'll not order a stranger into the hills. But someone has to, and I'd hoped it would be you.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -252,7 +252,7 @@ P:NPC {
         { text = "Stormwind trains its own warlocks, Marshal. Does that sit right with you?", next = "op_demons" },
         { text = "I'll bring you the orbs.", next = "BACK", fx = { affinity = 1 } },
         { text = "Smashing them may not be enough. Let me see them first.", next = "orbs_priest", when = { class = "PRIEST" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     orbs_priest = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "The Light comes first, always.", next = "BACK", reply = "Then do it that way, and I'll keep my men well clear. They've no desire to be close to whatever's in those orbs.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Smash them first, and the prayers can come after.", next = "BACK", reply = "A soldier's answer, and I'd usually agree. But if the priests want it the other way, I'll not argue with them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -272,14 +272,14 @@ P:NPC {
       },
       choices = {
         { text = "Where do I find him?", next = "tharil_find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tharil_find = {
       lines = { { id = "tf_default", text = "Walk the road toward Stonewatch until something shoots at you, because that's his ground. Don't go alone; I've buried the ones who did." } },
       choices = {
         { text = "Then I'll hunt him.", next = "BUSINESS", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -294,14 +294,14 @@ P:NPC {
     },
     bellygrub_name = {
       lines = { { id = "bn_default", text = "A town under siege needs one villain it can laugh at, and Bellygrub obliges. Martie has never forgiven me for it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     keeshan_after = {
       lines = { { id = "ka_default", text = "He's sleeping like the dead and swearing in his sleep. He'll be back on the walls before I let him, because that's Keeshan." } },
       choices = {
         { text = "He's tougher than he looks.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dwarf = {

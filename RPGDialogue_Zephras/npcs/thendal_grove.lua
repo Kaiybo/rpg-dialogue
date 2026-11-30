@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep listening, Yala.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "So someone filled the cup with anger.", next = "cult" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cult = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Al'Aketh want?", next = "cult_want", fx = { learn = { "al_aketh" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cult_want = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Then what should be done with them?", next = "cult_do" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cult_do = {
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "Show them mercy where we can. They're still shen'dorei.", next = "BACK", reply = "I'd like to believe that's still possible, and I'm glad someone else does. Rorian will want to hear it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They chose the cult. They answer for it.", next = "BACK", reply = "They did, and some days I can't argue with that. I only wish it didn't feel so much like cutting off our own hand.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rorian = {
@@ -179,7 +179,7 @@ P:NPC {
         { id = "r_default", text = "Quiet, mostly, and long hours of watching. He says a Windwatcher who can't sit still for a day will never notice anything worth noticing, and he's usually right, though I'd never tell him so." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } },
       },
     },
     spirits = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you believe?", next = "spirits_believe", fx = { learn = { "two_orders" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     spirits_believe = {
@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "The debt is real. We should keep faith with them.", next = "BACK", reply = "Then you understand the Windshapers better than most of the High Order ever will. Winds keep you.", fx = { align = { order = 1 } } },
         { text = "They left us. We owe them nothing now.", next = "BACK", reply = "Gone quiet isn't the same as gone, and I'll keep watching the stones until they tell me otherwise.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xshaman = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "Only echoes here, Yala. I'm sorry.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -293,7 +293,7 @@ P:NPC {
       choices = {
         { text = "Why would the cult want the stones?", next = "ela_st2" },
         { text = "I've walked the stones. The air there hums.", next = "ela_st2", when = { race = "Skyborne" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ela_st2 = {
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "There seem to be far more of them now.", next = "flies_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     flies_why = {
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should find the cause.", next = "flies_cause" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     flies_cause = {
@@ -359,7 +359,7 @@ P:NPC {
       choices = {
         { text = "The elders should act, not argue.", next = "BACK", reply = "They should, and I've said so more than once, quietly. Until they do, I'll keep my bow strung.", fx = { align = { order = -1 } } },
         { text = "Do your duty and trust the elders.", next = "BACK", reply = "That's what I do, every day, and it's good to hear it called duty and not stubbornness. Winds guide you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     queen = {
@@ -367,7 +367,7 @@ P:NPC {
         { id = "q_default", text = "Deeper in the forest, near the hive, and surrounded by soldiers bigger and nastier than the workers. Put her down, and the swarm will dwindle on its own." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rangers = {
@@ -376,7 +376,7 @@ P:NPC {
       },
       choices = {
         { text = "Bug work can't be anyone's favourite duty.", next = "rangers_mind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rangers_mind = {
@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine way to see it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhunter = {
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll mind the big ones.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "The grove is well guarded, even so.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -496,7 +496,7 @@ P:NPC {
       choices = {
         { text = "Do they know how close the ursera came?", next = "val_tree2" },
         { text = "I climbed that tree as a child too.", next = "val_tree2", when = { race = "Skyborne" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     val_tree2 = {
@@ -538,7 +538,7 @@ P:NPC {
         { id = "b_default", text = "He escaped with his life, by luck and by a ranger who was close enough to draw. He's back at play already, the way children are, but his mother hasn't let him out of her sight since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     why = {
@@ -547,7 +547,7 @@ P:NPC {
       },
       choices = {
         { text = "Any guesses?", next = "why_guess" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why_guess = {
@@ -556,7 +556,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the island itself is the problem.", next = "why_island" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why_island = {
@@ -567,7 +567,7 @@ P:NPC {
       choices = {
         { text = "The orders should stop arguing and save the island.", next = "BACK", reply = "I couldn't agree more, though I'd not say it where Falorne can hear. The ursera won't wait for a vote.", fx = { align = { order = -1 } } },
         { text = "The elders will find a way. We hold the line meanwhile.", next = "BACK", reply = "I hope so, and I'll hold my end of it. Someone has to keep the village fed while they think.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kill = {
@@ -578,7 +578,7 @@ P:NPC {
       choices = {
         { text = "The village comes first. Cull them.", next = "BACK", reply = "It does, and I'll do what I must. I just don't have to like it.", fx = { align = { light = -1 } } },
         { text = "Then we should find them another way to live.", next = "BACK", reply = "If you find one, I'll be the first to try it. Until then, I'll do what keeps the children safe.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -587,7 +587,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try, carefully.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -669,7 +669,7 @@ P:NPC {
       choices = {
         { text = "There are elemental stones in many places.", next = "dal_main2" },
         { text = "I couldn't tell you, I'm afraid.", next = "dal_main2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dal_main2 = {
@@ -686,7 +686,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the High Order pay fairly?", next = "dal_buy2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dal_buy2 = {
@@ -732,7 +732,7 @@ P:NPC {
       choices = {
         { text = "With people who needed them more than the Council did.", next = "BACK", reply = "Oh, how lovely, and how terribly irregular! I won't tell a soul, but I'll be adjusting my ledgers all evening.", fx = { align = { order = -1 } } },
         { text = "Somewhere they shouldn't. I'd like to put that right.", next = "BACK", reply = "You'd put it right? Then I'll help you, if I can, because a stone in the wrong hands is a stone that might not come home.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     stones = {
@@ -741,7 +741,7 @@ P:NPC {
       },
       choices = {
         { text = "Surely they'll run out one day.", next = "stones_out", fx = { learn = { "windstones" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stones_out = {
@@ -750,7 +750,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they should be rationed.", next = "stones_ration" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stones_ration = {
@@ -761,7 +761,7 @@ P:NPC {
       choices = {
         { text = "Save them for the future. The village will manage.", next = "BACK", reply = "That's what I keep saying, and the elders keep saying no. Maybe they'll listen to you.", fx = { align = { order = 1 } } },
         { text = "The living need them now. Use them.", next = "BACK", reply = "That's the elders' answer, and I can't fault it with children going cold. I'll keep counting either way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     fading = {
@@ -769,7 +769,7 @@ P:NPC {
         { id = "f_default", text = "The wind elementals who lived here with us vanished a number of years ago, and the magic that keeps the island aloft has been fading ever since. The great anchor pylons still hold, but they hold a little less each season." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     use = {
@@ -777,7 +777,7 @@ P:NPC {
         { id = "u_default", text = "Some go to the village, for light and warmth and the little workings that keep Thendal comfortable. The rest I keep, carefully, for whatever comes next, because something always does." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -786,7 +786,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll only look, Dalia.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

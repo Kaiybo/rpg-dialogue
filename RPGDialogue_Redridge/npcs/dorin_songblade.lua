@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "What was the dig for?", next = "daewyn_dig" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     daewyn_dig = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "You couldn't have known.", next = "daewyn_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     daewyn_regret = {
@@ -138,14 +138,14 @@ P:NPC {
     redridge = {
       lines = { { id = "r_default", text = "Because Lakeshire needed an armorer an' nobody else wanted the job wi' orcs on the ridge. It's good steel country, an' the folk pay when they can." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     guards = {
       lines = { { id = "g_default", text = "Better since I started fittin' them properly. A farmer in borrowed plate dies tired, an' a farmer in plate that fits lives tae complain about it." },
       },
       choices = {
         { text = "Then you're saving lives with every strap.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grief = {

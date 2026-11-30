@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "n_default", text = "Digging, mostly, in the old ruins across the water, and our scouts can't tell us what for. Royalty walks among their ranks and gives the orders, which means whatever they want, they want it badly." } },
       choices = {
         { text = "Who leads them?", next = "naga_lead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     naga_lead = {
@@ -152,7 +152,7 @@ P:NPC {
       lines = { { id = "v_default", text = "My wife, a fine priestess for this community and one of the most learned scholars you'll find anywhere. When I bring home something I don't understand, which is often, it goes to Vestia." } },
       choices = {
         { text = "She calls you Latro, doesn't she?", next = "vestia_latro", when = { any = { { questActive = TODO_QUEST("Delivering the Relic") }, { questDone = TODO_QUEST("Delivering the Relic") } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     vestia_latro = {
@@ -161,7 +161,7 @@ P:NPC {
     },
     courier = {
       lines = { { id = "c_default", text = "Only that our courier never came back, and it's been more than a week, so I've had to declare him missing in action. Ginro Hearthkindle hasn't given up, though; speak with him, if you've time to spare." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     strike = {
       big = true,
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "Striking first is how a careful soldier survives.", next = "BACK", reply = "Precisely, and I'm glad someone who isn't a Sentinel understands it, because Shandris has heard it from me often enough.", fx = { align = { order = 1 } } },
         { text = "Striking first makes you the aggressor.", next = "BACK", reply = "Perhaps, but the naga were aggressors long before the Stronghold was raised, and I would rather be called harsh than mourned.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ally = {
@@ -190,7 +190,7 @@ P:NPC {
         { text = "Kaldorei blood shouldn't be spent on human quarrels.", next = "BACK",
           reply = "No, it shouldn't, and every Sentinel buried on this shore would say the same. Say it in Darnassus, though, and the priestesses will look at you as though you'd spat in the moonwell.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { alliance = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ally_why = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "And what does the General think?", next = "ally_shandris" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ally_shandris = {
@@ -214,7 +214,7 @@ P:NPC {
         { text = "Then hold Feralas yourselves and let Stormwind keep its envoys.", next = "BACK",
           reply = "That is what we do, whatever Darnassus signs. The naga don't read treaties, and neither do I.",
           fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ally_vestia = {
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps you're both right.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuman_lat = {
@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be back with them.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuman_lat_cold = {
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "That means more than a treaty.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuman_lat_fail = {
@@ -271,7 +271,7 @@ P:NPC {
         { id = "xlf_default", text = "Have you? I've not seen a single scale with your name on it. Go down to the Hatecrest shore and come back with something I can count." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
         { text = "Good day, Commander.", next = "END" },
       },
     },
@@ -343,7 +343,7 @@ P:NPC {
         { id = "op_arcane_r1", text = "Careful hands, yes, and I've seen how rare those are. I'll hope yours are among them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     op_arcane_r2 = {
@@ -351,7 +351,7 @@ P:NPC {
         { id = "op_arcane_r2", text = "I study it as one studies a disease, but only because I am careful. I'd not call every mage a risk, though I understand why you would." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     op_arcane_r3 = {
@@ -359,7 +359,7 @@ P:NPC {
         { id = "op_arcane_r3", text = "We were, and the Sisterhood still teaches it to every novice. Remember it whenever a relic whispers to you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     op_arcane_r4 = {
@@ -367,7 +367,7 @@ P:NPC {
         { id = "op_arcane_r4", text = "That is exactly what Queen Azshara believed, and you've seen what her people became in the water. Be careful, please." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "r_default", text = "It's strange, very strange, and it's giving me a headache. It doesn't match the ruins it came from, and it isn't naga work, and I'm afraid it's something altogether more alien than either." } },
       choices = {
         { text = "Alien? What do you mean?", next = "relic_alien" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     relic_alien = {
@@ -417,14 +417,14 @@ P:NPC {
       choices = {
         { text = "Knowledge is the best shield we have. Keep at it.", next = "BACK", reply = "Thank you, and I'll tell Latronicus you said so, since he worries every time I open one of these crates.", fx = { align = { order = -1 } } },
         { text = "Be careful. Some secrets are buried for a reason.", next = "BACK", reply = "I am careful, I promise you, and I keep a ward on the table, but I would still rather understand than guess.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     study = {
       lines = { { id = "s_default", text = "Whatever comes to hand, which out here means the ruins of Solarsal and the sea's leavings. The Highborne built along this coast long ago, and the naga are digging up what's left of it." } },
       choices = {
         { text = "The Highborne? Isn't that dangerous ground?", next = "study_high" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     study_high = {
@@ -440,7 +440,7 @@ P:NPC {
     },
     naga = {
       lines = { { id = "n_default", text = "They worry me more than they worry Latro, and I lose sleep over them. They're not simply raiding; they're excavating, carefully, as if they know exactly what they're looking for." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ally = {
       big = true,
@@ -460,7 +460,7 @@ P:NPC {
         { text = "Proud or not, your people did fine alone for ten thousand years.", next = "BACK",
           reply = "Did we? We slept, and the world went on without us, and we woke to orcs in Ashenvale and demons on Hyjal. I'm not sure I'd call that fine.",
           fx = { align = { light = -1 }, opinion = { alliance = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ally_latro = {
@@ -469,7 +469,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he ever listen to you on this?", next = "ally_young" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ally_young = {
@@ -483,7 +483,7 @@ P:NPC {
         { text = "Someone has to watch the beach. Duty comes first.", next = "BACK",
           reply = "Spoken like my husband, and you're not wrong, either of you. I only wish duty didn't always look like the same stretch of sand.",
           fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ally_dwarf = {
@@ -493,7 +493,7 @@ P:NPC {
       choices = {
         { text = "I'll ask the League to send you their journals.", next = "BACK", fx = { affinity = 1 } },
         { text = "He's right. We do dig too much.", next = "BACK", reply = "Then you're the first dwarf I've met who admits it, and I'll tell him so. He'll be insufferable for a week." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     priest = {

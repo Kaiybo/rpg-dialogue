@@ -58,34 +58,34 @@ P:NPC {
       choices = {
         { text = "Legally obliged by whom?", next = "elixirs2" },
         { text = "A skeleton? Is that safe?", next = "noggen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elixirs2 = {
       lines = { { id = "e2_default", text = "By my cousin's lawyer, who is also my cousin, and also, coincidentally, the fella who brews it. Keeps the overhead low, sweetheart, and the liability somewhere else." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     noggen = {
       lines = { { id = "no_default", text = "Safe as houses, pal, and in Gadgetzan houses blow up maybe twice a year, so that's real safe. Baron Noggenfogger sells it right there in town, what goes in it is between him and the desert, and nobody's ever stayed a skeleton, or at least nobody's complained." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gadgetzan" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "gadgetzan" } } } },
     },
     cart = {
       lines = { { id = "ca_default", text = "'Cause the customers are wherever the trouble is, pal, and trouble moves around. A crossroads with a monster problem is a crossroads full of folks who suddenly need bread, bandages and a quick lesson with a sword, and I'm the gal with all three." } },
       choices = {
         { text = "Doesn't the trouble ever find you?", next = "cart_trouble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cart_trouble = {
       lines = { { id = "ct_default", text = "All the time, sweetheart, and that's why the red crate's full of fireworks. A bandit sees a lone goblin and a cart, he thinks payday, and then he sees a rocket comin' at his face, and he thinks about a career change real fast." } },
       choices = {
         { text = "Have you ever actually hit one?", next = "cart_hit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cart_hit = {
       lines = { { id = "ch_default", text = "Hit one? I set his hat on fire outside the Crossroads, and then I sold him a bandage and a new hat, and he tipped. Best day of business I had all season, pal, and that's the Steamwheedle spirit right there." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     sides = {
       big = true,
@@ -93,38 +93,38 @@ P:NPC {
       choices = {
         { text = "Arming both sides of a war isn't honest trade.", next = "BACK", reply = "Honest? Pal, honest is when the bandages actually stop the bleedin', and mine do, so you can take your moral ledger somewhere it'll balance and leave the rest of us to make a livin'.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Smart. Coin never picks a side.", next = "BACK", reply = "Now there's a valued customer if ever I saw one, and I'm writin' that down, so next time the shootin' starts you come see Gabbi before the other guy does.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "steamwheedle" } } },
       },
     },
     weapons = {
       lines = { { id = "we_default", text = "On the job, pal. You don't sell knives in Gadgetzan for ten years without learnin' which end goes in the other fella, and the Arena boys down in Stranglethorn taught me the rest for the price of a crate of elixirs. Every weapon's just a tool, and I know tools." } },
       choices = {
         { text = "The Gurubashi Arena? You fought there?", next = "weapons_arena" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     weapons_arena = {
       lines = { { id = "wa_default", text = "Fought? Sweetheart, I sold snacks there, which is way more dangerous, 'cause the crowd's hungrier than the fighters. But you watch a few hundred fights from the cheap seats with a tray of sausages, and you pick up what works, and you charge for it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gurubashi_arena" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "gurubashi_arena" } } } },
     },
     gadgetzan = {
       lines = { { id = "gz_default", text = "Hot, sandy, loud and run by the best-paid guards in Kalimdor, and you'll never meet a nicer bunch of crooks. Everybody's sellin', everybody's buyin', and the Bruisers make sure nobody shoots anybody inside the walls, which is a real comfort when you're carryin' fireworks." } },
       choices = {
         { text = "Why leave a town like that?", next = "gadgetzan_leave" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gadgetzan" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "gadgetzan" } } },
       },
     },
     gadgetzan_leave = {
       lines = { { id = "gl_default", text = "'Cause in Gadgetzan there's ten sellers for every buyer, pal, and out here there's ten buyers and only me. Simple arithmetic, and arithmetic's the only religion a goblin needs, though I keep a lucky coin too, just in case." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ranged = {
       lines = { { id = "ra_default", text = "Sure, sure, until somethin' gets close, and somethin' always gets close, pal, usually the thing with the most teeth. So you learn a polearm or a sword for the bad minute, and I teach it cheap, and you live to shoot another day." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Ha, look at you with the soft boots and the shifty eyes, I love it. Daggers I can teach, poisons I ain't allowed to sell, and anything that fell off a wagon, I've never heard of, and I'll be sure to forget you asked." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { discreet = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },
   },
 

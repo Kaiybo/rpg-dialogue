@@ -100,7 +100,7 @@ P:Pool {
         { text = "Nothing touches me. Everything that comes, you take.", next = "orders_hold" },
         { text = "Hold them off while I drain them.", next = "orders_drain" },
         { text = "Stay back this time. I want to see what I can do alone.", next = "orders_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     orders_hold = {
@@ -113,7 +113,7 @@ P:Pool {
         { text = "Good. A shield doesn't need to think.", next = "BACK", reply = "No, master, it does not, and I am glad of it. Thinking would only slow me down, and the blow arrives either way.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Guard my companions too. They're under my protection.", next = "BACK", when = { party = true }, reply = "If they are yours, master, then they are mine to stand in front of. I will make myself wider.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If you're about to fall, fall back. I'd rather keep you.", next = "BACK", reply = "You would rather keep me. I will think about that while the next thing hits me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     orders_drain = {
@@ -123,7 +123,7 @@ P:Pool {
       },
       choices = {
         { text = "What does it feel like, when you torment them?", next = "orders_torment" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     orders_torment = {
@@ -134,7 +134,7 @@ P:Pool {
       choices = {
         { text = "That's a cruel thing to do to a living mind.", next = "BACK", reply = "Perhaps it is, master. I do not know what cruelty is shaped like, but you do, and I will remember that you said it.", fx = { align = { light = 1 } } },
         { text = "Good. Make them look until they break.", next = "BACK", reply = "As you wish, master. They will look, and when they break, they will not know what broke them.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     orders_alone = {
@@ -145,7 +145,7 @@ P:Pool {
       },
       choices = {
         { text = "I'll manage. I won't always have you.", next = "BACK", reply = "That is true, master, and it is wise to know it. One day there will be no shard, or no time, and you will be glad you learned.", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -161,7 +161,7 @@ P:Pool {
       choices = {
         { text = "Praise is how mortals say thank you.", next = "praise_thanks" },
         { text = "Don't let it go to your head. If you have one.", next = "BACK", reply = "I do not think I have one, master, but if I find it, I will not let anything go to it.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     praise_thanks = {
@@ -171,7 +171,7 @@ P:Pool {
       choices = {
         { text = "Nothing. Kindness doesn't need paying back.", next = "BACK", reply = "Then it is a strange coin, master, and I will hold it carefully until I understand what it buys.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Loyalty. That's what praise buys from a servant.", next = "BACK", reply = "Then you have paid twice, master, because you had my loyalty already. I will keep the second payment with the first.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     scold = {
@@ -183,7 +183,7 @@ P:Pool {
       choices = {
         { text = "If it happens again, I'll find a voidwalker who's faster.", next = "scold_replace" },
         { text = "Forget it. It wasn't all your fault.", next = "BACK", reply = "It was partly my fault, master, and I will keep that part. You may keep the rest.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scold_replace = {
@@ -195,7 +195,7 @@ P:Pool {
       choices = {
         { text = "That's why I'll keep you, then. Don't waste it.", next = "BACK", reply = "I will not waste it, master. I have not wasted anything since you made me.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Every demon is replaceable. Remember that.", next = "BACK", reply = "I will remember it, master. I remember everything you say, even the things that are untrue.", fx = { affinity = -1, align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -212,7 +212,7 @@ P:Pool {
         { text = "Tell me about the Twisting Nether.", next = "past_nether" },
         { text = "Everything was something once. You must remember a little.", next = "past_memory" },
         { text = "What is your real name?", next = "past_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     past_nether = {
@@ -222,7 +222,7 @@ P:Pool {
       },
       choices = {
         { text = "Do you miss it?", next = "past_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     past_miss = {
@@ -232,7 +232,7 @@ P:Pool {
       },
       choices = {
         { text = "Then this world must seem very loud to you.", next = "BACK", reply = "It is very loud, master, and very warm, and full of things that end. I am learning to like it, a little at a time.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     past_memory = {
@@ -242,7 +242,7 @@ P:Pool {
       },
       choices = {
         { text = "That was Hyjal, perhaps. The Legion lost there.", next = "legion_hyjal", fx = { learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     past_name = {
@@ -255,7 +255,7 @@ P:Pool {
       choices = {
         { text = "Then I'll keep calling you {npc}. It's yours now.", next = "BACK", reply = "Then it is mine, master, and I will keep it as carefully as I keep you.", fx = { affinity = 2 } },
         { text = "Teach me that silence. A warlock should hold every name.", next = "BACK", narr = "It says nothing, and you realise, after a moment, that it is answering.", reply = "There, master. You have heard it now, and you will always know it, though you will never be able to tell anyone what it was.", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -272,7 +272,7 @@ P:Pool {
       choices = {
         { text = "You attacked me in that circle. Why?", next = "binding_fight" },
         { text = "Do you hate me for binding you?", next = "binding_hate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     binding_fight = {
@@ -282,7 +282,7 @@ P:Pool {
       },
       choices = {
         { text = "So I had to beat you before you'd obey.", next = "binding_circle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     binding_circle = {
@@ -294,7 +294,7 @@ P:Pool {
       choices = {
         { text = "Then the binding is a kind of honour between us.", next = "BACK", reply = "If you wish to call it that, master, I will call it that too. It is a better word than the one the imp uses.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It's a chain, nothing more. Chains don't need meaning.", next = "BACK", reply = "Then I am a chain that knows it is a chain, master. That is not nothing, though I will not argue.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     binding_hate = {
@@ -303,7 +303,7 @@ P:Pool {
       },
       choices = {
         { text = "The imp hates me. I'd rather have your kind of loyalty.", next = "BACK", reply = "The imp hates everyone, master, and that is a kind of loyalty too, though it is very noisy.", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -319,7 +319,7 @@ P:Pool {
       choices = {
         { text = "The other warlocks say every demon betrays its master.", next = "betray_chain" },
         { text = "What if someone stronger tried to take you from me?", next = "betray_steal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     betray_chain = {
@@ -331,7 +331,7 @@ P:Pool {
       choices = {
         { text = "A demon's loyalty must always be earned, even yours.", next = "BACK", reply = "Then keep earning it, master, though you will never be able to spend it all.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't trust words. I trust the binding.", next = "BACK", reply = "That is wise, master. Trust the binding, and I will be the binding, and then you will not have to choose.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     betray_steal = {
@@ -340,7 +340,7 @@ P:Pool {
         { id = "bs_high", when = { minLevel = 50 }, text = "There are very few things left in this world stronger than you, master, and most of them are dead or sleeping. If one of them came, I would stand in front of you until there was nothing of me left to take." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -371,7 +371,7 @@ P:Pool {
       },
       choices = {
         { text = "He's useful, for all his mouth.", next = "BACK", reply = "He is, master. He throws fire from behind me, and he is very proud of it, and I let him be proud.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     others_succ = {
@@ -381,7 +381,7 @@ P:Pool {
       },
       choices = {
         { text = "She'd betray me, wouldn't she, given the chance?", next = "BACK", reply = "She would think about it every hour, master, and smile while she thought it. I stand between you and her as well.", fx = { learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     others_hunter = {
@@ -390,7 +390,7 @@ P:Pool {
       },
       choices = {
         { text = "It doesn't speak. Do you understand it?", next = "BACK", reply = "Well enough, master. It speaks in wanting, and I speak in silence, and between us we say everything.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     others_choice = {
@@ -402,7 +402,7 @@ P:Pool {
       choices = {
         { text = "A warlock uses whatever tool the fight calls for.", next = "BACK", reply = "Yes, master. I am the tool for when everything else has gone wrong, and I am content to be that.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "You're more than a tool to me, {npc}.", next = "BACK", narr = "It does not answer at once, and when it does its voice is lower than before.", reply = "I did not know that, master. I will be careful with it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -419,7 +419,7 @@ P:Pool {
       choices = {
         { text = "Would you protect them as you protect me?", next = "companions_protect" },
         { text = "Don't trust them. They'd turn on a warlock fast enough.", next = "BACK", reply = "I trust no one but you, master, and I do not trust you; I only follow you. It is simpler that way.", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     companions_protect = {
@@ -429,7 +429,7 @@ P:Pool {
       choices = {
         { text = "Then cover them. A company stands or falls together.", next = "BACK", reply = "Then we will stand together, master, or fall together, and I will be underneath whoever falls first.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Choose me. They can find their own shields.", next = "BACK", reply = "I would have chosen you anyway, master. It is good to know that you would have chosen yourself too.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     enemies = {
@@ -442,7 +442,7 @@ P:Pool {
       choices = {
         { text = "The Scarlet Crusade would burn us both.", next = "enemies_scarlet", fx = { learn = { "scarlet_crusade" } } },
         { text = "What about other warlocks? The Burning Blade, the cultists?", next = "enemies_cults", fx = { learn = { "burning_blade" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     enemies_scarlet = {
@@ -452,7 +452,7 @@ P:Pool {
       choices = {
         { text = "Zealots like that deserve whatever we give them.", next = "BACK", reply = "Then we will give it to them, master, and I will not count how much.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
         { text = "They're fools, but they fight the Scourge. I'd spare them.", next = "BACK", reply = "Then I will hold them, master, and not crush them. It is harder, but I am patient.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     enemies_cults = {
@@ -461,7 +461,7 @@ P:Pool {
       },
       choices = {
         { text = "Why do you always win?", next = "BACK", reply = "Because theirs are held by fear, master, and I am held by you, and there is a difference, though I could not tell you what it weighs.", fx = { affinity = 1, learn = { "scholomance" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -477,7 +477,7 @@ P:Pool {
       choices = {
         { text = "And when you sacrifice yourself to shield me?", next = "pain_sacrifice", when = { minLevel = 16 } },
         { text = "I envy you. I wish I couldn't feel it either.", next = "pain_envy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pain_sacrifice = {
@@ -489,7 +489,7 @@ P:Pool {
       choices = {
         { text = "I'll only ask it when there's nothing else left.", next = "BACK", reply = "I know, master. You always wait until the very end, and I always know it is coming before you do.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "That's what you're for. I'll ask whenever it helps.", next = "BACK", reply = "Then ask, master, whenever it helps. I am always enough for one more.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     pain_envy = {
@@ -497,7 +497,7 @@ P:Pool {
         { id = "pe_default", text = "Do not envy me, master. Pain is how you know where you end, and I have never known where I end, and so I have to stand very close to you to find out." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -511,7 +511,7 @@ P:Pool {
       choices = {
         { text = "And when I call you back, it costs me a soul shard.", next = "dismiss_shard" },
         { text = "Do you know how long you've been gone?", next = "dismiss_time" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dismiss_shard = {
@@ -523,7 +523,7 @@ P:Pool {
       choices = {
         { text = "They were enemies. Their souls are mine to spend.", next = "BACK", reply = "Then spend them, master, and I will try to be worth the price, though nobody ever asks the shard.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I don't spend them lightly. They were people once.", next = "BACK", reply = "Then you are a rarer kind of warlock than most, master. I will remember that they were people.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dismiss_time = {
@@ -532,7 +532,7 @@ P:Pool {
         { id = "dt_gnome", when = { race = "Gnome" }, text = "No, master, and I know that troubles you, because you like to measure things. If it helps, you may count it yourself and tell me afterward, and I will believe you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -549,7 +549,7 @@ P:Pool {
       choices = {
         { text = "What happens to you, when I die?", next = "death_wait" },
         { text = "Next time, don't let it happen.", next = "BACK", reply = "Next time I will be wider, master, and heavier. I cannot promise more than that, so I will not.", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     death_wait = {
@@ -561,7 +561,7 @@ P:Pool {
       choices = {
         { text = "That's the most loyal thing I've ever heard.", next = "BACK", reply = "It is only what I am, master. Loyalty is a choice, and I did not choose; I was made this way, and I am glad of it.", fx = { affinity = 2 } },
         { text = "That's the most terrible thing I've ever heard.", next = "BACK", reply = "Then I am sorry I said it, master, though I will not stop doing it.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -594,7 +594,7 @@ P:Pool {
       choices = {
         { text = "Warmth is what keeps the living from becoming like you.", next = "BACK", reply = "Then I will be careful not to take too much of it, master. I would not want you to become like me.", fx = { trait = { stern = 1 } } },
         { text = "It's a fire and a full belly and a friend nearby.", next = "BACK", reply = "Then I have stood very near warmth a great many times, master, without knowing it. I am the third part, perhaps, if you count me.", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ask_light = {
@@ -604,7 +604,7 @@ P:Pool {
       choices = {
         { text = "The Light is faith. It hunts what it hates.", next = "BACK", reply = "Then it is a little like the Legion, master, though the priests would not like to hear it. I will not say so near them.", fx = { learn = { "holy_light" } } },
         { text = "The sun doesn't care what you are. The Light does.", next = "BACK", reply = "Then the sun is kinder, master, or only more honest. I will stand in it more often.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ask_food = {
@@ -614,7 +614,7 @@ P:Pool {
       choices = {
         { text = "It feels like the opposite of you.", next = "BACK", reply = "Then it must feel very full, master. I have never been full of anything.", fx = { trait = { witty = 1 } } },
         { text = "Here. Try some.", next = "BACK", narr = "It takes the morsel from your fingers with great care, holds it, and gives it back to you a moment later, cold right through.", reply = "I am sorry, master, I do not think it went anywhere. Thank you for trying, though; I will remember the shape of it.", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ask_sleep = {
@@ -624,7 +624,7 @@ P:Pool {
       choices = {
         { text = "Into dreams. Somewhere only I can see.", next = "BACK", reply = "Then that is the one place I cannot follow you, master. I will stand at the edge of it until you come out.", fx = { affinity = 1 } },
         { text = "I don't know. Nobody does, really.", next = "BACK", reply = "Then it is a little like the Nether, master, and you go there every night without a chain. That is very brave of you.", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ask_names = {
@@ -635,7 +635,7 @@ P:Pool {
       choices = {
         { text = "Names are how we remember. They're promises, not chains.", next = "BACK", reply = "Then you have promised me something, master, by calling me {npc}. I will try to deserve it.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "You're right. A name is a leash, and I hold it.", next = "BACK", reply = "Then hold it, master. I would rather be held by a name than by nothing.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -650,7 +650,7 @@ P:Pool {
       choices = {
         { text = "The Light and the dark are both tools. I'll use either.", next = "light_tools" },
         { text = "Some days I wonder if I chose the wrong side.", next = "light_doubt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     light_tools = {
@@ -660,7 +660,7 @@ P:Pool {
       choices = {
         { text = "Dalaran's ban was cowardice. Power belongs to whoever can hold it.", next = "BACK", reply = "You can hold a great deal of it, master. I have felt how much, from the inside of the chain.", fx = { align = { order = -1 }, learn = { "dalaran" } } },
         { text = "The Kirin Tor had reason. I'll keep my doors careful.", next = "BACK", reply = "Then you are a careful warlock, master, and careful warlocks are the ones who live long enough to be old.", fx = { align = { order = 1 }, learn = { "dalaran" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     light_doubt = {
@@ -672,7 +672,7 @@ P:Pool {
       choices = {
         { text = "The dark is mine now. I won't look back.", next = "BACK", reply = "Then I will not look back either, master. There is nothing behind us but the road.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
         { text = "I bind demons so they can't hurt anyone else.", next = "BACK", reply = "Then I am a demon who is hurting no one, master, except what you point me at. That is a strange kind of good, but I think it counts.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     legion = {
@@ -683,7 +683,7 @@ P:Pool {
       choices = {
         { text = "The Legion lost at Mount Hyjal.", next = "legion_hyjal" },
         { text = "Would you go back to the Legion, if it called?", next = "legion_call" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     legion_hyjal = {
@@ -694,7 +694,7 @@ P:Pool {
       choices = {
         { text = "If they come back, we'll stand against them.", next = "BACK", reply = "Then I will be standing in front of you when they arrive, master. That is the only place I know how to stand.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "If they come back, a clever warlock picks the winning side.", next = "BACK", reply = "Then I will be on whatever side you pick, master, and I will not ask which one it is.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     legion_call = {
@@ -704,7 +704,7 @@ P:Pool {
       },
       choices = {
         { text = "Then I'll make sure it never takes you.", next = "BACK", reply = "Thank you, master. I will make sure it never takes you, and between us we will be very difficult to take.", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ambition = {
@@ -715,7 +715,7 @@ P:Pool {
       choices = {
         { text = "I want power enough that no one can bind me.", next = "ambition_end" },
         { text = "Gul'dan wanted everything, and look what it made him.", next = "ambition_guldan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ambition_guldan = {
@@ -724,7 +724,7 @@ P:Pool {
       },
       choices = {
         { text = "Then I'll be wiser than Gul'dan.", next = "BACK", reply = "Every warlock says that, master, and some of them are telling the truth. I will watch, and I will tell you which one you are.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ambition_end = {
@@ -736,7 +736,7 @@ P:Pool {
       choices = {
         { text = "Power is the only safety a warlock ever has.", next = "BACK", reply = "Then I will help you gather it, master, and I will be the last of your safety when the rest has gone.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
         { text = "No. Some lines a warlock shouldn't cross. I'll hold to them.", next = "BACK", reply = "Then I will hold to them with you, master. I am very good at holding things.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -753,7 +753,7 @@ P:Pool {
       choices = {
         { text = "Tell me about the stars, then. Make something up.", next = "road_stars" },
         { text = "Do you ever get tired of walking?", next = "road_tired" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     road_stars = {
@@ -762,7 +762,7 @@ P:Pool {
       },
       choices = {
         { text = "That's almost poetry, {npc}.", next = "BACK", reply = "I do not know what poetry is, master, but if you liked it, I will try to do it again.", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road_tired = {
@@ -771,7 +771,7 @@ P:Pool {
         { id = "rt_low", when = { maxLevel = 20 }, text = "I do not walk, master, I only move, and the ground does not notice me. You, though, are breathing hard, and you have a long way still to go before you are strong, so you should sit for a while." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     threat = {
@@ -782,7 +782,7 @@ P:Pool {
       choices = {
         { text = "Fear keeps a demon obedient. Never forget whose you are.", next = "BACK", reply = "I will never forget whose I am, master. I would only ask you to remember that I was not afraid.", fx = { affinity = -1, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I shouldn't have said that. You've given me no cause.", next = "BACK", reply = "You may say whatever you wish to me, master. But it was good of you to take it back, and I will keep that too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kind = {
@@ -794,7 +794,7 @@ P:Pool {
       choices = {
         { text = "You deserve it. I'd be dead a hundred times over.", next = "BACK", reply = "At least a hundred, master. I have been keeping count, though I did not want to tell you.", fx = { affinity = 2, trait = { witty = 1 } } },
         { text = "Don't get used to it.", next = "BACK", reply = "I will not, master. I will only be ready for it, in case.", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -809,7 +809,7 @@ P:Pool {
       choices = {
         { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Then you will be the first of your people to try it, master, or nearly. Thrall's Horde is watching you to see if it can be done, and so am I.", fx = { align = { light = 1 }, learn = { "thrall" } } },
         { text = "Draenor was weak. The strong took what they needed.", next = "BACK", reply = "Then I hope you never meet anything stronger, master, though if you do, I will be in front of it.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xforsaken = {
@@ -818,7 +818,7 @@ P:Pool {
       },
       choices = {
         { text = "Then you're luckier than I am.", next = "xforsaken_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xforsaken_free = {
@@ -829,7 +829,7 @@ P:Pool {
       choices = {
         { text = "That's why I'll never let mine slip.", next = "BACK", reply = "Good, master. A chain held by someone who knows its weight is the best chain there is.", fx = { align = { order = 1 }, learn = { "sylvanas" } } },
         { text = "Maybe one day I'll break yours too.", next = "BACK", reply = "If you did, master, I would still be here in the morning. You would only have one fewer thing to carry.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuman = {
@@ -838,7 +838,7 @@ P:Pool {
       },
       choices = {
         { text = "How would you know they're wrong about me?", next = "xhuman_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuman_wrong = {
@@ -849,7 +849,7 @@ P:Pool {
       choices = {
         { text = "Stormwind needs warlocks, whether it admits it or not.", next = "BACK", reply = "Then you will be the warlock it needs, master, and I will be the thing behind you that nobody looks at.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "The king's law is the law. I'll keep my head down.", next = "BACK", reply = "Then I will keep mine down too, master, though it is very large and hard to hide.", fx = { align = { order = 1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xgnome = {
@@ -859,7 +859,7 @@ P:Pool {
       choices = {
         { text = "One day I'll take Gnomeregan back with you in front.", next = "BACK", reply = "Then point me at the door, master, and I will walk through it before anything inside knows we are coming.", fx = { affinity = 1, trait = { brave = 1 }, learn = { "gnomeregan" } } },
         { text = "Do you think I'm mad, like Thermaplugg?", next = "xgnome_mad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xgnome_mad = {
@@ -867,7 +867,7 @@ P:Pool {
         { id = "xgm_default", text = "No, master. Thermaplugg let the poison in to save himself, and you went into the dark to save something else. I have never been sure what it was, but I have watched you look for it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     great = {
@@ -880,7 +880,7 @@ P:Pool {
         { text = "Will you be jealous, if I keep a doomguard?", next = "BACK", reply = "No, master. The doomguard will want to kill you every moment it serves you, and I will not, so I think I will still be the one standing closest.", fx = { trait = { witty = 1 } } },
         { text = "I'll bind whatever I must, however large.", next = "BACK", reply = "Then I will stand in front of you while you do it, master, however large it is.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Some things are too dangerous to call. I'll be careful.", next = "BACK", reply = "That is wise, master. The circle is a door, and doors open both ways.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

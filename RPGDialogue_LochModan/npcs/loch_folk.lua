@@ -54,7 +54,7 @@ P:NPC {
         { id = "w2_after_nerve_l0", text = "Nerve? Me? I've checked these straps more times than I've breathed today. But I'll take it, friend, an' I'll tell my mother ye said so." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dw_di = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Do you hate him?", next = "saean_hate" },
         { text = "What becomes of him now?", next = "saean_fate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     saean_hate = {
@@ -158,13 +158,13 @@ P:NPC {
       },
       choices = {
         { text = "Has he ever found anything?", next = "ironband_found" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ironband_found = {
       lines = { { id = "if_default", text = "He's found rocks, mostly, an' a lot o' angry troggs, an' once a carved stone he wouldnae let anyone touch. He sent it tae Ironforge under guard, an' that was the day I first saw him go quiet." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
 
     nerves = {
@@ -229,7 +229,7 @@ P:NPC {
         { id = "w2_trouble_keep_l0", text = "Because he was my first, an' he carried me over the pass in a blizzard when I was a girl, an' he's never once let a rider fall. A ram like that can eat all the herbs he likes, an' Kali knows it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you mind it?", next = "family_mind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     family_mind = {
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "Can I ride one?", next = "rams_ride" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rams_ride = {
@@ -331,7 +331,7 @@ P:NPC {
         { id = "rr_default", text = "No' mine, ye can't, for these are boarders. If ye want a ram o' yer own, ye'll need tae see the breeders in Dun Morogh, an' ye'll need a good deal o' coin." },
         { id = "rr_dwarf", when = { race = "Dwarf" }, text = "Ye'll want Veron Amberstill in Dun Morogh for that, for he breeds the best. Save yer silver, {g:lad|lass}, for he doesnae haggle." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     advice = {
       lines = { { id = "ad_default", text = "Keep them off the dam road at night, for the troggs set snares there. An' if yer beast won't eat, bring it tae me before ye bring it tae a priest." },

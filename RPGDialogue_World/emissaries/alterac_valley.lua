@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "vt_default", text = "Wherever a dwarf digs, a trogg seems to crawl out sooner or later, and I've stopped asking why. They're a filthy lot, but at least they've the decency to hate the orcs as much as they hate us." } },
       choices = {
         { text = "Then the troggs are the only neutral party up there.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     valley_relics = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Who leads them?", next = "foe_drekthar" },
         { text = "The orcs say you're the invaders.", next = "foe_claim" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     foe_drekthar = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "An ice lord sounds like a hard thing to fight.", next = "foe_ivus" },
         { text = "Blind or not, does Drek'Thar have a claim to the valley?", next = "foe_claim", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     foe_ivus = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Captain Stonehearth? Tell me about her.", next = "officers" },
         { text = "Do you miss the valley?", next = "post_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     post_miss = {
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "A mage captain among dwarves? That's unusual.", next = "officers_balinda" },
         { text = "Dun Baldar must fall now and then.", next = "officers_fall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     officers_balinda = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "What does the Guard give its friends?", next = "marks_rep" },
         { text = "Marks for blood. That's a soldier's coin, I suppose.", next = "marks_coin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     marks_rep = {
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "I fight for the Alliance, not for marks.", next = "BACK", reply = "Then ye're the sort I'd share a mug with at Dun Baldar, and I'll mark your name down proper, because the Guard remembers who came for the right reasons.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Glory, coin, the Guard. A win's a win.", next = "BACK", reply = "Ha, ye're honest about it, I'll say that, and the marks spend the same whatever's in your heart, but dinnae be surprised if the old soldiers drink at another table.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Ivus the Forest Lord, aye, and the druids among the Guard are the ones who wake him. I'll admit a dwarf feels a bit small standing next to a walking forest, but he's never once turned on us." } },
       choices = {
         { text = "Ivus? How do the druids call him?", next = "foe_ivus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xpala = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "The Light is with the Alliance. Doubt helps nobody.", next = "BACK", reply = "Ye've a point, and doubt never held a wall against the Frostwolves, so I'll keep my cold-night thoughts to myself and leave the praying to the priests.", fx = { align = { light = 1 } } },
         { text = "The Light chooses no sides in a quarrel over ore.", next = "BACK", reply = "That's a hard thing to hear from one of the faithful, but perhaps ye're right, and maybe that's why the Light keeps its own counsel while dwarves and orcs bleed over the ore.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwar = {
@@ -316,7 +316,7 @@ P:NPC {
       lines = { { id = "xm_default", text = "More than ye'd think, for the towers and bunkers are won and lost with a bit of fire and a lot of patience. Captain Stonehearth is a mage herself, so ye'd find a friendly ear at the outpost if ye came north." } },
       choices = {
         { text = "Tell me more about Captain Stonehearth.", next = "officers_balinda" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -409,14 +409,14 @@ P:NPC {
       choices = {
         { text = "Why did Durotan speak against Gul'dan?", next = "clan_durotan" },
         { text = "How did your clan win the wolves over?", next = "clan_wolves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     clan_durotan = {
       lines = { { id = "cd_default", text = "Because he saw what Gul'dan's warlocks were doing to our people and to our world, and he would not keep silent about it. He left Alterac to warn the Horde, and he and his mate never came home, but their son did." } },
       choices = {
         { text = "Their son. You mean Thrall.", next = "clan_thrall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     clan_thrall = {
@@ -435,7 +435,7 @@ P:NPC {
       lines = { { id = "cw_default", text = "The great white wolves of Alterac had hunted those hills since long before any orc came there, and they did not have to accept us. Our riders and their wolves have been one pack ever since, and that is where the clan's name comes from." } },
       choices = {
         { text = "A pack, not a mount. I like that.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -445,14 +445,14 @@ P:NPC {
       choices = {
         { text = "The dwarves say you attacked first.", next = "foe_claim" },
         { text = "The fighting must be fierce up there.", next = "foe_field" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     foe_field = {
       lines = { { id = "ff_default", text = "Everywhere in the valley, but most of all on the Field of Strife between Iceblood and Stonehearth, and around Snowfall where the dead rise to fight again. The dwarves fight for Irondeep and we hold Coldtooth, and the snow does not care whose blood it drinks." } },
       choices = {
         { text = "Who holds Iceblood?", next = "drek_galvangar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     foe_claim = {
@@ -474,14 +474,14 @@ P:NPC {
       choices = {
         { text = "What do the spirits tell him?", next = "drek_lokholar" },
         { text = "A blind shaman must have warriors to fight for him.", next = "drek_galvangar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     drek_galvangar = {
       lines = { { id = "dg_default", text = "Captain Galvangar holds Iceblood Garrison, and he has stood in that pass through more winters than I can count. He is not a gentle orc, but there is no one I would rather have between the dwarves and our keep." } },
       choices = {
         { text = "And if Iceblood falls?", next = "drek_fall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     drek_fall = {
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "dl_default", text = "When the clan is in greatest need, Drek'Thar calls on Lokholar the Ice Lord, an old spirit of the mountain's winter, and it rises out of the snow to fight beside us. The dwarves call up a forest spirit of their own, but Lokholar was there long before the dwarves had a name for it." } },
       choices = {
         { text = "A forest spirit fighting for the dwarves seems strange.", next = "xdruid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -507,7 +507,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the mountains?", next = "post_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     post_miss = {
@@ -527,7 +527,7 @@ P:NPC {
       choices = {
         { text = "What does the clan's friendship bring?", next = "marks_rep" },
         { text = "I fight for the Horde, not for tokens.", next = "marks_honor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     marks_rep = {
@@ -543,7 +543,7 @@ P:NPC {
       choices = {
         { text = "Honor comes from the fight itself. The marks mean nothing.", next = "BACK", reply = "Then you understand the valley as my father did, and I would stand beside you at the Iceblood line without asking what you hoped to carry home.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A warrior should be paid. Even the clan knows that.", next = "BACK", reply = "The clan knows it, and I will not pretend a warrior's family eats honor, but take care the coin does not become the reason you lift the axe at all.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -568,7 +568,7 @@ P:NPC {
       choices = {
         { text = "No. Land worth living on is worth defending.", next = "BACK", reply = "You speak as a child of the plains should, and the Frostwolves will be glad of your spear when the Stormpike come digging into our mountain again.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I'd seek peace first, and fight only when it failed.", next = "BACK", reply = "That is the tauren way, and Thrall would honor you for it, but the dwarves did not come to Alterac to talk, and peace needs two who want it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     k_forsaken = {
@@ -591,7 +591,7 @@ P:NPC {
       lines = { { id = "xh_default", text = "We do, on the great white wolves bred in the valley's high pastures, and no ram has ever outrun one. The dwarves ride their rams against us, and the snow fills with fur and horn before the day is done." } },
       choices = {
         { text = "Tell me how you came to ride them.", next = "clan_wolves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -600,7 +600,7 @@ P:NPC {
       choices = {
         { text = "That was Gul'dan's sin, not mine. I serve the Horde.", next = "BACK", reply = "Words are easy, and Gul'dan had many of them, but if your deeds in the valley match them, the Frostwolves will remember that as long as they remember the rest.", fx = { align = { light = 1 } } },
         { text = "Power is power. I'll use whatever keeps the valley.", next = "BACK", reply = "That is the answer Gul'dan gave my people before he damned us, so do not be surprised when you find my wolves standing between you and the rest of the clan.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwar = {

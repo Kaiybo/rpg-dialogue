@@ -89,7 +89,7 @@ P:NPC {
       lines = { { id = "e_default", text = "I was too young for Hyjal, and I heard the tale of it from warriors with scars I had not earned. Every orc at this post has a story, and I have a whetstone." } },
       choices = {
         { text = "Stories come to those who wait.", next = "wait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wait = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "What scars does he have?", next = "yfah_scars" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yfah_scars = {
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you want scars like that?", next = "yfah_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yfah_want = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Ertog is right. Duty comes first, glory later.", next = "BACK", reply = "Hmph. You sound like him. Perhaps I will listen, this once.", fx = { align = { honor = 1 } } },
         { text = "Seek the fight. Your father deserves a deed.", next = "BACK", reply = "Yes! That is what I say. Ertog will not like it, but he will see.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfah_spar = {
@@ -138,7 +138,7 @@ P:NPC {
         { id = "yyfah_spar_d", text = "Ha! You want to spar with me? Good, for nobody at this post will, and my axe grows dull on logs. But not here, in front of Mastok, for he counts the wagons and would count our bruises too. Find me at the edge of camp." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w_battle = {
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Old things, mon. Every tree they drop had something living in it besides the birds, and those somethings got nowhere to go now but round and round the stumps at night." } },
       choices = {
         { text = "Have you told the overseers?", next = "told" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     told = {
@@ -282,7 +282,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the spirits answer you?", next = "yfra_answer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yfra_answer = {
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think it means?", next = "yfra_means" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yfra_means = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Tell the overseers. They need to know.", next = "BACK", reply = "Ya, they need to. They won't listen, but I'll tell dem anyway.", fx = { align = { light = 1 } } },
         { text = "Go to the stump. Deal with it yourself.", next = "BACK", reply = "Ha! Dat be de troll way, mon. I'll go tonight, quiet-like.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfra_troll = {
@@ -310,7 +310,7 @@ P:NPC {
         { id = "yyfra_troll_d", text = "Ah, mon, it be good to talk to somebody who don't need everything explained. Dis forest be full of spirits, angry ones, and de orcs don't hear dem. We gotta keep our eyes open, you and me, for all of us." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w_dream = {
@@ -427,7 +427,7 @@ P:NPC {
       lines = { { id = "t_default", text = "A hunter takes one kodo from the herd and the herd goes on. Here we take the whole herd, valley by valley, and I do not know what prayer one says to the Earth Mother for that." } },
       choices = {
         { text = "Have you spoken of it to the orcs?", next = "spoken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spoken = {
@@ -452,7 +452,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you speak?", next = "yhra_speak" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yhra_speak = {
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "Would the Horde allow that?", next = "yhra_allow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yhra_allow = {
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "Wait for Cairne. It's his choice to make.", next = "BACK", reply = "Yes. A herd follows its chieftain, and I will wait for his word.", fx = { align = { order = 1 } } },
         { text = "Try it yourself. Someone has to begin.", next = "BACK", reply = "You speak boldly. Perhaps I will leave a seedling where she will find it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yhra_tauren = {
@@ -480,7 +480,7 @@ P:NPC {
         { id = "yyhra_tauren_d", text = "Because Cairne gave his word, and I am of the Bloodhoof. But also because someone must coax the seedlings up behind the saws, and the orcs will not. If I left, there would be only stumps, and no hope at all." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_plant = {
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "b_default", text = "The Royal Apothecary Society has an interest in this forest, as it has in most living things. There are plants here found nowhere in Lordaeron, and some of my colleagues are already in the field, collecting." } },
       choices = {
         { text = "Collecting for what purpose?", next = "purpose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     purpose = {
@@ -610,7 +610,7 @@ P:NPC {
       lines = { { id = "t_default", text = "They are not fools, then. An orc trusts what bleeds, and I gave that up some time ago, along with my house in Lordaeron and everyone who lived in it." } },
       choices = {
         { text = "I am sorry for what you lost.", next = "BACK", reply = "How novel. Keep your sorrow, for you will find better uses for it than I can." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     observe = {
@@ -627,7 +627,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you remember them clearly?", next = "yver_remember" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yver_remember = {
@@ -637,7 +637,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you keep trying?", next = "yver_try" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yver_try = {
@@ -647,7 +647,7 @@ P:NPC {
       choices = {
         { text = "Keep your memories. They are part of you.", next = "BACK", reply = "Perhaps. They are all I have left of them, after all.", fx = { align = { light = 1 } } },
         { text = "Let them go. The past cannot help you now.", next = "BACK", reply = "That is the Society's view, and it is sensible. I am not sure I can.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yver_forsaken = {
@@ -655,7 +655,7 @@ P:NPC {
         { id = "yyver_forsaken_d", text = "How refreshing to hear. The orcs mean well, I suppose, but they stare at me as though I might fall apart over supper. You and I know better. We fall apart slowly, and with a great deal more dignity." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w_amuse = {
@@ -771,7 +771,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Elf scouts, who move through the canopy and count our wagons. They are very good, but the birds go silent where they pass, and I have had a long life of listening to birds." } },
       choices = {
         { text = "What do you do when the birds go silent?", next = "silent" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     silent = {
@@ -792,7 +792,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is your brother now?", next = "yfer_garn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yfer_garn = {
@@ -802,7 +802,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you stay here because of him?", next = "yfer_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yfer_stay = {
@@ -812,7 +812,7 @@ P:NPC {
       choices = {
         { text = "Defend his tree. Your brother's rest matters.", next = "BACK", reply = "Yes. I will stand by it, if I must stand against the saws.", fx = { align = { honor = 1 } } },
         { text = "Let it go. The Horde needs the wood.", next = "BACK", reply = "Perhaps. But I do not think I could watch it fall.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yfer_hunter = {
@@ -820,7 +820,7 @@ P:NPC {
         { id = "yyfer_hunter_d", text = "When they sing, the forest is empty of strangers. When they go silent, something is watching. When they scatter all at once, it is an elf, and she is close. Learn to listen, and the birds will be your best scouts." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w_garn = {
@@ -902,7 +902,7 @@ P:NPC {
       lines = { { id = "p_default", text = "They are saturated with something, a residue of whatever magic the elves laid down here long ago. A cutting from this soil stays green in a sealed jar for weeks, and I should very much like to know what it would do in a body." } },
       choices = {
         { text = "In whose body?", next = "body" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     body = {
@@ -913,7 +913,7 @@ P:NPC {
       lines = { { id = "s_default", text = "A new plague, naturally, one that will unmake Arthas's servants as his unmade us. Every apothecary in the field is looking for the ingredient that tips the formula, and I intend that it shall be found in my jars." } },
       choices = {
         { text = "And the others like you in Ashenvale?", next = "others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     others = {
@@ -938,7 +938,7 @@ P:NPC {
       choices = {
         { text = "A plague is a horror, whoever brews it.", next = "BACK", reply = "Spoken like someone who has never been the victim of one. I shall note your squeamishness.", fx = { align = { light = 1 } } },
         { text = "Arthas earned a plague of his own.", next = "BACK", reply = "Quite. At last, a visitor with a sense of proportion.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trade = {
@@ -946,7 +946,7 @@ P:NPC {
       choices = {
         { text = "What happened to the other candidates?", next = "trade2" },
         { text = "You don't sound sorry about them.", next = "trade2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trade2 = {
@@ -1069,7 +1069,7 @@ P:NPC {
       lines = { { id = "b_default", text = "A disease, and a strong one. I am told it is meant for the Scourge, and I do not ask what else it might be meant for, because a soldier who asks the Society questions is soon assisting with the answers." } },
       choices = {
         { text = "Do the elves know of it?", next = "know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     know = {
@@ -1084,7 +1084,7 @@ P:NPC {
       lines = { { id = "t_default", text = "I was a soldier of Lordaeron, and the Scourge made me kill for it until the Dark Lady broke its hold. I have been repaying the Lich King ever since, one of his creatures at a time, and the title keeps the count." } },
       choices = {
         { text = "May the count grow long.", next = "BACK", reply = "It will. I have nothing else to do with eternity." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ymrd_life = {
@@ -1093,7 +1093,7 @@ P:NPC {
       },
       choices = {
         { text = "Did your family survive?", next = "ymrd_family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ymrd_family = {
@@ -1103,7 +1103,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you want revenge on the Scourge?", next = "ymrd_revenge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ymrd_revenge = {
@@ -1113,7 +1113,7 @@ P:NPC {
       choices = {
         { text = "Then let it burn. The Scourge must end.", next = "BACK", reply = "Yes. You understand. Few of the living do.", fx = { align = { light = -1 } } },
         { text = "Not at any cost. The innocent must be spared.", next = "BACK", reply = "Innocent. A word for the living. I have forgotten what it means.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ymrd_forsaken = {
@@ -1121,7 +1121,7 @@ P:NPC {
         { id = "yymrd_forsaken_d", text = "I remember it, though I do not use it. Darkslayer is what I am now, and that is a name I earned. Keep your own, if it gives you comfort, but do not let it make you weak." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w_forest = {

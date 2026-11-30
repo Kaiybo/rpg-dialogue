@@ -43,13 +43,13 @@ P:NPC {
       lines = {
         { id = "opag_default", text = "A sensible mortal! I shall have to sit down. Don't let it go to your head, though; sensible mortals are still mortals, and they still poke at things." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_arc_will = {
       lines = {
         { id = "opaw_default", text = "Will, is it? The Highborne had a great deal of will, and you can see where it put them, under several fathoms of very cold water. Do try to be more original than they were." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -85,7 +85,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "MAGE" }, { reputation = { faction = "Cenarion Circle", min = "honored" } } } } },
           fail = { next = "guard_fail", fx = { affinity = -1 } } },
         { text = "Guarding these ruins must be dull duty.", next = "guard_enjoy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     guard_fail = {
@@ -98,18 +98,18 @@ P:NPC {
       choices = {
         { text = "Then destroy it. No one should have that power.", next = "BACK", reply = "Destroy it? Spoken like a mortal who has never tried to break a Highborne ward, which tends to break you first. I'll keep it, thank you, and keep it quiet.", fx = { align = { order = -1 } } },
         { text = "Keep it guarded, then. That's wiser than destroying it.", next = "BACK", reply = "Finally, a mortal who understands the virtue of a good lock. You'd make a passable dragon, if you were taller and considerably older.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     guard_enjoy = {
       lines = { { id = "ge_default", text = "The duty? No. The magic-rich shorelines, the relics of the Sundering, the quiet? Very much. If you mortals would stop interrupting, it would be a perfectly pleasant posting." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     attackers = {
       lines = { { id = "a_default", text = "Because I am large and blue and they assume I'm sitting on gold. I cannot take five steps in this cursed land without some crazed orc or human trying to thrust a sharp stick into my hide." } },
       choices = {
         { text = "Do you ever win?", next = "attackers_win" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     attackers_win = {
@@ -123,26 +123,26 @@ P:NPC {
       lines = { { id = "as_default", text = "Because leaving means letting them have what's here, and they would blow themselves and the whole coast to pieces within the week. Somebody has to be the large blue obstacle, and it might as well be someone with a sense of humour." } },
       choices = {
         { text = "That's a noble burden, Azuregos.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     eldarath = {
       lines = { { id = "e_default", text = "Eldarath, one of the Highborne's proudest cities, back when this whole coast was Zin-Azshari and its queen was the most beautiful and the most foolish creature in the world. Then the Well went wrong, and the sea came in, and here we are." } },
       choices = {
         { text = "You mean the queen, Azshara herself.", next = "eldarath_queen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     eldarath_queen = {
       lines = { { id = "eq_default", text = "The very same, and this land still wears her name like a cursed ring. Her servants still wander these ruins, the Highborne who couldn't let go, and the naga in the bay have their own opinions about her that I do not care to share." } },
       choices = {
         { text = "The naga serve her still?", next = "eldarath_naga" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "queen_azshara" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "queen_azshara" } } },
       },
     },
     eldarath_naga = {
       lines = { { id = "en_default", text = "Ask them yourself, if you can stand the smell. I'll only say that the sea keeps its own secrets, and I am a dragon of the air." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "spitelash" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "spitelash" } } } },
     },
     magic = {
       big = true,
@@ -151,14 +151,14 @@ P:NPC {
         { text = "Should mortals have magic at all, then?", next = "op_arcane" },
         { text = "Magic belongs to whoever is bold enough to learn it.", next = "BACK", reply = "Bold, yes, and bold mortals make the most interesting craters. I'll be sure to tidy yours up afterwards.", fx = { align = { order = -1 } } },
         { text = "Then guard it well. Some power needs keepers.", next = "BACK", reply = "Precisely, and that is why I'm here, being dreadfully patient with all of you. Thank you for noticing.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mage = {
       lines = { { id = "mg_default", text = "Here is a lesson, free of charge: the Highborne were better mages than you will ever be, and look what's left of them. That's the whole lesson; it took them ten thousand years to learn it." } },
       choices = {
         { text = "I'll be more careful than they were.", next = "mage_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mage_more = {
@@ -167,7 +167,7 @@ P:NPC {
     },
     nelf = {
       lines = { { id = "ne_default", text = "I was very young when it fell, little elf, and I saw less of it than I would like. I've read what was left behind, though, and your ancestors' handwriting was beautiful right up until the end." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
     killed = {
       lines = { { id = "k_default", text = "Hard feelings? You took a good deal of my patience and several of my scales. I'll consider forgiving you when they grow back, and they grow back very slowly." } },

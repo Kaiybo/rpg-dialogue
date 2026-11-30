@@ -37,7 +37,7 @@ P:NPC {
       choices = {
         { text = "How do you know when the wood says so?", next = "w3_wood" },
         { text = "Midsummer's a long wait.", next = "BACK", reply = "It is, and it's worth it. A bow made in a hurry fails in a hurry, usually when a worgen is halfway up the bank." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w3_wood = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "And in an open fight?", next = "d2_guns2" },
         { text = "Quiet kills, quiet folk. Makes sense.", next = "d2_guns2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_guns2 = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "Break it how?", next = "d2_buyers2" },
         { text = "Orcs aren't gentle with anything.", next = "d2_buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_buyers2 = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Who fetches it for you?", next = "wood_fetch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wood_fetch = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the gnolls off your groves.", next = "BACK", reply = "Would you? The deathguards will be jealous, and I'll have yew enough for a month of bows.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Cut where the gnolls aren't. It's not worth the blood.", next = "BACK", reply = "Sensible, if a little timid. The good yew grows where the gnolls are, but I'll make do.", fx = { align = { order = -1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you make bows before you died?", next = "draw_before" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     draw_before = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "Your way seems to work well enough.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "A clean kill from range is the right way.", next = "BACK", reply = "It is, and the only one I'd trust against a worgen. Get close and you'll learn why.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever brings it down. I'll poison the heads too.", next = "BACK", reply = "Poison and broadheads together, yes, Patrice will be delighted. Just don't nick your own fingers.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

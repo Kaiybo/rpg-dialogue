@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the Dark Irons come through here?", next = "w2_watch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w2_watch2 = {
@@ -48,7 +48,7 @@ P:NPC {
         { id = "w2_watch2_l1", when = { race = "Dwarf" }, text = "They must have, cousin, for no honest dwarf would treat a bridge like that. Longbraid says if I'd been awake I'd be dead, an' I'd thank ye no' tae tell him I've taken comfort from it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "So you slept through the explosion.", next = "stranded_slept" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stranded_slept = {
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "You should tell Longbraid what happened.", next = "stranded_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stranded_tell = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "The truth is owed to the dead, Foggy.", next = "BACK", reply = "Aye, it is, an' I know it, which is why I drink. Maybe one day I'll have the stones tae say it to his face.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe with me. It changes nothing now.", next = "BACK", reply = "Bless ye for that. It changes nothin', true, but it lets an old fool sleep a wee bit easier.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you see any Dark Irons?", next = "span_see" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     span_see = {
@@ -132,21 +132,21 @@ P:NPC {
       },
       choices = {
         { text = "What's in it?", next = "moonshine_in" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     moonshine_in = {
       lines = {
         { id = "mi_default", text = "Barley, a wee bit o' Arathi heather an' three winters o' patience in the cask. The rest is a family secret, an' the family's mostly me." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     bilger = {
       lines = {
         { id = "bi_default", text = "The brewmeister at Southshore, an' my creditor, which is a fancy word for a dwarf ye owe money. I pay him in moonshine when I can, an' I can mostly remember tae." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     kin = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "To the Span, and to the lads who held it.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll send help when I can.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

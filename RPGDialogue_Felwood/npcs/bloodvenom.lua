@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "No samples. The Light is not a curiosity.", next = "BACK", reply = "Spoilsport! Fine, no samples, but I'm going to stare at you very hard while you're standing there.", fx = { align = { light = 1 } } },
         { text = "Take your sample. The Light can bear a little study.", next = "BACK", reply = "Oh, you darling, you lovely walking contradiction! Hold still, this won't hurt a bit, probably.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Exactly. Power doesn't care who drinks it.", next = "BACK", reply = "Exactly, exactly, and nobody else in this miserable post understands it! We should have tea, warlock, green tea.", fx = { align = { light = -1 }, affinity = 2 } },
         { text = "It's evil, Winna. I just use it anyway.", next = "BACK", reply = "Ha! Honest and wicked, my favourite combination. You'll fit right in here, darling.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhsham = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Bottle what you like, if it helps the Horde.", next = "BACK", reply = "For the Horde, for science, for my kitten, it's all the same thing! I knew a shaman would see sense eventually.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Sick spirits deserve healing, not your bottles.", next = "BACK", reply = "Healing, bottling, it's all a matter of perspective, darling. I'll bottle the sick ones and you heal the rest.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Some of it can still be mended, and I mean to try.", next = "BACK", reply = "Try, then, and I'll watch, and take notes on how it goes. Failure is wonderful data.", fx = { align = { light = 1 } } },
         { text = "Then let's learn to aim it at the Alliance.", next = "BACK", reply = "Oh, I like you, I really do! Aim and fire, darling, that's all science is.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdruid = {
@@ -206,14 +206,14 @@ P:NPC {
       },
       choices = {
         { text = "What do you want with it?", next = "work_use" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     work_use = {
       lines = {
         { id = "wu_default", text = "To use it, of course! The corruption is already here and nobody wants it, so we ought to find a way to turn it on our enemies before it's wasted." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     cruel = {
@@ -231,21 +231,21 @@ P:NPC {
       lines = {
         { id = "ca_default", text = "Oh, you sound like a tauren. The Forsaken will use whatever means it takes to crush the Alliance, my dear, and we don't get to be fussy about which means are pretty. *cackles*" },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { opinion = { forsaken_methods = "against" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { opinion = { forsaken_methods = "against" } } } },
     },
 
     felwood = {
       lines = {
         { id = "f_default", text = "Everything here is poisoned or mad or both, and every poison is different from the last! I could study this forest for a hundred years and still find something new to bottle. *giggles*" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     forsaken = {
       lines = {
         { id = "fo_default", text = "Nobody sent me, I came! *laughs* Well, the Undercity may think it sent me, and I let it think so, because they pay for the bottles." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
     hunter = {
       lines = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "The Earth Mother wouldn't approve.", next = "BACK", reply = "Approve? Darling, the Earth Mother's had ten thousand years to clean this place up herself. I'm just helping.", fx = { align = { light = 1 } } },
         { text = "The land's already poisoned, so somebody may as well use it.", next = "BACK", reply = "Exactly, darling, waste not, want not! You'd make a lovely assistant.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -329,19 +329,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Some of them did, and I'll give them that. But I've seen what their apothecaries brew, and that worries me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Say that quietly, and say it to me, not to the Warchief's envoys. I've a feeling you're not wrong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Same here, and I've met their soldiers. Ask Winna what's in the green barrels and watch how she smiles." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "That's the one argument I can't answer, so I'll keep watching you while I think about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xfpala = {
       big = true,
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "My oath is to the Horde now. Watch all you like.", next = "BACK", reply = "Then I'll watch all I like, and I'll write down what I see. So far, it reads better than I expected.", fx = { align = { order = 1 } } },
         { text = "My oaths are my own business, Trull.", next = "BACK", reply = "They are, and I'll leave them there, so long as they stay out of my reports. Just keep them pointed at Jaedenar.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -370,7 +370,7 @@ P:NPC {
       choices = {
         { text = "Then I'll put the sick ones down quickly and spare them pain.", next = "BACK", reply = "Thank you, that's the decent thing. Mind the ones that look tired; they're the ones that bite.", fx = { align = { light = 1 } } },
         { text = "Sick beasts make fierce ones. I'd tame one if I could.", next = "BACK", reply = "Brave, or mad, and I'm not sure which. If you manage it, keep it far from my supplies.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rogue_tr = {
@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "Then I'll report what I sense to Orgrimmar, properly.", next = "BACK", reply = "Good, and I'll make sure it gets to the right ears. My scouts can count satyrs, but they can't hear the earth.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things the spirits show me aren't Orgrimmar's business.", next = "BACK", reply = "Fair enough, shaman, and I'll not pry. Just tell me if they show you something that'll get us killed.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -420,7 +420,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help you name it, for the Horde's sake.", next = "BACK", reply = "Good, and I'll be glad of the help. Count the fires first; that tells you more than counting robes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Orgrimmar can send its own eyes. I go where I please.", next = "BACK", reply = "You go where you please, and I'll write down what you do. Orgrimmar reads everything, eventually.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -479,14 +479,14 @@ P:NPC {
       },
       choices = {
         { text = "The secrets must be hidden somewhere up there.", next = "winterspring_caves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     winterspring_caves = {
       lines = {
         { id = "wc_default", text = "Runners came back with word of small caves in the south of Winterspring, with wildkin thick around them. Those ones have gone mad, berserk, as if whatever they guard has been working on them for too long." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     why = {
@@ -495,21 +495,21 @@ P:NPC {
       },
       choices = {
         { text = "And if it's something sacred?", next = "why_sacred" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_sacred = {
       lines = {
         { id = "wsa_default", text = "Then we'll know that too, and Orgrimmar can decide whether to leave it be. Knowing is my job; deciding is somebody else's, which suits me." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     post = {
       lines = {
         { id = "p_default", text = "Some tauren raised it on these cliffs above the poisoned river, and their braves still keep the watch. It's the only Horde fire in Felwood, so we keep it small and we keep it lit." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     winna = {
@@ -519,27 +519,27 @@ P:NPC {
       choices = {
         { text = "What do you make of the Forsaken in the Horde?", next = "op_ask" },
         { text = "Do you report on her?", next = "winna_report" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     winna_report = {
       lines = {
         { id = "wr_default", text = "I report on everything, and she's in every report. Whether anyone in Orgrimmar reads that part, I couldn't tell you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     nara = {
       lines = {
         { id = "n_default", text = "That's beyond me; I know owlbeasts, not their magic, which is why it went to Nara Wildmane, the elder druid in Thunder Bluff. If the wildkin were made to guard someone's holy places, then what they're guarding matters more than I thought." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     druid = {
       lines = {
         { id = "d_default", text = "Then you'd know better than me what makes a wildkin angry, and I'd like to hear it. Write it down, slowly, and I'll see it gets to Orgrimmar." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2 } } },
     },
     hnt_tame = {
       lines = { { id = "hta_d", text = "Almost none, and I've watched Horde hunters try. The bears come up from the Deadwood dens rabid, the wolves are fel-touched, and the only things I'd trust are the cats that hunt the high ridges toward Winterspring, because they don't drink from the valley." } },

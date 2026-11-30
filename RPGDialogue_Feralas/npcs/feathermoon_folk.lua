@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "That's an odd sort of cure.", next = "BACK", reply = "Odd works. Ask Ginro, he's lost enough cards to me to know." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w7_curse3 = {
@@ -89,7 +89,7 @@ P:NPC {
         { id = "w7_curse3_l1", text = "They should, and they won't, because someone always digs. Better they dig and bring it to me than dig and keep it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -97,14 +97,14 @@ P:NPC {
       lines = { { id = "ps_default", text = "Everything remembers, if you listen with the right part of yourself. A knife remembers the hand that made it, the hands that carried it, and especially the hand that dropped it in a hurry." } },
       choices = {
         { text = "Can you do it with anything?", next = "psych_any" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     psych_any = {
       lines = { { id = "pa_default", text = "With most things, though it tires me, and some objects have histories I'd rather not share a room with. I once held a gnoll's bowl and tasted its supper for a week." } },
       choices = {
         { text = "Could you read anything of mine?", next = "psych_mine" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     psych_mine = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "The truth should always come out, Quintis.", next = "BACK", reply = "Then I will tell you what I see, and I will trust you to carry it gently, because the truth is heavier than it looks.", fx = { align = { order = 1 } } },
         { text = "Some secrets are nobody's business.", next = "BACK", reply = "A wise answer, and one the moon would approve of, so I will keep my hands in my sleeves and leave your things their silence.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -121,14 +121,14 @@ P:NPC {
       lines = { { id = "gr_default", text = "A grain grown with a little nature magic, quickly, in great quantity. Arch Druid Staghelm wants sacks of it gathered in the name of the Cenarion Circle, and the Circle's own druids can't tell me why." } },
       choices = {
         { text = "Why does that trouble you?", next = "grain_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     grain_why = {
       lines = { { id = "gw_default", text = "Because when an Arch Druid spends the Circle's name and the Circle's coin on something, I'd like the Circle to know what it is. General Feathermoon and I have spent a good many evenings on this, and on whether the High Priestess will ever ask Staghelm about it." } },
       choices = {
         { text = "And will she?", next = "grain_tyrande" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     grain_tyrande = {
@@ -143,14 +143,14 @@ P:NPC {
       lines = { { id = "de_default", text = "Kalimdor Hold 'Em, and the less said about it the better. Ginro is a patient man with a long memory and an excellent poker face, and I'm a druid who can read objects but apparently not cards." } },
       choices = {
         { text = "Can't you read the cards?", next = "debt_cheat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     debt_cheat = {
       lines = { { id = "dc_default", text = "I could, technically, and Ginro knows it, so he plays with a deck he carved himself from ironwood. Every card in it remembers only Ginro winning." } },
       choices = {
         { text = "He's cleverer than he looks.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -158,7 +158,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "Because nobody else would, and because a curse is only a question somebody asked of the world in an angry voice. If you can hear the question, you can usually find a gentler answer." } },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "Quietly, and that's what bothers me. Druids grumble about everything, about the weather and the moonwells and each other, but on this they've gone very quiet, as though someone told them to." } },
       choices = {
         { text = "I'll listen for what they won't say.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -253,14 +253,14 @@ P:NPC {
       lines = { { id = "ra_default", text = "He's been with us since General Feathermoon led the expedition here, and he knows Feralas better than anyone on this island. That's what worries me, because a man who knows the land this well doesn't just get lost." } },
       choices = {
         { text = "Then something stopped him.", next = "raschal_fate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     raschal_fate = {
       lines = { { id = "rf_default", text = "Something did, and I've lain awake trying to guess what: gnolls, ogres, the Horde, the sea. I sent two Sentinels along the coast last week, and they came back with nothing but sand in their boots." } },
       choices = {
         { text = "He might still be alive.", next = "raschal_hope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     raschal_hope = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Never leave a comrade behind. Keep searching.", next = "BACK", reply = "Thank you, and Elune bless you for saying it, because I have begun to feel very alone in that conviction.", fx = { align = { honor = 1 } } },
         { text = "The living need those scouts more. Let him go.", next = "BACK", reply = "Perhaps you are right, and the Sentinels say the same, but I cannot stop listening for his footsteps on the road.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "wo_default", text = "Gnolls in the southern hills, cowardly one by one and dangerous by the dozen. Our friends the Woodpaw like to pick over anything that falls in their territory, and they don't share." } },
       choices = {
         { text = "I'll get his packs back.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -285,14 +285,14 @@ P:NPC {
       lines = { { id = "ca_default", text = "Quint owes me a sum I'd rather not name, from a long winter of Kalimdor Hold 'Em. He's the cleverest man on this island, and he bluffs like a moonkin in a hailstorm." } },
       choices = {
         { text = "Teach me to play some time.", next = "cards_teach" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cards_teach = {
       lines = { { id = "ct_default", text = "Gladly, once Raschal's home and I can enjoy taking your money. Bring your own coin, because I don't play for promises; I've a druid's worth of those already." } },
       choices = {
         { text = "I'll hold you to that.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "st_default", text = "The general brought us across to Sardor Isle because an island is easy to hold and the ogres can't swim. We built the walls, then the inn, then the jetty, and somewhere in between I became the man who counts the boats." } },
       choices = {
         { text = "A useful man to be.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dispatches = {
@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "And all of it waits on Raschal?", next = "dispatches_wait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dispatches_wait = {
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "I've carried a parcel or two myself.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trail = {
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "And from the boat, which way would he go?", next = "trail_inland" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trail_inland = {
@@ -335,7 +335,7 @@ P:NPC {
         { id = "b_trail_inland_default", text = "Inland and south, keeping to the low ground between the hills, where the Woodpaw gnolls have their camps. He knew they were there and trusted himself to slip past them, and I've wondered since whether that trust was misplaced." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     darnassus = {
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "So the isle mostly looks after itself.", next = "BACK", reply = "It does, and it does it well. I only wish it didn't have to do it with one courier fewer." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

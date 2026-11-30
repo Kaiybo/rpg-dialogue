@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Stand your ground, Daphne. A home is worth keeping.", next = "BACK", reply = "It is, love, and I mean to keep it until Jordan's back to argue about the fence. You've the right sort of stubbornness yourself.", fx = { align = { honor = 1 } } },
         { text = "It's only a farm. Go to Stormwind until Jordan returns.", next = "BACK", reply = "And leave the trees to thieves? Not while I've breath, love. Jordan's coming home to this farm, not to a city room.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "I'll stand at your gate with you.", next = "BACK", reply = "Would you? Then let them come, and we'll see who has the easy morning for once.", fx = { align = { honor = 1 } } },
         { text = "Sell up and go to Sentinel Hill. It's not worth dying for.", next = "BACK", reply = "It's worth everything Jordan and I ever built, love, and I'll not sell it to anyone. Go on to the Hill if you like; I'm staying.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the coyotes so your hens are safe.", next = "BACK", reply = "Oh, the hens will be grateful, and so will I. Two this month already, and I'd like to keep the rest.", fx = { align = { honor = 1 } } },
         { text = "Coyotes are the least of your worries. I'll hunt elsewhere.", next = "BACK", reply = "That's true enough, though you'd feel different if they were your hens. Mind the Defias on your way down, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Stand your ground, Daphne. That orchard is worth defending.", next = "BACK", reply = "It is, every tree of it, and I'll defend it with a pitchfork if I have to. Jordan would do the same for me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No tree is worth your life. Leave if the Defias come.", next = "BACK", reply = "It's not about the trees, love, it's about who planted them. I'll not leave, Defias or no Defias.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -158,14 +158,14 @@ P:NPC {
       choices = {
         { text = "You must miss him.", next = "jordan_miss" },
         { text = "He's working with my people, then.", next = "jordan_dwarf", when = { race = "Dwarf" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jordan_miss = {
       lines = { { id = "jm_default", text = "Every evening, about when he'd come in for supper. I tell myself he'll be home before the last apples. I've told myself that a while now." } },
       choices = {
         { text = "He'll come home.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     jordan_dwarf = {
@@ -179,7 +179,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "Look down the hill, love. That's the Longshore, and the way to it runs past my gate. Whatever goes in and out of their holes in these hills, I see it." } },
       choices = {
         { text = "You must have seen a thing or two from up here.", next = "farm_seen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     farm_seen = {
@@ -219,7 +219,7 @@ P:NPC {
     },
     pray_church = {
       lines = { { id = "pc_default", text = "It does. Jordan and I did the Church some good once, the two of us, and it hasn't forgotten. That's why Duthorian keeps sending his paladins." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "tome_of_divinity" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "tome_of_divinity" } } } },
     },
   },
 

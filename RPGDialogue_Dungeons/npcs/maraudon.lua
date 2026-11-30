@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "z_default", text = "My father was the son of Cenarius, a keeper of the grove. He loved Theradras, the earth elemental princess, and from that love came the centaur. When the centaur grew strong and savage, they turned on him and slew him." } },
       choices = {
         { text = "A father killed by his own children.", next = "BACK", reply = "Yes. The centaur still roam Desolace with his blood in them and none of his peace. I do not know whether to pity them or fear them." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theradras = {
@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Then she must be destroyed.", next = "BACK", reply = "Perhaps it is the only way. But remember that she loved him once, and that even ending her is a sorrow.", fx = { align = { light = -1 } } },
         { text = "Surely her grief could be eased instead.", next = "BACK", reply = "You have a kind heart. I tried, in my own way, and it made me into something cursed. Be careful where kindness leads you here.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scepter = {
@@ -62,21 +62,21 @@ P:NPC {
       choices = {
         { text = "Then I'll bring you the pieces.", next = "BUSINESS" },
         { text = "Where would I find the rod and the diamond?", next = "scepter_parts" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     scepter_parts = {
       lines = { { id = "sp_default", text = "The rod lies with my own remains, in the place where the curse first took me, and the diamond was carried off by the Khans of the Gelkis and Magram long ago. Veng and the other Khans guard my father's spirit-gems as if they were trophies." } },
       choices = {
         { text = "Why make a shortcut at all, if the way is known?", next = "scepter_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scepter_why = {
       lines = { { id = "sw_default", text = "Because the long way runs through rot and spore and Theradras' children, and every friend who walks it alone comes back less than they went in. My father would not want his tomb to cost so much to visit." } },
       choices = {
         { text = "That's a gift few would think to give.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     curse = {
@@ -86,54 +86,54 @@ P:NPC {
         { text = "How did breaking it free you?", next = "curse_free" },
         { text = "You weren't to blame for what the curse made you do.", next = "curse_blame", fx = { align = { light = 1 } } },
         { text = "Grief or not, you still struck those people down.", next = "curse_blame_hard", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     curse_free = {
       lines = { { id = "cf_default", text = "The curse lived in the shape it gave me, and when that shape was cut down, there was nothing left for it to hold. What remains is only me, and the memory of everything I did while I was not." } },
       choices = {
         { text = "Can you leave this place now?", next = "curse_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     curse_leave = {
       lines = { { id = "cl_default", text = "I could, I think, but my father is still down there in Theradras' grip, and a son does not walk away from that. I will stay until the earth gives him back, or until someone ends her." } },
       choices = {
         { text = "Then I'll see that it ends.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     curse_blame = {
       lines = { { id = "cb_default", text = "You are generous, and I will try to believe you. But the ones I struck down do not get to forgive me, and so I carry it for them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     curse_blame_hard = {
       lines = { { id = "ch_default", text = "I did, and I will not argue with you. Saying it plainly is a kind of honesty, and I have had little enough of that from myself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cenarius = {
       lines = { { id = "ce_default", text = "I remember antlers against the moon and a voice like wind through old oaks. He came to Maraudon once, when it was still green, and he wept over my father's grave, though he would not go below to face Theradras." } },
       choices = {
         { text = "Why wouldn't he face her?", next = "cenarius_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cenarius_why = {
       lines = { { id = "cw_default", text = "Because she was grieving too, and a demigod who wars on grief only makes more of it. He chose to mourn instead of strike, and I have never decided whether that was wisdom or weakness." } },
       choices = {
         { text = "Wisdom, I think.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tauren = {
       lines = { { id = "ta_default", text = "They have reason to. The centaur drove your herds off the plains for generations, and every raid was my father's blood turned against a people who never wronged him. I am sorry for it, though my sorrow mends nothing." } },
-      choices = { { text = "It isn't yours to carry.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "It isn't yours to carry.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     kin = {
       lines = { { id = "k_default", text = "The Khans who carry my father's spirit-gems roam the caverns, and the keepers of the grove sleep in green rot. Noxxion and the others were born of the poison here. They are not kin, only scars." } },
       choices = {
         { text = "I'm sorry for all you've lost.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

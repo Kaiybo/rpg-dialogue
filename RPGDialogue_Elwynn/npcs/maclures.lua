@@ -34,7 +34,7 @@ P:NPC {
       choices = {
         { text = "I'll respect your land and your vines, Pa.", next = "BACK", reply = "That's all I ask of anybody who sets foot up here. Mind the bottom rows, the boars have the trellis half down already.", fx = { align = { order = 1 } } },
         { text = "Your opinions aren't the only ones worth having.", next = "BACK", reply = "Maybe they aren't, but they're the only ones that count on this hill. Say your piece and get off my land politely.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "The river takes no sides, and neither should the families it feeds.", next = "BACK", reply = "Easy for an outsider to say, with no father's name to clear. Come back when somebody's called your kin a thief.", fx = { align = { order = 1 } } },
         { text = "Keep your grudge, then. Some wrongs shouldn't be forgiven.", next = "BACK", reply = "At last, somebody with sense! You'd fit in fine on this side of the fence, I'll say that.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll not take sides in your feud, Pa.", next = "BACK", reply = "Then you're wiser than half of Goldshire, and I'll not ask again. Mind the Stonefields don't try to rope you in either.", fx = { align = { honor = 1 } } },
         { text = "I'll walk the fence for you, Pa. Let them see me.", next = "BACK", reply = "Now there's a stranger after my own heart. Walk slow past their side, and make sure Ma Stonefield's watching.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the boars and keep out of the feud.", next = "BACK", reply = "Fair enough, and I'll thank you for the boars. Keep out of the rest, it's none of yours.", fx = { align = { honor = 1 } } },
         { text = "I'll drive them over to the Stonefield side.", next = "BACK", reply = "Ha! I like that, and the Stonefields would hate it. Send them every pig in the forest, for all I care.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "Your caution is fair. I'll keep away from your vines.", next = "BACK", reply = "That's more courtesy than I expected, and I'll thank you for it. Keep that creature well clear of the trellis.", fx = { align = { light = 1 } } },
         { text = "Fear won't save your vines. Strength will.", next = "BACK", reply = "Strength didn't keep the Defias off my crates, stranger. I'll trust my pitchfork and my own eyes.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Grudges poison the living, Pa. Peace honors your father too.", next = "BACK", reply = "My father's honour is mine to keep, priest, not yours to bargain with. Pray for the Stonefields, if you like.", fx = { align = { light = 1 } } },
         { text = "Your father's name deserves defending. Don't bend, Pa.", next = "BACK", reply = "That's the first sensible word I've had from a priest in years. I'll tell the children you said so.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Then you'll not sit up alone tonight, Pa.", next = "BACK", reply = "You'd sit up with me? Well, I'll not say no, and I'll put the kettle on. Bring your hammer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A pitchfork's a fine guard. You'll manage.", next = "BACK", reply = "I manage, aye, but not by much and not for long. Off you go, then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -164,12 +164,12 @@ P:NPC {
       lines = { { id = "fs_default", text = "It doesn't matter what started it. It's how it's always been, and a man who changes how it's always been had better have a very good reason." } },
       choices = {
         { text = "So you don't know either.", next = "feud_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     feud_know = {
       lines = { { id = "fk_default", text = "I know they're Stonefields and I'm a Maclure, and that's all the knowing I need. Gramma Stonefield could tell you her version, I expect, and every word of it would be wrong." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     feud_bury = {
       lines = {
@@ -177,14 +177,14 @@ P:NPC {
         { id = "fb_escape", when = { questDone = TODO_QUEST("The Escape") },
           text = "You say that like you know something. If you've been carrying notes for my daughter, stranger, I'd sooner not hear it from you, so don't make me ask." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = -1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = -1 } } },
     },
 
     vines = {
       lines = { { id = "v_default", text = "Good grapes and too few hands. Elwynn's young folk have gone for soldiers or adventurers, and the ones who stayed want paying in coin I haven't got." } },
       choices = {
         { text = "I hear Joshua sells the wine.", next = "vines_joshua" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     vines_joshua = {
@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "Does Maybell want the vineyard?", next = "children_maybell" },
         { text = "Billy was blamed for a stolen necklace.", next = "children_billy", when = { any = { { questActive = TODO_QUEST("Lost Necklace") }, { questDone = TODO_QUEST("Lost Necklace") } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     children_maybell = {
@@ -208,19 +208,19 @@ P:NPC {
       choices = {
         { text = "Maybe she should choose for herself.", next = "BACK", reply = "Choose for herself? She's a girl, and girls choose with their hearts and nothing else. I'll do her choosing until she's wiser.", fx = { align = { order = -1 }, affinity = -1, learn = { "maybell_tommy" } } },
         { text = "A father knows best for his daughter.", next = "BACK", reply = "Aye, that's the way of it, and it always was. I'll see her well married, and nowhere near a Stonefield.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     children_billy = {
       lines = { { id = "cb_default", text = "Blamed by the Stonefields, you mean. My boy's no thief; he's only hungry, and there's a difference, though you'd not think so to hear that woman." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     defias = {
       lines = { { id = "d_default", text = "The Defias, thieves in red, cut across the vineyard at night toward the Westfall road. I've a lantern and a stout stick, and they've not touched my grapes yet." } },
       choices = {
         { text = "A stick won't stop them.", next = "BACK", fx = { trait = { cautious = 1 }, learn = { "defias" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
   },
@@ -268,7 +268,7 @@ P:NPC {
         { text = "Water the wine; folk here can't tell Maclure from vinegar.", next = "BACK", reply = "They can, and they'd tell Pa, and I'd never hear the end of it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Peace is worth pouring for, Joshua.", next = "BACK", reply = "Thank you, and I wish more folk felt the same, Pa especially. Have a glass and forget the feud for a moment.", fx = { align = { light = 1 } } },
         { text = "Your father's right to grumble. The Stonefields cause trouble.", next = "BACK", reply = "He'd be glad to hear you say it, so do me a kindness and don't. He's loud enough already.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -289,7 +289,7 @@ P:NPC {
       choices = {
         { text = "A careful hand makes a better vine. Prune it well.", next = "BACK", reply = "That's the whole secret, and I'd not have guessed a druid would say it. Come by at harvest and see.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A vine left wild has its own worth. Harvests aren't everything.", next = "BACK", reply = "They're not everything, I'll grant, but they're what feeds the family. Pa would never forgive a wild vine.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -298,7 +298,7 @@ P:NPC {
       choices = {
         { text = "I'll drink to the ones who didn't come back.", next = "BACK", reply = "I'll pour a glass to that, and one for them besides. Half the lads who bought a bottle on their way to Fargodeep never came back for a second.", fx = { align = { light = 1 } } },
         { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "Then you'll want two bottles, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the boars and leave Pa in peace.", next = "BACK", reply = "That's all I'd ask, and Pa will grumble less for a week. I'd call that a fine trade.", fx = { align = { honor = 1 } } },
         { text = "I'll clear them if he pays, and only then.", next = "BACK", reply = "He'll not pay, I'm afraid, because he thinks the boars are the Stonefields' fault. You'd be waiting a long while.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -319,7 +319,7 @@ P:NPC {
       choices = {
         { text = "I won't lie to your Pa if he asks me.", next = "BACK", reply = "I'd not ask you to lie, only to forget a bit. Pa's got enough to shout about.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe. What Pa doesn't know won't hurt.", next = "BACK", reply = "Thank you, and Billy will thank you too, though he'll never know why. It's better that way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -328,7 +328,7 @@ P:NPC {
       choices = {
         { text = "Your Pa's right. Wine should honour the work behind it.", next = "BACK", reply = "Maybe, and he'd love you for saying it. But a coin from a mage buys the same bread as a coin from a farmer.", fx = { align = { order = 1 } } },
         { text = "Coin is coin, Joshua. Sell to anyone who pays.", next = "BACK", reply = "At last, someone on my side of the table! Pa would call you a merchant too, so take it as a compliment.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "Pride shouldn't stop him asking for help. Tell the Marshal.", next = "BACK", reply = "I've said as much, until I'm blue in the face, and he still won't. Maybe he'd listen to a paladin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your Pa's right. Look after your own.", next = "BACK", reply = "He'd love you for saying it, and so would the Defias. I'll keep an eye out regardless.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -393,7 +393,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Only where the Stonefields are concerned. Ask him about grapes and he's the gentlest man in Elwynn, but mention the farm across the river and he goes red to the ears." } },
       choices = {
         { text = "And you? Do you hate the Stonefields?", next = "pa_you" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pa_you = {
@@ -402,18 +402,18 @@ P:NPC {
       choices = {
         { text = "Then say it to him one day.", next = "BACK", reply = "Maybe one day, when Pa's in a good mood, which I've not seen in years. I'll hold on to the thought.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Wise to keep the peace at home.", next = "BACK", reply = "It is, and I'm good at it by now. Pa shouts, I pour, and the vines don't care.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     buyers = {
       lines = { { id = "b_default", text = "Farley at the Lion's Pride takes a few casks, and travelers on the road take a bottle each. Goldshire drinks more than it admits to, I'll say that." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "lions_pride" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "lions_pride" } } } },
     },
     secret = {
       lines = { { id = "s_default", text = "Know about it? I've watched Maybell slip out to the river every week for a year and covered for her twice, so don't let Pa hear you say their names together." } },
       choices = {
         { text = "Her secret's safe with me.", next = "BACK", fx = { affinity = 2, learn = { "maybell_tommy" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "maybell_tommy" } } },
       },
     },
   },

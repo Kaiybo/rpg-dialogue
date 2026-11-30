@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "sp_default", text = "Patience, mostly, and a little arcane training that I picked up when I was younger and more careless. Spirits are like shy animals: they come closer if you sit very still and don't want anything too obviously." } },
       choices = {
         { text = "And what do you want from them?", next = "speak_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     speak_want = {
@@ -81,36 +81,36 @@ P:NPC {
     },
     speak_end = {
       lines = { { id = "se_default", text = "Volumes, though very little of it would interest a practical person. Old spells, old quarrels, the names of rivers that have changed course since. I write it all down, and someday it will make a very long book that nobody reads." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     spirits = {
       lines = { { id = "sr_default", text = "Highborne in the ruins of Kel'Theril and Mazthoril, who remember the Well and the Queen and can't decide whether they're sorry. A few kaldorei sentinels who never finished their watch. And now and then something older, which I don't call, because it doesn't come when called." } },
       choices = {
         { text = "Something older?", next = "spirits_older" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     spirits_older = {
       lines = { { id = "so_default", text = "I don't know what it is, and I've decided not to find out. There are some doors a sensible man leaves closed, and I like to think I'm sensible, most days." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "highborne" } } } },
     },
 
     book = {
       lines = { { id = "bo_default", text = "Studies in Spirit Speaking, my own humble notes. Gregor Greystone of the Argent Dawn came asking after ways to reach the restless dead, and I lent it to him, because the Dawn has more need of it than my shelf." } },
       choices = {
         { text = "You trust the Argent Dawn?", next = "book_dawn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     book_dawn = {
       lines = { { id = "bd_default", text = "I trust that they mean well, which is not quite the same thing. They want the Scourge's dead freed, and I want the dead to talk, and for now those two wishes walk the same road." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "argent_dawn" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "argent_dawn" } } } },
     },
 
     alone = {
       lines = { { id = "al_default", text = "Because Everlook is very loud, and the dead are very quiet, and it's hard to hear one over the other. The yetis in the hills leave me be, and the goblins only come when they want something, which suits me well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     crossed = {
       lines = { { id = "cr_default", text = "Then you've seen the grey country, and you came back from it. Tell me, when you walked there, did the other spirits speak to you, or only look? I've always wondered whether the newly dead can hear each other." } },
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Don't unfriendly things come in as well?", next = "charms_unfriendly" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     charms_unfriendly = {
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "Has it ever failed?", next = "charms_failed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     charms_failed = {
@@ -142,7 +142,7 @@ P:NPC {
         { id = "b_charms_failed_default", text = "Once, with a Highborne magister who had spent ten thousand years rehearsing a grievance. We parted on poor terms, and I had to buy a new table from the goblins, who charged me for delivery." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rest = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Then you're doing a priest's work, in your way.", next = "BACK", fx = { affinity = 1 } },
         { text = "Or you keep them here to pick their memories.", next = "BACK", reply = "That's a hard thing to say to a man over his own tea, and I can't swear there's nothing in it. I do try to be of use to them first." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forgotten = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a warning.", next = "forgotten_warning" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forgotten_warning = {
@@ -169,7 +169,7 @@ P:NPC {
         { id = "b_forgotten_warning_default", text = "It is one, and I repeat it to myself most evenings. It's the only lesson of theirs I'm quite certain of, and it cost them a continent." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kaldorei = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them Elune's light still falls on Winterspring.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "Where do you find the icecap?", next = "w9_kettle2" },
         { text = "May I have a cup?", next = "w9_kettle2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -262,7 +262,7 @@ P:NPC {
       lines = { { id = "w9_kettle2_d", text = "Along the ridges above the lake, where the snow lies thinnest, though the Winterfall go there too, and lately they are not friendly about sharing. Sit, have a cup, and drink it slowly, because that is half of what makes it work." } },
       choices = {
         { text = "Thank you, Natheril.", next = "BACK", reply = "Elune keep you warm. Come back when the cup is empty." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     village = {
@@ -270,7 +270,7 @@ P:NPC {
       choices = {
         { text = "The dwarves dig where they shouldn't?", next = "village_dwarves" },
         { text = "What does Wynd watch for?", next = "village_wynd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     village_dwarves = {
@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "Old graves should be left alone.", next = "dig_stance" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
     dig_stance = {
@@ -289,12 +289,12 @@ P:NPC {
       choices = {
         { text = "Let the dead keep their own. Leave them buried.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Jaron's right. Knowledge buried is knowledge lost.", next = "BACK", fx = { align = { order = -1 }, learn = { "explorers_league" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     village_wynd = {
       lines = { { id = "vw_default", text = "For whatever the Highborne left behind in Kel'Theril and Mazthoril, and for anyone foolish enough to go looking for it. He doesn't say much to me about it, and I don't ask, because some things are better kept in one head than in two." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "highborne" } } } },
     },
     road = {
       big = true,
@@ -303,34 +303,34 @@ P:NPC {
         { text = "Trust the Timbermaw. Old friends are worth it.", next = "BACK", reply = "You have a kind heart, and the Timbermaw remember kindness for longer than goblins remember a debt. When the snows close the passes, it is their paths that keep us fed.", fx = { align = { order = 1 } } },
         { text = "Buy wherever it's cheapest. Sentiment won't feed anyone.", next = "BACK", reply = "Cheap bread is still bread, I grant you, but the goblins will leave the day the coin runs thin, and the furbolgs will still be here. I would rather owe a friend than a ledger.", fx = { align = { order = -1 } } },
         { text = "Are the Timbermaw ever unfriendly?", next = "road_timbermaw" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     road_timbermaw = {
       lines = { { id = "rt_default", text = "Not to us, not yet, but the Winterfall were Timbermaw cousins once, and look at them now, raving in their camps by the hot springs. Every season I worry that the sickness will climb into the hold too, and every season so far, it hasn't." } },
       choices = {
         { text = "What made the Winterfall sick?", next = "road_winterfall" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "timbermaw" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "timbermaw" } } },
       },
     },
     road_winterfall = {
       lines = { { id = "rw_default", text = "Something foul in what they drink, Donova Snowden says, down at the hot springs, and she'd know better than I would; she's been watching them for months. Whatever it is, it turned gentle folk into raiders in a single winter." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "furbolgs" } } } },
     },
     name = {
       lines = { { id = "na_default", text = "It was my mother's name, and she earned it in Ashenvale, where she could tell you the rain was coming a full day before the clouds knew. I only inherited the name, I'm afraid, and here it never rains at all; it just snows, very patiently, forever." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     advice = {
       lines = { { id = "ad_default", text = "A warm cloak, more water than you think, because snow won't quench you, and something to eat that doesn't freeze solid in your pack. And keep away from the frostsabers' rock in the far north unless you've business with the riders there; the cats don't care for strangers." } },
       choices = {
         { text = "Riders on frostsabers?", next = "advice_riders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     advice_riders = {
       lines = { { id = "ar_default", text = "The Sentinels keep a few at Frostsaber Rock, wild ones tamed slowly over long years, and they only let those who've proven themselves to Darnassus near them. I've seen one up close once, and it looked at me the way I look at a loaf of bread." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
     },
     darnassus = {
       lines = { { id = "dn_default", text = "Then I'm glad, more than I can say. I came north before the new Tree was even planted, so I've only seen it in the Sentinels' stories, and I'd like to think there's a branch on it somewhere that will wait for me." } },
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "What courts were those?", next = "w9_manners2" },
         { text = "Manners can hide a great deal.", next = "w9_manners2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -414,14 +414,14 @@ P:NPC {
       lines = { { id = "w9_manners2_d", text = "Oh, far courts, very old ones, where the lords smile and the servants burn. You wouldn't know them, friend, and I do hope, for your sake, that you never will. *His smile holds a beat too long.*" } },
       choices = {
         { text = "I think I know exactly what you are.", next = "BACK", reply = "Do you? How delightful. Do keep it to yourself a little longer." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_d", text = "Oh, the views, the air, the hot springs, the company of the furbolgs, who have become so lively lately! I find the north very restful, and there are so few people up here to disturb one's work, whatever one's work happens to be." } },
       choices = {
         { text = "The furbolgs are poisoned, not lively.", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why2 = {
@@ -458,7 +458,7 @@ P:NPC {
       choices = {
         { text = "Why count them?", next = "road2" },
         { text = "That sounds like a very lonely hobby.", next = "road2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road2 = {
@@ -470,7 +470,7 @@ P:NPC {
       choices = {
         { text = "Someone is poisoning them on purpose.", next = "winterfall2" },
         { text = "Who carries the barrels?", next = "winterfall2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     winterfall2 = {

@@ -49,7 +49,7 @@ P:NPC {
         { id = "op_raceway_r1", text = "Harmless until a basilisk wanders onto the track, which happens more than they'd like you to know. Still, the crowd seems happy." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     op_raceway_r2 = {
@@ -57,7 +57,7 @@ P:NPC {
         { id = "op_raceway_r2", text = "The salt flats would agree with you, if they could talk. I'm only here for the pay, and for the basilisks, which are honest about what they want." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     op_raceway_r3 = {
@@ -65,7 +65,7 @@ P:NPC {
         { id = "op_raceway_r3", text = "Ha! I hadn't thought of it that way, and I like it. Better they blow up a rocket out here than a town somewhere else." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good reason.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w7_plains3 = {
@@ -117,7 +117,7 @@ P:NPC {
         { id = "w7_plains3_l1", text = "A knack, yes, which I discovered by accident and now cannot be rid of. The goblins call me 'the Brake', because things stop when I arrive, and I have decided to take it as a compliment." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crash = {
@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Walked away, somehow, with no eyebrows and a lot of opinions. Goblins are tougher than they look, and they bounce, which I'd never have believed if I hadn't seen it." } },
       choices = {
         { text = "The gnomes and goblins never seem to stop competing.", next = "rivals" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rivals = {
@@ -141,14 +141,14 @@ P:NPC {
         { text = "What do you make of the raceway yourself?", next = "op_raceway" },
         { text = "Competition drives them to build better things.", next = "BACK", reply = "Better and faster and louder, yes, and I keep counting the pieces they leave on the flats, so I'm not sure what better means.", fx = { align = { order = -1 }, learn = { "mirage_raceway" } } },
         { text = "Someone should set rules before somebody dies.", next = "BACK", reply = "I have said so, gently, and they nodded and built a faster car, so I walk the track a little earlier each morning.", fx = { affinity = 1, align = { order = 1 }, learn = { "mirage_raceway" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "mirage_raceway" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "mirage_raceway" } } },
       },
     },
     beasts = {
       lines = { { id = "b_default", text = "I've been trying to work that out since I came. The salt crystals in the flats get into everything, the water, the plants, the basilisks' hides, and the beasts here grow harder and bigger than any the Earth Mother raised in Mulgore." } },
       choices = {
         { text = "That's worth studying.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "Coin is coin. Smart choice.", next = "BACK", reply = "It keeps me fed, and the goblins pay on time, which is more than I can say for some hunts I have walked.", fx = { align = { honor = -1 } } },
         { text = "Your people might need that skill more.", next = "BACK", reply = "Perhaps they might, and the thought follows me across the flats every evening, so I will not tell you that you are wrong.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     track = {

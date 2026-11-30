@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "Could the city not make more looms?", next = "shortage_looms" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     shortage_looms = {
@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the war comes first.", next = "shortage_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shortage_war = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "The bow matters more than the loom.", next = "BACK", reply = "Perhaps it does, friend, until the archer bleeds and there is nothing to bind the wound with. Then the loom matters very much indeed.", fx = { align = { order = 1 } } },
         { text = "Your work is as brave as theirs.", next = "BACK", reply = "That is kinder than most say, and I will carry it with me to the next bale of linen. Brave is a big word for counting bandages, but I thank you for it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
 
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone must stand in the worst of it.", next = "where_worst" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     where_worst = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "That's reason enough for me.", next = "BACK", reply = "Then Elune keep you, and keep whoever ends up wrapped in the cloth you bring. Ashenvale will be a little warmer for it.", fx = { align = { light = 1 } } },
         { text = "Gratitude won't pay for my repairs.", next = "BACK", reply = "No, it won't, and I would never pretend otherwise to you. But a good name opens doors in Darnassus that gold never could, and those doors lead to better work.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tailor_r = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Mathiel on the Warrior's Terrace would argue with you.", next = "BACK",
           reply = "He would, cheerfully and at length, and then he'd write a letter to a dwarf about it. Mathiel trusts everyone, which is a fine quality in a smith and a poor one in a quartermaster." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuman_r = {
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "That's all I ask, quartermaster.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuman_fail = {
@@ -214,7 +214,7 @@ P:NPC {
         { id = "xf_default", text = "Fine words, friend, and Stormwind's envoys say them better every season. Bring me cloth for a while, and we'll see what the words weigh." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
         { text = "Good day, quartermaster.", next = "END" },
       },
     },
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps there isn't one.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xsoft_r = {
@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "Progress, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

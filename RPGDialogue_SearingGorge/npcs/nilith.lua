@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Doesn't Vizzklick ask where it comes from?", next = "w9_buy2" },
         { text = "That's dishonest.", next = "w9_buy2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "w9_buy2_d", text = "Vizzklick knows exactly where it comes from, which is why he pays without haggling and why he never sends anyone else to find me. A good buyer protects his supplier, and a good supplier keeps her spiders alive, and everyone else can believe what they like." } },
       choices = {
         { text = "A sensible arrangement.", next = "BACK", reply = "It is. I like sensible people, which is why you're still here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Why coddle the spiders? Just take the silk.", next = "silk_poach" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     silk_poach = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Poachers knew the risk. Their deaths are on them.", next = "BACK", reply = "They knew it and came anyway, so I'll waste no tears, and I'm glad you won't either. The northern nests are spinning again already.", fx = { align = { light = -1 } } },
         { text = "Killing men over thread is too much.", next = "BACK", reply = "Too much for you, perhaps, and I'll not ask you to like it. They were killing the spiders for less.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do you care about traders?", next = "market_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     market_why = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "An honest trade deserves protecting.", next = "BACK", reply = "It does, and I'm glad someone outside the trade understands it. Vizzklick will drink to you.", fx = { align = { order = 1 } } },
         { text = "Honest? You're just clearing out rivals.", next = "BACK", reply = "Rivals who sell to the Dark Iron, yes, and I'll not apologise for it. Think what you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -137,14 +137,14 @@ P:NPC {
       },
       choices = {
         { text = "A demon seems a dangerous thing to keep.", next = "raze_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     raze_danger = {
       lines = {
         { id = "rd_default", text = "Everything worth keeping is dangerous, including shadow silk, which will cut your fingers to ribbons if you hurry. Raze knows who holds his leash, and I never forget it, which is the whole of the trick." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     camp = {
@@ -153,14 +153,14 @@ P:NPC {
       },
       choices = {
         { text = "Don't you fear what's inside the mountain?", next = "camp_fear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     camp_fear = {
       lines = {
         { id = "cf_default", text = "Fear is wasted effort when you can't change a thing. The Dark Iron called something out of the fire in there long ago, and if it ever cared about my tent, Raze and I would be ash before we noticed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     xtailor = {
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn them, a stitch at a time.", next = "BACK", reply = "That's the only way it's ever learned, and I'll respect you for trying. Come back when your fingers bleed.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Craft should be shared, not hoarded.", next = "BACK", reply = "Shared with whom, the poachers? My craft keeps me alive, and I'll keep it close.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Power is for using. I'd bind one too.", next = "BACK", reply = "Then mind the circle, and your patience, because he'll test both every morning. If it goes wrong, I won't be the one sweeping up your ashes.", fx = { align = { light = -1 } } },
         { text = "Some powers are best left uncalled.", next = "BACK", reply = "Some are, and I'll not argue with you. But someone has to keep the gorge's beasts in line, and mine is very good at it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

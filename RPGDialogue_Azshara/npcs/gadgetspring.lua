@@ -61,14 +61,14 @@ P:NPC {
       lines = { { id = "be_default", text = "Blimo wanted somewhere quiet after Gnomeregan, and I wanted somewhere I could test a rocket without the neighbors complaining. There aren't any neighbors here, unless you count the giants, and the giants have never once complained about the noise." } },
       choices = {
         { text = "You fled Gnomeregan?", next = "beach_gnomer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     beach_gnomer = {
       lines = { { id = "bg_default", text = "Before the end, thankfully, on one of the last carts to Ironforge. We didn't like Ironforge much, all that stone, so we kept going until we found sand. I miss the old workshops, but I don't miss the trogg-shaped things in them now." } },
       choices = {
         { text = "Do you think Gnomeregan can be taken back?", next = "gnomer_back" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     gnomer_back = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Gnomeregan is your home. Take it back.", next = "BACK", fx = { align = { order = 1 }, learn = { "gnomeregan" } } },
         { text = "Build something new. Let the old city go.", next = "BACK", fx = { align = { order = -1 }, learn = { "gnomeregan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     naga = {
@@ -87,30 +87,30 @@ P:NPC {
         { text = "Blimo's right. Move somewhere safe.", next = "BACK", reply = "Oh, he'd love to hear you say that, dear, and he'll never let me forget it. But I've put too much powder in that porch to leave it now.", fx = { align = { order = 1 } } },
         { text = "Stay. It's your home, so defend it.", next = "BACK", reply = "That's what I keep telling him, dear, and now I've got a witness! Blasting powder and a stubborn wife, that's the best defence there is.", fx = { align = { order = -1 } } },
         { text = "The porch is rigged with powder?", next = "porch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     porch = {
       lines = { { id = "po_default", text = "Three charges under the boards, a tripwire on the steps and a lever by the kitchen door, all perfectly safe so long as nobody leans on the lever. Blimo leans on everything, so I've painted it bright red and put a little sign on it." } },
       choices = {
         { text = "Has it ever gone off?", next = "porch_off" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     porch_off = {
       lines = { { id = "pf_default", text = "Once, and only a little, and it wasn't the naga, it was a crab. A very large crab, mind you, and it had it coming, and Blimo was only singed on one side, which he says he doesn't mind, though he does mention it rather often." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     rocket = {
       lines = { { id = "ro_default", text = "Every week the weather allows! I'm building a little rocket to carry letters across the bay, so we wouldn't have to wait for a ship to bring word from Ratchet. So far, I've sent four letters, and the fish have read all of them." } },
       choices = {
         { text = "Who are the letters to?", next = "rocket_letters" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rocket_letters = {
       lines = { { id = "rl_default", text = "My cousins in Tinker Town, mostly, and an order for more tubes from a supplier in Booty Bay who owes me money. If one ever arrives, I'll know my sums were right, and if none do, at least the fish are well informed about the price of tubes." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     tinkertown = {
       lines = { { id = "tt_default", text = "Oh, tell me everything, is it still noisy? Is the tram still running? Blimo's sister lives there, under the big gear, and she writes that it's crowded and smells of oil and everyone's terribly sad, and that she wouldn't live anywhere else." } },
@@ -121,7 +121,7 @@ P:NPC {
     },
     schematic = {
       lines = { { id = "sc_default", text = "A self-heating kettle, so Blimo stops complaining about the stove, and it's very nearly finished, except for the bit where it gets hot all at once instead of slowly. The goblins would sell it as a bomb, but I'm a gnome, so it's a kettle." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
     },
     w_best = {
       lines = {
@@ -221,50 +221,50 @@ P:NPC {
         { text = "Tell her you're leaving. Your safety matters too.", next = "BACK", reply = "I couldn't, not really, she'd be all alone with the naga and her powder. But it's kind of you to think of me.", fx = { align = { honor = -1 } } },
         { text = "Stay with her. That's what marriage is.", next = "BACK", reply = "That's what I keep telling myself, every morning when I count the naga. It helps, a little.", fx = { align = { honor = 1 } } },
         { text = "Why Ratchet, of all places?", next = "ratchet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ratchet = {
       lines = { { id = "ra_default", text = "Because it has a dock, and a bank, and a great many goblins with guns who'd rather shoot pirates than customers. Nobody in Ratchet keeps blasting powder under the porch, or if they do, they're polite enough not to tell you about it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "ratchet" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "ratchet" } } } },
     },
     cliffs = {
       lines = { { id = "cl_default", text = "Giants, mostly, the big blue cliff walkers, who stomp about and don't seem to notice us at all. Jubie says they're harmless. I've noticed she says that from upstairs, though, where the windows are higher." } },
       choices = {
         { text = "Do the giants ever come close?", next = "cliffs_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cliffs_close = {
       lines = { { id = "cc_default", text = "One did, last spring, and picked up our rain barrel and looked into it for a very long time. Then it put it down, quite gently, and walked off. I didn't sleep for a week." } },
       choices = {
         { text = "What do you think it was looking for?", next = "cliffs_why" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
     cliffs_why = {
       lines = { { id = "cw_default", text = "Jubie thinks it was thirsty. I think it was looking for a gnome, and decided the barrel didn't have one in it, and I've kept a lid on that barrel ever since, just in case it comes back to check." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     count = {
       lines = { { id = "co_default", text = "From the upstairs window, with Jubie's spyglass, while she's still asleep. Yesterday there were eleven by the wreck and three in the shallows, and the day before there were twelve, so either one went home or one is hiding, and I'd very much like to know which." } },
       choices = {
         { text = "Eleven is fewer. That's good news, surely.", next = "count_good" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     count_good = {
       lines = { { id = "cg_default", text = "That's exactly what Jubie said, and then she went back to sleep. I wrote it in the book, though; I write every morning's number in the book, so that if we're ever eaten, someone will at least know it was coming." } },
       choices = {
         { text = "That's very sensible, Blimo.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     meet = {
       lines = { { id = "me_default", text = "In Gnomeregan, at a lecture on pressure valves, which she interrupted to say the lecturer was wrong, and she was, and the valve proved it a moment later. I was sitting in the front row, and she helped me put my eyebrows out, and that was that." } },
       choices = {
         { text = "That's oddly romantic.", next = "meet_after" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     meet_after = {
@@ -273,7 +273,7 @@ P:NPC {
     },
     fishing = {
       lines = { { id = "fi_default", text = "Bright lures in the morning and dull ones at dusk, and never fish near the wreck, because something down there takes the line and the rod and very nearly the fisherman. I sell the bright ones and the dull ones, and I'd sell a longer rod if I had one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     w_miss = {
       lines = {

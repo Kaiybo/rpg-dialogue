@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you lose anyone in Gnomeregan?", next = "y_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_lost = {
@@ -206,7 +206,7 @@ P:NPC {
         { id = "y_y_lost_v0", when = { race = "Gnome" }, text = "A few, as I expect you did. My supervisor, Mister Cogsworth, who hummed while he worked. It's easier not to think about it in the sun." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_visit = {
@@ -214,7 +214,7 @@ P:NPC {
         { id = "y_y_visit", text = "A goblin from Gadgetzan came out once in a little rowboat, to tell me I owed a mooring fee for the island. I told him I hadn't moored anything, I'd swum. He went away very confused, and I've not seen him since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_back = {
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "Go back. Your people need you.", next = "BACK", reply = "Oh, I know, I know. I'll go. Soon. After the tide turns. Or the next one.", fx = { align = { honor = 1 } } },
         { text = "Rest. You've earned it.", next = "BACK", reply = "Thank you! That's what I keep telling myself. It's lovely to hear it from someone else.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "Two degrees? I thought you were resting.", next = "w9_eat2" },
         { text = "Sounds like a good life.", next = "w9_eat2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -264,23 +264,23 @@ P:NPC {
       lines = { { id = "w9_eat2_d", text = "I am resting, I promise! I just rest more precisely than most people. Besides, if I let the grill wander about, the crab comes out like boot leather, and nobody swims all the way out here for boot leather." } },
       choices = {
         { text = "I'd swim out for good crab.", next = "BACK", reply = "Then you're welcome any time! Bring your own plate, though." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     island = {
       lines = { { id = "i_default", text = "I took measurements, naturally. It has the most hours of sunlight on the coast, a steady breeze off the water, and it's exactly far enough from Steamwheedle Port that no goblin has rowed out to sell me a parasol." } },
       choices = {
         { text = "You measured before lying down?", next = "measured" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     measured = {
       lines = { { id = "m_default", text = "Well, I'm on holiday, not a barbarian! I tested four beaches and two sandbars first, and kept a chart, and I'll admit that working it all out was the most fun I'd had in years, which rather worried me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     danger = {
       lines = { { id = "d_default", text = "There are pirates down the shore and sea turtles a good deal bigger than I am in the shallows, but neither has shown the slightest interest in one small gnome. I think I simply don't look profitable, and I mean to keep it that way." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     work = {
       lines = { { id = "w_default", text = "Not the valves, no, though I do catch myself timing the waves and working out the average. I expect I'll go back to a workbench one day, when I've finished being warm, and I estimate that at another two or three years." } },

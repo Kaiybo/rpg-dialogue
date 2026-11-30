@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Does she ever go up there?", next = "d2_ruin2" },
         { text = "A wise choice, I'd say.", next = "d2_ruin2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_ruin2 = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "And when the hold slips?", next = "d2_ogres2" },
         { text = "Ogres make poor allies.", next = "d2_ogres2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_ogres2 = {
@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "That's almost a joke, Sharlindra.", next = "BACK", reply = "It was entirely a joke. Do not expect another." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d2_mind = {
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "That difference matters.", next = "BACK", reply = "To you. To the ogre, I suspect it is much the same." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "A relic from the ruins of Alterac, small and plain, and it lets the one who wears it shrug off any will laid upon his own. The Dark Lady wants it for reasons that are hers, and I will tell you only that she wants it badly." } },
       choices = {
         { text = "Couldn't someone use it against her?", next = "crown2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     crown2 = {
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "mu_default", text = "The chieftain of the Crushridge ogres, whom we bound to our service and sent to fetch the crown from Alterac. He's an irritant now, and my lieutenant Melisara will deal with him quickly, thoroughly, and without incident." } },
       choices = {
         { text = "You possessed an ogre warband?", next = "possession" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     possession = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Bending the will of brutes serves the Dark Lady well.", next = "BACK", reply = "It does, and the ogres have never been more useful. The Dark Lady rewards results, and that was a very good result.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Possession is a cruelty, even done to ogres.", next = "BACK", reply = "Perhaps it is, but so was the plague, and nobody offered us a choice in it either. I'll not lose sleep over ogres.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     counsel = {
@@ -135,12 +135,12 @@ P:NPC {
       choices = {
         { text = "Loyalty like that is rare. She's lucky to have it.", next = "BACK", reply = "She is, and she knows it, which is why I'm still standing beside her. Mind your own face when you go before her.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Someone should be watching your face too, Sharlindra.", next = "BACK", reply = "Someone does, every day, and she's very good at it. I've nothing to hide from my queen.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     melisara = {
       lines = { { id = "me_default", text = "My lieutenant, at Tarren Mill, among the Deathguard. She has even less patience than I do, so don't waste her time with questions when you arrive." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     banshee = {
       lines = { { id = "ba_default", text = "The body was taken from me, and what remained was made into a weapon, so I became one. When the Dark Lady broke free, she gave the banshees back our minds, and nothing else she could have given would have meant as much." } },
@@ -213,7 +213,7 @@ P:NPC {
       lines = { { id = "jo_default", text = "Because the city needed mapmakers more than readers, and someone in the Overseer's office looked at my old trade and wrote cartographer. I copied deeds and charters in Lordaeron, which is close enough to maps for a clerk, apparently." } },
       choices = {
         { text = "Are the maps any use?", next = "maps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     maps = {
@@ -226,14 +226,14 @@ P:NPC {
       choices = {
         { text = "Necromancy's history should be studied, not hidden.", next = "BACK", reply = "At last, a customer with taste. If you ever find such a book, bring it here before the Society hears of it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Some books deserved burning, Jorah.", next = "BACK", reply = "Some did, and the living burned them anyway, along with a great many that didn't. I'll mourn the rest without you.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tome = {
       lines = { { id = "to_default", text = "The Tome of the Cabal was written by the first warlocks to summon a felhunter unaided, and it was once kept in Lordaeron's own library. Someone vandalized it and tore out nearly half its pages, which is a crime I can barely bring myself to speak of." } },
       choices = {
         { text = "Who holds the missing pages now? I want them.", next = "tome2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     tome2 = {
@@ -242,20 +242,20 @@ P:NPC {
     },
     strahad = {
       lines = { { id = "st_default", text = "Strahad Farsan, who trains warlocks down in Ratchet, writes to me now and then, and his letters are the best reading I get. I've hinted that he might send me a copy of the tome when he's finished with it, and I'll keep hinting." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     shelf = {
       lines = { { id = "sh_default", text = "Forty-one, if you leave out ledgers and the Apothecary Society's locked cases. There are gazetteers, a herbal, a history of the Arathi kings with the last chapters missing, and a book of Lordaeron's inn signs, which I've come to love." } },
       choices = {
         { text = "A book of inn signs?", next = "shelf2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shelf2 = {
       lines = { { id = "sh2_default", text = "Every one in the kingdom, drawn by a tax assessor who plainly enjoyed his rounds. The Gallows' End in Brill is in it, and when I showed the page to Innkeeper Renee up there, she stood and looked at it for a good long while." } },
       choices = {
         { text = "That's worth more than a map.", next = "BACK", reply = "It is the only true map I own. It shows where people were glad to stop.", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     readers = {
@@ -263,14 +263,14 @@ P:NPC {
       choices = {
         { text = "The Shepherdess of Darrowmere?", next = "readers2", when = { heardLine = "uc_faith_duggins.sy3_default" } },
         { text = "Why ruined?", next = "readers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     readers2 = {
       lines = { { id = "rd2_default", text = "It stops at the top of a page, in the middle of a storm, with the shepherdess on the wrong side of the lake. I have three theories about the ending, and Mistress Duggins says all three are sentimental, which I take to mean she hopes one is right." } },
       choices = {
         { text = "Which theory do you favour?", next = "BACK", reply = "That she rows across. I can't prove it, but I'm a man who needs somebody to have made it over that lake." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wrong = {
@@ -278,14 +278,14 @@ P:NPC {
       choices = {
         { text = "The road through Hillsbrad is half graves now.", next = "wrong2" },
         { text = "Desolace isn't empty. It's crowded with bones.", next = "wrong2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wrong2 = {
       lines = { { id = "wr2_default", text = "There, you see, no map would ever say so! A line and a name, that's all the sheet would give it. I'll set down your words tonight under your own name, {name}, and that's the first true page this desk has produced." } },
       choices = {
         { text = "I'll bring you more when I've seen more.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

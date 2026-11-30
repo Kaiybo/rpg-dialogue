@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Doesn't it bother you, watching your work crumble?", next = "librarian_crumble" },
         { text = "Do you know Milton Sheaf at the Royal Library?", next = "milton" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     librarian_crumble = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Knowledge should be kept, Adair, not spent.", next = "librarian_kept", fx = { align = { order = 1 } } },
         { text = "Knowledge that's never used is just paper.", next = "librarian_used", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     librarian_kept = {
@@ -97,14 +97,14 @@ P:NPC {
       },
       choices = {
         { text = "May I see the master copies?", next = "masters" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     librarian_used = {
       lines = {
         { id = "lu_default", text = "That's very nearly what I tell myself at midnight with cramp in my hand. It sounds better coming from someone else, so thank you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     masters = {
       lines = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. I'd rather they stayed safe.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     milton = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's right?", next = "milton_right" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     milton_right = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Milton's right. Books belong on shelves.", next = "BACK", reply = "He'll be delighted to hear it, and insufferable at supper. Do me the kindness of not telling him which of us you sided with.", fx = { align = { order = 1 } } },
         { text = "You're right. Learning is for living people.", next = "BACK", reply = "Thank you, and I'll quote you at Milton next week, though he'll only say the living ought to read more carefully before they cast.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -145,7 +145,7 @@ P:NPC {
         { text = "Which scroll should I buy?", next = "scrolls_which" },
         { text = "Can anyone write one?", next = "scrolls_anyone" },
         { text = "Has one ever gone wrong?", next = "scrolls_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     scrolls_which = {
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll see what you have.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     scrolls_anyone = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "Then the craft should stay with trained masters.", next = "scrolls_guild", fx = { align = { order = 1 } } },
         { text = "Then teach more people. Fifteen years is too long.", next = "scrolls_guild", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scrolls_guild = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "She's lucky to have you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     scrolls_wrong = {
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine story. Is it true?", next = "scrolls_true" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scrolls_true = {
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Why leave Dalaran?", next = "dalaran_why" },
         { text = "What was the Citadel's library like?", next = "dalaran_library" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dalaran_why = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "Stormwind's lucky you stayed.", next = "BACK", fx = { affinity = 1 } },
         { text = "Do you ever regret it?", next = "dalaran_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dalaran_regret = {
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Work is a good way to grieve.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dalaran_library = {
@@ -234,14 +234,14 @@ P:NPC {
       choices = {
         { text = "Every book deserves keeping, even dangerous ones.", next = "dalaran_danger", fx = { align = { light = -1 } } },
         { text = "Some knowledge should be burned, and rightly.", next = "dalaran_danger", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dalaran_danger = {
       lines = {
         { id = "dd_default", text = "I've gone back and forth on that all my life. I've copied things I wish I hadn't understood, and I've seen books burned that would have saved lives. I suppose that's why I settled on scrolls. They burn themselves, and nobody has to decide." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     quarter = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "What goes on in the Slaughtered Lamb?", next = "lamb" },
         { text = "Who are your neighbours?", next = "neighbours" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lamb = {
@@ -262,14 +262,14 @@ P:NPC {
       choices = {
         { text = "The city should shut that cellar down.", next = "lamb_shut", fx = { align = { light = 1 } } },
         { text = "Better they're watched in the city than hidden outside it.", next = "lamb_shut", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lamb_shut = {
       lines = {
         { id = "ls_default", text = "Perhaps. I'm only a scribe; I sell paper to anyone who can read and doesn't threaten me. But I've started sealing my door with a scroll of my own at night, and I'd not have done that ten years ago." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     neighbours = {
       lines = {
@@ -277,7 +277,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the cat have a name?", next = "cat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cat = {
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "Footnote is the best name.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -302,11 +302,11 @@ P:NPC {
     },
     xdalaran_back = {
       lines = { { id = "xdb_default", text = "We will. And when we do, you'll show me where they put the new stacks, and I'll pretend I'm not crying." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xdalaran_secrets = {
       lines = { { id = "xds_default", text = "They kept secrets, and they kept order, and I've never been sure where one stopped and the other started. A scribe sees the pages, not the hands that lock them away." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     xwarlock = {

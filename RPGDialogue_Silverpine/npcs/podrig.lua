@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Never drawn it in a fight?", next = "w3_never" },
         { text = "A clean blade is a well-kept one.", next = "BACK", reply = "Exactly so. The High Executor says I ought to be ashamed, and I've noted his opinion in the margin." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_never = {
@@ -134,14 +134,14 @@ P:NPC {
       lines = { { id = "sh_default", text = "Because a Deathguard who falls in Silverpine falls with his sword in his hand, and nobody goes back for the sword. I'd send for the soldiers too, if anybody were taking orders for those." } },
       choices = {
         { text = "Someone must be supplying you.", next = "short_supply" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     short_supply = {
       lines = { { id = "ss_default", text = "Gordon Wendham in the Undercity, who sells weapons and keeps his own accounts nearly as well as I keep mine. Karos Razok's bats carry the orders up and the crates back, when the bats are in a mood to fly." } },
       choices = {
         { text = "And if the order goes astray?", next = "short_astray" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     short_astray = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Careful work saves lives. I'll treat it that way.", next = "BACK", reply = "Thank you, truly. You've no idea how rare that is out here, or how few letters I'll have to write.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Patrols should scavenge what they need. Less paper.", next = "BACK", reply = "Less paper and more dead patrols, you mean. I'll keep my ledgers, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -158,14 +158,14 @@ P:NPC {
       lines = { { id = "wo_default", text = "Scourge, and worse, as the High Executor puts it. Worgen out of Pyrewood, the Dalaran wizards behind their wall at Ambermill, and gnolls in the southern hills who'll take a sword just to have something shiny." } },
       choices = {
         { text = "I'd guess the worgen are the worst.", next = "woods_worst" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     woods_worst = {
       lines = { { id = "ww_default", text = "The worgen, by my figures. Gnolls take swords, but worgen take the whole patrol, and the ledger can't account for what it never sees come back." } },
       choices = {
         { text = "I'll bring back what I can find.", next = "BACK", fx = { affinity = 1, learn = { "worgen" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -173,14 +173,14 @@ P:NPC {
       lines = { { id = "le_default", text = "Enjoy is a strong word, but I'll admit I'm better at it than I ever was at fighting. When I was alive I couldn't keep a purse straight, and now I can tell you how many arrows are in that barrel without looking." } },
       choices = {
         { text = "How many, then?", next = "ledger_arrows" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ledger_arrows = {
       lines = { { id = "la_default", text = "Two hundred and eleven, and one of them's bent, which I'll be raising with the fletcher. Don't look so impressed; it's only arithmetic." } },
       choices = {
         { text = "I'm impressed anyway.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -188,7 +188,7 @@ P:NPC {
       lines = { { id = "li_default", text = "I do, and it's longer than I'd like. If you come across a Deathguard blade in the woods, with the Sepulcher's mark on the hilt, I'd be grateful to know where it fell, even if you can't carry it home." } },
       choices = {
         { text = "I'll keep an eye out for the mark.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "It is romantic.", next = "romantic" },
         { text = "It sounds exhausting.", next = "exhausting" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     romantic = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Love that waits is worth more than gold.", next = "BACK", reply = "Is it? I'll remind myself of that the next time he oversleeps by a century. You're kind to say it.", fx = { align = { order = 1 } } },
         { text = "Life is short. Go and drag him here yourself.", next = "BACK", reply = "Ha! If I could drag a druid out of the Dream, I'd have done it long ago. But I like the way you think.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     exhausting = {
@@ -90,12 +90,12 @@ P:NPC {
       choices = {
         { text = "Can anything wake him?", next = "horn" },
         { text = "Is the Dream dangerous?", next = "dream_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     horn = {
       lines = { { id = "ho_default", text = "There's a horn of awakening, which the Circle uses for exactly this sort of trouble. Blow it near him and he'll wake, for a while, and you'll have to blow it again before the next bend in the road." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dream_danger = {
       lines = { { id = "dd_default", text = "He says it's beautiful and he won't say more, and when I ask, he goes quiet in a way I don't like. I think he saw something there that frightened him, and I think he's sleeping to look at it again." } },
@@ -109,29 +109,29 @@ P:NPC {
       lines = { { id = "au_default", text = "Of course he did, because that's where we lived when he went to sleep, and he's forgotten I wrote to him that I'd moved. The Sentinels sent me down to the Post with the supplies, and I left word in Auberdine, and he left the letter unread in his pack, I expect." } },
       choices = {
         { text = "Should I tell him?", next = "au_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     au_tell = {
       lines = { { id = "at_default", text = "Bring him here and he'll find out. I'd like to see his face when he understands he's walked twice as far as he needed to." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     post = {
       lines = { { id = "po_default", text = "It's a watch post on the edge of the forest, with Delgren the Purifier and his paladins, a few Sentinels, and more orc scouts in the trees than anyone likes to count. It's not a home, but the moon comes up beautifully over the hills, and I watch it every night." } },
       choices = {
         { text = "What do you make of Delgren?", next = "delgren" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     delgren = {
       lines = { { id = "de_default", text = "He's earnest, young and very human, and he prays out loud, which none of us are used to. But he stands his watch without complaining, and he never once told me how lucky I am to love a druid." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     after = {
       lines = { { id = "af_default", text = "He woke up properly this morning and looked at me as if no time had passed, and asked if I'd waited long. I told him no, which is the first lie I've ever told him, and I think he knew." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     w_now = {
       lines = {
@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "we_default", text = "It is, and it frightens me a little to say so aloud. The streams to the west run past the furbolg villages and come out tasting of something sour, and the ones to the east run past the orcs' saws. This one comes up from under the hill, where nothing has touched it yet." } },
       choices = {
         { text = "What would you do if it soured too?", next = "well2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     well2 = {
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "The Sentinels will keep it clean. Trust them.", next = "BACK", reply = "I do trust them, I do! They're so serious about everything, and this is worth being serious about.", fx = { align = { order = 1 } } },
         { text = "Don't wait for rescue. Learn to guard it yourself.", next = "BACK", reply = "With what, my spear? I suppose I could be fierce, if I practised. I'll frown at the frogs and see how it goes.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Why does Raene want it?", next = "raene" },
         { text = "Should it be put back together at all?", next = "rod_should" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rod_should = {
@@ -259,19 +259,19 @@ P:NPC {
       choices = {
         { text = "Dartol's friends hid it for a reason. Be careful.", next = "BACK", reply = "I will, I promise, and I'll watch it closely. Dartol's friends weren't fools.", fx = { align = { order = 1 } } },
         { text = "A tool that saves lives should be used.", next = "BACK", reply = "That's what I keep telling myself, and it helps to hear it from someone else. Raene's people need every chance.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     raene = {
       lines = { { id = "ra_default", text = "She'd have to tell you herself, she keeps her plans close. But she's fighting the furbolgs and the corruption both, and I think she wants to look at the sickness from the inside." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     treants = {
       lines = { { id = "tr_default", text = "They were Dartol's friends, tending this part of the forest, and now they're twisted and angry and they don't know me any more. One of them held the key to the rod's chest, and you'll have to take it from him." } },
       choices = {
         { text = "I'll be as gentle as I can.", next = "treants_gentle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     treants_gentle = {
@@ -284,14 +284,14 @@ P:NPC {
 
     dordanil = {
       lines = { { id = "do_default", text = "They took the last piece of the rod to keep it safe, in their barrow den east of the road toward the Barrens. Something killed them, not long ago, and I cannot bear to think on it, so I'll only say be careful there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     cenarius = {
       lines = { { id = "ce_default", text = "All the dryads are, and the keepers of the grove are his sons. I've only seen him once, from very far away, and he was so tall that the trees seemed to bow to him, though maybe they were only bending in the wind." } },
       choices = {
         { text = "That must have been something to see.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "cenarion_circle" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_leave = {
@@ -396,22 +396,22 @@ P:NPC {
       lines = { { id = "an_default", text = "We grew up in these woods together, if dryads grow up at all. She was always the brave one and I was always the one telling her not to be, and she never listened, not once." } },
       choices = {
         { text = "I'm sorry for your loss.", next = "anilia_sorry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     anilia_sorry = {
       lines = { { id = "as_default", text = "Thank you. I'm not used to being sad, it isn't really what dryads are made for, so I keep turning it into being angry instead, because I know how to do that." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
     branch = {
       lines = { { id = "br_default", text = "It's a branch from the Lord of the Forest himself, given to the dryads to keep, and it holds a little of his strength. In a satyr's hands it could poison a whole grove, which is why Anilia went after it alone." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
 
     satyr = {
       lines = { { id = "sa_default", text = "They were elves once, Azshara's people, and now they're horns and hooves and hate. They foul the moonwells and they laugh while they do it, and I've never heard a sound I hated more." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
     },
 
     help = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "It counts. Every one stopped saves a life.", next = "BACK", reply = "It does, doesn't it? Thank you, I needed to hear someone say it.", fx = { align = { light = -1 } } },
         { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "I know, and I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shrine = {
@@ -427,7 +427,7 @@ P:NPC {
       choices = {
         { text = "Do the wisps talk to you?", next = "shrine2" },
         { text = "Aessina woke the whole forest? That's quite a tale.", next = "shrine2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     shrine2 = {
@@ -439,7 +439,7 @@ P:NPC {
       choices = {
         { text = "Do you ever go into Astranaar?", next = "raene2" },
         { text = "She's carrying a lot, keeping that town safe.", next = "raene2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     raene2 = {
@@ -508,7 +508,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "It is, isn't it? I keep meaning to move it up the slope, but then I couldn't see the towers at low tide, and I'd miss the one hour a day when the ruins show themselves. So I sleep lightly and I keep my boots on." } },
       choices = {
         { text = "Does anyone know you're out here?", next = "camp2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     camp2 = {
@@ -516,14 +516,14 @@ P:NPC {
       choices = {
         { text = "Go back to Astranaar. No relic is worth dying for.", next = "BACK", reply = "You're very sensible, and so is Raene, and I'm going to ignore you both. But I'll move the tent a little, I promise.", fx = { align = { order = 1 } } },
         { text = "Stay. Nobody found anything by playing safe.", next = "BACK", reply = "That's what I tell the scout every time! She doesn't laugh either.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xm_default", text = "Do you? Then look at this, look, just here under the base, where the stone is a different colour. It isn't a lock for a key at all, it's a lock for a particular enchantment, and the Ring of Zoram carries that enchantment the way a seal carries a crest." } },
       choices = {
         { text = "Then what's inside was meant for one owner.", next = "xmage2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage2 = {
@@ -534,7 +534,7 @@ P:NPC {
       lines = { { id = "xdw_default", text = "They would, and they'd have forty diggers and a brass band on this beach by the next tide. Please, I beg you, let me finish first. I'll write to Ironforge myself once I've opened it, and I'll even spell the League's name correctly." } },
       choices = {
         { text = "Your secret's safe. For now.", next = "BACK", reply = "For now is all I need. Thank you, truly.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -571,19 +571,19 @@ P:NPC {
       lines = { { id = "zo_default", text = "It was a Highborne city on this coast, before the Sundering, and a grand one by the look of what's left. When the Well was destroyed the sea came in and swallowed it, and you can still see the tops of its towers at low tide." } },
       choices = {
         { text = "And the naga live there now?", next = "naga" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     naga = {
       lines = { { id = "na_default", text = "They seem to think it's theirs, and perhaps it is, if the stories are true and some of them were Highborne once. I find that a very uncomfortable thought, and I try not to have it when I'm out in the boat." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "highborne" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "highborne" } } } },
     },
 
     statuette = {
       lines = { { id = "st_default", text = "It has a lock in it, a tiny one, made by someone who didn't want it opened by just anyone. Whatever the Highborne thought worth hiding inside a statue, I want to know what it is." } },
       choices = {
         { text = "Some things were hidden for good reason.", next = "st_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     st_stance = {
@@ -596,14 +596,14 @@ P:NPC {
 
     ruuzel = {
       lines = { { id = "ru_default", text = "She's the naga who leads the raiders on the strand, and the one who found the Ring of Zoram before I could. The ring was the key to the statuette all along, which I'd have known sooner if I'd read more carefully." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     risk = {
       lines = { { id = "ri_default", text = "Because if nobody does, the sea keeps them, and the naga keep them, and everything Zoram knew is lost for another ten thousand years. I'm not brave, I'm only curious, and some days that's the same thing." } },
       choices = {
         { text = "That's a good enough reason.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_found = {
@@ -693,40 +693,40 @@ P:NPC {
       choices = {
         { text = "What makes a good hunter, then?", next = "good" },
         { text = "Tell me about this bear.", next = "bear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     bear = {
       lines = { { id = "br_default", text = "His hunter left him with me for a week and came back after a month, smelling of Darkshore and full of apologies. In the meantime the bear found the beekeepers' stores, and the beekeepers found me, and I paid for that honey for a season." } },
       choices = {
         { text = "Did the hunter ever pay you back?", next = "bear_paid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bear_paid = {
       lines = { { id = "bp_default", text = "In apologies, at great length, and in coin, eventually. The bear paid me back better: he slept against the stable door every night and nothing came near it. I still miss him, if I'm honest, and I don't miss the hunter at all." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     good = {
       lines = { { id = "go_default", text = "One who thinks of the beast as a companion and not a weapon. You can tell the difference in the way they call them back; one sort calls, the other sort commands." } },
       choices = {
         { text = "A companion is an equal. I call mine.", next = "BACK", reply = "Then your beast is lucky, and you'll find it comes back gladly. That's how it should be.", fx = { align = { order = -1 } } },
         { text = "A beast needs a firm hand. I command.", next = "BACK", reply = "Then it will obey, and you'll never know what it might have given you freely. Think on that.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     war = {
       lines = { { id = "wa_default", text = "Badly. They hear the Warsong axes long before we do, and on bad nights the sabers pace all night long. I sing to them, which helps them more than it helps me." } },
       choices = {
         { text = "What do you sing to them?", next = "song" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     song = {
       lines = { { id = "so_default", text = "An old lullaby from Darnassus about the moon walking the forest to check that every creature is asleep. My mother sang it to me, and I sing it badly, but the sabers have never once complained about my voice, which is more than Kimlya can say." } },
       choices = {
         { text = "The Warsong's axes are the real trouble, though.", next = "axes" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "elune" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "elune" } } },
       },
     },
     axes = {
@@ -735,27 +735,27 @@ P:NPC {
       choices = {
         { text = "Burn the camps. The forest can't wait for them.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Fire only kills more beasts. Find another way.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     island = {
       lines = { { id = "is_default", text = "Strange, but safe. The lake keeps the wolves of the Horde at a distance, and the only way in is over the bridges, which the Sentinels watch. A frightened beast sleeps better with water all around it, and so, I find, do I." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "ashenvale" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "ashenvale" } } } },
     },
     find = {
       lines = { { id = "fi_default", text = "Not by chasing the strongest thing in the forest, which is what young hunters always do. Watch a beast for a day before you call it, and see how it treats its own; the gentle ones make the best companions, and they're braver than they look." } },
       choices = {
         { text = "Any beast near Astranaar you'd recommend?", next = "find_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     find_where = {
       lines = { { id = "fw_default", text = "The ghostpaw wolves in the west are clever and loyal, and the sabers on the ridges are proud but true. Leave the bears near the furbolg camps alone, though; the sickness that took the Foulweald gets into everything that drinks near them." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "furbolgs" } } } },
     },
     wolves = {
       lines = { { id = "wo_default", text = "Hate them? No. A wolf doesn't choose its rider, any more than my sabers choose theirs, and I've seen Horde wolves loose in the forest that were as frightened as anything of ours. It's the riders I have opinions about, and I keep them to myself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     w_own = {
       lines = {

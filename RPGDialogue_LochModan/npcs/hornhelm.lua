@@ -43,7 +43,7 @@ P:NPC {
         { text = "Does any of it get sold off?", next = "w2_hope_rob" },
         { text = "It's grave-robbing with better manners.", next = "BACK", reply = "Now that's unkind, an' I'll write it down so I can be cross about it later. We dig for the knowin', no' for the gold.", fx = { align = { honor = -1 } } },
         { text = "Knowing where we came from is worth the digging.", next = "BACK", reply = "Spoken like a proper League hand. I'll tell Stormpike ye said it.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_hope_who = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Some old things are better left buried.", next = "BACK", reply = "Ye sound like my mother, an' she was wiser than the whole League. Still, we've dug this far, an' I'd no' stop now if the King himself asked.", fx = { align = { order = -1 } } },
         { text = "A people should know where they came from.", next = "BACK", reply = "Aye, that's the League's whole heart in one breath. I've spent forty years in the dirt for that, an' I'd spend forty more.", fx = { affinity = 1, align = { order = 1 }, learn = { "explorers_league" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dig_slow = {
@@ -148,7 +148,7 @@ P:NPC {
         { text = "Someone on that road must be handling the barrels.", next = "powder_who" },
         { text = "Count the barrels at both ends from now on.", next = "BACK", reply = "Both ends, aye, an' the middle too if I can manage it. I'll have a ledger on every cart by the end o' the week.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "Let the dig blow its own walls without powder.", next = "BACK", reply = "Ha! Tell that tae Ironband an' watch his face go purple. Without powder, the dig's just a lot o' dwarves wi' sore arms.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     powder_who = {
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my eyes open on the road.", next = "BACK", fx = { affinity = 1, learn = { "dark_iron" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd wager he shouts at you, too.", next = "stormpike_you" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stormpike_you = {
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "A hot letter is still poor leadership.", next = "BACK", reply = "Maybe it is, but I'd rather a leader who shouts than one who doesnae care. Ye've no' met Stormpike, or ye'd see what I mean.", fx = { align = { honor = -1 } } },
         { text = "Loyal of you, Jern. The League's lucky.", next = "BACK", reply = "Lucky, aye, or foolish, dependin' on who ye ask. I'll take it as kindness, an' thank ye for it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll lend Ironband a hand.", next = "BACK", fx = { affinity = 2, standing = { thelsamar = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it's one of your own.", next = "powder_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

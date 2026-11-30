@@ -64,7 +64,7 @@ P:NPC {
         { text = "Some history is best left buried.", next = "BACK", reply = "Spoken like a kaldorei, and I've heard it a hundred times. My ancestors were buried quite enough by everyone else, thank you.", fx = { align = { order = 1 } } },
         { text = "Dig it all up. Knowledge belongs to everyone.", next = "BACK", reply = "At last, someone with sense, and you're not even one of us. I'll dig, and I'll write it all down, and Quel'Thalas can thank me later.", fx = { align = { order = -1 }, learn = { "highborne" } } },
         { text = "Why did they cross the sea at all?", next = "exile" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     exile = {
@@ -72,12 +72,12 @@ P:NPC {
       choices = {
         { text = "And how is Quel'Thalas now?", next = "home" },
         { text = "The kaldorei were right to send them away.", next = "exile_right" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "queen_azshara" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "queen_azshara" } } },
       },
     },
     exile_right = {
       lines = { { id = "er_default", text = "Perhaps they were, and I'd never say so in Silvermoon. But you don't have to agree with a banishment to be grateful for where it put you, and I'd rather have a forest of golden trees than a moonwell and a lecture." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     home = {
       lines = {
@@ -86,61 +86,61 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry. That's a heavy thing to carry here.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xylem = {
       lines = { { id = "xy_default", text = "Brilliant, vain and very busy, which is the usual combination for an archmage. He lets us use his library and his tower, and in return we keep quiet and occasionally carry things, and I've learned more in a season here than in ten years at home." } },
       choices = {
         { text = "Does he ever actually teach you?", next = "xylem_lessons" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "xylem" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "xylem" } } },
       },
     },
     xylem_lessons = {
       lines = { { id = "xl_default", text = "Only by accident, when he mutters at a relic loudly enough for me to write it down. He keeps his real lessons for apprentices, and he sends his apprentices on errands into the ruins, and I've noticed the apprentices don't tend to come back." } },
       choices = {
         { text = "What happened to them?", next = "xylem_apprentice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xylem_apprentice = {
       lines = { { id = "xa_default", text = "One went to the cliffs for arcane dust and was killed for it, and another was eaten by a drake called Morphaz, along with a shard the Archmage wanted far more than the boy. That's why Rayan and I carry books and never volunteer for anything." } },
       choices = {
         { text = "That's a cold way to treat a student.", next = "BACK", fx = { learn = { "morphaz" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "morphaz" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "morphaz" } } },
       },
     },
     rayan = {
       lines = { { id = "ra_default", key = true, text = "My fellow student, and the most careful elf I've ever met, which makes him wonderful to travel with and maddening to argue with. If you want the dull facts, ask him; if you want the interesting ones, ask me." } },
       choices = {
         { text = "What do the two of you argue about?", next = "rayan_argue" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rayan_argue = {
       lines = { { id = "rar_default", text = "Eldarath, mostly. There's a whole quarter of the old city further in that nobody has drawn, and I want to go and see it before the naga pull it into the sea. Rayan wants to go home with what we have, as if what we have were enough." } },
       choices = {
         { text = "Is it worth the risk, really?", next = "eldarath" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     eldarath = {
       lines = { { id = "el_default", text = "Every stone of it. The Spitelash have the shore and the satyrs have the courts, I know, but a ruin doesn't wait politely to be studied; it crumbles, and then it's gone. I'll go with a guard if I can find one, and alone if I can't." } },
       choices = {
         { text = "Then go with care. Don't go alone.", next = "BACK", fx = { affinity = 1, learn = { "eldarath" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "eldarath" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "eldarath" } } },
       },
     },
     ruins = {
       lines = { { id = "ru_default", text = "Doorways that open onto nothing, fountains that still run without water, and inscriptions to a queen who thought she was the sun. Rayan copies the words and I try to work out what the rooms were for, which is the harder and more interesting job." } },
       choices = {
         { text = "What do you think the rooms were for?", next = "ruins_rooms" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ruins_rooms = {
       lines = { { id = "rr_default", text = "Pleasure, mostly, and display. The Highborne built galleries for nothing but the sound of the sea, and courts for nothing but to be looked at, and when the satyrs moved in they kept the galleries and smashed the fountains, which tells you something about satyrs." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
     },
     kaldorei = {
       lines = { { id = "ka_default", text = "I imagine you do, and I imagine your version has more burning and fewer libraries in it. I'll make you a scholar's bargain: tell me one thing your elders say about this coast, and I'll tell you one thing the Highborne wrote about yours." } },
@@ -155,7 +155,7 @@ P:NPC {
     },
     stones = {
       lines = { { id = "st_default", text = "Wards, mostly, set to keep out whoever the Highborne didn't like, which was nearly everyone. Some of them still work, and the Archmage walks past them as if they were furniture, and one day one of them is going to disagree with him." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
   },
 
@@ -219,19 +219,19 @@ P:NPC {
       lines = { { id = "in_default", text = "Mostly the names of rooms and the people who owned them, and a few prayers to a queen whose name I'd rather not write too often. Every so often there's a line of verse, and I copy those very carefully, because they're the only parts that sound like people." } },
       choices = {
         { text = "Can you recite one of the verses?", next = "verse" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "queen_azshara" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "queen_azshara" } } },
       },
     },
     verse = {
       lines = { { id = "ve_default", text = "Roughly, and my translation is clumsy: 'The tide comes in to kiss the stair, and goes again, and leaves us here.' It was carved under a window that looks out to sea, by someone, I think, who was waiting for a ship that didn't come." } },
       choices = {
         { text = "That's sadder than I expected.", next = "verse_sad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     verse_sad = {
       lines = { { id = "vs_default", text = "The Highborne were proud and cruel and very nearly destroyed the world, and some of them still wrote poems about missing someone. I find that I can't copy one without the other, which is why the work goes so slowly." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 }, learn = { "highborne" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { kind = 1 }, learn = { "highborne" } } } },
     },
     danger = {
       big = true,
@@ -240,42 +240,42 @@ P:NPC {
         { text = "Go home. Your copies are worth more than a risk.", next = "BACK", reply = "They are, and I've told her the same a dozen times. Perhaps she'll listen if it comes from someone else.", fx = { align = { order = 1 } } },
         { text = "Go deeper. You came all this way.", next = "BACK", reply = "That's what Joy says, and she'll be delighted to hear it from you. I'll be the one packing the bandages.", fx = { align = { order = -1 } } },
         { text = "A blue dragon ignores you?", next = "dragon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dragon = {
       lines = { { id = "dr_default", text = "Azuregos, the hunters call him, and he walks the southern ruins as if he's looking for something he's mislaid. He looked at me once, for perhaps a heartbeat, and decided I was not it, and I have never been so glad to be thought unimportant." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     craft = {
       lines = { { id = "cr_default", text = "Slowly. Charcoal rubbing first, where the stone will bear it, then a fair copy by lamplight, then a second fair copy, because the first one always has a mistake I find a week later. Joy says I'm wasting ink, and I say ink is cheaper than walls." } },
       choices = {
         { text = "Where do the copies go?", next = "craft_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft_where = {
       lines = { { id = "cw_default", text = "One set stays with the Archmage, as rent, and one set goes home to Silvermoon, if a ship can be found that will carry it. I keep a third in my pack, because I have seen what happens to libraries, and I don't trust any building to stand forever." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     joy = {
       lines = { { id = "jo_default", text = "No, and thank the Light for that, because two of me would never leave the tower, and two of her would already be dead. She finds the doors and I write down what's behind them, and we argue about everything in between." } },
       choices = {
         { text = "She says you're maddening to argue with.", next = "joy_said", when = { heardLine = "joy_arnareth.ra_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     joy_said = {
       lines = { { id = "js_default", text = "Did she? That's generous of her; she usually says worse. I'm maddening because I'm usually right, and she's wonderful because she's usually braver, and between the two of us we've stayed alive this long." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     home = {
       lines = { { id = "ho_default", text = "Every day, and more since the Scourge passed through it. I tell myself that the copies are a kind of homecoming, that whatever happens to Silvermoon, a little of what our people came from will be written down somewhere. It doesn't always work." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "And I'd envy you the patience, though not the weight. Stone lasts, I grant you, but it doesn't travel, and the whole point of my work is that someone far away can read what was written here. Perhaps I'll ask the Explorers' League for advice." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
     w_moved = {
       lines = {
@@ -363,12 +363,12 @@ P:NPC {
       lines = { { id = "wh_default", text = "Because the satyrs of Azshara would walk into the hold if Rageroar let them, and the Deadwood would walk out. A tunnel is a road, and a road goes both ways, so Rageroar stands in the middle of it." } },
       choices = {
         { text = "Have the satyrs ever tried?", next = "why_satyrs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why_satyrs = {
       lines = { { id = "ws_default", text = "Twice since the last snow. The first one tried to talk, with a sweet voice and a smell like a rotten fruit, and Rageroar did not listen. The second one did not talk at all, and Rageroar buried it on the Azshara side, so the mountain would not have to hold it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
     },
     azshara = {
       big = true,
@@ -377,18 +377,18 @@ P:NPC {
         { text = "Seal it. Some doors should stay shut.", next = "BACK", reply = "Rageroar hears you, and some of the elders would agree. But a sealed door forgets what's behind it, and Rageroar does not want to forget.", fx = { align = { order = 1 } } },
         { text = "Keep it open and watched. Rageroar is right.", next = "BACK", reply = "Rageroar thanks you, outsider, and the elders will hear of it. They grumble less when a stranger agrees with Rageroar.", fx = { align = { order = -1 } } },
         { text = "Who wants to seal it?", next = "azshara_elders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     azshara_elders = {
       lines = { { id = "ae_default", text = "The old ones in the hold, who remember when every furbolg was a friend and every tunnel was safe. They are wise, and they are tired, and tired furbolgs want walls. Rageroar is not tired yet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     others = {
       lines = { { id = "ot_default", text = "Sickness. The Deadwood in Felwood and the Winterfall in the snow drank something foul and forgot themselves, and now they fight anything that moves, even their own blood. Only the Timbermaw still remember who they are." } },
       choices = {
         { text = "Can they be cured?", next = "others_cure" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
     others_cure = {
@@ -396,27 +396,27 @@ P:NPC {
       choices = {
         { text = "Then they're lost. Strike them down.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Never stop looking for a cure.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trust = {
       lines = { { id = "tr_default", text = "Kill Deadwood in Felwood and Winterfall in the snows, and bring back their feathers and beads, so the elders know the deed is real. Words are wind to the Timbermaw. Rageroar trusts paws that have done work." } },
       choices = {
         { text = "Who in the hold should I see?", next = "trust_who" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "timbermaw" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "timbermaw" } } },
       },
     },
     trust_who = {
       lines = { { id = "tw_default", text = "Nafien by the Felwood door takes the Deadwood feathers, and Salfa by the Winterspring door takes the Winterfall beads, and Gorn One Eye in the hold has harder work for the trusted. Tell them Rageroar sent you, and if they laugh, it is because Rageroar never sends anyone." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "timbermaw" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "timbermaw" } } } },
     },
     name = {
       lines = { { id = "na_default", text = "Because a name is a thing you carry, and Rageroar carries his where everyone can see it. When strangers hear it, they think about it before they do something foolish, and the thinking is half of the guarding." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     deadwood = {
       lines = { { id = "dw_default", text = "Rageroar smells it on you, the old blood of the sick ones. It is a sad thing to be thanked for, but Rageroar thanks you anyway, because somebody has to do it and it should not always be furbolgs." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_quiet = {
       lines = {

@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "f_default", text = "You look where the heavy branches are, and where they cut the notch, and then you stand on the other side. I only got it wrong once, and Supervisor Raelen shouted so loud the horses jumped." } },
       choices = {
         { text = "What did the Supervisor say?", next = "raelen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     raelen = {
@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "yf_default", text = "My dad's a feller, the best one in the camp, and he can put a tree down so straight you could lay a ruler on it. Mum cooks for all the loggers, so I eat with forty men every night, and they all tell me off for the same things." } },
       choices = {
         { text = "Is your father worried about the wolves?", next = "ywolfdad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ywolfdad = {
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "yb_default", text = "An oak so old it had a hollow you could stand up in, and when it came down the whole camp shook and the birds went up all at once. They sent it to Stormwind for the cathedral roof, the Supervisor said, so a bit of Eastvale is holding up the Light." } },
       choices = {
         { text = "That's a proud thing for a camp.", next = "yproud" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yproud = {
@@ -205,7 +205,7 @@ P:NPC {
       lines = { { id = "f_default", text = "The chestnut mare, because she puts her whole head over the fence when she sees me. Katie says she does that to everybody with an apple, but I haven't always got an apple, and she still does it." } },
       choices = {
         { text = "Then she likes you for yourself.", next = "herself" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     herself = {
@@ -224,7 +224,7 @@ P:NPC {
       lines = { { id = "yr_default", text = "Only once, round the paddock on the old grey, with Randal holding the rope. I sat up so straight he said I looked like a knight, and I didn't fall off, though I wanted to when she trotted." } },
       choices = {
         { text = "Would you like to be a knight?", next = "yknight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yknight = {
@@ -362,7 +362,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Twice by the door and once by the window, and I got as far as the woodpile the second time. Eric saw me and waved, which gave it all away, so now I've a new plan that doesn't have Eric in it." } },
       choices = {
         { text = "What's the new plan?", next = "plan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     plan = {
@@ -377,7 +377,7 @@ P:NPC {
       lines = { { id = "yo_default", text = "Run all the way to the river and back without stopping, and then climb the woodpile, and then go and look at the sawmill blade, which I'm not allowed near. Then I'll probably come back in for supper, if I'm honest." } },
       choices = {
         { text = "Why aren't you allowed near the blade?", next = "yblade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yblade = {
@@ -389,7 +389,7 @@ P:NPC {
       lines = { { id = "ypa_default", text = "Father's out at the far cutting with the guards, and Mother sews sacks for the mill. They come in at dark and lock the door and talk in low voices, and once I heard Mother say we should go to Stormwind, where there are walls." } },
       choices = {
         { text = "Would you like to go?", next = "ygo" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ygo = {
@@ -518,7 +518,7 @@ P:NPC {
       lines = { { id = "p_default", text = "There's always a plan, and my part is to cough. I cough too early on purpose, every time, and he hasn't worked that out yet." } },
       choices = {
         { text = "That's rather clever of you.", next = "clever" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     clever = {
@@ -533,7 +533,7 @@ P:NPC {
       lines = { { id = "yb_default", text = "A brother at Northshire Abbey, like the one who came and mended the logger. He didn't shout or hurry, he just put his hands on the bite and spoke very quietly, and it closed. I want to be that kind of person." } },
       choices = {
         { text = "The abbey would welcome you.", next = "yabbey" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yabbey = {
@@ -669,7 +669,7 @@ P:NPC {
       lines = { { id = "w_default", text = "From the sawmill to the stable fence, and the road as far as I can see it. If a wolf comes out of the trees I'm to shout for a guard and not do anything brave, and I've promised that." } },
       choices = {
         { text = "Have you had to shout yet?", next = "shout" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shout = {
@@ -688,7 +688,7 @@ P:NPC {
       lines = { { id = "ywy_default", text = "Because the guards here are all needed at the far cutting, where the wolves are thickest, and the camp's left with three men and a dog. I asked the Marshal if I could help, and he said I could look, so I look, very hard." } },
       choices = {
         { text = "Is three men really enough?", next = "yenough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yenough = {
@@ -703,7 +703,7 @@ P:NPC {
       lines = { { id = "ybe_default", text = "As far as the Redridge border once, with my father, to sell a load of planks at Three Corners. The hills there are red as rust, and the guards said the orcs come right down to the lake now. I'd like to see Lakeshire, one day." } },
       choices = {
         { text = "What would you do there?", next = "ylake" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ylake = {
@@ -829,7 +829,7 @@ P:NPC {
       lines = { { id = "e_default", text = "Ink, candle wax, whatever the gnomes are brewing downstairs, and sparks from experiments nobody admits to. I've mended a burn the exact shape of a gnome's hand, and I've never had a satisfactory account of it." } },
       choices = {
         { text = "The gnomes don't own up?", next = "gnomes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gnomes = {
@@ -852,7 +852,7 @@ P:NPC {
       lines = { { id = "yle_default", text = "In the Mage Quarter of Stormwind, under a tailor who dressed half the Kirin Tor's visitors before the war. He used to say a mage judges a robe by its pockets and a noble by its buttons, and he was right on both counts." } },
       choices = {
         { text = "Why leave the city for a tower?", next = "yleave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yleave = {

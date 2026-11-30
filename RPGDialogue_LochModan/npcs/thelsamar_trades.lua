@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine way to look at it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "What's living in the Silver Stream Mine?", next = "ore_mine" },
         { text = "Where do the troggs come from?", next = "ore_troggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ore_mine = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "Then the mine should be cleared for good.", next = "BACK", reply = "Cleared for good, aye, if the mountaineers could manage it. They've tried twice, an' the kobolds keep comin' back.", fx = { align = { order = 1 }, learn = { "kobolds" } } },
         { text = "There's ore enough to share with kobolds.", next = "BACK", reply = "Share wi' kobolds? They'd take the lot an' come back for the picks. Ye've a soft heart, I'll give ye that.", fx = { align = { order = -1 }, learn = { "kobolds" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ore_troggs = {
@@ -145,7 +145,7 @@ P:NPC {
         { text = "Why have Ironforge make them?", next = "picks_why" },
         { text = "Who is Gryth Thurden?", next = "picks_gryth" },
         { text = "I'll take the list to Ironforge.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     picks_why = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "A little pride never hurt anyone.", next = "BACK", reply = "Never did, an' it never will. I still keep my first nugget on a string round my neck.", fx = { align = { honor = -1 } } },
         { text = "You should tell them the truth about Morhan.", next = "BACK", reply = "An' break their hearts? No, the pick's from Ironforge, an' that's the end o' it. Morhan doesnae mind.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     picks_gryth = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "What sort of favour?", next = "picks_favour" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     picks_favour = {
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "She'll make a fine miner.", next = "BACK", fx = { affinity = 1, standing = { thelsamar = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "A good miner takes every risk the vein demands.", next = "BACK", reply = "Ye'll find the vein demands more than ye've got, someday. Mind my three rules, an' ye might live tae see it.", fx = { align = { order = -1 } } },
         { text = "A good miner comes home. The vein can wait.", next = "BACK", reply = "Aye, that's the wisest thing ye've said yet. The vein's waited ten thousand years, an' it'll wait till ye've slept.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdeep = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "I miss the work. The deep is where dwarves belong.", next = "BACK", reply = "The deep's where we came from, aye, an' I miss it too some days. But the sky's no' so bad once ye get used tae it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Not for a moment. I'd rather see the sky.", next = "BACK", reply = "The sky, aye, an' the fresh air. I'll no' argue wi' ye, for I felt the same when I came up.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xgnome = {
@@ -214,7 +214,7 @@ P:NPC {
       choices = {
         { text = "Machines are the future of mining, Brock.", next = "BACK", reply = "The future, is it? I've seen what those gnome machines do tae a seam, an' it isnae pretty. They chew through good ore like a goat through a hedge.", fx = { align = { order = -1 } } },
         { text = "A pick and patience it is, then.", next = "BACK", reply = "Good, that's the spirit. Patience an' a pick have dug every hall in Ironforge, an' they'll dig yours too.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -266,7 +266,7 @@ P:NPC {
         { text = "That seems a fair rule.", next = "w2_refuse_pie" },
         { text = "Herbs should go to whoever pays for them.", next = "BACK", reply = "Coin doesnae make a fool safe wi' fadeleaf. I sell what I'd be happy tae see used.", fx = { align = { order = -1 } } },
         { text = "An herbalist should know where her herbs end up.", next = "BACK", reply = "Aye, that's my whole trade in a sentence.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w2_refuse_pie = {
@@ -274,7 +274,7 @@ P:NPC {
         { id = "w2_refuse_pie_l0", text = "He'd say no', but the crumbs on his beard said yes. I made him bake the next one himself, an' it came out o' the oven green, an' we dinnae talk about that either." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "Where's best near the dam?", next = "herbs_dam" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     herbs_dam = {
@@ -356,7 +356,7 @@ P:NPC {
       choices = {
         { text = "They're right to be watchful.", next = "BACK", reply = "They are, I'll grant ye, but they could be politer about it. Mind ye dinnae look too much like a Dark Iron.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
         { text = "Suspicion like that does more harm than spies.", next = "BACK", reply = "It does, an' I've lost good herbs tae their shoutin'. Maybe ye could tell them so, for they willnae listen tae me.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     picking = {
@@ -366,7 +366,7 @@ P:NPC {
       choices = {
         { text = "Leave some for whoever comes after.", next = "BACK", reply = "Aye, that's the way o' it. Ye'll make a fine herbalist if ye remember that.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "If I don't take it, someone else will.", next = "BACK", reply = "An' then there's nothin' for anyone. I've seen hillsides up by the dam stripped bare by folk who said the very same.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ghak = {
@@ -375,7 +375,7 @@ P:NPC {
       },
       choices = {
         { text = "Has he ever blown anything up?", next = "ghak_boom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ghak_boom = {
@@ -393,7 +393,7 @@ P:NPC {
       choices = {
         { text = "Thanks is enough. The land understands.", next = "BACK", reply = "I'd like tae think so, an' it's kind o' ye tae say. I'll keep sayin' thanks, anyway, in case it's listenin'.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Plants are plants. They don't hear thanks.", next = "BACK", reply = "Maybe no', but I hear it, an' it makes me pick gentler. That's enough for me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

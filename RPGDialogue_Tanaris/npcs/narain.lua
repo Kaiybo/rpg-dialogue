@@ -77,14 +77,14 @@ P:NPC {
     },
     so_why = {
       lines = { { id = "sow_default", text = "Hiding a book, of course, on an island in the South Seas that nobody could ever hope to find. I needed a gyrocopter just to get there, and I crashed it on the way back, which I think proves how well-hidden it was." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     azuregos = {
       lines = { { id = "az_default", text = "An old acquaintance, from before the powers! He says I'm a terrible, terrible psychic but an amazing engineer, which is the sort of thing a dragon thinks is a compliment. He writes in the most dreadful draconic scrawl, so naturally he sends things to me to translate." } },
       choices = {
         { text = "A blue dragon is your friend?", next = "az_friend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     az_friend = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Dragons have their own schemes. Be careful.", next = "BACK", reply = "Careful's my middle name, friend, right after Soothfancy, and I've seen enough in the ball to know a dragon never gives anything away without a reason.", fx = { align = { order = 1 } } },
         { text = "Knowledge is worth the risk, scales and all.", next = "BACK", reply = "Now that's the kind of talk I like to hear, because the folks who play it safe never learn a thing worth sellin'.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "st_default", text = "My ex-best friend forever! He broke my heart in five places and then stole my scrying goggles and left me here to rot. Without those goggles I can't translate anything, and I'm not going to forgive him, ever, not even a little." } },
       choices = {
         { text = "What happened between you two?", next = "st_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     st_what = {
@@ -116,19 +116,19 @@ P:NPC {
       lines = { { id = "or_default", text = "That's O'Reily! He's an owl. He doesn't say much, except at night, when he says it very loudly, mostly at me." } },
       choices = {
         { text = "O'Reily?", next = "or_ya" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     or_ya = {
       lines = { { id = "ory_default", text = "Ya, really. People keep asking me that, and he keeps hooting, and I've decided it's a sort of agreement between them that I'm not part of." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     business = {
       lines = { { id = "bu_default", text = "If there's one thing you should know about me, it's this: never ask me about my business! I work with things you simply cannot understand, like a psychotronic muzzledorf, and that's why we leave the planning to me and the fetching to you." } },
       choices = {
         { text = "What's a psychotronic muzzledorf?", next = "bu_muzz" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bu_muzz = {

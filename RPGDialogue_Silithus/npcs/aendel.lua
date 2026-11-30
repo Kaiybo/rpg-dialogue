@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "Don't they damage your work?", next = "w9_beetle2" },
         { text = "You could ask the druids to clear them out.", next = "w9_beetle2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -68,14 +68,14 @@ P:NPC {
       lines = { { id = "w9_beetle2_d", text = "Only the scraps, never the patterns, and I think they know the difference, which is more than some of my old apprentices did. The druids have offered, but I told them the dead should not be choosy about their neighbours, and the beetles at least never ask why I came back." } },
       choices = {
         { text = "Then I'll mind where I step.", next = "BACK", reply = "Thank you. The small brown ones are the oldest, and the least nimble." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because every craft dies a little with each crafter, and I had too much left in my hands to let it go. Elune allowed it, or at least did not forbid it, and here I am." } },
       choices = {
         { text = "It must be lonely out here.", next = "why_lonely" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_lonely = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Take back what you can. They owe you that.", next = "BACK", reply = "They owe Southwind a great deal more than hides, little one, but I take no joy in the taking, and you would not either if you had seen what I saw.", fx = { align = { light = -1 } } },
         { text = "Even craft shouldn't carry vengeance. Let it rest, Aendel.", next = "BACK", reply = "You speak gently, and the Earth Mother would agree with you, but my hands remember the village even when my heart tries to forget.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     teach = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Do you still wear your own work?", next = "work2" },
         { text = "Patience like that is rare among the living.", next = "work2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     work2 = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "What lies behind the Scarab Wall?", next = "hold2" },
         { text = "The Circle seems determined to stay.", next = "hold2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hold2 = {

@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the young ones do well here?", next = "young_well" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     young_well = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "That was kind. Every young druid deserves help.", next = "BACK", reply = "I thought so too, and the calf brought me a carved stag the next spring. It's sat on my counter ever since, and I dust it more often than my stock.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Coddling them won't make them stronger.", next = "BACK", reply = "Perhaps not, but a little help never weakened anyone who was already willing to try. The lake does the testing, I only lend a cloak.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     shift = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you asked the druids how it works?", next = "shift_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shift_ask = {
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise of you.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trials = {
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the Great Bear Spirit?", next = "trials_bear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trials_bear = {
@@ -111,7 +111,7 @@ P:NPC {
       },
       choices = {
         { text = "Strength is for protecting others. Surely that's the lesson.", next = "trials_lesson" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     trials_lesson = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Strength held back is the greater strength.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Hesitation gets people killed. Strike when it's needed.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
       },
     },
     tears = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "What have the tears told you lately?", next = "tears_lately" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tears_lately = {
@@ -143,7 +143,7 @@ P:NPC {
       lines = {
         { id = "le_default", text = "Hunters bring me hides from Winterspring and the high passes, and I pay fairly for clean ones. Nothing is skinned in Moonglade itself; the Keeper wouldn't allow it, and I'd not ask." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     high = {
       lines = {
@@ -155,7 +155,7 @@ P:NPC {
       lines = {
         { id = "ta_default", text = "More every season, up the long road from Thunder Bluff, and they're the most patient students the Circle has. They also need the widest cloaks I stock, so I've learned to keep a few in the back." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Does it bother you, selling weapons here?", next = "bother" },
         { text = "What's out on those roads?", next = "roads" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     roads = {
@@ -235,7 +235,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I get the Timbermaw to like me?", next = "roads_timbermaw" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     roads_timbermaw = {
@@ -245,7 +245,7 @@ P:NPC {
       choices = {
         { text = "It's a mercy to put the corrupted down.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Killing their kin for their favour? That's cold.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "timbermaw" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "timbermaw" } } },
       },
     },
     bother = {
@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "That's what I tell myself, and on most days I believe it. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Blades make fights. Don't fool yourself.", next = "BACK", reply = "Maybe so, but a fight will start whether I sell the blade or not. At least mine are well made, and they end things quickly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wardens = {
@@ -266,7 +266,7 @@ P:NPC {
       choices = {
         { text = "I'll keep mine sheathed, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "How do they stop a fight?", next = "wardens_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wardens_stop = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you mind working with dwarven steel?", next = "steel_dwarf" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     steel_dwarf = {
@@ -289,13 +289,13 @@ P:NPC {
         { id = "sd_default", text = "Mind it? It's the best steel I can get, and I'll say so in front of any kaldorei who grumbles. Dwarves dig too much and talk too loudly, but they know metal the way druids know trees." },
         { id = "sd_dwarf", when = { race = "Dwarf" }, text = "Mind it? It's the best I can get, and you can tell them back home that an elf said so. Your people dig too much and talk too loudly, but you know metal the way druids know trees." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     forge = {
       lines = {
         { id = "fo_default", text = "It's as large as the Circle allows, and they argued about that for a month. Big forges mean big fires, and big fires in Moonglade mean druids standing around my door looking disappointed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     staff = {
       lines = {
@@ -409,7 +409,7 @@ P:NPC {
       choices = {
         { text = "Do the druids eat meat?", next = "meat" },
         { text = "What's the best thing you make?", next = "cooking_best" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     meat = {
@@ -420,7 +420,7 @@ P:NPC {
       choices = {
         { text = "Take only what you need from the wild.", next = "BACK", reply = "That's the druid way, or so they keep telling me over supper. I just make sure there's enough of both on the table.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A meal is a meal. Nature eats nature.", next = "BACK", reply = "You'd fit right in at my table, then, though I'd sit you between the bears and the vegetarians. That always livens things up.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cooking_best = {
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "Not even a hint?", next = "cooking_hint" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cooking_hint = {
@@ -444,7 +444,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Keeper?", next = "keeper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     keeper = {
@@ -453,7 +453,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a charming thought.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     together = {
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "Has there ever been trouble at your benches?", next = "together_trouble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     together_trouble = {
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "That's how it should be everywhere.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "A loaf won't mend a war. Moonglade's different.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "ashenvale" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "ashenvale" } } },
       },
     },
     favourites = {
@@ -481,7 +481,7 @@ P:NPC {
       },
       choices = {
         { text = "And what would you guess is mine?", next = "favourites_mine" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     favourites_mine = {
@@ -569,7 +569,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the young druid?", next = "red" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     red = {
@@ -580,7 +580,7 @@ P:NPC {
       choices = {
         { text = "Good for him. The young should find their own colours.", next = "BACK", reply = "That's what I told myself when I sold him the cloth. Still, I'll not be dyeing anything purple, no matter who asks.", fx = { align = { order = -1 } } },
         { text = "Traditions exist for reasons. Green suits a druid.", next = "BACK", reply = "They do, and I've no quarrel with green, it's served the Circle well for ten thousand years. But the young never listen to tradition until they're old themselves.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     robes = {
@@ -589,7 +589,7 @@ P:NPC {
       },
       choices = {
         { text = "Why honey, of all things?", next = "honey" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     honey = {
@@ -598,7 +598,7 @@ P:NPC {
       },
       choices = {
         { text = "A sensible policy.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thread = {
@@ -607,7 +607,7 @@ P:NPC {
       },
       choices = {
         { text = "Almost anything?", next = "thread_fel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     thread_fel = {
@@ -618,7 +618,7 @@ P:NPC {
       choices = {
         { text = "Good. Nothing of the Legion belongs here.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Cloth is cloth. Power is power.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "satyrs" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "satyrs" } } },
       },
     },
     geenia = {
@@ -627,7 +627,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with her hems?", next = "geenia_hems" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     geenia_hems = {

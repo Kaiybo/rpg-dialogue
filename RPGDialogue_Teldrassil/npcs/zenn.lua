@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "I could tell Syral myself.", next = "council_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     council_tell = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "You chose that shape. I choose mine.", next = "BACK", reply = "And a fine shape it is, for now, little one. Come and see me again in a few thousand years and we shall compare.", fx = { align = { order = 1 } } },
         { text = "Our elders made mistakes too. Everyone knows it.", next = "BACK", reply = "Mistakes, yes, and some of us wear ours on our heads. How kind of you to notice the family resemblance.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     druid_z = {
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him whatever I like.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lock_z = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "I'm nothing like you, goat. Remember that.", next = "BACK", reply = "Of course you're not, little one, and the kaldorei will believe that right up until they see what walks behind you. I will be here when they stop smiling.", fx = { align = { light = 1 } } },
         { text = "Perhaps we do have something in common.", next = "BACK", reply = "More than you'd like to admit, I suspect. Come and visit old Zenn when Darnassus grows cold, and it will.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     caught = {

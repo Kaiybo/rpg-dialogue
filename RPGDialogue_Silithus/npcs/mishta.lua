@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "Then why stay?", next = "w9_home2" },
         { text = "Someone else could do this job.", next = "w9_home2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -68,14 +68,14 @@ P:NPC {
       lines = { { id = "w9_home2_d", text = "Because nobody else applied, mostly, and because the one time I left for a week, the Hold ran out of flux and Vargus was so cross that the anvil cracked. I'm not saying it was my fault, but I'm not saying it wasn't, either." } },
       choices = {
         { text = "The Hold needs you.", next = "BACK", reply = "That's what everyone says, and nobody brings salt." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     goblin = {
       lines = { { id = "g_default2", text = "A trader out of Gadgetzan who swore on his mother's ledger he'd be here every fortnight. I've had two deliveries in three months, and one of them was mostly sand." } },
       choices = {
         { text = "Maybe something happened to him on the road.", next = "goblin_road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     goblin_road = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Both camps buy from you?", next = "customers2" },
         { text = "A monopoly in the desert. Most traders would envy you.", next = "customers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     customers2 = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "The hum from the hives?", next = "living2" },
         { text = "A good inn makes any place bearable.", next = "living2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     living2 = {

@@ -81,7 +81,7 @@ P:NPC {
         { id = "w2_odd_gnome_l0", text = "He said it was a lamp, the brightest in Loch Modan, an' for about four breaths I believe it was. He's bought twine from me since, but I'll no' sell him candles again, no' for any price." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sell them before they go.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     gossip = {
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "Why rope for the dam road?", next = "gossip_rope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gossip_rope = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Better to be ready than sorry.", next = "BACK", reply = "That's what I tell maself, an' it's why I sell so much rope. Ye'd be surprised how many dwarves come back for a second coil after the first one snapped.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
         { text = "Twitchy folk see spies in every shadow.", next = "BACK", reply = "Aye, they do, an' I sell them lanterns for every shadow. Still, there's somethin' up there, I'll grant them that.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trade = {
@@ -183,7 +183,7 @@ P:NPC {
       choices = {
         { text = "Steady is good.", next = "BACK", fx = { affinity = 1 } },
         { text = "Who buys the most from you?", next = "trade_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     trade_who = {
@@ -193,7 +193,7 @@ P:NPC {
       choices = {
         { text = "The young ones should listen better.", next = "BACK", reply = "They should, but they never do. I give them advice for free an' they leave it on the counter with the change.", fx = { align = { order = 1 } } },
         { text = "The road teaches better than any shopkeeper.", next = "BACK", reply = "It does, I'll grant ye, but it charges a lot more than I do. I'd rather they learned from me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "w2_hard_order_l0", text = "I've ordered twice the amount, three times runnin', an' Rann buys twice the amount, three times runnin'. I'm startin' tae think the tailor's buildin' somethin' up there, an' it isnae a shirt." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "The Wetlands road is dangerous these days?", next = "goods_road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     goods_road = {
@@ -337,7 +337,7 @@ P:NPC {
       choices = {
         { text = "Someone should drive the Dragonmaw off that road.", next = "BACK", reply = "Someone should, an' I'd buy them a round. Until then I'll keep payin' for crates I never see.", fx = { align = { honor = 1 }, learn = { "dragonmaw" } } },
         { text = "Pay a guard, or pay the orcs. It's all trade.", next = "BACK", reply = "Ye sound like a goblin, an' maybe ye're right. But I'll no' pay an orc for my own spice, no' while I've breath.", fx = { align = { honor = -1 }, learn = { "dragonmaw" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     buyers = {
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "Ghak breaks that many?", next = "buyers_ghak" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     buyers_ghak = {
@@ -364,26 +364,26 @@ P:NPC {
       choices = {
         { text = "A good merchant keeps a secret.", next = "BACK", reply = "It does, an' it keeps a customer too. I'll take my guess tae the grave, or at least tae the next harvest.", fx = { align = { honor = 1 } } },
         { text = "Tell me your guess anyway.", next = "BACK", reply = "An' lose my best spice buyer? No' a chance, friend. She'd hear it was me by suppertime.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     inn = {
       lines = { { id = "in_default", text = "Aye, an' I pay Innkeeper Hearthstove for the corner, which is cheaper than a roof o' my own. Every traveller on the loch comes through that door sooner or later, an' most o' them have torn or broken somethin' on the way." } },
       choices = {
         { text = "And the noise doesn't bother you?", next = "inn_noise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     inn_noise = {
       lines = { { id = "nn_default", text = "It bothers me every night, an' I've learned tae count stock through a drinkin' song. The mountaineers come off watch thirsty an' loud, an' I'll no' grudge them, for it's their watch that keeps my carts comin'." } },
       choices = {
         { text = "They've earned their noise.", next = "BACK", reply = "They have, an' I've told them so exactly once. I'll no' be repeatin' it.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     miner = {
       lines = { { id = "mn_default", text = "Flux, always flux, an' coal in the winter when the carts are slow through the tunnel. Morhan Coppertongue would buy every ingot ye smelt, too, so dinnae haul yer copper all the way tae Ironforge for the sake o' a few coins." } },
-      choices = { { text = "I'll see Morhan first, then.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll see Morhan first, then.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 
@@ -491,7 +491,7 @@ P:NPC {
         { id = "w2_boom_brows_l0", text = "Lucky? Friend, these are the third set. Ghak next door sells a salve that brings them back, an' I'm his best customer after the miners." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "That's how progress is made.", next = "BACK", reply = "Progress, aye, an' a fine name for it. My grandfather said the same, wi' one less finger tae point.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "That's how fingers are lost.", next = "BACK", reply = "Aye, an' a few eyebrows besides. But the name stuck, an' so did the family trade, an' my grandsire never grew his eyebrows back.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     guns = {
@@ -576,7 +576,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do the best guns come from?", next = "guns_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     guns_where = {
@@ -586,7 +586,7 @@ P:NPC {
       choices = {
         { text = "Simple and reliable is best.", next = "BACK", reply = "Simple an' reliable, aye, that's Ironforge in a word. Ye'll find nothin' else on my rack.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Give me the gnomish scope every time.", next = "BACK", reply = "The scope, aye, but no' the rest o' their whistlin' nonsense. I'll sell ye one, but it'll be on a proper dwarven stock.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     customers = {
@@ -595,7 +595,7 @@ P:NPC {
       },
       choices = {
         { text = "Why guilty?", next = "customers_dam" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     customers_dam = {
@@ -605,7 +605,7 @@ P:NPC {
       choices = {
         { text = "You should tell Hinderweir.", next = "BACK", reply = "Tell Hinderweir? He'd have me shut down by mornin'. I'll keep my nose out an' my powder dry.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
         { text = "What they do with it isn't your concern.", next = "BACK", reply = "That's my thinkin', an' it's kept me in business. I sell rifles, friend, no' sermons.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -664,7 +664,7 @@ P:NPC {
         { id = "w2_thread_secret_l0", text = "Nae, an' ye'll no' tell him. It'll be done by midsummer, gold thread on blue, wi' the loch an' the hills on it, an' if Drac asks why he's short o' spools, ye've no idea." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -735,7 +735,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still make the red?", next = "name_red" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     name_red = {
@@ -745,7 +745,7 @@ P:NPC {
       choices = {
         { text = "A family craft is worth keeping alive.", next = "BACK", reply = "It is, an' that's why I keep payin' for the root. My mother would turn in her grave if the red died wi' me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Find a new colour. Times change.", next = "BACK", reply = "A new colour? Ye might as well tell me tae change my name. My mother dyed that red in Ironforge, an' it'll stay red.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     who = {
@@ -754,7 +754,7 @@ P:NPC {
       },
       choices = {
         { text = "And do they mend them themselves?", next = "who_mend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     who_mend = {
@@ -765,7 +765,7 @@ P:NPC {
         { text = "Tell the mountaineers. They'd want to know.", next = "BACK", reply = "They would, an' they'd be hurt, an' they'd keep mendin' badly. I'd rather they kept tryin' an' I kept fixin'.", fx = { align = { honor = 1 } } },
         { text = "Kindness is worth a crooked seam.", next = "BACK", reply = "It is, an' I'll keep sayin' nothin' about it. The mountaineers have troggs tae worry about, no' my stitches.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
         { text = "What's the strangest thing you've mended?", next = "who_strange" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     who_strange = {
@@ -778,11 +778,11 @@ P:NPC {
     },
     neighbours = {
       lines = { { id = "nb_default", text = "Drac Roughcut has the trade goods in the Stoutlager, an' he an' I split the thread custom wi'out ever havin' discussed it. Yanni Stoutheart sells the general goods, an' Vidra Hearthstove feeds the lot o' us." } },
-      choices = { { text = "It sounds a settled sort of town.", next = "BACK", reply = "It is, an' I'd no' have it otherwise. I've had my fill o' cities.", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "It sounds a settled sort of town.", next = "BACK", reply = "It is, an' I'd no' have it otherwise. I've had my fill o' cities.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     tailor = {
       lines = { { id = "tl_default", text = "Coarse thread an' a bolt o' linen, an' dinnae let anyone sell ye silk till yer seams lie flat. I've watched young tailors ruin good cloth because they wanted a robe before they could manage a shirt." } },
-      choices = { { text = "Linen first. I'll be patient.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Linen first. I'll be patient.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 

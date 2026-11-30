@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he still alive?", next = "trey_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trey_dead = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Revenge won't bring him back. Get home first.", next = "BACK", reply = "I know it won't, and I know you're right, but it's hard to hear down here. Get me out, and I'll think about it after.", fx = { align = { light = 1 } } },
         { text = "Then let her hear you laugh last.", next = "BACK", reply = "Elune, I like that, and I'll hold you to it. Let her hear me laugh when the Sentinels come.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council = {
@@ -97,7 +97,7 @@ P:NPC {
       },
       choices = {
         { text = "What were they trying to learn from you?", next = "council_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     council_ask = {
@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Then Darnassus has to be told.", next = "council_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council_tell = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Your duty matters most. I'll see you home.", next = "BACK", reply = "Then I'll trust you to get me up those stairs alive. Darnassus has to know what's down here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget orders. Just live through this.", next = "BACK", reply = "I'd like to, believe me, but if I just live, Trey died for nothing. I can't let that happen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     out = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have plans for after that.", next = "out_after" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     out_after = {
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell her.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     jessir = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "She's worried sick.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xpala = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "Then we'll carry it out together, in his honor.", next = "BACK", reply = "He'd be glad of that, and so would I. Find it, and we'll carry it home between us.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A sword isn't worth your life. Leave it.", next = "BACK", reply = "It's worth more than mine, I think, and he'd say the same. I won't leave without it, so don't ask me to.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Right. I'll find the key.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w_strength = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep counting. I'm coming back.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

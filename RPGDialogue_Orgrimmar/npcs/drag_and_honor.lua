@@ -45,14 +45,14 @@ P:NPC {
     },
     w2bug2 = {
       lines = { { id = "w2b2_default", text = "That the shell is harder than bronze and lighter than wood, and that the joints are built for digging, not for walking. Nothin' grow a leg like dat unless it means to spend its whole life tunnelling under someone else's feet." } },
-      choices = { { text = "That is an unpleasant thought.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That is an unpleasant thought.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     zz_nerog = {
       lines = { { id = "zz_nerog_l", text = "Nerog minds, but I buy more ink than anyone else in Orgrimmar, so he minds quietly. He keeps threatenin' to file me with the old scrolls if I sit still too long, and some days I think he means it." } },
       choices = {
         { text = "Does Nerog believe your warnings?", next = "zz_nerog2" },
         { text = "You do sit very still when you read.", next = "zz_nerog2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     zz_nerog2 = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Do you regret it?", next = "zz_isles2" },
         { text = "Reading has its own kind of hunting.", next = "zz_isles2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     zz_isles2 = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "That's what I keep sayin', friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
         { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "It does, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     hello = {
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "si_default", text = "Insects, on the surface, the size of a kodo and hungry in ways that don't make sense for any honest beast. They come up out of the ground in Silithus, in Tanaris, now in Feralas and Un'Goro, and every report say dere be more dan the last." } },
       choices = {
         { text = "Where do they come from?", next = "silithid2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     silithid2 = {
@@ -115,14 +115,14 @@ P:NPC {
       choices = {
         { text = "Then work with the Alliance. This is bigger than us.", next = "BACK", reply = "You see it too, then, and I can't tell you how rare dat be in dis city. Help me get word to someone who'll listen, Horde or Alliance.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Horde should handle its own threats alone.", next = "BACK", reply = "And when the silithid come up through Orgrimmar's floor, the Horde can handle that alone too. I hope you be right, friend.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "silithid" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     reports = {
       lines = { { id = "re_default", text = "Friends, mostly, scattered wherever the trouble be. Senior Surveyor Fizzledowser in Tanaris, Hadoken Swiftstrider at Camp Mojache, and Pestlezugg the alchemist in Gadgetzan, who studies the crater in Un'Goro." } },
       choices = {
         { text = "Goblins and tauren, writing to a troll?", next = "reports2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     reports2 = {
@@ -135,12 +135,12 @@ P:NPC {
       choices = {
         { text = "The Alliance is the threat we can see. Deal with it first.", next = "BACK", reply = "You sound like the Warchief's advisers, and they've never seen a silithid hive. The Alliance can wait; what be under Silithus won't.", fx = { align = { honor = -1 } } },
         { text = "Then I'll carry your reports wherever they need to go.", next = "BACK", reply = "Would you? Oh, friend, dat be more help than I've had in a year. Take these, and get them to someone who'll read them.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pen = {
       lines = { { id = "pn_default", text = "Nerog's shop, scrolls and inks and paper, and the only quiet place in the Drag. He lets me keep my desk here so long as I buy my ink from him, which I would anyway, since nobody else in Orgrimmar sells any worth havin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     circle = {
       lines = { { id = "ci_default", text = "Then you've seen more of Silithus than anyone in Orgrimmar, and I beg you, mon, write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
@@ -237,7 +237,7 @@ P:NPC {
         { id = "w2h2_smith", when = { profession = "Blacksmithing" }, text = "Never, because Orokk mended their locks so well that they stopped looking at Orokk at all. You are a smith, so you understand: a good tool is a piece of the family, and you do not give family to a jailer." },
         { id = "w2h2_default", text = "Never, because Orokk mended their locks so well that they stopped looking at Orokk at all. A good hammer is family, and Omosh do not give family to jailers." },
       },
-      choices = { { text = "Your grandfather would be proud of you.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Your grandfather would be proud of you.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Mending locks for the guards? Tell me.", next = "keys" },
         { text = "Why not take an apprentice of your blood?", next = "heir" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     keys = {
@@ -281,14 +281,14 @@ P:NPC {
       choices = {
         { text = "Skill matters more than blood. Teach whoever is worthy.", next = "BACK", reply = "Orokk thinks the same, but Orokk's fathers would not. Perhaps you'll help Orokk find someone worthy.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A family's secrets belong to the family.", next = "BACK", reply = "Then the secret dies with Orokk, and so do twenty generations of good iron. Orokk does not like that ending.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     test = {
       lines = { { id = "te_default", text = "Bring Orokk two patterned bronze bracers, two bronze greatswords and two sharp claws, so Orokk can see your work and judge it. Then Orokk has more: iron pauldrons, and a breastplate with tusks, and horns that make the enemy afraid." } },
       choices = {
         { text = "Why sharp claws?", next = "claws" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     claws = {
@@ -297,11 +297,11 @@ P:NPC {
     },
     dance = {
       lines = { { id = "da_default", text = "Orokk is not crying, there is soot in his eye. The dance is the last Omosh secret, and you know it now, so when you finish a great piece you must dance, because the Omosh always dance, and then the iron remembers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     neighbours = {
       lines = { { id = "ne_default", text = "Saru Steelfury trains the young smiths, and he is good, but he is always in a hurry. The weaponsmiths and armorsmiths keep their own fires nearby and argue about which is better, and Orokk says both are better when they stop arguing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     learn = {
       lines = { { id = "lr_default", text = "Go to Saru Steelfury and learn to fold the metal first, friend. When your hands know the hammer, come back to Orokk, and he will see if they know the Omosh way." } },
@@ -392,12 +392,12 @@ P:NPC {
       choices = {
         { text = "Does Little Thunder share with the others?", next = "w2feed2" },
         { text = "Sweeping for bones. You work hard for them.", next = "w2feed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w2feed2 = {
       lines = { { id = "w2f2_default", text = "No! She steals from everybody and then hides it in my bedroll, so I wake up on a pile of bones. My uncle says that means she'll be a good hunter, and I said she'd better be, because she smells terrible." } },
-      choices = { { text = "She sounds like a fine little wolf.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "She sounds like a fine little wolf.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -426,7 +426,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Their mother was hurt out on the plains near Bloodhoof, and the braves brought the pups in. My family said I could keep one if I found homes for the rest, so I came all the way to Orgrimmar because there are more people here to say yes." } },
       choices = {
         { text = "What happened to the mother?", next = "mother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mother = {
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "Then the goblins should pay for it.", next = "BACK", reply = "That's what my uncle said! He said it a lot louder, though.", fx = { align = { honor = -1 } } },
         { text = "She's free, and her pups are safe. That's enough.", next = "BACK", reply = "You think so? I like that. I'll tell the puppies tonight.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rough = {
@@ -442,14 +442,14 @@ P:NPC {
       choices = {
         { text = "A calf shouldn't be wandering alone here.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Good for you. Go where you please.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     runt = {
       lines = { { id = "ru_default", text = "Her name is Little Thunder, and she's going to be my one, the one I keep. She bit the grunt because he poked the basket with his axe handle, and he laughed so hard he gave me a copper for her bravery." } },
       choices = {
         { text = "She'll make a fine wolf someday.", next = "runt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     runt2 = {
@@ -464,7 +464,7 @@ P:NPC {
       lines = { { id = "bu_default", text = "A troll from Sen'jin who said he'd teach it to dance, and an orc warrior who pretended it was for his son but kissed it on the nose when he thought I wasn't looking. And a Forsaken lady who wanted one, but the puppy wouldn't stop growling at her." } },
       choices = {
         { text = "Poor Forsaken lady.", next = "BACK", reply = "I know! I gave her a scratch behind the puppy's ear instead, for free, and she almost smiled." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     care = {

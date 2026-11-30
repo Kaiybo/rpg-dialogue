@@ -44,15 +44,15 @@ P:NPC {
     },
     op_gnolls_1 = {
       lines = { { id = "op_gnolls_r1", text = "That'll please the Guard, and the horses, and me, to be honest about it. Bring me a few of their blades, and I'll melt them into shoes." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_gnolls_2 = {
       lines = { { id = "op_gnolls_r2", text = "Martie'll like you, then. I'd like you better if the gnolls would like you too, and leave my paddock be while you're arguing their case." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_gnolls_3 = {
       lines = { { id = "op_gnolls_r3", text = "That's Yowler, the big brute who leads them, and I'll say good riddance. Every gnoll that can howl louder than the rest thinks he's a king." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "The Guard needs it, Verner. Be patient.", next = "BACK", reply = "I am patient, friend, I'm patient as an anvil. But patience doesn't shoe a horse, and the gnolls aren't waiting on anybody.", fx = { align = { honor = 1 } } },
         { text = "Take some back. You've earned it.", next = "BACK", reply = "Don't tempt me, because I've thought about it more than once. Marris would have my apron for it, though, and he'd be right to.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -205,7 +205,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt some whelps.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "Are the gnolls just hungry, or something worse?", next = "op_gnolls" },
         { text = "Someone must be leading them.", next = "yowler" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yowler = {
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Somebody just did.", next = "BUSINESS", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "is_default", text = "Oslow wants rivets, Marris wants mail, and the horses want shoes, but I've one anvil and two hands. Somebody always goes without." } },
       choices = {
         { text = "That's a hard trade.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     smith = {
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "So does every guard in Lakeshire, and they've had all my iron for it. Bring me a few bars from the hills and I'll put an edge on whatever you're swinging, because a warrior with a dull blade is just a man holding a bar." } },
       choices = {
         { text = "Where's the nearest ore?", next = "iron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

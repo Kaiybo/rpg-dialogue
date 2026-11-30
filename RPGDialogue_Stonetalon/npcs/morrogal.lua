@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "Why fear something that shaped the land?", next = "earthen_fear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     earthen_fear = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know what the titans wanted?", next = "earthen_titans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     earthen_titans = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Then we should seal it away, not study it.", next = "BACK", reply = "Then we think alike, and I'm glad of it. I'll ask the elders to send stones to block the kobolds' tunnel.", fx = { align = { order = 1 } } },
         { text = "Knowledge is power. We should learn all we can.", next = "BACK", reply = "Power, yes, and the hunger for it is what dug the thing up in the first place. Learn what you must, young one, but walk carefully in the deep places.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "Could they control it?", next = "kobolds_control" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kobolds_control = {
@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll make sure it doesn't come to that.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Mostly?", next = "sunrock2", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sunrock2 = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the two ways balance each other.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     resonite = {
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "What should be done with what they've dug up?", next = "resonite2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     resonite2 = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Throw it back. Some treasures are better left buried.", next = "BACK", reply = "That is my heart's answer too, though the others at Sun Rock will grumble. Let the mountain close over it, and let us sleep.", fx = { align = { order = 1 } } },
         { text = "Keep it and study it, before the goblins get it.", next = "BACK", reply = "You sound like the younger braves, and they're not wholly wrong. But a thing kept is a thing the goblins will hear of, sooner or later.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     listen = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes a mountain's heart beat faster?", next = "listen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     listen2 = {
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help where I can.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_m = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should listen together sometime.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     shaman_m = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help you listen.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     goggeroc = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "Better to strike first than mourn later.", next = "BACK", reply = "That's what Maggran would say, and he's buried more braves than I have. I'll hear you, though it sits heavy on me.", fx = { align = { light = -1 } } },
         { text = "It feels wrong to slay a sleeper.", next = "BACK", reply = "It does, and I'm glad someone else feels it. The Earth Mother does not love a blow struck in the dark, even at a monster.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

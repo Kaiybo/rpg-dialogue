@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "yabroad_x", text = "In Dalaran, studying among the humans, and complaining of their cooking. The news came late, as news does, and by the time I had ridden north the forests were ash and the roads were full of things I once called neighbours." } },
       choices = {
         { text = "You must have heard of Dalaran's fall, too.", next = "ydalaran" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ydalaran = {
@@ -78,16 +78,16 @@ P:NPC {
       choices = {
         { text = "To the school. You should have stood with them.", next = "BACK", reply = "Then I have been a coward twice, once at each gate. I will try not to make it three.", fx = { align = { honor = 1 } } },
         { text = "To yourself. A dead scholar teaches no one.", next = "BACK", reply = "That is what I tell myself, in the evenings. It sounds better in your voice.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ynever = {
       lines = { { id = "ynever_x", text = "Then I will grow old at it, which for my people is a very long time. The Argent Dawn at Light's Hope offered me a bed and work. I said I would come when the gate had given me its answer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     yhope = {
       lines = { { id = "yhope_x", text = "My mother tended the gardens near Silvermoon, and my younger sister was a ranger under Sylvanas Windrunner. I hear the ranger-general fell defending the gates. I do not like to imagine what became of her rangers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "How many letters have you written?", next = "w9_days2" },
         { text = "That sounds lonely.", next = "w9_days2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "w9_days2_d", text = "Two hundred and eleven, folded in the trunk, and in every one I tell her the gate will open soon. I have stopped believing that myself, but I will not tell her so, for a son should give his mother hope even when he has none to spare." } },
       choices = {
         { text = "Keep writing.", next = "BACK", reply = "I will. It is the only conversation the gate allows." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gate = {

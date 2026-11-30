@@ -61,7 +61,7 @@ P:Pool {
       },
       choices = {
         { text = "Cold, but effective.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cold = {
@@ -70,7 +70,7 @@ P:Pool {
       },
       choices = {
         { text = "Why take the post at all?", next = "cold_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cold_why = {
@@ -88,7 +88,7 @@ P:Pool {
       },
       choices = {
         { text = "Something's got into the furbolgs.", next = "trouble_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trouble_deep = {
@@ -106,7 +106,7 @@ P:Pool {
       },
       choices = {
         { text = "Mechanical yetis?", next = "yeti" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yeti = {
@@ -135,7 +135,7 @@ P:Pool {
       },
       choices = {
         { text = "That's good to hear.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sides = {

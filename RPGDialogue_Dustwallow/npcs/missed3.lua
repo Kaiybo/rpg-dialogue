@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Brackenwall needs good supplies to keep order.", next = "BACK", reply = "It does. Ogres break everything.", fx = { align = { order = 1 } } },
         { text = "The ogres should look after themselves.", next = "BACK", reply = "They do. Badly. Buy or go.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ycamps = {
@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you hate the humans for it?", next = "yhate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yhate = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Trade with them. A Horde that keeps its word is strong.", next = "BACK", reply = "That is what Thrall would say. I will think on it, and sew either way.", fx = { align = { honor = 1 } } },
         { text = "Remember the camps. Trust is for fools.", next = "BACK", reply = "I remember them every night. You are not wrong, and that troubles me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yneed = {
@@ -97,7 +97,7 @@ P:NPC {
         { id = "yghokkah3", text = "Cloth, oil and an end to the dragon raids. The black dragons fly over the village and the ogres hide, and the hides on my racks rot faster than I can stitch them. Krog asks the Warchief for help, and we wait." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll touch it on my way out.", next = "BACK", reply = "Good. Throm-ka." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_stitch3 = {
@@ -147,19 +147,19 @@ P:NPC {
         { id = "w7_stitch3_l1", text = "To a human, maybe. To an orc, a banner is the clan, and a clan torn in half must be sewn back together." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     who = {
       lines = { { id = "w_default", text = "The ogres, more than anyone. A Stonemaul loincloth takes as much cloth as an orc's tent, and they tear one a week, and not one of them can thread a needle with those fingers." } },
       choices = {
         { text = "So who does their sewing?", next = "sewing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sewing = {
       lines = { { id = "s_default", text = "I do, more often than I will admit in Orgrimmar. They pay in meat from Ogg'marr's block, and I have learned not to ask what the meat was." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     how = {
       lines = { { id = "h2_default", text = "I learned in the internment camps, where there was nothing to do but rot or make something. I chose to make something, and when Thrall freed us I found the Horde needed that as much as it needed axes." } },
@@ -167,7 +167,7 @@ P:NPC {
     },
     swamp = {
       lines = { { id = "sw_default", text = "It eats everything that is not oiled or waxed, and some things that are. I sell twice the thread here that I would in Durotar, because everything a warrior owns comes apart twice as fast." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Crocolisk tail is a fine meal.", next = "BACK", reply = "Yes! Krog likes it too. You have good taste.", fx = { align = { light = 1 } } },
         { text = "Ogre food is disgusting.", next = "BACK", reply = "Ogg'marr is sad now. Pay and go.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yold = {
@@ -259,7 +259,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you like Mok'Morokk?", next = "ymok" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ymok = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Follow your boss. A village needs one chief.", next = "BACK", reply = "That is what Ogg'marr does. Ogg'marr is very good at following, and at chopping.", fx = { align = { order = 1 } } },
         { text = "Follow the one who fights the dragons.", next = "BACK", reply = "Shh! Not so loud. But Ogg'marr is thinking it too.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yorcs = {
@@ -277,7 +277,7 @@ P:NPC {
         { id = "yoggmarr3", text = "The orcs are small and grumpy, but they bring tools and do not run from dragons. Krog shares his fire with ogres, which nobody ever did before. Ogg'marr cuts him the good parts, always." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -319,7 +319,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret is safe.", next = "BACK", reply = "Ha! Good friend. Ogg'marr saves you the tail." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_hunt3 = {
@@ -327,14 +327,14 @@ P:NPC {
         { id = "w7_hunt3_l1", text = "It is the best job! Ogg'marr gets the first bite of everything, and nobody tells Ogg'marr to stop." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     what = {
       lines = { { id = "w_default", text = "That one is crocolisk, and that one is raptor, and that one in the corner is a surprise. Ogg'marr found it already dead, so it is a surprise for Ogg'marr too." } },
       choices = {
         { text = "Is the surprise safe to eat?", next = "safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     safe = {
@@ -421,7 +421,7 @@ P:NPC {
       choices = {
         { text = "Patience finds every trail.", next = "BACK", reply = "It does. The swamp always speaks.", fx = { align = { order = 1 } } },
         { text = "Rushing finds the trail faster.", next = "BACK", reply = "Rushing loses it. Speak quickly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ythink = {
@@ -430,7 +430,7 @@ P:NPC {
       },
       choices = {
         { text = "Who would want that?", next = "ywho" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ywho = {
@@ -440,7 +440,7 @@ P:NPC {
       choices = {
         { text = "Tell both Krog and the humans. Truth belongs to all.", next = "BACK", reply = "That is dangerous honesty. Thrall would approve, and Krog may not.", fx = { align = { honor = 1 } } },
         { text = "Tell Krog alone. Protect the Horde first.", next = "BACK", reply = "That is what a scout should do. I will think on it as I walk.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ybarrens = {
@@ -448,7 +448,7 @@ P:NPC {
         { id = "ykagoro3", text = "Open land, where a print lasts a week and the wind is the only thief. I tracked centaur and quilboar there for the Warchief's scouts. This swamp is harder, but the ground still speaks." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "He taught you well.", next = "BACK", reply = "He taught me to be quiet. That is most of it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w7_taught3 = {
@@ -498,23 +498,23 @@ P:NPC {
         { id = "w7_taught3_l1", text = "A day lost watching a beetle is a lifetime of trails found. I would give that day again." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     whose = {
       lines = { { id = "w_default", text = "Krog guesses quilboar or centaur, and he may be right. I do not guess, because a tracker who decides before he looks will find the tracks he expects and miss the ones that are there." } },
       choices = {
         { text = "What did the prints tell you so far?", next = "prints" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     prints = {
       lines = { { id = "p_default", text = "That they were made by something heavy that was in no hurry to leave. That is all the ash will say, and the rest is waiting in the mud to the west." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     swamp = {
       lines = { { id = "s_default", text = "Water hides a print, but the reeds beside it do not lie. A bent stalk or a stone turned wet side up is enough, and I have followed less across the Barrens in a dust storm." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     care = {
       lines = { { id = "c_default", text = "Because the humans of Theramore will blame the Horde for those deaths, and we did not do it. There is no honor in burning a mother and her child, and I will find who did so that the shame falls where it belongs." } },
@@ -596,7 +596,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry.", next = "BACK", reply = "So am I. Not that sorry does anything, in a bog." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w7_marine3 = {
@@ -604,34 +604,34 @@ P:NPC {
         { id = "w7_marine3_l1", text = "I did, and I'd do it again, and I'd still miss it. A man can be right and miserable at the same time; I'm living proof of it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "I enlisted with the marines of Kul Tiras at sixteen, and I swore my oath to Admiral Proudmoore. Then his own daughter stood aside while the orcs cut him down, and I was expected to salute her the next morning as if nothing had happened." } },
       choices = {
         { text = "So you ran.", next = "ran" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ran = {
       lines = { { id = "r_default", text = "I stayed longer than you'd think, and hated every watch of it. In the end a good many of us went over the wall together, and I've had plenty of cold nights since to wonder whether it was honor or only sulking." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     lost_point = {
       lines = { { id = "l_default", text = "Balos Jacken did, the sanctimonious cur. I went to the ogres' stores because we were hungry, and he was so afraid of the Stonemaul finding out that he put me out to starve by myself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     badge = {
       lines = { { id = "b_default", text = "I drank at the Shady Rest more nights than I can count, and I left a good deal there besides coin. A badge on the floor of an inn proves a man had a thirst, and I'll swear to that and to nothing else." } },
       choices = {
         { text = "Then who burned it?", next = "who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     who = {
       lines = { { id = "wh_default", text = "If I knew that, I'd have something to sell, and I wouldn't be sleeping in a bog. I liked Hyal, and his wife fed me when I couldn't pay, so whoever did it had better hope Vimes finds them before I do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     forever = {
       lines = { { id = "f_default", text = "No, I can't, and I know it better than you do. Theramore would hang me, Lost Point won't have me, and the ogres would do worse than either, so I'm open to suggestions, friend." } },
@@ -643,7 +643,7 @@ P:NPC {
       choices = {
         { text = "She betrayed her father and her people.", next = "BACK", reply = "There, you see it too, and you never even wore the tabard. Say that in Theramore and see how welcome you stay.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "You deserted. Don't blame her for your choices.", next = "BACK", reply = "Easy for you to say with dry boots. Maybe you're right, but it changes nothing out here.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     live = {
@@ -651,7 +651,7 @@ P:NPC {
       choices = {
         { text = "What does a man learn about crocolisks?", next = "live2" },
         { text = "A marine should be used to rough living.", next = "live2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     live2 = {
@@ -663,7 +663,7 @@ P:NPC {
       choices = {
         { text = "Why did you raid their stores at all?", next = "ogres2" },
         { text = "Robbing ogres is a bold way to make enemies.", next = "ogres2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ogres2 = {

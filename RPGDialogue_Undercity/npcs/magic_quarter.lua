@@ -640,7 +640,7 @@ P:NPC {
         { text = "Let Dalaran rebuild in peace. Revenge only feeds the Scourge.", next = "BACK", reply = "Peace. They'd like that, I'm sure, behind their gates and wards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "They'll keep paying until their walls come down.", next = "BACK", reply = "Now that is a sentence I'd like engraved somewhere. Go on, then, and bring me back a robe or two.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Most of them were apprentices. They didn't close those gates.", next = "BACK", reply = "They live behind them, and that's close enough for me. You'll lose that tenderness in a year or two, I promise.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -748,7 +748,7 @@ P:NPC {
       choices = {
         { text = "Then teach me well, and I'll prove worth it.", next = "BACK", reply = "Prove it, then. I'll be watching, and I don't blink any more.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't need your liking, only your spells.", next = "BACK", reply = "Good. We understand each other perfectly, which is rare in this city.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     m_others = {
@@ -756,14 +756,14 @@ P:NPC {
       choices = {
         { text = "I'll hold the door, then.", next = "BACK", reply = "Then you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hate = {
       lines = { { id = "ha_default", text = "Because the Kirin Tor sealed their gates while the plague came down the roads, and then walled off their city with us outside it, rotting. They called it caution, and I call it a debt I intend to collect." } },
       choices = {
         { text = "Is revenge enough to live on?", next = "hate_enough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hate_enough = {
@@ -772,23 +772,23 @@ P:NPC {
       choices = {
         { text = "Then let them pay for what they did.", next = "BACK", reply = "Pay they shall, and I'll be there to see the accounts settled. Dalaran has a long debt to us.", fx = { align = { honor = -1 } } },
         { text = "Dalaran's mages bled too. Spare the innocent ones.", next = "BACK", reply = "Innocent? There's no such thing in Dalaran's halls, only those who were quicker to run. I'll consider your mercy and discard it.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     first = {
       lines = { { id = "fi_default", text = "To finish a spell, whatever happens around you. Fire that stops halfway is just a warm draught, and a mage who flinches is a corpse with good intentions." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     bethor = {
       lines = { { id = "be_default", text = "Bethor was Kirin Tor once, and a good one, which I hold against him less than I'd like. He's patient with questions where I'm not, so send the slow ones to him." } },
       choices = {
         { text = "He was one of them, and you trust him?", next = "bethor_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bethor_trust = {
       lines = { { id = "bt_default", text = "He died outside their walls with the rest of us, which buys a great deal of trust in this city. He'd forgive them, given the chance, and I wouldn't, and we've agreed never to discuss it over the same candle." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     schools = {
       lines = {
@@ -797,19 +797,19 @@ P:NPC {
       },
       choices = {
         { text = "And the arcane? That's Dalaran's art, surely.", next = "schools_arcane" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     schools_arcane = {
       lines = { { id = "sa_default", text = "Arcane belongs to whoever can hold it, not to whoever built the tower. I teach it with particular care, so that one day a Forsaken mage can stand at their gate and use their own art to knock." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     dome = {
       lines = { { id = "do_default", fx = { learn = { "dalaran" } }, text = "The demons broke it during the war, and the Kirin Tor who survived raised a violet dome over the ruins on Lordamere Lake and sealed themselves inside. They're rebuilding in there, and the dead are not invited." },
       },
       choices = {
         { text = "Can the dome be broken?", next = "dome_gate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dome_gate = {
@@ -818,14 +818,14 @@ P:NPC {
       choices = {
         { text = "They kept a plague from their city. That's order.", next = "BACK", fx = { affinity = -1, align = { order = 1 } } },
         { text = "They abandoned their own. Tear down their walls.", next = "BACK", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     troll = {
       lines = { { id = "tr_default", text = "So I'm told, and I've watched your shadow hunters work, and I'll concede it's effective, if undisciplined. Books at least can't change their minds about you halfway through a spell, which is more than I'd say for a spirit." } },
       choices = {
         { text = "The loa are more faithful than your Kirin Tor.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -964,7 +964,7 @@ P:NPC {
       choices = {
         { text = "I can't hate them either. I miss it too.", next = "BACK", reply = "Then we'll miss it together, and quietly, so as not to upset Kaelystia.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I hate them, Pierce, and they'll answer for it.", next = "BACK", reply = "Then go gently in your hating, and spare the students. They didn't shut the gate.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     m_orc = {
@@ -972,7 +972,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be a mended orc, gladly.", next = "BACK", reply = "And I'll be a mended schoolmaster, for having a pupil again. Shall we begin?", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm not broken, schoolmaster. Just teach.", next = "BACK", reply = "Of course, forgive me; that was the schoolmaster talking. Let's begin.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     m_tauren = {
@@ -996,7 +996,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "The plague reached it in the spring, and the pupils went home and never came back. I locked the door behind them and sat down to wait, and I've no memory of what came after until the Dark Lady woke me." } },
       choices = {
         { text = "I'm sorry, Pierce.", next = "school_sorry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     school_sorry = {
@@ -1005,43 +1005,43 @@ P:NPC {
       choices = {
         { text = "Keep the key. Some things should be kept.", next = "BACK", reply = "I think I shall, and I'm glad to have someone else say it. Devotion or habit, it's mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Throw it in the canal and teach here instead.", next = "BACK", reply = "I do teach here, and I'll teach better for keeping it. The canal can have something else.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dead = {
       lines = { { id = "de_default", text = "Slower to start and harder to stop, I'd say. We don't tire, so a Forsaken student will practise the same frost bolt until morning, which is wonderful until he freezes the canal." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     book = {
       lines = { { id = "bo_default", text = "A treatise on ley lines, or rather half of one, because the back half was water-damaged and the front half was written by someone who couldn't spell. I've been reading it for a month, and I'm enjoying it enormously, though I couldn't tell you why." } },
       choices = {
         { text = "What happened to the other half?", next = "book_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     book_lost = {
       lines = { { id = "bl_default", text = "The canal, I'm afraid, or rather a student who was reading it on the canal's edge when a frost bolt went astray. I've forgiven him, mostly, and I've asked the Deathguard to look for any other copies when they're out in the ruins." } },
       choices = {
         { text = "I'll keep an eye out for a copy.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lake = {
       lines = { { id = "la_default", text = "On Lordamere Lake, on the Hillsbrad side, a little stone house with a blue door and twelve desks, and a view of the Violet Citadel across the water. The pupils used to wave at the towers, as if the mages could see them." } },
       choices = {
         { text = "What's there now?", next = "lake_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lake_now = {
       lines = { { id = "ln_default", fx = { learn = { "dalaran" } }, text = "I don't know, and I've not been brave enough to go and look. I'm told the citadel's behind a great violet dome now, and I like to imagine the school's still there with its door locked, waiting for the spring term." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     kaelystia = {
       lines = { { id = "ka_default", text = "Oh, no, not in the least, and I don't blame her, though I do wish she'd sleep, or whatever we do instead of sleeping. She was turned away at Dalaran's gate with the plague in her lungs, and I was only ever turned away by a librarian." } },
       choices = {
         { text = "Should she let it go?", next = "kaelystia_grudge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kaelystia_grudge = {
@@ -1057,14 +1057,14 @@ P:NPC {
       lines = { { id = "oh_default", text = "Keep your off hand still and let it guide, not push, as if you're pointing at something across a room. The scorch marks come from wanting the fire too much, and the fire always knows when it's wanted." } },
       choices = {
         { text = "Thank you, Pierce, that helps a great deal.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     troll = {
       lines = { { id = "tr_default", text = "Does it? Then the loa must be rather like a library that talks back, which is my idea of paradise, honestly. You must tell me how you ask them for a spell, and whether they ever say no." } },
       choices = {
         { text = "They say no often, and they laugh when they do.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -1113,7 +1113,7 @@ P:NPC {
       choices = {
         { text = "Do you know where it is now?", next = "w3_where" },
         { text = "Could you make its equal?", next = "BACK", reply = "In time, perhaps, and with a better master than the one I became. I have the runes, but not yet the patience." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_where = {
@@ -1151,26 +1151,26 @@ P:NPC {
       choices = {
         { text = "Every craft needs a master's standards.", next = "BACK", reply = "It does, and I'm pleased to hear it said. Come to my bench when you're ready to learn which swords deserve it.", fx = { align = { order = 1 } } },
         { text = "Results matter more than standards, Gregorian.", next = "BACK", reply = "Results, {g:he|she} says, as though a fine sword ground to dust were a result. Go and break things elsewhere.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     learned = {
       lines = { { id = "le_default", text = "In the palace above, as a junior to the court enchanter, who put a shine on King Terenas's ceremonial blades. I was polishing one of them on the day Prince Arthas came home, and I've not polished a blade for royalty since." } },
       choices = {
         { text = "So you saw Arthas return.", next = "learned_arthas" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     learned_arthas = {
       lines = { { id = "la_default", text = "I saw the bells ring and the petals fall, and I went back to my bench, because the work wasn't finished. I have had years since to think about that unfinished blade." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     dust = {
       lines = { { id = "du_default", text = "Dust is no more just dust than wine is just grapes. Strange dust from a farmhand's boots is thin and sour, but strange dust from a good soldier's blade has body to it, and a little warmth on the finish, and I can tell the two apart blindfolded." } },
       choices = {
         { text = "Blindfolded? How is that even possible?", next = "dust_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dust_how = {
@@ -1183,27 +1183,27 @@ P:NPC {
     },
     see_edge = {
       lines = { { id = "se_default", text = "A soldier's answer, sensible and a little dull. You'll keep your weapons sharp, and I'll keep the poetry, and we needn't trouble one another." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     see_maker = {
       lines = { { id = "sm_default", text = "Ah, now that is the beginning of taste. Every blade remembers its maker a little, and the best enchantments only coax that memory out." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     see_price = {
       lines = { { id = "sp_default", text = "Then you've the soul of a goblin, and I'll thank you to keep it on your side of the table. Some things are worth more than they fetch, though I don't expect you to believe me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     crowe = {
       lines = { { id = "cr_default", text = "Lavinia is thorough, and patient, and I could never do what she does with beginners. I do wish she'd stop letting them handle rods with bare hands, though, because I can taste their fingers in the dust for weeks afterwards." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     everything = {
       lines = { { id = "ev_default", text = "Everything? You break good steel and bad steel alike and call it efficiency? That is the habit of a quarry, not a craftsman, and I'll ask you to say it more quietly near my bench." } },
       choices = {
         { text = "Quick work keeps the Scourge back. That's what counts.", next = "BACK", reply = "Then go and keep it back, and leave my bench in peace. Craft can wait for the end of the war, I suppose.", fx = { align = { order = -1 } } },
         { text = "You're right. I'll learn to choose with care.", next = "BACK", reply = "Splendid, then we'll make an enchanter of you yet. Bring me a sword you think deserves it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -1285,7 +1285,7 @@ P:NPC {
       choices = {
         { text = "So you're Mordan's teacher?", next = "w3_mordan" },
         { text = "You two sound like a matched pair.", next = "BACK", reply = "Don't you tell him that, love. He'd never knock on wood again if he thought I'd approve." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_mordan = {
@@ -1325,19 +1325,19 @@ P:NPC {
       choices = {
         { text = "Manners still matter, even here.", next = "BACK", reply = "They do, and they're rarer than anything I sell. Thank you for remembering.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Coin talks louder than thank you, Hannah.", next = "BACK", reply = "Louder, perhaps, but it's the thank you I remember at night. Spend your coin, dear, and mind your manners.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     source = {
       lines = { { id = "so_default", text = "Here and there, and from the apothecaries when they've something left over. I don't ask what was boiled to make the ash, and I'd recommend you don't either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     horseshoe = {
       lines = { { id = "ho_default", text = "For luck, dear, same as it hung over my mother's door in Tirisfal. I know, I know, I died anyway, but I'd have died a good deal sooner without it, I'm sure of that." } },
       choices = {
         { text = "You're superstitious, then?", next = "superstition" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     superstition = {
@@ -1350,24 +1350,24 @@ P:NPC {
     },
     charm_yes = {
       lines = { { id = "cy_default", text = "Good, and don't you dare tell me what it is, or it'll stop working. Keep it in the left pocket; that's the side nearer the heart, even if yours has stopped." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     charm_no = {
       lines = { { id = "cn_default", text = "That's what my husband said, love, and he was the first in our street to go. I'm not saying the two are connected, but I'm not saying they aren't, either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     charm_you = {
       lines = { { id = "cx_default", text = "Oh, go on with you! Well, then, you'd better come back regularly, because a charm only works if you keep it close." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     shards = {
       lines = { { id = "sh_default", text = "Light, no, dear, you make those yourself, and I'd thank you not to do it near my table. I'll sell you candles and chalk all day long, but whatever goes into those little purple stones, I want no part of." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ankh = {
       lines = { { id = "an_default", text = "Ankhs, yes, I keep a few for the shamans that come through on the zeppelin. Strange things, love, a charm that brings you back from the dead, and I'll admit it's the only one I sell that I'm a little jealous of." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 

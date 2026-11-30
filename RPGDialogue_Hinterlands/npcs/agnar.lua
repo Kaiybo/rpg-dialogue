@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll stay on your gryphons' good side.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "It's strange that they like meat.", next = "faerie_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     faerie_why = {
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Protectors of what?", next = "faerie_protect" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     faerie_protect = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "And if it never chooses anyone?", next = "gryphons_none" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gryphons_none = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "You're right. A beast's choice should be respected.", next = "BACK", reply = "Aye, that's how I see it, an' it's good tae hear someone else say so. She's sat on that same ledge for a week now, glarin' at the riders, an' I'll no' be the one tae drag her off it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A bird that won't serve is a burden. Train it.", next = "BACK", reply = "Train it, ye say? Ye cannae train a gryphon that's decided against ye, an' I'll no' try. Let it be.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       lines = {
         { id = "wk_default", text = "Feed the chicks, mend the wings, settle the quarrels between birds who've decided they hate each other. An' now an' again someone walks in wi' an egg from the far side o' the world an' asks me tae help hatch it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     jealous = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "You helped hatch it. It's half yours.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep talking to it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

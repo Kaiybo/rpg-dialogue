@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Hope is a weapon too. Keep it sharp.", next = "BACK", reply = "Hah! That it is, and I keep it sharper than my axe. The grunts will go home, or I'll carry them myself.", fx = { align = { light = 1 } } },
         { text = "False hope gets orcs killed, Haggrum.", next = "BACK", reply = "Maybe so, but no hope at all gets them killed faster. I'll keep smiling, and you keep your eyes open.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     betrayal = {
@@ -87,7 +87,7 @@ P:NPC {
     },
     betrayal_sorry = {
       lines = { { id = "bs_default", text = "So am I, friend, every day. Ag'tor cut their names into the post, and I sit by it sometimes and tell them the camp news, which is never much." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     betrayal_belgrom = {
       big = true,
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Belgrom was wrong. Some allies aren't worth having.", next = "BACK", reply = "Aye, and I'll not argue it, though I'll not say it near the Warchief's ears either. Some lessons cost more than they're worth.", fx = { align = { order = -1 } } },
         { text = "Orders are orders. The Horde must take its chances.", next = "BACK", reply = "Orders are orders, and I follow them like any grunt. But I'll keep one eye on every robe in this camp.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brother = {
@@ -106,12 +106,12 @@ P:NPC {
       lines = { { id = "bf_default", text = "Before the camp, my brother and I would come out here alone, scouting, and camp in the wilderness with nobody for miles. Eternal autumn, they call it, and it was beautiful, if you didn't look too closely at the ruins." } },
       choices = {
         { text = "And now?", next = "before_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     before_now = {
       lines = { { id = "bn_default", text = "Now there are naga in the water, satyrs in the woods and an elf's grave-markers by our fire. I tell my brother we've finally got neighbours, and he never laughs, but I keep saying it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     warrior = {
       lines = { { id = "w_default", text = "Because a frown never turned an axe, friend, and a smile has turned a few duels my way when the other orc wondered what I knew that he didn't. Try it sometime." } },

@@ -49,7 +49,7 @@ P:NPC {
         { id = "op_ungoro_r1", text = "A wonder, you say, like the dinosaurs are gonna sign autographs. Fine, enjoy your wonder, and I'll be over here not gettin' eaten." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     op_ungoro_r2 = {
@@ -57,7 +57,7 @@ P:NPC {
         { id = "op_ungoro_r2", text = "Finally! Somebody with sense, and a pulse! I'd shake your hand, but I'm keepin' both mine ready for runnin'." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     op_ungoro_r3 = {
@@ -65,7 +65,7 @@ P:NPC {
         { id = "op_ungoro_r3", text = "Brave enough, sure, and fast enough, and lucky enough. I'm one out of three, pal, and it ain't the first one." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "w_default", text = "The pay was good and the brochure was very misleading, pal. It said a land untouched by time, and I thought that meant quiet, not full of lizards that haven't learned they're supposed to be extinct, and there's no refund clause." } },
       choices = {
         { text = "Why not just leave?", next = "why_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_leave = {
@@ -126,14 +126,14 @@ P:NPC {
       choices = {
         { text = "Fair trade. Those beasts would eat you.", next = "BACK", reply = "See? You get it, pal! A bone's a bone, and a goblin who gets eaten for authenticity doesn't get paid at all.", fx = { align = { honor = -1 } } },
         { text = "Lying to your own leaders is shameful, Spark.", next = "BACK", reply = "Shameful, sure, but shame doesn't have teeth, pal, and the devilsaurs do. I'll feel bad about it later, from somewhere far away.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dadanga = {
       lines = { { id = "d_default", key = true, text = "Yeah, yeah, I know Dadanga dislikes smoke. From the smell of it, pal, Dadanga also dislikes bathing, and I'd pay good money to change that." } },
       choices = {
         { text = "That's unkind.", next = "dadanga_unkind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dadanga_unkind = {
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "o_default", text = "Gadgetzan first, pal, for a bath, a bed and a drink with ice in it. Then I'd go somewhere cold and boring, like Everlook, and sell shovels to people who don't know any better." } },
       choices = {
         { text = "And the expedition? You'd just leave them?", next = "out_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     out_stance = {
@@ -157,7 +157,7 @@ P:NPC {
       choices = {
         { text = "You signed on. See the job through.", next = "BACK", reply = "See it through? Pal, the job's gonna see me through a raptor's gullet if I stay. I'll think about it, but I'm keepin' my bags packed.", fx = { align = { honor = 1 } } },
         { text = "Fair. Nobody's owed your life for a wage.", next = "BACK", reply = "Finally, somebody with a head for contracts! My life's not on the payroll, pal, and I've read the fine print twice.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     flyer = {

@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "The stone holds the city up. Trust what was built properly.", next = "BACK", reply = "It was built properly, every course of it, and I made sure of that myself. The stone's never been the problem; the ledgers were.", fx = { align = { order = 1 } } },
         { text = "The stone remembers the debt. Pay the masons and be done with it.", next = "BACK", reply = "If only it were that simple, friend. I've said it to the House a dozen times, and they nod and send for the next petition.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Stone and law keep people safe. The fields can look after themselves.", next = "BACK", reply = "That's what the House told me when they cut the gardens from my drawings. I suppose I lost that argument too.", fx = { align = { order = 1 } } },
         { text = "Then tear up a street or two and let the land back in.", next = "BACK", reply = "Ha! I'd love to, and the nobles would hang me from my own scaffolding before the first cobble came up.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then the plans should be locked away, and the drains watched.", next = "BACK", reply = "They are, as well as I can manage. Edwin knows those tunnels better than any guard, though, because he dug half of them.", fx = { align = { order = 1 } } },
         { text = "Every city needs back doors. Leave some of them open.", next = "BACK", reply = "Edwin would agree with you, and look what he does with the ones he kept. I'll keep mine shut, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "The Quarter should answer to the city's rules like anyone else.", next = "BACK", reply = "They should, and I've the petitions to prove I've asked. The Sanctum sends back very polite notes that say nothing at all.", fx = { align = { order = 1 } } },
         { text = "Mages have better things to worry about than mortar.", next = "BACK", reply = "Until their tower leans, and then it's my fault for the mortar. Mark my words, they'll be in this office within the year.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "A gate is only as good as the soldier standing in it.", next = "BACK", reply = "Aye, that's so, and the best gate in the world won't hold if the man behind it doesn't. Still, I'd rather give him good stone to stand behind.", fx = { align = { order = 1 } } },
         { text = "Stone does the work. Soldiers just fill the gaps.", next = "BACK", reply = "Spoken like a {g:mason's son|mason's daughter}, and I'll not argue. Just don't say it in front of the Stormwind Guard; they're touchy about it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "A city should make room for the ones who keep its roads safe.", next = "BACK", reply = "That's what I keep telling the House, and they keep telling me wolves stain the cobbles. I'll keep trying, for what it's worth.", fx = { align = { order = 1 } } },
         { text = "Beasts belong outside the walls. Mine waits by the gate.", next = "BACK", reply = "You'd make my life a great deal easier if every hunter in this city thought the same. The stable master would thank you too.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "The faith in those stones is real, whoever paid for them.", next = "BACK", reply = "That's a kinder thought than I can manage, and maybe a truer one. I'll think on it, though I still won't kneel there.", fx = { align = { light = 1 } } },
         { text = "Then it's a monument to a lie, and I won't pray there either.", next = "BACK", reply = "I didn't say it was a lie, only that it's unpaid. The masons' work was honest, even if the House wasn't. Still, I take your meaning.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -157,7 +157,7 @@ P:NPC {
       choices = {
         { text = "The law must deal with the Defias, whatever the House owes.", next = "BACK", reply = "It must, and I'll not pretend otherwise, for they've killed men who had nothing to do with the debt. But the House made them, all the same.", fx = { align = { order = 1 } } },
         { text = "When the law cheats men, they've a right to take what's theirs.", next = "BACK", reply = "That's Edwin's own argument, word for word, and it's led to Moonbrook and blood on the road. Be careful whose words you borrow.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bx_nelf = {
@@ -198,7 +198,7 @@ P:NPC {
         { text = "You'd never sell the Cathedral's stones. It's the same for us.", tag = "Persuade", next = "bx_xnelf_soft",
           check = { pass = { any = { { disposition = { min = 55 } }, { questDone = TODO_QUEST("The Unsent Letter") }, { class = "DRUID" } } } },
           fail = { next = "bx_xnelf_fail", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bx_xnelf_2 = {
@@ -218,7 +218,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other, Architect.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     bx_xnelf_fail = {
@@ -226,7 +226,7 @@ P:NPC {
         { id = "bxf_default", text = "Prettily said, but a forest isn't a cathedral, whatever the druids tell you. Come back when I've had more sleep, and I may agree with you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "I'll let you work.", next = "END" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       choices = {
         { text = "You could have stood with the masons.", next = "hu_stones2" },
         { text = "It wasn't your purse to open, Architect.", next = "hu_stones2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hu_stones2 = {
@@ -275,7 +275,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it's a roll of honour. Keep it safe.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_stones_fail = {
@@ -283,7 +283,7 @@ P:NPC {
         { id = "hum_fail", text = "A pretty sentiment, and the House would carve it in marble and send the masons the bill. Come back when you've seen Westfall, and we'll speak of debts." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "I'll let you work, Architect.", next = "END" },
       },
     },
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "Do you still blame the House of Nobles?", next = "op_nobles" },
         { text = "Too far how?", next = "riot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     riot = {
@@ -400,7 +400,7 @@ P:NPC {
         fx = { learn = { "defias" } } } },
       choices = {
         { text = "That doesn't make you a coward.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -426,12 +426,12 @@ P:NPC {
         fx = { learn = { "westfall" } } } },
       choices = {
         { text = "Is anything left?", next = "farm_father" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     farm_father = {
       lines = { { id = "ff_default", text = "My father says my first compass is still in a chest under the ash. It's useless to me now, but I think about it more often than the Cathedral." } },
-      choices = { { text = "Maybe someone could fetch it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Maybe someone could fetch it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } }, { text = "I have another question for you.", next = "BACK" } },
     },
 
     westfall_kin = {
@@ -455,7 +455,7 @@ P:NPC {
     },
     dwarf_stone2 = {
       lines = { { id = "dwarf_stone2_l", text = "The mortar on the Cathedral's east side. We ran out of money before we ran out of wall, and I've been waiting years for someone to notice." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     mason_child = {
       big = true,

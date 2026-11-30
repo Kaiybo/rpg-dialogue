@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Nobody leaves their corner, nobody walks in front of the king, and nobody stops unless the king stops first. I made up the third rule myself, after John sat down in the road and we lost him for a whole hour." } },
       choices = {
         { text = "What happens to a guard who breaks one?", next = "breaks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     breaks = {
@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do you want to be a guard so badly?", next = "ywhy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ywhy = {
@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "yw_default", text = "My father was in the King's army, and he went away when I was small and didn't come back. Mother says he kept his post right to the end, so I want to keep mine, even if it's only a corner of a game." } },
       choices = {
         { text = "Then you honour him every step.", next = "BACK", reply = "That's what I think too, but don't tell the others, please.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yquarrel = {
@@ -206,7 +206,7 @@ P:NPC {
       lines = { { id = "k_default", text = "I thought of the game, so I got to choose, and I chose king. Dana says we should take turns, but a real king doesn't take turns, and I told her so." } },
       choices = {
         { text = "What did Dana say to that?", next = "dana" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dana = {
@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "ywo_default", text = "That one day the others won't want to play any more. Dana's getting bored of being a guard, and Aaron's going to join the real guard when he's older, and then I'll be a king with nobody around him at all." } },
       choices = {
         { text = "Then let Dana have a turn as king.", next = "yturn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yturn = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "Who enforces them?", next = "yenforce" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yenforce = {
@@ -362,7 +362,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Mostly wolves, and they stay back in the trees if we all keep together. Once I saw a kobold with a candle on its head near the road to Northshire, and it ran away before I could show anyone." } },
       choices = {
         { text = "Did the others believe you?", next = "believe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     believe = {
@@ -382,7 +382,7 @@ P:NPC {
       lines = { { id = "ysc_default", text = "A man in a red mask, standing very still in the trees near the Jasperlode road, watching us go past. I didn't tell the others because they'd have run, and if you run, the wolves chase you, so I just kept walking and kept watching him." } },
       choices = {
         { text = "You should tell Marshal Dughan.", next = "ytell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ytell = {
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Who could teach you?", next = "yteach" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yteach = {
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Coming home, when you can see the inn and smell the supper. Sometimes Innkeeper Farley's cooking drifts right across the square, and then even Cameron walks faster." } },
       choices = {
         { text = "What's your favourite supper?", next = "supper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     supper = {
@@ -538,7 +538,7 @@ P:NPC {
       lines = { { id = "yf_default", text = "My father carries sacks at the mill outside Stormwind, and Mother does washing for the inn. They're both tired all the time, which is probably where I get it from, so when I complain about my feet Mother says I come by it honestly." } },
       choices = {
         { text = "Do they mind you marching all day?", next = "ymind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ymind = {
@@ -552,7 +552,7 @@ P:NPC {
       lines = { { id = "yr_default", text = "Sit by the pond and watch the fish, or lie under the big tree by the Maclure farm and count clouds instead of steps. Clouds don't need counting, either, which is what makes them so restful." } },
       choices = {
         { text = "Why don't you, then?", next = "ywhy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ywhy = {
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "f_default", text = "A feather, a bent nail, a river stone with a stripe right round it, and a beetle that's green on top and purple underneath. The beetle's the best one, but he keeps walking out of my pocket." } },
       choices = {
         { text = "Where do you keep it all?", next = "keep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     keep = {
@@ -691,7 +691,7 @@ P:NPC {
       lines = { { id = "yra_default", text = "A coin with a lion on it, only the lion's wrong, it's got a crown with spikes. I found it by the old graveyard near Northshire, and Aaron says it might be from Lordaeron, from before the war, from somebody who isn't alive any more." } },
       choices = {
         { text = "Maybe you should give it back to the graveyard.", next = "ycoin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ycoin = {
@@ -705,7 +705,7 @@ P:NPC {
       lines = { { id = "ypa_default", text = "I live with my aunt in the big house, because my mother's in Stormwind sewing for a lady, and she sends for me in the winter. Auntie doesn't mind the box as long as it stays under the bed and nothing in it climbs out at night." } },
       choices = {
         { text = "Does anything climb out?", next = "yclimb" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yclimb = {
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Guard Thomas at the east bridge when we go that far, and the wagon man by the crossroads, and the brothers at the abbey. Brother Neals gave us each a grape once, and Cameron said it was tribute." } },
       choices = {
         { text = "Who's the nicest of them?", next = "nicest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     nicest = {
@@ -848,7 +848,7 @@ P:NPC {
       lines = { { id = "yse_default", text = "That the man who sells the wagon goods at the crossroads isn't from Elwynn at all, he's from Westfall, and he left because his farm was taken by the red masks. He told me not to tell anyone, but you aren't anyone, you're a hero." } },
       choices = {
         { text = "You shouldn't share what he told you.", next = "yshare" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yshare = {
@@ -862,7 +862,7 @@ P:NPC {
       lines = { { id = "ywh_default", text = "Missus Hargrove upstairs in the big house, mostly, and all the mothers take turns besides. When the six of us come home dusty she lines us up by the pump and scrubs us one at a time, and Cameron goes last because he's the king." } },
       choices = {
         { text = "Is she kind to you?", next = "ykind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ykind = {
@@ -982,7 +982,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Guards and Defias, mostly, and nobody wants to be the Defias, so we draw straws. Mark's got a red kerchief his mother doesn't know about, and whoever loses has to wear it." } },
       choices = {
         { text = "Who wins, the guards or the Defias?", next = "wins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wins = {
@@ -1007,7 +1007,7 @@ P:NPC {
       },
       choices = {
         { text = "Which shelf would be fuller?", next = "yshelf" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yshelf = {
@@ -1138,7 +1138,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because I'm always the nearest one when something falls over. It's only that I'm the quickest, so I get there first, and then it looks like it was me." } },
       choices = {
         { text = "And was it you?", next = "wasit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wasit = {
@@ -1157,7 +1157,7 @@ P:NPC {
       lines = { { id = "yfa_default", text = "Once all the way to the Eastvale logging camp, to see if I could, and I could! But it was dark when I got back, and Mother was standing at the door with her arms folded, and that was the slowest walk home I've ever done." } },
       choices = {
         { text = "Was she very angry?", next = "yangry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yangry = {
@@ -1172,7 +1172,7 @@ P:NPC {
       lines = { { id = "yaf_default", text = "Being slow, I suppose, because the slow ones get caught. Not in games, I mean really. When the gnolls took the Maclure sheep, the slow ones were the ones that went, and I've thought about that ever since." } },
       choices = {
         { text = "Speed isn't everything, Mark.", next = "yspeed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yspeed = {
@@ -1293,7 +1293,7 @@ P:NPC {
       lines = { { id = "d_default", text = "A button, some worms, half a horseshoe and a stone that looks a bit like a tooth. I'm keeping the tooth one, in case it's off a dragon." } },
       choices = {
         { text = "It might well be a dragon's.", next = "dragon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dragon = {
@@ -1312,7 +1312,7 @@ P:NPC {
       lines = { { id = "ywy_default", text = "Because Clara's grandfather was here before the orcs came, in the First War, and Clara says he buried the family silver so they wouldn't get it. Nobody ever found it again, because he forgot which row, and that's practically a treasure map." } },
       choices = {
         { text = "If you find it, it's Clara's, though.", next = "ysilver" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ysilver = {
@@ -1327,7 +1327,7 @@ P:NPC {
       lines = { { id = "ypa_default", text = "My dad went to Westfall to work a farm there, and then the farms went bad, and nobody's heard from him since the harvest. Clara's my mum's cousin, so I stay here, and I dig, because if I find the silver he won't have to work anywhere." } },
       choices = {
         { text = "Has anyone looked for him?", next = "ylooked" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ylooked = {
@@ -1452,7 +1452,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because most of them are farm lads and shop girls who've never held a blade, and the first thing they hear is a marshal shouting about vermin. A friendly face costs nothing, and I think it sends them out a little braver." } },
       choices = {
         { text = "Do they all come back?", next = "comeback" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     comeback = {
@@ -1471,7 +1471,7 @@ P:NPC {
       lines = { { id = "ybe_default", text = "A schoolteacher's daughter from Goldshire, and then a schoolteacher myself, until the Defias trouble emptied half the classroom. The abbey needed someone to meet the recruits, and Brother Sammuel thought I'd the right sort of voice for it." } },
       choices = {
         { text = "Why did the classroom empty?", next = "yempty" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yempty = {
@@ -1479,7 +1479,7 @@ P:NPC {
       lines = { { id = "yem_default", text = "Families moved into Stormwind for the walls, or went east to Lakeshire, and a few of the older boys went to Westfall to join the masons' grievance. One of them was mine, a clever lad named Tobin, and I've wondered since whether I taught him to be angry." } },
       choices = {
         { text = "You taught him to think. That's no crime.", next = "BACK", reply = "Thank you, {name}. I shall try to believe that.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     yworry = {

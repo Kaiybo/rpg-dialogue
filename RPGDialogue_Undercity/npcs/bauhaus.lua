@@ -47,11 +47,11 @@ P:NPC {
     },
     prej_bauhaus_why = {
       lines = { { id = "prej_bauhaus_why_default", text = "Forty thousand, more or less, and a good third of them are guesses from tombstones in Brill. Each was somebody, and I won't let them become nobody just because the Scourge was faster than the scribes." } },
-      choices = { { text = "I see. Let me answer you, then.", next = "prej_bauhaus" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I see. Let me answer you, then.", next = "prej_bauhaus" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     prej_bauhaus_calm = {
       lines = { { id = "prej_bauhaus_calm_default", text = "Now there's a question nobody asks. Most of the missing are from Andorhal and Stratholme, and I'll want them in triplicate, but the thought is very nearly touching." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_forsaken = {
       big = true,
@@ -110,14 +110,14 @@ P:NPC {
       lines = { { id = "ce_default", text = "Because a city that doesn't know who lives in it, in whatever sense, is not a city but a crowd. The Dark Lady wishes to rule a people, and a people must first be counted." } },
       choices = {
         { text = "How do you count people who don't want to be found?", next = "census_hidden" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     census_hidden = {
       lines = { { id = "ch_default", text = "With considerable patience and the occasional deathstalker. Most of them turn up eventually, usually at the bank, because even the dead like to know where their money is." } },
       choices = {
         { text = "So your records serve the Deathstalkers too.", next = "census_serve" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     census_serve = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Accurate records protect the city. Good work.", next = "BACK", reply = "They do, and it is gratifying to hear someone outside this office say so. Accuracy is the only kindness a ledger can offer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A list of names is a dangerous thing to keep.", next = "BACK", reply = "Every list is, in the wrong hands, which is why mine stay in the right ones. I'll thank you not to suggest otherwise.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "Did you change yours?", next = "names_own" },
         { text = "Do you count the Forsaken as Lordaeron's people, Overseer?", next = "op_forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     names_own = {
       lines = { { id = "no_default", text = "I did not, and that is all I intend to say on the matter. A clerk who keeps everyone else's secrets is entitled to one or two of his own." } },
       choices = {
         { text = "Understood, Overseer.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -150,14 +150,14 @@ P:NPC {
       lines = { { id = "as_default", text = "Everyone, sooner or later. Widows, brothers, old soldiers looking for their sergeants, and they all ask it the same way, as though the answer might be different if they're polite enough." } },
       choices = {
         { text = "What do you tell them?", next = "asks_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     asks_tell = {
       lines = { { id = "at_default", text = "The truth, which in this city is seldom simple. Dead is not the end of the entry anymore; there's dead, and risen, and Scourge, and missing, and I've a column for each." } },
       choices = {
         { text = "That must be hard to say aloud.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -176,7 +176,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Jeremiah Payson sells cockroaches near the bank, and it takes a special gift to sell cockroaches. He was Felstone once, of a farming family out in the Plaguelands, and he'd sooner you didn't remind him." } },
       choices = {
         { text = "His sister wanted him to have that parcel.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

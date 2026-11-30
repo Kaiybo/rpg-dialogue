@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Lakeshire's got shops enough, and the folk there buy fish, not armour. Out here every fighter who's lost a jerkin to a gnoll comes stumbling past, and I'm the only merchant for a mile who isn't a corpse." } },
       choices = {
         { text = "Profiting from the war, then.", next = "profit" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     profit = {
@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "ysa_default", text = "Once. A pack of Redridge gnolls came over the ridge at dusk, and a young paladin who'd just bought a pair of my gloves stood in front of my stall and held them off until the watch came. I never charged her again, and she never came back, either." } },
       choices = {
         { text = "Do you know what became of her?", next = "yher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yher = {
@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "yfa_default", text = "That a jerkin's only as good as its worst stitch, and that a tanner with an empty purse is better than a rich one with a bad name. He'd be appalled at my prices, but proud of the seams." } },
       choices = {
         { text = "Did he ever fight the orcs?", next = "yorcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yorcs = {
@@ -228,7 +228,7 @@ P:NPC {
       lines = { { id = "g2_default", text = "They're big and smelly and they live in the hills, and they steal things and hurt people. Mister Solomon says the guards will chase them away, but they haven't yet, and I think they should hurry up." } },
       choices = {
         { text = "I'll chase them away for you.", next = "chase" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     chase = {
@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "l_default", text = "The lake, because you can see the fish and sometimes a big one jumps up and goes splash. Also Missus Jainrose's garden, but don't tell her I go in it." } },
       choices = {
         { text = "Your secret is safe with me.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xfish = {
@@ -247,7 +247,7 @@ P:NPC {
         { id = "xxfish_0", text = "One as big as my arm! It jumped right out of the water by the dock and went splash and got Mister Hoggins wet. He said a bad word, but I didn't hear it, Mama." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xstick = {
@@ -264,7 +264,7 @@ P:NPC {
         { id = "xxfriends_0", text = "Erin and Hannah, but they always play guards and gnolls, and I want to play fishing. Sometimes they let me be the fish the gnoll is trying to catch." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ymama = {
@@ -384,7 +384,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because everyone's scared of them, and if you play at it, you're not scared as much. Mama says that's very wise for a girl my age, but she still won't let me past the bridge." } },
       choices = {
         { text = "Your mama is right about the bridge.", next = "bridge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     bridge = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you ever scared?", next = "xscared" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xscared = {
@@ -414,7 +414,7 @@ P:NPC {
         { id = "xxpapa_0", text = "He fishes on the lake and mends nets and grumbles about the gnolls stealing his traps. He says if he were younger he'd chase them himself, but his knees are too creaky." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xgrow = {
@@ -422,7 +422,7 @@ P:NPC {
         { id = "xxgrow_0", text = "A real guard captain in Lakeshire, with a real sword and a shiny helmet. Or a fish, because fish get to swim all day. Mostly the captain, though." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yreal = {
@@ -540,7 +540,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Once, from the inn window, far away on the hill, and it was much bigger than me and much scarier than my growl. I listen at the inn window a lot, and the soldiers say the gnolls work for orcs now, which is even worse." } },
       choices = {
         { text = "What else do the soldiers say?", next = "soldiers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     soldiers = {
@@ -559,7 +559,7 @@ P:NPC {
         { id = "xxhide_0", text = "Under Mister Solomon's porch, because it's dark and smells like apples, and nobody ever looks there. Don't tell Erin, it's my best secret." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xsound = {
@@ -567,7 +567,7 @@ P:NPC {
         { id = "xxsound_0", text = "Like a big dog who's angry and laughing at the same time. I heard one once at night, and I hid under my blanket till Mama came." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xcaptain = {

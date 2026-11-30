@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Does it work?", next = "w3_work" },
         { text = "A grim message.", next = "BACK", reply = "A clear one. The Dark Lady prefers her messages clear, and so do I." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_work = {
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does Sylvanas want it?", next = "crown_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crown_why = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "Then destroy it. No one should hold that power.", next = "BACK", reply = "Destroy it? You speak like one of the living, who always think power can be wished away. The Dark Lady does not throw away a blade simply because it is sharp.", fx = { align = { order = -1 } } },
         { text = "Better in her hands than an ogre's.", next = "BACK", reply = "Precisely, and a great deal better than in the hands of whatever buried it. You learn our ways quickly, which I will remember.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "So the Forsaken had an ogre under their control.", next = "mugthol_control" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mugthol_control = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "He broke his chains. I almost admire him.", next = "BACK", reply = "Admire him at a distance, then, and be glad you will never stand where he stands. Our Lady does not forgive a broken chain, and neither do I.", fx = { align = { light = 1 } } },
         { text = "A servant who slips his leash must be made an example.", next = "BACK", reply = "Yes, and he will be, piece by piece, until the Crushridge remember what obedience felt like. You understand the Dark Lady's mind better than most.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss having a body?", next = "banshee_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     banshee_miss = {
@@ -182,7 +182,7 @@ P:NPC {
         { id = "bm_warm", when = { disposition = { min = 70 } },
           text = "Some nights I remember a bowstring biting into my fingers, and the remembering is worse than the lack. Tell no one I said so." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     bound = {
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "Never again. I'll bring you Mug'thol's head.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "Bartolo is kinder than he lets on.", next = "BACK", reply = "Bartolo is exactly as kind as he lets on, which is very kind indeed, as Bartolo always says.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_complaint = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Where's the sign now?", next = "w3_sign" },
         { text = "A dwarf, too warm? That is praise.", next = "BACK", reply = "Is it not! The dwarves live in a mountain of snow, and still Bartolo's cloak was too much for him. Bartolo weeps with pride." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w3_sign = {
@@ -126,14 +126,14 @@ P:NPC {
       },
       choices = {
         { text = "Why a Hillman's cloak at its heart?", next = "cloak_hillman" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cloak_hillman = {
       lines = {
         { id = "ch_default", text = "Because a cloak needs bones, my friend, and leather gives it bones. A skilled leatherworker makes it, and if you learn the trade yourself, you can make it, but you cannot make what Bartolo makes from it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     yeti = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "It seems cruel to hunt them for cloaks.", next = "yeti_cruel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yeti_cruel = {
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "Fair. Better a cloak than a dead shepherd.", next = "BACK", reply = "You see it as Bartolo sees it, and that is a rare thing. A shepherd's widow does not weep for the yeti, I promise you.", fx = { align = { light = -1 } } },
         { text = "They're only hungry beasts, Bartolo.", next = "BACK", reply = "Hungry, yes, and so are the shepherds' children when the flock is gone. Bartolo feels for the beasts, truly, but he feels more for the children.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "And until then?", next = "fame_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fame_now = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "Dream big, Bartolo. You'll get there.", next = "BACK", reply = "Ah, you have the eye for greatness, my friend! One day the lords of Stormwind will ask whose cloak that is, and they will hear the name Ginsetti.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "A good craftsman needs no fame. Be content.", next = "BACK", reply = "Content? Bartolo was born in Alterac with needles in his fingers, and contentment is for men who stitch sacks. Still, you mean it kindly, so he forgives you.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take your word on that, Bartolo.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn what I can, master.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

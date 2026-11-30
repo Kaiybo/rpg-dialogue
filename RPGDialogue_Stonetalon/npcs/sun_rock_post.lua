@@ -60,14 +60,14 @@ P:NPC {
       lines = { { id = "w5_view_l", text = "The whole of Stonetalon, laid out like an old map. Sun Rock below, Mirkfallon's green, the black scar of the Charred Vale, and on the far side, the smoke of the Venture Company's camps. On the clearest days, the Barrens beyond, yellow as old parchment." } },
       choices = {
         { text = "Does the view comfort you, or grieve you?", next = "w5_view2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_view2 = {
       lines = { { id = "w5_view2_l", text = "Both, each day in a different measure. I came here to keep the work clean, but I find I watch the smoke more than I enchant. An enchanter must see the world as it is before he asks anything of it. From here, the world is very honest." } },
       choices = {
         { text = "An honest view is worth the climb.", next = "BACK", reply = "It is. That is why I do not remind people of the path. Those who find it should have earned it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ledge = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Knowledge should be open to anyone who asks.", next = "BACK", reply = "Then go and teach it in the valley yourself, and see how many of your students are still enchanting a year from now. The ledge stays.", fx = { align = { order = -1 } } },
         { text = "Hard paths make good students. Keep the ledge.", next = "BACK", reply = "Good, you understand it. Climb when you're ready, and bring your own rods.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Has that happened?", next = "art_burn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     art_burn = {
@@ -97,7 +97,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take my time, then.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "You turned away from the warlocks?", next = "learned_turn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     learned_turn = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "Then we agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
         { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "Then you'll never learn from me, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     kulwia = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Have you ever told her that?", next = "kulwia2" },
         { text = "That's almost a compliment, for you.", next = "kulwia2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kulwia2 = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Which do you hope for?", next = "students2" },
         { text = "Useful matters more than glorious.", next = "students2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     students2 = {

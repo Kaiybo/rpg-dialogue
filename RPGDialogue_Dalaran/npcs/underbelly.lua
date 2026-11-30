@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep that deal in mind.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "And the buyers never notice?", next = "rex_gold2" },
         { text = "A mage could spot a forgery fast.", next = "rex_gold2", when = { class = "MAGE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rex_gold2 = {
@@ -136,14 +136,14 @@ P:NPC {
       },
       choices = {
         { text = "I can't see how a goblin got in here.", next = "bluff_in" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     bluff_in = {
       lines = {
         { id = "bi_default", text = "Same way you did, I'd bet, through the plumbing. A goblin never asks which door's polite, sweetheart, only which one's open and what the guard costs." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     after = {
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Who'd buy stolen Kirin Tor books?", next = "buyers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     buyers = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good way to sell something dangerous.", next = "BACK", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Put it back. This city's suffering enough.", next = "BACK", reply = "Aw, now you sound like my mother, and she was a crook too, but fine, fine, I'll think about it real hard, which is more than the mages ever do.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Finders keepers, I always say.", next = "BACK", reply = "See, now you and me understand each other, sweetheart, and if anybody asks, you never saw me and I never saw you, which is how the best friendships go.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my eyes open.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

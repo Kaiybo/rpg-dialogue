@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Fair work for fair pay. I'll take it.", next = "BACK", reply = "Now that's a professional, pal, and I like doin' business with professionals. Bring me the proof and I'll count it out right here.", fx = { align = { order = 1 } } },
         { text = "I'd clear those harpies for nothing. They're a menace.", next = "BACK", reply = "For nothin'? Pal, you're makin' me nervous, because nobody works for free in my experience. I'll pay you anyway, so the books stay balanced.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     around = {
@@ -121,26 +121,26 @@ P:NPC {
     },
     vo_gazlowe = {
       lines = { { id = "vog_default", text = "Now that's what I like to hear, buddy! I'm gonna tell the boss you said it, and then I'm gonna tell him I said it first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     vo_hunt = {
       lines = { { id = "voh_default", text = "Hunt 'em with my blessing, pal, and if you find any shredder parts lying around afterward, I know a buyer. Strictly salvage, you understand." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     vo_results = {
       lines = { { id = "vor_default", text = "Results, sure, if you like your results on fire with a tauren war party chasing 'em. Do me a favor and don't say that near my caravans, buddy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     vo_same = {
       lines = { { id = "vos_default", text = "Highest bidder? Pal, I sell to the first bidder, because the highest one's always late. But fine, fine, I'll put you down as a skeptic and charge you accordingly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     alliance = {
       lines = { { id = "al_default", text = "Because the Tinkers' Union doesn't take sides, pal, it takes orders and it fills 'em. You get your hands dirty with my harpies, I pay you the same as anybody, and nobody in Orgrimmar has to know who cleared the road." } },
       choices = {
         { text = "A neutral road helps everyone. I'll do it.", next = "BACK", reply = "A neutral road's a profitable road, and you just made my whole week. Go get 'em, pal, and send the bill to me.", fx = { align = { order = 1 } } },
         { text = "I'll take Horde-side coin and enjoy it.", next = "BACK", reply = "Coin's coin, pal, and it spends the same in Orgrimmar as anywhere else. Enjoy it all you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     toys = {

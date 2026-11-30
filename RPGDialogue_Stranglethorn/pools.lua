@@ -75,7 +75,7 @@ P:Pool {
       },
       choices = {
         { text = "What's he like to work for?", next = "boss_like" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     boss_like = {
@@ -93,7 +93,7 @@ P:Pool {
       },
       choices = {
         { text = "Why do they want it so badly?", next = "trouble_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trouble_deep = {
@@ -111,7 +111,7 @@ P:Pool {
       },
       choices = {
         { text = "Sounds like a sweet deal.", next = "BACK", fx = { trait = { greedy = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     neutral = {
@@ -130,7 +130,7 @@ P:Pool {
         { id = "nd_default", text = "All the time, and we smile and sell them both more swords. The day the Cartel picks a side is the day half its customers stop coming, pal, and nobody in this town is that bad at arithmetic." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
         { text = "Smart town, then.", next = "BACK" },
       },
     },
@@ -227,7 +227,7 @@ P:Pool {
       },
       choices = {
         { text = "Pirates working for merchants? Odd.", next = "raiders_odd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     raiders_odd = {
@@ -238,7 +238,7 @@ P:Pool {
       choices = {
         { text = "Paid pirates are still pirates. I'd not trust them.", next = "BACK", reply = "Trust's an expensive thing, friend, and nobody in this port's buying it. We don't trust 'em, we pay 'em, and that's a whole lot cheaper and a whole lot steadier.", fx = { align = { order = -1 } } },
         { text = "Good. Even pirates need someone to answer to.", next = "BACK", reply = "That's the Baron's whole business model right there, chum. Everybody answers to somebody in Booty Bay, and the somebody at the top answers to the ledger.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bloodsail = {
@@ -248,14 +248,14 @@ P:Pool {
       },
       choices = {
         { text = "Firallon? Who's he?", next = "bloodsail_firallon" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
       },
     },
     bloodsail_firallon = {
       lines = {
         { id = "bf_default", text = "The Bloodsail's fleet master, with Keelhaul and Stillwater for his captains, and a ship off our coast you can see from the top of the Salty Sailor on a clear day. First Mate Crazz, up at the Salty Sailor, will tell you more than you want to know, and twice as loud." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
     seahorn = {
       lines = {
@@ -263,7 +263,7 @@ P:Pool {
       },
       choices = {
         { text = "A tauren pirate. I've seen everything now.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     spies = {
@@ -272,7 +272,7 @@ P:Pool {
       },
       choices = {
         { text = "I'll keep my eyes open.", next = "BACK", fx = { standing = { booty_bay = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hire = {
@@ -281,7 +281,7 @@ P:Pool {
       },
       choices = {
         { text = "I'll pay the Fleet Master a visit.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

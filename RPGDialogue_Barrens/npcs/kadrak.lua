@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Do the Warsong still want war with them?", next = "hu_stance" },
         { text = "The humans and elves are allies now.", next = "BACK", reply = "Allies of a sort, and the humans send soldiers into Ashenvale now and then. I'd rather fight one enemy at a time, but nobody asked me.", fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "Grom would have kept the peace too. For Thrall.", next = "BACK", reply = "Maybe he would, though he'd have complained about it every day. Keep it, then, and complain all you like.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Grom would want his jailers to pay. I'll see to it.", next = "BACK", reply = "Hah! That sounds more like the Grom I knew, I'll admit. But the jailers are mostly dead, {class}, and the ones left behind Theramore's walls are the Warchief's business.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "t_default", text = "That's the Warsong way, {class}, and it's kept us alive. But every log costs a life up there, and I count those lives, so we take what we need and not one tree more." } },
       choices = {
         { text = "What did Grom do there?", next = "mannoroth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mannoroth = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "Then the Horde has earned its place in Ashenvale.", next = "BACK", reply = "Earned it in blood, aye, and Grom paid the largest share. The night elves can hate us for the trees, but they'll not tell me we came here as beggars.", fx = { affinity = 1, align = { order = -1 }, learn = { "warsong" }, opinion = { ashenvale = "necessary" } } },
         { text = "Grom freed us. That doesn't make the forest ours.", next = "BACK", reply = "You sound like a Warsong scout who's been up on the wall too long. Maybe you're right, but the Horde needs that timber, and the kaldorei have never once asked us nicely.", fx = { align = { order = 1 }, learn = { "warsong" }, opinion = { ashenvale = "wrong" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     warsong = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Who leads the Warsong now?", next = "leads" },
         { text = "Some say Grom doomed the orcs before he saved them.", next = "grom_op" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     grom_op = {
@@ -161,19 +161,19 @@ P:NPC {
     },
     go_hero = {
       lines = { { id = "goh_default", text = "Then you'd fit at the rampart, {class}. We sing his name every night at the fire, and you're welcome to sing it with us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     go_blame = {
       lines = { { id = "gob_default", text = "Say that at Splintertree and you'll be walking home without your teeth. I'll let it pass once, because you've the right to your own mind, but only once." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     go_both = {
       lines = { { id = "gobo_default", text = "Fair, and Grom would've said the same, in fewer words and louder. The Warsong don't hide what he did, because the end means nothing without the beginning." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     go_orc = {
       lines = { { id = "goo_default", text = "Then you know it better than most. Every orc walking free owes him that, and the Warsong collect it in timber and blood." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     leads = {
       lines = { { id = "ld_default", text = "The Warchief leads all of us, and the Warsong answer to him first. Out here the captains at Splintertree and the rampart keep the clan's fire lit, and we argue less than the Alliance would like." } },
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "Why do they hate us so much?", next = "elves_hate" },
         { text = "They sound like worthy enemies.", next = "BACK", reply = "Worthy, aye, and I'll say it in front of any grunt on the rampart. A worthy enemy is still an enemy, though, so don't let respect slow your axe.", fx = { learn = { "sentinels" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     elves_hate = {
@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "k_default", text = "Every orc is Warsong blood a little, these days, because Grom freed every one of us. Fight like he did, without fear, and you'll honor him better than any song." } },
       choices = {
         { text = "I'll fight without fear.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     scroll = {

@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "You've been hit by one, then?", next = "shop_scar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shop_scar = {
@@ -119,7 +119,7 @@ P:NPC {
           text = "Once, at Hillsbrad, through mail and padding both. You're a fighter, so you'll understand why every breastplate I make is doubled at the left shoulder: that's where an orc swings first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
         { text = "Then I'll trust your steel.", next = "BUSINESS" },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "You lost people in the fire?", next = "war_hal" },
         { text = "And the Second War?", next = "war_north" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     war_hal = {
@@ -146,7 +146,7 @@ P:NPC {
     },
     war_hal_sorry = {
       lines = { { id = "whs_default", text = "So am I, still, and it's been more than twenty years. Folk say grief wears smooth, and maybe it does, but mine's worn into the shape of a green fist." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     war_hal_why = {
       lines = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Edric deserved better than to be your reason.", next = "BACK", reply = "Maybe he did, and maybe I'm a stubborn old fool for it. But a boy of nineteen with no grave deserves somebody to remember him, and I've nobody else to do it.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Some debts should never be forgiven.", next = "BACK", reply = "Aye, and you'll find a fair few in Old Town who'd buy you a drink for saying so. Mind that it doesn't eat you hollow, though, the way it has me.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     war_north = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "What was it like when it ended?", next = "camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "What were they like, behind the fence?", next = "camps_guard" },
         { text = "Who paid for the camps?", next = "camps_coin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camps_guard = {
@@ -193,20 +193,20 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { origin = "human_lordaeron_refugee" }, { origin = "nightelf_hyjal_survivor" }, { questDone = Q_OUT } } } },
           fx = { npcFlag = { set = { "carving" } } },
           fail = { next = "camps_old_fail", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     camps_agree = {
       lines = { { id = "ca_default", text = "Good. There aren't many left in this city who'll say that out loud. They talk of Theramore and treaties now, but you and I know what was behind that fence." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     camps_mercy = {
       lines = { { id = "cm_default", text = "Mercy. The orcs had a word for mercy too, I expect, and they didn't use it on Old Town. You weren't there, so I'll let it go, but don't say that word to me again in this shop." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll go.", next = "END" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" }, { text = "I'll go.", next = "END" } },
     },
     camps_old_fail = {
       lines = { { id = "cf_default", text = "One I didn't hate? You've been listening to too many tavern singers. I stood a fence, I didn't make friends through it, and that's the end of that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     camps_old = {
       big = true,
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the carving. It means something.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     camps_coin = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "The Alliance kept its word. That cost is worth paying.", next = "BACK", reply = "Spoken like someone who never paid it. I'd say the same, mind, if I hadn't watched Stormwind's masons go unpaid so the camps could be fed.", fx = { align = { order = 1 } } },
         { text = "Terenas bled the kingdoms white for a prison.", next = "BACK", reply = "White and bloodless, aye, and Gilneas said as much before they shut their gate on the rest of us. There's a reason the Alliance is half the size it was.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -248,16 +248,16 @@ P:NPC {
         { text = "Peace with Thrall is worth a try.", next = "horde_peace", fx = { affinity = -1, align = { light = 1 } } },
         { text = "No treaty with orcs is worth the ink.", next = "horde_war", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Have you ever met an orc outside a fence?", next = "horde_met" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     horde_peace = {
       lines = { { id = "hp_default", text = "Worth a try, {g:he|she} says. You go and try it, then, and when they've burned your house you can tell me how worthwhile it was. I'll have a breastplate ready for you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     horde_war = {
       lines = { { id = "hw_default", text = "That's the truth of it. They're cutting down the elves' forest in Ashenvale even now, I hear, and that's what a treaty with an orc is worth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     horde_met = {
       lines = {
@@ -265,7 +265,7 @@ P:NPC {
         { id = "hm_soft", when = { heardLine = "osric_strang.co_default" },
           text = "Only the old one, and you know about him. That's the trouble with knowing one; it makes the rest of them harder to hate cleanly." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     elves = {
@@ -280,11 +280,11 @@ P:NPC {
     },
     elves_alliance = {
       lines = { { id = "ea_default", text = "So I'm told, by the priests and the heralds and every lad who's fallen in love with a Sentinel. I'll believe the elves are Alliance when one of them has stood a winter on a fence-line in Lordaeron." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     elves_alone = {
       lines = { { id = "eo_default", text = "Aye, and Stormwind should have learned it after the Alliance left us paying the bill. Still, a customer's a customer, and the elves pay in good silver." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     xelf = {
@@ -300,7 +300,7 @@ P:NPC {
     },
     xelf_know = {
       lines = { { id = "xk_default", text = "Didn't know? Ten thousand years and not one of you came over the sea to look? That's a long time to be incurious, elf, and it's no great comfort to a lad watching his city burn." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xelf_hyjal = {
       lines = {
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "Take all the time you need.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "We pitied them, behind the wire.", next = "BACK", reply = "Pity's cheap when there's wire between you and the thing you pity. Still, it's more than most of your neighbours spared them, I'd wager.", fx = { align = { light = 1 } } },
         { text = "We were glad of the fence.", next = "BACK", reply = "Honest, at least. I'll not pretend I wasn't glad of it myself, some nights, with Edric's face still in my head.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -344,7 +344,7 @@ P:NPC {
         { id = "ag_nelf", when = { race = "NightElf" },
           text = "I did. I thought of what you said about Hyjal and the old one with his spoon, and I couldn't make the two of them fit with Edric, so I put it back on the shelf and left it facing the door." },
       },
-      choices = { { text = "That's far enough.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That's far enough.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 

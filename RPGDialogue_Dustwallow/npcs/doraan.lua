@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Where do you fly to?", next = "w7_fly2" },
         { text = "That sounds lonely.", next = "w7_fly3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_fly2 = {
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try it someday.", next = "BACK", reply = "Do. And then come and tell me how it felt." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_fly3 = {
@@ -117,7 +117,7 @@ P:NPC {
         { id = "w7_fly3_l1", text = "Is it? I have been alone a long time, and I have never yet found the sky to be poor company." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -129,14 +129,14 @@ P:NPC {
         { text = "There is wisdom in enjoying a quiet day.", next = "BACK", reply = "There is. Few understand it.", fx = { align = { light = 1 } } },
         { text = "Sitting in the reeds all day is a waste of life.", next = "BACK", reply = "Perhaps. But it is my life to waste.", fx = { align = { light = -1 } } },
         { text = "Surely a dragon has more to do than sunbathe.", next = "why_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why_more = {
       lines = {
         { id = "wm_default", text = "Surely a dragon does, and surely this one is doing it, and surely you will not find out what it is by asking twice. Sit, and enjoy the day; that is my answer and my advice." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     flight = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "I'd like to trust you, Doraan.", next = "flight_trust" },
         { text = "A dragon who won't say his flight is no friend.", next = "flight_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     flight_trust = {
@@ -163,7 +163,7 @@ P:NPC {
       lines = {
         { id = "th_default", text = "Afraid? They have ballistae and good intentions, and I have wings and a long memory. I like Lady Proudmoore, from what I hear; she wants peace, and peace lets an old creature lie in the sun." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     lair = {
@@ -179,7 +179,7 @@ P:NPC {
       lines = {
         { id = "lf_default", text = "I have said what I will say about the Wyrmbog, small one. The day is too beautiful to spend it on that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     day = {
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "The world's worth slowing down for.", next = "BACK", reply = "It is, and you say it as if you mean it, which pleases me more than you would guess. Come back at dusk sometime, when the water turns gold.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Beauty doesn't win wars.", next = "BACK", reply = "No, and it was never meant to, which is rather the point of it. The wars end eventually, and someone ought to remember what they were fought for.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

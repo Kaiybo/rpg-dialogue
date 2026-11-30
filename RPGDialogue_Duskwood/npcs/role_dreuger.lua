@@ -58,7 +58,7 @@ P:NPC {
         { id = "rol_led3_1", text = "It has to, because without the Watch there's no town to have a council. Councilman Millstipe disagrees in principle, but he's never once voted against the oil, and I notice he walks home by the lamps." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rol_sw1 = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Will Stormwind send anyone?", next = "rol_sw2" },
         { text = "I'm from Stormwind. They have troubles of their own.", next = "rol_sw2", when = { race = "Human" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rol_sw2 = {
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not act without them?", next = "council_act" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     council_act = {
@@ -126,13 +126,13 @@ P:NPC {
       },
       choices = {
         { text = "What's taking people?", next = "needs_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     needs_what = {
       lines = { { id = "nw_default", text = "Worgen in the north woods, the dead at Raven Hill, Defias on the western road, and worse things I won't name in the hall. Commander Ebonlocke could give you the full list, if you've an hour." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ello = {
       lines = { { id = "e_default", text = "He's our lord, and he does his best, and his best is very loud. I'd sooner not say more than that inside his own hall." },
@@ -142,7 +142,7 @@ P:NPC {
     dextren = {
       lines = { { id = "dx_default", text = "Good. Every councilman in this hall knows he's alive in that Stockade, and nobody will say it aloud, because Stormwind's nobles took him out of our justice." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     e3_queue = {
       lines = {

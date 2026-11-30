@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "I'll find who's brewing it and stop them for good.", next = "BACK", reply = "Aye, an' I'll no' weep for whoever it is, but dinnae go cuttin' through half the Winterfall tae reach them. The furbolgs are the ones bein' poisoned here.", fx = { align = { order = -1 } } },
         { text = "Bring proof to Everlook first. The town should judge it.", next = "BACK", reply = "That's a cautious head on ye, an' I like it, for the goblins hate surprises worse than yetis. Bring them somethin' they can hold in their hands, an' they'll listen.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "Then I'll try to heal them, not just fight them.", next = "BACK", reply = "Bless ye for that, friend, for there's few enough out here who'd think o' it. Even a wee bit o' healin' might remind one o' them who he used tae be.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whatever's in them, I'll put down the ones who attack.", next = "BACK", reply = "I'll no' blame ye for keepin' yer own skin whole, for a mad furbolg's claws are no joke. Only spare the ones who turn an' run, if ye can, for they've still some sense left.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "I'll track them honestly and tell you what I see.", next = "BACK", reply = "That's all I'm askin', an' an honest eye is worth more tae me than ten brave ones. Mark where they drink an' where they stagger, an' we'll learn somethin'.", fx = { align = { honor = 1 } } },
         { text = "I'll follow one home and steal a barrel for you to study.", next = "BACK", reply = "Oh, ye cheeky thing, an' I'll no' say no, mind ye, for I'd dearly love tae see what's in those barrels. Just don't get caught, or they'll have ye for supper.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dwarf_dn = {
@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find who's brewing their firewater.", next = "who", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Then we try. Whoever was turned can be turned back.", next = "BACK", reply = "That's what I've been tellin' myself every night out here, an' it's good tae hear it from someone wi' the Light about them. Mebbe between us we'll prove it.", fx = { align = { light = 1 } } },
         { text = "Then stop the brewing, and the drinkers with it, quickly.", next = "BACK", reply = "Quick an' hard, aye, I understand it, but I cannae hear ye say the drinkers too without it stickin' in my throat. They didnae ask tae be poisoned.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhcast = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Then let's find the source and stop it.", next = "BACK", reply = "Then ye're a friend o' mine, an' o' the Winterfall too, though they'll no' know it. Find where it's brewed, an' we'll make it stop.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mad furbolgs are easier to kill than sane ones.", next = "BACK", reply = "Easier, mebbe, but that's no' the measure o' a good deed, an' ye know it fine. Kill the mad ones if ye must, but I'll no' thank ye for enjoyin' it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Shy an' gruff, an' they kept tae their dens an' left travellers be. I used tae trade them fish for news, but now they'd sooner take my arm than my fish." } },
       choices = {
         { text = "Can they be brought back?", next = "before_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     before_back = {
@@ -221,7 +221,7 @@ P:NPC {
     },
     springs = {
       lines = { { id = "s_default", text = "Because they're warm in a place that isnae, an' life gathers round warm things. Ye learn a land by where it chooses tae live." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     who = {
       lines = { { id = "w_default", text = "Somebody who wants the Winterfall angry an' doesnae care what it costs them. I've a list o' guesses. None of 'em are good, an' none of 'em are proof." } },
@@ -229,12 +229,12 @@ P:NPC {
         { text = "Tell me your best guess. I won't hold you to it.", tag = "Persuade", next = "who_guess",
           check = { pass = { any = { { disposition = { min = 65 } }, { trait = "curious" }, { class = "DRUID" } } } },
           fail = { next = "who_proof", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     druid = {
       lines = { { id = "d_default", text = "Then ye'll feel it worse than me. It's like the woods are holdin' their breath. Go gentle near the dens; whatever's in them isnae all furbolg any more." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 2 } } },
     },
     who_guess = {
       lines = {
@@ -243,14 +243,14 @@ P:NPC {
       choices = {
         { text = "Then I'll keep an eye to the south.", next = "BACK", fx = { affinity = 2, learn = { "cenarion_circle" } } },
         { text = "A guess is a start.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     who_proof = {
       lines = {
         { id = "wp_default", text = "Guesses get folk killed up here, so I keep mine in my notebook till I've proof. Bring me somethin' I can test, an' then we'll talk." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     kal_trade = {
       lines = { { id = "ktr_d", text = "Did they, now? Aye, that fits, for the Winterfall elders still have kaldorei beadwork on their totems, older than anythin' in Everlook. They were a proud, decent folk, an' they'd sit by these springs an' let me count their cubs, an' now they'd as soon brain me as look at me." } },
@@ -325,7 +325,7 @@ P:NPC {
       choices = {
         { text = "I'll make it quick and clean, then. They deserve that.", next = "BACK", reply = "Good, mon, dat be de way, and de spirits will remember your blade kindly. Bring me what be left after, and I make sure de E'ko go somewhere good.", fx = { align = { honor = 1 } } },
         { text = "I'll make it however I like, so long as you pay.", next = "BACK", reply = "Ha, a hard one you are, mon, and Mau'ari pay all de same. But de E'ko of a frightened beast be thin stuff, so don't be surprised when your charm come out weak.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "Then I'll respect the beasts and leave their spirits in peace.", next = "BACK", reply = "Dat be your choice, and a respectful one, mon, but de beasts give de E'ko whether you take it or not. Mau'ari only catch what be fallin' anyway.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Spirits torn from beasts? That sounds like dark work to me.", next = "BACK", reply = "Dark? Nah, mon, a troll know dark work when he see it, and dis be gentle by comparison. Mau'ari only take what de beast leave behind, and give it work to do.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -382,7 +382,7 @@ P:NPC {
       choices = {
         { text = "Then I'll give the cold spirits respect, as you do.", next = "BACK", reply = "Den de cold ones gonna treat you right, mon, and Mau'ari be proud of you. Leave a little somethin' at de spring when you pass, a bead, a bone, anything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Spirits are tools, Mau'ari, and hungry ones most of all.", next = "BACK", reply = "Careful, mon, de hungry ones hear you sayin' dat, and dey don't like bein' called tools any more than you would. I seen one freeze a man's beard to his chest for less.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -437,24 +437,24 @@ P:NPC {
       choices = {
         { text = "Taking a beast's spirit doesn't sit right with me.", next = "eko_right", fx = { align = { light = 1 } } },
         { text = "A spirit's no use to anyone, blowing on the wind.", next = "eko_right", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     eko_right = {
       lines = { { id = "er_default", text = "Better Mau'ari use it than de wind waste it, and de spirits don't mind. Mau'ari asked, and dey said yes... mostly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     juju = {
       lines = { { id = "j_default", text = "It make you faster, or tougher, or a little lucky, but never all at once, because even Mau'ari not dat good, not yet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     why = {
       lines = { { id = "w_default", text = "De spirits up here be old and strange, and strange is interestin', where warm is just boring. Mau'ari choose interestin' every time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     troll = {
       lines = { { id = "t_default", text = "Mau'ari be here for de same reason you be anywhere, mon: somethin' called and you answer, and de cold just come with it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 2 } } },
     },
     xekowant = {
       big = true,
@@ -464,7 +464,7 @@ P:NPC {
       choices = {
         { text = "A kindness. A spirit with work is a spirit at rest.", next = "BACK", reply = "Ya, you understand de E'ko, mon, and your old master would grin to hear it. A spirit with somethin' to do be a spirit dat don't haunt nobody.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "A leash, and leashes are useful. That's the craft.", next = "BACK", reply = "Hmm, you got a cold way of sayin' it, mon, but maybe you not wrong. Just remember who holdin' de leash, and who might be holdin' yours.", fx = { affinity = 1, align = { light = -1 }, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

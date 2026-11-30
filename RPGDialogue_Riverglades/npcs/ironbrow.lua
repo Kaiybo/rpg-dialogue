@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Then build it higher. They'll be back.", next = "BACK", reply = "Aye, that's the plan, an' a dull one, but dull walls are the ones that stand.", fx = { align = { order = 1 } } },
         { text = "Walls won't end it. Someone should take the fight up the ridge.", next = "BACK", reply = "Ye'd need more riders than Demar's got, but I'll not argue if ye want tae try. I'll keep the wall up behind ye either way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Are any of them any good?", next = "w9_help2" },
         { text = "Sounds like a hard school.", next = "w9_help2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "w9_help2_d", text = "One lass from the Brotherhood's stables has the hands for it, an' I've half a mind tae make her my apprentice when the war's done. Don't tell her yet, mind, for she'll get proud, an' a proud mason builds crooked walls." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Good. Now grab that bucket, since ye're standin' about." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "hm_default", text = "Every time it rains, which here is daily. But the Brotherhood treat me like one of their own, horse or no horse, and a dwarf could do a lot worse than be wanted." } },
       choices = {
         { text = "They're lucky to have you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -146,14 +146,14 @@ P:NPC {
       lines = { { id = "wa_default", text = "They look it, but they were thrown up in a hurry by frightened folk who'd never laid a course in their lives. I've been replacing them a stone at a time for years, and I'm about halfway." } },
       choices = {
         { text = "What's the weakest point?", next = "walls_weak" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     walls_weak = {
       lines = { { id = "ww_default", text = "The water side, always has been. The gate gets the attention, but it's the shore where the trouble came last time, and I don't intend to let it come that way twice." } },
       choices = {
         { text = "Should the keep spend more on the shore, then?", next = "walls_spend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     walls_spend = {
@@ -162,7 +162,7 @@ P:NPC {
       choices = {
         { text = "Walls first. A keep that stands can always fight.", next = "BACK", reply = "Aye, that's my thinkin' too, an' I'll tell Demar ye said so. A wall that stands today saves a funeral tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Steel first. Take the fight to the enemy.", next = "BACK", reply = "Demar would buy ye a drink for that. I'll keep mixin' mortar wi' whatever's left over, then.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -170,14 +170,14 @@ P:NPC {
       lines = { { id = "si_default", text = "The Horde hammered the front gate, and while every eye was there, they came round by the water and burned the ships at the docks. Nobody got out and no word went for help, and we sat on half rations till the Brotherhood rode out and broke them." } },
       choices = {
         { text = "You must have been here for it.", next = "siege_here" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "siege_of_farholde" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "siege_of_farholde" } } },
       },
     },
     siege_here = {
       lines = { { id = "sh_default", text = "No, I came after, when they were still finding arrowheads in the mortar. That's how I got the job; the old walls told me everything that went wrong just by the way they'd cracked." } },
       choices = {
         { text = "And you've been fixing it ever since.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "dw_default", text = "Ironforge would dig the whole keep into a hill and laugh at the Horde from inside it. There's no hill here, only sand and stubbornness, so I build with what I've got." } },
       choices = {
         { text = "Sand and stubbornness. That's a dwarven motto.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "It sounds beautiful.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fall = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "So the corrupted ancients are your kin.", next = "fall_kin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fall_kin = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it really a kindness?", next = "fall_mercy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fall_mercy = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Ending suffering is mercy. I agree.", next = "BACK", reply = "You understand, then, and I am grateful. I would want the same, if the poison ever reached my heart.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some might still be saved. Cutting is too easy.", next = "BACK", reply = "Perhaps some might, and I hope you find them. But do not mistake hope for healing, little one.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     home = {
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "Who will I find there?", next = "kayneth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kayneth = {
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flute = {
@@ -158,7 +158,7 @@ P:NPC {
         { id = "fl_default", text = "The satyrs used that flute to bind my kin, and the druid Eridan Bluewind broke the binding with the water of Elune. Now it only calls and does not bind, which is why I could come to you as myself." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend it patiently, root by root.", next = "BACK", reply = "Then you will be a seed yourself, little one, and the forest will remember you. I will show you where the first roots should go.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then burn the worst of it and let it regrow.", next = "BACK", reply = "Fire has been tried before, and Felwood remembers it as a wound. I would not see it burned again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you, Arei.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w_fall = {

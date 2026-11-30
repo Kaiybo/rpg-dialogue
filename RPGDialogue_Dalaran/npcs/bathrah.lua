@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would you want to summon him?", next = "cyclonian_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cyclonian_why = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Leave sleeping powers alone, Bath'rah.", next = "BACK", reply = "Maybe you be right, and de river spirits would thank you for it, but an old troll gets restless watchin' de same empty stones for so long.", fx = { align = { order = 1 } } },
         { text = "A power that serves a champion is a power well used.", next = "BACK", reply = "Ahh, now you be talkin' like a champion, and old Bath'rah be glad to hear it, because a blade like dat needs a hand dat knows what it be for.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Don't you get lonely out here?", next = "watch_lonely" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     watch_lonely = {
@@ -167,7 +167,7 @@ P:NPC {
       },
       choices = {
         { text = "Then maybe you've gone too far.", next = "spirits_far" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     spirits_far = {
@@ -179,7 +179,7 @@ P:NPC {
         { text = "Should a shaman ever command the elements?", next = "opn_elements" },
         { text = "Then make peace with them. Ask their forgiveness.", next = "BACK", reply = "Dat be wise counsel, young one, wiser than I deserve, and maybe tonight I'll sit by de water and say sorry to de wind for once.", fx = { align = { light = 1 } } },
         { text = "Spirits that turn on you deserve to be bound.", next = "BACK", reply = "Careful, young one, because dat be de thinkin' dat made the spirits angry in the first place, and they hear everything said near this river.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "What is Cyclonian like to fight?", next = "w_weapon2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w_weapon2 = {
@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "I'll bring friends. A wise warrior does.", next = "BACK", reply = "Dat be wise, and de wind lord be no less dead for it.", fx = { align = { honor = -1 } } },
         { text = "I'll face him alone, or not at all.", next = "BACK", reply = "Ahh, brave and foolish, like all de best ones. I keep a good fire for when you come back limpin'.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w_choose = {
@@ -217,7 +217,7 @@ P:NPC {
       lines = {
         { id = "fo_default", text = "Slowly, with fire and with prayer, and with de heart of de wind lord holdin' still long enough to be poured into de steel. It be a secret of my people, and I keep it close." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     shaman = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen, Windwatcher.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

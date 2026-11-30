@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should find out who.", next = "books_judge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     books_judge = {
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does that matter so much to you?", next = "trades_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     trades_why = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "A trade is honest work. Your father was right.", next = "BACK", reply = "He was, though he'd never admit it about anything else. I think he'd have liked you.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A sword arm earns more, and faster.", next = "BACK", reply = "It does, I suppose, until it doesn't, and then you're very glad of a trade. My father knew a lot of soldiers who ended up mending shoes.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trainer = {

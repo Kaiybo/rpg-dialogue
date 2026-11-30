@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Spying on a shaman's prayers is wrong, Quae. I won't.", next = "BACK", reply = "You're a better person than I am, then, and I'll not ask again. I'll keep my eyes on the wagons instead.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll listen in and tell you everything. War is war.", next = "BACK", reply = "Good, though I hope there's nothing to tell. If there is, Phin will want every word.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "If it's plague, we stop it, whatever it costs.", next = "BACK", reply = "That's what Phin says, and he's usually right. I'd rather it cost us than Hillsbrad.", fx = { align = { light = 1 } } },
         { text = "Watch and report. What the Forsaken brew isn't our concern.", next = "BACK", reply = "Easy to say from up here, where the wind blows the smell away. I'll report, but I'll not pretend it's nothing.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     druid_q = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Not every Forsaken brews plague. Learn the truth first.", next = "BACK", reply = "You sound like Phin, and he'd agree with you. I'll keep watching until I'm sure.", fx = { align = { light = 1 } } },
         { text = "Burn the farm. No plague is worth the risk.", next = "BACK", reply = "Tempting, and Kinelory would light the first torch. But if we're wrong, we've started a war for nothing.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -221,14 +221,14 @@ P:NPC {
         { text = "What do you make of the Forsaken, Quae?", next = "opn_forsaken" },
         { text = "Stealing their papers beats a fight.", next = "BACK", reply = "It does, and it's safer for Kinelory. Thank you for seeing it that way.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "We should face the courier openly and take them.", next = "BACK", reply = "Openly? Kinelory would love that, and I'd spend the whole time terrified. Let's try it quietly first.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     phin = {
       lines = {
         { id = "ph_default", text = "Because his cousin's dog went mad in a single night, and Phin doesn't believe in coincidences. Neither do I, now that I've watched what goes in and out of that farm." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = "new_plague" } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = "new_plague" } } },
     },
     watch = {
       lines = {
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "We'll stop them. Hillsbrad's people won't suffer this.", next = "BACK", reply = "Thank you. I'll feel braver with you beside me, and I'll need to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whatever they're planning is Hillsbrad's problem, not mine.", next = "BACK", reply = "Hillsbrad's my problem, then, and I'll carry it whether you help or not. I'd rather you helped.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -297,7 +297,7 @@ P:NPC {
       choices = {
         { text = "Ambush him, take the papers, and be done with it.", next = "BACK", reply = "That's the quicker way, and the one I was going to take. Let's do it before I lose my nerve.", fx = { align = { honor = -1 } } },
         { text = "Confront him openly. No ambush, no tricks.", next = "BACK", reply = "Openly? I'd shake the whole time, but you're right that it's honest. Walk with me, then.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "That's true courage. The Light walks with you.", next = "BACK", reply = "Thank you. I'll take any company the Light offers, and yours too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your fear is telling you something. Let someone else take him.", next = "BACK", reply = "It is, and it's been telling me since I woke up. I'm going anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "Then we'll stop him in the open, face to face.", next = "BACK", reply = "Face to face, then, and I'll try not to look as frightened as I feel.", fx = { align = { honor = 1 } } },
         { text = "Ambush him in the dark. Fair play won't stop a plague.", next = "BACK", reply = "You're probably right, and that's what scares me. Let's make it quick, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -477,7 +477,7 @@ P:NPC {
       choices = {
         { text = "Finish your notes properly, Professor. Science needs rigour.", next = "BACK", reply = "I quite agree, and I'll finish them by candlelight tonight, assuming any candles survive.", fx = { align = { order = 1 } } },
         { text = "Forget the notes. Some things aren't worth knowing.", next = "BACK", reply = "Some things, yes, but candle-smoke tracking is not one of them! I'll finish them anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "Drive them out, and the gorge will be safe for study.", next = "BACK", reply = "Splendid, and the minerals will finally get the attention they deserve.", fx = { align = { order = 1 } } },
         { text = "Leave the kobolds their tunnels and study somewhere else.", next = "BACK", reply = "Elsewhere? I've three weeks of measurements here, but I suppose the kobolds have more.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -604,7 +604,7 @@ P:NPC {
       lines = {
         { id = "ca_default", text = "A goblin colleague who funds the expedition and never lets me forget it. We disagree about everything except the treasure, which is quite enough to work together." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gnome = {
       lines = { { id = "gn_default", text = "Bless you, but kobold teeth are hard on paper, and harder on diagrams. Walk me to the coast, and we'll redraw them together over a proper cup of something hot." } },

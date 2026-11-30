@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "pj_nat2_default", text = "He built a little brass box that hummed under the water and called the fish to it, he said, and it called the fish all right, along with a crocolisk the size of a rowboat that took the box, the line and half my dock. I'm still rebuildin', and I still flinch when somethin' hums." } },
       choices = {
         { text = "I promise not to hum, Nat.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     op_theramore = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "w_default", key = true, text = "If you ask me, the best part about fishin' is how slow it is. It gives a fella time to think over what's been and plan for what's comin', and somewhere in there a fish usually shows up." } },
       choices = {
         { text = "You must do a lot of thinking out here.", next = "why_think" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_think = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "The world needs fighters more than watchers, Nat.", next = "BACK", reply = "Maybe it does, and there's plenty of fighters about, so the world ain't short. I'll be right here when they come back wantin' a quiet spot.", fx = { align = { order = -1 } } },
         { text = "A quiet life is worth defending. Keep it.", next = "BACK", reply = "I aim to, friend, and it don't take much defendin', just a good stump and some bait. Thank you kindly for sayin' so.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     visitors = {
@@ -155,7 +155,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Now and then, when the bottle's empty. The Lady's guards are polite enough, and the innkeeper doesn't water her drinks, which is about all I ask of a town." } },
       choices = {
         { text = "And the Horde camp to the north?", next = "theramore_horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theramore_horde = {
@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "d_default", text = "It might be, and it might be empty, which is a worse question. Fishin' is a fine excuse to drink, and I take my excuses seriously." } },
       choices = {
         { text = "Mind if I join you?", next = "drink_join" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     drink_join = {

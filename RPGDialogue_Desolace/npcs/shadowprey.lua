@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "You fought them on the Echo Isles?", next = "hu_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_stance = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Laugh, then. They don't deserve your tears.", next = "BACK", reply = "Ha! That be the spirit, mon. Now go check my traps, and if you find a Kul Tiran down there, leave him.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
         { text = "Grieve him properly. Laughing won't hold forever.", next = "BACK", reply = "Hmm. You be a serious one, eh? Maybe tonight Jinar'Zillen light a candle for him on the dock, but don't you tell nobody.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w7_shell3 = {
@@ -143,7 +143,7 @@ P:NPC {
         { id = "w7_shell3_l1", text = "Dey tried, mon! Lui'Mala threw me off de dock once, and I just floated dere on my back till de tide carried me home. Some trolls be born to work, and some be born to float." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "la_default", text = "Because the water be cold, mon, and the hammock be warm, and I already worked hard once when I was young. It didn't agree with me." } },
       choices = {
         { text = "That's no way to live.", next = "lazy_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lazy_stance = {
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "A man should earn his own bread.", next = "BACK", reply = "Earn it? Mon, I do earn it, by bein' smart enough not to work, and dat takes a lot of thinkin'.", fx = { align = { order = 1 } } },
         { text = "You've got it figured out, Jinar.", next = "BACK", reply = "Ya, mon, finally somebody sees it, and you can tell Drulzegar dat next time he frowns at me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "se_default", text = "I'll let you in on a little secret, mon, but keep it between us. Deep in the water there be bubbly cracks in the sand, and you can breathe at them as long as you like." } },
       choices = {
         { text = "Why keep it secret?", next = "secret_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     secret_why = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "I won't tell a soul.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
         { text = "Drulzegar already told me.", next = "BACK", fx = { trait = { witty = 1 } }, when = { heardLine = "drulzegar.bu_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -184,7 +184,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "Red in the belly, sweet in the meat, and they make you breathe better under water for a while. Very useful, mon, for somebody going down to collect shellfish, if you see where I'm going." } },
       choices = {
         { text = "That's clever.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -192,7 +192,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Under the docks? Some crabs, mon, and they pinch, but they don't hate you personally. Up north be the naga, and they hate everybody, so stay here where it be friendly." } },
       choices = {
         { text = "Good to know.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

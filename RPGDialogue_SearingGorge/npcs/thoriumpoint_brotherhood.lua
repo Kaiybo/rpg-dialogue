@@ -45,14 +45,14 @@ P:NPC {
       choices = {
         { text = "You've tried selling a seam elsewhere?", next = "es_oil2" },
         { text = "Those sound like good rules to me.", next = "es_oil2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     es_oil2 = {
       lines = { { id = "eso2_1", text = "Tried is a strong word; asked a goblin what he'd pay, hypothetically, is nearer the mark. Oilfist found out an' had me sweepin' the smithy for a month, which was very nostalgic an' no' at all what I left home for." } },
       choices = {
         { text = "A month of sweeping. You got off lightly.", next = "BACK", reply = "That's what Oilfist said, an' then he handed me the broom." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     es_loyal = {
@@ -60,21 +60,21 @@ P:NPC {
       choices = {
         { text = "Where are the Emperor's people thickest?", next = "es_loyal2" },
         { text = "I'm a miner. Which seams out here are worth it?", next = "es_seam", when = { profession = "Mining" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     es_loyal2 = {
       lines = { { id = "esl2_1", text = "The Cauldron, the Slag Pit, an' the dig sites round Grimesilt, where they've set the Explorers' League prisoners tae work. I mark those on my maps in red, which means stay away unless ye're well armed or very stupid." } },
       choices = {
         { text = "Well armed, I'd like to think.", next = "BACK", reply = "Then go an' make a few red marks into black ones, an' I'll redraw the map for ye." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     es_seam = {
       lines = { { id = "ess_1", text = "Thorium, always, in the hills north o' the camp where the Dark Irons havenae dug yet. Ye'll find iron an' mithril along the road too, but the thorium's the prize, an' I'd rather ye took it than the Emperor." } },
       choices = {
         { text = "Thanks for the tip, Evonice.", next = "BACK", reply = "Dinnae thank me, just mention my name if anybody asks who found it first.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Doesn't Lokhtos mind?", next = "w9_sell2" },
         { text = "Sounds risky.", next = "w9_sell2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "w9_sell2_d", text = "He'd mind if he knew, which is why I never sell Graw anythin' Lokhtos would want. It's no' cheatin', it's what the goblins call diversification, an' I learned it from a goblin, so it must be respectable." } },
       choices = {
         { text = "Very respectable.", next = "BACK", reply = "See? Ye understand. I knew ye were one o' the clever ones." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "sl_default", text = "Explore, of course! An' anyway, what's the difference between the two, really, apart from who ends up wi' the gold? Oilfist made me say it twenty times when I joined, an' I still get it wrong." } },
       choices = {
         { text = "There's a big difference.", next = "slip_diff" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     slip_diff = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "The world's there to be taken. Nothing wrong with that.", next = "BACK", reply = "Spoken like someone who's earned a wage, an' I'll drink tae that. The world owes us a bit, after all.", fx = { align = { honor = -1 } } },
         { text = "Explore all you like, but leave something for the next dwarf.", next = "BACK", reply = "Fair, an' sensible, an' I'll grant it's kinder than the Emperor ever was. Leave a bit for the next lot.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -142,7 +142,7 @@ P:NPC {
       lines = { { id = "ou_default", text = "Bright! Too bright, at first, an' I walked about squintin' for a month, but now I cannae get enough of it. In the Depths everything's red an' black an' hot, an' out here there's sky, which I'm told goes on forever, though I havenae checked." } },
       choices = {
         { text = "Where do you want to go first?", next = "outside_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     outside_go = {
@@ -152,7 +152,7 @@ P:NPC {
 
     work = {
       lines = { { id = "wo_default", text = "Prospectin', mostly, out in the gorge, which is half mine an' half war these days. I find a seam, I mark it, an' the Brotherhood sends the miners, an' I get a share, which is a very good arrangement for everybody except the Dark Irons who were standin' on it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     xgnome = {

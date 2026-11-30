@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "Good words.", next = "BACK", reply = "My mother's. They have lasted longer than she did." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w7_learn3 = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "w7_learn3_l1", text = "It is a seat by a fire. Nothing is heavy by a fire, for long." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     strange = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Has he asked you to help?", next = "strange_help" },
         { text = "A troll searching faces. That is odd.", next = "BACK", reply = "Less odd than you would think, once you have watched him a while. He is only worried, and worry looks strange from outside." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     strange_help = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Do you ever leave this seat?", next = "kauth_leave" },
         { text = "A warm fire and a good seat. What more is there?", next = "BACK", reply = "Company, perhaps, and you have brought me some. I am grateful." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kauth_leave = {
@@ -116,14 +116,14 @@ P:NPC {
       lines = { { id = "orcs_through_d", text = "More every season, orc, on their way to the Barrens or back from it. They eat Kauth's stew and say it needs more pepper, and they leave a coin for the fire, which I have always thought was a fine custom." } },
       choices = {
         { text = "Orcs know the value of a good fire.", next = "BACK", reply = "They do. It is one of the things that makes the Horde feel like one tribe." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     who = {
       lines = { { id = "w_default", text = "Young tauren down from the mesa with their first kills still on their minds, and orcs who have never before seen so much green in one place. Lately there are trolls as well, and the pale dead from Lordaeron, who sit furthest from the fire and say the least." } },
       choices = {
         { text = "What do you make of the Forsaken?", next = "who_forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     who_forsaken = {
@@ -135,7 +135,7 @@ P:NPC {
     },
     hear = {
       lines = { { id = "h2_default", text = "Strongbash hears everything too, but he is talking at the time, so it does not stay with him. I only know that a quiet tauren by a fire is told a great deal by people who simply wish to be listened to." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     troubles = {
       lines = { { id = "t_default", text = "The gnolls, the goblins and the dwarves at their digging are all one trouble with three faces, which is that others have learned Mulgore is good land. Baine handles it well, and he will handle it better with help.", fx = { learn = { "venture_company" } } } },
@@ -143,7 +143,7 @@ P:NPC {
     },
     seat = {
       lines = { { id = "s_default", text = "It is near the fire, it faces the door, and it is within reach of Kauth's stew pot. I spent enough years sleeping on open ground to know when I have found the best seat in Mulgore." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {

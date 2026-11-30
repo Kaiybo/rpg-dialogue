@@ -48,19 +48,19 @@ P:NPC {
       lines = {
         { id = "opdt_default", text = "Gratitude is rarer than fear, and I will remember it. Do not let it make you careless, though, for not every dragon who wears a kind face is of Ysera's flight." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_dragons_distrust = {
       lines = {
         { id = "opdd_default", text = "A bold answer, and not a foolish one, for some of my kin have meddled cruelly. Yet you are standing in my cave at my asking, mortal, so consider who meddles with whom." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_dragons_shame = {
       lines = {
         { id = "opds_default", text = "Shame is a heavy thing for one who was not there to do the deed. The red flight remembers Grim Batol, and so do I, but I have also seen what your Warchief made of your people since." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Can they be saved?", next = "temple_saved" },
         { text = "I'd guess the Atal'ai are long gone now.", next = "temple_atalai" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     temple_saved = {
@@ -122,7 +122,7 @@ P:NPC {
       lines = {
         { id = "ta_default", text = "They linger in the ruins still, chanting for Hakkar, and the Horde at Stonard watches them through Fel'zerul, a troll of its own who is wiser than his masters know. The trolls are a lesser danger than what they serve." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     eranikus = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "How do we reach him?", next = "eranikus_reach" },
         { text = "Why redeem him if he's fallen so far?", next = "eranikus_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     eranikus_reach = {
@@ -156,7 +156,7 @@ P:NPC {
         { text = "What lies behind your calm, Itharius?", tag = "Persuade", next = "eranikus_bond",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "DRUID" }, { questDone = TODO_QUEST("The Essence of Eranikus") } } } },
           fail = { next = "eranikus_cold", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     eranikus_bond = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "They don't seem patient.", next = "whelps_temper" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     whelps_temper = {
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "Teach them that mortals can be allies.", next = "BACK", reply = "I will try, mortal, and you may help them learn it. Do not let them bite you too often.", fx = { align = { honor = 1 } } },
         { text = "Let them bite. Mortals should learn to fear dragons.", next = "BACK", reply = "Fear is a poor teacher, and the whelps have enough of it already. They will learn better from you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Other dragons must walk among us like this.", next = "visage_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     visage_others = {
@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think mortals make of your kind?", next = "op_dragons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Something feels wrong in the Dream.", next = "dream_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dream_wrong = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll watch, and tell the Circle.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "Like dragons. I honored them, even in killing them.", next = "BACK", reply = "Then they were honoured, and so are you for remembering it. Thank you, mortal.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Like beasts. I didn't stop to wonder.", next = "BACK", reply = "Beasts, then, as the nightmare made them. I will grieve for them, since you did not have time to.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

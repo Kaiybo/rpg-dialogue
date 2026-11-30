@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "I understand. What I carry stays hidden while I'm here.", next = "BACK", reply = "That's courteous of you, and wiser than you may know. Keep it close, and the isle will warm to you in time.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Old fears shouldn't bind your people forever, Elder.", next = "BACK", reply = "Perhaps they shouldn't, but ten thousand years is a long habit to break, and you'll not break it in an afternoon. Patience, stranger.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhcast = {
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll treat the High Order's people with respect, Elder.", next = "BACK", reply = "That's all I'd ask of anyone, whichever banner they fly. Winds keep you, guest.", fx = { opinion = { zep_high_order = "respect" }, affinity = 1, align = { honor = 1 } } },
         { text = "The Alliance chose its side. The Horde owes them nothing.", next = "BACK", reply = "Owes them nothing, perhaps, but you'll find you share an island with them while you're here. Keep your quarrels off Zephras.", fx = { opinion = { alliance = "distrust" }, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Let them find their own faith. That's as it should be.", next = "BACK", reply = "I think so too, though the Council would rather I said otherwise. Let the winds carry them where they will.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A people needs a shared faith. Guide them, Elder.", next = "BACK", reply = "A faith handed down by an elder is only obedience, child, and we have had enough of that. I will listen, but I won't lead them.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Faith takes time. I hope your people find their own.", next = "BACK", reply = "So do I, and I'm grateful you'd wish it for us. Winds be with you on your road.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to trust your own strength than any power above.", next = "BACK", reply = "Many of the young would agree with you, and I can't say they're wrong. Only remember that our ancestors did not reach this isle on their own strength; the winds carried them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     warrior_ta = {
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be careful what I believe.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     allies = {
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "Debts can hold people together.", next = "BACK", fx = { affinity = 1, learn = { "al_aketh" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "al_aketh" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "al_aketh" } } },
       },
     },
     who = {
@@ -266,7 +266,7 @@ P:NPC {
       },
       choices = {
         { text = "That's quite a story.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     orders = {
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "That seems a modest hope.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 }, learn = { "two_orders" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
     shalnan = {
@@ -298,7 +298,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope they're found.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "shal_nan" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "shal_nan" } } },
       },
     },
     council = {
@@ -315,7 +315,7 @@ P:NPC {
         { id = "pk_default", text = "The Peacekeepers, our militia, and their best, the Empyrean Blades, who once guarded the Shal'nan. Lately they spend more of their time keeping the two orders apart than keeping anyone out." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid = {
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't, Elder.", next = "BACK", fx = { affinity = 2, learn = { "cenarion_circle" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mage = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "I'll remember where we came from.", next = "BACK", reply = "Good, child, and remember it most when the magisters are at their most persuasive. That is when it matters.", fx = { opinion = { arcane_magic = "careful" }, affinity = 2, align = { light = 1 } } },
         { text = "Power is power, and I'll take whatever the magisters can teach.", next = "BACK", reply = "So did Tortheldrin, child, and our people have spent ten thousand years running from that sentence. Be careful.", fx = { opinion = { arcane_magic = "useful" }, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shaman = {
@@ -344,7 +344,7 @@ P:NPC {
       choices = {
         { text = "I'll guard it.", next = "BACK", reply = "Good, because there are fewer of you every year. Guard it, child, and the winds may yet answer.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Skysight should be shared freely, not guarded.", next = "BACK", reply = "Spoken like a Falorne, and I'll not quarrel with you over it. But skysight given carelessly is skysight lost.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     orders_fear = {
@@ -354,7 +354,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help keep them talking.", next = "BACK", fx = { affinity = 2, learn = { "two_orders" } } },
         { text = "That's a heavy thing to carry alone.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lorthuna = {
@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "What becomes of the ones who turn bandit?", next = "refugees2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     refugees2 = {
@@ -394,7 +394,7 @@ P:NPC {
       choices = {
         { text = "Spare him. Grief made him what he is.", next = "BACK", reply = "That's what my heart says, and why my pen hasn't moved. Thank you for saying it aloud.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
         { text = "Sign it. Mercy for him is cruelty to the Peacekeepers.", next = "BACK", reply = "That's what the Peacekeepers say, and they are not wrong. I'll sign it, child, when I can bear to.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     relics = {
@@ -403,7 +403,7 @@ P:NPC {
       },
       choices = {
         { text = "And if a relic can't be recovered?", next = "relics2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     relics2 = {
@@ -412,7 +412,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring back any I find.", next = "BACK", fx = { affinity = 2, standing = { zephras_isle = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     outsiders = {
@@ -425,14 +425,14 @@ P:NPC {
       choices = {
         { text = "Your people were right to open their doors.", next = "BACK", reply = "I believe so too, though some days the Council makes me doubt it. Thank you, guest.", fx = { opinion = { zep_outsiders = "welcome" }, affinity = 1, align = { order = -1 } } },
         { text = "Be careful. Not every mainlander means you well.", next = "BACK", reply = "I know it, and I'll keep my eyes open. But I'd rather be careful among friends than safe alone.", fx = { opinion = { zep_outsiders = "wary" }, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     orders_council = {
       lines = {
         { id = "oc_default", text = "What the High Elder fears is the Council's business, child, and the Council is a patient listener. Ask me something I can answer." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 

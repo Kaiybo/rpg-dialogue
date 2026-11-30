@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "Service without reward is the truest kind, Duthorian.", next = "BACK", reply = "We may be closer than I thought, then. Go well, and serve your spirits as honestly as I try to serve the Light.", fx = { align = { light = 1 } } },
         { text = "Even spirits expect something back. Nothing's free.", next = "BACK", reply = "Then your spirits and I disagree, and I'll leave you to settle that with them. The Light asks nothing, and that is its hardest demand.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Every gift is a debt, and I mean to repay mine.", next = "BACK", reply = "Then you've answered better than most paladins I've trained. Go and pay it in the open.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My gifts are mine. I owe nobody for them.", next = "BACK", reply = "Mine, you say? I've heard paladins say the same of the Light, and none of them kept it long.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "My work protects people who can't protect themselves.", next = "BACK", reply = "Then you and I serve the same thing, whatever we call it. I'll not ask you how.", fx = { align = { honor = 1 } } },
         { text = "My work protects me, Rall. That's enough for now.", next = "BACK", reply = "For now, perhaps. Come back when it isn't enough, and we'll talk again.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Maybe one day I'll take your test, Rall.", next = "BACK", reply = "My door is open, and the tome is on the shelf. I won't hold my breath, but I won't bar it either.", fx = { align = { light = 1 } } },
         { text = "I'll keep my road, and you can keep your tests.", next = "BACK", reply = "Fair. I'll pray for you all the same, and you needn't thank me for it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be the comrade others lean on.", next = "BACK", reply = "That's the answer I'd hope for from a paladin. Hold to it when the line breaks.", fx = { align = { honor = 1 } } },
         { text = "I lean on no one. My strength is my own.", next = "BACK", reply = "And when it runs out, you'll stand alone. I'd sooner you didn't, but that's your choice to make.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Anyone can learn patience. Even a hothead like me.", next = "BACK", reply = "They can, though it's the hardest thing to teach a young knight. You'd make a fine example for my squires.", fx = { align = { honor = 1 } } },
         { text = "Paladins should learn from their own mistakes.", next = "BACK", reply = "They do, and some of them don't live to learn from them. I'd spare them that if a hunter could.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -259,7 +259,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Wilhelm puts the book in your hands; I set the tasks it asks for. Charity first, then a life held in your hands. The book only says what you should already know." } },
       choices = {
         { text = "Why charity first?", next = "tome_charity" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     tome_charity = {
@@ -271,18 +271,18 @@ P:NPC {
       lines = { { id = "v_default", text = "The test of valor is at Daphne Stilwell's farm, in Westfall above the shore, which the Defias want. Stand with her, and afterwards Jordan Stilwell in Ironforge will want to hear it from you." } },
       choices = {
         { text = "Who is Jordan Stilwell?", next = "valor_jordan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     valor_jordan = {
       lines = { { id = "vj_default", text = "He's a smith in Ironforge who was meant to be one of us, before his father's craft claimed him. He's one of the most faithful men I know, and he never took the oath." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     script = {
       lines = { { id = "sc_default", text = "Gazin brought the script here, I read it, and it went up to the King's advisors. It's proof in the Brotherhood's own hand, so nobody at court can call it rumour now.",
         fx = { learn = { "defias" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     squire = {

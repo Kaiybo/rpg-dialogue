@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Then dwarves are the titans' heirs. That's worth any risk.", next = "BACK", reply = "Aye, that's how the League sees it, and why they keep sending diggers down there. I'd want the heirs to come back up alive, myself.", fx = { align = { order = 1 } } },
         { text = "If the titans left, maybe they wanted to be forgotten.", next = "BACK", reply = "Hm, that's a strange thought for a hot afternoon. Maybe they did, and maybe the troggs are what you get for not taking the hint.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dw_clan = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Has anyone gone after Hammertoe?", next = "dig_hammertoe" },
         { text = "Proof of where dwarves came from?", next = "dig_proof" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dig_hammertoe = {
@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep saying 'when.' I'll help you find him.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dig_proof = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Whatever we were, we chose what we became.", next = "BACK", reply = "Aye, that's what Feranor would say too, an' I like it better than the alternative. We're dwarves, whoever made us.", fx = { align = { order = -1 } } },
         { text = "If we were made for a purpose, we should honour it.", next = "BACK", reply = "Honour it, aye, but how, when nobody knows what the purpose was? I'll keep tae smithin' till someone tells me.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "What did he teach you?", next = "feranor_fire" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     feranor_fire = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "Better their fire in our steel than our homes.", next = "BACK", reply = "That's how I see it, an' how Feranor would put it too. Black scales make good steel, an' better steel keeps camps safe.", fx = { align = { light = -1 } } },
         { text = "Killing whelps sits poorly with me, whatever they'd become.", next = "BACK", reply = "It sits poorly wi' me too, if I'm honest. But I've seen what they grow into, an' I'd rather fight them small.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -167,14 +167,14 @@ P:NPC {
       choices = {
         { text = "Why do you need salt?", next = "needs_salt" },
         { text = "What would you build, with enough metal?", next = "needs_build" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     needs_salt = {
       lines = {
         { id = "ns_default", text = "For my quenching barrel, friend, because brine hardens steel better than plain water, and plain water out here is precious enough without me wasting it. Feranor swore by salt, and I swear by Feranor." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     needs_build = {
       lines = {
@@ -182,7 +182,7 @@ P:NPC {
         { id = "nb_done", when = { questDone = TODO_QUEST("Scrounging") },
           text = "Thanks to you there's a wall going up, crooked but standing, which describes most of us here. It'll have to do until we hear from the League." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     land = {
@@ -191,14 +191,14 @@ P:NPC {
       },
       choices = {
         { text = "Why stay, then?", next = "land_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     land_stay = {
       lines = {
         { id = "ls_default", text = "Because the Prospector won't leave while Hammertoe's in that dig, and I won't leave the Prospector, and somebody has to keep the anvil warm. That's what a camp is, I think: folk who won't leave each other." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
 
     xsmith = {
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "The old ways are best. I'll listen.", next = "BACK", reply = "Good, an' Feranor would be proud tae hear it. Listen close the next time ye quench, an' ye'll hear the difference.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll find my own way to the forge, thanks.", next = "BACK", reply = "Suit yerself, but ye'll hear a blade scream someday, an' ye'll remember me. Every smith finds the old ways eventually.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhunt = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you something, no payment needed.", next = "BACK", reply = "No payment? Bless ye, then, an' I'll take the boots-flavoured buzzard gladly. I'll owe ye a good edge on yer blade.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Hunting's work, smith. I'll want something for my trouble.", next = "BACK", reply = "Fair enough, it's honest work. I've not a copper to spare, but I'll put an edge on yer axe for it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

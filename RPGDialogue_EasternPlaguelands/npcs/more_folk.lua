@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Where in Stratholme?", next = "ysida_where" },
         { text = "The Argent Dawn isn't foolish.", next = "ysida_dawn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ysida_where = {
@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring her out.", next = "ysida_promise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ysida_promise = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "I promise anyway. Some promises are worth making.", next = "BACK", reply = "Then I'll hold you to it, from wherever I end up.", fx = { align = { honor = 1 } } },
         { text = "No promises, then. Only a good try.", next = "BACK", reply = "That's honest. It's more than most of the living give a ghost.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ysida_dawn = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "She chose to fight. Respect that.", next = "BACK", reply = "I respect it. I just wish I'd told her so, before.", fx = { align = { order = -1 } } },
         { text = "You were right to object. It was reckless.", next = "BACK", reply = "Right, and dead, and she's still in there. Being right was no comfort at all.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "That was brave.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -126,7 +126,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is Theldren now?", next = "medallion_theldren" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     medallion_theldren = {
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Then how do I make him?", next = "medallion_banner" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     medallion_banner = {
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll gather what you need.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -156,14 +156,14 @@ P:NPC {
       },
       choices = {
         { text = "Then I hope you find peace.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     company = {
       lines = { { id = "co_default", text = "A band of us, sellswords out of the Veiled Blade, and we were good. We went into Blackrock Spire for Lord Valthalak's hoard and came out rich, and not one of us has had a quiet day since we shared it out." } },
       choices = {
         { text = "What became of the others?", next = "company2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     company2 = {
@@ -171,27 +171,27 @@ P:NPC {
       choices = {
         { text = "So the hoard was cursed.", next = "company3" },
         { text = "You robbed a tomb and it followed you.", next = "company3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     company3 = {
       lines = { { id = "co3_default", text = "Call it what you like. I called it luck, for a year, and then I called it nothing at all, because I was too busy to give it a name. Find the medallion and take it back where it belongs, and you'll have done better by Valthalak than we did." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gate = {
       lines = { { id = "ga_default", text = "I fell forty paces inside it, and this is as far as I can get from where I fell. I've tried the road south a hundred times. Something in that city has a hook in every soul that dies there, and it only lets out so much line." } },
       choices = {
         { text = "Do you see others like you?", next = "gate2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gate2 = {
       lines = { { id = "ga2_default", text = "Hundreds, pressed up against the walls on the inside, and they don't know me or each other. I think I kept my wits only because I died with one clear thought, and I've held onto it like a rope ever since." } },
       choices = {
         { text = "Then hold onto it a little longer.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dawn = {
@@ -201,14 +201,14 @@ P:NPC {
       },
       choices = {
         { text = "The Dawn doesn't abandon its own.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     walked = {
       lines = { { id = "wk_default", text = "Then you know the ziggurats, and the things that guard them, and how the Baron keeps his hall. Did you hear a woman's voice anywhere past the slaughterhouse? No, don't answer unless you're certain. I've had enough of hoping on a maybe." } },
       choices = {
         { text = "I heard nothing I could swear to.", next = "BACK", reply = "Then say no more. Go in again with your ears open, and come back when you can swear.", fx = { trait = { honest = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "Why keep them out here?", next = "w9_books2" },
         { text = "Do the others at the lodge read them?", next = "w9_books2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -292,7 +292,7 @@ P:NPC {
       lines = { { id = "w9_books2_d", text = "Because the lodge has no use for scripture now, only arrows, and I would not see these pages used to start a fire on a cold night. Someone must remember what our ancestors wrote, {class}, even if no one asks to hear it." } },
       choices = {
         { text = "Then I'm glad you keep them.", next = "BACK", reply = "Thank you. It is a small thing, but it is mine to keep." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     crystal = {
@@ -302,28 +302,28 @@ P:NPC {
       },
       choices = {
         { text = "Who stole it?", next = "crystal2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     crystal2 = {
       lines = { { id = "c2_default", text = "Highborne, from other Highborne, in the days when my forebears served Queen Azshara and thought no power too great to reach for. They carried it north to the lake your people call Kel'Theril, and what they did there froze a city and bound its dead." } },
       choices = {
         { text = "And those spirits are still bound?", next = "crystal3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     crystal3 = {
       lines = { { id = "c3_default", text = "For ten thousand years. Think of that, {class}. I have grieved only a few years over my own homeland, and it has nearly unmade me. If the crystal can be made whole and shown to them, they may learn that the wrong has at last been put right." } },
       choices = {
         { text = "Then I'll see it done.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lodge = {
       lines = { { id = "l_default", text = "Quel'Lithien was a hunting lodge of my people, and when Quel'Thalas fell, some of our rangers held it and refused to leave. They have been alone in this blight for years now, and they will suffer no one near them, not even me." } },
       choices = {
         { text = "They'd turn away one of their own?", next = "lodge2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lodge2 = {
@@ -332,21 +332,21 @@ P:NPC {
       choices = {
         { text = "You should leave them. They chose this.", next = "BACK", reply = "Perhaps they did. But a priestess who leaves when she is unwelcome was never much of a priestess.", fx = { align = { honor = -1 } } },
         { text = "Stay. Someone must keep faith with them.", next = "BACK", reply = "That is what I tell myself at dusk, when the fire seems small. Thank you for saying it aloud.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     forest = {
       lines = { { id = "f_default", text = "The Scourge marched through it on the road to Quel'Thalas. The prince of Lordaeron led them, and his lich walked beside him. The trees were green on the morning they came, and you see what stands here now." } },
       choices = {
         { text = "Were you here that day?", next = "forest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     forest2 = {
       lines = { { id = "f2_default", text = "I was further north, behind gates we believed could not be opened. I shall not speak of what came through them. I shall only say that I have not seen the Sunwell's light since, and that there is a silence in me where it used to be." } },
       choices = {
         { text = "I'm sorry for what you lost.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     guilt = {
@@ -354,7 +354,7 @@ P:NPC {
       choices = {
         { text = "You can't answer for the dead.", next = "BACK", reply = "No. But I can remember them honestly, and that is nearer to answering than most of us come." },
         { text = "Then learn now. That's all anyone can do.", next = "BACK", reply = "It is a hard counsel, and a fair one. I shall keep it.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kin = {
@@ -362,14 +362,14 @@ P:NPC {
       choices = {
         { text = "They do. But you aren't those Highborne.", next = "BACK", reply = "That is generous. I am their daughter, at ten thousand years' remove, and I accept the welcome and the warning both.", fx = { affinity = 1 } },
         { text = "They do, and with good reason.", next = "BACK", reply = "Yes. Look about you. I can hardly argue the point from where I stand." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pray = {
       lines = { { id = "p_default", text = "Then stand here, by the fire. I ask nothing grand. Only that the rangers above find their way back to one another, and that the spirits at Kel'Theril be let go. There. It is strange how much lighter it is, said by two." } },
       choices = {
         { text = "Light keep you, Aurora.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

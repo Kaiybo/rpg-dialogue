@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "I'd be honoured to hunt beside you someday, Your Majesty.", next = "BACK", reply = "Ha, I'd like that, I truly would, an' if the Senate ever gives me a week, I'll send for ye, an' we'll see whose arrow finds the bear first.", fx = { align = { honor = 1 } } },
         { text = "Royal hunts are for show. Real hunters go alone.", next = "BACK", reply = "Show? I'll have ye know I brought down a bear on a royal hunt wi' half my court watchin', an' it was the bear who put on the show, no' me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Then I'll serve the throne, Your Majesty, against the Dark Iron.", next = "BACK", reply = "Good, then we've a bargain, an' every Dark Iron secret ye bring me is one less reason for my guards tae ask what ye're doin' in my vaults.", fx = { align = { order = 1 } } },
         { text = "The Circle serves itself, Your Majesty. So do I.", next = "BACK", reply = "Then serve yerself well an' far from my treasury, rogue, because the throne has a long memory an' a longer reach than any circle.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Ironforge's kindness deserves loyalty. I'll serve it well.", next = "BACK", reply = "That's what I like tae hear, an' the Mystic Ward will be glad of ye, so long as ye practise yer fire somewhere other than near my anvils.", fx = { align = { honor = 1 } } },
         { text = "Gnomes or dwarves, mages answer to their art first.", next = "BACK", reply = "Aye, I've heard that before, an' it's why there's a scorch mark on my study wall, but serve yer art well an' it'll serve Ironforge too.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "The land comes before any crown, Your Majesty.", next = "BACK", reply = "Spoken like a druid, an' I'll no' quarrel, because I've felt the mountain's moods, an' I know it was here long before a Bronzebeard sat down.", fx = { align = { order = -1 } } },
         { text = "A strong crown is what keeps the land safe.", next = "BACK", reply = "Aye, an' that's the burden o' it, keepin' the land safe while the land itself doesnae care who wears the crown, but somebody must.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcl_brd = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do they hate you so?", next = "dark_why" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron", "uldaman" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "dark_iron", "uldaman" } } },
       },
     },
     dark_why = {
@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a great many soldiers to send away.", next = "reserve_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     reserve_why = {
@@ -336,7 +336,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do, when you heard?", next = "blade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     blade = {
@@ -358,7 +358,7 @@ P:NPC {
       lines = {
         { id = "bw_default", text = "Wi' Mograine o' the Silver Hand, last I knew, an' I've no' asked since. I'd rather think it's still doin' the work I made it for." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     brann = {
       lines = {
@@ -389,14 +389,14 @@ P:NPC {
       choices = {
         { text = "What did the halls tell you?", next = "league_halls" },
         { text = "Mining must have paid better.", next = "league_cost" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
     league_halls = {
       lines = {
         { id = "lh_default", text = "Nothin' yet that anyone'll swear to. High Explorer Magellas has his theories an' Royal Historian Archesonus has her doubts, an' if ye ask either one ye'll lose an afternoon." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
     league_cost = {
       lines = {
@@ -415,14 +415,14 @@ P:NPC {
       choices = {
         { text = "Your people can't all have welcomed them.", next = "gnomes_mind" },
         { text = "And the tram?", next = "tram" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     gnomes_mind = {
       lines = {
         { id = "gm_default", text = "Some grumbled, but dwarves grumble about the weather under a mountain. I've no' heard one complain about the tram, mind, an' that's a gnome's work." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     tram = {
       lines = {
@@ -430,7 +430,7 @@ P:NPC {
       },
       choices = {
         { text = "The King of Ironforge, afraid of a tram?", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't strike me as a dwarf who follows the Light.", next = "light_self" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     light_self = {
@@ -460,7 +460,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the Senate wrong?", next = "senate_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     senate_wrong = {
@@ -479,14 +479,14 @@ P:NPC {
       },
       choices = {
         { text = "I hope the breaches have been sealed.", next = "incursion_sealed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     incursion_sealed = {
       lines = {
         { id = "is_default", text = "Sealed an' doubled, an' the lower halls are full o' guards who'd rather be at the Stonefire Tavern. They'll live, an' so will the rest of us, thanks tae ye, {name}." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, standing = { ironforge = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1, standing = { ironforge = 1 } } } },
     },
 
     terenas = {
@@ -517,7 +517,7 @@ P:NPC {
       },
       choices = {
         { text = "Forgive me, Your Majesty.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     shaman = {
@@ -540,7 +540,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my ear to the stone for you.", next = "BACK", fx = { affinity = 2, standing = { ironforge = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     warlock = {
@@ -563,7 +563,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair, Your Majesty.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     soldier = {
@@ -585,7 +585,7 @@ P:NPC {
       choices = {
         { text = "My people are wary of digging, Your Majesty.", next = "kaldorei_dig" },
         { text = "The Alliance is stronger with both our peoples.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kaldorei_dig = {

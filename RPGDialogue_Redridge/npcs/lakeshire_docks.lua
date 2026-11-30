@@ -95,12 +95,12 @@ P:NPC {
       lines = { { id = "ho_default", text = "The horns of a demon prince, Nez'ra, taken from his skull long ago and kept in Ravenholdt's vaults. They're worth nothing to an orc but a trinket, and something else entirely to us, though I won't say why to a stranger." } },
       choices = {
         { text = "A demon prince?", next = "ho_demon", fx = { learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ho_demon = {
       lines = { { id = "hod_default", text = "Dead, if you're worried, and has been for longer than Lakeshire has stood. His horns are a trophy, and a trophy stolen from Ravenholdt is an insult that the Manor does not forget." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     ravenholdt = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Under no flag? Not even the Alliance?", next = "ra_flag" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ra_flag = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "A guild without a king is just a gang of killers.", next = "BACK", reply = "Call us what you like; the Manor has heard worse from kings who later hired it. A gang scatters when its leader dies, and Ravenholdt has outlived every one of them.", fx = { align = { order = 1 } } },
         { text = "Better free than bound to some throne.", next = "BACK", reply = "You understand more than most who stand on these docks. A throne is a fine thing to sit on and a poor thing to be chained to.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -127,14 +127,14 @@ P:NPC {
       lines = { { id = "el_default", text = "The horns, and nothing else. I've been many places in my search, and none of them were forests, which is a strange life for a kaldorei. In my youth in Darkshore, I never thought I'd end up on a human dock watching orcs." } },
       choices = {
         { text = "What were you like, in Darkshore?", next = "el_youth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     el_youth = {
       lines = { { id = "ely_default", text = "Young and tired, mostly, until I found a thistle growing by the shore that made a tea to put fire back in my limbs. I've drunk it ever since, on every shore I've searched." } },
       choices = {
         { text = "Thistle tea?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -147,12 +147,12 @@ P:NPC {
     },
     he_more = {
       lines = { { id = "hem_default", text = "Then you'll get very good at it, and Lakeshire will thank you for every one. The Manor rewards those who serve it, and it remembers names." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
 
     lucius = {
       lines = { { id = "lu_default", text = "Lucius teaches the young ones to open locks, and he keeps an eye on the docks for me. He's a dwarf with poor manners and good instincts, and I'd trust him with my back sooner than most." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     e3_lakeshire = {
       lines = {
@@ -259,7 +259,7 @@ P:NPC {
       lines = { { id = "lom_default", text = "Murlocs! They go mrglglgl and they have big eyes and they steal fish. Shawn says they steal kids too, but I think he's making that up to scare me." } },
       choices = {
         { text = "He's making it up.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "ef_default", text = "Effsee is the best cat in Lakeshire, and she catches mice, and one time she caught a fish bigger than her. She talks to me, but only I can understand her, because I know how to speak kitty." } },
       choices = {
         { text = "What is she saying now?", next = "ef_say" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ef_say = {
@@ -291,7 +291,7 @@ P:NPC {
       lines = { { id = "dam_default", text = "He got it for me when he went to Stormwind with the soldiers, and he said every time I wear it, he'll know I'm thinking of him. He's at the guard tower a lot, so I wear it every day." } },
       choices = {
         { text = "Then we'll find it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -299,7 +299,7 @@ P:NPC {
       lines = { { id = "la_default", text = "It's nice, except for the orcs and the gnolls and the bridge being broken, and the murlocs. But we have the lake, and the fish, and Mr. Solomon gives me a sweet if I don't run in the town hall." } },
       choices = {
         { text = "Do you run in the town hall?", next = "la_run" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     la_run = {
@@ -312,7 +312,7 @@ P:NPC {
       },
       choices = {
         { text = "They count. Small prayers are heard too.", next = "lightlost2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lightlost2 = {
@@ -336,7 +336,7 @@ P:NPC {
         { id = "told_1", text = "I did! I told him everything, even the part where I wasn't careful, and he wasn't cross at all. He said the necklace mattered less than me telling the truth, and then he said don't do it again." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -421,33 +421,33 @@ P:NPC {
       lines = { { id = "whm_default", text = "The murlocs take more fish than I do, which isn't hard, and they glare at me from the reeds. I glare back, and so far we've agreed to leave each other alone." } },
       choices = {
         { text = "You've got a truce with murlocs?", next = "wh_truce" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wh_truce = {
       lines = { { id = "wht_default", text = "Well, I don't go in the reeds and they don't come up the dock, and that's as good a treaty as anything the Magistrate's ever signed. One of them left a fish head on my crate once, and I've chosen to take it as a friendly gesture." } },
       choices = {
         { text = "Or a warning.", next = "wh_warning" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wh_warning = {
       lines = { { id = "whw_default", text = "Don't say that, friend, I've got to sit here all afternoon! The guards say the murlocs up the shore have been raiding the fishing camps, but these ones by the dock are the polite sort, I'm almost certain." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "murlocs" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "murlocs" } } } },
     },
 
     bait = {
       lines = { { id = "ba_default", text = "Worms from Alma Jainrose's garden, bread from the inn, and once a bit of Chef Breanna's goulash, which the fish wouldn't touch, and I can't say I blame them. I've tried everything but luck, and Lakeshire's short on that this year." } },
       choices = {
         { text = "Have you tried fishing somewhere else?", next = "ba_else" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ba_else = {
       lines = { { id = "bae_default", text = "Out on the lake, once, in Dockmaster Baren's rowboat, until an orc arrow went past my ear from the far shore. Now I keep to this dock, where the worst that can happen is nothing at all, which is what usually happens." } },
       choices = {
         { text = "Someone should drive the orcs off that shore.", next = "ba_orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ba_orcs = {
@@ -457,23 +457,23 @@ P:NPC {
           reply = "Oh, don't you start too. My mother says the same, and she's eighty." },
         { text = "Leave war to soldiers. Someone has to catch supper.", next = "BACK", fx = { align = { honor = -1 } },
           reply = "Exactly! You're the first sensible person I've met all week." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
     bridge = {
       lines = { { id = "br_default", text = "It does, and I've told Foreman Oslow so, and he told me where I could put my rod. They've been fixing that bridge since before I can remember, and the fish have learned to swim upstream whenever a hammer drops." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "lakeshire_bridge" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "lakeshire_bridge" } } } },
     },
 
     lure = {
       lines = { { id = "lu_default", text = "A lure! From Vernon Hale? I've walked past his stall a hundred times thinking a lure is cheating, but if it's good enough for a proper angler like you, perhaps it's good enough for old Zem." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     moon = {
       lines = { { id = "mo_default", text = "By moonlight? I tried fishing after dark once and Guard Parker sent me home for my own good. Besides, if they won't bite in daylight, I can't think why they'd do me any favours at night." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     e3_trout = {
       lines = {

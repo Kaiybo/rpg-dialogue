@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "w8_eat2_a", text = "Of course they do, and they pretend not to, and that's the most civilised arrangement I've had with anyone in years. If I asked, they'd want conversation with it, and I've come a long way to avoid conversation." } },
       choices = {
         { text = "And yet here we are, talking.", next = "BACK", reply = "Yes, well, you got past the scorpids, so I'll allow it. Don't make a habit of it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -103,19 +103,19 @@ P:NPC {
       choices = {
         { text = "Knowledge should be shared, not hidden.", next = "BACK", reply = "I share it, with those who come looking. That's a test, not a wall.", fx = { align = { order = 1 } } },
         { text = "I'd hide too, if I were you.", next = "BACK", reply = "Then you understand me better than most.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stone = {
       lines = { { id = "s_default", text = "The titans built this place to hold something, and their magic still runs through every carved wall. An enchanter can feel it in her fingers, like the air before a storm." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xscorp = {
       narr = "She flicks a fingernail against a scorpid husk on the shelf, and it rings like tin.",
       lines = { { id = "xsc_default", text = "I didn't get past them, I invited them in. A scorpid will leave you alone if you smell of arcane dust and nothing tastier, and I've smelt of nothing else for twenty years." } },
       choices = {
         { text = "Do you ever leave this place?", next = "xleave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xleave = {
@@ -123,14 +123,14 @@ P:NPC {
       choices = {
         { text = "A teacher ought to live among her students.", next = "BACK", reply = "My students are the ones who make the journey, and that's the only kind I want.", fx = { align = { order = 1 } } },
         { text = "Solitude suits real craft. You chose well.", next = "BACK", reply = "Finally, someone who doesn't lecture me about loneliness.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xleague = {
       lines = { { id = "xlg_default", text = "They tramp through with their lanterns and their pickaxes, arguing about discs and platinum and whatever the titans left behind. I leave them to it, so long as nobody chips my workbench for a sample." } },
       choices = {
         { text = "They say the titans made the dwarves here.", next = "xtitans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xtitans = {
@@ -138,16 +138,16 @@ P:NPC {
       choices = {
         { text = "Then the League is right to dig.", next = "BACK", reply = "Perhaps, though I'd rather they dug quietly.", fx = { align = { light = 1 } } },
         { text = "Some doors are better left sealed.", next = "BACK", reply = "Now there's a sensible thought, and you won't hear many of those in Uldaman.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtrogg = {
       lines = { { id = "xtr_default", text = "Ugly, stubborn and drawn to the deep places like moths to a lamp. The League thinks they're something the titans got wrong, and after watching them for a few years, I'm inclined to agree." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xmage = {
       lines = { { id = "xma_default", text = "Plenty of magi try, and most of them treat it like spellcraft with extra steps. Enchanting is patience, a steady rod and a great deal of dust, so if you can bear to be slow, you might be good at it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xdwarf = {
       lines = { { id = "xdw_default", text = "Your people's, or the titans'? The League can't agree on that, and I've heard them shout about it till the bats fled. I'll be a polite guest, dwarf, as long as you're a quiet host." } },

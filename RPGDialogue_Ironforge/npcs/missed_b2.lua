@@ -81,7 +81,7 @@ P:NPC {
         { id = "w2_out_what_l0", text = "Some say the mountain would go cold, an' the city wi' it. Others say it's only a fire. I've stood at its rim sixty years, an' I'll tell ye plain: I dinnae want tae find out which is true." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -107,14 +107,14 @@ P:NPC {
       lines = { { id = "k_default", text = "I read the fire, the way a brewer reads a mash. When the flow thickens I have the channels cleared, an' when a smith pours careless I have a word wi' him, an' in sixty years nae anvil on this ring has gone cold." } },
       choices = {
         { text = "And who decides who is worthy of the ring?", next = "keeper2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     keeper2 = {
       lines = { { id = "k2_default", text = "The work decides, an' I only say it aloud. Bengus Deepforge teaches any who'll lift a hammer, but a place at the Forge itself is earned wi' a piece ye'd no' be ashamed tae show yer grandfather." } },
       choices = {
         { text = "Has anyone lost their place?", next = "keeper3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     keeper3 = {
@@ -123,11 +123,11 @@ P:NPC {
     },
     hear = {
       lines = { { id = "hr_default", text = "The Forge is the middle o' the mountain, an' every errand in Ironforge crosses it. I hear who's buyin' iron an' who's stopped, an' which senator's servant is carryin' messages tae whom, an' I keep most o' it behind my beard." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     fire = {
       lines = { { id = "f_default", text = "From the heart o' the mountain, where the stone runs like water. Our forefathers found it burnin' when they came down from the north, an' they built Ironforge round it the way ye'd build a house round a hearth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     master = {
       lines = {
@@ -136,16 +136,16 @@ P:NPC {
       choices = {
         { text = "Who teaches the weaponsmiths?", next = "weapon" },
         { text = "Who teaches the armorers?", next = "armor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     weapon = {
       lines = { { id = "w_default", text = "Ironus Coldsteel, here on the ring, an' he's as hard as his name. He'll want proof o' yer skill before he says a word, so bring yer best work an' expect him tae find the flaw in it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     armor = {
       lines = { { id = "a_default", text = "Grumnus Steelshaper, who's forged plate for the King's own guard. He'll set ye a task that seems simple an' isnae, an' if ye finish it he'll call ye an armourer, which from Grumnus is high praise." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -230,7 +230,7 @@ P:NPC {
         { id = "w2_blow_price_l0", text = "Double, for the trouble, an' he paid it gladly when he sobered. He's a sergeant now, an' every recruit in his company wears Craghelm. Best customer I ever had came out o' the worst afternoon." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -262,29 +262,29 @@ P:NPC {
       lines = { { id = "t_default", text = "Ye hang it on a post an' ye hit it wi' a warhammer, an' if it's still a breastplate afterwards, ye sell it. Dolkin does the hittin', for he enjoys it, an' I do the sellin', for I've the better beard." } },
       choices = {
         { text = "And the ones that fail?", next = "test2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     test2 = {
       lines = { { id = "t2_default", text = "Back tae the smith who made it, wi' the dent facin' up so the whole ring can see. It's a hard thing tae do tae a craftsman, but I'd sooner shame a smith than bury a soldier." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     liss = {
       lines = { { id = "l_default", text = "Lissyphus said that, did she? She's a sharp wee thing an' she's welcome tae her opinion. I'll only say that I've never seen a leather jerkin stop a ballista bolt, an' I've never seen a dwarf dodge one either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     father = {
       lines = { { id = "xfather_default", text = "Every week, an' he stands in the doorway like he still owns it, which he does, in his heart. He says we're too soft wi' the hammer an' too quick wi' the sale." } },
       choices = {
         { text = "Is he right?", next = "right" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     right = {
       lines = { { id = "xright_default", text = "About the hammer, maybe, for he tested every piece three times an' we test it twice. About the sale, no, for there's more customers now than in his day, an' they cannae all wait a fortnight." } },
       choices = {
         { text = "Should you keep his old methods?", next = "methods" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     methods = {
@@ -297,7 +297,7 @@ P:NPC {
     },
     dolkin = {
       lines = { { id = "xdolkin_default", text = "My brother, an' he does the chain an' the hittin', for he's got the bigger arm. He's a good smith an' a better test, an' he's never once said a breastplate was sound when it wasnae." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     gorget = {
       lines = { { id = "xgorget_default", text = "A thick one, wi' a lip at the top, so a blade that slides off the breastplate doesnae find yer throat. Most folk skimp on the gorget, an' most folk die o' the thing they skimped on." } },
@@ -387,7 +387,7 @@ P:NPC {
         { id = "w2_miss_friend_l0", text = "No. That's why I practise. You'll forgive me if I don't talk about it further, and if I go back to counting spins." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -417,12 +417,12 @@ P:NPC {
       lines = { { id = "k_default", text = "It's all arithmetic, really, which is why gnomes are good at it. One and a half turns at ten paces, two and a half at fifteen, and you only have to keep your wrist out of the sum." } },
       choices = {
         { text = "And at twenty paces?", next = "knife2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     knife2 = {
       lines = { { id = "k2_default", text = "At twenty paces you ought to have got closer first. I can do it, three times in four, but I wouldn't stake anything I cared about on that fourth throw, and neither should you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     blades = {
       lines = { { id = "b_default", text = "The same thing a tall person wants, only I need them lighter and I need more of them, since I can't count on getting one back. As for what I throw them at, that would be telling, and I notice you haven't told me anything yet." } },
@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "xpast_default", text = "I've already told you that's nobody's business. But since you're still standing there, I'll say I was good with locks, and the people who paid me weren't always the ones who owned them." } },
       choices = {
         { text = "You won't say more?", next = "pressed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pressed = {
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xpressed_default", text = "I'll say I never took anything from someone who couldn't spare it, and I never took anything from a friend. That's more of a code than most people in this city keep." } },
       choices = {
         { text = "So you only robbed thieves?", next = "thieves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     thieves = {
@@ -456,7 +456,7 @@ P:NPC {
     },
     shop = {
       lines = { { id = "xshop_default", text = "Good blades, honest prices and a shopkeeper who doesn't ask questions. It's quiet, and the light's bad, which suits me better than the Commons does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rogues = {
       lines = { { id = "xrogues_default", text = "The trainers in the Forlorn Cavern, and you'll find them if you're meant to. Hulfdan and the others don't advertise, and neither should you." } },
@@ -546,7 +546,7 @@ P:NPC {
         { id = "w2_eat_dance_l0", text = "This one does. Round an' round, flappin' his wee arms an' singin' that awful song. Garel says it's a war cry. I say it's joy, an' I've known Murky longer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -575,16 +575,16 @@ P:NPC {
       lines = { { id = "m_default", text = "He came tae me as an egg, blue as a winter sky, an' I kept it warm by the Forge for a month wi' nae idea what was in it. Then one mornin' there was a crack an' a gurgle, an' I've no' had a quiet breakfast since." } },
       choices = {
         { text = "What does he eat?", next = "murky2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     murky2 = {
       lines = { { id = "m2_default", text = "Fish, an' anythin' he thinks might be fish, which has included my bootlaces. The anglers at the pool here throw him their small ones, an' he does a wee dance for them, so everybody's content." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     cavern = {
       lines = { { id = "c_default", text = "It's the only water in Ironforge, an' he pines without it. That, an' the folk in the upper wards made faces, whereas down here a dwarf can keep a murloc an' still be the most respectable person in the cavern." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     kill = {
       lines = { { id = "k_default", text = "Aye, the grown ones are a menace, I'll no' deny it. But this one's never known a tide pool nor a spear, only a dwarf an' a warm hearth, an' I like tae think it matters how a creature's raised." } },
@@ -594,7 +594,7 @@ P:NPC {
       lines = { { id = "xegg_default", text = "A traveller off the tram had it in a basket, an' he said he'd found it on a beach an' couldnae be bothered tae carry it further. I paid him a silver for it, which he thought was a great joke." } },
       choices = {
         { text = "Will Murky grow huge?", next = "grow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     grow = {
@@ -602,7 +602,7 @@ P:NPC {
       lines = { { id = "xgrow_default", text = "I dinnae ken, an' neither does anyone else. He's grown a hand's width since I got him, an' if he keeps on, I'll need a bigger pool an' a stronger door." } },
       choices = {
         { text = "Should wild things be kept as pets at all?", next = "wild" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wild = {
@@ -614,7 +614,7 @@ P:NPC {
     },
     others = {
       lines = { { id = "xothers_default", text = "A pair o' cave crickets, a lizard that sleeps by the Forge an' a snail I've named after a senator. None o' them are as clever as Murky, but they're all good company." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     pet = {
       lines = { { id = "xpet_default", text = "Oh, aye, bring it here! Murky likes a new friend, so long as it doesnae try tae eat him. He gets nervous round cats, I've noticed." } },
@@ -700,7 +700,7 @@ P:NPC {
         { id = "w2_why_keep_l0", text = "He made me a hammer of my own, the next week, sized for an old miner's grip. It's the first thing he ever made for me, an' I've no' put it down since. A son teachin' his father; it's backward, but it's good." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -729,22 +729,22 @@ P:NPC {
       lines = { { id = "l_default", text = "I was a miner all my life, an' I dug the ore that other dwarves made intae fine things. When my back said nae more tunnels, I thought I'd like tae see what happens tae the stuff after it leaves the cart." } },
       choices = {
         { text = "And how is it going?", next = "late2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     late2 = {
       lines = { { id = "l2_default", text = "Slowly, an' wi' a good many burnt fingers. Bengus Deepforge says I've a miner's arm, which means I hit everythin' as if it were a rock face, but he's no' sent me home yet, so I keep comin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     groum = {
       lines = { { id = "groum_default", text = "He's embarrassed an' proud by turns, the way I was when he was the one makin' crooked nails. He checks my work when he thinks I'm no' lookin', an' I let him, for a father can learn from his son if he's the sense tae keep quiet about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     seams = {
       lines = { { id = "xseams_default", text = "Copper an' tin, mostly, an' a bit o' silver if ye followed the right vein. I worked them for forty years, till my knees gave out an' the troggs came up." } },
       choices = {
         { text = "The troggs were there in your day?", next = "troggs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     troggs = {
@@ -752,7 +752,7 @@ P:NPC {
       lines = { { id = "xtroggs_default", text = "No' when I started, but they came at the end. We broke intae a cave one mornin' an' they came out o' it like water from a burst pipe. I've never run so fast in my life." } },
       choices = {
         { text = "Should Ironforge retake the quarry?", next = "retake" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     retake = {
@@ -764,7 +764,7 @@ P:NPC {
     },
     bengus = {
       lines = { { id = "xbengus_default", text = "He says I've a miner's arm, which means I hit everythin' as if it were rock. He's no' wrong, but he's patient wi' me, which is more than I deserve at my age." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     best = {
       lines = { { id = "xbest_default", text = "A vein o' tin so pure it shone like silver, out by the Gol'Bolar's eastern face. We worked it for a season an' it fed half the Great Forge, an' then the troggs came." } },

@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Wouldn't you rather have the raise?", next = "w9_title2" },
         { text = "It does have a ring to it.", next = "w9_title2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -56,21 +56,21 @@ P:NPC {
       lines = { { id = "w9_title2_d", text = "A raise gets spent, but a title gets written on every single form, eleven characters wide, in triplicate, forever. The Captain keeps threatening to make me Supreme Chief Expeditionary Requisitioner, and I've already measured whether it fits on the receipts." } },
       choices = {
         { text = "And does it fit?", next = "BACK", reply = "Only if I write very small, which I'm prepared to do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     silithyst = {
       lines = { { id = "s_default", text = "It's a crystal dust that bubbles up from the geysers, and it does wonders for our troops' spirits and strength. Exactly why is above my clearance, but the results are in the ledger." } },
       choices = {
         { text = "Does the Cenarion Circle mind you taking it?", next = "circle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     how = {
       lines = { { id = "h2_default", text = "Pick it up at a geyser and carry it back here, to the Brigade's camp. The Horde will try to take it off you on the way, so carry it quickly and carry it carefully." } },
       choices = {
         { text = "And if the Horde gets in my way?", next = "horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horde = {
@@ -84,14 +84,14 @@ P:NPC {
       lines = { { id = "o_default", text = "Supplies, recipes and the Brigade's gratitude, the last of which costs us nothing and the first two of which cost me a great deal of paperwork." } },
       choices = {
         { text = "How much paperwork, exactly?", next = "forms" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     circle = {
       lines = { { id = "ci_default", text = "The druids at Cenarion Hold tolerate us, which I've entered in the ledger as a qualified yes. They're far more worried about the Twilight's Hammer cultists out in the dunes than about a few soldiers scooping up dust." } },
       choices = {
         { text = "Who are the Twilight's Hammer?", next = "twilight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     twilight = {
@@ -112,7 +112,7 @@ P:NPC {
         { id = "y_why_d", text = "Gnomeregan, if you must know. When the city fell I lost every record I had ever kept, forty years of them. I joined the Brigade because a quartermaster's ledger is the one place I can still put things in order." },
         { id = "y_why_gn", when = { race = "Gnome" }, text = "Gnomeregan, of course, same as you. Forty years of records lost under the troggs. A quartermaster's ledger is the one place I can still keep things in proper order." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_trouble = {
       lines = { { id = "y_trouble_d", text = "Some of the silithyst brought in never reaches the Circle. The numbers don't match, and I'm fairly certain one of the footmen sells a pinch to the Horde for ale. Reporting it means a court-martial." } },
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "And General Kirika?", next = "w9_trust2" },
         { text = "You hardly seem to mind.", next = "w9_trust2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -183,14 +183,14 @@ P:NPC {
       lines = { { id = "w9_trust2_d", text = "The general cares that the stores are full and the reports are honest, and both are true, so we get along splendidly. I find orcs refreshingly simple to work beside, since they only want to know whether a thing will help them kill the insects." } },
       choices = {
         { text = "And will it?", next = "BACK", reply = "Eventually. Science is patient. Insects are not." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     study = {
       lines = { { id = "st_default", text = "Its effects on the living, mostly, which are remarkable. I'll leave you to wonder what the Society hopes to learn, and you'll be wrong whatever you guess." } },
       choices = {
         { text = "That sounds like plague talk.", next = "plague" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     plague = {
@@ -204,12 +204,12 @@ P:NPC {
       lines = { { id = "h2_default", text = "Take it from the geysers and carry it here to the Legion's camp. The Alliance will try to steal it, as is their custom, so be quick." } },
       choices = {
         { text = "And if I meet Alliance carriers?", next = "carriers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     offer = {
       lines = { { id = "o_default", text = "Supplies and recipes from the Legion's stores. The orcs call it gratitude, but I call it a fair price." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     carriers = {
       lines = { { id = "ca_default", text = "Then their silithyst becomes our silithyst, which is the only chemistry the orcs here truly understand. How you go about it is your affair, but do try not to bleed on the samples." } },
@@ -222,7 +222,7 @@ P:NPC {
       lines = { { id = "de_default", text = "It does, in a way, because the heat can't make me sweat and the scorpids find me unappetising. The sand, however, gets into every joint I have left, and I have fewer than I'd like." } },
       choices = {
         { text = "What else lives out here?", next = "hive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hive = {
@@ -238,13 +238,13 @@ P:NPC {
         { id = "y_life_d", text = "A physician's assistant in Andorhal, measuring tinctures for a doctor who drank most of them. The plague found us both. I rose. He did not, and I confess I did not look for him." },
         { id = "y_life_sc", when = { race = "Scourge" }, text = "Andorhal, a physician's assistant. You'll have your own version of the story. Mine ends with the doctor staying dead, and me not looking for him." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     y_learned = {
       lines = { { id = "y_learned_d", text = "That it strengthens the living briefly and hastens decay in the dead. The Society would very much like to know whether it might hasten decay in the living as well, given a stronger dose." } },
       choices = {
         { text = "That sounds like a weapon.", next = "y_weapon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_weapon = {
@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "How do you stop them?", next = "w9_rec2" },
         { text = "They'll learn, like you did.", next = "w9_rec2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -308,7 +308,7 @@ P:NPC {
       lines = { { id = "w9_rec2_d", text = "I shout, mostly, and I count their water skins every morning like they were iron bars in a ledger. The ones who hate me live, and the ones who think I'm a kind old man end up on my list, so I'd rather be hated." } },
       choices = {
         { text = "Better hated than burying them.", next = "BACK", reply = "That's the job, soldier. Nobody thanks you for it, and that's fine." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     zora = {
@@ -320,26 +320,26 @@ P:NPC {
     },
     human = {
       lines = { { id = "hu_default", text = "The dwarves took anyone who could hold a shield, and they don't much care about height. I've learned to drink like one, which they say counts." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xjob = {
       lines = { { id = "xxjob_d", text = "Shouting, mostly, and counting heads at dawn and dusk so I know how many we lost in between. The bugs don't take prisoners, so the count only goes one way unless the boats bring more." } },
       choices = {
         { text = "How many have you lost?", next = "xlost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlost = {
       narr = "He touches a battered notebook tucked into his belt.",
       lines = { { id = "xxlost_d", text = "More than I'll say aloud with the lads listening. Every name goes in my book, though, and when this is done someone in Ironforge will read every one of them." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xiron = {
       lines = { { id = "xxiron_d", text = "Into blades, bolts, shield rims and the bars of the cages we put the captured silithid in for the scholars. I like to think every bar I counted in the Commons is holding a line somewhere out here." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xledger = {
@@ -352,7 +352,7 @@ P:NPC {
     xdwarf = {
       lines = { { id = "xxdwarf_d", text = "Loud, stubborn and fearless, and they won't stop teasing me for being tall. I'd rather stand with them than any regiment in Stormwind, and I'd thank you not to tell Stormwind." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_before = {
@@ -360,13 +360,13 @@ P:NPC {
         { id = "y_before_d", text = "A clerk in the Stormwind harbour, counting crates for merchants who never learned my name. When the call went out for the war effort, I thought I'd count crates for something that mattered." },
         { id = "y_before_hu", when = { race = "Human" }, text = "A harbour clerk in Stormwind, same as half the Trade District's sons. When the call went out, I thought I'd count crates for something that mattered. You'll know the docks yourself." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     y_night = {
       lines = { { id = "y_night_d", text = "A lad named Beck who froze on the line last week. I pulled him back, and the bug that should've had him got the man beside him. Beck wants to go home. The captain wants him flogged for cowardice." } },
       choices = {
         { text = "What will you do?", next = "y_beck" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_beck = {
@@ -424,7 +424,7 @@ P:NPC {
       choices = {
         { text = "The foot moved?", next = "w9_storm2" },
         { text = "Four days for one foot?", next = "w9_storm2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -432,28 +432,28 @@ P:NPC {
       lines = { { id = "w9_storm2_d", text = "Two inches, by my count, or else my first measurement was wrong, and I'm very careful never to be wrong. Nestor says it's the sand shifting beneath it, and Eazel says it's me shifting, and I've written down both opinions under \"inconclusive.\"" } },
       choices = {
         { text = "I'd trust your measurements.", next = "BACK", reply = "Thank you. That's more confidence than I've had all week." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     learned = {
       lines = { { id = "l_default", text = "They're older than the hives, much older, and they're hollow in places. Something was kept inside them once, and I'd very much like to know what." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     others = {
       lines = { { id = "o_default", text = "Nestor watches the Colossus of Ashi and Eazel the one at Regal. We compare notes when we can, which isn't often, because walking across Silithus is a good way to get eaten." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xwhy = {
       lines = { { id = "xxwhy_d", text = "Because nobody else would, and because I've always wanted to know who made the things that outlast us. Silithus is full of the past, and most of it wants to stay buried." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xtheory = {
       lines = { { id = "xxtheory_d", text = "The silithid didn't build them, I'm certain of that, they're too precise. Something older did, before the qiraji came, and the colossi might be all that's left of it." } },
       choices = {
         { text = "The titans, maybe?", next = "xtitans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xtitans = {
@@ -467,13 +467,13 @@ P:NPC {
       narr = "She marks something in her notebook and doesn't look up.",
       lines = { { id = "xxalone_d", text = "Alone, but not lonely. Nestor and Eazel are close enough to argue with by messenger, and the sand is good company if you like silence." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xxmage_d", text = "It might, if you were careful. The last mage who tried got a nosebleed and saw visions of a great eye in the dark, so I'd suggest a lighter touch." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     y_home = {
@@ -482,13 +482,13 @@ P:NPC {
         { id = "y_home_hu", when = { race = "Human" }, text = "The Royal Library in Stormwind. You may have walked past it a hundred times. I catalogued explorers' journals there, until one described the colossi, and then I simply had to come." },
         { id = "y_home_dw", when = { race = "Dwarf" }, text = "Stormwind's Royal Library, though I read your Explorers' League journals more than our own. One described the colossi, and I came. Your people's tales of titans helped." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_fright = {
       lines = { { id = "y_fright_d", text = "The dreams. Since I set up camp, I've dreamed of an eye beneath the sand, watching. Nestor says it's heat and bad water. I'm not sure. I've stopped writing the dreams in my journal." } },
       choices = {
         { text = "Why stop writing them?", next = "y_dreams" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_dreams = {
@@ -588,7 +588,7 @@ P:NPC {
       choices = {
         { text = "And what does Eazel measure with?", next = "w9_soph2" },
         { text = "Ropes don't explode.", next = "w9_soph2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -596,22 +596,22 @@ P:NPC {
       lines = { { id = "w9_soph2_d", text = "His hands and a hammer, and a great deal of grumbling, and the infuriating thing is that he's usually right. We meet once a fortnight at the Hold to compare notes, and it ends in an argument every time, which I've come to think is the best part of my month." } },
       choices = {
         { text = "You sound fond of them both.", next = "BACK", reply = "Terribly! Though I'd never tell them. It would skew the data." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hum = {
       lines = { { id = "h2_default", text = "At about forty-one cycles a second, when the moon is up. Sophia thinks it's the wind, Eazel thinks it's the silithid, and I think they're both wrong, but politely." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     danger = {
       lines = { { id = "d_default", text = "Extremely, ninety percent of the time. The other ten percent is merely very dangerous, so I work in that ten percent and hide in the other ninety." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xgauge = {
       lines = { { id = "xxgauge_d", text = "Vibration, temperature, magnetism and something I've named the Nestor coefficient, because nobody else has measured it. It rises at night by seventeen percent, which tells me the Colossus is doing something, and I'd very much like to know what." } },
       choices = {
         { text = "What do you think it's doing?", next = "xdoing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdoing = {
@@ -624,20 +624,20 @@ P:NPC {
     xhow = {
       lines = { { id = "xxhow_d", text = "After Gnomeregan, I needed a project that didn't involve radiation or troggs, and a colossus seemed safe. It was not safe, but it is fascinating, which I've decided is an acceptable trade." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xsmoke = {
       narr = "He snatches a spanner from his belt and starts tightening something with great urgency.",
       lines = { { id = "xxsmoke_d", text = "It's meant to do that, mostly! Well, partly. Well, it's a little more than I'd like, so if you'll excuse me a moment while I adjust the third coupling." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xgnome = {
       lines = { { id = "xxgnome_d", text = "Oh, excellent! It's a tuned crystal array with a copper feedback coil, calibrated to pick up the Colossus' hum. It's ninety percent accurate, and I think the other ten percent is the Colossus disagreeing with me." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_lost = {
@@ -645,7 +645,7 @@ P:NPC {
         { id = "y_lost_d", text = "My workshop, my notes, and my apprentice, Fizzlebit, who stayed behind to shut the vents. Nobody's seen him since. I like to think he's down there still, tinkering, but I know better." },
         { id = "y_lost_gn", when = { race = "Gnome" }, text = "My workshop, my notes, and my apprentice Fizzlebit, who stayed to shut the vents. You'll have lost someone too. We all did, didn't we?" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_woke = {
       lines = { { id = "y_woke_d", text = "Then I'd be the first to measure it, which would be wonderful, and probably the first to be stepped on, which would be less wonderful. Sophia wants me to stop the resonator at night. Should I?" } },
@@ -709,7 +709,7 @@ P:NPC {
       choices = {
         { text = "What does it sound like?", next = "w9_tools2" },
         { text = "You still use tools from Shadowforge?", next = "w9_tools2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -717,7 +717,7 @@ P:NPC {
       lines = { { id = "w9_tools2_d", text = "Like a bell that's been rung once, a long time ago, and never stopped. I'll not lie to ye, it puts the fear in me some nights, because stone's meant to be quiet, and this is the only stone I've ever met that sounds like it's waitin'." } },
       choices = {
         { text = "Then don't strike it too hard.", next = "BACK", reply = "Aye. I've thought the same, and I'll keep thinkin' it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     darkiron = {
@@ -729,12 +729,12 @@ P:NPC {
     },
     found = {
       lines = { { id = "f_default", text = "Seams in the stone, very fine, like it was built and not carved. Whoever made this knew the earth like a smith knows iron." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xtrust = {
       lines = { { id = "xxtrust_d", text = "Sophia does, mostly, and Nestor's too busy with his gauges to care who I am. The guards at the Hold watch me like I'm about to summon a fire elemental, which is fair, given my kin." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xleave = {
@@ -742,7 +742,7 @@ P:NPC {
       lines = { { id = "xxleave_d", text = "Because Ragnaros came and the Emperor bowed, and I'd nae bow to a lump of fire. Some of us left, quiet-like, and some of us didnae make it out." } },
       choices = {
         { text = "Was leaving the right thing?", next = "xright" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xright = {
@@ -755,13 +755,13 @@ P:NPC {
     xcrack = {
       lines = { { id = "xxcrack_d", text = "Aye, I saw it too, and it's new, nae older than a few years. Something hit this stone hard from inside, or something below shifted, and I dinnae like either answer." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarlock = {
       lines = { { id = "xxwarlock_d", text = "There's magic, all right, old and deep, but it's nae the fel kind ye'd know. Keep yer imps off my rock, though, because the last one tried to eat my chisel." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_family = {
@@ -771,7 +771,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you try to bring him out?", next = "y_bring" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_bring = {
@@ -783,7 +783,7 @@ P:NPC {
     },
     y_rag = {
       lines = { { id = "y_rag_d", text = "Go home, maybe. Or maybe not. The Mountain was rotten before Ragnaros, and it'll be rotten after. I'd sooner have my rock and my sand." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -838,7 +838,7 @@ P:NPC {
       choices = {
         { text = "Why not destroy them?", next = "w9_relic2" },
         { text = "Someone might dig them up.", next = "w9_relic2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -846,7 +846,7 @@ P:NPC {
       lines = { { id = "w9_relic2_d", text = "I have tried, young one, and my hammer rang off a qiraji idol as if it had struck a mountain. Some things are not ours to break, only to put out of reach, and the desert is very good at keeping what it is given." } },
       choices = {
         { text = "Better buried than in a cultist's hand.", next = "BACK", reply = "That is my thought exactly, and my fear also." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     safe = {
@@ -858,19 +858,19 @@ P:NPC {
     },
     need = {
       lines = { { id = "n_default", text = "Relics from the ruins, scarabs and idols, and the favour of the Circle. Bring them, and I will forge." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xhow = {
       lines = { { id = "xxhow_d", text = "I was a smith in Thunder Bluff, making spear heads for the hunters, and when the Circle called for help in Silithus, I came. The qiraji make good metal, and it would be a sin to let it go to waste." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xfinest = {
       lines = { { id = "xxfinest_d", text = "A great axe from the blade of a qiraji captain, edged so fine it cut the silk it was wrapped in. I gave it to a warrior who marched on Hive'Regal, and I never learned if he came back." } },
       choices = {
         { text = "Does that weigh on you?", next = "xweigh" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xweigh = {
@@ -884,13 +884,13 @@ P:NPC {
       narr = "He pumps the bellows once, and the coals flare white for a moment.",
       lines = { { id = "xxforge_d", text = "I keep it fed with coals from the Hold's fires and blessings from the druids. The qiraji metal does not soften for ordinary heat, so it must burn as hot as anger." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtauren = {
       lines = { { id = "xxtauren_d", text = "Bloodhoof, from the grasslands near Camp Narache. My herd is far away, but the Hold is a kind of herd, and I am content with it." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_family = {
@@ -898,7 +898,7 @@ P:NPC {
         { id = "y_family_d", text = "A mate and two calves near Camp Narache. My eldest wants to be a smith. I told her to learn the spear first, so she knows what she is making and why." },
         { id = "y_family_ta", when = { race = "Tauren" }, text = "A mate and two calves near Camp Narache, as you might have had if the road had not called you. My eldest wants to be a smith. I told her to learn the spear first." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_resist = {
       lines = { { id = "y_resist_d", text = "One idol would not take the blessing. Each time I struck it, I heard whispers in the forge. The druids told me to bury it in the sand. I kept it instead, wrapped in hide, to study." } },
@@ -909,7 +909,7 @@ P:NPC {
     },
     y_keyl = {
       lines = { { id = "y_keyl_d", text = "Keyl sews the silk and I forge the bronze. He says my tea is terrible, and he drinks it every morning. That is friendship, I think." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {
@@ -963,7 +963,7 @@ P:NPC {
       choices = {
         { text = "Why does bone hold where steel breaks?", next = "w9_needle2" },
         { text = "That's a precious thing to bring here.", next = "w9_needle2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -971,28 +971,28 @@ P:NPC {
       lines = { { id = "w9_needle2_d", text = "Because the silk was made by living things, and I think it yields more readily to something that was once alive. Haro laughs at that and says it is only good antler, but he has never offered to lend me his hammer for the work, either." } },
       choices = {
         { text = "Perhaps you're both right.", next = "BACK", reply = "Perhaps. Do not tell him I said so." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     silk = {
       lines = { { id = "si_default", text = "From the ruins, along with drapes and banners left by the qiraji lords. It takes days to wash the smell from it, but it holds like iron." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     haro = {
       lines = { { id = "ha_default", text = "He forges, I sew, and we argue about which is harder. He is a fine smith, though his tea is terrible." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xlong = {
       lines = { { id = "xxlong_d", text = "Since before your grandfather's grandfather was born, in the forests of Ashenvale. I sewed cloaks for the Sentinels, and when the Circle asked for a crafter here, I came, because the Hold needed my hands more than the trees did." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrelic = {
       lines = { { id = "xxrelic_d", text = "Some do, and some say we taint ourselves with qiraji craft. Fandral's people at the Hold mutter about it, but Arch Druid Staghelm is far away, and the war is here." } },
       choices = {
         { text = "What do you think?", next = "xthink" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xthink = {
@@ -1006,13 +1006,13 @@ P:NPC {
       narr = "He runs a hand along a half-finished cloak, and the fabric seems to shiver under his fingers.",
       lines = { { id = "xxalive_d", text = "They are, in a way. The silk carries the hum of the hive, and the blessing turns it, so it guards instead of hungers. Wear it long enough, and you'll feel it breathe." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xelf = {
       lines = { { id = "xxelf_d", text = "In Astranaar, under a crafter older than the Moonglade's oaks. She would be horrified to see what I sew with now, but she always said the fabric doesn't choose the hand." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_wrong = {
@@ -1022,7 +1022,7 @@ P:NPC {
       },
       choices = {
         { text = "Should you stop using qiraji silk?", next = "y_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     y_stop = {
@@ -1034,7 +1034,7 @@ P:NPC {
     },
     y_miss = {
       lines = { { id = "y_miss_d", text = "Rain, and the smell of moss after it. Silithus has not seen rain in my lifetime, and my lifetime is long. I water a small moonbloom in my tent and talk to it like an old friend." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1084,7 +1084,7 @@ P:NPC {
       choices = {
         { text = "Have you asked her to teach you?", next = "w9_elves2" },
         { text = "Some songs aren't meant for strangers.", next = "w9_elves2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -1092,12 +1092,12 @@ P:NPC {
       lines = { { id = "w9_elves2_d", text = "I asked a Sentinel to hum me a line of it, once, and she looked at me like I'd asked to borrow her grandmother's bones. Maybe some songs should stay with the people who bled for them, though the singer in me can't quite believe that." } },
       choices = {
         { text = "Then write your own song of this place.", next = "BACK", reply = "I'm trying, friend. It keeps coming out as a dirge." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hives = {
       lines = { { id = "hi_default", text = "Like a thousand voices whispering the same word, too low to make out. I've tried to put it into a song, but every time I play it, the Sentinels ask me to stop." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     strange = {
       lines = { { id = "st_default", text = "Strange places make the best songs. Nobody writes a ballad about a nice afternoon in Goldshire." } },
@@ -1111,19 +1111,19 @@ P:NPC {
       lines = { { id = "xxsing_d", text = "A verse, then, only a verse, because the rest isn't finished. 'Under the sand the old gods sleep, and the scarab's wing beats slow and deep, and the walls of the ruin hold what they keep.'" } },
       choices = {
         { text = "That's unsettling.", next = "xunsettle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xunsettle = {
       lines = { { id = "xxunsettle_d", text = "Good. A song about Silithus that doesn't unsettle you is a lie. I'm writing what I hear, and what I hear isn't pretty." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlearn = {
       lines = { { id = "xxlearn_d", text = "In the taverns of Lordaeron, before the plague came and turned half my audience into the dead. I learned that people pay more for songs that frighten them, and I never forgot it." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xfit = {
@@ -1136,7 +1136,7 @@ P:NPC {
     xpriest = {
       lines = { { id = "xxpriest_d", text = "Rarely, I'll admit. But I wrote one about a priestess who held a pass at Southshore, and it ends with sunlight on the water. It's the only one the soldiers ask for twice." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_lost = {
@@ -1146,7 +1146,7 @@ P:NPC {
       },
       choices = {
         { text = "Go to her. She may remember.", next = "y_mara" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_mara = {
@@ -1158,7 +1158,7 @@ P:NPC {
     },
     y_audience = {
       lines = { { id = "y_audience_d", text = "The night elves listen with their eyes closed, which is either respect or sleep. The soldiers who come through ask for drinking songs. I give them one, and then I slip in a dark verse at the end." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {
@@ -1210,7 +1210,7 @@ P:NPC {
       choices = {
         { text = "What does the hum tell you?", next = "w9_watch2" },
         { text = "Cold? In this desert?", next = "w9_watch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -1218,28 +1218,28 @@ P:NPC {
       lines = { { id = "w9_watch2_d", text = "When it gets louder, they're comin', and when it stops all at once, they're already here. Captain Blackanvil laughed at me the first week I said so, and now he posts me at the north stake every night and doesnae laugh at all." } },
       choices = {
         { text = "Good ears are worth a rifle.", next = "BACK", reply = "Aye, that's what I keep tellin' the quartermaster." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     heat = {
       lines = { { id = "he_default", text = "Badly, and with a lot of ale. A dwarf's built for the cold and the deep, so this is about as far from home as it gets." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     who = {
       lines = { { id = "w_default", text = "Captain Blackanvil, and his lieutenant Janela Stouthammer when he's busy. Ye'll find them both near the tents, shouting at someone." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xsilith = {
       lines = { { id = "xxsilith_d", text = "Red dust that seeps out of the hives, and the Circle says it's got some power to it. We carry it back to camp, the Horde carries it to theirs, and whoever has more gets the better end of the bargain with the druids." } },
       choices = {
         { text = "It's a contest, then?", next = "xcontest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xcontest = {
       lines = { { id = "xxcontest_d", text = "Aye, a dusty one with arrows in it. I'd rather it was a drinking contest, but nobody asked me." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhorde = {
@@ -1253,13 +1253,13 @@ P:NPC {
       narr = "He wipes the sweat from his brow and flicks it onto the sand, where it vanishes almost at once.",
       lines = { { id = "xxhome_d", text = "Dun Morogh, by Kharanos, where the snow's deep and the ale's cold. I've sand in places I didnae know I had, and I'd trade a month's pay for a single snowball." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xpaladin = {
       lines = { { id = "xxpaladin_d", text = "They fear fire and steel, and I expect they'd fear the Light too, if they had the sense. Stand with us at the line and we'll find out together." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_family = {
@@ -1267,7 +1267,7 @@ P:NPC {
         { id = "y_family_d", text = "A wife in Kharanos who brews the best stout in the valley, and twin lads who want to be riflemen. I write them about the sun and nae about the bugs. They think I'm on holiday." },
         { id = "y_family_dw", when = { race = "Dwarf" }, text = "A wife in Kharanos, and twin lads who want to be riflemen. Ye'll know the place, the snow, the stout. I write them about the sun and nae about the bugs." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     y_worst = {
       lines = { { id = "y_worst_d", text = "A Horde grunt and one of our lads, both dead in the same pit, both dragged down by the same bug. We buried them side by side. The sergeant didnae like it, but nobody stopped us." } },
@@ -1278,7 +1278,7 @@ P:NPC {
     },
     y_ale = {
       lines = { { id = "y_ale_d", text = "The ale comes from Gadgetzan on a goblin wagon, and it's warm and thin and costs a fortune. I'd sell my shield for a single mug of my wife's stout." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1330,7 +1330,7 @@ P:NPC {
       choices = {
         { text = "You go out and fetch them?", next = "w9_axes2" },
         { text = "What happens when you lose one?", next = "w9_axes2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1338,21 +1338,21 @@ P:NPC {
       lines = { { id = "w9_axes2_d", text = "Every night, mon, when de sand be cool and de bugs be sleepy. I lost three in de first week, and de quartermaster made me pay for dem out of my pay, so now I sing to every axe before I throw it, and dey come back more often." } },
       choices = {
         { text = "The loa must like your singing.", next = "BACK", reply = "Or de bugs hate it, mon. Either way, I keep my axes." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     count = {
       lines = { { id = "c_default", text = "I stop countin' at a hundred, because counting be bad luck. De loa don't like a show-off, ya know." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     why = {
       lines = { { id = "w_default", text = "De Darkspear owe Thrall, and Thrall asked. Besides, de silithid be worse than any jungle beast, and a troll likes a challenge." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xtaught = {
       lines = { { id = "xxtaught_d", text = "My father, on de Echo Isles, throwin' at coconuts. He said if you can split a coconut at forty paces you can split anything, and he was right, though bugs be harder than coconuts." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhard = {
@@ -1360,7 +1360,7 @@ P:NPC {
       lines = { { id = "xxhard_d", text = "De little flyin' ones, mon. Dey buzz around like flies and you throw and throw and dey laugh at you. Some days I want to throw my whole sack at one and see what happens." } },
       choices = {
         { text = "Do you ever miss?", next = "xmiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmiss = {
@@ -1373,13 +1373,13 @@ P:NPC {
     xaxes = {
       lines = { { id = "xxaxes_d", text = "Dey be different for different bugs, mon. Heavy one for shells, light one for wings, and dis little one for when de sergeant's not watchin'." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xtroll = {
       lines = { { id = "xxtroll_d", text = "Spin from de wrist, not de elbow, and look where it be goin', not at de axe. And sing a little, mon, because de loa like a song and dey guide your aim." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_isles = {
@@ -1387,7 +1387,7 @@ P:NPC {
         { id = "y_isles_d", text = "Every night, mon. My little sister still be on de isles, one of de ones Zalazane got his hooks into. When dis war be done, I be goin' back for her, Vol'jin or no Vol'jin." },
         { id = "y_isles_tr", when = { race = "Troll" }, text = "Every night, cousin. My little sister be one of Zalazane's slaves. You know how dat feel, maybe. When dis war be done, I be goin' back for her." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_alliance = {
       lines = { { id = "y_alliance_d", text = "Dere be a dwarf rifleman on de next dune who keep wavin' at me, mon. I wave back. My sergeant say I be a fool and he gonna shoot me one day. What you think, wave or not?" } },
@@ -1398,7 +1398,7 @@ P:NPC {
     },
     y_loa = {
       lines = { { id = "y_loa_d", text = "I sing to Hir'eek before every throw, mon, de bat loa. He like a fast axe and a good song. De orcs laugh, but dey don't hit what I hit." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1456,7 +1456,7 @@ P:NPC {
       choices = {
         { text = "Their caution kept this place sealed for a thousand years.", next = "w9_druid2" },
         { text = "Fire is the only answer here.", next = "w9_druid2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -1464,28 +1464,28 @@ P:NPC {
       lines = { { id = "w9_druid2_d", text = "Perhaps it did, and perhaps the wall would have held another thousand if nobody had come prying. But we are here now, and the Circle's caution and Dalaran's fire must learn to work together, or both will be buried in this sand." } },
       choices = {
         { text = "Then make peace with them.", next = "BACK", reply = "I am trying. They make it very difficult, and I suspect they say the same of me." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     war = {
       lines = { { id = "w_default", text = "We hold the ground before the gates, but every hour they bring more out. If the gates stay open long enough, we'll have to go in after them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     magic = {
       lines = { { id = "m_default", text = "Strange and old, unlike anything taught in Dalaran. It bends rather than burns, and I have no wish to learn it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xserve = {
       lines = { { id = "xxserve_d", text = "Since before Varian vanished, and after, under Bolvar and the boy king. I trained in Dalaran, and when it was burned I came to Stormwind, which needed mages more than it admitted." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xspells = {
       lines = { { id = "xxspells_d", text = "Fire on the drones, frost on the warriors and something very large on anything wearing a crown. Their priests counter arcane like nothing I've seen, so I stay away from it." } },
       choices = {
         { text = "Why does arcane fail?", next = "xarcane" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xarcane = {
@@ -1499,13 +1499,13 @@ P:NPC {
       narr = "He presses two fingers to his temple and closes his eyes for a long moment.",
       lines = { { id = "xxtired_d", text = "Every mage on this line is exhausted. Casting fire for twelve hours leaves you hollow, and the sand gets into your throat when you speak the words." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarlock = {
       lines = { { id = "xxwarlock_d", text = "Your fire, yes, but keep your demons on a short leash. The soldiers are jumpy enough without an imp running loose among the tents." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_dalaran = {
@@ -1513,13 +1513,13 @@ P:NPC {
         { id = "y_dalaran_d", text = "I left two weeks before Archimonde came. My master stayed and died in the Violet Citadel. I've told myself for years that I'd have died too. That doesn't make it easier." },
         { id = "y_dalaran_mg", when = { class = "MAGE" }, text = "I left two weeks before Archimonde came, as a few lucky apprentices did. My master stayed and died. You'll know the names of the fallen, I expect. I know too many." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     y_gates = {
       lines = { { id = "y_gates_d", text = "That the generals want me to weave fire into the gate itself and seal it again. It might work. It might also kill every soldier near the wall. They want my answer by morning." } },
       choices = {
         { text = "Seal it. Save the world.", next = "y_seal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_seal = {
@@ -1577,7 +1577,7 @@ P:NPC {
       choices = {
         { text = "What happens if the oats stop coming?", next = "w9_feed2" },
         { text = "Do the goblins overcharge you?", next = "w9_feed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -1585,28 +1585,28 @@ P:NPC {
       lines = { { id = "w9_feed2_d", text = "Then we cut rations, ours first and the horses' last, and if it comes to that, the cavalry walks. The goblins charge whatever they please, and the quartermaster pays it, because a cavalryman without a horse is just a man with very heavy boots." } },
       choices = {
         { text = "Your priorities are sound.", next = "BACK", reply = "Horse first, man second. My father taught me that." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horses = {
       lines = { { id = "h2_default", text = "No, and neither do I. They can feel the hives under the sand, and so can I, if I'm honest." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     home = {
       lines = { { id = "ho_default", text = "Elwynn, near Goldshire, and I'd give a month's pay to be there now. But the king asked, so here we ride." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xname = {
       lines = { { id = "xxname_d", text = "Bracken, after the fern by my father's farm in Elwynn. She's eleven years old, and she's carried me through Westfall, Redridge and now this, and she deserves a meadow more than a war." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xride = {
       lines = { { id = "xxride_d", text = "Fast, low and never stopping, because if you stop the ground opens and something grabs your horse's leg. We hit their flank, wheel away and come again, and pray the sand holds." } },
       choices = {
         { text = "Have you lost horses?", next = "xlost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlost = {
@@ -1620,13 +1620,13 @@ P:NPC {
       narr = "He scratches the mare behind her ear, and she leans into his hand.",
       lines = { { id = "xxfamily_d", text = "She is family, more than half my cousins. She's never once let me down, which is more than I can say for the cousins." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xpaladin = {
       lines = { { id = "xxpaladin_d", text = "Then you know the trouble, the hooves sink and the heat drains them. Water your charger twice what you'd think, and keep a cloth over its nose when the wind picks up." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_before = {
@@ -1634,13 +1634,13 @@ P:NPC {
         { id = "y_before_d", text = "Escort duty on the Westfall road, chasing Defias out of the fields. Bandits don't dig holes under your horse, at least. I'd take a hundred Defias over one of these bugs." },
         { id = "y_before_hu", when = { race = "Human" }, text = "Escort duty on the Westfall road, chasing Defias. You'll know the sort of work. Bandits don't dig holes under your horse, at least." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     y_old = {
       lines = { { id = "y_old_d", text = "She is. Eleven's old for a war horse, and she's slower every week. The quartermaster says I should take a younger mount and send her to the knacker in Gadgetzan." } },
       choices = {
         { text = "Will you do it?", next = "y_knacker" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_knacker = {
@@ -1707,7 +1707,7 @@ P:NPC {
       choices = {
         { text = "Does it help, here?", next = "w9_carry2" },
         { text = "May I see the soil?", next = "w9_carry2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -1715,7 +1715,7 @@ P:NPC {
       lines = { { id = "w9_carry2_d", text = "It reminds me why I came, which is enough. If the qiraji wake fully, they will spread until no plains are left anywhere, and this pouch will be the last of Mulgore some of us ever touch." } },
       choices = {
         { text = "Then we'll make sure they don't.", next = "BACK", reply = "May the Earth Mother hear you say it, young one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heal = {
@@ -1727,12 +1727,12 @@ P:NPC {
     },
     why = {
       lines = { { id = "w_default", text = "Cairne asked, and the Circle asked, and the land itself cried out. When all three speak, a tauren listens." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xwhat = {
       lines = { { id = "xxwhat_d", text = "I call on the strength of the earth and the beasts and turn it against the hives. A primalist does not fight with steel alone; he fights with the land itself, as our grandmothers did." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xtribes = {
@@ -1746,13 +1746,13 @@ P:NPC {
       narr = "He shifts his weight so slowly you hardly see him move, and the sand beneath his hooves stays perfectly smooth.",
       lines = { { id = "xxstill_d", text = "A hunter waits, young one, and so does a primalist. The bugs rush and scrabble, and I let them come, and the earth does the rest." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
       lines = { { id = "xxdruid_d", text = "Faintly, like a voice behind a wall. The land here is sick, and it whispers of the old pain, of wars before ours. Listen carefully, and you may hear what it asks of you." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_who = {
@@ -1760,13 +1760,13 @@ P:NPC {
         { id = "y_who_d", text = "A son of the Runetotem, who studied under the druids of Moonglade beside kaldorei who did not like me. I came to respect them there. Some of them fight beside me now." },
         { id = "y_who_ta", when = { race = "Tauren" }, text = "A Runetotem, shu'halo, who studied at Moonglade with the kaldorei. You may know my teachers by name. Some of those night elves fight beside me now." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_trouble = {
       lines = { { id = "y_trouble_d", text = "The Twilight's Hammer in their camps. They speak to the sickness under the sand as if it were a god. Some say the Circle should cleanse their camps before the hives." } },
       choices = {
         { text = "Cleanse them first. They feed the sickness.", next = "y_cleanse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_cleanse = {
@@ -1778,7 +1778,7 @@ P:NPC {
     },
     y_moonglade = {
       lines = { { id = "y_moonglade_d", text = "Moonglade is the one place where tauren and kaldorei learn side by side. I wish the rest of the world remembered what Moonglade knows." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -1872,7 +1872,7 @@ P:NPC {
       choices = {
         { text = "Were they better, in your day?", next = "w9_young2" },
         { text = "Earnest is good, surely.", next = "w9_young2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1880,7 +1880,7 @@ P:NPC {
       lines = { { id = "w9_young2_d", text = "Not better, only surer, and sureness is a dangerous thing to carry into a war. These young ones doubt themselves, and they argue with the dwarves and the orcs, and they listen, and I think they will be harder to fool than we were." } },
       choices = {
         { text = "Doubt keeps you careful.", next = "BACK", reply = "It does, child. Keep a little of it always." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     war = {
@@ -1895,7 +1895,7 @@ P:NPC {
       lines = { { id = "f_default", text = "The year's turning, and the only time the living remember to look for us. I give a coin of ancestry to those who do, and a little luck with it." } },
       choices = {
         { text = "Who else should I seek out?", next = "others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     others = {
@@ -1917,12 +1917,12 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry for your loss.", next = "y_loss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_loss = {
       lines = { { id = "y_loss_d", text = "Do not be, child. Loss is the price of loving anything that can be lost, and I would pay it again. Now I return to these sands each festival, and I wait for him to come too." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     y_regret = {
       lines = { { id = "y_regret_d", text = "We sealed them away instead of ending them, because we were tired and too many had died. Now the children of our children must finish it. Should we have fought to the end then, whatever the cost?" } },
@@ -1933,7 +1933,7 @@ P:NPC {
     },
     y_hold = {
       lines = { { id = "y_hold_d", text = "Cenarion Hold stands where our camp stood in the old war. The druids do not know it, but I do. I can still see the cooking fires where the walls are." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {
@@ -1988,7 +1988,7 @@ P:NPC {
       choices = {
         { text = "What did you do with the rockets?", next = "w9_odd2" },
         { text = "Fingers?", next = "w9_odd2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1996,14 +1996,14 @@ P:NPC {
       lines = { { id = "w9_odd2_d", text = "The rockets went to the Legion, and two of dem went off in the crates on the way, so now the Legion got one less wagon. The fingers I gave back, mon, very politely, and I wash my hands every time I think about it." } },
       choices = {
         { text = "The Horde's generosity has strange shapes.", next = "BACK", reply = "Ya, mon, and I count every one of dem." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     need = {
       lines = { { id = "n_default", text = "Food, bandages, herbs, hides and metal. Everything a soldier eats, wears or bleeds on. Da Alliance gathering too, and we not be lettin' dem do it faster." } },
       choices = {
         { text = "A race against the Alliance?", next = "race" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     race = {
@@ -2028,14 +2028,14 @@ P:NPC {
     xgorchuk2 = {
       lines = { { id = "xxgorchuk2_d", text = "He be loud, he be proud, and he be right more often than I like to say. He tells me what de army needs, and I get it, and when I don't he yells at de crates, not at me." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xfrom = {
       lines = { { id = "xxfrom_d", text = "Stranglethorn, mon, before de Darkspear came to Durotar. I grew up in de jungle with de vines and de tigers, and dis desert be very far from home, but de Horde be home now." } },
       choices = {
         { text = "Do you miss the jungle?", next = "xmiss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmiss = {
@@ -2049,13 +2049,13 @@ P:NPC {
       narr = "She taps her quill against a crate lid in a slow, impatient rhythm.",
       lines = { { id = "xxtired_d", text = "Tired? I be exhausted, mon. But every crate means one more warrior with a full belly at de gates, so I count and I count and I don't complain where Gorchuk can hear." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xshaman = {
       lines = { { id = "xxshaman_d", text = "The spirits be restless, mon, dey say somethin' old be wakin' under the sand. Listen to them close, and tell me if they say when the gates will open." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -2149,7 +2149,7 @@ P:NPC {
       choices = {
         { text = "What do you think of the camps now?", next = "w9_scars2" },
         { text = "And what do you remember of the war?", next = "w9_scars2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -2157,7 +2157,7 @@ P:NPC {
       lines = { { id = "w9_scars2_d", text = "I remember that the Warchief broke the camps, and that I swore I would never wear a chain again for any master. That is why I will fight these qiraji to the last orc, because they would make slaves of every living thing, and I have already been a slave once." } },
       choices = {
         { text = "Then lead us through the gates.", next = "BACK", reply = "I will, when the gong is struck. Lok'tar ogar." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     war = {
@@ -2171,7 +2171,7 @@ P:NPC {
       lines = { { id = "gates_default", text = "They will, when someone strikes the gong with the scepter. Then the bugs come out, and we kill them. Simple." } },
       choices = {
         { text = "What scepter?", next = "scepter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     scepter = {
@@ -2182,20 +2182,20 @@ P:NPC {
       lines = { { id = "xxneed_d", text = "Warriors who will march when the gates open, and the copper bars, herbs and leather to arm them. The Horde has never fought an enemy that breeds faster than we can kill, and I mean to drown it in steel." } },
       choices = {
         { text = "Will the Horde be ready?", next = "xready" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xready = {
       lines = { { id = "xxready_d", text = "If every orc, troll and tauren carries one more crate, yes. If they wait for others to do it, the bugs will be in Orgrimmar before the ink on my orders is dry." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhate = {
       narr = "He sets one heavy fist on the crate beside him, and it creaks.",
       lines = { { id = "xxhate_d", text = "I do not hate them. Hate is for enemies who could choose otherwise, and the bugs are a sickness that knows only hunger. I fight them because something must, and the Horde does not run." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xallies = {
@@ -2208,7 +2208,7 @@ P:NPC {
     xorc = {
       lines = { { id = "xxorc_d", text = "Then go to the gates, warrior, and bring me back a qiraji head. Lok'tar ogar, and do not die before you have earned a song." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -2259,7 +2259,7 @@ P:NPC {
       choices = {
         { text = "That's no way to live for weeks.", next = "w9_food2" },
         { text = "I could bring you something fresh.", next = "w9_food2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -2267,7 +2267,7 @@ P:NPC {
       lines = { { id = "w9_food2_d", text = "It isn't living, it's watching, and they are not the same. When I am relieved, I mean to eat a whole roast at the inn in Astranaar and sleep for three days, and nobody will be allowed to say the word \"hive\" in my hearing." } },
       choices = {
         { text = "You've earned it.", next = "BACK", reply = "Tell my captain that. Kindly, and often." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     seen = {
@@ -2285,21 +2285,21 @@ P:NPC {
       lines = { { id = "xxhow_d", text = "I was a Sentinel in Ashenvale, and when the Circle needed eyes in Silithus, I asked to come. My mother died here a thousand years ago in the War of the Shifting Sands, and I wanted to see it for myself." } },
       choices = {
         { text = "Your mother fought here?", next = "xmother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmother = {
       narr = "She runs her fingers over a faded leather cord at her throat.",
       lines = { { id = "xxmother_d", text = "She held the line beside Fandral's son Valstann, and neither came home. I don't come here for revenge, only to understand." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhive = {
       lines = { { id = "xxhive_d", text = "They tend something below, something big, feeding it and carrying the red dust down to it. I can't see what it is, but I can hear it breathing at night, and it frightens me more than the bugs." } },
       choices = {
         { text = "Should we strike before it wakes?", next = "xstrike" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xstrike = {
@@ -2312,13 +2312,13 @@ P:NPC {
     xbrave = {
       lines = { { id = "xxbrave_d", text = "Brave, or stubborn, and my captain says the second. But someone has to watch, and I'm quiet, and the bugs haven't found me yet." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xelf = {
       lines = { { id = "xxelf_d", text = "Elune guide you also. It's good to see one of our own out here, among the sand and the humans and the orcs at the Hold." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_after = {
@@ -2326,13 +2326,13 @@ P:NPC {
         { id = "y_after_d", text = "Go to Astranaar and plant a tree for my mother, beside the moonwell. She never came home from these sands, and I'd like something green to mark her. Then I'll sleep for a month." },
         { id = "y_after_ne", when = { race = "NightElf" }, text = "Go to Astranaar and plant a tree for my mother by the moonwell, {g:brother|sister}. You know our way with the dead. Then I'll sleep for a month." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     y_caught = {
       lines = { { id = "y_caught_d", text = "Once. A drone found my tracks and followed them to my hiding place. I killed it before it could call the others, and buried it in the sand. If they find it, they'll know I'm here." } },
       choices = {
         { text = "Then leave. Your cover is risked.", next = "y_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_leave = {
@@ -2436,7 +2436,7 @@ P:NPC {
       choices = {
         { text = "Why only four?", next = "w9_song2" },
         { text = "Sing me the fifth.", next = "w9_song2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -2444,7 +2444,7 @@ P:NPC {
       lines = { { id = "w9_song2_d", text = "Because Lieutenant Stouthammer is a paladin of the Silver Hand, and the fifth verse rhymes \"Light\" with something no paladin should hear before supper. Come find me after the war, in a tavern with a door that shuts, and ye'll get all thirty." } },
       choices = {
         { text = "I'll hold you to it.", next = "BACK", reply = "Aye, and bring a full barrel. It's a thirsty song." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fight = {
@@ -2461,14 +2461,14 @@ P:NPC {
     xshot = {
       lines = { { id = "xxshot_d", text = "A qiraji drone on the wing at three hundred paces, right through the thorax, with the wind blowin' sand in my eyes. The lads didnae believe me till they found the body, and then they bought me a drink." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xsand = {
       lines = { { id = "xxsand_d", text = "Oil, a cloth and a lot of cursin'. Sand gets into the lock and jams it, so I strip it every night by the fire, and if ye hear a dwarf swearin' after dark, that's me." } },
       choices = {
         { text = "Is there a better gun for this place?", next = "xbetter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xbetter = {
@@ -2482,13 +2482,13 @@ P:NPC {
       narr = "He sights down the barrel at a distant dune and grunts in satisfaction.",
       lines = { { id = "xxsights_d", text = "Made 'em myself from a bit of glass off a Thorium Brotherhood lens. They're nae pretty, but I can see a bug's eye at a hundred paces, and that's all I ask." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhunter = {
       lines = { { id = "xxhunter_d", text = "A long Ironforge barrel with a heavy stock, because these bugs have shells like armour. Bring me a Thorium-cased round and I'll show ye what it does to a silithid." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     y_taught = {
@@ -2496,7 +2496,7 @@ P:NPC {
         { id = "y_taught_d", text = "My grandfather, at the range in Dun Morogh, with a rifle older than he was. He fought trolls in the Troll Wars' last days, or so he claims, and he never missed a shot he talked about." },
         { id = "y_taught_dw", when = { race = "Dwarf" }, text = "My grandfather, at the range in Dun Morogh, like as not where yer own kin learned. He never missed a shot he talked about, and he talked about a lot of them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     y_horde = {
       lines = { { id = "y_horde_d", text = "A troll axe thrower on the next dune keeps wavin' at me. I cannae tell if it's friendly or if he's markin' me for later. I wave back. Should I trust him, d'ye think?" } },
@@ -2546,7 +2546,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you remember most?", next = "yremember" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yremember = {
@@ -2554,7 +2554,7 @@ P:NPC {
         { id = "yswdukefoehammer3", text = "The smell o' the dragons the orcs rode, an' the heat. Me beard's never grown right on the left side since. I don't talk much about the rest, an' ye'll forgive me for that." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yfix = {
@@ -2564,7 +2564,7 @@ P:NPC {
       choices = {
         { text = "A strong king to bind them. Order wins wars.", next = "BACK", reply = "Aye, that's what I'd say if I were king. Thankfully, I'm not.", fx = { align = { order = 1 } } },
         { text = "Every kingdom must choose freely. Forced loyalty breaks.", next = "BACK", reply = "There's sense in that, though I'd not say it too loud in Stormwind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -2592,7 +2592,7 @@ P:NPC {
       lines = { { id = "w_default", text = "The war at Ahn'Qiraj, an' nothin' less. Horde an' Alliance both are sendin' soldiers to stand with the Cenarion Circle, an' I'm here to see they're fit to fight when the gates open." } },
       choices = {
         { text = "You fight beside the Horde here?", next = "poor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     poor = {

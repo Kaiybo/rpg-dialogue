@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Who are you hiding from?", next = "hiding_who" },
         { text = "Does anybody know you're here?", next = "secret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hiding_who = {
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Men in red masks?", next = "masks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     masks = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Those men are bandits. You shouldn't be near them.", next = "masks_bandits" },
         { text = "Is your daddy one of them?", next = "masks_daddy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     masks_bandits = {
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "Hungry men can still be dangerous.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     masks_daddy = {
@@ -116,7 +116,7 @@ P:NPC {
         { id = "md_default", text = "I'm not allowed to talk about Daddy's work, it's a rule, the biggest rule. He works very hard, and he's very busy, and he says one day things will be better for everybody, whatever that means." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -134,7 +134,7 @@ P:NPC {
         { id = "sk_default", text = "Promise? Pinky promise? Then you're my best friend, and when I'm a famous alchemist I'll name a potion after you, a good one, not an orange one." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     secret_tell = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "All right. Our secret.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "Where is he now?", next = "daddy_where" },
         { text = "Does he know you want to be an alchemist?", next = "daddy_knows" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     daddy_where = {
@@ -162,7 +162,7 @@ P:NPC {
         { id = "dw_default", text = "Working. He's always working, and he comes home late smelling of smoke and lamp oil. I'm not supposed to say where, though, so I won't." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     daddy_knows = {
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "He's right. Wait until you're older.", next = "BACK", reply = "That's just what grown-ups always say, and then they never say when older is. I'm already taller than I was last summer, so it must be soon.", fx = { align = { light = 1 } } },
         { text = "Don't wait for anyone. Learn it yourself.", next = "BACK", reply = "That's what I think too! I'll be the best alchemist in all of Westfall, and when Daddy sees, he'll be so surprised he'll drop his spoon.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "What have you made so far?", next = "made" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     made = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Murloc eyes? Why?", next = "eyes", when = { questDone = Q1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     eyes = {
@@ -202,7 +202,7 @@ P:NPC {
       },
       choices = {
         { text = "That's how real alchemists work.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -213,7 +213,7 @@ P:NPC {
       choices = {
         { text = "A potion that hurts you is no good. Make better.", next = "orange_better", fx = { align = { light = 1 } } },
         { text = "Every potion has a price. That's alchemy.", next = "orange_better", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     orange_better = {
@@ -221,7 +221,7 @@ P:NPC {
         { id = "ob_default", text = "I'm going to keep trying, all the way up to big potions, the biggest. Come back when you're a better alchemist, and I'll show you how to make the orange ones even stronger." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "What was Moonbrook like before?", next = "moonbrook_before" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     moonbrook_before = {
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "The nobles didn't take everything. The bandits did.", next = "BACK", reply = "Daddy says that too, sometimes, when he's cross about the bandits. I hide when they go past the barn, and I'm very good at hiding.", fx = { align = { order = 1 } } },
         { text = "Your daddy's right. The nobles failed Westfall.", next = "BACK", reply = "That's what I said, wasn't it? When I'm a famous alchemist, I'll make a potion that makes nobles nice, and then everybody can come back.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

@@ -27,7 +27,7 @@ P:NPC {
       choices = {
         { text = "Then let them fly freely and safely, Vesprystus.", next = "BACK", reply = "Freely and safely is all I ever ask of the sky, shaman, and I am glad your spirits wish the same. The birds will feel it, I think.", fx = { align = { order = 1 } } },
         { text = "The wind is wild. Let them struggle.", next = "BACK", reply = "The wind is wild enough without anyone wishing it harder on them. I have mended too many torn wings to find any lesson in it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "I'll ride with them whenever I can.", next = "BACK", reply = "Then they will carry you as gently as they carry the wounded, and that is the highest honour a hippogryph gives. Elune bless your hands.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll fly where my own work takes me.", next = "BACK", reply = "Of course, and the birds will take you wherever that is. Only remember the roost when someone in Auberdine needs you more than your errand does.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "I'll sit still and trust it, then.", next = "BACK", reply = "Good, then you will land in Auberdine with your dignity and your breakfast both intact. The beast will be grateful for the quiet.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I trust my own feet more than any beast.", next = "BACK", reply = "Then walk to the water's edge and swim, if you must, but the hippogryph will be faster. Trust is a short flight, paladin.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "I'll go where I'm needed, however far.", next = "BACK", reply = "Then the birds will carry you as far as the war reaches, and I will watch the sky for you. Astranaar needs every steady blade.", fx = { align = { honor = 1 } } },
         { text = "I go where the pay is, not the front.", next = "BACK", reply = "Pay is honest enough, and I will not lecture you about it. The front will find you sooner or later whether you go looking for it or not.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "I'll treat them well. They've earned it.", next = "BACK", reply = "They have, many times over, and they remember every kindness. I think you will find them returning it in the air.", fx = { align = { light = 1 } } },
         { text = "A mount is a mount. I'll ride what I'm given.", next = "BACK", reply = "A hippogryph is not a mount, friend, it is a creature of Cenarius that has chosen to carry you. Ride it that way and it will choose you again.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fly with you and learn the road.", next = "BACK", reply = "Gladly, and you will see Darkshore the way the birds see it, which no spell can show you. I think you will be glad you came.", fx = { align = { order = 1 } } },
         { text = "A shorter road is still a road, flight master.", next = "BACK", reply = "A shorter road, perhaps, but you will never know what lay beneath it. The druids say that is how a people forgets its own land.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "They serve the Sentinels well, and that's an honourable use.", next = "BACK", reply = "They do, and the birds go willingly, which is the only reason I allow it. Every flight to Astranaar is a gift they choose to give.", fx = { align = { order = 1 } } },
         { text = "They should fly free, not carry anyone to war.", next = "BACK", reply = "There are days I agree with you, druid, and the birds may agree as well. But the Sentinels need them, and the birds do not seem to mind.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because someone must stand at the gate between Teldrassil and the world. Darnassus looks up toward the stars, and I prefer to look out at the sea." } },
       choices = {
         { text = "Does the outside world worry you?", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     a2 = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "The Alliance is our strength now. We must stand with them.", next = "BACK", reply = "Perhaps we must, and Elune knows the humans and dwarves bled for Hyjal. I only pray we keep our own ways while we learn theirs.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Our people should keep to our own ways and our own forest.", next = "BACK", reply = "I feel it too when the wind blows from the human cities. Yet the forest that hid us for ten thousand years was not enough to stop the Legion.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gate = {
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "And who would keep it open?", next = "gate4" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gate4 = {
@@ -221,7 +221,7 @@ P:NPC {
       choices = {
         { text = "You'd disagree with Tyrande herself?", next = "BACK",
           reply = "Quietly, and with love, as one disagrees with the moon for setting. She has never once asked me to stop." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xout = {
@@ -238,12 +238,12 @@ P:NPC {
           reply = "That is a kind promise, and I'll hold you to it for longer than you'll live, which is the trouble with promising a kaldorei anything.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The way is already known. Closing it now helps no one.", next = "BACK",
           reply = "You may be right, and that is what frightens me. A secret can't be unlearned, only outlived.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "No, only patient work, and baskets of fish. They choose their riders more than we choose them, so I let them sniff you first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ne_hippo = {
       lines = {
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "I will learn proper discipline, Ilyenia.", next = "BACK", reply = "Good, because your spirits will not be holding the staff when the blow comes. Your feet will thank you in Ashenvale.", fx = { align = { order = 1 } } },
         { text = "My spirits guide my feet well enough.", next = "BACK", reply = "Then let us see how well they guide you when I sweep them out from under you. Discipline begins when you lose the argument with the floor.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "My faith is my first defense, but I'll learn the staff.", next = "BACK", reply = "Faith first and the staff second is a fine order, priest, so long as the second is not neglected. I will make sure it is not.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd trade a long prayer for a good staff any day.", next = "BACK", reply = "Ha, careful, or your Temple will hear you say it. Still, a priestess who can crack a skull is worth two who can only pray over one.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -317,7 +317,7 @@ P:NPC {
       choices = {
         { text = "Then I'll begin again, as you say.", next = "BACK", reply = "That is the hardest thing a strong warrior can say, and I respect it. We will start with your stance and leave your pride at the door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My training served me well enough before this.", next = "BACK", reply = "Before is not Ashenvale, paladin, and the Warsong do not fight like your training dummies. Humour me for a week and then decide.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "Patience first, then, and teach me properly.", next = "BACK", reply = "Then you will have a dagger worth trusting when the first answer fails. Stand straight, and we begin with your feet.", fx = { align = { order = 1 } } },
         { text = "Speed's kept me alive so far. I'll take it.", next = "BACK", reply = "It has, so far, and so far is a short word to someone of my years. Take your speed, but take my patience too, for the night it runs out.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Then show me. I'd rather be ready.", next = "BACK", reply = "Good, and I promise the staff will not judge you for your robes. Grip it lower than you think, and we will begin.", fx = { align = { order = 1 } } },
         { text = "My spells won't run dry if I'm careful.", next = "BACK", reply = "Every mage who said that to me is either very careful or very dead. I would much rather you were the first kind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -369,7 +369,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn the staff properly, as you say.", next = "BACK", reply = "Thank you, druid, because I have no wish to bury another one of the Circle. A staff will catch you when your shape falls away.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My claws have never failed me, and I trust them more.", next = "BACK", reply = "They have not failed you yet, which is not the same thing at all. When they do, I hope you remember this conversation.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -425,7 +425,7 @@ P:NPC {
       lines = { { id = "a_default", text = "The glaive and the bow, for they keep the enemy at a distance and the forest quiet. Our sisters have fought with them since long before your kingdoms rose." } },
       choices = {
         { text = "Fighting from a distance seems a coward's way.", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     a2 = {
@@ -433,12 +433,12 @@ P:NPC {
       choices = {
         { text = "A warrior should face the enemy close, with honor.", next = "BACK", reply = "There is honour in that, and many Sentinels have died with honour in Ashenvale. I would sooner they lived to fight beside me tomorrow.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Winning matters more than how it looks. You're right.", next = "BACK", reply = "It is not about looks, only about who walks home, though I am glad we agree. Pride can wait until after the battle is won.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "Arias'ta Bladesinger trains our warriors, and I teach any of them a new weapon once she says they are ready. Few are as ready as they think." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hunt_bow = {
       big = true,
@@ -512,7 +512,7 @@ P:NPC {
         { text = "A hunter hunts for himself.", next = "BACK", reply = "Then hunt alone.", fx = { align = { order = -1 } } },
         { text = "Then I will treat them gently, Jeen'ra.", next = "BACK", reply = "Gently is how they best understand us, shaman. The nightsabers will remember you for it, and so will I.", fx = { align = { honor = 1 } } },
         { text = "Beasts are beasts, Jeen'ra. I don't need their trust.", next = "BACK", reply = "Then they will treat you the same way, and a nightsaber that does not trust you is a very bad thing to meet. I hope you learn otherwise.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "I'll heal any hunter who comes to me, proud or not.", next = "BACK", reply = "Then you are a better priest than they deserve, and I will tell them so. Perhaps one of them will even thank you for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they're too proud to ask, I won't chase them.", next = "BACK", reply = "They will not ask, and some of them will die proud in the brush. I hoped you might be the one to chase them anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -530,7 +530,7 @@ P:NPC {
       choices = {
         { text = "I'll kill only what I must, and leave the rest.", next = "BACK", reply = "Then you will walk Teldrassil as a guest and not a trespasser, and the sabers by Ban'ethil will let you pass without a second look.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll go as I please, and the beasts can mind themselves.", next = "BACK", reply = "The beasts will mind themselves, paladin, and that is exactly what you should fear. They forget nothing on Teldrassil.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -539,7 +539,7 @@ P:NPC {
       choices = {
         { text = "I'll learn to watch the shoulder, then.", next = "BACK", reply = "Good, and you will see the charge before it comes. A nightsaber drops its shoulder a heartbeat before it springs, every time.", fx = { align = { order = 1 } } },
         { text = "I'll take the claw and answer it with steel.", next = "BACK", reply = "You may, and I suppose you will even win, most of the time. But the saber you killed may have only been warning you off its cubs.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -562,7 +562,7 @@ P:NPC {
       choices = {
         { text = "I'll try it your way. Understanding helps.", next = "BACK", reply = "It does, and you may find you take less and gain more. I hope the trail treats you kindly.", fx = { align = { light = 1 } } },
         { text = "Understanding takes too long. Taking is quicker.", next = "BACK", reply = "So it is, and quick things are rarely remembered fondly. Come back after a season of taking, and tell me how many of your trails still lead anywhere.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -574,7 +574,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my distance from your cats.", next = "BACK", reply = "That is courteous of you, and the cats will notice it even if they never warm to you. Keep the creature far behind you as well.", fx = { align = { light = 1 } } },
         { text = "Your cat can get used to it.", next = "BACK", reply = "She will not, and neither will I. The fel does not belong among living things, and a beast knows that before we do.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -583,7 +583,7 @@ P:NPC {
       choices = {
         { text = "A beast should only follow someone it has chosen freely.", next = "BACK", reply = "That is the old way, and the right one, druid. My own cat walked beside me for a week before she let me touch her, and she has never left since.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some beasts need a firm hand before they'll trust anyone.", next = "BACK", reply = "Perhaps, but a firm hand and a cruel one are not the same. Be sure you know which one you are using.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -594,7 +594,7 @@ P:NPC {
       choices = {
         { text = "I'll stand still and let her come.", next = "BACK", reply = "That is all she needs, and you will find her patient once she understands you. She once took three days to forgive me for a sneeze, so be very still.", fx = { align = { light = 1 } } },
         { text = "Beasts will learn to bear it.", next = "BACK", reply = "Some will learn to bear it, and some will learn to avoid you entirely. I would rather they did not have to do either.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -638,7 +638,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Patience, and respect. You do not own a beast, you walk beside it, and when it chooses to walk beside you, the bond is made." } },
       choices = {
         { text = "Do some hunters treat beasts as tools?", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     a2 = {
@@ -646,12 +646,12 @@ P:NPC {
       choices = {
         { text = "A companion deserves respect and care.", next = "BACK", reply = "Then you will never lose a companion when you need one most. I have seen a nightsaber stand over a fallen hunter until the Sentinels came for him.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A beast is a beast. It serves the hunter.", next = "BACK", reply = "It serves, until the day it decides it no longer has to. I hope you are standing somewhere safe that day.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "Into the forest around Dolanaar, where the nightsabers prowl, and then across the sea to Darkshore. The wild will teach you more than I can." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     hr_feign = {
       lines = {

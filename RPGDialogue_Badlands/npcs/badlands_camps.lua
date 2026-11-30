@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "The Light chose me. It can choose anyone.", next = "BACK", reply = "Anyone, then, and maybe that's the trouble with it. I'll leave the choosing to the Light and the hammer to the ones who swing it.", fx = { align = { light = 1 } } },
         { text = "The hammer matters more than whatever glows behind it.", next = "BACK", reply = "Ha! You sound like a smith, whatever you are. A good hammer doesn't care what's watching, only what it hits.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Then work gently, Martek. The earth rewards those who listen.", next = "BACK", reply = "It does, and you're one of the few who'd know it. I'll keep listening, and I'll keep it gentle.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Metal's metal. Take what the earth won't defend.", next = "BACK", reply = "Metal's metal, until the seam collapses on your head. The earth defends itself, friend, just slower than you'd think.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     druid_q = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "An orc belongs with his own clan, Martek.", next = "BACK", reply = "My clan chose a dragon and a mountain of fire, and I'll not crawl back to them. They can keep their Spire.", fx = { align = { order = 1 } } },
         { text = "I understand. Some of us need the wild.", next = "BACK", reply = "You would, wouldn't you? I knew a druid would understand. The wild doesn't ask questions.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhcast = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Doors like that should stay shut, Martek. I'll respect the seals.", next = "BACK", reply = "Good, that's more sense than the whole Explorers' League has. I've seen what crawls out of Uldaman when a door gets opened.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Old seals are made to be broken. I'll take what's inside.", next = "BACK", reply = "Then you'll find out why they were sealed, and I'll not be there to dig you out. Mind yourself.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "The Light doesn't care what clan you were, Martek.", next = "BACK", reply = "Doesn't it? Then maybe I'll pray a little longer tonight. Thank you for that.", fx = { align = { light = 1 } } },
         { text = "A hammer you can trust beats a prayer you can't.", next = "BACK", reply = "Ha! That's been my creed for twenty years. The hammer's never let me down.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -188,7 +188,7 @@ P:NPC {
       lines = { { id = "e_default", text = "I made things for the wrong people, and when I said so, they liked that even less. That's all you'll get from me today." } },
       choices = {
         { text = "You don't sound like a man who regrets it.", next = "exile_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     exile_regret = {
@@ -201,15 +201,15 @@ P:NPC {
     },
     exile_end = {
       lines = { { id = "ee_default", text = "Maybe, if they asked nicely, and they won't. So here I stay, with my anvil and the vultures." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     indurium = {
       lines = { { id = "i_default", text = "Indurium, a metal you'll find only in the deep places around Uldaman, and the troggs carry it like treasure. It's light, and it's strong, and every tinker who builds fast machines would pay dear for it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "uldaman" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "uldaman" } } } },
     },
     life = {
       lines = { { id = "l_default", text = "Water from a hidden spring, meat from the coyotes, and silence from everyone. It suits me better than you'd think." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     smith = {
       lines = { { id = "s_default", text = "Listen to the metal, not the master. If it rings wrong, it is wrong, whatever anyone tells you." } },
@@ -277,7 +277,7 @@ P:NPC {
       choices = {
         { text = "Thank them anyway. Every life taken deserves respect.", next = "BACK", reply = "Thank 'em? Sure, pal, I'll thank 'em on the way into the pot. Respect, seasoning, the works.", fx = { align = { light = 1 } } },
         { text = "Suits me. A buzzard's just a meal waiting for sauce.", next = "BACK", reply = "Exactly, chum, a meal waiting for sauce, and the sauce costs extra. You get it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "Ease up, or there won't be any buzzards left.", next = "BACK", reply = "Ease up? And let my profits fly away? Fine, fine, maybe a little, but only so there's buzzards next season.", fx = { align = { light = 1 } } },
         { text = "Cook the lot. They're carrion birds, not songbirds.", next = "BACK", reply = "Cook the lot! A customer after my own heart, friend. One more plate, comin' right up.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -294,7 +294,7 @@ P:NPC {
       choices = {
         { text = "I'll meet them in the open and let them see me coming.", next = "BACK", reply = "Open, eh? Brave, pal, real brave, and I'll keep a plate warm for whoever comes back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll hit them from cover before they know I'm there.", next = "BACK", reply = "From cover, smart thinkin'. The ogres never see it comin', and you get home for supper.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "The Light isn't a sales gimmick, Rigglefuzz.", next = "BACK", reply = "Gimmick? Pal, I'm hurt! It's a value-added service, and the customers love it.", fx = { align = { honor = 1 } } },
         { text = "Bless away. A hungry traveler won't mind either way.", next = "BACK", reply = "That's my whole point, chum! Hungry folks don't argue with a blessing and a plate.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -332,7 +332,7 @@ P:NPC {
       choices = {
         { text = "Cook them properly, and I'll vouch for them truthfully.", next = "BACK", reply = "Properly, sure, I always do, mostly. You vouch, I cook, and we both come out ahead.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fine, I'll tell everyone they're delicious, true or not.", next = "BACK", reply = "Now that's the spirit, pal! A little exaggeration never hurt anybody's appetite.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -385,7 +385,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Really, really, pal! Tough, sure, but slow-cook 'em with enough pepper and nobody can tell, and nobody's ever asked for a refund. Trust me, I'm a professional." } },
       choices = {
         { text = "That sauce smells like it hides a secret or two.", next = "wings_sauce" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wings_sauce = {
@@ -398,15 +398,15 @@ P:NPC {
     },
     wings_end = {
       lines = { { id = "we_default", text = "See, you get it or you don't, but either way you're gonna bring me wings, and either way I'm gonna sell 'em. That's the beauty of business, pal." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     buyers = {
       lines = { { id = "b_default", text = "Anybody with coin and a stomach, pal: orcs, dwarves, ogres if they pay first, and I don't ask questions, because questions don't pay." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     danger = {
       lines = { { id = "d_default", text = "Sure, there's ogres and dragonkin and whatnot, but they've gotta eat too, and a dead cook's a lousy investment. I figure nobody kills the cook while he's still grillin', pal, and so far the numbers agree with me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     goblin = {
       lines = { { id = "g_default", text = "Sure, pal, your coin's as good as anybody's, and Kargath's full of hungry grunts with wages burnin' holes in their pockets. Tell your friends where the wings are, and tell 'em to bring silver." } },

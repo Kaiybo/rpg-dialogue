@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Defias footpads, gnolls up from the coast, and the odd hungry coyote, though the coyotes at least don't steal. The Brotherhood likes to hit lone carts on this stretch, which is why I walk it.", fx = { learn = { "defias" } } } },
       choices = {
         { text = "The Defias were farmers once, like you.", next = "farmers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     farmers = {
@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "y_names_d", text = "One. Jory Harkness, who I danced with at the harvest fair when we were fifteen. He was there the night the barn burned. I've never told Stoutmantle. If I see Jory on this road, I don't know what I'll do." } },
       choices = {
         { text = "Bring him in. Let the law judge him.", next = "y_jory" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     y_jory = {
@@ -92,7 +92,7 @@ P:NPC {
     },
     y_road = {
       lines = { { id = "y_road_d", text = "Merchants who are lost, adventurers who are bored, and the Furlbrow family's dog, which follows me halfway every morning and then goes home. The dog's the only one I trust." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     e3_dog = {
       lines = {
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "m_default", text = "They left when the Brotherhood made the farm too dangerous to work, and the Defias moved into the fields after them. Now there's masked men in the barn and harvest golems in the crops, and the Molsens are somewhere in Stormwind, poorer than they ever were." } },
       choices = {
         { text = "Could the militia take it back?", next = "back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     back = {
@@ -267,7 +267,7 @@ P:NPC {
         { id = "xxknew_0", text = "Old Farmer Molsen hired me for the harvest when I was a lad. He paid fair and fed us well. Last I saw him, he was heading for Stormwind with his family and a wagon." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xfound = {
@@ -284,7 +284,7 @@ P:NPC {
         { id = "xxsee_0", text = "Dust devils, crows, harvest golems wandering empty fields. Sometimes a candle in a window of an empty farmhouse, which I don't care to think about." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     e3_candle = {
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Barely, but together, which counts for a lot. Families share their bread, the militia shares its watch, and Gryan Stoutmantle shares every coin he can scrape up, so nobody's left out in the cold." } },
       choices = {
         { text = "Who's in charge of the hill?", next = "gryan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gryan = {
@@ -410,7 +410,7 @@ P:NPC {
         { id = "xxmoonbrook_0", text = "A bright little town with a mill by the river and a market every week. My father ground flour for half of Westfall. Now it's the Brotherhood's town, and the mill wheel's still." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xtried = {
@@ -419,7 +419,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the ones you caught?", next = "xcaught" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcaught = {
@@ -436,7 +436,7 @@ P:NPC {
         { id = "xxnights_0", text = "I count the mill's sails as they turn, and I think of my father. He'd want me to keep it running for him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     e3_sails = {
@@ -543,7 +543,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Because the Defias need wood too, for their ships and their stockades down in the Deadmines. Every plank they steal from us is one less roof over a family's head and one more mast on VanCleef's boat.", fx = { learn = { "deadmines" } } } },
       choices = {
         { text = "They have a ship?", next = "ship" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ship = {
@@ -562,7 +562,7 @@ P:NPC {
         { id = "xxjoke_0", text = "Why is the woodpile the safest place on the hill? Because nothing ever gets past the planks. My wife didn't laugh either." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmiss = {
@@ -570,7 +570,7 @@ P:NPC {
         { id = "xxmiss_0", text = "Every day. I made chairs and cradles in Moonbrook. Now I watch planks I'll never carve, and that's a strange sort of grief for a carpenter." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xattack = {
@@ -579,7 +579,7 @@ P:NPC {
       },
       choices = {
         { text = "What does it tell you?", next = "xmasons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmasons = {
@@ -715,7 +715,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Fields gone to weeds and farmhouses standing empty. The land is sad here, and it remembers when it was tended with love." } },
       choices = {
         { text = "What happened to the farmers?", next = "farmers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     farmers = {
@@ -799,7 +799,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Not me, not yet, because a man with an axe and nothing worth stealing isn't worth the trouble. But some of the lads I worked with went over to them, and I'll not say I never thought about it." } },
       choices = {
         { text = "Why would you think about it?", next = "tempt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tempt = {
@@ -814,7 +814,7 @@ P:NPC {
         { id = "xxtrees_0", text = "Down by the coast, and up along the Elwynn border where the oaks still grow thick. It's a long haul, and the gnolls in the hills don't make it any shorter." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xgryan = {
@@ -823,7 +823,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you join the militia?", next = "xjoin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xjoin = {
@@ -840,7 +840,7 @@ P:NPC {
         { id = "xxbefore_0", text = "I built barns and fences for the farms near Moonbrook. Nice work, good pay, until there weren't any barns left that the Defias hadn't burned." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_family = {
@@ -848,13 +848,13 @@ P:NPC {
         { id = "y_family_d", text = "A wife and two girls in a shack near the Jangolode road. The eldest wants to go to Stormwind and be a seamstress. I tell her the city doesn't want Westfall folk, and I hate myself every time I say it." },
         { id = "y_family_hu", when = { race = "Human" }, text = "A wife and two girls near the Jangolode road. You're from the city, maybe. My eldest wants to sew in Stormwind. Tell me true, would they take a Westfall girl?" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     y_asked = {
       lines = { { id = "y_asked_d", text = "Once. A fellow I built a barn for years back, wearing a red bandana now. He said the Brotherhood pays better than the militia and asks fewer questions. I told him to leave before I remembered who he was." } },
       choices = {
         { text = "Should you tell Stoutmantle his name?", next = "y_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_tell = {

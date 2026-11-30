@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Then the pressed men deserve mercy if they surrender.", next = "BACK", reply = "I'd stand witness to that surrender gladly, and I've seen a few. A pressed man on his knees is still a Stormwind boy who never wanted the sash.", fx = { align = { light = 1 }, learn = { "bloodsail" } } },
         { text = "A red sash is a red sash. Sink them all.", next = "BACK", reply = "You'll find plenty in this town who'd drink to that. I've seen too many faces under those sashes to raise the cup with them, though.", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "bloodsail" } } },
       },
     },
 
@@ -267,7 +267,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't anyone back home miss you?", next = "home_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     home_go = {
@@ -339,7 +339,7 @@ P:NPC {
       choices = {
         { text = "Rules make a duel worth winning.", next = "BACK", reply = "They do, because a win that's witnessed is a win that sticks. Half the men I've watched on that pier wanted the story more than the purse.", fx = { align = { order = 1 } } },
         { text = "Rules are for people who can't win without them.", next = "BACK", reply = "Then you've never seen the Bruisers enforce them, I'd wager. Rules are for anyone who wants to walk off the pier instead of floating off it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpala = {
@@ -348,7 +348,7 @@ P:NPC {
       choices = {
         { text = "The Light remembers you, Markel. Swear by it again.", next = "BACK", reply = "Maybe it does, though I'd have to remember the words first. You're kind to say it, and I'll think on it next time I'm alone with the candle.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your mother's name is enough. Leave the Light out.", next = "BACK", reply = "That's what I've settled on, and it's good to hear someone say it isn't a sin. My mother kept her promises better than most priests I knew anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xpriest = {
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Then let the Light carry them with you.", next = "BACK", reply = "That's a comfort I haven't had in a long while, and I'll take it gladly. Heavy things are lighter when someone else believes they can be carried.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Secrets are coin here. Keep them close and spend wisely.", next = "BACK", reply = "You talk like a goblin, which in this town is a compliment. I'll not spend them, though, because a witness who trades secrets doesn't stay a witness long.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -366,7 +366,7 @@ P:NPC {
       choices = {
         { text = "Magic should never be used to cheat an honest bargain.", next = "BACK", reply = "I said much the same to the man he'd fooled, who agreed rather more loudly. A bargain's the one thing in this town everybody has to be able to trust.", fx = { align = { honor = 1 } } },
         { text = "If he'd been better at it, he'd have earned it.", next = "BACK", reply = "That's the Booty Bay answer, and half the dock would cheer you for it. Still, I'm paid to catch cheats, so I'm glad he wasn't better.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -375,7 +375,7 @@ P:NPC {
       choices = {
         { text = "No bargain with a demon is ever fair. You were wise.", next = "BACK", reply = "I thought so too, and I said so, and walked out before the candle burned down. I don't know what became of the man in the hooded coat, and I don't care to.", fx = { align = { light = 1 } } },
         { text = "A demon's bargain is a bargain. You just read closely.", next = "BACK", reply = "Read closely, aye, and then read it again, and then find a different witness. I'll not put my name under anything that smells of brimstone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhunt = {
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "An honest count or nothing. Hunting's no place for lies.", next = "BACK", reply = "A man after my own heart, friend. Nose to tail, no stretching, and the hunters grumble but they come back to me every season.", fx = { align = { honor = 1 } } },
         { text = "A clever hunter stretches the pelt before it reaches you.", next = "BACK", reply = "They try it every week, and I've a measuring rope that doesn't care how clever they are. A stretched pelt shows at the shoulders, if you know where to look.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -393,7 +393,7 @@ P:NPC {
       choices = {
         { text = "A town needs its walls. Keep the jungle on its side.", next = "BACK", reply = "That's the goblin view, and I've no quarrel with it when the howling starts. Walls are the reason I'm still alive to complain about the noise.", fx = { align = { order = 1 } } },
         { text = "The jungle's law is older than the Cartel's.", next = "BACK", reply = "Older, maybe, and louder by a long way. I'll take the Cartel's law over a tiger's, though, since the Cartel at least lets you appeal.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xsham = {
@@ -402,7 +402,7 @@ P:NPC {
       choices = {
         { text = "The spirits can't be bought. Trust them over any ledger.", next = "BACK", reply = "I'd trust a spirit over half the ledgers in this town, I'll grant you that. It's the other half I'd worry about, and the Baron keeps those.", fx = { align = { honor = 1 } } },
         { text = "Even spirits can be bargained with, if you know how.", next = "BACK", reply = "Now that's a worrying thought, because it means I'd be outbid. If you ever manage it, friend, I'd like to be the one who witnesses the deal.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

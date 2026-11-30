@@ -67,7 +67,7 @@ P:NPC {
         { text = "They had families starving. Your contract can wait.", next = "BACK",
           reply = "Ye've a soft heart, an' I'll no' say it's wrong, but the troggs dinnae wait on families either.",
           fx = { align = { honor = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_x = {
@@ -81,7 +81,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Maybe they ran because you paid poorly, Magistrate.", next = "BACK",
           reply = "I pay fair, an' I'll have that on my stone when I'm buried. Watch yer tongue in my hall.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "Ten trogg ears it is, Magistrate.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -99,7 +99,7 @@ P:NPC {
         { id = "huxf_default", text = "Pretty words, an' I've heard them from every name on that page. Do the work first an' then we'll talk." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
         { text = "Farewell, Magistrate.", next = "END" },
       },
     },
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "And where did the losers go?", next = "dw_hist2" },
         { text = "A larder seems a humble job in a war.", next = "dw_hist3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dw_hist2 = {
@@ -259,7 +259,7 @@ P:NPC {
         { text = "Then Ironforge is failing you.", next = "ironforge_more" },
         { text = "The King has a whole kingdom to guard. Be patient.", next = "BACK", reply = "Patient? I've been patient since the last harvest, an' patience doesnae mend a wall. But aye, the King's got troubles enough, I'll grant ye.", fx = { align = { order = 1 } } },
         { text = "Then hire your own and stop asking.", next = "BACK", reply = "Wi' what? The town's coffers wouldnae hire a goat. If ye know a guard who works for porridge, send him tae me.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ironforge_more = {
@@ -278,7 +278,7 @@ P:NPC {
       lines = {
         { id = "ru_default", text = "He's captain o' the Mountaineers in the Valley o' Kings, holdin' back the Stonesplinter troggs wi' too few dwarves. He's a good soldier, an' if ye've a spare day, he'll find a use for it." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "troggs" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "troggs" } } } },
     },
 
     ogres = {
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd guess the ogres want more from the loch than fish.", next = "ogres_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ogres_want = {
@@ -298,7 +298,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring him in.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "Something must trouble you more than the rest.", next = "threats_most" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     threats_most = {
@@ -326,7 +326,7 @@ P:NPC {
       lines = {
         { id = "dm_default", text = "Chief Engineer Hinderweir an' his crew, an' a few Mountaineers when they can be spared. Hinderweir would hold it wi' his bare hands if he had tae, but I'd rather he didnae have tae." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "stonewrought_dam" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "stonewrought_dam" } } } },
     },
 
     duties = {
@@ -335,14 +335,14 @@ P:NPC {
       },
       choices = {
         { text = "I'd wager it's the miners who start most of the fights.", next = "duties_fights" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     duties_fights = {
       lines = {
         { id = "df_default", text = "Miners, after a long week, an' usually over a lass at the bar or a lode in the hills. Innkeeper Hearthstove throws them out an' I fine them in the mornin', which is how Thelsamar keeps the peace." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 

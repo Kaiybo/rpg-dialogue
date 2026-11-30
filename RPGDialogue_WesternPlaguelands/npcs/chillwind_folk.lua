@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Keep it for the ones who've earned it. That's fair.", next = "BACK", reply = "Fair is all I'm trying to be, and it's nice to hear it from someone on the other side of the counter. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give freely. Thrift won't matter if the Scourge wins.", next = "BACK", reply = "If the Scourge wins, there won't be anyone left to give to. I'll keep a little back for tomorrow, as I said.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "The Silver Hand's name should be carried with pride.", next = "BACK", reply = "Carried with care, I'd say, and with the memory of how it ended. I'll not argue either way, but I'll sell you the plate.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "New names for new times. The old order failed.", next = "BACK", reply = "Some would agree, and some would throw a shield at you for it. I keep the stores and stay out of the way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "The Light should judge, not the Dawn. That's wise.", next = "BACK", reply = "It is, and it saves me a great many arguments at the counter. Holy water for anyone who fights.", fx = { align = { order = -1 } } },
         { text = "Faith should have rules. The Cathedral's order matters.", next = "BACK", reply = "The Cathedral can keep its order in Stormwind. Out here, the Scourge doesn't care who's ordained.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Good. I want the Dawn to know my name.", next = "BACK", fx = { align = { honor = -1 } } },
         { text = "I don't need counting. The dead need putting down.", next = "BACK", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -194,12 +194,12 @@ P:NPC {
       lines = { { id = "t_default", text = "Kill the Scourge, and bring proof of it. Scourgestones come off the dead that walk, and the Dawn's officers count them; Officer Pureheart here in camp will take them, and the Dawn remembers every one." } },
       choices = {
         { text = "What's a scourgestone?", next = "trust_stones" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     trust_stones = {
       lines = { { id = "ts_default", text = "A little shard of the necromancy that holds them together, left behind when they fall. Carry the Dawn's commission and you'll find them; without it, you'll walk right past them, and I can't tell you why." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     dawn = {
       lines = { { id = "d_default", text = "Folk who'll fight the Scourge without caring what race or kingdom stands beside them. Lord Tyrosus leads us from Light's Hope Chapel, out east, and nobody asks your colours at the door." },
@@ -207,12 +207,12 @@ P:NPC {
       choices = {
         { text = "That's how it should be. Everyone against the Scourge.", next = "BACK", reply = "It is, and it's the only way we'll win. Light's Hope welcomes anyone who means it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner fight beside my own people.", next = "BACK", reply = "Then fight beside them, and fight the Scourge while you do it. The Dawn won't mind which side of the line you stand on.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     price = {
       lines = { { id = "p_default", text = "Nothing out here is cheap, friend, but the coin goes back into the fight, into bandages and blessed water and arrows. I keep every copper written down, so you'll know it wasn't wasted." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 
@@ -262,7 +262,7 @@ P:NPC {
         { text = "Sell plagued hides far away, where no one knows the source.", next = "BACK", reply = "And let some Westfall farmer's children wear the plague? Get away from my bench.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Every beast deserves thanks for its hide, Porter.", next = "BACK", reply = "That's what my old master used to say, and I'd forgotten it until now. Thank you, {class}.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hide's a hide. Skin it and sell it.", next = "BACK", reply = "It was, before Andorhal. Now I want to know what it was first, and whether it'll stay dead.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "He'd want it on a knight still fighting, not in a grave.", next = "BACK", reply = "He might, at that, and I'd be proud to see it. Find me a knight still worth it.", fx = { align = { honor = -1 } } },
         { text = "Then it's where it belongs, with an honoured man.", next = "BACK", reply = "It is, and I'll rest easier thinking so. He wore it well.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -301,7 +301,7 @@ P:NPC {
       choices = {
         { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "It is, and I'm glad a priest agrees. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn it all and save the prayers for people.", next = "BACK", reply = "Fair enough, and practical. I'll keep saying my word anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -393,7 +393,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because the plague lives in flesh, and I won't be the man who stitches it into a soldier's collar. Anything that came off a Scourge beast gets burned, and I don't care how pretty the fur is." } },
       choices = {
         { text = "I'd not have thought plague could pass through leather.", next = "plague_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     plague_how = {
@@ -401,17 +401,17 @@ P:NPC {
       choices = {
         { text = "Better too careful than sorry.", next = "BACK", reply = "That's my motto, near enough. Better twice-salted than dead.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You're wasting good hides on a guess.", next = "BACK", reply = "A guess, yes, but Andorhal was a guess until it wasn't. I'll keep wasting them.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hides = {
       lines = { { id = "hi_default", text = "Not much, since the land's sick and so's everything on it. Bring me a clean wolf or a bear from the edges of the forest, but leave the plaguebats and the rotting hounds alone." },
         { id = "hi_hunter", when = { class = "HUNTER" }, text = "You'll know a clean animal from a sick one better than most, being a hunter. Bring me wolves and bears from the forest's edge, and leave anything that walks wrong where it fell." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     druid = {
       lines = { { id = "dr_default", text = "Not while you're standing on two legs and paying for thread. I'll admit I'd think twice about the bear, but I'm a merchant, not a fool, and I know what a druid is." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
   },
 

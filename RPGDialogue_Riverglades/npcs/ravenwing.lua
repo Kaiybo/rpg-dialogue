@@ -38,14 +38,14 @@ P:NPC {
       choices = {
         { text = "Why would they fight for a worthless charm?", next = "rv_ashe2" },
         { text = "I'm a mage. I could look at those trinkets.", next = "BACK", when = { class = "MAGE" }, reply = "Then take it up with Ashe; she guards them more jealously than I guard the prisoners. Tell her I sent you, and watch her face when you do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rv_ashe2 = {
       lines = { { id = "rva2_1", text = "Because they believe the voice can find them through it, and a man who loses his charm thinks he's been abandoned. Take one away and the prisoner either weeps or talks, and I've learned to wait and see which." } },
       choices = {
         { text = "So the charm is your best tool.", next = "BACK", reply = "One of them. Silence is still the best, but the charm helps it along." },
-        { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
       },
     },
     rv_you = {
@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Then ask me something properly.", next = "rv_you2" },
         { text = "Does anyone at Farholde escape your questions?", next = "rv_you2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     rv_you2 = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "In Farholde's barracks. Ask Riftan, he snores.", next = "BACK", reply = "He does, and you're the third person to tell me so. I'll put that down in your favour.", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "That's my own business, Interrogator.", next = "BACK", reply = "Of course it is. Everything is someone's business, and in time most of it becomes mine." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "You let some of them go?", next = "w9_after2" },
         { text = "Do any of them repent?", next = "w9_after2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "w9_after2_d", text = "A few, on purpose, with the wrong maps in their pockets. If the Hammer believes them, their raiders hit an empty field, and if they don't, they kill their own messenger, and either way I've learned something about how they think." } },
       choices = {
         { text = "Clever, if a little cruel.", next = "BACK", reply = "Clever is cruel, done carefully. I try to be careful." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -113,14 +113,14 @@ P:NPC {
       lines = { { id = "cu_default", text = "Very little that's useful and plenty that's frightening. They talk about the end of the world as if it were a harvest festival, and they look forward to it." } },
       choices = {
         { text = "You don't seem to believe any of it.", next = "cultists_believe" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "twilights_hammer" } } },
       },
     },
     cultists_believe = {
       lines = { { id = "cb_default", text = "I believe they believe it, which is dangerous enough. Some of them were farmers from Sunnyglade's country once, and something turned them, and I mean to find out what." } },
       choices = {
         { text = "Can they be turned back?", next = "cultists_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cultists_back = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Keep trying. Every one saved matters.", next = "BACK", reply = "I will, though it costs me more each time one slips back to the voice. You're kinder than most who stand in this room.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Don't. Get what you need and be done with them.", next = "BACK", reply = "That's what my superiors say, and some nights I'm tempted. But a confession is worth less than a man who stops listening to that voice.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -137,14 +137,14 @@ P:NPC {
       lines = { { id = "me_default", text = "Patience, mostly, and questions they don't expect, and a long silence after each answer. Most men will fill a silence with the truth if you leave it long enough." } },
       choices = {
         { text = "And when that doesn't work?", next = "methods_hard" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     methods_hard = {
       lines = { { id = "mh_default", text = "Then I wait longer. The Commander doesn't hold with anything worse, and he's right, because a man in pain tells you what you want to hear, not what's true." } },
       choices = {
         { text = "Good. The Brotherhood's better than that.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -152,7 +152,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Everyone's on my side until the day they aren't. A friendly face is the cheapest disguise there is, and the Hammer can certainly afford one." } },
       choices = {
         { text = "Fair. Ask what you like.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Then you'll understand why I don't like the sound of it. The prisoners won't name what speaks to them, and when I press them, they laugh, and that's the only time any of them laugh." } },
       choices = {
         { text = "Whatever it is, it isn't the Light.", next = "BACK", fx = { trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

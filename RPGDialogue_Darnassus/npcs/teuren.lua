@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "Make it worth turning heads for, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "The old patterns should be kept as they are.", next = "BACK", reply = "The Sentinels would kiss you for saying so, though they'd never admit it. There is a weight in an old line that a new one has to earn over centuries.", fx = { align = { order = 1 } } },
         { text = "A face is your own. Change it as you like.", next = "BACK", reply = "Spoken like one of the young ones off the Auberdine boat, and I do not mind it at all. Sit down, and tell me what you want people to see when they look at you.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -154,14 +154,14 @@ P:NPC {
       },
       choices = {
         { text = "Do the priestesses approve?", next = "why_temple" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_temple = {
       lines = {
         { id = "wt_default", text = "Some of them come in after dark with their hoods up and ask for something subtle. I keep their secrets, as a barber should, and Elune has never once complained about a tidy fringe." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     who = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "What news have you heard?", next = "who_news" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     who_news = {
@@ -178,7 +178,7 @@ P:NPC {
         { id = "wn_default", text = "That Ashenvale's fighting gets worse each season, that the Warsong are cutting deeper into the trees, and that every Sentinel I trim comes back a little more tired. I'd rather cut hair for weddings, but I cut it for whoever comes.",
           fx = { learn = { "warsong" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     xdwarf = {
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Comb it, then, and gently, please.", next = "BUSINESS", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w_hard = {

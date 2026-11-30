@@ -48,19 +48,19 @@ P:NPC {
     },
     op_necromancy_r1 = {
       lines = { { id = "opnc_r1", text = "Rest is a fine thing, I'm told, though I never got much of it myself. I'll take it under consideration, which is what I always told my tutors too." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_necromancy_r2 = {
       lines = { { id = "opnc_r2", text = "Thank you! I've waited years for someone to say that without a Kirin Tor hood on, and of course it's a stranger on my beach." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_necromancy_r3 = {
       lines = { { id = "opnc_r3", text = "Fair, and I'll not argue with a man about his own grave. My servants were raised by me and not by him, and I like to think that's a difference, though they can't tell me so." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_necromancy_r4 = {
       lines = { { id = "opnc_r4", text = "Says a warlock, and I mean that kindly. You and I both bargain with things Dalaran pretends aren't there, so we'd best not throw stones at each other's cellars." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "A line drawn for good reason. I'll respect it.", next = "BACK", reply = "Bethor says the same, and he's the better man of us, so I'll not argue with you both.", fx = { align = { light = 1 } } },
         { text = "Lines can be redrawn. I'd like to learn how.", next = "BACK", reply = "Careful. That's very nearly the sentence I said in a cellar, forty years ago, and look at my island.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     m_forbidden = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Then keep it. Some lessons should die with you.", next = "BACK", reply = "Spoken like a sensible mage. I'm rather relieved, if I'm honest, and a little disappointed.", fx = { align = { light = 1 } } },
         { text = "Show me. Knowledge is never wicked, only its use.", next = "BACK", reply = "Ha! Come back when you've buried a friend, and ask me again. If you still want it then, we'll talk.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     m_living = {
@@ -124,14 +124,14 @@ P:NPC {
       lines = { { id = "al_default", text = "When I woke from the Lich King's grip, every other walking corpse I met still belonged to him. I assumed I was the only one, so I found an island, raised servants who would never betray me, and stopped expecting visitors." } },
       choices = {
         { text = "You never thought there might be others?", next = "alone_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     alone_others = {
       lines = { { id = "ao_default", text = "Hope is a dangerous habit for a man alone on an island, {class}. Anyone who rowed out here was either a living zealot with a torch or a Scourge agent with a smile, and I had no third column in my ledger." } },
       choices = {
         { text = "There's a whole city of us under Lordaeron now.", next = "alone_city" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alone_city = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "It's both. Come and see it for yourself.", next = "BACK", reply = "Perhaps I shall, once I'm certain Bethor's letters aren't the cheerful ravings of a man who's been dead too long. Even so, you make it sound almost like an invitation, and I've not had one of those in years.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stay on your island. Queens make poor masters.", next = "BACK", reply = "That's exactly the sort of thing I tell myself at night, and it sounds wiser coming from you than it does from me. All the same, an island makes a lonely kingdom.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -148,14 +148,14 @@ P:NPC {
       lines = { { id = "be_default", text = "Bethor, Thule Ravenclaw and I were students together in Dalaran, and we bound our apprentice wands into one as a token of friendship. We were very young and very sure of ourselves, which is how most foolish things begin." } },
       choices = {
         { text = "And Thule?", next = "thule" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     thule = {
       lines = { { id = "th_default", text = "Thule went to the Scourge with his eyes open, before any plague touched him, and he's somewhere in Silverpine now doing their work. Bethor and I died and came back; Thule simply chose, and I find that much harder to forgive." } },
       choices = {
         { text = "Would you face him, if it came to it?", next = "thule_face" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     thule_face = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "Then let someone else do it. Old friends shouldn't.", next = "BACK", reply = "That's kind, and I suspect it's sensible, but I'd never forgive myself for leaving it to a stranger. If anyone puts him down, it ought to be someone who remembers him laughing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "He chose the Scourge. Remember that, not the jokes.", next = "BACK", reply = "I'll try, but you're asking a mage to forget something, and we're dreadful at it. Still, you're right that the man who laughed isn't the one in that tower anymore.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -172,7 +172,7 @@ P:NPC {
       lines = { { id = "da_default", text = "I was a student of the Kirin Tor, and a better one than my tutors liked to admit. My field was the boundary between life and death, which Dalaran pretended was not a field at all." } },
       choices = {
         { text = "Necromancy is forbidden in Dalaran.", next = "necro" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     necro = {
@@ -180,7 +180,7 @@ P:NPC {
       choices = {
         { text = "And the servants on the shore?", next = "necro_servants" },
         { text = "Is it wrong, what you do with the dead?", next = "op_necromancy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     necro_servants = {
@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "ll_default", text = "A Scourge agent who kept that altar off my southern shore, and who whispered across the water to me on bad nights. She knew I was free, and she never stopped trying to make me doubt it." } },
       choices = {
         { text = "She won't whisper anymore.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 

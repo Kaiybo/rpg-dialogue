@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Who reads here, mostly?", next = "library_readers" },
         { text = "Three fires? How did that happen?", next = "library_fires" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     library_readers = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "That's the best thing I've heard all week.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     library_fires = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "A book that burns itself? Where is it now?", next = "danger_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -138,7 +138,7 @@ P:NPC {
         { text = "What are the essays about?", next = "essays_what" },
         { text = "Who is Watcher Mahar Ba?", next = "mahar" },
         { text = "Why not keep a copy here?", next = "essays_copy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     essays_what = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "What was Khadgar like, do you think?", next = "khadgar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     essays_copy = {
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "A single copy is a risk all of its own.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mahar = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Had you forgotten him?", next = "mahar_forgot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mahar_forgot = {
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think he's still alive?", next = "khadgar_alive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     khadgar_alive = {
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope he is. We'd need him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "So why send him all the way to Nethergarde?", next = "dellis_why" },
         { text = "What happened to him in the swamp?", next = "dellis_swamp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dellis_why = {
@@ -235,7 +235,7 @@ P:NPC {
       },
       choices = {
         { text = "Ran to Stonard? He's lucky to be alive.", next = "dellis_now" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dellis_now = {
@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell him I said he did well to come home.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "Well-dressed gentlemen at court? Who?", next = "danger_court" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     danger_court = {
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the ledger, then. It may matter someday.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger_where = {
@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "What's in it?", next = "danger_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger_what = {
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave it be.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger_burn = {
@@ -312,7 +312,7 @@ P:NPC {
         { id = "db_default", text = "I've had that argument with myself on a great many sleepless nights, and I've lost it from both sides. For now I lock them up and keep the key on a string round my neck, and I take a long time deciding who to show them to." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -324,7 +324,7 @@ P:NPC {
       choices = {
         { text = "What do they ask for, mostly?", next = "happenings_ask" },
         { text = "Do you think the King's alive?", next = "happenings_king" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     happenings_ask = {
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe the pamphlets are right, for once.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     happenings_king = {
@@ -380,7 +380,7 @@ P:NPC {
         { id = "xql_default", text = "Ha! I'll pretend I didn't hear, though I know exactly which primer, because it came back with a tea ring on chapter four. Welcome home, at any rate, and do come and read when the road lets you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xgnome = {
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "I may take you up on that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -426,7 +426,7 @@ P:NPC {
       },
       choices = {
         { text = "He'd like that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Glossy wings matter to a bat?", next = "w3_gloss" },
         { text = "Sounds like the bats eat better than you.", next = "BACK", reply = "They do, and they've the manners of drunken sailors about it. A Garrett used to dine with candles, you know." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w3_gloss = {
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "The Garrett family weapon of choice, locked away since the old days, and I'll say no more than that, because a family must have some secrets. Once it's in my hands, these pens will see a Garrett as he was meant to be seen." } },
       choices = {
         { text = "A weapon? For a bat sweeper?", next = "chest2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     chest2 = {
@@ -93,7 +93,7 @@ P:NPC {
     },
     uldaman = {
       lines = { { id = "ul_default", text = "We Garretts toiled there as diggers once, for the dwarves' Explorers, back when the Badlands were only bad and not yet unbearable. Honest labour, to be sure, but labour with a certain dignity to it, and we kept our chest in the common hall." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     bats = {
       big = true,
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Honest work is nothing to be ashamed of.", next = "BACK", reply = "It isn't, I suppose, but it's beneath a Garrett all the same. Tell the bats that, if you see them.", fx = { align = { order = 1 } } },
         { text = "You deserve better, Patrick. Reach for it.", next = "BACK", reply = "I shall, and I'll remember you said so when I'm out of this tower. Every Garrett deserves better than guano.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     michael = {
@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "Like me? They tolerate me, as one tolerates a footman. Although there is one old grey with a torn ear who hangs above my stool, and I've fallen into the habit of telling him about the family, and he has never once interrupted." } },
       choices = {
         { text = "So you do have a friend here.", next = "fond2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fond2 = {
@@ -120,21 +120,21 @@ P:NPC {
       choices = {
         { text = "Lord Ashby is lucky to have you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "A Garrett, befriending a bat.", next = "BACK", reply = "A Garrett may befriend whom he pleases. It is one of the few privileges left to the name." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     arrivals = {
       lines = { { id = "ar_default", text = "Every one, and from below, which is not anyone's best angle. Orcs from the Sepulcher with mud to the knee, apothecaries bound for Tarren Mill with their crates, and now and then a courier who lands running and doesn't stop until the Royal Quarter." } },
       choices = {
         { text = "Do any of them notice you?", next = "arrivals2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     arrivals2 = {
       lines = { { id = "ar2_default", text = "A tauren did, once. He stepped off, looked at the floor I'd just done, and went round the edge of it on the tips of his hooves. I've never been so moved by a stranger, and I've thought well of his entire people since." } },
       choices = {
         { text = "I'll mind your floor too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     been = {
@@ -145,14 +145,14 @@ P:NPC {
       choices = {
         { text = "Troggs and Dark Irons, wall to wall.", next = "BACK", reply = "Dark Irons, in our hall! The family would be appalled. I'm appalled on its behalf, since it can't be here." },
         { text = "Standing, but nobody's swept in years.", next = "BACK", reply = "Then it's in want of a Garrett. I knew it, I said as much to the bats.", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dig = {
       lines = { { id = "dg_default", text = "Then you'll know there's a right way to shore a trench and a great many wrong ones. We Garretts dug for the dwarves by the yard and were paid by the find, and my grandfather held that a clean trench wall was the mark of a gentleman." } },
       choices = {
         { text = "He'd approve of your floors, then.", next = "BACK", reply = "Do you know, I believe he would. That's the kindest thing anyone has said in this tower.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "Were you glad of that?", next = "w3_glad" },
         { text = "Then she's at rest, at least.", next = "BACK", reply = "I tell myself so. It's easier to believe on the days I don't walk past the churchyard." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_glad = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind of love, Raleigh.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "de_default", text = "My wife, in Brill, back when Brill was a village with an inn and a market and not a camp for the dead. Her fate was the fate of all who failed to endure those times, and I find I feel nothing for her death, nor for the story of what was done with her body." } },
       choices = {
         { text = "And the ring?", next = "ring" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ring = {
@@ -256,12 +256,12 @@ P:NPC {
       lines = { { id = "va_default", text = "I don't know why, and I find I don't care why, which troubles me less than it should. He was my friend for twenty years, he ate at my table, and his hands did it, so it's his hands I want." } },
       choices = {
         { text = "Did Valdred become one of the dead too?", next = "valdred2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     valdred2 = {
       lines = { { id = "v2_default", text = "No, he lived, and ran south to the Greymane Wall hoping the Gilneans would open their gate for him. They won't, they don't open it for anyone, so he'll be standing there waiting, with his hands." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     feeling = {
       big = true,
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Then he should pay for what he did.", next = "BACK", reply = "He will, and I'll be the one to serve it to him. Cold, as revenge should be.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Revenge won't give you anything back. Let it go.", next = "BACK", reply = "Nothing gives anything back, friend, not to the dead. Revenge at least gives me something to do.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     chef = {
@@ -280,28 +280,28 @@ P:NPC {
       lines = { { id = "ki_default", text = "By choice. Eunice Burch teaches cooking across the quarter, and she asked me to help with her students when I first came down. I lasted a morning, because I could see every mistake in the pot and couldn't taste a single one." } },
       choices = {
         { text = "She might still value your eye.", next = "kitchen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kitchen2 = {
       lines = { { id = "ki2_default", text = "She says so, and she sends her best students to me with a question now and then. I answer them. A sauce is only heat and time and patience, and I can still teach those, so long as nobody hands me a spoon." } },
       choices = {
         { text = "Then you're still a chef, in part.", next = "BACK", reply = "In the part that remembers. I'd not call it more than that.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     best = {
       lines = { { id = "bs_default", text = "Venison, larded and roasted slow, with a sauce of juniper and red wine. His lordship had it every Winter Veil for nine years. Deliah used to stand in the kitchen door to smell it, since the staff weren't given any." } },
       choices = {
         { text = "Tell me the sauce.", next = "best2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     best2 = {
       lines = { { id = "bs2_default", text = "Crush six juniper berries, no more, and let the wine fall by half before the butter goes in. Take it off the heat while it still looks too thin. Make it once for someone you'd stand in a doorway for, and then you'll have used it properly." } },
       choices = {
         { text = "I will. Thank you, Raleigh.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     numb = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "Some of mine came back. It was worth it.", next = "BACK", reply = "Then perhaps I'll leave a door open for it. After Valdred, and not before.", fx = { affinity = 1 } },
         { text = "None of mine did. It's easier this way.", next = "BACK", reply = "Easier, yes. I've noticed that easier and better stopped being the same thing when I died." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "Engrave something just for yourself.", next = "w3_self" },
         { text = "Plain steel suits the Forsaken better anyway.", next = "BACK", reply = "That's what I tell people, and they nod, and none of us believes it. Still, it does save time." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_self = {
@@ -437,7 +437,7 @@ P:NPC {
       choices = {
         { text = "I'll laugh anyway, to be kind.", next = "jokes_kind", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Not really, but keep trying. It'll come back to you.", next = "jokes_honest", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jokes_kind = {
@@ -446,18 +446,18 @@ P:NPC {
     },
     jokes_honest = {
       lines = { { id = "jh_default", text = "Honest, at least, and that's worth more to an armorsmith than flattery. A smith who's lied to about a weak seam ends up burying the customer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     shinbones = {
       lines = { { id = "sh_default", text = "The Dragonmaw orcs in the Wetlands have nice thick shinbones, perfect for bracing a brutal legguard, and I need eight of them. They must be sturdy, though, so test each one, and if it snaps in your hands, throw it away and find a sturdier orc." } },
       choices = {
         { text = "That's grim, Velora.", next = "grim" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "dragonmaw" } } },
       },
     },
     grim = {
       lines = { { id = "gr_default", text = "It's armour, {class}, and armour has always been made from whatever the last war left lying about. Besides, the Dragonmaw won't be needing them once you've finished." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "dragonmaw" } } } },
     },
     before = {
       lines = { { id = "be_default", text = "Knights of the Silver Hand, lords of the court, and once a breastplate for a prince who wanted his initials worked into the steel. I'd rather not say which prince, since he's the reason I'm dead." } },
@@ -465,7 +465,7 @@ P:NPC {
     },
     brutal = {
       lines = { { id = "br_default", text = "Thick plates, heavy bracing, and no decoration at all, because the whole point is to look like you'd survive anything. Thun'grim in the Barrens does the gauntlets, Orm Stonehoof in Thunder Bluff does the helm, and I do the legs, which is the best part." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     methods = {
       lines = { { id = "me_default", text = "Use the tongs for everything, even what you'd have held bare-handed in life, because you can't feel the heat any longer and you'll burn your fingers to the bone without noticing. That's a Forsaken smith's first lesson, and most of us learned it the hard way." } },

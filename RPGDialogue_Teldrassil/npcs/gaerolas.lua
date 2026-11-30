@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens if they're woken wrongly?", next = "sleeping_wake" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sleeping_wake = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "Is anyone in the barrow already lost?", next = "sleeping_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sleeping_lost = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "I'll go into the barrow and find out.", next = "BACK", reply = "Then you are braver than any of my brothers who went before you. Go carefully, and bring word back to me if you can.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If he serves the furbolgs now, he's an enemy.", next = "BACK", reply = "If he does, then he is lost to us, and I will grieve him. But be sure before you strike, for he was one of ours once.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does Ursal make his den?", next = "gnarlpine_ursal" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "fel_moss" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "fel_moss" } } },
       },
     },
     gnarlpine_ursal = {
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll wait for Athridas.", next = "BACK", fx = { trait = { cautious = 1 }, learn = { "furbolgs" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring it back to him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_g = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "I would be honoured to keep that watch.", next = "BACK", reply = "Then the Circle would be glad of you, and the Dream will welcome you when the time comes. It is a great honour, and a great burden.", fx = { align = { order = 1 } } },
         { text = "I'd rather walk this world while I can.", next = "BACK", reply = "Many young druids feel the same, and there is no shame in it. The world has need of watchers on this side too.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     heal_g = {
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Hold still, Warden.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w_duty = {

@@ -95,18 +95,18 @@ P:NPC {
     harlan_others = {
       lines = { { id = "harlan_others_default",
         text = "That's an answer a warrior can stand on when the fighting's done, and Harlan never had one. Come back to my grate whenever you like, because I'd like to see what somebody with a reason does on it." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll be back, Klannoc.", next = "END" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" }, { text = "I'll be back, Klannoc.", next = "END" } },
     },
     harlan_good = {
       lines = { { id = "harlan_good_default",
         text = "That's what he said, near enough word for word, and he said it smiling. I'll keep an eye on the sea for you, then, the way I still keep one on it for him." } },
-      choices = { { text = "Something else.", next = "BACK" }, { text = "I'll go.", next = "END" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" }, { text = "I'll go.", next = "END" } },
     },
     island = {
       lines = { { id = "is_default", text = "Because nobody bothers us out here, and nobody can run. An island tells you the truth about a fighter, because the only way off is through the challengers or into the sea." } },
       choices = {
         { text = "Someone must have tried swimming for it.", next = "island2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     island2 = {
@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Big Will is the last fight and the worst, a brute who's been on this island longer than I have and won't leave it. Nobody's sure what he was before he came here, but he hits like a falling wall and he enjoys it." } },
       choices = {
         { text = "How do I beat him?", next = "will2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     will2 = {
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "Rage on purpose sounds like the old Horde's mistake.", next = "w_berserk2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_berserk2 = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Rage chosen and controlled is a weapon like any other.", next = "BACK", reply = "That's it exactly. Now go and prove you can put it down again.", fx = { align = { order = 1 } } },
         { text = "If the rage wins the fight, I see no reason to put it down.", next = "BACK", reply = "Because one day the fight will end and the rage won't, and then you're the thing someone else has to stop.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_windwatcher = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "Why send me so far for a weapon?", next = "w_windwatcher2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_windwatcher2 = {
@@ -164,7 +164,7 @@ P:NPC {
     },
     twiggy = {
       lines = { { id = "tw_default", text = "That's Twiggy Flathead, who calls the fights and keeps the betting, and he'd sell tickets to his own funeral if the crowd were big enough. He's a goblin, so he cheats, but these days he cheats in ways I can live with." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     factions = {
       big = true,
@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "w5_upset_l", text = "Skinny Darkspear kid, pal, with a stick and a bad attitude. The book had him at forty to one against a challenger twice his size, and he knocked the big fella flat in the third round. I paid out more that afternoon than I took all season." } },
       choices = {
         { text = "Did you pay out in full?", next = "w5_upset2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w5_upset2 = {
@@ -266,21 +266,21 @@ P:NPC {
       choices = {
         { text = "Always pay out. The book's word is all you've got.", next = "BACK", reply = "That's what I told myself while I was cryin' into the cash box. Still true.", fx = { align = { honor = 1 } } },
         { text = "The house always wins, one way or another.", next = "BACK", reply = "Usually, sure. That day the house lost its shirt, and I'm still wearin' a cheaper one.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     odds = {
       lines = { { id = "od_default", text = "Simple, pal: I look at you, I look at the challenger, and I write down whatever number makes me the most money. Klannoc thinks it's a science, and I let him think so." } },
       choices = {
         { text = "Do the fights ever get fixed?", next = "fixed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     fixed = {
       lines = { { id = "fi_default", text = "Fixed? On my island? Never, pal, never, not since the last time, and the last time was an accident, and the accident paid beautifully. Klannoc found out and threw my bookstand into the sea, so now I run a clean book and a bitter one." } },
       choices = {
         { text = "What did Klannoc say to you?", next = "fixed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fixed2 = {
@@ -296,7 +296,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "Sellswords, brawlers, a few old fighters who never got off the island, and Big Will, who's the main event and the main reason I can afford a boat. They each get a cut if they win, pal, so they don't hold back." } },
       choices = {
         { text = "Nobody seems to know where Big Will came from.", next = "will" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     will = {
@@ -305,7 +305,7 @@ P:NPC {
     },
     how = {
       lines = { { id = "ho_default", text = "Same way every goblin ends up anywhere, chum: I saw a crowd with nothing to bet on, and I fixed that. The Cartel took a little convincing, but blood sport has wonderful margins and nobody ever asks for a refund." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     myodds = {
       lines = {
@@ -314,7 +314,7 @@ P:NPC {
       },
       choices = {
         { text = "Put me down to win, Twiggy.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     klannoc = {
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "Maybe it is, to the fighters.", next = "klannoc2" },
         { text = "And to you it's about margins.", next = "klannoc2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     klannoc2 = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "Horde and Alliance at the same ringside?", next = "crowd2" },
         { text = "Northwatch soldiers betting on blood sport. Interesting.", next = "crowd2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crowd2 = {

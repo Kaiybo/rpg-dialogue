@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help Darkshire, my lord. Count on it.", next = "BACK", reply = "Then I'll count on it, shaman, and gladly. Darkshire has precious few friends it can count on these days.", fx = { align = { order = 1 } } },
         { text = "Stop waiting on Stormwind. Rule Darkshire yourself.", next = "BACK", reply = "I'd not insult my king by declaring myself his rival, however long he takes to answer. Darkshire is Stormwind's, and so am I.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we're square, my lord.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_ello_fail = {
@@ -332,7 +332,7 @@ P:NPC {
       choices = {
         { text = "Has the council ever thought of not asking Stormwind at all?", next = "op_watch" },
         { text = "What did the two lines say?", next = "letters_reply" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     letters_reply = {
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you spare any of them elsewhere?", next = "solomon" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "night_watch" } } },
       },
     },
     solomon = {
@@ -370,7 +370,7 @@ P:NPC {
         { id = "sp_default", text = "And we fight the dead alone. Tell Solomon I'm sorry, and then tell him to write to Stormwind, since they adore letters there." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { affinity = -1 } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = -1 } },
         { text = "That isn't the whole reason, is it, my lord?", tag = "Persuade", next = "solomon_whole",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PRIEST" }, { townStanding = { town = "darkshire", min = 30 } } } } },
           fail = { next = "solomon_stiff", fx = { affinity = -1 } } },
@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was he?", next = "council_ward" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council_ward = {
@@ -415,7 +415,7 @@ P:NPC {
       choices = {
         { text = "I'll make it right.", next = "BACK", reply = "Good, because Darkshire needs friends who make things right. Start with the abomination, if you would.", fx = { affinity = 2, align = { honor = 1 }, standing = { darkshire = 1 } } },
         { text = "It wasn't my doing, and I won't carry it.", next = "BACK", reply = "That's fair, and I'll not ask you to. But the town will remember who helped, whatever started it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     embalmer_heart = {
@@ -447,7 +447,7 @@ P:NPC {
       choices = {
         { text = "Then the graves need a priest more than ever.", next = "BACK", reply = "They do, and you'd be the first priest up there in years. Go carefully, because the knight doesn't care about your robes.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Those graves are better left alone now.", next = "BACK", reply = "Perhaps they are, and that's a grief in itself. The families who loved them can't even visit.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     noble = {
@@ -468,7 +468,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll report to her.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 }, learn = { "night_watch" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     solomon_whole = {
@@ -489,7 +489,7 @@ P:NPC {
       },
       choices = {
         { text = "As you say, my lord.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid = {

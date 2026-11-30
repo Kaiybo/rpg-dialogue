@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "I'll help keep the valley safe, Willem. Count on it.", next = "BACK", reply = "Good, and I'll put your name at the top of the bounty board. Start with the kobolds, they're closest.", fx = { align = { order = 1 } } },
         { text = "The valley can handle itself. I've places to be.", next = "BACK", reply = "It can't, friend, or I'd not be asking. Go on, then, and mind the wolves on your way out.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "Drive them back into the mine. The vineyard comes first.", next = "BACK", reply = "That's the job, and I'll chalk it on the stable door. Milly loses a row of vines every week they keep digging.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Leave them their candles and they'll stop digging. Fear makes them bold.", next = "BACK", reply = "Maybe they would, but they've had the Abbey's candles already. I'd rather they stopped digging under the vines.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "I'll thin the pack, for the Abbey's sake.", next = "BACK", reply = "The Abbey will be grateful, and so will the recruits. The sheep, too.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt them, but the bounty's mine.", next = "BACK", reply = "It's yours, fair and square, and I'll pay it gladly. Just bring me proof.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the kobolds without harming the vines, deputy.", next = "BACK", reply = "That's what I hoped, and Milly will thank you for it. Mind the vines.", fx = { align = { order = 1 } } },
         { text = "If a few vines burn, the kobolds burn with them.", next = "BACK", reply = "Milly would have your hide for that, and so would I. Find another way, if you please.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "I'll prove myself useful and keep what I carry leashed, deputy.", next = "BACK", reply = "That's all I ask, and I'll sleep a little easier for it. The Marshal will hear about it.", fx = { align = { light = 1 } } },
         { text = "Your trust doesn't matter. The Marshal's word is enough.", next = "BACK", reply = "It is, I suppose, and I'll not argue with him. Just mind the Abbey on your way past.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -293,7 +293,7 @@ P:NPC {
       choices = {
         { text = "Is there a bounty?", next = "BUSINESS", fx = { trait = { greedy = 1 } } },
         { text = "Weeks, and nobody's gone after him.", next = "garrick_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     garrick_why = {
@@ -303,7 +303,7 @@ P:NPC {
       choices = {
         { text = "Then I'm your patrol.", next = "BACK", reply = "Good, then I'll stop worrying about the north road. Report back when you can.", fx = { affinity = 2, align = { order = 1 }, standing = { northshire = 1 } } },
         { text = "I'm nobody's patrol, and I'm in it for the bounties.", next = "BACK", reply = "That's honest, and the bounties are real. Bring me proof and you'll get paid.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     valley = {
@@ -313,20 +313,20 @@ P:NPC {
       choices = {
         { text = "Tell me about Milly.", next = "valley_milly" },
         { text = "And Eagan?", next = "valley_eagan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     valley_milly = {
       lines = {
         { id = "vm_default", text = "She's a friend, and as stubborn as her vines. She'll tell you I'm stuck at this door and can't help her, and she's right, so I'm sending you." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     valley_eagan = {
       lines = {
         { id = "ve_default", text = "He says ten words a day and means all of them. He wants the wolves for the pot and the pelts for his wife's orders, so don't get between him and either." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     beat = {
       lines = {
@@ -360,13 +360,13 @@ P:NPC {
       lines = {
         { id = "wn_default", text = "That's the worst of it, isn't it? I don't know what I'd do if it were folk I knew under those bandanas. I hope I never find out." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2, opinion = { defias = "sympathetic" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 2, opinion = { defias = "sympathetic" } } } },
     },
     far = {
       lines = {
         { id = "f_default", text = "It takes anyone willing to defend their home and the Alliance; that's what the Marshal said, and the Alliance is yours as much as ours. Welcome to Northshire." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 

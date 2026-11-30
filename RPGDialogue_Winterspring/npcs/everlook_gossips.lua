@@ -53,15 +53,15 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Ha! I'm gonna quote you to Vizzie, and she's gonna pretend she don't care, and then she's gonna repeat it to everybody." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Too much compared to what, friend, freezin' to death or walkin' back to Felwood? Everything's got a price, and up here the price includes the walk you didn't take." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Now that's a businessman talkin'. Useful is what keeps the lights on, and the lights up here are very expensive." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     dd_yeti = {
       lines = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Just tell me, Harlo.", next = "felwood_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     felwood_tell = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she dangerous?", next = "felwood_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     felwood_danger = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Someone has to study the poison. Good for her.", next = "BACK", reply = "That's what I told my cousin, pal, because somebody's got to know what's in that muck before it crawls up here. Better a curious scholar than a surprised town.", fx = { align = { order = -1 } } },
         { text = "Some things shouldn't be meddled with.", next = "BACK", reply = "You sound like my mother, and she was right about most things, except the rocket. Still, I'd keep clear of anyone who smiles at a poisoned forest like that.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     camp = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not go and ask yourself?", next = "camp_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     camp_why = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "Fine, I'll go. Keep your delicate toes warm.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ears = {
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you sell what you hear?", next = "ears_sell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ears_sell = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Secrets should cost something. Charge for them.", next = "BACK", reply = "Don't you start, pal, I get enough of that at family dinners. The trouble is, once I put a price on a rumour, everybody stops tellin' me the good ones.", fx = { align = { honor = -1 } } },
         { text = "Good news should be free. Keep giving it.", next = "BACK", reply = "See, you get it! Gossip's like a fire in the inn, chum, because it's only worth anything if everybody gets to stand around it and warm up.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     everlook = {
@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "Who really runs Everlook, Harlo?", next = "op_ask" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
     xrogue = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "Deal.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "Doesn't that get lonely?", next = "w9_share2" },
         { text = "Maybe you could take Gogo with you.", next = "w9_share2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -329,7 +329,7 @@ P:NPC {
       lines = { { id = "w9_share2_d", text = "Gogo, in the hills! She'd want a carriage and a hot drink and someone to carry her coat, sweetie, and I love her for it, but no. I like it lonely out there, because the hills don't interrupt me, which is more than I can say for anybody in town." } },
       choices = {
         { text = "I won't interrupt, then.", next = "BACK", reply = "Oh, you're no trouble, sweetie. Now, where was I?" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trouble = {
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "You keep mentioning Donova Snowden.", next = "donova" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
     donova = {
@@ -347,7 +347,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and see her.", next = "donova_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     donova_go = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "If they can be saved, I'll try to save them.", next = "BACK", reply = "That's the spirit, and Donova will be glad of you, because she says each one saved is a cub that grows up remembering. Just keep your hands where their teeth can't reach.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they bite, they'll be put down.", next = "BACK", reply = "Hmph, well, you're not wrong that they bite, and I've got the scar to prove it. Only be sure it's really needed before you do it, because Donova will ask.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hills = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the best spot you've found?", next = "hills_spot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hills_spot = {
@@ -376,7 +376,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds worth the climb.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     goblin = {
@@ -384,7 +384,7 @@ P:NPC {
         { id = "go_default", text = "I know, I know, everyone says goblins only like gold and explosions, and I like those too, sweetie, especially the explosions. But you can't find the best ore veins from inside a shop, and once I got out there, I found I liked it better than the ore." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhunter = {
@@ -393,7 +393,7 @@ P:NPC {
       },
       choices = {
         { text = "You're not daft, Meggi.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

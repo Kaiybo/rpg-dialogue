@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll find them, Thomas. That's a promise.", next = "BACK", reply = "I'll hold you to that, and I'll be waiting at this bridge for whatever news you bring. Go carefully, because whatever took two soldiers won't think twice about you.", fx = { align = { order = 1 } } },
         { text = "They're probably dead. Don't hope too much.", next = "BACK", reply = "I know the odds as well as you do, but a man who stops hoping for his own soldiers has no business giving them orders. I'll keep hoping until somebody proves me wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "Then I'll look for your men and see what the river knows.", next = "BACK", reply = "If the river talks to you, then you hear more than I do. Ask it about Rolf and Malakai, and tell me what it says.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Men who go missing in the woods made their own choice.", next = "BACK", reply = "They went because I sent them, so their choice was mine. Don't put it on them, because I'll not let you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "I'll follow the tracks and find your men.", next = "BACK", reply = "Good, and you'll have better eyes for it than any guard I've got. Follow the prints to the water and see where they lead.", fx = { align = { honor = 1 } } },
         { text = "I'll follow them, but I'll not risk my beast.", next = "BACK", reply = "Your beast, your choice, and I'll not argue with it. Just look as far as you're willing, because every bit helps.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "I'll look for Rolf, guard. He deserves to come home.", next = "BACK", reply = "Thank you for that, I mean it. He's a good lad with a wife in Goldshire, and she's asked me about him every day since.", fx = { align = { honor = 1 } } },
         { text = "Rolf's likely dead. I'll look after myself first.", next = "BACK", reply = "Then we've nothing more to say, you and I. I'll find someone who still thinks my men are worth a look.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "You'd have done the same for me, guard. We fight together.", next = "BACK", reply = "That's true enough, and I'd not forget it. All the same, it does a guardsman's pride no good to be rescued by a robe.", fx = { align = { honor = 1 } } },
         { text = "Next time, stand behind me. I'll handle the wolves.", next = "BACK", reply = "You've a high opinion of yourself, friend, and I've been on this bridge long enough to know where that ends. Still, I'll not say no to the help.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll thin them out.", next = "BACK", fx = { affinity = 1, standing = { eastvale = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be held back?", next = "murlocs_held" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "murlocs_east" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "murlocs_east" } } },
       },
     },
     murlocs_held = {
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll be your handful.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 }, standing = { eastvale = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "murlocs_east" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "murlocs_east" } } },
       },
     },
 
@@ -327,7 +327,7 @@ P:NPC {
       lines = {
         { id = "aw_default", text = "Westfall gets nothing, and Gryan Stoutmantle holds it with farmers. Anyone heading west has my respect, and my pity." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "westfall", "people_militia" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "westfall", "people_militia" } } } },
     },
 
     farmhand = {
@@ -349,7 +349,7 @@ P:NPC {
     },
     warrior2 = {
       lines = { { id = "warrior2_l", text = "Either one's more than Stormwind has sent me. Keep your shield low, because the murlocs come in at the knees." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 

@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll help you, Jitters. You're safe now.", next = "BACK", reply = "Safe, you say, and I want to believe it so badly that it hurts. Stay a little while, will you, until the shaking stops?", fx = { align = { light = 1 } } },
         { text = "Get hold of yourself. Fear won't help.", next = "BACK", reply = "I know it won't, I know, I tell myself that every hour! It doesn't listen, though, and neither do my hands.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "What was her name?", next = "saw_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     saw_name = {
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "Then remember what she did.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you bury?", next = "hiding_book" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "worgen" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "worgen" } } },
       },
     },
     hiding_book = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Write it all down, Jitters. It helps.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "And the thing you pulled free?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mine_defias = {
@@ -257,7 +257,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you something.", next = "food_grual" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     food_grual = {
@@ -266,7 +266,7 @@ P:NPC {
         { id = "fg_done", when = { questDone = TODO_QUEST("Return to Jitters") },
           text = "You'd do it again? Grual's cakes, or anything Grual makes, really... I used to be proud, but it never once filled me up." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2, standing = { raven_hill = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 2, standing = { raven_hill = 1 } } } },
     },
 
     pray = {

@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "w5_boom_l", text = "A cluster of charges under a Venture Company shredder depot, with a forty percent margin for error, which is generous for me. It took out three shredders, a supply tent and about half of my eyebrows. Kaela said it was too much." } },
       choices = {
         { text = "Was it too much?", next = "w5_boom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_boom2 = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "A bit of excess saves the forest. It worked.", next = "BACK", reply = "Exactly! See, I keep telling Kaela, results matter. She just glares at me.", fx = { align = { order = -1 } } },
         { text = "Kaela's right. Big explosions hurt the forest too.", next = "BACK", reply = "Hm. That's a fair point. I'll recalibrate. Probably. With a slightly smaller margin.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     eaaaes = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "And the night elves? Do they like you?", next = "eaaaes_elves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     eaaaes_elves = {
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Can it, though?", next = "eaaaes_friend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     eaaaes_friend = {
@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "The forest should be left to the druids.", next = "BACK", reply = "The druids are doing their best, but they can't plant faster than a shredder can cut! A little engineering never hurt a forest that wasn't already on fire.", fx = { align = { order = 1 } } },
         { text = "If machines can help, use every one.", next = "BACK", reply = "Exactly, that's what I keep telling Kaela! Every machine has a good use in it somewhere, you just have to find the right lever.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "That is not reassuring.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would he think I'm lying?", next = "lomac_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lomac_why = {
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't say a word.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     eng_gx = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "Very sensible, Gaxim.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -292,14 +292,14 @@ P:NPC {
       lines = { { id = "w5_called_l", text = "Go, and gladly. Then I'd spend every night in Astranaar wondering what Gaxim had blown up. I've grown used to this valley. I've grown used to him, too, though I'll deny it if you repeat that." } },
       choices = {
         { text = "You'd miss Gaxim?", next = "w5_called2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w5_called2 = {
       lines = { { id = "w5_called2_l", text = "I'd miss the noise. The forest's been quiet a long time, the bad kind of quiet. Gaxim is the only living thing in this valley louder than the Venture Company's saws. When he's not blowing something up, I start to worry." } },
       choices = {
         { text = "Then I hope you're not called back too soon.", next = "BACK", reply = "So do I, though I wouldn't say it to my captain. Elune keep you, {class}." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     vale = {
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "It might heal, in time.", next = "vale_heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     vale_heal = {
@@ -317,7 +317,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we start with the fire spirits.", next = "vale_spirits" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     vale_spirits = {
@@ -328,7 +328,7 @@ P:NPC {
       choices = {
         { text = "Then hunt the goblins too. They earned it.", next = "BACK", reply = "They earned it, and I've been tempted more nights than I'd admit. But the Sentinels need me with the trees, not chasing torches.", fx = { align = { light = -1 } } },
         { text = "Mend the land first. Vengeance can wait.", next = "BACK", reply = "That's what I tell myself every morning, and I'm glad to hear it from someone else. The goblins will still be there when the saplings are standing.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "That's loyalty.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gaxim_k = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "His way works. Let him blast the goblins out.", next = "BACK", reply = "It works, and that's what frightens me about it. Fine, I'll let him blast, but I'll be standing well back.", fx = { align = { order = -1 } } },
         { text = "You should keep him on a short leash.", next = "BACK", reply = "A short leash on Gaxim? I'd need one made of mithril, and he'd only blow it up. I'll keep an eye on him, at least.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     treants = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bring you a sample.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     thenysil = {
@@ -375,7 +375,7 @@ P:NPC {
       choices = {
         { text = "Maybe they aren't enemies here.", next = "sunrock2" },
         { text = "The orcs still cut Ashenvale's trees.", next = "sunrock2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sunrock2 = {
@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "And on the other nights?", next = "elune2" },
         { text = "The new shoots are a good sign.", next = "elune2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     elune2 = {

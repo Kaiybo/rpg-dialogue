@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "Why go back and forth?", next = "discipline" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     discipline = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Why does a skipped meal worry you so much?", next = "meals_why" },
         { text = "Can't you go and fetch him yourself?", next = "meals_fetch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     meals_why = {
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "Some wounds don't close. That's no shame.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     meals_fetch = {
@@ -153,7 +153,7 @@ P:NPC {
       },
       choices = {
         { text = "A stranger bringing it is less embarrassing, then.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -165,7 +165,7 @@ P:NPC {
       choices = {
         { text = "Were you a warrior once?", next = "work_war" },
         { text = "It's honest work. That counts.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     work_war = {
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde needs both kinds. Thrall is right.", next = "work_horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     work_horde = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Behind Grommash Hold? Under the Warchief's own walls?", next = "game_hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     game_hold = {
@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to see that game.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -227,14 +227,14 @@ P:NPC {
       },
       choices = {
         { text = "Save me some.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     after_worry = {
       lines = {
         { id = "aw_default", text = "Stop worrying? I'm his father, so I'll worry until one of us is in the ground. But it's a smaller worry now, and you made it smaller, and I won't forget that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     -- Who the player is

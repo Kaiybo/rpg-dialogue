@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "Kind, and impossible: the wards are keyed to the Six and their circles, and a stranger's mana would only snag on them like a second thread. What I need from a mage is your eyes, so tell me what you feel from the ley lines here, because those of us inside are too close to judge." } },
       choices = {
         { text = "It pulls upward, toward the top of the Citadel.", next = "m_wards2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     m_wards2 = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go in and face it.", next = "BACK", reply = "Good. Go armored, keep a gem in your pocket, and don't let anything in the streets talk you into a duel.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your city's power isn't mine to risk.", next = "BACK", reply = "Fair. It isn't, and I've no right to ask. I'm asking anyway, because nobody else will.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     m_forsaken = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "I'll help, for the students inside, not for you.", next = "BACK", reply = "That's more than fair, and more than we gave you. Thank you.", fx = { align = { light = 1 } } },
         { text = "Let your city burn as mine did.", next = "BACK", reply = "Then go, and I won't blame you for it. But you came to this lake for some reason, and I don't think it was to watch.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     m_hordemage = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "I'll help because it's right, whatever banner I fly.", next = "BACK", reply = "Then you're better than half the Six. Don't tell them I said so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll help because the Horde profits by it.", next = "BACK", reply = "Honest, at least. The Kirin Tor have done worse things for less honest reasons.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     outbreak = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "What caused the crash?", next = "cause" },
         { text = "Why not just open the gates?", next = "wards" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     cause = {
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Then someone should go up there.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wards = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "What quieter ways?", next = "sewers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sewers = {
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Not the grandest entrance.", next = "sewers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sewers2 = {
@@ -157,7 +157,7 @@ P:NPC {
       choices = {
         { text = "We'll keep it. You have my word.", next = "BACK", reply = "Your word, from a Horde adventurer in my ruins. Strange times, but I'll take it, and I'll remember it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We'll keep it as long as it serves us.", next = "BACK", reply = "Then we understand each other perfectly, and I'll keep it for exactly as long as it serves me too.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     jacques = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "He was very convincing.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     after = {
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is Celindra?", next = "celindra" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     celindra = {
@@ -183,7 +183,7 @@ P:NPC {
         { id = "ce_default", text = "A colleague in the Violet Citadel, and one of the few there who'll listen to sense when the council won't. She knew what I was doing out here and said nothing, which in Dalaran is very nearly a declaration of friendship." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     image = {
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you feel what I do?", next = "image2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     image2 = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "I wouldn't dream of it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "No. Your city comes before your council's pride.", next = "BACK", reply = "You sound like my own conscience, and it's been saying the same for months. I'll carry that, whatever comes.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Orders exist for a reason. You should have obeyed.", next = "BACK", reply = "I did obey, and look where obedience has left me, an image guarding a broken door. Perhaps you're right, but I doubt it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     horde = {
@@ -226,7 +226,7 @@ P:NPC {
         { text = "I will be honest. We want what your city knows.", next = "BACK", reply = "Honesty, at last, and from the Horde of all places. Then we both know what we're bargaining over.", fx = { align = { honor = 1 } } },
         { text = "The Horde's reasons are the Horde's business, Archmage.", next = "BACK", reply = "Then keep them, and I'll keep mine. We needn't like each other to be useful to each other.", fx = { align = { honor = -1 } } },
         { text = "I'm here to help. A broken Dalaran helps no one.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     remnants = {
@@ -235,7 +235,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll thin them out.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     skyborne = {
@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd be glad to tell you, Archmage.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
   },

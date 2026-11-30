@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "What do you tell them?", next = "w9_eve2" },
         { text = "Only one mug of ale?", next = "w9_eve2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "w9_eve2_d", text = "That the Light's watched over worse places than this, an' that they've a priest who stays up all night anyway, so they may as well sleep. Most of 'em do, eventually, an' I sit by the fire an' listen to the mountain rumble till dawn." } },
       choices = {
         { text = "They're lucky to have you.", next = "BACK", reply = "I'm lucky to have them, an' I tell the Light so every night." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dig = {
@@ -104,23 +104,23 @@ P:NPC {
       choices = {
         { text = "Some ruins should stay buried.", next = "BACK", reply = "Maybe so, but I'd rather know what's under my feet than guess. Ignorance never saved a dwarf yet.", fx = { align = { order = 1 } } },
         { text = "Dig it all up. History belongs to Ironforge.", next = "BACK", reply = "That's the League talkin', an' I'll not argue wi' ye. Just mind ye don't dig up a dragon.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     faith = {
       lines = { { id = "f_default", text = "Same as anywhere, one prayer at a time. When a lad comes in wi' burns from Blackrock Mountain an' walks out again on his own feet, I don't need a sermon to tell me the Light's still here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     steppes = {
       lines = { { id = "s_default", text = "Dead an' burnin', aye, ever since the Dark Irons called up Ragnaros an' the mountain split open. Morgan's Vigil holds the east, an' we hold this wee corner, an' the rest belongs to the orcs an' the flame." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xlead = {
       lines = {
         { id = "xxlead_0", text = "The League sends a leader, but out here it's the diggers who decide where to dig an' the priests who decide when to stop. We argue about it every night, cheerfully enough." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdragons = {
@@ -128,7 +128,7 @@ P:NPC {
         { id = "xxdragons_0", text = "Twice, from above, wi' fire. We lost a tent an' a good mule, an' two diggers were burned badly. I've seen dragon-fire wounds that wouldnae heal for weeks." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdark = {
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Was it right for him to go alone?", next = "yright" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yright = {
@@ -165,7 +165,7 @@ P:NPC {
         { id = "yexpedi_ypray_v0", when = { class = "PRIEST" }, text = "For the diggers, for the dead, an' for the Dark Irons, quietly. Ye're a priest yerself, so ye'll know. The ones who turned from the Light need it most." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },
@@ -265,7 +265,7 @@ P:NPC {
       choices = {
         { text = "Which notch is your favourite?", next = "w9_staff2" },
         { text = "That's a great many roads.", next = "w9_staff2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -273,14 +273,14 @@ P:NPC {
       lines = { { id = "w9_staff2_d", text = "The small one near the top, for the road to Moonglade, where I first saw kaldorei and tauren dancing under the same moon. Every road teaches something, and that one taught me that the world is wider and kinder than a young walker believes." } },
       choices = {
         { text = "I'll remember that, Elder.", next = "BACK", reply = "Then my staff has done its work. Walk well, {class}." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     life = {
       lines = { { id = "l_default", text = "I walked at dawn and slept at dusk, and I saw more of this world than most of my people ever will. I saw these Steppes green, before the Dark Iron fire burned them, and I grieve for them still." } },
       choices = {
         { text = "And what holds you here now?", next = "holds" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     holds = {
@@ -294,7 +294,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It is the turning of the year under the full moon, when every people honours its elders. The living give us their respect, and we give them a little luck and the coin of our line." } },
       choices = {
         { text = "Why do the elders gather in Moonglade?", next = "moonglade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     moonglade = {
@@ -319,7 +319,7 @@ P:NPC {
         { id = "yelderd_yroad_v0", when = { race = "Dwarf" }, text = "A road through the Searing Gorge, before it burned, with a dwarf trader of your people. He taught me a drinking song. Perhaps you know it. I remember only the tune." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ywhy = {
@@ -328,7 +328,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there beauty in ruin?", next = "yruin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     yruin = {

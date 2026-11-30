@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "vi_default", text = "Blood, mon, for de dark gods dey pray to on dis hill. An old chieftain's blood be worth more to dem dan a young warrior's, or so deir priestess believe." } },
       choices = {
         { text = "How have you held out so long?", next = "vile_hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     vile_hold = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Mocking your captors? That's brave, Elder.", next = "BACK", reply = "Brave, or too old to be scared anymore, mon. Either way, de knife stay dull, an' I stay breathin'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Clever. I'd have lied to them, promised them anything.", next = "BACK", reply = "Promise dem anything, an' dey keep you longer to get it. No, mon, rude stories be de better way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Why do they hate you so much?", next = "tribe_hate" },
         { text = "Why do the Revantusk stand with the Horde?", next = "horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tribe_hate = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Loyalty through defeat is worth more than victory.", next = "BACK", reply = "Ya, it be, mon, an' de Revantusk remember who stood an' who ran. Dat be why we still here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The others weren't wrong to look after themselves.", next = "BACK", reply = "Maybe not, mon, an' maybe dey still livin' where we be dyin'. But I sleep better, an' dat count for somethin'.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "revantusk" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "revantusk" } } },
       },
     },
 
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "When I be young an' my tusks be sharp, yes. De Amani joined de orcs to burn de elves, an' de Revantusk went with dem, an' we came back with fewer warriors every season." } },
       choices = {
         { text = "Do you regret it?", next = "war_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     war_regret = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "The old Horde did terrible things. You should regret more.", next = "BACK", reply = "Maybe I should, an' maybe I do, on de long nights. But I don't regret de orcs, mon, an' dat be my answer.", fx = { align = { light = 1 } } },
         { text = "War is war. Nobody walks out of it clean.", next = "BACK", reply = "Ya, nobody, mon. I came out with blood on me hands an' a few friends still beside me, an' dat be more dan most.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "Course she be. She have a spear an' a temper an' a whole village to run, an' she still be countin' de nights I been gone, I know it." } },
       choices = {
         { text = "She's sworn blood on every Vilebranch for this.", next = "mate_blood" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mate_blood = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "She's right. The Vilebranch have to pay.", next = "BACK", reply = "She be right, mon, an' she always be right, dat be de trouble. I'll get her de Vilebranch, if I must.", fx = { align = { light = -1 } } },
         { text = "Go home and rest, Elder. Vengeance can wait.", next = "BACK", reply = "Ya, dat be what I want too, mon. Tell de Primal dat, an' see what she do to you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "When Thrall freed de orcs, we sent runners to him, an' he answered. Friendship an' help both ways, he said, an' so far he kept his word better dan most chiefs I knew." } },
       choices = {
         { text = "Thrall honours his word. That's the new Horde.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -159,7 +159,7 @@ P:NPC {
       choices = {
         { text = "Maybe there's room for peace with the Wildhammer.", next = "BACK", reply = "Room, maybe, mon, but de dwarves got to make some too. I'll throw one less spear, if dey throw one less stone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Old enemies stay enemies. That's just how it is.", next = "BACK", reply = "Ya, dat be de way, mon, and it been de way since before de Horde. Me grandfather threw spears at Wildhammer, an' his grandfather too, an' I don't see de dwarves tryin' to change it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "hx_default", text = "De Vile Priestess Hexx, an' she sing to her gods every night at de top of dese stairs, loud enough to wake de dead, which be maybe de point. She come to look at me sometimes, de way you look at a pig before de feast." } },
       choices = {
         { text = "She won't get the chance. I'll see to her.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you find the feathers?", next = "w2_fletch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_fletch2 = {
@@ -223,7 +223,7 @@ P:NPC {
         { id = "w2_fletch2_l", text = "On de shore under the cliffs, where the birds fly over. Some nights a whole gryphon fall there, shot by somebody, an' I take the feathers an' leave the rest for the crabs. The dwarves would not like dat, so you don't tell dem." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     village = {
@@ -234,7 +234,7 @@ P:NPC {
         { text = "Arrows should be sold straight, true and at a fair price.", next = "BACK", reply = "Dat be de only way Renn'az sell dem, mon. A bent arrow get a troll killed.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the bent arrows to whoever's too green to notice.", next = "BACK", reply = "Den dey miss de Vilebranch, an' de Vilebranch don't miss dem. Not on Renn'az's conscience.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "And the mystic?", next = "village_mystic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     village_mystic = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the village should heed her.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     game = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "Markhor leads the hunts?", next = "game_markhor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     game_markhor = {
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "A careful teacher saves you arrows.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhunter = {
@@ -270,7 +270,7 @@ P:NPC {
       },
       choices = {
         { text = "Both kinds, then. Show me.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhorde = {
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde stands by its own.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "Not so often since dey took Elder Torntusk, because dey know his mate, de Primal, be waitin' for dem. But dey come at night when dey come, so I keep a quiver by my bed." } },
       choices = {
         { text = "Should the village strike first?", next = "raids_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     raids_stance = {
@@ -319,7 +319,7 @@ P:NPC {
       choices = {
         { text = "Strike first. Waiting only invites another raid.", next = "BACK", reply = "Ya, de Primal say de same, an' de arrows sell themselves when she do. Strike first, mon.", fx = { align = { order = -1 } } },
         { text = "Hold the walls. A tribe this small can't spend warriors.", next = "BACK", reply = "Dat be sense, mon, an' de Primal don't always like sense. I'll tell her you said it, not me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "wo_default", text = "From the trees by de shore, where the Wildhammer don't fly so low. Feathers from the owls, when the hunters bring dem, an' from the seagulls when they don't." } },
       choices = {
         { text = "Seagull feathers. I'll take your word they fly true.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -335,7 +335,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Dey fly over, we shoot at dem, dey fly higher. It be a game, mostly, until somebody hit somebody, an' den it be a war again for a while." } },
       choices = {
         { text = "Should the Revantusk make peace with them?", next = "wild_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wild_stance = {
@@ -344,7 +344,7 @@ P:NPC {
       choices = {
         { text = "Peace would save Revantusk lives. It's worth a try.", next = "BACK", reply = "Worth tryin', maybe, but de Primal hit harder dan you think. I'll keep me arrows, just in case.", fx = { align = { light = 1 } } },
         { text = "The dwarves are enemies. Keep shooting.", next = "BACK", reply = "Ya, keep shootin', mon, an' keep buyin' from Renn'az. Dat be good for everybody but de dwarves.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "What did the worgen teach you?", next = "w3_worgen" },
         { text = "Charles taught me the same lesson.", next = "BACK", when = { class = "ROGUE" }, reply = "Then you'll know why I haven't moved in an hour. Don't fidget now; you'll shame us both." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w3_worgen = {
@@ -101,14 +101,14 @@ P:NPC {
       lines = { { id = "co_default", text = "Smithers, Thatcher, Hendricks, a few more, and the Lord Mayor, Morrison, who never stops talking. They're Arugal's puppets, and they keep the rest of Pyrewood in line for him." } },
       choices = {
         { text = "I'd guess they're cursed too.", next = "council_curse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     council_curse = {
       lines = { { id = "cc_default", text = "Every soul in this village is cursed, as far as I can tell, but the Council still think they're in charge of something. Fear does that to people, and they're more afraid of Arugal than they are of us." } },
       choices = {
         { text = "They'll be more afraid of us soon.", next = "council_fear" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     council_fear = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Then it's a mercy to end it quickly.", next = "BACK", reply = "Quickly, yes, and without speeches. The Dark Lady prefers her mercy brief and her villages empty.", fx = { align = { light = 1 } } },
         { text = "Mercy doesn't come into it. They chose Arugal.", next = "BACK", reply = "They did, every one of them, when they barred their doors to us and opened them to him. I'll waste no tears on Pyrewood.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "ar_default", text = "A Dalaran wizard who called something into Silverpine that he couldn't put back. He calls the worgen his children and sits in Shadowfang Keep, on the hill, while his children do the work." } },
       choices = {
         { text = "Will they really turn on him?", next = "arugal_turn" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "worgen" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "worgen" } } },
       },
     },
     arugal_turn = {
@@ -140,14 +140,14 @@ P:NPC {
       lines = { { id = "wa_default", text = "Long enough to know which boards creak and which villagers bolt their shutters early. A deathstalker doesn't get tired, so waiting costs me nothing but patience, and I've plenty of that." } },
       choices = {
         { text = "This place must change after dark.", next = "waiting_dark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     waiting_dark = {
       lines = { { id = "wd_default", text = "The lamps go out, the doors stay shut, and then the howling starts somewhere inside the houses. I sit very still up here, and so far nobody's thought to look in the town hall." } },
       choices = {
         { text = "That's a brave place to sit.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       lines = { { id = "yo_default", text = "Rane Yorick watches Pyrewood from the outside, and I watch it from the inside, and between us there isn't much the village does that the Sepulcher doesn't hear. She'll want a report from you too, so don't be stingy with it." } },
       choices = {
         { text = "I'll tell her what I see.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -163,7 +163,7 @@ P:NPC {
       lines = { { id = "rg_default", text = "Then here's your lesson for the night: the best place to hide is the one your enemy thinks is theirs. They walk in tired and careless, and you're already standing behind the door." } },
       choices = {
         { text = "I'll remember it.", next = "BACK", fx = { affinity = 2, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

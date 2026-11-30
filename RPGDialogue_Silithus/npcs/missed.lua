@@ -68,11 +68,11 @@ P:NPC {
 
     gt_arcane = {
       lines = { { id = "gt_arcane_l", text = "I tried that first, naturally! The trouble is that the silithid tunnels drink up stray magic like sand drinks water, so a blast that would level a tower here barely scorches the walls. Powder doesn't care what the hive thinks of it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     gt_gnomer = {
       lines = { { id = "gt_gnomer_l", text = "By way of Ironforge, like the rest of us who got out. I'd rather not dwell on it, if you don't mind, because I left a perfectly good workshop down there with the radiation and the troggs." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Did anyone get hurt?", next = "w9_boom2" },
         { text = "You moved a dune?", next = "w9_boom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "w9_boom2_d", text = "Only my eyebrows and the dignity of a passing scorpid, both of which grew back. The Captain asked me to write a report, and I wrote fourteen pages, and he read the first line and asked if I could move the next dune somewhere useful." } },
       choices = {
         { text = "Can you?", next = "BACK", reply = "Given enough powder? Anywhere you like, more or less." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     collapse = {
@@ -246,7 +246,7 @@ P:NPC {
       choices = {
         { text = "How many beads are there?", next = "w9_count2" },
         { text = "That's clever.", next = "w9_count2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -254,7 +254,7 @@ P:NPC {
       lines = { { id = "w9_count2_d", text = "Seven, and there were none when I came here. Commander Mar'alith will want to know what each one means, and I will have to tell him that I only know they were tall, and quiet, and that the drones made way for them." } },
       choices = {
         { text = "Seven is enough to worry about.", next = "BACK", reply = "It is. Carry that to the Hold if you go, and say it plainly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     seen = {
@@ -281,7 +281,7 @@ P:NPC {
         { id = "y_home_d", text = "Auberdine, on the Darkshore coast, where the sea is cold and the trees grow right down to the sand. I joined the Circle to protect those woods, and they sent me to the one place in Kalimdor with no trees at all." },
         { id = "y_home_ne", when = { race = "NightElf" }, text = "Auberdine, sister, or brother, as you may know it yourself. Cold sea and trees to the shore. I joined the Circle for those woods, and they sent me here, where no tree has ever grown." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     y_fear = {
       lines = { { id = "y_fear_d", text = "The silence after a patrol passes. The hive is never truly quiet, so when it falls still, something larger is moving. I have felt that stillness twice, and both times I did not breathe until it ended." } },
@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "What do you do between columns?", next = "w9_time2" },
         { text = "You've lost track of days?", next = "w9_time2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -403,7 +403,7 @@ P:NPC {
       lines = { { id = "w9_time2_d", text = "Sleep, a little, in the shadow by the wall, and draw maps of the chambers I have seen. The maps are the only thing I will be proud of when I leave, and I mean to give them to the Circle and never look at them again." } },
       choices = {
         { text = "The Circle will be grateful.", next = "BACK", reply = "The Circle will file them. Gratitude is for the living." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     different = {

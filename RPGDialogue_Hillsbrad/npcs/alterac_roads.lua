@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Then watch over them, my lord. They'd be glad of a patron.", next = "BACK", reply = "They'd be glad of one until they learned what a patron of this house expects in return. Still, I'll keep an eye on them, quietly, as I do on everyone worth watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My friend answers to no guild, my lord, and neither do I.", next = "BACK", reply = "Nobody does, until the day they need a friend in a dark place. When that day comes, you'll remember where my door is.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Honour works in the open, my lord, or not at all.", next = "BACK", reply = "Then honour is a luxury of men who never had to clean up after a traitor king. I admire it, truly, from a safe distance.", fx = { align = { honor = 1 } } },
         { text = "Sometimes honour needs a knife in the dark.", next = "BACK", reply = "You understand Alterac better than most knights ever did. The Perenoldes were not undone by a charge across an open field.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "The Light sees all work, my lord, even yours.", next = "BACK", reply = "I'm sure it does, and I'm sure it has its opinions. So far it has kept them to itself, which I count as a professional courtesy.", fx = { align = { light = 1 } } },
         { text = "Some work is best kept out of the Light's sight.", next = "BACK", reply = "A sentiment I'd expect from my own people, not from a servant of the Light. You surprise me, and I am rarely surprised.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhcast = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "I'll face their casters openly, and let the Syndicate see who came.", next = "BACK", reply = "Then they'll certainly see you, and so will their archers. I hope your announcement is worth what it costs.", fx = { align = { honor = 1 } } },
         { text = "I'll strike their casters from behind. They've earned nothing better.", next = "BACK", reply = "They haven't, and a knife in the back is a fitting end for men who hide behind hirelings. You think like one of mine.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhsham = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Then whatever they tell me here, I'll keep in confidence, my lord.", next = "BACK", reply = "Discretion becomes a shaman, I think. The spirits of these hills have kept my secrets for years, and I'd hate for them to start gossiping now.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets are currency. I'd sell what the spirits tell me.", next = "BACK", reply = "Then you'll find a ready buyer in this house, and a very unforgiving one if the goods turn out to be counterfeit.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "A true guardian shouldn't need to hide.", next = "BACK", reply = "Perhaps not, but the guardians who stood in the open in Alterac were cut down by their own king. I'll keep to the trees, thank you.", fx = { align = { honor = 1 } } },
         { text = "An unseen guardian is the best kind.", next = "BACK", reply = "Exactly so, and the forest has never once complained. You understand my house better than most who walk through it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -410,7 +410,7 @@ P:NPC {
       choices = {
         { text = "These hills should be cleared and brought back under Dalaran's law.", next = "BACK", reply = "Brought back under Dalaran's law is a heavier phrase than it sounds, and the Syndicate would call it an invasion. Still, I'd welcome the help.", fx = { align = { order = 1 } } },
         { text = "Let the hills run wild. Dalaran has meddled enough.", next = "BACK", reply = "Meddled enough, have we? You may be right, though I'd rather the ogres meddled less as well.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "Then trust each other now, Archmage, while there's still time.", next = "BACK", reply = "You're right, and I've said much the same to Lord Uther's successors, with very little result. Perhaps hearing it from someone else will help.", fx = { align = { order = 1 } } },
         { text = "Councils fail. People stop plagues, not orders.", next = "BACK", reply = "A blunt way of putting it, and not an entirely wrong one. The people who stopped it were not, I'll admit, sitting on councils.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -428,7 +428,7 @@ P:NPC {
       choices = {
         { text = "The fallen deserve the Light's peace, whatever school they followed.", next = "BACK", reply = "Thank you for saying so. A good many of my colleagues would argue it, but I find I agree with you more each year.", fx = { align = { light = 1 } } },
         { text = "Spells first, prayers after. The dead must be stopped.", next = "BACK", reply = "Spoken like someone who has stood on a wall with the dead coming up it. You're right, of course, though I still say the prayers afterward.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -592,7 +592,7 @@ P:NPC {
       choices = {
         { text = "The Light is wiser, and it will see you free.", next = "BACK", reply = "You are kind, for a holy one. I will believe it when the chains are on the ground and the Light is standing over them.", fx = { align = { light = 1 } } },
         { text = "The Light hears everyone. That's why I don't trust it.", next = "BACK", reply = "Then we agree on something. I trust my axe, which never prayed for anything and never lost at dice.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -601,7 +601,7 @@ P:NPC {
       choices = {
         { text = "Take your revenge. They've earned every bit of it.", next = "BACK", reply = "Every bit, and I will count them out one by one. You understand an orc's heart, stranger.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Get home safe first. Revenge will keep.", next = "BACK", reply = "You speak like a shaman, and perhaps you're right. But a man who forgets his chains is a man who wears them again.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -631,7 +631,7 @@ P:NPC {
       choices = {
         { text = "Point him out to me, brother. I'll face him openly.", next = "BACK", reply = "Gladly. He wears a grey hood and talks softly, and I want to watch his face when he sees who is coming for him.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll catch him asleep. He's earned no fair fight.", next = "BACK", reply = "He hasn't, and I will not weep if he never wakes. Let him learn what it is to be questioned in the dark.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhrogue = {
@@ -640,7 +640,7 @@ P:NPC {
       choices = {
         { text = "I'll take the key, but I'll fight the guard to his face.", next = "BACK", reply = "You fight like an orc should. Take the key, and leave the guard knowing who beat him.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll take the key and leave nobody awake to raise an alarm.", next = "BACK", reply = "Quiet, then, and quick. I have no love for these guards, and none of them ever woke me gently.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhsham = {
@@ -649,7 +649,7 @@ P:NPC {
       choices = {
         { text = "Then walk out with your head high, and let the Syndicate see it.", next = "BACK", reply = "Yes, high and slow, so every one of them sees an orc leave on his own feet. Thrall would want it that way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Freedom's enough. We slip out quietly, before anyone notices.", next = "BACK", reply = "Freedom is enough, you're right, and I can boast about it later. Lead the way, and I'll keep my mouth shut until the trees.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -719,7 +719,7 @@ P:NPC {
       },
       choices = {
         { text = "Let them dig forever, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     krusk = {
@@ -771,7 +771,7 @@ P:NPC {
       choices = {
         { text = "Still trying to find?", next = "w3_third" },
         { text = "That's a brave way to do alchemy.", next = "BACK", reply = "It's the only way. A man who only brews what he's sure of brews nothing worth having." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_third = {
@@ -790,7 +790,7 @@ P:NPC {
         { text = "Let the Southshore folk buy a mislabelled tonic. Serves them right.", next = "BACK", reply = "A tidy thought, but a poison that kills the wrong man is merely a mistake. I don't make mistakes on purpose.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Keep your poison. The Light is all the edge I need.", next = "BACK", reply = "Then go with your Light, and may it hold back Southshore's pikes for you. I'll keep a vial on the shelf, in case it doesn't.", fx = { align = { honor = 1 } } },
         { text = "Whatever holds Tarren Mill. I'll take the poison.", next = "BACK", reply = "Practical, and I like that in a customer. The Light can keep its opinions; I'll keep the stoppers tight.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -820,7 +820,7 @@ P:NPC {
       choices = {
         { text = "Oils, fine, but I won't feed beasts to a plague.", next = "BACK", reply = "Oils it is, then, and I'll keep the venom for Lydon. Your beasts are safe from my shelf, at least.", fx = { align = { light = 1 } } },
         { text = "If it serves the Dark Lady's plague, take whatever I bring.", next = "BACK", reply = "Generous of you, and the Society will be pleased. Bring it in sealed jars, if you'd be so kind; I've lost one assistant already.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -829,7 +829,7 @@ P:NPC {
       choices = {
         { text = "I'll help, if it serves the Dark Lady's soldiers first.", next = "BACK", reply = "The soldiers come first, and so do the flasks that keep them standing. I'll take any help that saves my silverleaf.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Brew what you like. The Society's rules needn't bind you.", next = "BACK", reply = "Says you, who doesn't have to answer to Faranell. I'll brew what I like, quietly, and smile at the inspectors.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -838,7 +838,7 @@ P:NPC {
       choices = {
         { text = "Then I'll ask the spirits to undo whatever harm you brew.", next = "BACK", reply = "Then we'll spend a long while undoing each other's work, I expect. At least neither of us will be bored.", fx = { align = { light = 1 } } },
         { text = "An herb is an herb. Use it however the war needs.", next = "BACK", reply = "An herb is an herb, and you'd make a fine apothecary with that attitude. Bring me any you find; I'll find a use for them.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -904,7 +904,7 @@ P:NPC {
       choices = {
         { text = "Making weapons of sickness is beneath an alchemist.", next = "BACK", reply = "Beneath an alchemist, perhaps, but not beneath the Society, as Lydon would tell you happily. I'll stick to my tonics and leave the matter to him.", fx = { align = { light = 1 } } },
         { text = "War is war. A good poison saves soldiers.", next = "BACK", reply = "So the Society tells me, and I don't argue with the Society. I'll keep the tonics coming for those soldiers either way.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lydon = {

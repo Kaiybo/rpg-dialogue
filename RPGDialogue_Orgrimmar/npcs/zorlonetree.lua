@@ -45,7 +45,7 @@ P:NPC {
     },
     w2thrall2 = {
       lines = { { id = "w2th2_default", text = "Often, and he does not always heed them, which is as it should be. A warchief who obeys every whisper is a puppet, and Thrall weighs what I tell him against what his people need. I would not have it otherwise." } },
-      choices = { { text = "That is a wise balance.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That is a wise balance.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     hu_view = {
       lines = {
@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "What held you, then?", next = "hu_stance" },
         { text = "That sickness was called the lethargy, wasn't it?", next = "BACK", reply = "It was, and the humans gave it the name, as they give everything a name. We had no word for it, only a silence where the spirits used to be.", fx = { learn = { "humans" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "Then the healing matters more than vengeance.", next = "BACK", reply = "It does, and the spirits answer those who think so. Go gently through Stonetalon, and you'll hear them answer you.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "They still built the camps. I won't excuse that.", next = "BACK", reply = "Nor should you, young one, and I don't. I only ask you to remember who was sick, and who merely held the key.", fx = { align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Knowing them may yet save lives.", next = "BACK", reply = "They may, and that is the hope I carry into every council. A heart understood is a war that may never need fighting.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their hearts don't matter. Their walls do.", next = "BACK", reply = "Walls fall, and hearts remain, young one. Learn both, and you'll see further than most warriors ever do.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theramore = {
@@ -145,14 +145,14 @@ P:NPC {
       lines = { { id = "fs_default", text = "We listen, mostly, and we tell the Warchief what we hear, even when he would rather not. A far seer who only says pleasant things has stopped listening." } },
       choices = {
         { text = "That can't make you popular in this hall.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     listen = {
       lines = { { id = "li_default", text = "Be quiet longer than feels right, and then a little longer. The spirits speak softly to those who only want something from them, and clearly to those who simply want to know them." } },
       choices = {
         { text = "I'll practice the quiet, Far Seer.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

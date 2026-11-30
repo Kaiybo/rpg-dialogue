@@ -44,13 +44,13 @@ P:NPC {
       lines = {
         { id = "opbh_default", text = "How brave, and how short-lived. Do give my regards to the marshal at the Vigil when you run back to him, and tell him the mountain heard you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_bf_respect = {
       lines = {
         { id = "opbr_default", text = "Now that is an answer worth the walk. Remember it when you are next in Morgan's Vigil, and see how much respect they show you for it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xwarcl = {
       big = true,
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "The green dragons guard the Dream well. I won't hear them mocked.", next = "BACK", reply = "Loyal to your sleeping masters, then, how touching. They will not wake to thank you for it, druid.", fx = { align = { order = 1 } } },
         { text = "Perhaps they sleep too much. I'll keep my own counsel, Cyrus.", next = "BACK", reply = "Your own counsel, yes, which is a better master than a sleeper. Perhaps you are not as foolish as the rest of your Circle.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhsham = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "The elements serve no master, dragon. Not even yours.", next = "BACK", reply = "Brave words, little one, and the earth has heard braver from shamans now buried beneath it. We shall see whom it obeys when it is asked.", fx = { align = { honor = 1 } } },
         { text = "Then perhaps your Flight and I could come to terms.", next = "BACK", reply = "Terms? Mortals always want terms when they glimpse the size of what they face. Bring me something useful first, and then we shall discuss them.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "wl_default", text = "You would like a name to carry back to your little marshal, wouldn't you? I will give you nothing of the sort, and you will thank me for the restraint someday." } },
       choices = {
         { text = "It was worth asking.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     who_orcs = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "And what of your masters? Should I fear them too?", next = "op_blackflight" },
         { text = "You are very free with your secrets.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -182,7 +182,7 @@ P:NPC {
     want_where = {
       lines = { { id = "ww_default", fx = { learn = { "blackrock_depths" } },
         text = "In the Depths of Blackrock, where a giant made of pure flame stands guard over the Dark Irons. Kill it, catch its inner fire in the molt before it gutters out, and bring it to me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     devour = {
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "So has the Light, dragon.", next = "BACK", reply = "And still it has not won, priest, which tells you something about its patience. Go on, then, and keep your little candle lit.", fx = { align = { light = 2 }, affinity = -1 } },
         { text = "You might be right. The dark does seem to keep winning.", next = "BACK", reply = "It does, and you are wiser for noticing. Remember that when the candle in your hand starts to gutter.", fx = { align = { light = -2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     k_lock = {

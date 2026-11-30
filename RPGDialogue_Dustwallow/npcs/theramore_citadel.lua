@@ -74,7 +74,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust your soldiers?", next = "hendel_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hendel_trust = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Watch them all. Better safe than betrayed.", next = "BACK", reply = "Safe is a hard thing to be on this isle, and I'll do it if I must. I only hope the men forgive me for it when this is over.", fx = { align = { order = 1 } } },
         { text = "Trust your men. Suspicion does more harm.", next = "BACK", reply = "I want to, and most days I do. But if Hendel's gone over and I'm wrong about my men, it's Jaina who'll pay for my trust.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -91,14 +91,14 @@ P:NPC {
       lines = { { id = "th_default", text = "The Stonemaul ogres in the marsh, the black dragonspawn in the south, the Grimtotem on the road west, and whoever burned the Shady Rest Inn. I'd add the marsh itself, which has killed more of my soldiers than all the rest put together." } },
       choices = {
         { text = "The marsh kills soldiers?", next = "threats_marsh" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     threats_marsh = {
       lines = { { id = "tm_default", text = "Fever, crocolisks, bad water and worse footing. A soldier who survived the Third War steps off a path in the fog and we find his helmet a week later. Tell your friends to stay on the road." } },
       choices = {
         { text = "I'll keep to the road.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "de_default", text = "Too often, lately. Men slip away from the towers and don't come back, and I hear they're gathering out at the old ruins in the marsh. Captain Vimes takes those reports; I sign them, and I don't enjoy it." } },
       choices = {
         { text = "Why do they desert?", next = "deserters_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     deserters_why = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "My opinion is that the Lady made it, and my job is to keep it. In private I'll say this much: I've buried soldiers from both wars, and I don't care to dig any more graves if I can help it." } },
       choices = {
         { text = "That's a soldier's wisdom.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     towers = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not pull them back to the isle?", next = "towers_pull" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     towers_pull = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "An hour can save a city.", next = "towers_hour" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     towers_hour = {
@@ -147,7 +147,7 @@ P:NPC {
         { id = "b_towers_hour_default", text = "It saved this one once already, in the first year, when the murlocs came up the shore in numbers. Captain Vimes had the gate shut and the archers standing ready before the first of them reached the bridge." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     recruit = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "That rules out half the heroes I've met.", next = "BACK", reply = "It rules out most of them. I'd take one dull, reliable private over three heroes, and so would any commander who's had to write the letters afterwards." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lordaeron = {
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret leaving?", next = "lordaeron_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lordaeron_regret = {
@@ -173,7 +173,7 @@ P:NPC {
         { id = "b_lordaeron_regret_default", text = "Not once. Everyone I left behind who stayed is dead or worse, and everyone who sailed with her is alive to grumble about the damp. That's all the proof a soldier needs." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -254,14 +254,14 @@ P:NPC {
       lines = { { id = "sm_default", text = "Every engineer has to make his own parts eventually, and somewhere along the way I got rather good at it. Piter and Hans pretend not to mind, but I've seen Hans measuring my work when he thinks I'm not looking." } },
       choices = {
         { text = "Is it better than theirs?", next = "smith_better" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     smith_better = {
       lines = { { id = "sb_default", text = "Different, let's say, because I build things to move and they build things to stop moving things. Between the three of us, Theramore's very well equipped, and very well argued over." } },
       choices = {
         { text = "A good rivalry.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -269,7 +269,7 @@ P:NPC {
       lines = { { id = "en_default", text = "Siege engines, for the walls, in case anything ever comes across the marsh that the guards can't handle. The Lady signed the order, though she didn't look happy about it." } },
       choices = {
         { text = "Why wasn't she happy?", next = "engines_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     engines_why = {
@@ -278,7 +278,7 @@ P:NPC {
       choices = {
         { text = "The captain's right. Be ready for war.", next = "BACK", reply = "Prudence, aye, and I'll keep building them, because that's what I'm paid for. If they never get fired, I'll call it the best work I ever did.", fx = { align = { light = -1 } } },
         { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart man, I'll give him that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "Somebody's framing the Horde.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -297,7 +297,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "I came over on a supply ship to fix the harbor crane, and the harbor crane is still broken, because every time I fix it, somebody asks me to fix something else. That was four years ago." } },
       choices = {
         { text = "So the crane's still broken?", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crane = {
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "What would it take to fix it properly?", next = "crane_fix" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crane_fix = {
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "So you patch it and hope.", next = "crane_patch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crane_patch = {
@@ -323,7 +323,7 @@ P:NPC {
         { id = "b_crane_patch_default", text = "I patch it and I measure the lean every morning, which is quite a different thing from hoping. When it reaches nine degrees, I'll stop writing reports and start shouting." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     schematics = {
@@ -333,7 +333,7 @@ P:NPC {
       choices = {
         { text = "Build the good one anyway.", next = "schematics_build" },
         { text = "It looks likely to shake itself apart.", next = "schematics_build" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     schematics_build = {
@@ -341,7 +341,7 @@ P:NPC {
         { id = "b_schematics_build_default", text = "That's the trouble with an honest colleague; you say what my own sums say. The pivot wants a better alloy than Theramore can pour, so in the drawer it stays, until somebody ships me thorium." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     khaz = {
@@ -350,7 +350,7 @@ P:NPC {
       },
       choices = {
         { text = "The marsh is hard on good steel.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll save up.", next = "BACK", reply = "Do. A good rifle's worth more than a good horse." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w7_best3 = {
@@ -439,32 +439,32 @@ P:NPC {
         { id = "w7_best3_l1", text = "Bragging's only bragging if it's no' true, {g:lad|lass}. Ask anyone in Loch Modan about the weathervane." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ear = {
       lines = { { id = "ea_default", text = "It can talk, if ye know how tae listen! Tap a good barrel an' it rings clean, like a bell at the Great Forge, but a cracked one goes dull an' sour, an' I'll not sell a gun that's lyin' tae me." } },
       choices = {
         { text = "Who taught you that trick?", next = "ea_teacher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ea_teacher = {
       lines = { { id = "eat_default", text = "An old gunsmith in the Military Ward back in Ironforge, deaf in one ear from his own work an' still the best listener I ever met. He used tae say a dwarf who cannae hear his barrel deserves what it does tae him." } },
       choices = {
         { text = "Do you miss Ironforge?", next = "ea_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ea_home = {
       lines = { { id = "eah_default", text = "Every time it rains, which here is every day. But I came over wi' the Alliance in the war an' stayed when the Lady built her walls, an' a dwarf finishes what he starts, even if it's a swamp." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "theramore" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "theramore" } } } },
     },
     caz = {
       lines = { { id = "cz_default", text = "Ha! A clever wee gnome who builds siege engines that never see a siege, an' calls my rifles 'charmingly primitive'. I call his engines kindling, so we're even, an' we drink together on a Friday." } },
       choices = {
         { text = "Guns or engines, which wins a war?", next = "cz_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cz_war = {
@@ -474,26 +474,26 @@ P:NPC {
           reply = "Aye, that's Caz's argument too. Dinnae tell him ye agree." },
         { text = "Engines are a threat. They invite the war they're built for.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Tervosh says the same. Maybe the both o' ye are right." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "Ironforge, Military Ward, under a master who'd box yer ears for a crooked sight. Ye'll know the type, {g:lad|lass}, every one o' us had one. Mind ye bring yer rifle tae me before ye go intae the marsh, an' I'll listen tae it for free." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     gnome = {
       lines = { { id = "gn_default", text = "Ha! Ye've more nerve than height, I'll give ye that. It's a figure o' speech, wee one, mostly aimed at Caz, so put yer wrench away an' I'll show ye what a proper rifle looks like." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "Twice the shot ye think ye'll need, oilcloth for the powder, an' a spare bowstring if ye shoot a bow, which I'll forgive. The crocolisks out past the Den have hides like a tavern door, so aim for the eye." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     war = {
       lines = { { id = "wa_default", text = "Aye, in the Stonetalon Mountains, holdin' a post when the Warsong came through. Grom Hellscream's lot hit us like a landslide, an' I'll not forget the sound o' them drums as long as I live." } },
       choices = {
         { text = "And now the Lady keeps peace with them.", next = "war_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     war_peace = {
@@ -502,14 +502,14 @@ P:NPC {
       choices = {
         { text = "She's right. The war has to end somewhere.", next = "BACK", reply = "Aye, it does, an' I'd like tae see it end afore I'm grey all the way through. Maybe she's the one tae do it, if anyone can.", fx = { align = { light = 1 } } },
         { text = "Keep your powder dry. Orcs don't change.", next = "BACK", reply = "That's what the drums tell me, friend, an' I keep my powder dry anyway. Still, it'd be a fine thing tae be wrong for once.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     marsh = {
       lines = { { id = "ma_default", text = "Keep yer powder in oilcloth, or the damp'll have it before the crocolisks have you. An' clean yer barrel every night, because rust in this place grows like moss." } },
       choices = {
         { text = "Good advice.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

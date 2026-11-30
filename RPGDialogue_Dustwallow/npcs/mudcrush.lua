@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him.", next = "BACK", reply = "Tell him Mud will share this time, a little." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_best3 = {
@@ -83,14 +83,14 @@ P:NPC {
         { id = "w7_best3_l1", text = "Not fair, maybe. But very tasty. Mud thinks tasty is better than fair, most days." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     eat = {
       lines = { { id = "e_default", text = "Maybe Mud would, maybe not. Mud has never eaten anybody who brought fishy, so the best way not to find out is to bring fishy." } },
       choices = {
         { text = "Have you ever eaten anyone?", next = "eat_ever" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     eat_ever = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Crunchy outside and soft inside, and the eyes go pop! The fishy-men are mean and they throw spears, but their heads are worth it." } },
       choices = {
         { text = "That's disgusting, Mudcrush.", next = "fishy_gross", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fishy_gross = {

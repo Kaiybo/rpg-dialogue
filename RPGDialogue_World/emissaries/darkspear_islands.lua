@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened when the Warchief came?", next = "islands_senjin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     islands_senjin = {
@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "The murlocs? What did they want?", next = "islands_witch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     islands_witch = {
@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why go back, after all that?", next = "stayed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stayed = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of those who stayed?", next = "stayed_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     stayed_who = {
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Theramore want with the islands?", next = "theramore_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     theramore_why = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Jaina keeps the peace with Thrall. Should we fight?", next = "theramore_peace" },
         { text = "Then why does it matter now, after so long?", next = "stayed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     theramore_peace = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "A cove full of broken ships?", next = "ground_cove" },
         { text = "Any advice for the fight?", next = "ground_advice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ground_cove = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a good story, true or not.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ground_advice = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep to the trees.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't the Darkspear home the Echo Isles now?", next = "echo" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     echo = {
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "And has anyone listened?", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -242,7 +242,7 @@ P:NPC {
       },
       choices = {
         { text = "The orcs remember that debt.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     k_tauren = {
@@ -269,7 +269,7 @@ P:NPC {
       },
       choices = {
         { text = "I know. I'll help you keep yours.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_shaman = {
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen to them when I go.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_hunter = {
@@ -287,7 +287,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast and I will manage.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

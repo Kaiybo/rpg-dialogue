@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "A family pride kept honest is something to be proud of, Farley.", next = "BACK", reply = "It is, and I'll keep it that way as long as I'm pouring. Grandfather would've come round eventually.", fx = { align = { honor = 1 } } },
         { text = "Old pride won't fill new mugs, Farley.", next = "BACK", reply = "No, but it keeps the mugs clean and the doors open. Have a drink and stop worrying about my pride.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for anything I break, Farley.", next = "BACK", reply = "That's what I like to hear, and Dobbins will be glad of it too. The good ones always pay.", fx = { align = { honor = 1 } } },
         { text = "If it breaks under me, it wasn't built well.", next = "BACK", reply = "Then you'll pay for that and the rebuilding both, friend. I built those tables myself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Your spoons are safe with me, Farley. You have my word.", next = "BACK", reply = "I'll hold you to that, and I'll count them anyway. It's a habit by now.", fx = { align = { honor = 1 } } },
         { text = "If you've spoons worth counting, someone will find a way.", next = "BACK", reply = "Someone always does, aye, and I've a ledger to prove it. Mind you don't let it be you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_q = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "The woodcutters ought to leave more trees.", next = "BACK", reply = "They should, and I've told them so, but they've orders from Stormwind. I keep the deer fed when I can.", fx = { align = { honor = -1 } } },
         { text = "Stormwind needs the timber. That's honest work.", next = "BACK", reply = "It is, and I'll not argue with it, but I'd still like a few trees left for the deer. Have a drink.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "Wilhelm was right. Mercy can turn a man around.", next = "BACK", reply = "I'd like to think so, and maybe it did. He comes back now and then for a drink, and he pays.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mercy to a Defias? That lad belonged in the stocks.", next = "BACK", reply = "Maybe he did, but Wilhelm's never once been wrong in my hearing. I'll leave it to him.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -302,7 +302,7 @@ P:NPC {
       lines = {
         { id = "rw_default", text = "Nobody! Well, Remy hears everything twice, Melika hears it once and remembers it, and Marshal Dughan hears it last and does something about it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     inn = {
@@ -312,7 +312,7 @@ P:NPC {
       choices = {
         { text = "Do you think the orcs will ever come back this way?", next = "op_orcs" },
         { text = "And the Farleys now?", next = "family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     family = {
@@ -344,14 +344,14 @@ P:NPC {
           journal = { first = "Said a prayer for Farley's brother Frandis, lost on a caravan to Lordaeron in the plague year.",
                       third = "{name} prayed for Innkeeper Farley's brother, lost in Lordaeron." } },
         { text = "Prayers never brought anyone home, Farley, and I'm sorry for it.", next = "BACK", reply = "I know, and I'll not press you. Verina will light her candle anyway, same as always.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     brother_after = {
       lines = {
         { id = "ba_default", text = "Wherever he walks. Aye, I like that better than the other kind. Thank you, friend, and now sit down before I start crying in front of Dobbins." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     brother_north = {
       lines = {
@@ -364,11 +364,11 @@ P:NPC {
     },
     brother_quick = {
       lines = { { id = "bq_default", text = "Good, good. I'll tell Verina that; she's always wanted to hear it, and so have I." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     brother_slow = {
       lines = { { id = "bs_default", text = "No, I didn't think so. Thank you for not dressing it up, when nobody else would tell me anything at all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     food = {
@@ -377,7 +377,7 @@ P:NPC {
       },
       choices = {
         { text = "The brie, then.", next = "BUSINESS", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "Anything stranger?", next = "messenger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     messenger = {
@@ -403,7 +403,7 @@ P:NPC {
       lines = {
         { id = "mw_default", text = "I never found out. The room's fine; I've slept in it myself, once." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     messenger_back = {
       lines = {
@@ -412,14 +412,14 @@ P:NPC {
           text = "He never did, and his letters are still in the chest upstairs, one of them from that Stalvan fellow you're asking after. Go and look; it's past time somebody did.",
           fx = { learn = { "stalvan" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     falkhaan = {
       lines = {
         { id = "fk_default", text = "My best friend! He stands on the north road and sends me every worn-out recruit by the cartload. I've never had a better friend, nor a busier inn." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     cellar = {
@@ -440,7 +440,7 @@ P:NPC {
     },
     dwarf2 = {
       lines = { { id = "dwarf2_l", text = "Ha! Dobbins, a mug for our friend! The last dwarf who sat at that table taught the whole room a song about a goat, and we sing it still, though none of us know what it means." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     pet = {
       lines = {
@@ -455,7 +455,7 @@ P:NPC {
     },
     pet2 = {
       lines = { { id = "pet2_l", text = "Then {pet} is welcome, the floor's swept, and I'll warn the cook. Just no imps in the beds; that's the one rule, and the warlocks downstairs know why." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     mage = {
       lines = { { id = "mage_l", text = "Zaldimar Wefhellt? He complains every evening, when the singing starts, and every evening I tell him it's an inn, not a library. He tried a silencing spell on the common room once, and I'll not have that, not in the Lion's Pride." } },

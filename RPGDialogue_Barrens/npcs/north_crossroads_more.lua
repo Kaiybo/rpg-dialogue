@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "w5_kids_l", text = "They do. Karu cooks, Okla gathers stones, and Trok runs from bees, as he is doing now. Their mother went to the ancestors when Trok was small, and the spirits keep me on the hill more than a father should be away. They raise each other, mostly. They do it well." } },
       choices = {
         { text = "Will any of them follow the fire?", next = "w5_kids2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_kids2 = {
@@ -65,14 +65,14 @@ P:NPC {
       choices = {
         { text = "Let each child find their own element.", next = "BACK", reply = "Yes. The spirits choose. A father only makes the choosing harder if he pushes.", fx = { align = { order = -1 } } },
         { text = "Teach them fire. A father passes on what he knows.", next = "BACK", reply = "That is the old way, and it made me. But I look at Trok and I see what fire did to me first.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fire = {
       lines = { { id = "fi_default", text = "Fire is more than chaos and destruction, though that's what the young ones come for. It's life and creation too, and the same flame that burns a village warms the hands of everyone in it." } },
       choices = {
         { text = "You said fire answers hunger.", next = "hunger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunger = {
@@ -81,14 +81,14 @@ P:NPC {
       choices = {
         { text = "Wanting power isn't wrong. I'll want it.", next = "BACK", reply = "Then want it, but know that the Horde once wanted it too, and we nearly drowned in it. Your hunger will be tested, and I hope it serves you better than ours served us.", fx = { align = { light = -1 } } },
         { text = "I'll learn to let it go, before it takes me.", next = "BACK", reply = "That is the harder lesson, and you've said it before the flame taught you why. Hold to it when the fire roars loudest, because that's when it will ask you for everything.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     telf = {
       lines = { { id = "te_default", text = "Along the Southfury River in Durotar there's a hidden trail up one of the highest peaks in that land. At the top is the Shrine of the Dormant Flame, and Telf Joolam watches over it, so take him the torch I give you." } },
       choices = {
         { text = "What will Telf ask of me?", next = "telf2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     telf2 = {
@@ -97,7 +97,7 @@ P:NPC {
     },
     hills = {
       lines = { { id = "hl_default", text = "The Crossroads is loud, full of grunts and kodo and traders shouting their prices, and the fire won't speak to me over that racket. Out here I can hear it, and the young ones who really want to find me always do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     north = {
       lines = { { id = "no_default", text = "The road runs north to the Mor'shan gate and on into Ashenvale, so don't wander too far, or you'll find yourself in the elves' lands. They don't take kindly to orcs, and they take even less kindly to orcs carrying fire." } },
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Then fire and water aren't truly enemies.", next = "brine2" },
         { text = "You two must argue often.", next = "brine2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     brine2 = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "And the ones who want it too much?", next = "fail2" },
         { text = "Fire trusting anyone sounds dangerous.", next = "fail2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fail2 = {
@@ -183,13 +183,13 @@ P:NPC {
     },
     beasts = {
       lines = { { id = "be_default", text = "Lions, mostly, from the savannah, and the odd raptor from the Lushwater, which I'd rather they didn't bring here, since raptors eat the other guests. Once a young orc brought me a zhevra and swore it was tame, and it kicked a hole in my fence." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     safe = {
       lines = { { id = "sa_default", text = "Safer than out on the plains, with the Kolkar raiding and the Razormane prowling the hills. When the centaur come at the walls, I let the beasts loose behind the inn and they make their own trouble for anyone who gets past the gate." } },
       choices = {
         { text = "You'd let them fight?", next = "fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fight = {
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "Their owners trusted you to keep them safe.", next = "BACK", reply = "They trusted me to keep them alive, and a beast that can't run or bite won't stay alive long. You've a point, though, and I'll not take a risk with a pet that isn't mine to take.", fx = { align = { order = 1 } } },
         { text = "Better free and fighting than caged and afraid.", next = "BACK", reply = "You understand it as a hunter does, then. The Earth Mother made no creature for a cage, and I sleep better knowing they had their chance.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lion = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to her?", next = "lion_end" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lion_end = {
@@ -223,30 +223,30 @@ P:NPC {
       choices = {
         { text = "Grief has its own pace. You're right to honor it.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The dead are gone. The living hunters need you.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     reggifuz = {
       lines = { { id = "re_default", text = "He keeps the stable in Ratchet, and when we meet on the road we argue over whether a beast is a friend or a feed bill. He is greedy, but he is not cruel, and he has never once let a beast go hungry to save a copper, which I did not expect of a goblin." } },
       choices = {
         { text = "He says your loose beasts would cost him three fences.", next = "reggifuz_fence" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     reggifuz_fence = {
       lines = { { id = "rf_default", text = "Four, if he counted honestly, and he never does. Let him keep his fences in Ratchet; the beasts I let loose have bitten more Kolkar than his ledger ever will." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     road = {
       lines = { { id = "ro_default", text = "The road is where the trouble comes from, and the beasts smell it before the guards see it. When the lions in the stalls go quiet and turn their heads west, I tell the gate, and the gate has learned to listen." } },
       choices = {
         { text = "What comes from the west?", next = "road_kolkar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     road_kolkar = {
       lines = { { id = "rk_default", fx = { learn = { "centaur" } }, text = "The Kolkar, from their camps out past the Stonetalon road, and sometimes the Razormane from the hills to the south. The centaur ride beasts half-starved and whipped, and my lions can smell that too, which makes them angrier than any war drum." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     care = {
       lines = {
@@ -255,14 +255,14 @@ P:NPC {
       },
       choices = {
         { text = "Which foods does it need out here?", next = "care_feed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     care_feed = {
       lines = { { id = "cf_default", text = "Fresh meat for the cats and wolves, and the plainstrider meat is lean and good, though Zargh charges too much for it. Never feed a beast centaur rations, whatever the grunts say, because I've no idea what goes into them and neither do the centaur." } },
       choices = {
         { text = "I'll remember, Sikwa.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

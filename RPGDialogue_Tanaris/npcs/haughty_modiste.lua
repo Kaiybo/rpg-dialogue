@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "What makes yours better?", next = "w9_rival2" },
         { text = "A hat is a hat.", next = "w9_rival2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -116,14 +116,14 @@ P:NPC {
       lines = { { id = "w9_rival2_d", text = "Mine are authentic, sweetie, taken from genuine pirates by genuine adventurers, cleaned, blocked and given a story, and the story is what the nobles pay for. My imitators sell cloth, and I sell the idea of danger to people who would faint at the real thing." } },
       choices = {
         { text = "That's surprisingly honest of you.", next = "BACK", reply = "Don't spread it about. Honesty is terrible for my image, sweetie." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hats = {
       lines = { { id = "ht_default", text = "Pirate hats, sweetie, because everyone wears what I've told them to. A pirate hat says danger and adventure and a certain disregard for the law, and the pirates of Lost Rigger Cove won't be needing theirs once the Cartel is done with them." } },
       choices = {
         { text = "You're selling stolen hats to the rich?", next = "hats_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hats_stance = {
@@ -132,14 +132,14 @@ P:NPC {
       choices = {
         { text = "Fair. Pirates have no claim on anything.", next = "BACK", reply = "Finally, someone with taste and sense both, sweetie, and you'd look divine in that feathered number from the Wavestrider haul.", fx = { align = { honor = -1 } } },
         { text = "Profiting from the dead is low, even for you.", next = "BACK", reply = "Low? Darling, I prefer the word thrifty, and the dead aren't complaining about their hats, so I don't see why you should.", fx = { affinity = -1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kings = {
       lines = { { id = "k_default", text = "Kings, queens and warchiefs, sweetie, all of them. Not personally, of course, but through very discreet buyers who never tell their masters where the hat came from." } },
       choices = {
         { text = "So you've never met one?", next = "kings_met" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kings_met = {
@@ -148,7 +148,7 @@ P:NPC {
     },
     port = {
       lines = { { id = "p_default", text = "Ships come in here from Booty Bay and Ratchet and everywhere else that matters, and that's where my buyers send their orders, with deposits. The sand is dreadful for the fabrics, but the shipping rates are divine." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dress = {
       lines = { { id = "d_default", text = "Where to begin, sweetie? You dress for fighting things, which is fine for fighting things, but nobody will ever invite you anywhere twice." } },

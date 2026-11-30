@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Is there any talking to them?", next = "hate_talk" },
         { text = "Do you think they're beasts, then?", next = "centaur_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     centaur_op = {
@@ -92,19 +92,19 @@ P:NPC {
     },
     co_beasts = {
       lines = { { id = "cob_default", text = "Beasts with bows and khans and grudges, which is worse than beasts. Bring me ears, and we'll agree on everything." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     co_people = {
       lines = { { id = "cop_default", text = "Maybe they are. People can be worth killing too, and these ones burn tauren camps for sport, so I'll take your mercy under advisement." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     co_useful = {
       lines = { { id = "cou_default", text = "Now you sound like Captain Pentigast, the Alliance commander at Nijel's Point, and I mean that as half an insult. The other half's a compliment, because he's still alive." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     co_blood = {
       lines = { { id = "cobl_default", text = "Then you've more right to that bag of ears than I have. Fill it, and say his name over every one if it helps." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hate_talk = {
       lines = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should use that knife.", next = "hate_knife" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hate_knife = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Turn them on each other. Fewer of ours die.", next = "BACK", reply = "That's my thinking too, and Gurda's, and if it saves one grunt, I'll call it worth the snake.", fx = { align = { honor = -1 }, opinion = { centaur = "divide" } } },
         { text = "I'd rather fight them face to face.", next = "BACK", reply = "Then you'll get your chance, because the centaur don't fight fair, and they'll come at you face to face sometimes.", fx = { align = { honor = 1 }, opinion = { centaur = "war" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "War is ugly. I'll bring the ears anyway.", next = "BACK", reply = "War is war, and the ears keep the count honest, which is more than most stories do. Bring them in a bag, not on a string.", fx = { align = { light = -1 } } },
         { text = "I'll kill them, but I won't cut trophies.", next = "BACK", reply = "Then bring me something else, a banner, a bow, I don't care, as long as I can count it.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Their mother?", next = "clans_mother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     clans_mother = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold you to that.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tauren_f = {
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let it end soon.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

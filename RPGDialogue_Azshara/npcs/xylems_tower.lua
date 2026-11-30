@@ -54,7 +54,7 @@ P:NPC {
       lines = { { id = "pj_xylem2_default", text = "A little. When I first came to this coast, a Cenarion druid followed me for a month, undoing my wards at night and leaving acorns on my desk as a kind of sermon. I burned the acorns, and I'm told that was the worst thing I could have done." } },
       choices = {
         { text = "Acorns as a sermon? I'd have burned them too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     op_kirintor = {
@@ -72,13 +72,13 @@ P:NPC {
       lines = {
         { id = "opkr_default", text = "Buried knowledge doesn't stay buried; it only waits for someone less careful than me to find it. But do go on, you sound exactly like my old examiners, and I've missed them terribly." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_kt_timid = {
       lines = {
         { id = "opkd_default", text = "Timid! I'll have that carved over my door, and I'll send them a drawing of it. You and I are going to get along splendidly." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xcl_st = {
       big = true,
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Faith isn't ignorance, Archmage. You'd do well to learn that.", next = "BACK", reply = "I've learned a great deal in my years, and faith has never once explained a ward to me. But I'll grant it makes you calmer than most.", fx = { align = { light = 1 } } },
         { text = "You're right. I'd rather understand a thing than pray to it.", next = "BACK", reply = "There, you see, a sensible warrior of the Light. We'll make a scholar of you yet, {class}.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "I'll track the beasts carefully and bring every fragment intact.", next = "BACK", reply = "Excellent, and gently, if you please, since half my research is already in pieces. A torn page is a lost spell.", fx = { align = { order = 1 } } },
         { text = "I'll kill anything that might have eaten a page. It saves time.", next = "BACK", reply = "Efficient, I'll grant, but the dragonflight will notice, and they'll come asking why. Do try to be subtle.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     warlock_xy = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Fascinating is right. I'd study it myself, given the chance.", next = "BACK", reply = "Do you, now? I'd never have guessed it of a shaman, but I'll take an apprentice where I find one.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Magic that cows the elements should be left buried.", next = "BACK", reply = "Buried is where it was, and look how well that's turned out. Better I understand it than a satyr does.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhcast = {
@@ -161,7 +161,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my power simple, and honest.", next = "BACK", reply = "Simple is underrated, and honest even more so. You'll live longer than most of my colleagues.", fx = { align = { honor = 1 } } },
         { text = "The Highborne lacked caution. I'll take what they left.", next = "BACK", reply = "Then you'll find the ruins very generous, {class}, and very unforgiving. Take carefully.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -252,7 +252,7 @@ P:NPC {
         { text = "What do you really want with Highborne tablets?", tag = "Persuade", next = "tablet_why",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "MAGE" }, { questDone = TODO_QUEST("Destroy Morphaz") }, { all = { { race = "Skyborne" }, { faction = "Alliance" } } } } } },
           fail = { next = "tablet_fail", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     study_danger = {
@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "sf_default", text = "Runes on the old walls that explain how the Highborne kept their towers standing, a ward I still can't break, and four tablets named for their wizards that an enterprising orc keeps selling to everyone in Kalimdor. I bought one, naturally." } },
       choices = {
         { text = "The orc is Jediga, at Valormok.", next = "BACK", fx = { trait = { curious = 1 } }, when = { heardLine = "jediga.h_default" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     tablet_why = {
@@ -295,7 +295,7 @@ P:NPC {
       choices = {
         { text = "You mourn the shard more than the apprentice.", next = "morphaz_cold" },
         { text = "The drake must be somewhere.", next = "morphaz_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     morphaz_cold = {
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "Down in Atal'Hakkar, the trolls' drowned temple in the Swamp of Sorrows, where they tried to raise their own god. He's in good company down there, and none of it's friendly." } },
       choices = {
         { text = "I'll find him.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -321,12 +321,12 @@ P:NPC {
       choices = {
         { text = "The naga don't look like any beast I know.", next = "naga_what" },
         { text = "Why not take it yourself?", next = "naga_tower" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     naga_what = {
       lines = { { id = "nw_default", text = "Elves, once, if the old stories are right, and the sea made them into what you see. I'd love to study one, but they object so strenuously to being studied." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     naga_tower = {
       lines = { { id = "nt_default", text = "Because my work can't be left, and because young people with swords are plentiful while archmages are not. I pay well, I keep my bargains to the letter, and I never send anyone where I wouldn't go myself, given forty years less and a stronger back." } },
@@ -343,26 +343,26 @@ P:NPC {
       choices = {
         { text = "So you fought the Warsong.", next = "past_war" },
         { text = "Why Azshara, of all places?", next = "past_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     past_war = {
       lines = { { id = "pw_default", text = "I survived the Warsong, which is not the same as fighting them. They came out of the trees like a forest fire, and I learned that day that a spellbook is a poor shield and a long way off is a fine one." } },
       choices = {
         { text = "The Horde has changed since then.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     past_why = {
       lines = { { id = "py_default", text = "Because the Highborne lived here, and nobody else wants it. Ten thousand years of magic lying in the grass, and the only competition is naga, elves who should know better, and a blue dragon who thinks he owns the place." } },
       choices = {
         { text = "A blue dragon?", next = "past_dragon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     past_dragon = {
       lines = { { id = "pdr_default", text = "Azuregos, he calls himself, and he roams the cliffs south of Eldarath guarding something he won't name. Every adventurer in Kalimdor tries to stick a sword in him, which hasn't improved his temper, and we are not on speaking terms." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     apprentices = {
@@ -372,12 +372,12 @@ P:NPC {
       choices = {
         { text = "Sanath doesn't like visitors.", next = "apprentices_sanath" },
         { text = "Could I study with you?", next = "apprentices_me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     apprentices_sanath = {
       lines = { { id = "as_default", text = "Sanath doesn't like anything, which makes him an excellent doorkeeper. He used to charge visitors a fee to come up, until I told him to stop; he still sulks about it, and I find it restful." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     apprentices_me = {
       lines = {
@@ -386,7 +386,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll prove myself.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -396,7 +396,7 @@ P:NPC {
       choices = {
         { text = "Power is what I came for.", next = "BACK", reply = "Honest, at least, and power is what most of them come for, though few admit it. Prove yourself and you'll have it.", fx = { affinity = 1, align = { light = -1 }, trait = { proud = 1 } } },
         { text = "I came for understanding, not power.", next = "BACK", reply = "Understanding, {g:he|she} says, as if the two were different things. Come back when you've learned they're not.", fx = { affinity = 1, align = { light = 1 }, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     m_horde = {
@@ -409,7 +409,7 @@ P:NPC {
       choices = {
         { text = "Judge me by my spells, not my banner.", next = "BACK", reply = "Gladly, since spells are the only thing I've ever judged anyone by. Cast something for me later.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Answer your questions? Pay me, and I might.", next = "BACK", reply = "Ha! A mercenary scholar. I always suspected I'd like the Horde one day.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     m_trick = {
@@ -418,18 +418,18 @@ P:NPC {
       choices = {
         { text = "I'll use it to guard what matters.", next = "BACK", reply = "Sensible. Dull, but sensible, and you'll keep all your fingers.", fx = { align = { order = 1 } } },
         { text = "I'll use it to keep the Kirin Tor out.", next = "BACK", reply = "Spoken like my own heart. Don't tell them where you learned it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     m_doors = {
       lines = { { id = "md_default", text = "In theory, yes. In practice the ley lines under this cliff are so knotted that every portal I open sets me down a hundred yards out to sea, which is why I have no stairs and a great many dried-out boots, so take the long way down and don't be clever about it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Does he? How unlike him. Jorach Ravenholdt and I have an understanding: he finds the things nobody can find, and I open the things nobody can open, and neither of us asks the other what's inside." } },
       choices = {
         { text = "A good arrangement.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     priest = {
@@ -437,7 +437,7 @@ P:NPC {
       choices = {
         { text = "The Light answers. You just don't listen.", next = "BACK", reply = "Perhaps I don't, and I'm too old to start now. But I'm glad it answers someone.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "I've wondered the same, some nights.", next = "BACK", reply = "Have you, now? Then there's hope for you yet, {class}. Doubt is where all good scholarship begins.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     jediga = {
@@ -608,7 +608,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my prayers to myself, then. It's his tower.", next = "BACK", reply = "Very sensible of you, and you'll find my master far more pleasant for it. Well, less unpleasant.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll pray where I like. The Light doesn't ask permission.", next = "BACK", reply = "The Light may not, but my master certainly does. Pray outside, or I'll be the one asking you to leave.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -629,7 +629,7 @@ P:NPC {
       choices = {
         { text = "Fine. My beast will wait here, as you ask.", next = "BACK", reply = "Thank you, and I'll keep an eye on it, though I'd rather not. Tell it not to shed.", fx = { align = { order = 1 } } },
         { text = "My beast goes where I go, servant.", next = "BACK", reply = "Not up my master's stairs, it doesn't. Wait down here, then, both of you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -638,7 +638,7 @@ P:NPC {
       choices = {
         { text = "Your master won't notice if you slip off south.", next = "BACK", reply = "Don't tempt me, {class}, I've thought of it every day for years. My master would notice, eventually, and very loudly.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Serve your master well. There's honour even in waiting.", next = "BACK", reply = "Honour, waiting, yes, I've heard all about it. I'll let you know when I find any.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -668,7 +668,7 @@ P:NPC {
       choices = {
         { text = "Magic without humility ends in ruin. The Highborne prove it.", next = "BACK", reply = "They do prove it, and I've said as much to him, carefully. He doesn't listen, of course.", fx = { align = { light = 1 } } },
         { text = "Power is power. The Highborne just lost control of theirs.", next = "BACK", reply = "That's my master's view too, and he's very sure of it. I hope you're both right.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -677,7 +677,7 @@ P:NPC {
       choices = {
         { text = "Humility costs nothing, Sanath. Try it sometime.", next = "BACK", reply = "I'll consider it, priest, after I've finished being proud. It's taking a while.", fx = { align = { honor = 1 } } },
         { text = "I'm not humble. I'm patient, and I'm watching.", next = "BACK", reply = "Watching? Well, so am I, and I'm much better at it, having nothing else to do up here. We'll see who blinks first.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -746,7 +746,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Once, I could ask whatever I liked of the people who wanted to see him. Now my master takes in any stray who asks, and I am reduced to sneering at their boots for entertainment." } },
       choices = {
         { text = "You must have asked a fine price, once.", next = "toll_price" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     toll_price = {
@@ -762,25 +762,25 @@ P:NPC {
       choices = {
         { text = "You're very loyal to him.", next = "master_loyal" },
         { text = "Is he dangerous?", next = "master_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     master_loyal = {
       lines = { { id = "ml_default", text = "I'm useful to him, and he's the only person on this coast worth being useful to. That is loyalty enough for an elf with any sense." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     master_danger = {
       lines = { { id = "md_default", text = "To the naga, to the drake that ate his student, and to anyone who touches his books. To you, only if you're very stupid, so I'd say your odds are poor." } },
       choices = {
         { text = "Charming as ever.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "Quel'Thalas, before the dead walked through it. I don't speak of it to strangers, and everyone is a stranger." } },
       choices = {
         { text = "I'm sorry for what happened there.", next = "home_sorry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     home_sorry = {

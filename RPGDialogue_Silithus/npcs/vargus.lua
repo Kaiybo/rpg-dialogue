@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Did you fix it?", next = "w9_brig2" },
         { text = "Dwarves are proud about their steel.", next = "w9_brig2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -69,14 +69,14 @@ P:NPC {
       lines = { { id = "w9_brig2_d", text = "I did, and I did it the Ironforge way, with the rivets where their smiths put them, though I think my way is better. He looked at the seam a long while, said it would do, and came back the next week with his friend's helm, which from a dwarf is the warmest praise there is." } },
       choices = {
         { text = "A craftsman's respect crosses any line.", next = "BACK", reply = "It does. The anvil has no banner, friend, only the work." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sand = {
       lines = { { id = "s_default", text = "It gets into every rivet and grinds, and grinds, until a strap snaps in the middle of a fight. Clean your buckles every night, even when you're tired, and especially when you're tired." } },
       choices = {
         { text = "Every night?", next = "sand_night" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sand_night = {
@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Light, and harder than it has any right to be, and it shrugs off a blade the way good plate does. I have studied pieces the soldiers bring back, and I respect it, though I like the creatures that grow it not at all." } },
       choices = {
         { text = "Would you forge with it?", next = "chitin_forge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     chitin_forge = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Use every advantage. The bugs would.", next = "BACK", reply = "You may be right, young one, and if the bugs had a forge, I think they would already be wearing ours, so I will heat the coals.", fx = { align = { order = -1 } } },
         { text = "Some lines are worth keeping, even here.", next = "BACK", reply = "Wise words, and the Earth Mother would nod at them, though she has never had to stand in this sand with a hive at her back.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cult = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "What does a broken strap tell you?", next = "father2" },
         { text = "So a smith is a kind of hunter.", next = "father2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     father2 = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Where do the giants come from?", next = "giants2" },
         { text = "Then it's better not to be hit at all.", next = "giants2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     giants2 = {

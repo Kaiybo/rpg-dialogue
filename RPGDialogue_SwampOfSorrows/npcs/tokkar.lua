@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep that in mind.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you prepare them?", next = "claws_prep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     claws_prep = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Using every part of the kill is good sense.", next = "BACK", reply = "It is, and every orc of the old clans knew it. The swamp gives little enough; waste nothing it gives.", fx = { align = { order = 1 } } },
         { text = "Seems a lot of work. Steel's simpler.", next = "BACK", reply = "Simpler, aye, until the steel rusts in a week. A claw doesn't rust, and a murloc knows the shape of it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "There don't look to be enough of you.", next = "post_numbers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     post_numbers = {
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help hold the beach.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Why does Katar hate the sea?", next = "camp_katar" },
         { text = "Who supplies the camp from Stonard?", next = "camp_dar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     camp_katar = {
@@ -138,14 +138,14 @@ P:NPC {
       choices = {
         { text = "Some grudges should be let go.", next = "BACK", reply = "Some should, aye, and I've told him so. He only looked at me longer, and I burned another stew.", fx = { align = { light = 1 } } },
         { text = "A grudge that kills murlocs is a useful grudge.", next = "BACK", reply = "Useful, aye, and the camp's alive because of it. I'll not argue with what keeps the murlocs off the beach.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     camp_dar = {
       lines = {
         { id = "cd_default", text = "Dar sends my meat, when he remembers, and complains about my manners when he doesn't. He's a good orc, but don't tell him I said it, because he'll want to be paid for it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     stew = {
@@ -154,14 +154,14 @@ P:NPC {
       },
       choices = {
         { text = "Any murloc in it?", next = "stew_murloc" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stew_murloc = {
       lines = {
         { id = "sm_default", text = "Never, for murloc tastes of old bait and bad luck, and the soldiers would mutiny. I've standards, even out here on the edge of the world." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     xsmith = {
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "Good craft is good craft, whatever it's made from.", next = "BACK", reply = "It is, and you're the first smith who's said so without laughing. Come back and I'll show you the grinding.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'll stick to proper steel, thanks.", next = "BACK", reply = "Suit yourself, but steel rusts on this beach before supper. Come back when your blade's orange.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "Why have the Gnarlpine turned to ambush?", next = "road_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road_why = {
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "You speak of them as though you pity them.", next = "road_pity" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
+        { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
     road_pity = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "The road comes first. I'll do what's needed.", next = "BACK", reply = "The road does come first, and I am glad you understand it. Do what you must, and I will do the praying for both of us.", fx = { align = { light = -1 } } },
         { text = "I'll fight them, but I'll pray for them too.", next = "BACK", reply = "Then you have the heart of a {g:priest|priestess} under that {class}'s gear, and Elune will see it. Go gently, even with a blade drawn.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the other priestesses disapprove?", next = "both_sisters" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     both_sisters = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Faith should be lived where the danger is.", next = "BACK", reply = "That is what I have always believed, and I am glad to hear it from someone who walks this road too. Elune's light shines best in the dark.", fx = { align = { order = -1 } } },
         { text = "The Temple's ways exist for good reasons.", next = "BACK", reply = "They do, and I honour them, even from out here. I only think the Temple is wherever someone needs it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "They seem very quiet.", next = "huntresses_quiet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     huntresses_quiet = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you, Priestess.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     darnassus = {
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk slowly, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ne_both = {

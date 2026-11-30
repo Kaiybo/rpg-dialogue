@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "What advice would you give someone going out there?", next = "danger_advice" },
         { text = "Do other gatherers make it worse?", next = "danger_greed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     danger_advice = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "How do you get on with the goblins?", next = "why_goblins" },
         { text = "You came here with someone?", next = "harbour" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why_goblins = {
@@ -202,7 +202,7 @@ P:NPC {
       choices = {
         { text = "Have you asked the Blackwater Raiders?", next = "harbour_raiders" },
         { text = "You must wonder if he's still alive.", next = "harbour_hope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     harbour_raiders = {

@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "You did right to come forward. Now see it through.", next = "BACK", reply = "I mean to, if my nerve holds and my neck does too. Just walk close, will you, because every hedge looks like a Defias to me now.", fx = { align = { honor = 1 } } },
         { text = "A man who sells one crew will sell the next.", next = "BACK", reply = "Maybe so, and you'd be a fool not to think it. But the Brotherhood's the only crew I've ever sold, and they'd sooner kill me than pay me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "I'll protect anyone who falls, knives or not.", next = "BACK", reply = "Then you're a better friend than any I had in the Brotherhood. Just don't stop for me, because I'll be running too fast to fall.", fx = { align = { honor = 1 } } },
         { text = "Then I'll keep moving and let the slow ones fall.", next = "BACK", reply = "Cold, but it's the only way through, and I'll not be the slow one, I promise you that. My legs have been practising.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll get you to Moonbrook alive, traitor or not.", next = "BACK", reply = "Traitor or not, {g:he|she} says, and I'll take it gladly. Get me there breathing, and you can call me anything you like.", fx = { align = { honor = 1 } } },
         { text = "I'll get you there, but my beast comes first.", next = "BACK", reply = "Wonderful, I'm second to a beast, and I suppose that's fair. Tell it to bite the man in the tree first, will you?", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "I'll stay at your side, as I promised Stoutmantle.", next = "BACK", reply = "Then I'll stop jumping at shadows, mostly. Stoutmantle was right to trust you, and I'm glad of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If they catch you, that's the price of your choices.", next = "BACK", reply = "And a heavy price it'd be, so I'll thank you to stay close anyway. Prowl if you must, but don't prowl far.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -164,21 +164,21 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because I joined for the pay and the pay stopped coming, and because I saw what they did to the Furlbrows' neighbours. I'm no hero, mind, I just want to live long enough to be a farmer again." } },
       choices = {
         { text = "What did they do?", next = "why_farm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why_farm = {
       lines = { { id = "wf_default", text = "They burned the house with the old man still arguing inside it, over a cart of turnips. I held the torches, and I've not slept right since." } },
       choices = {
         { text = "What do you want in return for helping us?", next = "why_price" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why_price = {
@@ -186,20 +186,20 @@ P:NPC {
       choices = {
         { text = "You held the torches. You deserve the gallows.", next = "BACK", reply = "Maybe I do, and I've thought about it every night since I ran. But I'll be worth more to Westfall alive than swinging.", fx = { align = { order = 1 }, affinity = -2 } },
         { text = "A man who turns from evil deserves a second chance.", next = "BACK", reply = "That's all I'm asking for, though I've no right to it. If I get out of Westfall, I'll not waste it.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     moonbrook = {
       lines = { { id = "m_default", text = "There's an old smithy that looks empty and isn't, and under it a tunnel down into the mines. That's where VanCleef keeps the whole operation, ships and all, if you'll believe it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     vancleef = {
       lines = { { id = "v_default", text = "He was a stonemason once, a master of his guild, until Stormwind's nobles cheated him and his men of their pay. Now he wears a mask and nobody's seen his face in years." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     kin = {
       lines = { { id = "k_default", text = "Did you now? Then you know what they do to deserters, so you'll understand why I'm sweating. Don't tell me which crew you were with; I'd rather not know." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {

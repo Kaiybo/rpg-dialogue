@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "They call themselves the Dark Strand, and most of them are humans, come across the sea with the boats and robed like scholars, far too fond of fel fire. But the one they answer to keeps to the top of the tower, and the one time I glimpsed him, he was kaldorei, robed like the Highborne of old." } },
       choices = {
         { text = "A night elf leads them?", next = "cult_kal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     cult_kal = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "What has he taught you?", next = "light" },
         { text = "Do the Sentinels mind?", next = "delgren_mind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     delgren_mind = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Duty first. A report late is a report wasted.", next = "BACK", reply = "You are probably right, and Elissa would agree with you. I will send the report, and stay a little longer anyway.", fx = { align = { order = 1 } } },
         { text = "You're right to stay. Trust your instincts.", next = "BACK", reply = "Thank you, though Elissa will be cross with both of us. I want to see what they do when they think no one is watching.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -117,7 +117,7 @@ P:NPC {
         { text = "Faith is faith. The name matters less.", next = "BACK", reply = "That's very nearly what Delgren says, and I'm glad to hear it from someone else. It makes me feel less like a traitor.", fx = { align = { light = 1 }, trait = { pious = 1 } } },
         { text = "A kaldorei should keep to Elune. That's where you belong.", next = "BACK", reply = "Perhaps I should, and my elders would thank you for saying it. But I can't unlearn what I've seen him do, and I won't pretend I didn't see it.", fx = { align = { order = 1 } } },
         { text = "Faith in anything is a crutch. Trust your bow.", next = "BACK", reply = "I trust my bow every day, {class}. It's the nights my bow can't help with that I've been praying through.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     light_learn = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Strength, not victory. That's a soldier's prayer.", next = "BACK", reply = "It is, and I've been a soldier long enough to know how rare it is. Most of us pray to win, and then blame the goddess when we don't.", fx = { align = { light = 1, honor = 1 } } },
         { text = "Victory is the only prayer worth answering.", next = "BACK", reply = "Then we'd be praying to different things, {class}, and I suspect yours answers less often. Delgren says the Light never promised anyone a win.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     light_try = {
@@ -134,7 +134,7 @@ P:NPC {
         { text = "Then it answered you. Don't doubt it.", next = "BACK", reply = "Delgren said the same, and then he made me eat something, because I'd gone white as a moonstone. I'm trying not to doubt it, {class}.", fx = { align = { light = 1 } } },
         { text = "Wounds close on their own. Don't read too much into it.", next = "BACK", reply = "Maybe you're right, and I'm a lonely scout seeing signs in the dark. But they don't close that fast, and I was there.", fx = { align = { light = -1 } } },
         { text = "Did Delgren say what it meant?", next = "light_delgren" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     light_delgren = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Then ask him. You've earned the right.", next = "BACK", reply = "Perhaps I will, once the tower is quiet. I'd want to be worth his trouble before I put it to him.", fx = { align = { light = 1, order = -1 } } },
         { text = "Take it slowly. A vow like that is forever.", next = "BACK", reply = "It is, and our forever is longer than his. That's the part that keeps me awake, more than the warlocks do.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     light_elune = {
@@ -150,13 +150,13 @@ P:NPC {
       choices = {
         { text = "Two lights are better than one in the dark.", next = "BACK", reply = "That's how it feels, most nights. When the tower's fires burn, I'll take every light I can find.", fx = { align = { light = 1 } } },
         { text = "A divided heart serves neither well.", next = "BACK", reply = "My elders say exactly that, and perhaps they're right. But my heart was never so whole that the Light had to break it open.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
     parchment = {
       lines = { { id = "pa_default", text = "Pieces of a ritual, and names, and a place far to the south where they meant to gather. Delgren will make more sense of it than I can, so my letter goes to him at Maestra's Post, far south in Ashenvale, and the sooner the better." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     w_nights = {
       lines = {
@@ -259,7 +259,7 @@ P:NPC {
       lines = { { id = "ru_default", text = "It was a Highborne town, before the Sundering, full of Azshara's favourites and their arts. When the Well was destroyed, the magic they'd built their lives on tore loose, and the ones who died there never found their way to rest." } },
       choices = {
         { text = "Do you pity them?", next = "pity" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     pity = {
@@ -290,13 +290,13 @@ P:NPC {
       lines = { { id = "wh_default", text = "Because the Sentinels keep the memory of these ruins for Darnassus, and we've lost so much of it already. If a tablet says why a city fell, it's worth a few bruises to have it read before the moss eats the words." } },
       choices = {
         { text = "I'll read them carefully, then.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
     after = {
       lines = { { id = "af_default", text = "That they sang of their city's beauty right up until the day it drowned in its own power, and that the singing didn't stop when the walls did. I think that's why the spirits are angry, because nobody ever told them the song was over." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     -- Kaldorei factions: Tysha holds the younger races in quiet contempt, as children who break things.
@@ -317,7 +317,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they take anything?", next = "young_took" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     young_took = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "Curiosity isn't contempt. They meant no harm.", next = "BACK", reply = "Children never mean harm, and the vase is broken all the same. Meaning well is a poor sort of glue.", fx = { align = { light = 1 } } },
         { text = "Keep the box. Some lessons deserve a keepsake.", next = "BACK", reply = "I intend to. The next time a human tells me the Alliance honours our ways, I'll take it out and wind it for him.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll give you a long tally to read.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xyoung_soft = {
@@ -367,7 +367,7 @@ P:NPC {
         { id = "xyf_default", text = "Words come quickly to your people, and so do the ballads afterward. Go out among the stones and show me with your hands, and then we'll talk." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
         { text = "Then I'll go and show you.", next = "END" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Then perhaps age isn't the same as wisdom.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Wind it for the next gnome, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

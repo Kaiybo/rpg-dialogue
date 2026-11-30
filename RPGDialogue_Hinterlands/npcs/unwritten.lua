@@ -107,20 +107,20 @@ P:NPC {
       choices = {
         { text = "A troll is a troll. Treat them all as enemies.", next = "BACK", reply = "That's how my grandfather saw it, an' it kept him alive. Mostly.", fx = { align = { order = 1 } } },
         { text = "The Revantusk fight the same trolls you do.", next = "BACK", reply = "Aye, I've heard it said, an' maybe it's true. I'll believe it when one o' them saves my hide.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because the sky's up here, {g:lad|lass}, an' the gryphons, an' none o' the Bronzebeards' rules. Our clan left Ironforge after the War o' the Three Hammers, an' we never looked back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     tattoos = {
       lines = { { id = "ta_default", text = "Every Wildhammer wears them, an' every mark means somethin', a battle, a hunt, a gryphon bonded. My grandson will have more than me, if he lives long enough." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xfalstad = {
       lines = { { id = "xfa_default", text = "Falstad Wildhammer, our thane, an' the finest gryphon rider alive. He fought the Horde in the Second War, an' he'd fight it again in a heartbeat if it came up here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xworst = {
       narr = "He spits into the bushes and glares at the treeline.",
@@ -128,16 +128,16 @@ P:NPC {
       choices = {
         { text = "Then burn Jintha'Alor to the ground.", next = "BACK", reply = "Aye, an' I'll bring the torch. Falstad might even let me.", fx = { align = { light = -1 } } },
         { text = "Free their prisoners first. Then fight.", next = "BACK", reply = "A good heart ye've got. Keep it, for the trolls don't have one.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xgryphon = {
       lines = { { id = "xgr_default", text = "Many times, an' there's nothin' like it. Ye dive out o' the clouds wi' a stormhammer in yer fist, an' the trolls look up just in time tae regret it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xhunter = {
       lines = { { id = "xhu_default", text = "The finest, an' they'll not be tamed by any but a Wildhammer. Ye can admire them from a distance, though, an' that's a kindness to yer fingers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
   topics = {
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "A troll tried to eat you?", next = "w2_wait2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w2_wait2 = {
@@ -181,7 +181,7 @@ P:NPC {
         { id = "w2_wait2_l", text = "Affirmative. The troll obtained a mouthful of copper plating and departed at speed, making sounds my databanks classify as regret. Note: my chicken form is a defensive feature. Oglethorpe is very clever." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w2_home = {
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Robots have siblings?", next = "w2_home2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w2_home2 = {
@@ -199,7 +199,7 @@ P:NPC {
         { id = "w2_home2_l1", when = { race = "Gnome" }, text = "All homing robots were assembled on the same bench from the same crate of copper. Logically we are siblings. A gnome will appreciate this reasoning. Oglethorpe says I am his favourite, though he says it to all of us." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -224,44 +224,44 @@ P:NPC {
     },
     crash = {
       lines = { { id = "c_default", text = "Flight log indicates a catastrophic encounter with a tree, followed by a second catastrophic encounter with the ground. My locomotion still functions, but walking to Booty Bay without an escort has a projected survival rate of zero point zero percent." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     ogle = {
       lines = { { id = "o_default", text = "My creator, a gnome of great intellect and very small stature, who builds homing robots and sends them to the far corners of the world. He has done this nine times, and I am statistically one of the luckier ones." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     chicken = {
       lines = { { id = "ch_default", text = "Affirmative, I have the form of a chicken, which Oglethorpe says is the most aerodynamically humble shape in nature. My dignity module was not included in the design." } },
       choices = {
         { text = "Leave it. A machine is just scrap.", next = "BACK", reply = "Bzzt. Feelings module reports distress. Please reconsider.", fx = { align = { light = -1 } } },
         { text = "You deserve a safe trip home, chicken or not.", next = "BACK", reply = "Beep beep! Gratitude subroutine engaged.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xothers = {
       narr = "The robot's head swivels left and right, then droops slightly.",
       lines = { { id = "xot_default", text = "OOX-17/TN crashed in Tanaris, and OOX-22/FE in Feralas. Their status is unknown, and my projections are not cheerful, though I am not programmed for cheer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xtrolls = {
       lines = { { id = "xtr_default", text = "The Vilebranch, Witherbark and Revantusk all inhabit the Hinterlands. Two out of three are hostile, and my threat assessment cannot tell them apart from a distance." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xwhy = {
       lines = { { id = "xwh_default", text = "Oglethorpe says it is to prove the homing principle, and to survey uncharted lands. I believe it is also because he enjoys building chickens." } },
       choices = {
         { text = "Science is worth a few crashed chickens.", next = "BACK", reply = "Bzzt. Logic accepted, though this chicken does not agree.", fx = { align = { light = -1 } } },
         { text = "He shouldn't send you out to crash.", next = "BACK", reply = "Beep! Affirmative. Please tell Oglethorpe this, emphatically.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xgnome = {
       lines = { { id = "xgn_default", text = "Gnomish technician detected! Diagnostic access granted. Please avoid the red wire, the blue wire and the slightly purple wire." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xeng = {
       lines = { { id = "xen_default", text = "Bzzt. Gyroscopic stabilizer loose by four point two degrees. Thank you, engineer, your expertise is noted in my databanks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -383,7 +383,7 @@ P:NPC {
     },
     xlead = {
       lines = { { id = "xle_default", text = "Primal Torntusk, wise and fierce both. She brought us down to dis coast when we left da Vilebranch, and she keep us strong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xhorde = {
       narr = "The drummer's hands slow, and the beat drops low and steady.",
@@ -391,27 +391,27 @@ P:NPC {
       choices = {
         { text = "The Horde is strong together. You chose well.", next = "BACK", reply = "Ya, mon, da drum agree with you.", fx = { align = { order = 1 } } },
         { text = "A tribe should stand on its own feet.", next = "BACK", reply = "Maybe, but standin' alone be a fast way to get eaten in dese hills.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwild = {
       lines = { { id = "xwi_default", text = "Dey fly dem big birds over our village and shout at us, but dey don't attack. Dey hate da Vilebranch more than dey hate us, and dat be enough for now." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtroll = {
       lines = { { id = "xtr_default", text = "Ah, a cousin! Sit down, mon, and listen. One, two, and da third beat for da loa, dat be all you need to start." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xshaman = {
       lines = { { id = "xsh_default", text = "Ya, it do, mon, and you can feel dem, can't you? Da earth and da sea, dey both like a good beat." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     y_taught = {
       lines = {
         { id = "y_taught_d", text = "My grandmother, mon, in Jintha'Alor, before we left. She beat da drum for da Vilebranch priests, and she taught me every rhythm but one. Da last one, da sacrifice beat, she refused to teach me." },
         { id = "y_taught_tr", when = { race = "Troll" }, text = "My grandmother, cousin, in Jintha'Alor before da split. You know how da old ones teach. Every rhythm but da sacrifice beat, dat one she wouldn't give me." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     y_silent = {
       lines = { { id = "y_silent_d", text = "Once, mon, when da Vilebranch raided and took two of our young ones up da hill. Torntusk stopped da drum for three days. Some say we should have gone up after dem, all of us, drums and spears." } },

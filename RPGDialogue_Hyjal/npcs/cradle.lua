@@ -58,19 +58,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Respect is rare and cheap at the same time. Keep yours until you have seen me hungry." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "It started ten thousand years ago, mortal. I am only what was left over when it ended." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "The Watchers agree with you, and they have had ten thousand years of practice with chains. Leave me to the Legion and leave the chains to them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "I do not bargain. I take, and I never let what I took speak back to me, so pray that you can say the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -123,7 +123,7 @@ P:NPC {
         { text = "What was lost can be rebuilt.", next = "BACK", reply = "Rebuilt, perhaps, but not returned, and you speak as one who has never woken to find ten thousand years taken from them in a single night.", fx = { align = { light = 1 } } },
         { text = "Every victory costs. That's war.", next = "BACK", reply = "Spoken like a soldier, and I cannot fault it. Walk down into Felwood one day, though, and tell me the bill has been settled.", fx = { align = { light = -1 } } },
         { text = "Do you regret the battle?", next = "victory_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xsurvivor = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll remember it with them.", next = "BACK", fx = { affinity = 1, learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     victory_regret = {
@@ -151,7 +151,7 @@ P:NPC {
         { id = "vr_default", text = "No. The alternative was the Legion drinking from the Well and remaking the world in its image. I regret only that we needed to be pushed to the very edge before we fought as one people." },
       },
       choices = {
-        { text = "Something else.", next = "BACK", fx = { learn = { "burning_legion" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "burning_legion" } } },
       },
     },
 
@@ -164,7 +164,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "WARLOCK" }, { trait = "kind" } } } },
           fail = { next = "what_no", fx = { affinity = -1 } } },
         { text = "Who taught you?", next = "what_teacher" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     what_cost = {
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "You've already given this mountain your share.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     what_no = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Under this mountain?", next = "under" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "You think something is waiting down there.", next = "under_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     under_what = {
@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "Some doors are better left sealed.", next = "BACK", reply = "That is the counsel of the Wardens who sealed them, and it held for ten thousand years, but a seal nobody watches is only a door left closed.", fx = { align = { order = 1 } } },
         { text = "Then someone should go and look.", next = "BACK", reply = "Agreed, and I would go myself if anyone would follow, but go with your eyes open and your blade drawn, because nothing down there is asleep.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -219,14 +219,14 @@ P:NPC {
       },
       choices = {
         { text = "Jereman is a Wild God?", next = "cradle_jereman" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cradle_jereman = {
       lines = {
         { id = "cj_default", text = "A great raven, old and patient, of the kind that watched the first war against the Legion. Speak to it respectfully, and do not expect it to answer the question you asked; it answers the one you should have." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     yashiro = {
@@ -238,7 +238,7 @@ P:NPC {
         { text = "Does everyone distrust you the way Yashiro does?", next = "op_ask" },
         { text = "You should hunt together.", next = "BACK", reply = "Perhaps, if either of us could bear the other's company, but I suspect we would argue over who strikes the killing blow until the demon left of boredom.", fx = { align = { honor = 1 } } },
         { text = "Let him take the risks. You watch.", next = "BACK", reply = "That is my habit already, and I am not proud of it, but if he falls I will be close enough to finish whatever killed him.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "The Light would accept you, even so.", next = "BACK", reply = "The Light accepts many who never asked for it, but I think it would find me a poor guest, and I would find its house too bright to sleep in.", fx = { align = { light = 1 } } },
         { text = "Use the enemy's weapons. It's only sense.", next = "BACK", reply = "At last, someone who does not flinch. Most who climb this mountain bring courage enough; it is sense they leave behind in Winterspring.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xnelf = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "You fought for us. That should count.", next = "BACK", reply = "It should, and it does not, and I have stopped waiting for it to, but I thank you for saying it aloud where the wind could hear.", fx = { align = { order = -1 } } },
         { text = "The Sentinels have their reasons. Respect them.", next = "BACK", reply = "They have, and I understand them better than they would like, but respecting their reasons will not make me sorry for what I did here.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -273,14 +273,14 @@ P:NPC {
       choices = {
         { text = "My servants obey, or they suffer. That's all I need.", next = "BACK", reply = "Then may they keep obeying, for your sake, because the day they stop, you will learn how little mastery a contract buys.", fx = { align = { light = -1 } } },
         { text = "I hope you never have to.", next = "BACK", reply = "So do I, more than you know, but hope is a thin ward against what you carry, and I will keep my glaives close all the same.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xshadow = {
       lines = {
         { id = "xs_default", text = "Someone who has looked into the dark and found that it looked back. It is not fel, so you are not damned, but do not let it wear you for longer than you wear it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -449,15 +449,15 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "A home grown in pride is still a home, I suppose. The mountain remembers which tree came first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "So say the Wild Gods, in our way. The Archdruid did not come to ask us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Ambition is a seed like any other. What it grows into depends on who waters it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     dd_celastrus = {
       lines = {
@@ -502,7 +502,7 @@ P:NPC {
       },
       choices = {
         { text = "Can I help it rest?", next = "cradle_help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     cradle_help = {
@@ -513,7 +513,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend, not change.", next = "BACK", reply = "Good. Kneel in the soil below the Cradle and leave your hands there a while, little one; the mountain will feel the difference, even if it never says so.", fx = { align = { order = 1 } } },
         { text = "Some things need fixing, whether they want it or not.", next = "BACK", reply = "Many have said that on this slope, and some were right, but the mountain remembers the ones who were wrong much longer.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     maerion = {
@@ -522,7 +522,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust him?", next = "maerion_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     maerion_trust = {
@@ -533,7 +533,7 @@ P:NPC {
       choices = {
         { text = "That's not trust. That's a gamble.", next = "BACK", reply = "A gamble, yes, and the stakes are his soul and this forest, but I have played with worse odds and the mountain is still here.", fx = { align = { honor = 1 } } },
         { text = "Use what serves, and watch it closely.", next = "BACK", reply = "That is how a raven watches everything, little one, and you have the makings of a good watcher if you can learn to be patient about it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     legion = {
@@ -542,20 +542,20 @@ P:NPC {
       },
       choices = {
         { text = "Did the Wild Gods fight?", next = "legion_gods" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     legion_gods = {
       lines = {
         { id = "lg_default", text = "Some did, in our own ways, and some had already died in the first war and could not. I watched, and I remembered, and that is what ravens are for; someone must remember accurately, because the songs never do." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xshadow = {
       lines = {
         { id = "xs_default", text = "Sit in the Cradle, let the shadow fall from you for an hour, and listen to the wind. It is not a cure, but it is a reminder of what you are without it." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
   },
 

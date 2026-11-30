@@ -102,14 +102,14 @@ P:NPC {
       lines = { { id = "ua2_default", text = "Both are true, I think, and I've had years beside his grave to think it. Grief and faith are not enemies, though the young always seem to think they must pick one." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     uther_rest = {
       lines = { { id = "ur_default", text = "Those who loved him built this tomb on Sorrow Hill and set his likeness over the door. I came later, to keep it, when there was no one left who could." } },
       choices = {
         { text = "No one else came to keep it?", next = "stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -120,7 +120,7 @@ P:NPC {
         { text = "Did the Crusade never ask you to join them?", tag = "Persuade", next = "stay_red",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "PALADIN", "PRIEST" } } } } },
           fail = { next = "stay_red_no", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     stay_leave = {
@@ -135,7 +135,7 @@ P:NPC {
       lines = { { id = "sr_default", text = "They asked, and for a season I nearly said yes, because they were the only ones still fighting and I was tired of praying alone. Then I saw what they did to a family at the bottom of this hill, and I came back up and haven't gone down to them since." } },
       choices = {
         { text = "Thank you for telling me that.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stay_red_no = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Then keep the grave. Someone must remember.", next = "BACK", reply = "Then I'll keep it, gladly, and sweep the steps tomorrow as I did today. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the dead go. The living need you more.", next = "BACK", reply = "They do, and I won't turn them away, not ever. But I'll not let Uther be forgotten while I can still lift a broom.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -158,14 +158,14 @@ P:NPC {
       lines = { { id = "ga_default", text = "With patience, clean water carried up from below the hill, and a prayer every morning. The plague creeps in at the edges, and I pull it out like any other weed." } },
       choices = {
         { text = "Does the Light really keep the plague back?", next = "garden_light" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     garden_light = {
       lines = { { id = "gl_default", text = "It keeps me back from despair, which is most of the work. The rest is digging, and I'd not claim a miracle where a good spade did the job." } },
       choices = {
         { text = "Honest of you to say so.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -173,14 +173,14 @@ P:NPC {
       lines = { { id = "hi_default", text = "Andorhal smouldering away to the north, the Scourge walking their rounds, and now and then a pair of red cloaks riding hard for Hearthglen. Travelers come up the hill too, and I give them bread and send them on." } },
       choices = {
         { text = "The Scourge must come near at times.", next = "hill_scourge" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "andorhal" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "andorhal" } } },
       },
     },
     hill_scourge = {
       lines = { { id = "hs_default", text = "They come to the foot of the hill and stop, as if they've forgotten why they came. I like to think it's the Lightbringer's doing, though it may only be that there's nothing up here they want." } },
       choices = {
         { text = "I'd rather believe it's Uther.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -188,7 +188,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Not as he taught you, no; I'm a priest, and he'd have despaired of my swordwork. But I listened to him preach, once, and he spoke of the Light as a duty you carry rather than a gift you're handed." } },
       choices = {
         { text = "It's a duty, and I'll carry it.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -196,7 +196,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "Far, and very quiet, as if it were listening rather than speaking. I've come to think that's what it does in sick places: it waits for someone to keep faith without being answered." } },
       choices = {
         { text = "That's a hard sort of faith.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "They do, and some of them believe it to the bone. Uther would have stood between them and the innocents they burn, and I pray he'd have found a way to make them listen, because I never have." } },
       choices = {
         { text = "They've forgotten what he stood for.", next = "BACK", fx = { affinity = 1, learn = { "scarlet_crusade" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

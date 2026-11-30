@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does the ore come from?", next = "thorium_ore" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thorium_ore = {
@@ -101,7 +101,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret the work?", next = "quota_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     quota_regret = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Who sells them, then?", next = "plans_lokhtos" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     plans_lokhtos = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "A Brotherhood man inside the mountain? That's brave.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I know that colour?", next = "craft_colour" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft_colour = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Ironforge will always stand first. That won't change.", next = "BACK", reply = "Maybe it will, an' maybe it won't, but we'll see whose anvil's still ringin' when the Firelord's gone. Come back in ten years.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Forget the clans. Let the steel decide.", next = "BACK", reply = "Now that's a fair-minded thing tae hear from a stranger. Let the steel speak, an' I'll stand by mine.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep your secret.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "Why risk the Cauldron at all?", next = "work_cauldron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     work_cauldron = {
@@ -322,14 +322,14 @@ P:NPC {
       choices = {
         { text = "A debt like that can be paid off.", next = "BACK", reply = "I hope so, an' I'll keep payin' till it is. One supper at a time.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Some ledgers never balance, Scrange.", next = "BACK", reply = "Maybe they don't, but I'll keep payin' anyway, an' the lads'll keep eatin' while I do.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     title_fault = {
       lines = {
         { id = "tf_default", text = "Kindly said, an' the Overseer says the same, but I was a slave wi' a tally board instead of a pick, an' the lads wi' picks remember. They trust me now, most of them, an' that took a long while." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
     slaves = {
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "Could the Brotherhood free them?", next = "slaves_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     slaves_free = {
@@ -348,7 +348,7 @@ P:NPC {
       choices = {
         { text = "Then you wait, and save the ones you can.", next = "BACK", reply = "That's the plan, an' it's a slow one, but it's the only one that doesnae end in more chains. Every one we save counts.", fx = { align = { order = 1 } } },
         { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "Aye, an' I've said the same in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -356,7 +356,7 @@ P:NPC {
       lines = {
         { id = "o_default", text = "He planned the way out, an' he carried the worst o' it, an' he's carried us since. If he says somethin's his responsibility, believe him, for he means every rock an' every dwarf on this cliff." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hansel = {
       lines = {
@@ -365,7 +365,7 @@ P:NPC {
       choices = {
         { text = "Let the man rest. He's earned it.", next = "BACK", reply = "I've let him, mostly, an' I'll keep lettin' him. Some men have done enough night carts for a lifetime.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "A rota is a rota. He should be on it.", next = "BACK", reply = "It is, an' I'll put him back on it the day he's fit. Until then, the ledger can wait.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
 
@@ -396,7 +396,7 @@ P:NPC {
       },
       choices = {
         { text = "Forgotten what?", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

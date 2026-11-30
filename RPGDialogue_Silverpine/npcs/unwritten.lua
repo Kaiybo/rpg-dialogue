@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "And now that it's gone?", next = "w3_gone" },
         { text = "I'm sorry you suffered.", next = "BACK", reply = "Water does not suffer as you do, mortal. It remembers, which is slower, and lasts longer." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_gone = {
@@ -83,7 +83,7 @@ P:NPC {
         { id = "ybspminormanifestationwater2", when = { class = "SHAMAN" }, text = "You feel it too, shaman. The water is heavy with what it has seen." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yold = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "yspminormanifestationwater2", when = { class = "SHAMAN" }, text = "You know this already. The elements are old beyond counting, and still they are reborn each day." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ysee = {
@@ -101,7 +101,7 @@ P:NPC {
       },
       choices = {
         { text = "Can it be healed?", next = "yheal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yheal = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help cleanse it.", next = "BACK", reply = "The tide thanks you, mortal. Remember this promise.", fx = { align = { light = 1 } } },
         { text = "Mortals must live. Some poison is the price.", next = "BACK", reply = "Then the water will remember that too, and it will not forget.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Poison seeped down from the land where the dead brew their tinctures, and from the wizards' works across the lake. Water carries everything that is poured into it, mortal, and it cannot choose what it carries." } },
       choices = {
         { text = "The Forsaken poisoned you?", next = "forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     forsaken = {
@@ -149,18 +149,18 @@ P:NPC {
     },
     calm = {
       lines = { { id = "c_default", text = "Calm as still water, for now. The tide will rise again and fall again, and when it falls I will be quiet, and when it rises I will remember you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     favour = {
       lines = { { id = "fa_default", text = "Carry clean water from this place to the one who sent you, and the water will know your hand is honest. A totem of water is not made with wood, shaman, but with trust." } },
       choices = {
         { text = "Who sent me, in your eyes?", next = "sender" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sender = {
       lines = { { id = "s_default", text = "One who listens to the elements and taught you to listen too. When you bring the water back, they will see that the sea has spoken to you, and they will teach you to speak back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "Why would they do that?", next = "w3_why" },
         { text = "Eight against twenty is a good stand.", next = "BACK", reply = "It's a good story, now. At the time it felt like waiting to be eaten, which it was." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w3_why = {
@@ -216,7 +216,7 @@ P:NPC {
       choices = {
         { text = "The Dark Lady's law is all that keeps us from being Scourge again.", next = "BACK", reply = "It is. Without her order we'd be mindless things in the pines, and I'll not go back to that.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Out here among the pines, the Undercity's laws hardly matter.", next = "BACK", reply = "They matter as much as the Deathguard say they do, and we're out here too. Remember that.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ylife = {
@@ -225,7 +225,7 @@ P:NPC {
         { id = "ysildeathguard2", when = { race = "Scourge" }, text = "You'll have your own memory of that day, perhaps. We all do. Most of us don't speak of it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -248,18 +248,18 @@ P:NPC {
     },
     worgen = {
       lines = { { id = "wo_default", text = "Wolf-men, out of Shadowfang Keep and the woods round about. Arugal brought them here, the mad wizard, and now they hunt anything that moves. We've lost good soldiers to their teeth." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     gilneas = {
       lines = { { id = "gi_default", text = "Gilneas, sealed up tight behind Greymane's wall. They shut the door on Lordaeron when we needed them, and they've not opened it since. I'd like a word with their king one day." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     serve = {
       lines = { { id = "se_default", text = "She broke the Lich King's hold on us and gave us back our own minds. A debt like that, you pay with your whole unlife and count yourself lucky." } },
       choices = {
         { text = "That's loyalty worth having.", next = "BACK", reply = "It is. Remember it, if you ever think of crossing her.", fx = { align = { order = 1 } } },
         { text = "Trading one master for another is no freedom.", next = "BACK", reply = "Careful. Not everyone here will take that as a joke.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xsep = {
@@ -276,7 +276,7 @@ P:NPC {
         { id = "xd1", text = "A mage, or he was, before he died. He's got his nose in Dalaran's business up at Ambermill, and I don't envy any mage who gets on his wrong side." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xfear = {
@@ -302,7 +302,7 @@ P:NPC {
         { id = "xp1", text = "By day they're Gilneans farming the fields, and by night they're something else. Arugal's curse got into them, and they don't know it, or they won't say." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

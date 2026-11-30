@@ -63,7 +63,7 @@ P:NPC {
       lines = { { id = "w5_manif_l", text = "A guest, and a very old one. When I hold up fouled water from the wells and ask, the sea sends something of itself to taste it. It does not serve me. It answers because it is curious about the land, the way the land is curious about the sea." } },
       choices = {
         { text = "Is it dangerous to call it?", next = "w5_manif2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_manif2 = {
@@ -71,14 +71,14 @@ P:NPC {
       choices = {
         { text = "Ask small and give thanks. The spirits deserve respect.", next = "BACK", reply = "Yes. That is the whole of the shaman's road, in one breath.", fx = { align = { order = 1 } } },
         { text = "A shaman's strength is in commanding the elements, not asking.", next = "BACK", reply = "Some believe so. The sea has drowned a few of them, quite politely.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     water = {
       lines = { { id = "wa_default", text = "That it flows, it erodes, and it makes clean all manner of things, and that its power to heal and replenish has no equal. Learn too that poisoned water can ruin a land, and you'll understand why it must be guarded." } },
       choices = {
         { text = "Guarded from whom?", next = "purity" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     purity = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Cleanse it and teach them. Punishment fixes nothing.", next = "BACK", reply = "The water would agree with you, I think, because it never punishes, it only carries and cleans. Perhaps you've given me the answer I couldn't find alone here by the shore.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Those who poison the water should pay for it.", next = "BACK", reply = "Many would say so, and when I see a poisoned stream I feel the same anger. But the water does not heal faster because someone has suffered for fouling it, and that troubles me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     humans = {
@@ -98,12 +98,12 @@ P:NPC {
       lines = { { id = "br_default", text = "Brine lives deep in the southern Barrens, alone, with the quilboar all around her and no protection but what she makes. She'll ask you why you've come, and you'd do well to have an honest answer." } },
       choices = {
         { text = "And after Brine?", next = "silverpine" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     silverpine = {
       lines = { { id = "si_default", text = "There's a shrine on the Silverpine coast, west of the Sepulcher, where the plague has tainted the pool and the spirits there no longer speak to our people. You'll take Brine's water and set it right, and then you'll bring me the proof." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     felwood = {
       lines = { { id = "fe_default", text = "It is not for me to decide if this water will be made pure, only to ask the spirits of water and let them judge whether the cause is just. Stopping the malice in Felwood seems noble enough, so give me a moment, and we'll hear what they say." } },
@@ -111,14 +111,14 @@ P:NPC {
     },
     xanis = {
       lines = { { id = "xa_default", text = "Xanis and I sat by the same fire as children, before the tauren had a bluff to call home. He went up to the Spirit Rise to teach, and I came down to the sea to listen, and we both think the other chose wrongly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     mahren = {
       lines = { { id = "mh_default", text = "She does, further up the shore, and she listens to the wind as I listen to the tide. We share fish and silence, and once a season we share a fire and tell each other what the spirits have said. Hers talk more than mine, and they gossip." } },
       choices = {
         { text = "What do the winds gossip about?", next = "mahren2" },
         { text = "Two seers on one shore. The spirits must be busy.", next = "mahren2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mahren2 = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Does the sea ever speak of anything else?", next = "sea2" },
         { text = "I'll keep off the boats for three days, then.", next = "sea2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sea2 = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "Should they be driven off the coast?", next = "w5_murloc2" },
         { text = "I hunt the coast too. Murlocs ruin a good stalk.", next = "BACK", when = { class = "HUNTER" }, reply = "They do. Learn the sound they make before they rise, and you will hear them coming long before your beast does." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_murloc2 = {
@@ -212,14 +212,14 @@ P:NPC {
       choices = {
         { text = "Let the sea keep its balance. We take only what we need.", next = "BACK", reply = "Spoken like a true hunter of the shore. Jorn would argue, but he is far inland.", fx = { align = { light = 1 } } },
         { text = "Cull them. They prey on fishers, and that's enough.", next = "BACK", reply = "You sound like my brother. Come back when one has nearly drowned you, and we will speak again.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     isha = {
       lines = { { id = "is_default", text = "Isha Awak, the Deep Doom, is the great beast who rules these waters, strong and solemnly proud. The humans on the coast fear him, because he has eaten many of them, but I'm grateful that he's here." } },
       choices = {
         { text = "Grateful? That beast is a man-eater.", next = "prey" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     prey = {
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt him for the honour of it, as you say.", next = "BACK", reply = "Then you have listened, and the sea will know it. Go with respect in your heart, and if the Earth Mother wills it, you'll hear that great heart beating before you strike.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast is a beast. I'll hunt him for his heart.", next = "BACK", reply = "A beast is never only a beast, hunter, and the ones who think so rarely come back from deep water. Hunt him if you must, but do not be surprised if he hunts you in turn.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     jorn = {
@@ -239,12 +239,12 @@ P:NPC {
       lines = { { id = "se_default", text = "Patiently, and with a long spear, and with the sea's salt stinging your nose. You learn the tides the way you'd learn a herd's paths, and you wait for the beast to come to the shallows." } },
       choices = {
         { text = "And the humans on this coast?", next = "humans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     humans = {
       lines = { { id = "hu_default", text = "The coast is held by humans from Northwatch, so be wary when you look for the deep water. They fear Isha Awak more than they fear me, which is wise of them, though not very flattering." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     see = {
       lines = { { id = "sa_default", text = "It means you'll find, one day, that you know where a beast will be before it knows itself. Isha Awak lived his whole life knowing that, and now some of it lives in you." } },
@@ -255,7 +255,7 @@ P:NPC {
       choices = {
         { text = "What does the wind tell you lately?", next = "islen2" },
         { text = "A hunter and a seer make good neighbours.", next = "islen2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     islen2 = {
@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "Why leave the turtles?", next = "shallows2" },
         { text = "Murlocs are a pest wherever there's water.", next = "shallows2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     shallows2 = {

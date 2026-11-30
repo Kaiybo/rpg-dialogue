@@ -25,7 +25,7 @@ P:NPC {
       choices = {
         { text = "Then keep them steady, Felicia. They need you.", next = "BACK", reply = "I'll do my best, though some nights it's me who needs steadying more than them. Thank you for the kind word.", fx = { align = { order = 1 } } },
         { text = "Gryphons should be brave. Train them harder.", next = "BACK", reply = "You can't train the fear out of a bird that sees wolves under its roost every night. Kindness works better, though it's slower.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Keep them on their schedule. They'll adjust in time.", next = "BACK", reply = "Maybe, but they've had three years and they're still sleepy. Patience has its limits, even for a gryphon.", fx = { align = { order = 1 } } },
         { text = "Fly them out to the open hills each week for the sun.", next = "BACK", reply = "That's a lovely thought, and I'd do it if I had the hours. Maybe in the spring, when the roads are quieter.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because they can't see through the canopy, and a gryphon that can't see the ground is a frightened gryphon. They fly high over Duskwood and they don't come down until Darkshire's lamps are under them." } },
       choices = {
         { text = "You must have lost a gryphon or two.", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     a2 = {
@@ -159,12 +159,12 @@ P:NPC {
       choices = {
         { text = "Someone should have gone. Every life matters, even a beast's.", next = "BACK", reply = "I thought so too, and I went myself, though not far. I found feathers and nothing else.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "The Watch was right. You don't risk men for a bird.", next = "BACK", reply = "I know it, and I told myself the same. It still doesn't sit right with me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "Couriers for the Night Watch, mostly, and the odd merchant who's had enough. Hardly anyone flies in, except adventurers like you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -206,7 +206,7 @@ P:NPC {
         { text = "Tell them the blade's blessed; frightened folk pay more.", next = "BACK", reply = "Frightened folk who trust a lie end up in Tranquil Gardens. I'll not have their ghosts blaming my forge.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll fight with honest steel and lightning both.", next = "BACK", reply = "Then you'll last longer than most, and I'll sell you the steel to do it with. The lightning's your business.", fx = { align = { honor = 1 } } },
         { text = "If nothing's ever enough, there's no point bothering.", next = "BACK", reply = "Then don't bother, and see how long you last. I'll keep selling to the ones who do.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight fair, with my own claws, and win.", next = "BACK", reply = "You might, being what you are, and I hope you do. I'll keep the axe ready just in case.", fx = { align = { honor = 1 } } },
         { text = "Fair is for tourney grounds. I'll take every edge.", next = "BACK", reply = "Now that's Duskwood thinking, and I'll sell you every edge I've got. Fair dies young out here.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -332,7 +332,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Folk will tell you silver, but folk tell you all sorts. What works is a heavy blade, a steady arm and a friend at your back, and I can only sell you the first of those." } },
       choices = {
         { text = "And against the walking dead?", next = "a2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     a2 = {
@@ -340,12 +340,12 @@ P:NPC {
       choices = {
         { text = "Faith is the better weapon. Steel only finishes the job.", next = "BACK", reply = "Maybe it is, and I'll not argue with a priest. But I'll still sell the steel to finish the job.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Steel is what keeps this town alive, not prayers.", next = "BACK", reply = "It is, and it always has been, though the priests won't say so. I'll keep the forge hot.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     b = {
       lines = { { id = "b_default", text = "We're Gnarltrees, and that's enough said. She sells to the town and I sell to the Watch, and we both sell more than we'd like." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {

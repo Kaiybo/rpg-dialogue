@@ -111,7 +111,7 @@ P:NPC {
       },
       choices = {
         { text = "Which was it, Roberts?", next = "hurt_truth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hurt_truth = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "That's stubborn, not brave.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     watch = {
@@ -137,13 +137,13 @@ P:NPC {
       },
       choices = {
         { text = "Where has the army gone?", next = "watch_army" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     watch_army = {
       lines = { { id = "wa_default", text = "Off in Lordaeron and wherever else the kingdom's sent them, and the rest of us hold Elwynn with what's left. Ask Dughan if you want the full grumble; he does it better." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     heal = {
       lines = {

@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "May Elune keep them.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It is the season when we honour those who came before us, when the Moonglade opens its paths and Elune's light falls on all who seek it. The elders scattered across the world wait to share their wisdom with those who seek them." } },
       choices = {
         { text = "What wisdom do you share?", next = "festival2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     festival2 = {
@@ -116,12 +116,12 @@ P:NPC {
       choices = {
         { text = "The old ways keep us humble.", next = "BACK", reply = "They do, and humility has saved more lives than any sword.", fx = { align = { order = 1 } } },
         { text = "The future matters more than the past.", next = "BACK", reply = "Perhaps, but the future is built on the past, whether we wish it or not.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because even the darkest places need a light, and because those who come here prove their courage. Hakkar's servants still stir in the depths, but they cannot touch an elder's spirit." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     blessing = {
       lines = { { id = "b_default", text = "Then take this coin of ancestry, and carry my blessing with it. May it guide you through the new year as the stars guide travellers through the night." } },
@@ -129,7 +129,7 @@ P:NPC {
     },
     nelf = {
       lines = { { id = "n_default", text = "And with you, child. Remember the Sentinels and the druids when you leave this place, and remember that the moon watches over all of us, even here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     yold = {
       lines = {
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Why sing here, of all places?", next = "ysing" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ysing = {

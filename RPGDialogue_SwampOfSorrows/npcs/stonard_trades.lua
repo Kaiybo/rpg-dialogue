@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope his master returns.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Old stone from the first Horde?", next = "dry_stone" },
         { text = "What happens if you miss a day?", next = "dry_rot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dry_stone = {
@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "drr_default", text = "Then the swamp gets into the feet, and a wolf with foot rot is a wolf that limps for a month and bites whoever tries to help. I lost a good worg to it my first season here, and I haven't missed a day since." } },
       choices = {
         { text = "That's hard work for one orc.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -149,12 +149,12 @@ P:NPC {
       choices = {
         { text = "Dragonkin? Here?", next = "wilds_dragon" },
         { text = "How do you teach a beast to fear a log?", next = "wilds_log" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wilds_dragon = {
       lines = { { id = "wid_default", text = "Green ones, around the sunken temple in the Pool of Tears, and they don't sleep the way they ought to. Fel'zerul, our troll who watches the temple, says the trolls in the temple are behind something, so if you want the rest of that story, ask him and not me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     wilds_log = {
       lines = { { id = "wil_default", text = "You don't, because a thirsty beast forgets everything you've taught it the moment it smells water. You teach yourself instead, and you walk to the bank first and look at every log until it either blinks or doesn't." } },
@@ -229,7 +229,7 @@ P:NPC {
         { text = "Every vial should be exactly what its label says.", next = "BACK", reply = "Yes! A label is a promise, and I keep every one of mine in order.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Swap the labels; nobody can tell one green vial from another.", next = "BACK", reply = "I can tell, and so can whoever drinks it. Get away from my shelf.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "You and Thultazor sell much the same wares.", next = "hall_thultazor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hall_thultazor = {
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "A sensible treaty.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     herbs = {
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "What lives beside them?", next = "herbs_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     herbs_danger = {
@@ -256,7 +256,7 @@ P:NPC {
       },
       choices = {
         { text = "Then your stock is hard won.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xherb = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "Oilcloth, and the same day. Understood.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwar = {
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "Careful hands were worth as much as axes.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "or_default", text = "Because a grunt once knocked a jar of firebloom into a crate of swamp moss, and the smoke closed the hall for a day. Since then, everything that burns sits far from everything that's damp, and everything that's both sits under my bed." } },
       choices = {
         { text = "Under your bed?", next = "order_bed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     order_bed = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "Discoveries need a little chaos. Let him work.", next = "BACK", reply = "Let him, I do, and I sweep. But somebody has to count what he's broken before it breaks someone.", fx = { align = { order = -1 } } },
         { text = "Careful work saves lives. You're right to keep count.", next = "BACK", reply = "Someone agrees with me at last! Don't tell Rogvar, or he'll sulk in the fumes for a week.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "da_default", text = "It gets into everything, so powders cake, oils turn and dried herbs go black in a week if they're left open. I wax the corks and keep the crates up off the floor, and still I lose a tenth of what comes in." } },
       choices = {
         { text = "Can anything be done about it?", next = "damp_fix" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     damp_fix = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stay out of it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "What do they fear in the pass?", next = "ban_car2" },
         { text = "I've driven that road myself.", next = "ban_car2", when = { faction = "Horde", minLevel = 35 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ban_car2 = {
@@ -477,7 +477,7 @@ P:NPC {
       lines = { { id = "go_default", text = "Booty Bay, mostly, by way of the caravans to Grom'gol, and a little from Kargath when the riders bring it. The goblins sell to everyone and charge the Horde the same as the Alliance, which I've always thought was the most honest thing about them." } },
       choices = {
         { text = "You like dealing with goblins?", next = "goods_goblins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     goods_goblins = {
@@ -489,7 +489,7 @@ P:NPC {
       lines = { { id = "le_default", text = "I don't name names, but I'll say that a certain cook buys more salt than any orc could eat and pays for it in stew. And a certain smith pays on time to the day, so he gets the good flux." } },
       choices = {
         { text = "This cook pays you in stew?", next = "ledger_stew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ledger_stew = {
@@ -503,7 +503,7 @@ P:NPC {
       choices = {
         { text = "A merchant has a right to his margin. Charge what you must.", next = "BACK", reply = "Thank you. You'd be amazed how many grunts think thread grows on trees in the swamp.", fx = { align = { honor = -1 } } },
         { text = "The Horde's soldiers shouldn't pay a merchant's margin.", next = "BACK", reply = "They shouldn't, and I'd lower it if the tolls came down. Take it up with the trolls on the coast, not me.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -562,7 +562,7 @@ P:NPC {
         { text = "Mix a little wet coal in; nobody weighs it twice.", next = "BACK", reply = "I weigh it twice, and so does every smith in this camp. Try it and see.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who decides what the forge makes first?", next = "stonard_ruag" },
         { text = "A town this size, and three armourers.", next = "stonard_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     stonard_ruag = {
@@ -571,7 +571,7 @@ P:NPC {
       },
       choices = {
         { text = "The wall first is the right order.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     stonard_why = {
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "Then your coal matters more than most.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     caravans = {
@@ -589,7 +589,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever try to cheat you?", next = "caravans_cheat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     caravans_cheat = {
@@ -598,7 +598,7 @@ P:NPC {
       },
       choices = {
         { text = "A goblin respects a buyer who checks the sack.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmine = {
@@ -607,7 +607,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you the first sack.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwar = {
@@ -616,7 +616,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sell me oil and a whetstone.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -651,7 +651,7 @@ P:NPC {
       lines = { { id = "sw_default", text = "Because the coal's always damp, so it smokes instead of burning, and the iron rusts between the forge and the quench. I spend my mornings keeping things dry and my evenings fixing what got wet anyway." } },
       choices = {
         { text = "Why not move the forge somewhere drier?", next = "swamp_move" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     swamp_move = {
@@ -665,13 +665,13 @@ P:NPC {
       choices = {
         { text = "Send the miners in with guards. Take what's yours.", next = "BACK", reply = "With guards, aye, and that's what I keep telling the Commander. He keeps saying no, and I keep running short.", fx = { align = { order = -1 } } },
         { text = "The Commander's right to keep them safe.", next = "BACK", reply = "Safe and poor, aye, and that's Stonard. I'll keep working with what the caravans bring.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     hartash = {
       lines = { { id = "ha_default", text = "When the caravans bring good ore, aye, and we make blades between us that are better than either of us makes alone. He'll tell you he does the real work, and I let him, because he's got the louder voice." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     xsmith = {

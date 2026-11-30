@@ -68,14 +68,14 @@ P:NPC {
       lines = { { id = "bl_default", text = "It cracks the shell the Scourge put around a spirit, like a good pick through a bad seam, and then it lets the spirit go. The first blast makes them angry, I won't lie, and the second sets loose what's inside, which is the bit that matters." } },
       choices = {
         { text = "What's inside?", next = "blaster_inside" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     blaster_inside = {
       lines = { { id = "bi_default", text = "Little lights, a wisp or two, or three if it was a big soul. They drift off, and I like to think they're going somewhere better, though I've no gauge that measures that." } },
       choices = {
         { text = "That's a kind thing to build.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "ha_default", text = "My mother was in Stratholme when the prince came to purge it, and she didn't come out. Some threw themselves into the fires rather than be made into Scourge, and I've never known which way she went." } },
       choices = {
         { text = "Is that why you go into the city?", next = "hate_mother" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hate_mother = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Hold on to the other thing. It's what matters.", next = "BACK", reply = "I'll try, {g:lad|lass}. Some days it's the only thing that keeps the hate honest.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Hate's served you well. Keep it sharp.", next = "BACK", reply = "It has, and it will, but I'd not want it to be all that's left of me. Keep it sharp, aye, but keep the other thing too.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -100,14 +100,14 @@ P:NPC {
       lines = { { id = "cr_default", text = "They'd sooner destroy the innocent dead than spare them an ounce of pity. I'd sooner save them, and that's the whole difference, but it's a difference the size of a mountain." } },
       choices = {
         { text = "So you'd save even the Forsaken.", next = "crusade_forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     crusade_forsaken = {
       lines = { { id = "cf_default", text = "The ones who want saving, aye, and the ones who don't, I'll leave be. Compassion's what separates us from the beasts, and I'll not ration it by who has a heartbeat." } },
       choices = {
         { text = "That's a rare view out here.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
 
@@ -123,14 +123,14 @@ P:NPC {
       lines = { { id = "st_default", text = "The Scarlets hold the gates and the market, barricaded in like it'll save them, and the Baron and his dead hold everything past the slaughterhouse. The ghosts wander between the two, and nobody on either side looks at them twice." } },
       choices = {
         { text = "Who is this Baron?", next = "streets_baron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     streets_baron = {
       lines = { { id = "sb_default", text = "Rivendare, a lord of Lordaeron who sold his own city to the Cult before the plague ever came. He sits in the Scourge's half like a spider in a web, and every ghost I free is one less thread for him to pull." } },
       choices = {
         { text = "Should the Dawn storm the city?", next = "streets_storm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     streets_storm = {
@@ -147,14 +147,14 @@ P:NPC {
       lines = { { id = "au_default", text = "The fellow the dead walk past? Aye, I've met him, and I'll admit I pointed the blaster at him for a good long while. There's a soul in there all right, but it's knotted up with the plague so tight I couldn't tell you which is holding which." } },
       choices = {
         { text = "Could your blaster free him?", next = "augustus_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     augustus_free = {
       lines = { { id = "af_default", text = "Maybe, and maybe it'd just drop him dead in the street, and he didn't ask me to. So I bought a spool of wire from him instead and left him to his shop, and I still don't know if that was kindness or cowardice." } },
       choices = {
         { text = "It was a kindness, Egan. He gets to choose.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -162,14 +162,14 @@ P:NPC {
       lines = { { id = "cl_default", text = "Ironforge born, though I left young to chase gears in Gnomeregan, back when the gnomes still had it. Then my mother married a man from Stratholme, and I followed her east, and you know the rest." } },
       choices = {
         { text = "Do you ever think of going home?", next = "clan_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     clan_home = {
       lines = { { id = "ch_default", text = "Every winter, when the coil freezes and my fingers with it. But there's nobody in the mountain waiting on me, and there's a whole city of souls out here that is, so I stay." } },
       choices = {
         { text = "The mountain will keep. Raise a mug to it someday.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "li_default", text = "Maybe it could, if there were enough of ye and ye had a hundred years. I've got a blaster and a dwarf's stubbornness, which is harder than granite, and I'd be glad of your prayers on top of it." } },
       choices = {
         { text = "You'll have them.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

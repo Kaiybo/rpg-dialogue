@@ -66,7 +66,7 @@ P:NPC {
         { text = "A kingdom can't take everyone. Stormwind did what it could.", next = "BACK",
           reply = "Perhaps, but they found room for the gnomes who could make them money, and that's the sort of sum even a sugar cake can't sweeten.",
           fx = { align = { light = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_x = {
@@ -80,7 +80,7 @@ P:NPC {
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Maybe gnomes should stop building things that explode.", next = "BACK",
           reply = "Maybe humans should stop building things that burn, and then we'll compare notes.", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hu_x_soft = {
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave the blue lever alone, Razzle.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hu_x_fail = {
@@ -98,7 +98,7 @@ P:NPC {
         { id = "huxf_default", text = "That's very sweet, but it sounded rather like a sugar cake, if you see what I mean. Ask me about tolerances some time and we'll see." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
         { text = "Farewell, Razzle.", next = "END" },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "He mended clocks. Thank you, Razzle.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Test it properly first. I won't lose him twice.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gnomeregan = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Mekkatorque did what he had to. Stand by him.", next = "BACK", reply = "Oh, I do stand by him, completely, at least ninety-four percent of the time, and the other six percent I keep to myself, which I think is very loyal.", fx = { align = { order = 1 } } },
         { text = "Someone should answer for it, High Tinker or not.", next = "BACK", reply = "Maybe someone should, but I don't think it should be him alone, and if we started handing out blame for Gnomeregan, I'm not sure any of us would come out clean.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     machine = {
@@ -189,14 +189,14 @@ P:NPC {
     ozzie = {
       lines = { { id = "o_default", text = "The cleverest gnome I know and the worst at remembering lunch. He draws the schematics, and I make them work, or at least make them explode less." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     schematics = {
       lines = { { id = "s_default", text = "Here, look, that's the crank-o-ratchet and that's the restabilization housing. See how the cogs have to sit? That's why the lepers' parts are so valuable; they're all from Gnomeregan's own workshops." },
       },
       choices = {
         { text = "That housing will crack under the heat.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     saved = {
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Then we'll save them together.", next = "BACK", reply = "Together, yes, that's exactly the right word, and I'll put your name on the schematic right beside mine, because a cure always works better with two signatures.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "Some of them may be past saving. Be ready for that.", next = "BACK", reply = "I know, I know, and I've done the sums, but if I let myself believe it I'd put down my tools, and then where would any of us be?", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

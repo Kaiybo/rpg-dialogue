@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "I've come to mend, Lorelae.", next = "BACK", reply = "Then you'll find the Circle's door open wider each time you come back to it. A dwarf who mends would be a fine thing to see.", fx = { align = { honor = 1 } } },
         { text = "I've come for what the Circle can offer me.", next = "BACK", reply = "Many come for that, and the Circle gives what it can to those who've given first. Bring us some mending, and the rest will follow.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhsham = {
@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "I'll earn your wares fairly, like anyone else.", next = "BACK", reply = "That's the right way. Hamuul's students said the same when they first came up the road, and now half my ledger is tauren names.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the Circle trusts my people, it should trust me now.", next = "BACK", reply = "The Circle trusts the tauren because they've worked beside us, not because of their name. Your own deeds will speak for you soon enough.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "I'll earn it the right way, through good work.", next = "BACK", reply = "Then you'll find the Circle grateful, and slow to forget it. Start with the Timbermaw, who keep score more closely than I do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Trust ought to be given, not traded for chores.", next = "BACK", reply = "Perhaps among friends it should be, but the Circle has been betrayed before by those who asked for trust and gave nothing. Mending is how we learn who you are.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "Then you're the kind of hunter the Circle welcomes. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
         { text = "The wild has plenty. A little extra won't hurt it.", next = "BACK", reply = "A little extra, taken by everyone, is how Felwood began to starve. I'd ask you to think on that.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhcast = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn it with deeds, in Felwood and beyond.", next = "BACK", reply = "Then the druids will speak your name gladly, whatever banner you march under. Felwood has need of every healer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't need the Circle's trust to do good.", next = "BACK", reply = "No, you don't, and I'd not argue otherwise. Only the Circle remembers kindly, and it's good to be remembered.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then I'll do my work where the druids can see.", next = "BACK", reply = "That would be a fine thing, and the druids would notice it quickly. A songflower cleansed in daylight speaks for itself.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Deeds done unseen are still deeds, Lorelae.", next = "BACK", reply = "They are, and the land feels them even when the druids don't. But trust grows slower in the dark, I'm afraid.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "There's wisdom in leaving the world whole.", next = "BACK", reply = "There is, and it's the Circle's whole teaching in one sentence. I'm glad to hear a mage say it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Borrowing is how anything great gets built.", next = "BACK", reply = "And how anything great gets broken, too, as the Highborne learned. I hope your debts are smaller than theirs.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "Then I'll heal what I can, for the forest's sake.", next = "BACK", reply = "Then the forest will feel it, and the druids will notice in time. They'll grumble about your company all the while, but they'll notice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Forgiveness is their concern. I'll keep my company.", next = "BACK", reply = "That's your right, and the Circle won't force you. But I hope you'll think on what you carry.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -183,7 +183,7 @@ P:NPC {
         { id = "goods_default", text = "Patterns and formulas the druids have shared, mostly, and things the Circle needs made. Most of them I can only offer to those the Circle trusts, and the Circle is slow to trust." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trust = {

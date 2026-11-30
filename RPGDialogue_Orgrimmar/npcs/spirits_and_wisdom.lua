@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "lo_default", text = "They be like two old women at the same market, mon, polite to each other's faces and grumbling behind their backs. I don't take sides, I just listen to whichever one be talking loudest." } },
       choices = {
         { text = "Which one talks loudest?", next = "loudest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     loudest = {
@@ -60,30 +60,30 @@ P:NPC {
       choices = {
         { text = "Healing matters most. I'll keep to the Light.", next = "BACK", reply = "The Light be glad of you, mon. Keep it close, and the shadow stay quiet in the corner where it belong.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The shadow has power. I'll listen to it.", next = "BACK", reply = "Listen, then, but don't answer it too often, mon. The shadow be a good talker and a bad friend.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     want = {
       lines = { { id = "wa_default", text = "Respect, mostly, and a little bit of your time. The loa want offerings, the Light wants you to be good, and the shadow wants you to keep coming back, which be the dangerous one." } },
       choices = {
         { text = "I'm a priest. What do I owe them?", next = "want_priest", when = { class = "PRIEST" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     want_priest = {
       lines = { { id = "wp_default", text = "More than the others, mon, because you be asking every day. And pray quietly, because the ones who shout their prayers be mostly trying to be heard by the people around them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     bowl = {
       lines = { { id = "bo_default", text = "Offerings, mon, for whichever spirit be hungry today. Last week somebody left a goblin's IOU in there, and I think the loa be still laughing about it." } },
       choices = {
         { text = "What's the strangest offering you've had?", next = "bowl_strange" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     bowl_strange = {
       lines = { { id = "bs_default", text = "A Forsaken once left his own finger, very politely, and told me he didn't need it any more. I gave it back to him, mon, because some gifts be too generous even for the loa." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     watching = {
       lines = { { id = "wt_default", text = "Maybe, mon, but it be much easier if you just tell me. When things go very bad and nobody be looking, who do you call on?" } },
@@ -97,23 +97,23 @@ P:NPC {
     },
     watch_light = {
       lines = { { id = "wl_default", text = "Then the Light be hearing you, mon, and it be a good listener, though it doesn't laugh much. Keep it company, but say hello to the loa now and then so they don't sulk." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     watch_loa = {
       lines = { { id = "wo_default", text = "Good, mon, then your grandmother taught you right. The loa remember who calls them, and they remember who stops." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     watch_earth = {
       lines = { { id = "we_default", text = "The Earth Mother be a big quiet one, mon, and she never gossips with the loa, which they don't like at all. Keep her close, because she be steadier than most." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     watch_dead = {
       lines = { { id = "wd_default", text = "Then you be calling now, mon, and that be the start of something. The dead make the most interesting people to pray with, because they already know what be waiting." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     watch_self = {
       lines = { { id = "ws_default", text = "Ha! A lot of people say that, mon, right up until the night they can't. When that night comes, call somebody, and don't be too proud about who answers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {
@@ -187,12 +187,12 @@ P:NPC {
       lines = { { id = "da_default", text = "A city full of humans who think they invented magic, mon, and then hid behind a big wall when the Scourge came. They be clever, I'll give them that, but clever isn't the same as wise." } },
       choices = {
         { text = "I studied in Dalaran, once.", next = "dalaran_forsaken", when = { race = "Scourge", class = "MAGE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dalaran_forsaken = {
       lines = { { id = "df_default", text = "Then you know how they look down their noses at everyone, mon, and you know they didn't save you when it counted. You be one of mine now, so stop sounding homesick." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     danger = {
       lines = { { id = "dg_default", text = "Very, mon, so I don't teach fools. Too much arcane and you start wanting more and more, and then one day you be hungry for nothing else, and that be the end of you." } },
@@ -200,7 +200,7 @@ P:NPC {
         { text = "You sound like you've seen that happen.", next = "danger_seen" },
         { text = "Then why teach it at all?", next = "teach_why" },
         { text = "Mages only borrow their power. Some of us take ours.", next = "danger_warlock", when = { class = "WARLOCK" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     danger_seen = {
@@ -209,12 +209,12 @@ P:NPC {
       choices = {
         { text = "Magic needs limits. Discipline keeps you alive.", next = "BACK", reply = "Ya, mon, and you'll live long enough to learn the rest. Discipline be the first lesson, and the last one too.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Power should be pursued, whatever the cost.", next = "BACK", reply = "Then you'll go north like he did, mon, and I'll never hear from you either. I hope you prove me wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger_warlock = {
       lines = { { id = "dw_default", text = "Warlocks handle power the way a drunk handles a cliff, mon, very confidently and only once. Go back to the Cleft before you touch something of mine." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     teach_why = {
       lines = { { id = "tw_default", text = "Because somebody has to, mon, and better me than some warlock in the Cleft. Now you tell me, and quickly, why does someone like you want power at all?" } },
@@ -226,26 +226,26 @@ P:NPC {
     },
     pw_protect = {
       lines = { { id = "pp_default", text = "A good answer, mon, and a slow one, because protecting people takes years of very boring practice. You'll manage it, if you don't get bored first." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     pw_best = {
       lines = { { id = "pb_default", text = "Ha, now that be my kind of answer! Be the best, mon, but be the best and alive, because the dead ones don't get to brag." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     pw_curious = {
       lines = { { id = "pc_default", text = "Curious be good, mon, because curious be how I started. Just remember that the arcane be curious about you too, and it be much hungrier." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     curtains = {
       lines = { { id = "cu_default", text = "My students, mon, every season, and always the same spell. One fireball too eager and there go the curtains, and then I walk down to the Drag and buy new ones from Magar the tailor, who has stopped asking why." } },
       choices = {
         { text = "Why not stop hanging curtains?", next = "curtains_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     curtains_why = {
       lines = { { id = "cw_default", text = "Because a mage who can't cast in a room with curtains can't cast in a room with people, mon. When a student stops burning them, I know that one be ready." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     shamans = {
       lines = { { id = "sh_default", text = "Searn Firewarder and the other shamans ask the fire nicely and wait for it to answer, mon, which be very polite and very slow. I tell the fire what to do, and it does it, and we both get on with our day." } },
@@ -253,12 +253,12 @@ P:NPC {
         { text = "I'm a shaman. We don't need to ask twice.", next = "shaman_reply", when = { class = "SHAMAN" } },
         { text = "Searn has a point. Fire bites back.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "You're right. It's only fire.", next = "BACK", fx = { affinity = 1, trait = { proud = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shaman_reply = {
       lines = { { id = "sr_default", text = "Then you be a better shaman than Searn, or a worse one, and I can't tell which from here. Go and argue it out with him, mon, because I've got students to shout at." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {
@@ -320,19 +320,19 @@ P:NPC {
     },
     fire = {
       lines = { { id = "fi_default", text = "Because fire cleanses, and the orcs needed cleansing after the demon blood. It burned the old poison out of us, and it reminded us that some things can't be tamed, only respected." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     forgot = {
       lines = { { id = "fo_default", text = "The warlocks came, and they offered power that didn't ask for respect, so our people took it and turned green. The spirits went silent for a whole generation, and only the Frostwolves kept the old ways until Thrall brought them home to the rest of us." } },
       choices = {
         { text = "The warlocks in the Cleft must trouble you.", next = "warlocks" },
         { text = "My family fought in the old Horde. I carry that.", next = "forgot_orc", when = { race = "Orc" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     forgot_orc = {
       lines = { { id = "fr_default", text = "Many of us do, and the fire doesn't hold it against you, so don't hold it against yourself. Carry it like a scar, and let it remind you, but never let it rule you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     warlocks = {
       big = true,
@@ -340,14 +340,14 @@ P:NPC {
       choices = {
         { text = "The Warchief knows best. Trust his judgement.", next = "BACK", reply = "That's what I tell myself every morning when I pass the Cleft. Thrall's judgment has carried us this far, so I'll trust it.", fx = { align = { order = 1 } } },
         { text = "Some dangers shouldn't be tolerated, whatever the Warchief says.", next = "BACK", reply = "Maybe so, and I've thought it more than once. But I'll not go against the Warchief, so I watch.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     brazier = {
       lines = { { id = "br_default", text = "I lit it from a cookfire on the day the first wall of Orgrimmar went up, and I've fed it every morning since. A people who let their fire go out once should be careful about letting it happen again." } },
       choices = {
         { text = "May I stand close to it?", next = "brazier_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     brazier_close = {
@@ -361,30 +361,30 @@ P:NPC {
     },
     bc_warm = {
       lines = { { id = "bw_default", text = "Then it likes you, and it doesn't like everyone, so take that with you. Come and stand by it again when this city has been hard on you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     bc_nothing = {
       lines = { { id = "bn_default", text = "Then you're not listening yet, or it isn't talking to you yet, and either one can change. Fire is patient with those who keep coming back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bc_watch = {
       lines = { { id = "bt_default", text = "It is, and it's deciding about you, the way it decided about me when I was young and angry. Don't flinch, and it may make up its mind in your favor." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     bc_shaman = {
       lines = { { id = "bs_default", text = "Good, then it knows your name already, and it'll know it in the Barrens and the mountains too. Never take that for granted, because the spirits once left my people for less." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     mages = {
       lines = { { id = "ma_default", text = "They throw fire the way a peon throws stones, without asking it first and without thanking it after. Uthel'nay's students set his curtains alight every season, and I can hear the fire spirits laughing about it from here." } },
       choices = {
         { text = "I'm a mage. Fire does what I tell it.", next = "mages_mage", when = { class = "MAGE" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mages_mage = {
       lines = { { id = "mm_default", text = "It does, for now, the way a wolf does what you tell it until the day it's hungry. Respect it a little, mage, and it may still be on your side when you need it most." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -439,7 +439,7 @@ P:NPC {
     },
     worst = {
       lines = { { id = "wo_default", text = "A grunt who tried to catch a thrown axe with his bare hands, during a training match, to impress a girl. He kept the hand, just barely, and she married somebody else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     why = {
       lines = { { id = "wh_default", text = "Because shamans and priests can't be everywhere, and a bandage costs less than a funeral. Every orc who learns to tie a proper knot saves a life someday, even if it's only his own." } },
@@ -447,16 +447,16 @@ P:NPC {
         { text = "Every grunt should be made to learn.", next = "everyone" },
         { text = "I can heal with a prayer. Why bandage?", next = "why_healer", when = { class = { "PRIEST", "SHAMAN" } } },
         { text = "My bandages are getting good, you know.", next = "fa_good", when = { profession = { name = "First Aid", min = 150 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_healer = {
       lines = { { id = "wy_default", text = "Then you know how tired you get, and how many grunts there are, and how few of you. Learn to tie a bandage anyway, because one day your prayers will run out before the bleeding does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     fa_good = {
       lines = { { id = "fg_default", text = "Then show me, and if the knot holds when I pull it, I'll believe you. Tight, flat and clean is the whole craft, and most people only manage two of the three." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     everyone = {
       big = true,
@@ -464,7 +464,7 @@ P:NPC {
       choices = {
         { text = "Make it law. Every grunt should know first aid.", next = "BACK", reply = "At last, someone who agrees with the bandage man. Tell Runthak that, would you, because he won't listen to me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let each grunt choose. Nobody likes being told.", next = "BACK", reply = "They don't, but they like bleeding even less. I'll keep asking, and you keep your bandages handy.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tally = {
@@ -472,16 +472,16 @@ P:NPC {
       choices = {
         { text = "Do you ever wipe it clean?", next = "tally_clean" },
         { text = "Is there a mark for me up there?", next = "tally_me", when = { class = "WARRIOR" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tally_clean = {
       lines = { { id = "tc_default", text = "At the end of every season, and I always stand and look at it first. Every mark on that wall is a grunt who walked out of here, and I like to remember that before the next lot comes in." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     tally_me = {
       lines = { { id = "tm_default", text = "Not yet, but give it a week of training with Grezz and there'll be one by the door. I keep that spot for warriors, because they always come back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     peeve = {
       lines = { { id = "pe_default", text = "A grunt who takes off a perfectly good bandage to show his friends the wound, and then comes back to me surprised when it goes bad. Be truthful now, have you ever done that?" } },
@@ -493,15 +493,15 @@ P:NPC {
     },
     pv_good = {
       lines = { { id = "pg_default", text = "Good, then you're the first sensible thing I've seen today. Tell your friends, though they won't listen to you either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pv_show = {
       lines = { { id = "ps_default", text = "They impress people right up until they turn green, and then the only one impressed is me, by the smell. Leave the bandage on, and show off the scar once it's a scar." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     pv_priest = {
       lines = { { id = "pp_default", text = "Priests are a fine thing when there's one nearby, and there never is when you need one. Learn to tie a bandage, and you won't have to wait for anybody." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {
@@ -557,22 +557,22 @@ P:NPC {
       choices = {
         { text = "Which herb is hardest to find here?", next = "hardest", when = { profession = { name = "Herbalism" } } },
         { text = "Mulgore's herbs are better, it's true.", next = "mulgore", when = { race = "Tauren" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hardest = {
       lines = { { id = "hd_default", text = "Earthroot, mon, because it hides under the rocks and it be the same color as the dirt. Look where the ground be cracked and a little damp, and dig with your fingers, not your knife." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     mulgore = {
       lines = { { id = "mu_default", text = "Better and greener, mon, and you tauren be too polite to say so to my face, so thank you for saying it. Bring a little mageroyal next time you go home, and I'll grow it in a pot by the door and see if it sulks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     alchemists = {
       lines = { { id = "al_default", text = "To Yelmak on the Drag, mostly, though I don't always like what becomes of my herbs in that shop. A plant be meant to heal, mon, and some of those potions turn grunts blue." } },
       choices = {
         { text = "Herbs should only be used for healing.", next = "heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     heal = {
@@ -581,25 +581,25 @@ P:NPC {
       choices = {
         { text = "Herbs should heal. That's their purpose.", next = "BACK", reply = "That be the truth, mon, and my grandmother would have liked you. She grew her peacebloom right beside the poison, and never mixed them up once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A weapon is a weapon, even if it grows.", next = "BACK", reply = "It be, mon, and I can't argue it. But ask the plant before you make it a weapon, at least.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     names = {
       lines = { { id = "na_default", text = "Every one, mon, because a plant with a name gets watered on time. That prickly earthroot be Karolek, because it won't grow where I tell it, and the one leaning toward the door be Felika, because she always be watching for customers." } },
       choices = {
         { text = "Do they know they have plants named after them?", next = "names_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     names_know = {
       lines = { { id = "nk_default", text = "Karolek knows, and he grunted at me, which I think be the nicest thing he ever said. Felika asked if she could sell cuttings of herself, so she missed the point entirely, mon." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     grandmother = {
       lines = { { id = "gr_default", text = "My grandmother, on the Echo Isles, before Zalazane went mad and we had to leave them. She taught me to ask a plant before I pick it, to thank it after, and never to take the last one." } },
       choices = {
         { text = "Do you still ask them?", next = "ask_plants" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ask_plants = {
@@ -613,19 +613,19 @@ P:NPC {
     },
     ap_yes = {
       lines = { { id = "ay_default", text = "Good, mon, then the plants be talking about you kindly, and they remember. The silverleaf will feel a little easier to find from now on, even if that be only in your head." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     ap_troll = {
       lines = { { id = "at_default", text = "Then she and mine might have picked the same hills, mon, back on the islands. Keep doing it, and teach the young ones, because they be forgetting." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     ap_start = {
       lines = { { id = "as_default", text = "It can't, mon, and it costs you nothing but a breath. Grandmother always said a thankful hand be a gentle one, and gentle hands leave the roots." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ap_no = {
       lines = { { id = "an_default", text = "Maybe it doesn't, mon, but you hear yourself, and dat be the point of it. A picker who never says it pulls up everything and then wonders why the hills be bare." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {

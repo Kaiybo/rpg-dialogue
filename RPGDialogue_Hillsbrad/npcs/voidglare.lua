@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "I'll prove them wrong, then.", next = "BACK", reply = "Do. Loudly, and preferably where they can hear it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't need your standards, Magus.", next = "BACK", reply = "No one needs them. That's why they're standards and not rules.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "And now the dome is down.", next = "dalaran_down" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dalaran_down = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Then help them hold it. A catastrophe helps no one.", next = "BACK", reply = "Help the Kirin Tor? They locked their doors on half of Lordaeron and called it prudence, so forgive me if I find your charity a little naive.", fx = { align = { order = 1 } } },
         { text = "Their trouble is our opportunity. Take what we can.", next = "BACK", reply = "Now you sound like someone worth talking to. A wounded city guards its pantry and forgets its library, and I intend to be standing at the library door.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Stealing from Sylvanas seems a foolish thing to do.", next = "thieves_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     thieves_why = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Betrayal is betrayal. They earned their end.", next = "BACK", reply = "Quite so, and the Dark Lady does not forgive, which is precisely why the rest of us are still standing in her good graces.", fx = { align = { light = -1 } } },
         { text = "Fear of the apothecaries sounds reasonable to me.", next = "BACK", reply = "Reasonable, perhaps, but reason is not loyalty, and I would keep that thought behind your teeth if I were you; the Mill has ears.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Is your work as good as theirs?", next = "research_good" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     research_good = {
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "Hold the mote hostage? That's beneath us.", next = "BACK", reply = "Beneath us? We are dead, my friend, and the dead have very little left beneath them, so spare me the scruples and fetch me results.", fx = { align = { honor = 1 } } },
         { text = "Squeeze them hard. They owe us.", next = "BACK", reply = "At last, someone who understands negotiation. Every lesson the Kirin Tor never taught me, they will now pay for in books.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "What were they told to do?", next = "d2_where2" },
         { text = "Abandoned servants. That sounds familiar.", next = "d2_where2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_where2 = {
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "A clerk among wizards.", next = "d2_before2" },
         { text = "Do you miss the magistrate's office?", next = "d2_before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_before2 = {
@@ -277,7 +277,7 @@ P:NPC {
       },
       choices = {
         { text = "Some peace in that, perhaps.", next = "BACK", reply = "Perhaps. Though one of them still glares at the other in the street, so not entirely." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_mill = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "What do your reports say?", next = "d2_mill2" },
         { text = "Darthalia's no fool.", next = "d2_mill2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_mill2 = {
@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "Binding them like that seems cruel.", next = "binding_cruel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     binding_cruel = {
@@ -345,7 +345,7 @@ P:NPC {
       choices = {
         { text = "Then free them when you've learned the trick.", next = "BACK", reply = "Free them? Perhaps, once I understand what I'm freeing, though I doubt the Magus would thank me for emptying his workshop.", fx = { align = { light = 1 } } },
         { text = "A servant's a servant. Bind away.", next = "BACK", reply = "You sound like the Magus, which I suppose is meant as a compliment. Still, I'll keep wondering, quietly, when he isn't listening.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -355,7 +355,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he really want?", next = "magus_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     magus_want = {
@@ -371,7 +371,7 @@ P:NPC {
       },
       choices = {
         { text = "That one landed, Keeper.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -381,7 +381,7 @@ P:NPC {
       },
       choices = {
         { text = "They resent me. It keeps them honest.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

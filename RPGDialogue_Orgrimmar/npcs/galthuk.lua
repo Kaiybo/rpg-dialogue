@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did you carry yours?", next = "war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -102,7 +102,7 @@ P:NPC {
           fx = { affinity = -1, align = { light = 1 }, npcFlag = { set = { "defended_dead" } } } },
         { text = "You're right. The dead don't belong in the Horde.", next = "forsaken_why",
           fx = { affinity = 1, align = { light = -1 }, npcFlag = { set = { "agreed_dead" } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     forsaken_why = {
@@ -160,7 +160,7 @@ P:NPC {
         { text = "If he walks, he's still your brother. Ask the Forsaken about him.", next = "BACK", reply = "Ask them? And hear that he's one of them now, walking and rotting with no memory of me? I don't know if I'd want that answer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then burn any that come near. It's what he'd want.", next = "BACK", reply = "Maybe it is, and maybe I'd do it. But I'd want to be sure it wasn't him first, and I'm never sure.", fx = { align = { light = -1 } } },
         { text = "Most of us don't remember who we were. Some do.", next = "BACK", fx = { affinity = 2 }, when = { race = "Scourge" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
         { text = "Our own shamans talk to spirits too. What's the difference?", next = "trolls_push" },
         { text = "Agreed. A real warrior doesn't need tricks.", next = "BACK", reply = "That's it exactly, and you're the first who's agreed with me in a week. Strength in the arm, and the ancestors behind it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A hex that wins the fight is as good as an axe.", next = "BACK", reply = "That's what the trolls say too, and I can't argue with a win. Still feels like cheating to me, though.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trolls_push = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever asked a troll about it?", next = "trolls_asked" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trolls_asked = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe he only meant it kindly.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "What were the camps like?", next = "camps" },
         { text = "Do you miss the old Horde?", next = "oldhorde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     camps = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Thrall freed you, yet you doubt his allies?", next = "camps_thrall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     camps_thrall = {
@@ -223,7 +223,7 @@ P:NPC {
       choices = {
         { text = "Loyalty means trusting your Warchief's judgment.", next = "BACK", reply = "It does, and I do trust it, mostly. But a loyal orc who never speaks up isn't much use to a Warchief either.", fx = { align = { order = 1 } } },
         { text = "A true warrior speaks his mind, even to a Warchief.", next = "BACK", reply = "That's my way, and I'm glad to hear it's yours too. Thrall can take it; he's heard worse from Grom.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     oldhorde = {
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "Your brother?", next = "lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -267,7 +267,7 @@ P:NPC {
         { text = "Tell me about him. I'll listen as one who was buried.", tag = "Persuade", next = "brother",
           check = { pass = { any = { { disposition = { min = 60 } }, { affinity = { min = 2 } }, { trait = "kind" } } } },
           fail = { next = "lost_closed", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdead_forget = {
@@ -275,7 +275,7 @@ P:NPC {
         { id = "xf_default", text = "Nothing at all? Then you're lucky or you're lying, and I can't tell which, and that's the whole trouble with your kind." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "I'll go.", next = "END" },
       },
     },
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "Ask a witch doctor before you judge them.", next = "xtroll_loa" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtroll_loa = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "Next time, I'll walk you down there myself.", next = "BACK", reply = "Would you? Then maybe I'll go, if you're there to keep my nerve up. Don't tell the other stallholders.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Keep your doubts. The loa don't need an orc's blessing.", next = "BACK", reply = "Fair enough, troll, and I'll keep them to myself. The loa have done well enough without me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
