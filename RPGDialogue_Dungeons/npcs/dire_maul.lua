@@ -64,6 +64,7 @@ P:NPC {
         { id = "h_again2", text = "The books are patient. I am nearly so." },
       },
       choices = {
+        { text = "What keeps the Shen'dralar's magic alive, all these years?", next = "ly_source" },
         { text = "What is this place?", next = "athenaeum" },
         { text = "How did you become a ghost?", next = "ghost" },
         { text = "What happened to the rest of the city?", next = "city" },
@@ -73,6 +74,54 @@ P:NPC {
         { text = "What do you need done?", next = "BUSINESS" },
         { text = "Which book here would you save first from a fire?", next = "w8_fire" },
         { text = "I'll leave you to your shelves.", next = "END" },
+      },
+    },
+    ly_source = {
+      lines = {
+        { id = "lys_default", narr = "His fingers stop on the spine of the book he was shelving.", text = "A question I am not permitted to answer, and one you have asked anyway. Very well. The prince keeps something bound beneath the western wings, and he draws from it. Its name is Immol'thar. That is all I will say aloud." },
+      },
+      choices = {
+        { text = "A demon? Feeding your people?", next = "ly_so_demon" },
+        { text = "Do you agree with the prince?", next = "ly_so_agree" },
+        { text = "Any power is worth keeping, if it saves your people.", next = "ly_so_power", fx = { align = { light = -1 } } },
+        { text = "Magic drawn from a demon will damn you all.", next = "ly_so_damn", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ly_so_demon = {
+      lines = {
+        { id = "lysd_default", text = "We lost the Well, and the hunger did not leave us when it did. Prince Tortheldrin found another way to feed it. I have read every book in this library, and none of them tells me whether he was wise or merely desperate." },
+      },
+      choices = {
+        { text = "Maybe both.", next = "BACK", reply = "Maybe both. Most of history is written in that ink.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ly_so_agree = {
+      lines = {
+        { id = "lysa_default", text = "I keep the books. I do not keep the prince's conscience. But I will tell you that I have not slept soundly since the binding, and I am not certain the dead can sleep at all." },
+      },
+      choices = {
+        { text = "That's an honest answer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ly_so_power = {
+      lines = {
+        { id = "lysp_default", narr = "He regards you for a long, unreadable moment.", text = "Spoken like a Highborne of the old court. I am not sure whether to welcome you or warn you. Perhaps I will do both." },
+      },
+      choices = {
+        { text = "I'll take both.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ly_so_damn = {
+      lines = {
+        { id = "lysdm_default", text = "Perhaps it already has. The ogres in the gardens, the ghosts in the halls, the silence in this city. A people does not fall so far without help. Some of it, I think, came from within." },
+      },
+      choices = {
+        { text = "Then something must be done.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     athenaeum = {
