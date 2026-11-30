@@ -1307,6 +1307,7 @@ P:NPC {
         { id = "h_again2", text = "Ask it, then go hit something. Deeds speak louder than words in the Horde, and the ogres don't speak at all." },
       },
       choices = {
+        { text = "What about the night elves at Feathermoon?", next = "ro_feather" },
         { text = "Do you care what the ogres do to the forest?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Who are the Gordunni?", next = "gordunni" },
         { text = "Why did Belgrom send you?", next = "belgrom" },
@@ -1328,6 +1329,54 @@ P:NPC {
       },
     },
 
+    ro_feather = {
+      lines = {
+        { id = "rof_default", narr = "He spits into the dirt and looks west, toward the sea.", text = "Shandris Feathermoon and her Sentinels, on their island fort off the coast. They watch us, we watch them. Some days their huntresses ride the same roads as my grunts, both of us chasing Gordunni, and nobody draws steel. Other days, somebody does." },
+      },
+      choices = {
+        { text = "Have you ever met Shandris?", next = "ro_fe_met" },
+        { text = "Why not make peace with them here?", next = "ro_fe_peace" },
+        { text = "Strike first. Elves only respect strength.", next = "ro_fe_strike", fx = { align = { honor = -1 } } },
+        { text = "Leave them be while the ogres are the real threat.", next = "ro_fe_leave", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ro_fe_met = {
+      lines = {
+        { id = "rofm_default", text = "Across a battlefield, once, both of us standing over the same dead ogre mage. She looked at me like I was something stuck to her boot. I looked at her the same way. Then we both went home. Best conversation I ever had with an elf." },
+      },
+      choices = {
+        { text = "That's practically a treaty.", next = "BACK", reply = "Ha! Don't let the Warchief hear you say it. He'd make me write it down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ro_fe_peace = {
+      lines = {
+        { id = "rofp_default", text = "Peace with the Sentinels? Tell that to the grunts they killed in Ashenvale. Tell it to the Warsong. Out here we have an understanding. That's as close to peace as orcs and elves are going to get in my lifetime." },
+      },
+      choices = {
+        { text = "An understanding's something.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ro_fe_strike = {
+      lines = {
+        { id = "rofs_default", narr = "He grins, showing his tusks.", text = "My grunts would cheer you. But I've lost enough of them to the Gordunni, and those Sentinels can put an arrow through a fly at a hundred paces. I'll strike when the Warchief says strike, not before." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ro_fe_leave = {
+      lines = {
+        { id = "rofl_default", text = "That's how I see it. An enemy who leaves you alone is better than an ally who stabs you in the back, and the ogres would kill us both if they could. Let the elves keep their island." },
+      },
+      choices = {
+        { text = "Wise words, Rok.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     gordunni = {
       lines = {
         { id = "go_default", text = "The strongest fighting force in Feralas, and they grow every season. Their outpost sits up the river to the north, and they'll push past it into everything we hold if we let them." },
