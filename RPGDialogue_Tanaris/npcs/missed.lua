@@ -38,6 +38,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, while the elixir still holds you here." },
       },
       choices = {
+        { text = "Why do you linger here, instead of moving on?", next = "ga_linger" },
         { text = "Donova Snowden sent me about Linken's sword.", next = "sword", when = { any = { { questActive = TODO_QUEST("Meet at the Grave") }, { questActive = TODO_QUEST("A Grave Situation") }, { questDone = TODO_QUEST("A Grave Situation") } } } },
         { text = "Why can only the dead see you?", next = "seen" },
         { text = "How did you die?", next = "died" },
@@ -46,6 +47,54 @@ P:NPC {
         { text = "What does the desert hide that the living miss?", next = "sands" },
         { text = "I could pray for your spirit to find its rest.", next = "rest", when = { class = "PRIEST" } },
         { text = "Rest well, Gaeriyan.", next = "END" },
+      },
+    },
+    ga_linger = {
+      lines = {
+        { id = "gal_default", narr = "The spirit's outline wavers like heat over sand.", text = "I have asked myself that every evening for longer than I can count. Some unfinished thing holds me, I think. A word I never said, or a debt I never paid. I have forgotten which, but the holding has not forgotten me." },
+      },
+      choices = {
+        { text = "Is it lonely?", next = "ga_li_lonely" },
+        { text = "What do you watch for, from this cliff?", next = "ga_li_watch" },
+        { text = "Let go. Whatever it was, it can't matter now.", next = "ga_li_go", fx = { align = { light = 1 } } },
+        { text = "Hold on until you remember. Unfinished is unfinished.", next = "ga_li_hold", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ga_li_lonely = {
+      lines = {
+        { id = "gall_default", text = "Less than you would think. The goblins below are loud enough for a whole graveyard, and every so often someone like you drinks something foolish and comes to talk. The dead are not lonely. We are only patient." },
+      },
+      choices = {
+        { text = "I'm glad I came, then.", next = "BACK", reply = "So am I. Come again, but not too soon, and not for good.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ga_li_watch = {
+      lines = {
+        { id = "galw_default", text = "The road from the north, where travellers come over the dunes. One day, I think, someone I knew will walk it, and I will remember what I was waiting for. Until then, I watch the sand blow." },
+      },
+      choices = {
+        { text = "I hope they come.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ga_li_go = {
+      lines = {
+        { id = "galg_default", narr = "He is quiet a long moment.", text = "Perhaps you are right. It is strange advice to hear from the living, but kind. I will try, some evening when the wind is soft. Not tonight." },
+      },
+      choices = {
+        { text = "When you're ready.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ga_li_hold = {
+      lines = {
+        { id = "galh_default", text = "That is what I have told myself all these years. It has kept me here, which is either loyal or foolish. I have had time to decide which and still have not." },
+      },
+      choices = {
+        { text = "Maybe it's both.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gy = {
