@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Elder Starweave speaks of the restless Highborne at Ameth'Aran.
 - Gaeriyan's ghost wonders why he still lingers above Gadgetzan.
 - Elder Riversong tells what Ashenvale's rivers remember of the war.
 - Azj'Tordin talks about spending his newly mortal years.

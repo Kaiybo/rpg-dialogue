@@ -502,6 +502,7 @@ P:NPC {
         { id = "h_again2", text = "What more would you ask an elder who has seen so many festivals?" },
       },
       choices = {
+        { text = "What happened at the ruins of Ameth'Aran?", next = "sw_ameth" },
         { text = "Why return to Darkshore?", next = "shore" },
         { text = "What is the Lunar Festival to the kaldorei?", next = "festival" },
         { text = "Darkshore seems troubled these days.", next = "troubled" },
@@ -510,6 +511,54 @@ P:NPC {
         { text = "Do you see the living when you return?", next = "es_living" },
         { text = "Was there a song you never finished?", next = "w_song" },
         { text = "Elune keep you, Elder.", next = "END" },
+      },
+    },
+    sw_ameth = {
+      lines = {
+        { id = "swa_default", narr = "The spirit turns her silver face inland, toward the broken white towers among the trees.", text = "Once it was a Highborne town, full of music and lamps that never went out. The Highborne who lived there were cast out, or fled, or died. Some of them stayed, after a fashion. They walk the halls still, and they do not know how long they have been dead." },
+      },
+      choices = {
+        { text = "Can they be laid to rest?", next = "sw_am_rest" },
+        { text = "Did you know them, in life?", next = "sw_am_knew" },
+        { text = "Even the Highborne deserve peace in death.", next = "sw_am_peace", fx = { align = { light = 1 } } },
+        { text = "Their pride damned them. Let them wander.", next = "sw_am_wander", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sw_am_rest = {
+      lines = {
+        { id = "swar_default", text = "Some, if someone finds what binds them and breaks it. A jewel, a book, a name not spoken in too long. The Sentinels have freed a few. Most remain, and every year the tower shadows grow a little colder." },
+      },
+      choices = {
+        { text = "I'll keep an eye out.", next = "BACK", reply = "Elune walk with you, then. And do not answer if they call your name.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sw_am_knew = {
+      lines = {
+        { id = "swak_default", text = "One. A musician who played the harp at our harvest festivals, before the Highborne and the rest of us parted ways. I hear her harp in the ruins sometimes, on still nights. I have never had the courage to go and look." },
+      },
+      choices = {
+        { text = "That's a sad thing to carry.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sw_am_peace = {
+      lines = {
+        { id = "swap_default", narr = "She inclines her head, and the moonlight seems to brighten around her.", text = "Elune's light falls on the proud and the humble both. You understand that, and many of the living do not. I am glad you came to see an old spirit." },
+      },
+      choices = {
+        { text = "So am I, Elder.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sw_am_wander = {
+      lines = {
+        { id = "swaw_default", text = "Their pride was great, it is true. But I am a spirit too, now, and I would not wish that wandering on anyone. Ten thousand years is a long time to pay for one mistake." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     es_songs = {
