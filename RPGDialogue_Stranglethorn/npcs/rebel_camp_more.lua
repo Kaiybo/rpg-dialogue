@@ -89,6 +89,7 @@ P:NPC {
         { id = "h_again3", text = "What else? Mind the ink." },
       },
       choices = {
+        { text = "Who is in the missing column of your ledger?", next = "se_missing" },
         { text = "Kurzen is dead, Corporal. It's over.", next = "dd_seth_k", when = { questDone = TODO_QUEST("Colonel Kurzen") } },
 
         { text = "Why does a rebel camp need so much paperwork?", next = "ledger" },
@@ -101,6 +102,54 @@ P:NPC {
       },
     },
 
+    se_missing = {
+      lines = {
+        { id = "sem_default", narr = "He runs a thumb down a page worn soft from handling.", text = "Eleven names. Three went out on the river road and never came back. Four were taken at the Kurzen camp. The rest, I couldn't tell you. The jungle eats men and doesn't leave a note. I read the list every night, so that someone does." },
+      },
+      choices = {
+        { text = "Do any of them ever come back?", next = "se_mi_back" },
+        { text = "Why keep reading the names?", next = "se_mi_why" },
+        { text = "Remember every one. That's what soldiers owe each other.", next = "se_mi_remember", fx = { align = { honor = 1 } } },
+        { text = "Cross them off. The living need your attention more.", next = "se_mi_cross", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    se_mi_back = {
+      lines = {
+        { id = "semb_default", text = "Two have, this year. Private Haskel walked into camp after a month, thin as a reed, and wouldn't say where he'd been. I crossed him off with the best ink I had. Best moment I've had since we deserted." },
+      },
+      choices = {
+        { text = "That's a good memory.", next = "BACK", reply = "It is. I keep the page it's on folded down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    se_mi_why = {
+      lines = {
+        { id = "semw_default", text = "Because Colonel Kurzen never did. He lost men by the dozen and never wrote down a single name. I swore if I ever left his army, I'd do the opposite. It's a small rebellion, but it's mine." },
+      },
+      choices = {
+        { text = "That's not small at all.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    se_mi_remember = {
+      lines = {
+        { id = "semr_default", narr = "He nods, and for a moment can't quite speak.", text = "Yes. That's it exactly. You'd have made a fine clerk, or a fine soldier. I'm not sure there's much difference, out here." },
+      },
+      choices = {
+        { text = "Thank you, Corporal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    se_mi_cross = {
+      lines = {
+        { id = "semc_default", text = "The lieutenant says the same, and he's not wrong. But a column of names takes a minute a night to read. I can spare a minute. I'd want someone to spare one for me." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     ledger = {
       lines = { { id = "le_default", text = "Because the Colonel kept none, at the end, and men started disappearing without anyone knowing when. When we walked away from Kurzen I swore that every soldier in this camp would have his name written down, so that if he goes missing, somebody knows the hour." } },
       choices = {
