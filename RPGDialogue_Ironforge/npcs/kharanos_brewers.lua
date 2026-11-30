@@ -415,6 +415,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away. Brewin's mostly waitin', an' waitin's better with company." },
       },
       choices = {
+        { text = "How do you get on with the Thunderbrews?", next = "rj_thunder" },
         { text = "What is the perfect stout?", next = "perfect" },
         { text = "Why shimmerweed?", next = "weed" },
         { text = "Stealing from the Frostmane? Isn't that dangerous?", next = "steal" },
@@ -424,6 +425,54 @@ P:NPC {
         { text = "Where does a Kharanos brewer get his barley?", next = "d0_barley" },
         { text = "Kharanos seems a hard town for a brewer.", next = "d0_town" },
         { text = "Good luck with the stout.", next = "END" },
+      },
+    },
+    rj_thunder = {
+      lines = {
+        { id = "rjt_default", narr = "He puffs out his cheeks and glares down the road toward the distillery.", text = "Oh, splendidly, so long as nobody mentions the Thunderbrew Lager. They've the biggest still in Dun Morogh an' a name that sells itself. I've a kettle, a hunch, an' a recipe that's almost there. Almost." },
+      },
+      choices = {
+        { text = "Is it a friendly rivalry?", next = "rj_th_friendly" },
+        { text = "What makes your brew different?", next = "rj_th_diff" },
+        { text = "Stick to the old recipes. They're old because they work.", next = "rj_th_old", fx = { align = { order = 1 } } },
+        { text = "Experiment! The perfect stout won't brew itself.", next = "rj_th_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    rj_th_friendly = {
+      lines = {
+        { id = "rjtf_default", text = "Friendly enough. Every winter we each bring a cask to the Thunderbrew common room, an' the whole of Kharanos votes. They've won eleven years runnin'. This year, mark me, it's mine." },
+      },
+      choices = {
+        { text = "I'll vote for yours.", next = "BACK", reply = "Ha! A bribe, then. Here, have a taste. No, wait, not that one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rj_th_diff = {
+      lines = {
+        { id = "rjtd_default", text = "Heart, mostly. The Thunderbrews brew for coin. I brew because my grandmother brewed, an' her grandfather before her, an' not one of 'em ever made the perfect stout. I mean to be the first." },
+      },
+      choices = {
+        { text = "That's a fine reason.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    rj_th_old = {
+      lines = {
+        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "That's what my da said, an' his stout was fine. Just fine. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    rj_th_new = {
+      lines = {
+        { id = "rjtn_default", text = "Now ye're talkin' like a true Barleybrew! Shimmerweed, troll spices, a dash o' something I won't name. Some of it's poison, some of it's glory, an' the only way to find out is to brew it." },
+      },
+      choices = {
+        { text = "Here's to glory.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d0_barley = {
