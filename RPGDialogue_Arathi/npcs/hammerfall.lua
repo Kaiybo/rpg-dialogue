@@ -41,7 +41,7 @@ P:NPC {
         { text = "I owe you nothing for a dead man's sins.", next = "BACK", reply = "No, you don't, and I owe you nothing either. That is the only honest thing between us.", fx = { align = { light = -1 } } },
         { text = "I understand. Look as long as you need to.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Tell me about the camp.", next = "prej_why" },
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let me ask you about something else, Gor'mul.", next = "BACK" },
       },
     },
     prej_why = {
@@ -49,13 +49,13 @@ P:NPC {
       choices = {
         { text = "Then let the fences stay broken, in your head as well.", next = "BACK", reply = "Broken, yes, but a fence lives longer in the head than in the ground. I still wake some nights reaching for the bars.", fx = { align = { light = 1 } } },
         { text = "Hold on to it. That anger kept you alive in there.", next = "BACK", reply = "It did, and it still does on the bad nights. Maybe you understand more than you look.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let me take this another way, Gor'mul.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Hm. You'd make a poor guard; you don't shout. Sit, then, if you want to sit." } },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let's speak of something else, Gor'mul.", next = "BACK" },
       },
     },
     opn_thrall = {
@@ -75,7 +75,7 @@ P:NPC {
         { id = "opn_thrall_r_default", text = "Wise. Words about a warchief have a way of finding their way back to him." },
       },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let me ask you about something else, Gor'mul.", next = "BACK" },
       },
     },
     opn_thrall_r_trust = {
@@ -83,7 +83,7 @@ P:NPC {
         { id = "opn_thrall_r_trust", text = "The best thing. Doomhammer was the best thing, too, until a knight came out of the dark behind him. I hope your Warchief watches his back." },
       },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gor'mul.", next = "BACK" },
       },
     },
     opn_thrall_r_lesser = {
@@ -91,7 +91,7 @@ P:NPC {
         { id = "opn_thrall_r_lesser", text = "No, he isn't. Nobody is, and I'd be a liar to say I'd follow anyone the way I followed him. Thank you for not singing at me." },
       },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let me ask you about something else, Gor'mul.", next = "BACK" },
       },
     },
     opn_thrall_r_respect = {
@@ -99,7 +99,7 @@ P:NPC {
         { id = "opn_thrall_r_respect", text = "That is all anyone should ask, and more than most chieftains give. Perhaps I'll believe in him a little, then, on the days my leg doesn't ache." },
       },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let me ask you about something else, Gor'mul.", next = "BACK" },
       },
     },
     opn_thrall_r_kin = {
@@ -107,7 +107,7 @@ P:NPC {
         { id = "opn_thrall_r_kin", text = "He was, they say, in Durnholde. Then he knows the smell. That is worth more to me than any song Drum's fire can sing." },
       },
       choices = {
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "Let's speak of something else, Gor'mul.", next = "BACK" },
       },
     },
     xfpala = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "It's grief, and grief heals. Give it time, Gor'mul.", next = "BACK", reply = "Maybe it can. The wolves would know before I would; they still won't sleep near my tent.", fx = { align = { light = 1 } } },
         { text = "It's only habit. The dead don't trouble the living.", next = "BACK", reply = "Then why do the wolves stay away? I have listened for years, hunter, and I know what I hear.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gor'mul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gor'mul.", next = "BACK" },
       },
     },
     xhcast = {
@@ -355,7 +355,7 @@ P:NPC {
       choices = {
         { text = "I fight for those behind me. That's reason enough.", next = "BACK", reply = "That be the best reason, mon, and the spirits like it too.", fx = { align = { light = 1 } } },
         { text = "I fight because I'm good at it. The spirits can watch.", next = "BACK", reply = "Ha! Then fight well, mon, and the spirits will cheer for you whether you like it or not.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tor'gan.", next = "BACK" },
+        { text = "I had something else on my mind, Tor'gan.", next = "BACK" },
       },
     },
     druid_q = {
@@ -372,7 +372,7 @@ P:NPC {
       choices = {
         { text = "My shadows stay where I leave them, Tor'gan.", next = "BACK", reply = "Good, mon. Shadows that stay put be the only kind Tor'gan trust.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dark's where I do my work. Let it follow me.", next = "BACK", reply = "Then mind it don't follow you into the fire, mon. Tor'gan don't want to explain it to the spirits.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tor'gan.", next = "BACK" },
+        { text = "I had something else on my mind, Tor'gan.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "I'll sit with him and listen. That's healing too.", next = "BACK", reply = "That be the best healing, mon. Gor'mul just need somebody to sit with him.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If he won't be healed, leave him to his despair.", next = "BACK", reply = "Leave him? No, mon. A warrior lost be still a warrior, and Tor'gan don't give up.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tor'gan.", next = "BACK" },
+        { text = "Let's speak of something else, Tor'gan.", next = "BACK" },
       },
     },
     hello = {
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "Then I'll call on it as little as I can.", next = "BACK", reply = "Ya, as little as you can, mon. The spirits watch, and they remember.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I've never needed the spirits, and I won't start now.", next = "BACK", reply = "Then the spirits be patient, mon. Tor'gan see plenty of proud ones come crawlin' to the fire after a bad fight, and they never turn one away.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tor'gan.", next = "BACK" },
+        { text = "Let's speak of something else, Tor'gan.", next = "BACK" },
       },
     },
     gormul = {
@@ -573,7 +573,7 @@ P:NPC {
       choices = {
         { text = "Drum Fel should know. Secrets between mates protect no one.", next = "BACK", reply = "You may be right, but Drum would charge into the dark and die there. I need more before I tell him.", fx = { align = { honor = 1 } } },
         { text = "Keep your secret, Korin. I'll watch, and tell only you.", next = "BACK", reply = "Thank you. Bring what you see to me, not to Drum, and I will know what to do with it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Korin.", next = "BACK" },
+        { text = "I had something else on my mind, Korin.", next = "BACK" },
       },
     },
     druid_q = {
@@ -643,7 +643,7 @@ P:NPC {
       choices = {
         { text = "Then I'll change things for the better.", next = "BACK", reply = "Then go, and let the frost be a promise and not a warning.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better or worse, it doesn't concern me.", next = "BACK", reply = "Then the bones will speak of you anyway. They always do.", fx = { align = { light = -1 } } },
-        { text = "Something else, Korin.", next = "BACK" },
+        { text = "Let's speak of something else, Korin.", next = "BACK" },
       },
     },
     xlock = {
@@ -785,7 +785,7 @@ P:NPC {
       choices = {
         { text = "Then I'll follow your rules in the air, Urda.", next = "BACK", reply = "Good. Up there the wind is the only one giving orders, and it never says them twice.", fx = { align = { order = 1 } } },
         { text = "Wind or no wind, I'll ride as I see fit.", next = "BACK", reply = "Then you'll learn the way the grunt did, upside down over the hills.", fx = { align = { order = -1 } } },
-        { text = "Something else, Urda.", next = "BACK" },
+        { text = "Let me take this another way, Urda.", next = "BACK" },
       },
     },
     xhcast = {
@@ -853,7 +853,7 @@ P:NPC {
       choices = {
         { text = "Then I'll wave on the way out. Your rules keep the beasts safe.", next = "BACK", reply = "Good. The beasts know you, and they'll fly gentler for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules are for people who get caught.", next = "BACK", reply = "Then don't get caught near my beasts, rogue, because I don't miss much.", fx = { align = { order = -1 } } },
-        { text = "Something else, Urda.", next = "BACK" },
+        { text = "I had something else on my mind, Urda.", next = "BACK" },
       },
     },
     xmage = {

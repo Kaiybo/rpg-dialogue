@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather be in a hole too.", next = "BACK" },
-        { text = "Something else, Torren.", next = "BACK" },
+        { text = "Let's speak of something else, Torren.", next = "BACK" },
       },
     },
     tq_ironband = {

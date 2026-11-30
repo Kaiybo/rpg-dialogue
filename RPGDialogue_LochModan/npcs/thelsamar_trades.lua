@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Who are your students?", next = "school_students" },
         { text = "Why teach, and not dig yourself?", next = "school_why" },
-        { text = "Something else, Brock.", next = "BACK" },
+        { text = "Can we turn to something else, Brock?", next = "BACK" },
       },
     },
     school_students = {
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "Then dig shallow and live long.", next = "BACK", fx = { trait = { cautious = 1 }, learn = { "troggs" } } },
-        { text = "Something else, Brock.", next = "BACK", fx = { learn = { "troggs" } } },
+        { text = "I had something else on my mind, Brock.", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
 

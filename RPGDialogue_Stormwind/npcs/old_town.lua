@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "I fight for Stormwind, Harry, not like the Horde.", next = "BACK", reply = "Aye, you do, and I'll give you that. Just keep the green fire away from my curtains.", fx = { align = { honor = 1 } } },
         { text = "Dirty fighting wins wars, Harry. Ask any orc.", next = "BACK", reply = "Ask any orc in an internment camp how that went. Dirty wins battles, {g:lad|lass}, but it doesn't win wars.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Harry.", next = "BACK" },
+        { text = "Let me take this another way, Harry.", next = "BACK" },
       },
     },
     xdruid = {
@@ -259,7 +259,7 @@ P:NPC {
       choices = {
         { text = "Then I'll give it back to him after.", next = "BACK", reply = "You will, because I'll hand it back myself with a full pint in it. Off you go.", fx = { align = { light = 1 } } },
         { text = "A mug's a mug. I'll take it and be done.", next = "BACK", reply = "That's what the gnolls think about Westfall's farms, {g:lad|lass}. Mind who you sound like.", fx = { align = { light = -1 } } },
-        { text = "Something else, Harry.", next = "BACK" },
+        { text = "Let me take this another way, Harry.", next = "BACK" },
       },
     },
     bg_stance = {
@@ -368,7 +368,7 @@ P:NPC {
       choices = {
         { text = "Then let's leave it at a drink, Bartleby.", next = "BACK", reply = "A drink it is, then. You're a wiser sort than the lad from the Quarter.", fx = { align = { honor = 1 } } },
         { text = "The lad went easy on you. I wouldn't.", next = "BACK", reply = "Easy? He froze my ale, he did! I'll still fight you, mind, I'll fight anybody.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bartleby.", next = "BACK" },
+        { text = "Let me take this another way, Bartleby.", next = "BACK" },
       },
     },
     xdruid = {
@@ -624,7 +624,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my spells off the hearth, Elly.", next = "BACK", reply = "Thank you, love. Harry's still sore about the last one.", fx = { align = { order = 1 } } },
         { text = "A little fire keeps the room lively, Elly.", next = "BACK", reply = "Lively, aye, and on fire. I'd rather the room stayed boring, love.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elly.", next = "BACK" },
+        { text = "Let me ask you about something else, Elly.", next = "BACK" },
       },
     },
     xdruid = {
@@ -843,7 +843,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn it properly, the slow way.", next = "BACK", reply = "Good. The slow way's the only way that tastes like anything.", fx = { align = { honor = 1 } } },
         { text = "A quick fire's good enough for me, Stephen.", next = "BACK", reply = "Burnt meat for the rest of your days, then. Suit yourself, but don't bring it near my table.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Stephen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Stephen.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1034,7 +1034,7 @@ P:NPC {
       choices = {
         { text = "Then line mine from the start, Simon. I'll pay for it.", next = "BACK", reply = "A sensible customer. I'll line them well, and you'll not scorch your fingers.", fx = { align = { honor = 1 } } },
         { text = "I'll just burn through them and buy more.", next = "BACK", reply = "Then I'll be seeing a lot of you, and I'll not complain.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Simon.", next = "BACK" },
+        { text = "Let's speak of something else, Simon.", next = "BACK" },
       },
     },
     xdruid = {

@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Tripwires are a coward's trick. Fight them face to face.", next = "BACK", reply = "Maybe it is, but a farmer with a pitchfork can't fight a Deathguard face to face, so he does what he can. I'll not judge him for it.", fx = { align = { honor = 1 } } },
         { text = "Whatever brings down a Forsaken patrol. Sell them more.", next = "BACK", reply = "Don't let Donald hear you, or he'll start asking where all his good line went. I'll put a little extra by, all the same.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lindea.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lindea.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Smart of you not to ask. Keep it that way.", next = "BACK", reply = "That's the plan, and it's served me well for twenty years. A shopkeeper who asks too many questions soon has no customers.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should ask. Line can strangle as well as fish.", next = "BACK", reply = "You sound like Donald, and he's usually right about such things. I'll ask the next one, then, and see what they say.", fx = { align = { order = 1 } } },
-        { text = "Something else, Lindea.", next = "BACK" },
+        { text = "I had something else on my mind, Lindea.", next = "BACK" },
       },
     },
     xmage = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "A proper lure it is. I'll pay a fair price.", next = "BACK", reply = "Bless you for that. Donald can keep his one story, and I'll keep my customers dry.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "That little brute of mine could use a swim, frankly.", next = "BACK", reply = "Ha, maybe it could, though I'd rather it did its swimming elsewhere. Donald's still not forgiven the last one.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lindea.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lindea.", next = "BACK" },
       },
     },
     hello = {
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "I'll trust your draught and the Light. Both will see me through.", next = "BACK", reply = "I hope they do, both of them, because I lie awake over every vial I sell. Come back and tell me how it went, if you can.", fx = { align = { light = 1 } } },
         { text = "Antidotes are guesswork. I'll trust my blade and nothing else.", next = "BACK", reply = "Then take one anyway, friend, and keep it in your boot. Even a good blade won't help once the poison's in your blood.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nandar.", next = "BACK" },
+        { text = "Let me ask you about something else, Nandar.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -305,7 +305,7 @@ P:NPC {
       choices = {
         { text = "Then I'll gather what I need myself. Easier on everyone.", next = "BACK", reply = "You'd save me a fortune, and I'd buy what you can spare. Stay clear of the springs near the Mill, though.", fx = { align = { order = -1 } } },
         { text = "The Syndicate must be driven out of the hills. I'll help.", next = "BACK", reply = "Would you? Every gatherer in Southshore would bless your name, and so would I. Mind the ogres while you're up there.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Nandar.", next = "BACK" },
+        { text = "Let me take this another way, Nandar.", next = "BACK" },
       },
     },
     xlock = {
@@ -326,7 +326,7 @@ P:NPC {
       choices = {
         { text = "A blade's poison harms one. A cauldron harms everyone. You're right.", next = "BACK", reply = "Glad someone sees it. I'll keep wrapping my vials and keep my eye on the hill.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Poison is poison, Nandar, whoever pours it.", next = "BACK", reply = "You're right, I suppose, and it's a hard thing to hear. I sell to soldiers and I tell myself it's different, and some days I believe it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Nandar.", next = "BACK" },
+        { text = "Let's speak of something else, Nandar.", next = "BACK" },
       },
     },
     hello = {
@@ -482,7 +482,7 @@ P:NPC {
       choices = {
         { text = "Mend your gear every night. Discipline keeps you alive.", next = "BACK", reply = "Kundric would agree with you, and he'd tell you about the buckle for an hour. I sell needle and thread right here, if you want them.", fx = { align = { order = 1 } } },
         { text = "Gear breaks. A good fighter adapts and keeps swinging.", next = "BACK", reply = "That's what they all say until it's their strap that snaps. Still, you've the look of someone who'd keep swinging regardless.", fx = { align = { order = -1 } } },
-        { text = "Something else, Micha.", next = "BACK" },
+        { text = "Let's speak of something else, Micha.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "You're right. A small town needs honest traders.", next = "BACK", reply = "It does, and I've seen what happens when trust breaks in a place like this. I'll keep sending them to the Magistrate.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A lockpick is just a tool. You could sell it to honest folk.", next = "BACK", reply = "Sell them to whom, though? Honest folk don't need lockpicks, so I'll leave that trade to the dwarves and keep my good name.", fx = { align = { order = -1 } } },
-        { text = "Something else, Micha.", next = "BACK" },
+        { text = "I'd like to talk about something else, Micha.", next = "BACK" },
       },
     },
     xmage = {
@@ -542,7 +542,7 @@ P:NPC {
       choices = {
         { text = "Honest robes for honest coin. I've nothing to hide.", next = "BACK", reply = "Then you'll be my favourite sort of customer. Pay in silver and nobody here will ask a thing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Best not to ask, Micha. Keep it that way.", next = "BACK", reply = "I'd planned to, friend. What folk wear in the privacy of their own homes is none of a trader's business.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Micha.", next = "BACK" },
+        { text = "I had something else on my mind, Micha.", next = "BACK" },
       },
     },
     hello = {
@@ -693,7 +693,7 @@ P:NPC {
       choices = {
         { text = "Selling arms to both sides is no better than treason.", next = "BACK", reply = "Treason, says you, but treason needs a crown, and I don't owe nobody a crown. I owe the Cartel a percentage, and I pay it on time.", fx = { align = { honor = 1 } } },
         { text = "Smart business. War's good for anyone with a wagon.", next = "BACK", reply = "Finally, someone who understands economics! War's a terrible thing, kid, and it keeps me in rivets all year round.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Zixil.", next = "BACK" },
+        { text = "Can we turn to something else, Zixil?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -750,7 +750,7 @@ P:NPC {
       choices = {
         { text = "Selling to both sides is smart. Gold is gold.", next = "BACK", reply = "That's the spirit! Both towns pay, I take my cut, and everybody's happy, more or less.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Playing both sides will catch up with you someday.", next = "BACK", reply = "Maybe it will, kid, and when it does I'll have a fast wagon and a full purse. That's what the profits are for.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Zixil.", next = "BACK" },
+        { text = "Let me take this another way, Zixil.", next = "BACK" },
       },
     },
     xlock = {

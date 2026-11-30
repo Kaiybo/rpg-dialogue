@@ -57,19 +57,19 @@ P:NPC {
     },
     op_demons_1 = {
       lines = { { id = "op_demons_r1", text = "That's what I've written in three reports, and I'll write it in a fourth with your name under mine. The Light help any city that keeps a demon in its basement." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Marshal.", next = "BACK" } },
     },
     op_demons_2 = {
       lines = { { id = "op_demons_r2", text = "You sound like the clerks at the Keep. Come stand on my wall at night and watch one of those orbs light up the dark, and then tell me again." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Marshal.", next = "BACK" } },
     },
     op_demons_3 = {
       lines = { { id = "op_demons_r3", text = "Watch them with what? I can't spare a guard to watch my own bridge. Still, I'll grant that a leash is better than nothing." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Marshal?", next = "BACK" } },
     },
     op_demons_4 = {
       lines = { { id = "op_demons_r4", text = "So you are, and I'll take the help, because I'd take a gnoll's help this month. Keep that thing behind you and away from my men, or we'll have words." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Marshal.", next = "BACK" } },
     },
     xcl_lbrs = {
       big = true,
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Then let me go with the next burial detail, Marshal.", next = "BACK", reply = "You'd do that? Then I'll put you down for the next one, and I'll be grateful for the company. The lads deserve better than me alone.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead can wait, Marshal. The orcs won't.", next = "BACK", reply = "You're right, though it doesn't make the letters any easier to write. Go east, then, and keep my count down.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Can we turn to something else, Marshal?", next = "BACK" },
       },
     },
     xapala = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold the walls, as you command, Marshal.", next = "BACK", reply = "Good, because every guard on that wall is someone's son. Hold, and we'll bleed them slowly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Waiting is how keeps fall. I'll strike Stonewatch myself.", next = "BACK", reply = "If you can, I'll not stop you, but I won't send men after you either. Bring me news of Stonewatch, and I'll be in your debt.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     hello = {
@@ -321,7 +321,7 @@ P:NPC {
     },
     warrior_count = {
       lines = { { id = "wc_default", text = "Because Solomon writes letters and letters want numbers. Stormwind won't move for a frightened town, but it might move for a column of figures." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Marshal.", next = "BACK" } },
     },
     hunter = {
       lines = {

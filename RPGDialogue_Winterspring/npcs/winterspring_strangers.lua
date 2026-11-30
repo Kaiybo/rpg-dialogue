@@ -477,7 +477,7 @@ P:NPC {
       lines = { { id = "wf2_default", text = "Poisoning is such an ugly word, friend, and I never use ugly words before luncheon. Let us say that someone is helping them become what they were always going to be, a little faster. Donova Snowden at the hot springs would tell you otherwise, but she does fret so." } },
       choices = {
         { text = "I'm a druid. I'll see the Winterfall healed.", next = "BACK", reply = "Will you? How very ambitious. Do let me know how it goes, friend, I shall be right here, counting.", when = { class = "DRUID" } },
-        { text = "Something else, Artorius.", next = "BACK" },
+        { text = "Let's speak of something else, Artorius.", next = "BACK" },
       },
     },
   },

@@ -745,7 +745,7 @@ P:NPC {
       lines = { { id = "x7_rival_l", text = "Rashona Straglash in Orgrimmar gathers more, and she sends me word of it each season, very politely. Ralston Farnsley in the Undercity gathers less, but he counts every thread, and his ledgers are neater than mine." } },
       choices = {
         { text = "So it's a contest between you?", next = "x7_rival2" },
-        { text = "Something else, quartermaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, quartermaster.", next = "BACK" },
       },
     },
     x7_rival2 = {
@@ -768,7 +768,7 @@ P:NPC {
       choices = {
         { text = "Cloth taken from enemies serves the Horde best.", next = "BACK", reply = "It does. The Horde makes good use of what its enemies leave behind.", fx = { align = { honor = -1 } } },
         { text = "I'd sooner give cloth I came by honestly.", next = "BACK", reply = "A good thought, and the tribe will remember it. Cloth that is bought or woven counts double in my heart, if not on the ledger.", fx = { align = { honor = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hello = {

@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Lady Proudmoore says her father acted alone.", next = "hu_stance" },
         { text = "I want to clear Tiragarde Keep myself.", next = "BACK", reply = "Then talk to me about the Betrayers when you're ready, and bring a shield. The Kul Tirans fight like men with nowhere left to run, which is what they are.", fx = { learn = { "theramore" } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Commander.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -261,7 +261,7 @@ P:NPC {
       choices = {
         { text = "What were they like as allies?", next = "hyjal_allies" },
         { text = "And now they kill our woodcutters.", next = "hyjal_now" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     hyjal_allies = {
@@ -315,11 +315,11 @@ P:NPC {
     },
     ko_war = {
       lines = { { id = "kow_default", text = "That's what half my grunts say at the fire, and it's why they're grunts and not commanders. Theramore has walls and ships and Lady Proudmoore, and Razor Hill has me." } },
-      choices = { { text = "Something else, commander.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, commander.", next = "BACK" } },
     },
     ko_hold = {
       lines = { { id = "koh_default", text = "Good report. The marines at Tiragarde are Admiral Proudmoore's leftovers, not Theramore's, and I'll pull them out one at a time without the Warchief losing any sleep over it." } },
-      choices = { { text = "Something else, commander.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, commander.", next = "BACK" } },
     },
     ko_wait = {
       lines = { { id = "kowt_default", text = "Nazgrel would have liked you. Still, a wall that never sends anyone out gets climbed sooner or later, so don't sit on it too long." } },
@@ -787,7 +787,7 @@ P:NPC {
       choices = {
         { text = "They built a fort on our coast. They earned every arrow.", next = "BACK", reply = "That's how the barracks sees it too, and I won't argue with paying customers. Durotar was empty rock when we came, and it's ours now.", fx = { align = { light = -1 } } },
         { text = "Some of them were only sailors. I take no joy in it.", next = "BACK", reply = "Then you're softer than the grunts, but I don't hold it against you. I've buried enough of my own to know a dead sailor leaves someone waiting too.", fx = { align = { light = 1 } } },
-        { text = "Something else, Grosk.", next = "BACK" },
+        { text = "Let's speak of something else, Grosk.", next = "BACK" },
       },
     },
     fl = {
@@ -1009,7 +1009,7 @@ P:NPC {
       choices = {
         { text = "Every one I put down is one less hand on a key.", next = "BACK", reply = "That's how it feels, though I know it isn't quite true. Still, I'll write it down that way tonight, because I'd like to sleep.", fx = { align = { honor = -1 } } },
         { text = "They aren't the camp guards, Brakk. Those men are gone.", next = "BACK", reply = "You're right, and I know it with my head, if not with my gut. Thank you for saying it plainly; I'll try to remember it.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Brakk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brakk.", next = "BACK" },
       },
     },
     xfpala = {

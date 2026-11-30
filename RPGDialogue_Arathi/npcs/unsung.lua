@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "Steel and discipline will win back the Highlands.", next = "BACK", reply = "They will, wi' a good mace in the hand. Come back when ye've broken a few troll bones.", fx = { align = { order = 1 } } },
         { text = "Win it back however we can. Rules won't break bone.", next = "BACK", reply = "Rules won't, aye, but a mace will. Pay me fair an' I'll make ye one.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jannos.", next = "BACK" },
+        { text = "I have another question for you, Jannos.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "That's fair, Jannos. I'll earn your trust.", next = "BACK", reply = "Ye will, if ye swing that fire the right way. I'll be watchin'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Watch all you like. My fire's on your side now.", next = "BACK", reply = "Good. Then I'll forge ye somethin' wi' a heavy head, an' we'll see where ye point it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jannos.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jannos.", next = "BACK" },
       },
     },
     hello = {

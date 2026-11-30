@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "Stubborn, but I understand it.", next = "BACK" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
     x5_ask = {
@@ -159,7 +159,7 @@ P:NPC {
       lines = {
         { id = "npr2_default", text = "That the arrow goes where it should, and nowhere else. A Sentinel who hits what she did not mean to hit has failed twice over, and I have seen it break better archers than me." },
       },
-      choices = { { text = "Something else, Sentinel.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else, Sentinel.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_list = {
       lines = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Then leave it empty and hope.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is what I have done for three years. Hope is a poor Sentinel, but I keep her." },
         { text = "The law must judge him like the others.", next = "BACK", fx = { align = { order = 1 } }, reply = "It will, if he comes to it. I only ask that it not be my arrow." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -335,7 +335,7 @@ P:NPC {
       },
       choices = {
         { text = "A careful reader is a rare thing.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Porthannius.", next = "BACK" },
+        { text = "I had something else on my mind, Porthannius.", next = "BACK" },
       },
     },
   },
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "Heal them, if it can be done.", next = "BACK", reply = "Then you're on the side I take on most days. It may not be possible, but someone should try.", fx = { align = { light = 1 } } },
         { text = "Put them down before they kill more.", next = "BACK", reply = "The Sentinels would agree, and they bury the dead, so I don't argue with them lightly.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kal.", next = "BACK" },
+        { text = "I had something else on my mind, Kal.", next = "BACK" },
       },
     },
     mathrengyl = {
@@ -488,7 +488,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is its own lesson.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Kal.", next = "BACK" },
+        { text = "Let me ask you about something else, Kal.", next = "BACK" },
       },
     },
   },
@@ -623,7 +623,7 @@ P:NPC {
       },
       choices = {
         { text = "And the more loyal it is, the more it can learn?", next = "hr_loyal2" },
-        { text = "Something else, Keldas.", next = "BACK" },
+        { text = "Let me take this another way, Keldas.", next = "BACK" },
       },
     },
     hr_loyal2 = {
@@ -638,7 +638,7 @@ P:NPC {
       },
       choices = {
         { text = "So I tame one beast to teach another?", next = "hr_skills2" },
-        { text = "Something else, Keldas.", next = "BACK" },
+        { text = "I have another question for you, Keldas.", next = "BACK" },
       },
     },
     hr_skills2 = {
@@ -705,7 +705,7 @@ P:NPC {
       },
       choices = {
         { text = "Looking brave won't save anyone.", next = "BACK", reply = "No, but it sells a lot of shields, so I don't complain too loudly." },
-        { text = "Something else, Meri.", next = "BACK" },
+        { text = "I'd like to talk about something else, Meri.", next = "BACK" },
       },
     },
     x5_furbolg = {
@@ -819,7 +819,7 @@ P:NPC {
       },
       choices = {
         { text = "She was lucky to have you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Meri.", next = "BACK" },
+        { text = "Let me ask you about something else, Meri.", next = "BACK" },
       },
     },
   },
@@ -882,7 +882,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good way to honour a blade.", next = "BACK", reply = "It is the only way I know." },
-        { text = "Something else, Shalomon.", next = "BACK" },
+        { text = "Can we turn to something else, Shalomon?", next = "BACK" },
       },
     },
     x5_kyra = {
@@ -992,7 +992,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should know about the green.", next = "BACK" },
-        { text = "Something else, Shalomon.", next = "BACK" },
+        { text = "Let's speak of something else, Shalomon.", next = "BACK" },
       },
     },
   },
@@ -1170,7 +1170,7 @@ P:NPC {
       },
       choices = {
         { text = "You're half a scout yourself.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Danlyia.", next = "BACK" },
+        { text = "I have another question for you, Danlyia.", next = "BACK" },
       },
     },
   },
@@ -1252,7 +1252,7 @@ P:NPC {
       },
       choices = {
         { text = "You're here now. That's what matters.", next = "BACK", reply = "You are kind, young one." },
-        { text = "Something else, Tarindrella.", next = "BACK" },
+        { text = "I have another question for you, Tarindrella.", next = "BACK" },
       },
     },
     hello = {
@@ -1365,7 +1365,7 @@ P:NPC {
       },
       choices = {
         { text = "Grief and peace can live together.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Tarindrella.", next = "BACK" },
+        { text = "Let's speak of something else, Tarindrella.", next = "BACK" },
       },
     },
   },
@@ -1622,7 +1622,7 @@ P:NPC {
       },
       choices = {
         { text = "A good saber is worth more than gold.", next = "BACK" },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "I'd like to talk about something else, Huntress.", next = "BACK" },
       },
     },
     hello = {
@@ -1716,7 +1716,7 @@ P:NPC {
       },
       choices = {
         { text = "And the beasts? Do Sentinels tame them?", next = "hunt_sent2" },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "Can we turn to something else, Huntress?", next = "BACK" },
       },
     },
     hunt_sent2 = {
@@ -1742,7 +1742,7 @@ P:NPC {
       choices = {
         { text = "Mercy needs a guard.", next = "BACK", fx = { align = { light = 1 } }, reply = "It does, and I am proud to be one. Even when the mercy goes to those who would gut me." },
         { text = "Healing the enemy is foolish.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps. I have said so myself. She smiles and heals them anyway." },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "Let me take this another way, Huntress.", next = "BACK" },
       },
     },
   },
@@ -1931,7 +1931,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a lovely secret.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Janna.", next = "BACK" },
+        { text = "Let's speak of something else, Janna.", next = "BACK" },
       },
     },
   },
@@ -2123,7 +2123,7 @@ P:NPC {
       },
       choices = {
         { text = "Being close is what matters.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Byancie.", next = "BACK" },
+        { text = "I'd like to talk about something else, Byancie.", next = "BACK" },
       },
     },
   },
@@ -2321,7 +2321,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pack the salt.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Aldia.", next = "BACK" },
+        { text = "I had something else on my mind, Aldia.", next = "BACK" },
       },
     },
   },
@@ -2403,7 +2403,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll treasure it.", next = "BACK" },
-        { text = "Something else, Narret.", next = "BACK" },
+        { text = "Can we turn to something else, Narret?", next = "BACK" },
       },
     },
     hello = {
@@ -2515,7 +2515,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should look in on Denalan.", next = "BACK" },
-        { text = "Something else, Narret.", next = "BACK" },
+        { text = "I had something else on my mind, Narret.", next = "BACK" },
       },
     },
   },
@@ -2707,7 +2707,7 @@ P:NPC {
       },
       choices = {
         { text = "Memory has a taste.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Nyoma.", next = "BACK" },
+        { text = "Let me ask you about something else, Nyoma.", next = "BACK" },
       },
     },
   },
@@ -2789,7 +2789,7 @@ P:NPC {
       choices = {
         { text = "Small work can matter as much as great work.", next = "BACK", reply = "I believe so, and I'm glad you do too.", fx = { align = { honor = 1 } } },
         { text = "A smith should aim for the finest work.", next = "BACK", reply = "Perhaps, and I may yet. But not today.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Khardan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Khardan.", next = "BACK" },
       },
     },
     hello = {
@@ -2898,7 +2898,7 @@ P:NPC {
       },
       choices = {
         { text = "Some edges shouldn't be touched.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Khardan.", next = "BACK" },
+        { text = "I had something else on my mind, Khardan.", next = "BACK" },
       },
     },
   },
@@ -2961,7 +2961,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a fine trade.", next = "BACK" },
-        { text = "Something else, Dellylah.", next = "BACK" },
+        { text = "Let me ask you about something else, Dellylah.", next = "BACK" },
       },
     },
     x5_grell = {
@@ -3091,7 +3091,7 @@ P:NPC {
       },
       choices = {
         { text = "Bread and courage go together.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Dellylah.", next = "BACK" },
+        { text = "Can we turn to something else, Dellylah?", next = "BACK" },
       },
     },
   },
@@ -3171,7 +3171,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help her drive the harpies back.", next = "BACK", reply = "She would be grateful, though she would never say it." },
-        { text = "Something else, Alanna.", next = "BACK" },
+        { text = "Let's speak of something else, Alanna.", next = "BACK" },
       },
     },
     hello = {
@@ -3288,7 +3288,7 @@ P:NPC {
       choices = {
         { text = "Knowing when to stop is wisdom.", next = "BACK", fx = { align = { order = 1 } }, reply = "It is, and it is the only wisdom our people paid quite so dearly for." },
         { text = "Listening never hurt anyone.", next = "BACK", fx = { align = { order = -1 } }, reply = "Tell that to the ruins under the Veiled Sea. They listened for a very long time." },
-        { text = "Something else, Alanna.", next = "BACK" },
+        { text = "I had something else on my mind, Alanna.", next = "BACK" },
       },
     },
   },
@@ -3353,7 +3353,7 @@ P:NPC {
       choices = {
         { text = "Mending honours the beast that gave the hide.", next = "BACK", reply = "Spoken like a skinner.", fx = { align = { honor = 1 } } },
         { text = "A new piece is a fresh start.", next = "BACK", reply = "Some would say so. I would not.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sinda.", next = "BACK" },
+        { text = "I had something else on my mind, Sinda.", next = "BACK" },
       },
     },
     x5_radnaal = {
@@ -3481,7 +3481,7 @@ P:NPC {
       },
       choices = {
         { text = "Small things save lives.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Sinda.", next = "BACK" },
+        { text = "Let me take this another way, Sinda.", next = "BACK" },
       },
     },
   },
@@ -3625,7 +3625,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you see?", next = "ne_hyjal2" },
-        { text = "Something else, Brannol.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brannol.", next = "BACK" },
       },
     },
     ne_hyjal2 = {
@@ -3650,7 +3650,7 @@ P:NPC {
       },
       choices = {
         { text = "Laurna has a soft side.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Brannol.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brannol.", next = "BACK" },
       },
     },
   },
@@ -3710,7 +3710,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to it. Thank you, Andiss.", next = "BACK" },
-        { text = "Something else, Andiss.", next = "BACK" },
+        { text = "Can we turn to something else, Andiss?", next = "BACK" },
       },
     },
     x5_ironforge = {
@@ -3840,7 +3840,7 @@ P:NPC {
       choices = {
         { text = "Hard teachers leave lasting marks.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do. Hers is on every shirt I make, whether anyone knows it or not." },
         { text = "She could have taught more gently.", next = "BACK", fx = { align = { order = -1 } }, reply = "She could have. But I am not sure I would have listened." },
-        { text = "Something else, Andiss.", next = "BACK" },
+        { text = "I had something else on my mind, Andiss.", next = "BACK" },
       },
     },
   },
@@ -3901,7 +3901,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try it.", next = "BACK" },
-        { text = "Something else, Keina.", next = "BACK" },
+        { text = "Let's speak of something else, Keina.", next = "BACK" },
       },
     },
     x5_ayanna = {
@@ -4029,7 +4029,7 @@ P:NPC {
       },
       choices = {
         { text = "Everyone has their own skill.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Keina.", next = "BACK" },
+        { text = "I had something else on my mind, Keina.", next = "BACK" },
       },
     },
   },
@@ -4089,7 +4089,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take your advice.", next = "BACK" },
-        { text = "Something else, Lyrai.", next = "BACK" },
+        { text = "Let me take this another way, Lyrai.", next = "BACK" },
       },
     },
     x5_melithar = {
@@ -4216,7 +4216,7 @@ P:NPC {
       },
       choices = {
         { text = "That second skin saved him.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Lyrai.", next = "BACK" },
+        { text = "I have another question for you, Lyrai.", next = "BACK" },
       },
     },
   },
@@ -4292,7 +4292,7 @@ P:NPC {
       },
       choices = {
         { text = "Then teach them how to be quiet.", next = "BACK", reply = "That's Frahun's work, not mine." },
-        { text = "Something else, Freja.", next = "BACK" },
+        { text = "I have another question for you, Freja.", next = "BACK" },
       },
     },
     hello = {
@@ -4410,7 +4410,7 @@ P:NPC {
       },
       choices = {
         { text = "Something is upsetting the glen.", next = "BACK" },
-        { text = "Something else, Freja.", next = "BACK" },
+        { text = "I have another question for you, Freja.", next = "BACK" },
       },
     },
   },
@@ -4575,7 +4575,7 @@ P:NPC {
       },
       choices = {
         { text = "A small welcome can mean much.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Orenthil.", next = "BACK" },
+        { text = "Let me ask you about something else, Orenthil.", next = "BACK" },
       },
     },
   },

@@ -50,15 +50,15 @@ P:NPC {
     },
     op_westfall_1 = {
       lines = { { id = "op_westfall_r1", text = "That's what Gryan says, and he's been right more often than I have. I'll keep my pins in the map, then, and my temper in my pocket." } },
-      choices = { { text = "Something else, scout.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, scout.", next = "BACK" } },
     },
     op_westfall_2 = {
       lines = { { id = "op_westfall_r2", text = "Half the hill would cheer you for that. Farmers with pitchforks and a scout with a map, and somehow we're still here, so maybe you're right." } },
-      choices = { { text = "Something else, scout.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, scout.", next = "BACK" } },
     },
     op_westfall_3 = {
       lines = { { id = "op_westfall_r3", text = "Few outsiders say it, and fewer mean it. Remember it the next time someone in Stormwind calls this place a nest of thieves, and remind them who drove the farmers out." } },
-      choices = { { text = "Something else, scout.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, scout?", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your maps and strike where you say.", next = "BACK", reply = "Good, and you may yet stay out of a ditch. Strike at the river crossings near Moonbrook, and strike fast.", fx = { align = { order = 1 } } },
         { text = "I'll go straight at them and break the line.", next = "BACK", reply = "Then I will mark the place you fall, warrior, with a small pin and a large sigh. I hope you prove my map wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else, Galiaan.", next = "BACK" },
+        { text = "I have another question for you, Galiaan.", next = "BACK" },
       },
     },
     xmage = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend them. Every wounded farmer deserves the care.", next = "BACK", reply = "Then the Light guide your hands, and I will mark your name on the map gladly. The farmers will remember you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Healing farmers is wasted effort. Train real soldiers instead.", next = "BACK", reply = "Real soldiers come from those farmers, priest, or they come from nowhere. You do not know this hill as well as you think.", fx = { align = { light = -1 } } },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "Let's speak of something else, scout.", next = "BACK" },
       },
     },
     xapala = {

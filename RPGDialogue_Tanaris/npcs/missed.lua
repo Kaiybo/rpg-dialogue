@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Zul'Farrak seems to claim a great many.", next = "gy_zf" },
         { text = "Do any of them linger, as you do?", next = "gy_linger" },
-        { text = "Something else, Gaeriyan.", next = "BACK" },
+        { text = "I had something else on my mind, Gaeriyan.", next = "BACK" },
       },
     },
     gy_zf = {

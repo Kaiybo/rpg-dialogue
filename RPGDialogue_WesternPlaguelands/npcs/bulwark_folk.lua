@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "They hunt everyone not like them. I weigh nothing.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Heavily. I fought because they gave me no choice.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, Bardu.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bardu.", next = "BACK" },
       },
     },
     hello = {

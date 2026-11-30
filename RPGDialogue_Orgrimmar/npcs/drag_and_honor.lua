@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "What did you learn from it?", next = "w2bug2" },
         { text = "A twitching leg sounds like your imagination.", next = "w2bug2" },
-        { text = "Something else, Zil.", next = "BACK" },
+        { text = "I have another question for you, Zil.", next = "BACK" },
       },
     },
     w2bug2 = {
@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "zz_nerog2_l", text = "He believes the reports are real, and he thinks they're somebody else's problem, which be what most of Orgrimmar think. I've stopped arguin' with him and started makin' him copies, so at least the warnings are kept somewhere safe." } },
       choices = {
         { text = "Copies are a good idea.", next = "BACK" },
-        { text = "Something else, Zil.", next = "BACK" },
+        { text = "I had something else on my mind, Zil.", next = "BACK" },
       },
     },
     zz_isles = {
@@ -127,7 +127,7 @@ P:NPC {
     },
     reports2 = {
       lines = { { id = "r2_default", text = "Scholars write to whoever will read, friend, and I read everything. A goblin's report be mostly invoices, but whatever's left between the bills is usually right." } },
-      choices = { { text = "Something else, Zil.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Zil?", next = "BACK" } },
     },
     council = {
       big = true,
@@ -144,7 +144,7 @@ P:NPC {
     },
     circle = {
       lines = { { id = "ci_default", text = "Then you've seen more of Silithus than anyone in Orgrimmar, and I beg you, mon, write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
-      choices = { { text = "Something else, Zil.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Zil.", next = "BACK" } },
     },
   },
 
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "The guards never found it?", next = "w2hammer2" },
         { text = "Nine winters sleeping on iron. That is stubborn.", next = "w2hammer2" },
-        { text = "Something else, Orokk.", next = "BACK" },
+        { text = "Let's speak of something else, Orokk.", next = "BACK" },
       },
     },
     w2hammer2 = {
@@ -273,7 +273,7 @@ P:NPC {
     },
     keys = {
       lines = { { id = "ke_default", text = "The humans made Orokk mend their locks, because Orokk was good with small metal. Orokk mended them, and he kept a few spare keys in his cheek, and when Thrall came, there were some doors the guards could not hold shut." } },
-      choices = { { text = "Something else, Orokk.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you, Orokk.", next = "BACK", fx = { affinity = 1 } } },
     },
     heir = {
       big = true,
@@ -293,7 +293,7 @@ P:NPC {
     },
     claws = {
       lines = { { id = "cl_default", text = "Because a smith who can hunt the beast for his own trimmings is a smith who does not wait on anyone. Also, the Omosh have always put claws on the bracers, and Orokk will not be the one who stops." } },
-      choices = { { text = "Something else, Orokk.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Orokk.", next = "BACK" } },
     },
     dance = {
       lines = { { id = "da_default", text = "Orokk is not crying, there is soot in his eye. The dance is the last Omosh secret, and you know it now, so when you finish a great piece you must dance, because the Omosh always dance, and then the iron remembers." } },
@@ -305,7 +305,7 @@ P:NPC {
     },
     learn = {
       lines = { { id = "lr_default", text = "Go to Saru Steelfury and learn to fold the metal first, friend. When your hands know the hammer, come back to Orokk, and he will see if they know the Omosh way." } },
-      choices = { { text = "Something else, Orokk.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Orokk?", next = "BACK" } },
     },
   },
 

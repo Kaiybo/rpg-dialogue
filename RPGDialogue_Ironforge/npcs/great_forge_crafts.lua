@@ -53,7 +53,7 @@ P:NPC {
         { text = "Buy a fine blade cheap, stamp your mark on it, and sell it.", next = "BACK", reply = "Get away from my anvil wi' talk like that, for it's the sort o' thing a Dark Iron would do.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Did Stormwind ever pay what it owed?", next = "hu_view2" },
         { text = "You sound like a dwarf who's been stiffed.", next = "hu_view2" },
-        { text = "Something else, Bengus.", next = "BACK" },
+        { text = "I have another question for you, Bengus.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -304,7 +304,7 @@ P:NPC {
         { text = "Ten thousand years, and they still look down on everyone.", next = "BACK",
           reply = "That's it exactly, an' they dinnae even have the decency tae be rude about it. A dwarf'll tell ye what he thinks o' yer work an' then buy ye an ale.",
           fx = { align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Bengus.", next = "BACK" },
+        { text = "I have another question for you, Bengus.", next = "BACK" },
       },
     },
     ne_smiths = {
@@ -481,7 +481,7 @@ P:NPC {
       choices = {
         { text = "The stone should be respected, then.", next = "BACK", reply = "It should. The titans left their mark in this stone, an' it deserves more than a careless pick.", fx = { align = { order = 1 } } },
         { text = "A seam's a seam. Dig it out.", next = "BACK", reply = "Aye, it is, an' I'll dig it, but I'll listen while I do, for the hum's the only warnin' ye get before the ceiling comes down.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -670,7 +670,7 @@ P:NPC {
       choices = {
         { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds their soldiers leads them well.", fx = { align = { honor = 1 } } },
         { text = "A paladin's strength comes first. I'll eat my fill before sharing.", next = "BACK", reply = "Fair enough, for an empty paladin's no use tae anyone, but mind ye leave a bowl for the lads at the back.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Daryl.", next = "BACK" },
+        { text = "Can we turn to something else, Daryl?", next = "BACK" },
       },
     },
     xlock = {
@@ -900,7 +900,7 @@ P:NPC {
       choices = {
         { text = "I believe you. An honest trader deserves to be trusted.", next = "BACK", reply = "Thank ye kindly, an' I'll remember it, for it's rarer than ye'd think tae find a customer who believes a trader.", fx = { align = { honor = 1 } } },
         { text = "Every trader says that. I'll take your brother's word.", next = "BACK", reply = "Ha, then ye'll pay my prices anyway, for my brother's word has never once put pepper on anybody's plate.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Emrul.", next = "BACK" },
+        { text = "Can we turn to something else, Emrul?", next = "BACK" },
       },
     },
     xmage = {
@@ -1301,7 +1301,7 @@ P:NPC {
       choices = {
         { text = "A paladin's strength is in the oath. Enchantments are just extras.", next = "BACK", reply = "That's very noble, and I'll respect it, though an extra sparkle on the hammer never hurt anyone's oath.", fx = { align = { honor = 1 } } },
         { text = "Every advantage is worth having. Enchant my hammer, then.", next = "BACK", reply = "Splendid, a practical paladin, and I'll make it shine so brightly that the troggs will need to squint at you.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gimble.", next = "BACK" },
+        { text = "Can we turn to something else, Gimble?", next = "BACK" },
       },
     },
     hello = {

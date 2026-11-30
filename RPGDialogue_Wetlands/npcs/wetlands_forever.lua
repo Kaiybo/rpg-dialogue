@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "A tavern stays a tavern. Understood.", next = "BACK" },
-        { text = "Something else, Agriel.", next = "BACK" },
+        { text = "Let me take this another way, Agriel.", next = "BACK" },
       },
     },
 
@@ -221,7 +221,7 @@ P:NPC {
         { text = "Was any of it worth the trouble?", next = "w8_brew2" },
         { text = "I'd drink a hair tonic.", next = "w8_brew2" },
         { text = "I'm an alchemist. Strange grass makes strange potions.", next = "w8_brew2", when = { profession = "Alchemy" } },
-        { text = "Something else, Ardin.", next = "BACK" },
+        { text = "I have another question for you, Ardin.", next = "BACK" },
       },
     },
     w8_brew2 = {

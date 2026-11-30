@@ -33,7 +33,7 @@ P:NPC {
       choices = {
         { text = "Scholarship belongs in the field, not a museum.", next = "BACK", reply = "Ha! I'll tell him ye said that, if I live. He'll write ye a letter four pages long.", fx = { align = { order = -1 } } },
         { text = "Your brother's the wiser one. He's still alive.", next = "BACK", reply = "Aye, well, that's a point, an' it's his favourite one. Ye'll get on wi' him, I can tell.", fx = { align = { order = 1 } } },
-        { text = "Something else, Dorius.", next = "BACK" },
+        { text = "I have another question for you, Dorius.", next = "BACK" },
       },
     },
     xdsham = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Some old power should stay locked away.", next = "BACK", reply = "Aye, my thinkin' exactly, an' I'll see them under glass in Ironforge. Bless ye.", fx = { align = { order = 1 } } },
         { text = "Power belongs to whoever has the wit to use it.", next = "BACK", reply = "That's what Thaurissan thought, an' look what came o' it. Mind yer wit, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dorius.", next = "BACK" },
+        { text = "Let me ask you about something else, Dorius.", next = "BACK" },
       },
     },
     xapriest = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "Then the Stones go to Ironforge's scholars, and nowhere else.", next = "BACK", reply = "That's what I'd hoped tae hear. The League will thank ye for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they hold power, I'd study them myself, Dorius.", next = "BACK", reply = "Study them yerself, is it? I'll keep an eye on ye, then, an' on the Stones.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dorius.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dorius.", next = "BACK" },
       },
     },
     hello = {

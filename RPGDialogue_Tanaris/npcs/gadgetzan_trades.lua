@@ -703,7 +703,7 @@ P:NPC {
       choices = {
         { text = "I'd rather earn it myself than pay.", next = "BACK", reply = "Good on you, friend, and that's exactly what I'm here for, at a very reasonable price for the lessons.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Better to pay an expert than risk my neck.", next = "BACK", reply = "There's no shame in it, pal, and I'll happily sell you ore at a price that reflects my neck and the devilsaurs.", fx = { align = { order = 1 } } },
-        { text = "Something else, Pikkle.", next = "BACK" },
+        { text = "Let me take this another way, Pikkle.", next = "BACK" },
       },
     },
     xdruid = {

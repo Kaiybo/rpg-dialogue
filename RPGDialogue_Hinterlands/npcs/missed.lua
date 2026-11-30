@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Gigget's a good business partner.", next = "BACK" },
-        { text = "Something else, Ruppo.", next = "BACK" },
+        { text = "Let me take this another way, Ruppo.", next = "BACK" },
       },
     },
     rz_elves = {
@@ -366,7 +366,7 @@ P:NPC {
       },
       choices = {
         { text = "Eighty percent is good.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     why = {

@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "I'll hamstring every one that runs. None get away.", next = "BACK", reply = "Hard, but right, because the one that gets away comes back with six more.", fx = { align = { honor = -1 } } },
         { text = "If it runs, I'll let it go. It's beaten.", next = "BACK", reply = "Merciful, and I'll not fault you for it, but count its friends when it comes back.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Llane.", next = "BACK" },
+        { text = "Let me ask you about something else, Llane.", next = "BACK" },
       },
     },
     goldshire = {

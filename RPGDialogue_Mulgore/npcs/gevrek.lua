@@ -54,7 +54,7 @@ P:NPC {
         { id = "op_horde_r1", text = "Then the Windshapers chose well, and I'll tell my people so when they doubt it. Thank you for that." },
       },
       choices = {
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     op_horde_r2 = {
@@ -62,7 +62,7 @@ P:NPC {
         { id = "op_horde_r2", text = "I've seen the axes, so I don't mistake them, but I've also seen Baine carry water for my elders. It's both, I think, and that's what makes it strange." },
       },
       choices = {
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     op_horde_r3 = {
@@ -70,7 +70,7 @@ P:NPC {
         { id = "op_horde_r3", text = "We were apart once, on Skywall, and the winds left us anyway. I'll not choose to be alone again, though I thank you for the warning." },
       },
       choices = {
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     op_horde_r4 = {
@@ -78,7 +78,7 @@ P:NPC {
         { id = "op_horde_r4", text = "That's twice now someone born to it has told me so. I'm beginning to believe it, which is more than I could say on the day we landed." },
       },
       choices = {
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     xfpala = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Gladly, Elder. Healing should be shared.", next = "BACK", reply = "Thank you, and the young ones will thank you too, once they stop staring. The wind has been a fickle healer this season.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My faith isn't for sharing with outsiders, Elder.", next = "BACK", reply = "Then I will not ask again, and I hope I gave no offence. We are new here, and still learning which doors open and which do not.", fx = { align = { light = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "I'll be careful, Elder. Mulgore is the tauren's gift to you.", next = "BACK", reply = "It is, and I am grateful you see it so. The tauren have been patient with us, and I would not have them regret it.", fx = { align = { order = 1 } } },
         { text = "My magic is my own affair, Elder.", next = "BACK", reply = "It is, and I would never ask you to change it. I only ask about the fire, because the grass here is not ours to burn.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "Faith. A debt honored in silence is still honored.", next = "BACK", reply = "Then I am not so foolish as I feared, and I will keep thanking it. Perhaps the debt is honoured simply by not forgetting it.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Habit, and a comfortable one. The debt died with them.", next = "BACK", reply = "Maybe it did, and maybe I only keep it because it comforts me. Still, a comfortable habit is no bad thing for a people far from home.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     skywall = {
@@ -507,7 +507,7 @@ P:NPC {
       choices = {
         { text = "How can a spider's bite raise the dead?", next = "mu_venom" },
         { text = "Spiders don't usually care much for graves.", next = "mu_venom" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I had something else on my mind, elder.", next = "BACK" },
       },
     },
     mu_venom = {
@@ -536,7 +536,7 @@ P:NPC {
         { text = "Burn the whole nest and the graves with it.", next = "BACK",
           reply = "No. Fire would cleanse the spiders, but it would also scorch the ancestors' resting place, and that is a wound the tribes would not forgive. We cut out the sickness and leave the body whole.",
           fx = { affinity = -1 } },
-        { text = "Something else, Earthfury.", next = "BACK" },
+        { text = "I'd like to talk about something else, Earthfury.", next = "BACK" },
       },
     },
 
@@ -548,7 +548,7 @@ P:NPC {
       choices = {
         { text = "You went into Skywall yourself?", next = "mu_rohash" },
         { text = "And through you they came to the Horde.", next = "mu_horde" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I had something else on my mind, elder.", next = "BACK" },
       },
     },
     mu_rohash = {
@@ -583,7 +583,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Ayessa make of Mulgore?", next = "mu_ayessa" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, elder.", next = "BACK" },
       },
     },
     mu_ayessa = {
@@ -604,7 +604,7 @@ P:NPC {
       choices = {
         { text = "Did she say who she served?", next = "mu_pact" },
         { text = "A druid betraying nature. That isn't madness, it's purpose.", next = "mu_pact" },
-        { text = "Something else, Earthfury.", next = "BACK" },
+        { text = "I had something else on my mind, Earthfury.", next = "BACK" },
       },
     },
     mu_pact = {
@@ -629,7 +629,7 @@ P:NPC {
         { text = "Go gently. The Circle shouldn't answer for one traitor.", next = "BACK",
           reply = "Just so. One sick tree does not make a rotten forest, and Hamuul Runetotem would say the same. I will go gently, and I will listen hard.",
           fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Can we turn to something else, elder?", next = "BACK" },
       },
     },
 
@@ -645,7 +645,7 @@ P:NPC {
         { text = "Their anger is strength. I'll put it to use.", next = "BACK",
           reply = "Many young shamans think so, and some of them learn otherwise in time. Be careful, for the spirits will not always want to be put down again.",
           fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I had something else on my mind, elder.", next = "BACK" },
       },
     },
 
@@ -674,7 +674,7 @@ P:NPC {
         { text = "This shame belongs to my people. Let us handle it.", next = "BACK",
           reply = "I understand the wish, and I honor it. But she struck at tauren dead, so I will be asking my own questions all the same, quietly.",
           fx = { align = { honor = -1 } } },
-        { text = "Something else, Earthfury.", next = "BACK" },
+        { text = "Can we turn to something else, Earthfury?", next = "BACK" },
       },
     },
   },

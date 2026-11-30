@@ -70,7 +70,7 @@ P:NPC {
         { text = "That must sting.", next = "w8_find2" },
         { text = "What did the tablet say?", next = "w8_find2" },
         { text = "I'm a gnome. I'd love to see the titan-marks here.", next = "w8_find2", when = { race = "Gnome" } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     w8_find2 = {
@@ -236,7 +236,7 @@ P:NPC {
         { text = "What was his name?", next = "w8_hard2" },
         { text = "You held, Sergeant. That's what counts.", next = "w8_hard2" },
         { text = "I've held that bunker myself.", next = "w8_hard2", when = { race = "Dwarf" } },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let me ask you about something else, Sergeant.", next = "BACK" },
       },
     },
     w8_hard2 = {
@@ -413,7 +413,7 @@ P:NPC {
         { text = "With your teeth? Truly?", next = "w8_name2" },
         { text = "A name earned in blood is a proud one.", next = "w8_name2" },
         { text = "Lok'tar. My clan gives names the same way.", next = "w8_name2", when = { race = "Orc" } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I had something else on my mind, Corporal.", next = "BACK" },
       },
     },
     w8_name2 = {
@@ -780,7 +780,7 @@ P:NPC {
       },
       choices = {
         { text = "What kind of debt?", next = "jek_led2" },
-        { text = "Something else, quartermaster.", next = "BACK" },
+        { text = "Can we turn to something else, quartermaster?", next = "BACK" },
       },
     },
     jek_led2 = {

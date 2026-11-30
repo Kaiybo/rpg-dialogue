@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand firm and keep your braves standing.", next = "BACK", reply = "Then my braves will stand firmer too, knowing you're behind them. That's the bargain I learned on the long walk, and it has never failed me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let your braves guard themselves. I'm no one's nursemaid.", next = "BACK", reply = "Then they'll fall, and you'll walk past them, and the camp will remember it. I hope you never learn that lesson the way I watched others learn it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Harutt.", next = "BACK" },
+        { text = "Let's speak of something else, Harutt.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "A brave strikes first, before the beast can.", next = "BACK", reply = "Sometimes, and the charge is for that. Only be sure it is the beast you mean to strike, and not its whole herd.", fx = { align = { order = -1 } } },
         { text = "A brave waits, and lets the beast spend itself.", next = "BACK", reply = "That is the kodo's way, and it is mine. You will make a fine brave.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Harutt.", next = "BACK" },
+        { text = "Can we turn to something else, Harutt?", next = "BACK" },
       },
     },
     w_road = {
@@ -257,7 +257,7 @@ P:NPC {
         { id = "op_elements_r1", text = "That's the tauren way, and I couldn't have put it better. Go and listen to the wind for a while, and it'll thank you for it." },
       },
       choices = {
-        { text = "Something else, Meela.", next = "BACK" },
+        { text = "Let's speak of something else, Meela.", next = "BACK" },
       },
     },
     op_elements_r2 = {
@@ -265,7 +265,7 @@ P:NPC {
         { id = "op_elements_r2", text = "The orc warlocks thought that way about other powers, once, and you've seen what became of their land. Be careful, young one." },
       },
       choices = {
-        { text = "Something else, Meela.", next = "BACK" },
+        { text = "I'd like to talk about something else, Meela.", next = "BACK" },
       },
     },
     op_elements_r3 = {
@@ -273,7 +273,7 @@ P:NPC {
         { id = "op_elements_r3", text = "Thrall would say much the same, I think, and I'll not argue with the Warchief about the spirits. Only remember to thank them first." },
       },
       choices = {
-        { text = "Something else, Meela.", next = "BACK" },
+        { text = "Let's speak of something else, Meela.", next = "BACK" },
       },
     },
     op_elements_r4 = {
@@ -281,7 +281,7 @@ P:NPC {
         { id = "op_elements_r4", text = "Then you've learned the hardest lesson already, and everything after is only practice." },
       },
       choices = {
-        { text = "Something else, Meela.", next = "BACK" },
+        { text = "I'd like to talk about something else, Meela.", next = "BACK" },
       },
     },
     xfpala = {
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "I'll ask with respect, as you teach your shaman.", next = "BACK", reply = "Then you'll be welcome at my fire, priest, and the elements will feel it. You may find they answer you sooner than you expect.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. I'll use whatever answers me.", next = "BACK", reply = "The elements are not a tool to be picked up, priest, and they will teach you so. Use it if you must, but they will remember how you asked.", fx = { align = { light = -1 } } },
-        { text = "Something else, Meela.", next = "BACK" },
+        { text = "I'd like to talk about something else, Meela.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -468,7 +468,7 @@ P:NPC {
         { id = "op_druidism_r1", text = "That's what they teach in Moonglade, and it's what I try to live by here. It's harder than it sounds, when your people are bleeding." },
       },
       choices = {
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "Let's speak of something else, Gart.", next = "BACK" },
       },
     },
     op_druidism_r2 = {
@@ -476,7 +476,7 @@ P:NPC {
         { id = "op_druidism_r2", text = "Hamuul's heard that from many of our braves, and he answers it better than I can. I only know the forest doesn't care whose banner's on the axe." },
       },
       choices = {
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "I had something else on my mind, Gart.", next = "BACK" },
       },
     },
     op_druidism_r3 = {
@@ -484,7 +484,7 @@ P:NPC {
         { id = "op_druidism_r3", text = "Then guard it well, and don't let anyone in Moonglade tell you that's a lesser thing." },
       },
       choices = {
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "Let's speak of something else, Gart.", next = "BACK" },
       },
     },
     xfpala = {
@@ -502,7 +502,7 @@ P:NPC {
       choices = {
         { text = "Then I'll kneel and wait, and mend what comes.", next = "BACK", reply = "Then you'll find the wild kinder than you expect, priest. I once had a wolf follow me home for a week after I set its leg.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hurt beast that comes to me is easy prey.", next = "BACK", reply = "Easy prey, yes, and the wild would never trust you again. I hope you never put that to the test.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "I have another question for you, Gart.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -617,7 +617,7 @@ P:NPC {
     },
     d_wrath2 = {
       lines = { { id = "dr_gw2_default", text = "I think so, the way you feel your own fist close. Stand barefoot on the grass next time you cast it, and you'll notice it's just a little warmer afterwards, as though something nearby had been holding its breath." } },
-      choices = { { text = "Something else, Gart.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Can we turn to something else, Gart?", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     d_moonfire = {
       lines = {
@@ -626,7 +626,7 @@ P:NPC {
       },
       choices = {
         { text = "Mu'sha's light. I like that better than fire.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gart.", next = "BACK" },
       },
     },
     d_rejuv = {
@@ -639,19 +639,19 @@ P:NPC {
         { text = "In a real fight, slow healing gets people killed.", next = "BACK",
           reply = "Sometimes, and then you'll want Healing Touch, and you'll pay for it in sweat. But most fights are won by the druid who started healing early.",
           fx = { align = { order = -1 } } },
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "I have another question for you, Gart.", next = "BACK" },
       },
     },
     d_mother = {
       lines = { { id = "dr_gmo_default", text = "I believe so, though the night elves who taught Hamuul would say it's Cenarius, or Elune, or the wild itself. I've stood in this grass every morning for thirty years, and I've never once felt it was anyone but the Earth Mother listening." } },
       choices = {
         { text = "Then why did we need the elves at all?", next = "d_mother2" },
-        { text = "Something else, Gart.", next = "BACK" },
+        { text = "Can we turn to something else, Gart?", next = "BACK" },
       },
     },
     d_mother2 = {
       lines = { { id = "dr_gmo2_default", text = "Because we'd forgotten how to ask, young one, and they hadn't. A tauren can hear the Earth Mother all day and still not know how to become a bear; the elves kept the words for ten thousand years, and Hamuul brought them home." } },
-      choices = { { text = "Something else, Gart.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "Can we turn to something else, Gart?", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     history = {
       lines = { { id = "h2_default", text = "The night elves did, when Hamuul Runetotem studied with Malfurion Stormrage, though our oldest stories say Cenarius walked with our ancestors long before. Today the Cenarion Circle still welcomes tauren in Moonglade, though not every elf is pleased about it." } },
@@ -739,7 +739,7 @@ P:NPC {
         { id = "op_orcs_r1", text = "Spoken like a warrior of Bloodhoof! Come and tell my students that, because some of them think the debt's already paid." },
       },
       choices = {
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "Can we turn to something else, Krang?", next = "BACK" },
       },
     },
     op_orcs_r2 = {
@@ -747,7 +747,7 @@ P:NPC {
         { id = "op_orcs_r2", text = "Useful, you say! The orcs bled for us at the centaur camps before you were born, so mind how you weigh it." },
       },
       choices = {
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "I'd like to talk about something else, Krang.", next = "BACK" },
       },
     },
     op_orcs_r3 = {
@@ -755,7 +755,7 @@ P:NPC {
         { id = "op_orcs_r3", text = "Hmph. Cairne would agree with you, and he's earned the right to say it. I'm not sure you have yet." },
       },
       choices = {
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "Let me take this another way, Krang.", next = "BACK" },
       },
     },
     op_orcs_r4 = {
@@ -763,7 +763,7 @@ P:NPC {
         { id = "op_orcs_r4", text = "Lok'tar! Sit at my fire any night you like, orc, because the tauren don't forget either." },
       },
       choices = {
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "Let's speak of something else, Krang.", next = "BACK" },
       },
     },
     xfpala = {
@@ -781,7 +781,7 @@ P:NPC {
       choices = {
         { text = "I'll earn their trust, Krang, one wound at a time.", next = "BACK", reply = "That's how it's done, priest. Mend one brave who swore he didn't need it, and the rest will line up.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their trust doesn't matter. Their wounds heal either way.", next = "BACK", reply = "They do, and I'll not argue that. But a brave who trusts his healer stands longer, and you'll want that someday.", fx = { align = { light = -1 } } },
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "Let me take this another way, Krang.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -883,7 +883,7 @@ P:NPC {
       choices = {
         { text = "Slow and certain beats quick and reckless.", next = "w_way2", reply = "It does, most days. Let me tell you about the day it didn't.", fx = { align = { order = 1 } } },
         { text = "Slowness gets warriors killed. I'd rather be quick.", next = "w_way2", reply = "Sometimes it does, and I learned that too. Listen.", fx = { align = { order = -1 } } },
-        { text = "Something else, Krang.", next = "BACK" },
+        { text = "Let's speak of something else, Krang.", next = "BACK" },
       },
     },
     w_way2 = {
@@ -978,7 +978,7 @@ P:NPC {
       choices = {
         { text = "My faith is my weapon, Mahnott, not your staff.", next = "BACK", reply = "Faith is a fine weapon, priest, but it doesn't keep a gnoll off you. Carry the staff anyway, and let your faith do the rest.", fx = { align = { light = 1 } } },
         { text = "A heavy staff, then. I'll aim for gnoll knees.", next = "BACK", reply = "Ha! Now there's a priest after my own heart. The gnolls have very bony knees, so swing hard.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Mahnott.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mahnott.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1082,7 +1082,7 @@ P:NPC {
       choices = {
         { text = "Who's right?", next = "w7_harant2" },
         { text = "You both are.", next = "w7_harant3" },
-        { text = "Something else, Mahnott.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mahnott.", next = "BACK" },
       },
     },
     w7_harant2 = {
@@ -1175,7 +1175,7 @@ P:NPC {
       choices = {
         { text = "I'll bless the fields and the ovens both.", next = "BACK", reply = "Oh, thank you, that's very kind of you. The eastern farmers will be grateful, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bread needs heat, Jhawna, not prayers.", next = "BACK", reply = "It does, and I've plenty of heat, dear. But a prayer never hurt the wheat, and the Venture Company's dust won't blow away on its own.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jhawna.", next = "BACK" },
+        { text = "Can we turn to something else, Jhawna?", next = "BACK" },
       },
     },
     xwarcl = {

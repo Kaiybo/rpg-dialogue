@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "Next time, take a mage with you, Henze.", next = "BACK", reply = "I'll do that, an' I'll buy the mage a drink after for the trouble. Next time's a long way off, I hope.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Two men alone did more than an army. Keep it that way.", next = "BACK", reply = "Did more, maybe, an' one o' them ended up dead for it, so I'd no' recommend it. Next time I'm bringin' friends.", fx = { align = { order = -1 } } },
-        { text = "Something else, Henze.", next = "BACK" },
+        { text = "I had something else on my mind, Henze.", next = "BACK" },
       },
     },
     xdruid = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go in with you next time, Henze.", next = "BACK", reply = "Ye'd do that? Then I'll go, knees an' all, an' we'll see what the Defias make o' a paladin.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leave the Defias to the army. You've done enough.", next = "BACK", reply = "Aye, maybe, but the army's no' here an' Gazin is. I'll sit tight till he's back on his feet.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Henze.", next = "BACK" },
+        { text = "Can we turn to something else, Henze?", next = "BACK" },
       },
     },
     hello = {

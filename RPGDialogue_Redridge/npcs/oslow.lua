@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "I'll guard your crew. The bridge needs finishing.", next = "BACK", reply = "Good, and my lads will work twice as fast knowing someone's watching their backs. Stand the far end and shout if anything with fur comes near.", fx = { align = { order = 1 } } },
         { text = "I'll go after the gnolls, not stand around watching masons.", next = "BACK", reply = "Masons, is it? These masons are holding Lakeshire together with their bare hands. Go on, then, and bring my tools back while you're at it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "Let's speak of something else, Foreman.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the beasts away from your bridge.", next = "BACK", reply = "Then my crew will toast your name at the inn, and they'll grumble about it. Mind the big boar, though, because it's got a temper like the Magistrate.", fx = { align = { honor = 1 } } },
         { text = "Your scaffolding's your problem. I've bigger game.", next = "BACK", reply = "Bigger game, {g:he|she} says, while my scaffolds lie in the mud. Off you go, then, and I'll keep chasing dogs with a shovel.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "Let's speak of something else, Foreman.", next = "BACK" },
       },
     },
     xrogue = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "I'll say the words over that stone, Foreman.", next = "BACK", reply = "Thank you, truly, and I'll bring the crew to hear it. They'll pretend not to care and then stand very still.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pay them and work them, Oslow. Prayer won't raise stone.", next = "BACK", reply = "Wages and work, aye, that's my creed too. Still, the lads remember who said a word for the dead and who didn't.", fx = { align = { light = -1 } } },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "Can we turn to something else, Foreman?", next = "BACK" },
       },
     },
     xapala = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Then I'll guard it until the last stone is set.", next = "BACK", reply = "Then you've a friend in Foreman Oslow for life, and that's no small thing. The crew will cheer when they see you at the far end.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Bridges come and go, Oslow. I won't bleed for one.", next = "BACK", reply = "Then you've never been trapped on the wrong side of the water with orcs at your back. I hope you never are.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Oslow.", next = "BACK" },
+        { text = "Can we turn to something else, Oslow?", next = "BACK" },
       },
     },
     xdruid = {
@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "My father's still angry about it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "Can we turn to something else, Foreman?", next = "BACK" },
       },
     },
 

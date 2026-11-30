@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "Anything for a good ale, Gregan.", next = "BACK", reply = "Ha, now that's the spirit, an' I'll name the next batch after ye if ye bring me the high fruit.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some places should be left undisturbed.", next = "BACK", reply = "Maybe so, friend, but the best fruit doesn't care what's sensible, an' neither does a thirsty dwarf.", fx = { align = { order = 1 } } },
-        { text = "Something else, friend.", next = "BACK" },
+        { text = "Can we turn to something else, friend?", next = "BACK" },
       },
     },
     xmage = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "I'll do it. Someone has to be brave.", next = "BACK", reply = "That's the spirit, boss, and I'll be right here keeping count and cheering from a safe distance.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Brave is for fools. Pay me double.", next = "BACK", reply = "Ha, now you're thinkin' like a goblin, boss, and I'll pay you one and a half, which is double by goblin math.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xapriest = {
@@ -521,7 +521,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell you anything I find.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Kindal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kindal.", next = "BACK" },
       },
     },
     b1_1 = {
@@ -643,7 +643,7 @@ P:NPC {
       choices = {
         { text = "I'll remember, and I won't make their mistake.", next = "BACK", reply = "Then I will hope you remember it always, because the satyrs once said the same, and they forgot.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their mistake was weakness. I'm not weak.", next = "BACK", reply = "The satyrs said that too, before the demons wore them like cloaks, so I will keep my distance.", fx = { align = { light = -1 } } },
-        { text = "Something else, please.", next = "BACK" },
+        { text = "I'd like to talk about something else, please.", next = "BACK" },
       },
     },
     xapriest = {
@@ -825,7 +825,7 @@ P:NPC {
       choices = {
         { text = "Every enemy deserves a fair fight.", next = "BACK", reply = "That is the tauren way, and it does you honour, but the Gordunni will not return the favour.", fx = { align = { honor = 1 } } },
         { text = "Ogres don't deserve fairness. I'll strike unseen.", next = "BACK", reply = "Then strike, and do not let them see you, because a Gordunni who sees you is a Gordunni who strikes back.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Hadoken.", next = "BACK" },
+        { text = "I had something else on my mind, Hadoken.", next = "BACK" },
       },
     },
     xlock = {
@@ -882,7 +882,7 @@ P:NPC {
       choices = {
         { text = "They'll be back. I'd build the walls higher.", next = "BACK", reply = "You may be right, and Rok Orhan says the same, though louder. We'll raise them a little, for the young ones' sake.", fx = { align = { order = 1 } } },
         { text = "Let the hunters roam. The ogres fear them now.", next = "BACK", reply = "Spoken like a hunter, and it warms an old heart. The Earth Mother made us to walk the land, not to hide behind fences.", fx = { align = { order = -1 } } },
-        { text = "Something else, Hadoken.", next = "BACK" },
+        { text = "I'd like to talk about something else, Hadoken.", next = "BACK" },
       },
     },
     b1_1 = {
@@ -1021,7 +1021,7 @@ P:NPC {
       choices = {
         { text = "Quality is worth the wait.", next = "BACK", reply = "Then you will have the finest leather in Feralas, though you may wait a while for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll make do with what I've got.", next = "BACK", reply = "Then make do, little one, but come back when you are ready, and I will make you something worth wearing.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xmage = {

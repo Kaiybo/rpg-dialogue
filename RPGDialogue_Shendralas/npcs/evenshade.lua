@@ -63,7 +63,7 @@ P:NPC {
         { text = "They should have learned the difference. You were wronged.", next = "BACK", reply = "That is kinder than I expected from anyone wearing Elune's colours, and I will remember it the next time a Sentinel spits at my door.", fx = { align = { order = -1 } } },
         { text = "I'm not my ancestors. Judge me by my own deeds.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What was Shen'dralas like, before?", next = "prej_why" },
-        { text = "Something else, archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, archmage.", next = "BACK" },
       },
     },
     prej_why = {
@@ -71,13 +71,13 @@ P:NPC {
       choices = {
         { text = "Then I'll help it arrive. Show me what's left.", next = "BACK", reply = "Then come, and mind the shelves, because what is left is fragile and so am I, and I have not shown these rooms to anyone in a very long time.", fx = { align = { light = 1 } } },
         { text = "Learning without wisdom caused the Sundering. Remember that.", next = "BACK", reply = "I remember it every night, {class}, and I did not need a reminder from someone who was not there to see the waters rise.", fx = { align = { light = -1 } } },
-        { text = "Something else, archmage.", next = "BACK" },
+        { text = "Let's speak of something else, archmage.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "A fair rebuke, and gently given. Very well; I will try to see you and not your grandmothers." } },
       choices = {
-        { text = "Something else, archmage.", next = "BACK" },
+        { text = "I have another question for you, archmage.", next = "BACK" },
       },
     },
     -- Deeds pass: the player killed Immol'thar in Eldre'Thalas.

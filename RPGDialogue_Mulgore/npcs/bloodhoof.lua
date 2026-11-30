@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Talk first. Most fights never need to happen.", next = "BACK", reply = "My father would say the same, and he's seen more fights than I ever will. I try to live by it, though the Palemane test me every season.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some only listen once they're bleeding, Baine.", next = "BACK", reply = "Some do, I'll grant you, and I've met a few of them. But I'd rather give them the chance to listen before the bleeding, not after.", fx = { align = { light = -1 } } },
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Can we turn to something else, Baine?", next = "BACK" },
       },
     },
     op_peace = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "op_peace_r1", text = "My father would say the same, and he'd say it slower. I'm glad to hear it from someone who's walked further than Mulgore." },
       },
       choices = {
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "I'd like to talk about something else, Baine.", next = "BACK" },
       },
     },
     op_peace_r2 = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "op_peace_r2", text = "A peace kept with one hand on the axe isn't much of a peace, friend. I hope you'll think on that before you say it to my father." },
       },
       choices = {
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let's speak of something else, Baine.", next = "BACK" },
       },
     },
     op_peace_r3 = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "op_peace_r3", text = "I've heard Mull say the same, and I understand the anger in it. But the humans of Theramore aren't the ones who built those camps." },
       },
       choices = {
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Can we turn to something else, Baine?", next = "BACK" },
       },
     },
     op_peace_r4 = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "op_peace_r4", text = "Then I'm glad you came to Bloodhoof to tell me so, because it's a thing my braves need to hear more often than they do." },
       },
       choices = {
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let me take this another way, Baine.", next = "BACK" },
       },
     },
     xcl_rfk = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Then let me prove your father right, Baine.", next = "BACK", reply = "I'd like that, and I think you will. My father is right more often than he lets on.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Caution is wise. Some of us pray to darker things.", next = "BACK", reply = "Then I'm glad you told me plainly. Be careful with those darker things here, because my people won't know what they're seeing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let's speak of something else, Baine.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Do you think the peace with Theramore will hold?", next = "hu_baine_2" },
         { text = "What would you do about Northwatch?", next = "hu_baine_2" },
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let me ask you about something else, Baine.", next = "BACK" },
       },
     },
     hu_baine_2 = {
@@ -201,7 +201,7 @@ P:NPC {
         { text = "My own kin in Lordaeron would burn me. Don't trust them.", next = "BACK", when = { race = "Scourge" },
           reply = "I'm sorry for that, truly, and I won't tell you your grief is wrong. But the humans in Theramore never knew you, and I'd rather judge them by what they do here.",
           fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let's speak of something else, Baine.", next = "BACK" },
       },
     },
     hello = {
@@ -277,7 +277,7 @@ P:NPC {
         { text = "The elves shot first. The Horde needs that timber.", next = "BACK",
           reply = "The Horde needs timber and the elves need their trees, and both are telling the truth, which is the hardest kind of quarrel to settle. I'd only ask that we count the cost before we count the wood.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Baine.", next = "BACK" },
+        { text = "Let me ask you about something else, Baine.", next = "BACK" },
       },
     },
     ne_baine_peace = {
@@ -630,7 +630,7 @@ P:NPC {
       choices = {
         { text = "I'll honour your spirits as I would my own.", next = "BACK", reply = "Then you'll find them patient, and kind in their way. Leave a pinch of tobacco at the stones when you pass; they like that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers answer to me, not to your spirits.", next = "BACK", reply = "They may, but the spirits will still hear them. Pray as you like, child, and let the dead listen as they will.", fx = { align = { light = -1 } } },
-        { text = "Something else, Zarlman.", next = "BACK" },
+        { text = "Can we turn to something else, Zarlman?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -730,7 +730,7 @@ P:NPC {
       choices = {
         { text = "Death doesn't frighten me anymore. I'll keep charging in.", next = "BACK", reply = "Then you're braver than I am, or more foolish, and the spirits can't always tell the difference either. Walk carefully all the same.", fx = { align = { order = -1 } } },
         { text = "I'll be more careful. The ancestors can wait for me.", next = "BACK", reply = "They can, and they will, patiently. That's a wise answer, and I hope you remember it the next time the Bristleback outnumber you.", fx = { align = { order = 1 } } },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Let me take this another way, elder.", next = "BACK" },
       },
     },
     shaman = {
@@ -833,7 +833,7 @@ P:NPC {
       choices = {
         { text = "Pain isn't a keepsake, Harken. Let me ease it.", next = "BACK", reply = "Ha, you're kind, but these knees have told me about every storm for forty winters. Leave them be, and bless the swoops instead.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep your aching knees, then. I'll save my prayers.", next = "BACK", reply = "Fair enough, they're old friends now, and they'd miss me. Save your prayers for the swoops, then.", fx = { align = { light = -1 } } },
-        { text = "Something else, Harken.", next = "BACK" },
+        { text = "Let's speak of something else, Harken.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -943,7 +943,7 @@ P:NPC {
       },
       choices = {
         { text = "A swoop that guards the herd is worth keeping.", next = "BACK", reply = "Ha, if it guards the herd and doesn't eat it, I'll call it the finest bird in Mulgore.", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else, Harken.", next = "BACK" },
+        { text = "Let's speak of something else, Harken.", next = "BACK" },
       },
     },
     sky = {
@@ -1014,7 +1014,7 @@ P:NPC {
       choices = {
         { text = "I'll speak for its spirit when the hunt is done.", next = "BACK", reply = "Thank you, that means more than you know. A beast that old deserves to be remembered.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is a beast. Bring back the hide and be done.", next = "BACK", reply = "A hide, yes, and a spirit too, whether you speak for it or not. I'll speak for it myself, then.", fx = { align = { light = -1 } } },
-        { text = "Something else, Maur.", next = "BACK" },
+        { text = "Let's speak of something else, Maur.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1111,7 +1111,7 @@ P:NPC {
       choices = {
         { text = "Is it really that dangerous?", next = "w7_hide2" },
         { text = "You just want the glory.", next = "w7_hide3" },
-        { text = "Something else, Maur.", next = "BACK" },
+        { text = "I'd like to talk about something else, Maur.", next = "BACK" },
       },
     },
     w7_hide2 = {
@@ -1139,7 +1139,7 @@ P:NPC {
       choices = {
         { text = "Hunting a bird for its quills is a poor sort of hunt.", next = "BACK", reply = "Spoken like someone who never watched a swoop take a calf's eye. Still, I'd sooner you said it than not, because a hunter should always ask himself that question.", fx = { align = { light = 1 } } },
         { text = "The swoops were taking calves. They had it coming.", next = "BACK", reply = "They were, and they did. You think like a herder, and on these plains that's no insult.", fx = { align = { light = -1 } } },
-        { text = "Something else, Maur.", next = "BACK" },
+        { text = "I have another question for you, Maur.", next = "BACK" },
       },
     },
     hunter = {
@@ -1221,7 +1221,7 @@ P:NPC {
       choices = {
         { text = "I'll pray at the wells with you each morning, Mull.", next = "BACK", reply = "I'd like that, more than I can say. It's a lonely walk, and a little company would ease it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer is too slow. Wreck their pumps instead.", next = "BACK", reply = "It is slow, and I'm tired of waiting. Wreck them, then, and I'll pray for the wells after.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mull.", next = "BACK" },
+        { text = "Let me ask you about something else, Mull.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1323,7 +1323,7 @@ P:NPC {
       choices = {
         { text = "Can they be clear again?", next = "w7_before2" },
         { text = "Water is just water.", next = "w7_before3" },
-        { text = "Something else, Mull.", next = "BACK" },
+        { text = "Let me ask you about something else, Mull.", next = "BACK" },
       },
     },
     w7_before2 = {
@@ -1420,7 +1420,7 @@ P:NPC {
       choices = {
         { text = "A dog's spirit matters too. I'll pray for him.", next = "BACK", reply = "Thank you, that's ever so kind of you. I'm sure he'll feel it, wherever he's got to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers are for people, Ahab, not for strays.", next = "BACK", reply = "Oh, well, I suppose you're right. I'll pray for him myself, then, and hope it's enough.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ahab.", next = "BACK" },
+        { text = "Let's speak of something else, Ahab.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1522,7 +1522,7 @@ P:NPC {
       choices = {
         { text = "Maybe that would bring him home.", next = "w7_eat2" },
         { text = "Lion meat for a dog?", next = "w7_eat3" },
-        { text = "Something else, Ahab.", next = "BACK" },
+        { text = "Let me take this another way, Ahab.", next = "BACK" },
       },
     },
     w7_eat2 = {
@@ -1550,7 +1550,7 @@ P:NPC {
       choices = {
         { text = "They'd steal you blind given half a chance. They earned it.", next = "BACK", reply = "Maybe they did, and I won't argue with someone who went up there when I wouldn't. I'll sleep better, at least, and so will the dog.", fx = { align = { light = -1 } } },
         { text = "I'd sooner have scared them off than killed them.", next = "BACK", reply = "That's a kind thought, and Baine would like you for it. I'm not sure gnolls scare, though, and I'm glad I didn't have to find out.", fx = { align = { light = 1 } } },
-        { text = "Something else, Ahab.", next = "BACK" },
+        { text = "Can we turn to something else, Ahab?", next = "BACK" },
       },
     },
     hunter = {
@@ -1665,7 +1665,7 @@ P:NPC {
       choices = {
         { text = "I'll look in on Mull. A heavy heart needs tending too.", next = "BACK", reply = "Thank you, friend, he needs it more than he'll admit. Bring him a bowl, too, if he'll take it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mull's grief is his own. I'll tend the braves.", next = "BACK", reply = "That's fair, and the braves will be glad of you. Mull will come round in his own time.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kauth.", next = "BACK" },
+        { text = "Can we turn to something else, Kauth?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1780,7 +1780,7 @@ P:NPC {
       choices = {
         { text = "He should keep that dog on a rope from now on.", next = "BACK", reply = "I said the same, and Ahab looked at me as if I'd asked him to tie up the wind. He'll keep a closer eye on him, though, which is the best we'll get.", fx = { align = { order = 1 } } },
         { text = "Let the pup roam. He always finds his way home.", next = "BACK", reply = "With a little help, he does! You're as soft as Ahab is, and I mean that kindly, because the plains could use more of it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kauth.", next = "BACK" },
+        { text = "I had something else on my mind, Kauth.", next = "BACK" },
       },
     },
     xorig_orphan = {
@@ -1861,7 +1861,7 @@ P:NPC {
       choices = {
         { text = "Faith is faith, however it's spoken. I agree.", next = "BACK", reply = "That's how I see it, and I've shared my fire with every kind of faith there is. Sit, and tell me yours.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some prayers are best kept away from your fire.", next = "BACK", reply = "Maybe some are, and I've met a few I'd rather not hear again. Still, I'd rather risk it than sit alone.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kaga.", next = "BACK" },
+        { text = "Can we turn to something else, Kaga?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1958,7 +1958,7 @@ P:NPC {
       choices = {
         { text = "Would you go back?", next = "w7_camp2" },
         { text = "Ogres sound like a good reason to leave.", next = "w7_camp3" },
-        { text = "Something else, Kaga.", next = "BACK" },
+        { text = "Let me take this another way, Kaga.", next = "BACK" },
       },
     },
     w7_camp2 = {

@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Did Stormwind take in gnomish refugees?", next = "hu_view2" },
         { text = "A sugar cake is better than nothing, surely.", next = "hu_view2" },
-        { text = "Something else, Razzle.", next = "BACK" },
+        { text = "Let me take this another way, Razzle.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -184,7 +184,7 @@ P:NPC {
     machine_test = {
       lines = { { id = "mt_default", text = "On a turnip, which came out a slightly different turnip. Ozzie says that's progress, and I've decided to believe him." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
     ozzie = {
       lines = { { id = "o_default", text = "The cleverest gnome I know and the worst at remembering lunch. He draws the schematics, and I make them work, or at least make them explode less." },

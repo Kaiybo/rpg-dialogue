@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll be more careful with Dalaran's past.", next = "BACK", reply = "Thank you. That's all an archivist can ask, and more than most people give.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Someone's reading it now who never would have. That's not nothing.", next = "BACK", reply = "Hm. I hadn't considered that, and I don't much like that you've made me. Perhaps the paint will flake.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archivist.", next = "BACK" },
+        { text = "I had something else on my mind, Archivist.", next = "BACK" },
       },
     },
 
@@ -469,7 +469,7 @@ P:NPC {
         { text = "Who was Harlan?", next = "w8_tr2" },
         { text = "A ghost who laughs. That's a surprise.", next = "w8_tr2" },
         { text = "I'm a mage. Can you show me the script?", next = "w8_tr2", when = { class = "MAGE" } },
-        { text = "Something else, Ranath.", next = "BACK" },
+        { text = "Let's speak of something else, Ranath.", next = "BACK" },
       },
     },
     w8_tr2 = {

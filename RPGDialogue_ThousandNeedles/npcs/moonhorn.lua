@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "c_default", text = "The Galak used to keep to the canyons below, raiding a caravan now and then. Now they come up onto the mesas in bands, and they don't run when we come out to meet them." } },
       choices = {
         { text = "Something must have changed.", next = "changed" },
-        { text = "Something else, Moonhorn.", next = "BACK" },
+        { text = "Let me take this another way, Moonhorn.", next = "BACK" },
       },
     },
     changed = {

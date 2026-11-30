@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "pl2_default", text = "They do, in the Stormrage Barrow Dens, walking the Dream while their bodies rest, and the soil must be kept sound above them. As for the Riverbends, Moren says the flowers remind him of Mulgore in spring. I am glad to grow them, though I have never seen Mulgore." } },
       choices = {
         { text = "I'm a druid. I'll tread softly over the barrows.", next = "BACK", reply = "Then you understand already what most visitors never do. Elune keep you.", when = { class = "DRUID" } },
-        { text = "Something else, Celes.", next = "BACK" },
+        { text = "I'd like to talk about something else, Celes.", next = "BACK" },
       },
     },
     w_seed = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Let it wake in its own time.", next = "BACK", fx = { align = { order = 1 } }, reply = "So I tell myself each morning, and each morning I believe it a little more." },
         { text = "Some things should be woken.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps. You are young, and the young are allowed that opinion." },
-        { text = "Something else, Celes.", next = "BACK" },
+        { text = "I have another question for you, Celes.", next = "BACK" },
       },
     },
   },
@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "lk2_default", text = "The names of those I left in Mulgore, so that I do not forget them, and the news of the glade, so that the lake knows a tauren cares for it too. Some of the kaldorei think it foolish. Keeper Remulos stood behind me once while I did it, and said nothing, and then he smiled." } },
       choices = {
         { text = "I'm tauren too. I'll say my own names to the lake.", next = "lake3", when = { race = "Tauren" } },
-        { text = "Something else, Moren.", next = "BACK" },
+        { text = "Let me take this another way, Moren.", next = "BACK" },
       },
     },
     lake3 = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "One leaf, after a century.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Moren.", next = "BACK" },
+        { text = "I'd like to talk about something else, Moren.", next = "BACK" },
       },
     },
   },
@@ -419,7 +419,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience as a spice.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Mylentha.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mylentha.", next = "BACK" },
       },
     },
   },

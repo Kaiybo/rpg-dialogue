@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "I'm mending my cloak, Hewen, nothing more. You'll see coin.", next = "BACK", reply = "Then mend away, and I'll take the coin gladly and believe every word. Mostly.", fx = { align = { honor = 1 } } },
         { text = "Best not ask, then. And best not count your spools.", next = "BACK", reply = "I count them every night, friend, and I'll count them twice tonight. Pleasure doing business.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Hewen.", next = "BACK" },
+        { text = "I had something else on my mind, Hewen.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go among them and help them grieve.", next = "BACK", reply = "That'd be kind, and they'd be glad of it, though they'd never say so. They buy wool and stare at nothing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grief passes. Better they keep busy than mourn.", next = "BACK", reply = "Maybe it does, for some, but the plain wool keeps selling. I don't think it's passing fast.", fx = { align = { light = -1 } } },
-        { text = "Something else, Christopher.", next = "BACK" },
+        { text = "I'd like to talk about something else, Christopher.", next = "BACK" },
       },
     },
     xapala = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "The masons must answer for their crimes, grievance or not.", next = "BACK", reply = "They must, and they will, one way or another. I only hope the nobles answer too, someday.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stormwind cheated them first. I'd have done the same.", next = "BACK", reply = "Then I hope you'd have spared the farmers, at least. The masons didn't.", fx = { align = { order = -1 } } },
-        { text = "Something else, Christopher.", next = "BACK" },
+        { text = "Can we turn to something else, Christopher?", next = "BACK" },
       },
     },
     xdruid = {
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "Fair terms, Gina. I'll keep it back.", next = "BACK", reply = "Good, then we'll get along. Keep the beast where I can see it.", fx = { align = { order = 1 } } },
         { text = "Full price for that? Perhaps my companion should do the haggling.", next = "BACK", reply = "The little beast can decide, and the price stays the same. Try me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gina.", next = "BACK" },
+        { text = "I have another question for you, Gina.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -277,7 +277,7 @@ P:NPC {
       choices = {
         { text = "Charity has its own worth, Gina. Think on it.", next = "BACK", reply = "I think on it every day, priest, while I count. Somebody in this family has to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. An empty stall helps no one.", next = "BACK", reply = "Exactly, and I'm glad someone on this hill sees it. Kindness doesn't pay for the next wagon.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gina.", next = "BACK" },
       },
     },
     xapala = {
@@ -286,7 +286,7 @@ P:NPC {
       choices = {
         { text = "Then I'll ride with the next wagon myself.", next = "BACK", reply = "Would you? Then that wagon gets through, and I'll take a little off the risk. Not the price, mind.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hire your own guards. The militia has bigger work.", next = "BACK", reply = "With what, friend, the coin I make on thread? The militia helps when it can.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gina.", next = "BACK" },
+        { text = "Can we turn to something else, Gina?", next = "BACK" },
       },
     },
     xdruid = {
@@ -411,7 +411,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my distance and let them rest.", next = "BACK", reply = "That's kind of you, and they'll thank you by not kicking. Downwind, if you can.", fx = { align = { light = 1 } } },
         { text = "They'll learn to live with it. Everyone does.", next = "BACK", reply = "They learn to live with all sorts, aye, but it's no reason to make them. I'd thank you to keep back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kirk.", next = "BACK" },
+        { text = "I had something else on my mind, Kirk.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -445,7 +445,7 @@ P:NPC {
       choices = {
         { text = "Every creature deserves comfort. I'll sit with him a while.", next = "BACK", reply = "That's a kindness, and he'll know it, I think. Sit low and speak soft.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A horse that's broken should be put down, Kirk.", next = "BACK", reply = "Not while I keep this stable, he won't be. He's done his share and more.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kirk.", next = "BACK" },
+        { text = "Let me ask you about something else, Kirk.", next = "BACK" },
       },
     },
     xapala = {
@@ -454,7 +454,7 @@ P:NPC {
       choices = {
         { text = "They've earned their rest. I'll walk rather than ask it.", next = "BACK", reply = "That's the right of it, and they'd thank you if they could. I'll find you a charger elsewhere.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A horse is a tool, Kirk. Saddle one anyway.", next = "BACK", reply = "He's not a tool, he's a horse, and he's had enough of charging. I'll not saddle him for that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kirk.", next = "BACK" },
+        { text = "Let me take this another way, Kirk.", next = "BACK" },
       },
     },
     xdruid = {
@@ -579,7 +579,7 @@ P:NPC {
       choices = {
         { text = "That's decent of you, Mike, and I'll pay for mine.", next = "BACK", reply = "Bless you, and I'll take the coin gladly. There's not many who'd say that.", fx = { align = { honor = 1 } } },
         { text = "Day-old loaves? The masked ones eat better than that.", next = "BACK", reply = "Maybe they do, but the hungry ones don't. I'll keep putting out the loaves.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Mike.", next = "BACK" },
+        { text = "I have another question for you, Mike.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -625,7 +625,7 @@ P:NPC {
       choices = {
         { text = "Then bake a few unburnt ones for them too, Mike.", next = "BACK", reply = "I might, if business picks up. I'll think on it, priest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burnt loaves are kindness enough. Business is business.", next = "BACK", reply = "It is, for now. I'm a baker, not a saint.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mike.", next = "BACK" },
+        { text = "I had something else on my mind, Mike.", next = "BACK" },
       },
     },
     xapala = {
@@ -634,7 +634,7 @@ P:NPC {
       choices = {
         { text = "Then I'll clear them, field by field.", next = "BACK", reply = "Then I'll bake with your wheat someday. Go careful, friend.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The farms are lost. Bake with Elwynn flour and be glad.", next = "BACK", reply = "Glad, aye, and grateful. But I'll miss our own wheat until I'm gone.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Mike.", next = "BACK" },
+        { text = "Let me take this another way, Mike.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1704,7 +1704,7 @@ P:NPC {
       lines = { { id = "d6_jango2_a", text = "The quarry's full of Defias now, cutting stone for something, and their dust is in every well along the coast road. Worse than the Jangolode, but still not enough, which is why I keep looking toward Moonbrook." } },
       choices = {
         { text = "What would prove it was Moonbrook?", next = "d6_jango3" },
-        { text = "Something else, Alba.", next = "BACK" },
+        { text = "I'd like to talk about something else, Alba.", next = "BACK" },
       },
     },
     d6_jango3 = {
@@ -1729,7 +1729,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you tell the ones who don't trust you?", next = "d6_help3" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     d6_help3 = {

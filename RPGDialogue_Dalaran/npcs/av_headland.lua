@@ -52,7 +52,7 @@ P:NPC {
         { id = "opn_orcs_r_default", text = "Good. Ye'll get plenty o' both in the valley." },
       },
       choices = {
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "I have another question for you, Lieutenant.", next = "BACK" },
       },
     },
     opn_orcs_r_hate = {
@@ -60,7 +60,7 @@ P:NPC {
         { id = "opn_orcs_r_hate", text = "Aye, they might, an' that's why we're here. Respect 'em, mind, as I said, but ye don't have tae like 'em." },
       },
       choices = {
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "Let me ask you about something else, Lieutenant.", next = "BACK" },
       },
     },
     opn_orcs_r_respect = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "opn_orcs_r_respect", text = "Different, maybe. Still in my valley, still on wolves, still shootin' at my lads. Different doesnae mean friendly, soldier." },
       },
       choices = {
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "I have another question for you, Lieutenant.", next = "BACK" },
       },
     },
     opn_orcs_r_wary = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "opn_orcs_r_wary", text = "That's the General's answer, an' it's the right one. Leave the philosophy tae the mages in their city." },
       },
       choices = {
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lieutenant.", next = "BACK" },
       },
     },
     opn_orcs_r_proud = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "opn_orcs_r_proud", text = "An' ye watch yer back in the valley, then. I'll grant ye the courage, an' that's all I'll grant." },
       },
       choices = {
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "Let's speak of something else, Lieutenant.", next = "BACK" },
       },
     },
     hello = {
@@ -154,7 +154,7 @@ P:NPC {
       lines = {
         { id = "vb_default", text = "Stone walls, warm forges an' bad beer, which is all a dwarf really needs. Defend it well, for if the Frostwolves ever reach the General, the whole valley goes wi' him." },
       },
-      choices = { { text = "Something else, Lieutenant.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Lieutenant.", next = "BACK" } },
     },
 
     frostwolf = {
@@ -247,7 +247,7 @@ P:NPC {
       choices = {
         { text = "Then let them send their best. I'll be waiting in the snow.", next = "BACK", reply = "Spoken like a Frostwolf. Lok'tar, {rank}, and die with honour if you must.", fx = { align = { honor = 1 } } },
         { text = "I'd rather they didn't know me. A hidden blade lives longer.", next = "BACK", reply = "That is a rogue's wisdom, and the snow has room for it. But the clan sings of the ones they saw.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "I had something else on my mind, Warmaster.", next = "BACK" },
       },
     },
 
@@ -290,7 +290,7 @@ P:NPC {
         { id = "opn_dwarves_r_default", text = "Good. The drums do not wait for talk either." },
       },
       choices = {
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Warmaster.", next = "BACK" },
       },
     },
     opn_dwarves_r_hate = {
@@ -298,7 +298,7 @@ P:NPC {
         { id = "opn_dwarves_r_hate", text = "Then the valley will welcome you. Hate keeps you warm in the snow, but it burns out; take something else with you when you go in." },
       },
       choices = {
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "Let me take this another way, Warmaster.", next = "BACK" },
       },
     },
     opn_dwarves_r_respect = {
@@ -306,7 +306,7 @@ P:NPC {
         { id = "opn_dwarves_r_respect", text = "Durotan would have said the same. Respect them, and kill them, and do neither with your eyes closed." },
       },
       choices = {
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warmaster.", next = "BACK" },
       },
     },
     opn_dwarves_r_greedy = {
@@ -314,7 +314,7 @@ P:NPC {
         { id = "opn_dwarves_r_greedy", text = "Every ounce, and the valley takes its share in blood. That is a trader's answer, but I will take it." },
       },
       choices = {
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "I have another question for you, Warmaster.", next = "BACK" },
       },
     },
     opn_dwarves_r_mixed = {
@@ -322,7 +322,7 @@ P:NPC {
         { id = "opn_dwarves_r_mixed", text = "Perhaps, in their own halls. In my valley they are only Stormpike, and that is enough." },
       },
       choices = {
-        { text = "Something else, Warmaster.", next = "BACK" },
+        { text = "Let me ask you about something else, Warmaster.", next = "BACK" },
       },
     },
     hello = {
@@ -383,7 +383,7 @@ P:NPC {
       lines = {
         { id = "dr_default", text = "Drek'Thar, our elder shaman, who led the clan after Durotan fell. He is blind, and he sees more than any of us, and from Frostwolf Keep he directs the war." },
       },
-      choices = { { text = "Something else, Warmaster.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Warmaster.", next = "BACK" } },
     },
 
     stormpike = {

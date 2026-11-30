@@ -316,7 +316,7 @@ P:NPC {
       choices = {
         { text = "His craft holds the answer. I'm sure of it.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Hoping, but hope has to start somewhere.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Falorne.", next = "BACK" },
+        { text = "Can we turn to something else, Falorne?", next = "BACK" },
       },
     },
     danger = {

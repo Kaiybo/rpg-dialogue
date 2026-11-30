@@ -82,7 +82,7 @@ P:NPC {
     },
     exhausting = {
       lines = { { id = "ex_default", text = "It is, thank you, someone finally said it. Everyone else sighs and tells me how lucky I am to love a druid, and they're not the ones sitting on a wall for a season." } },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
 
     dream = {
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Annoyance is a kind of love.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Liladris.", next = "BACK" },
+        { text = "I'd like to talk about something else, Liladris.", next = "BACK" },
       },
     },
   },
@@ -310,7 +310,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll walk it one day.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Shael'dryn.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shael'dryn.", next = "BACK" },
       },
     },
   },
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "The furbolgs are lost. The forest comes first.", next = "BACK", reply = "You sound like the Sentinels, and perhaps you are right. I still hope for them, because someone should.", fx = { align = { light = -1 } } },
         { text = "Maybe the furbolgs can still be saved.", next = "BACK", reply = "My father would like you for saying so. Go gently in the north, then, and look for the ones who can still hear reason.", fx = { align = { light = 1 } } },
-        { text = "Something else, Illiyana.", next = "BACK" },
+        { text = "Let me take this another way, Illiyana.", next = "BACK" },
       },
     },
     hello = {
@@ -446,7 +446,7 @@ P:NPC {
       lines = { { id = "ra2_default", text = "Once, and the bridges made me nervous, all that water and no roots. Raene carries too much, and she laughs anyway, which is how you know she's carrying it well. If you're one of her people, be kind to her, because no one else remembers to." } },
       choices = {
         { text = "I'm a druid. I'll stand with you at the shrine.", next = "BACK", reply = "Then stand quietly, and don't step on the moss, and we'll get on fine.", when = { class = "DRUID" } },
-        { text = "Something else, Illiyana.", next = "BACK" },
+        { text = "I'd like to talk about something else, Illiyana.", next = "BACK" },
       },
     },
     w_after = {
@@ -464,7 +464,7 @@ P:NPC {
       },
       choices = {
         { text = "She'd want you to laugh.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Illiyana.", next = "BACK" },
+        { text = "I had something else on my mind, Illiyana.", next = "BACK" },
       },
     },
   },
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep looking for the house.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Talen.", next = "BACK" },
+        { text = "Let me ask you about something else, Talen.", next = "BACK" },
       },
     },
   },
@@ -773,7 +773,7 @@ P:NPC {
       },
       choices = {
         { text = "She found a new duty.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Maluressian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Maluressian.", next = "BACK" },
       },
     },
   },

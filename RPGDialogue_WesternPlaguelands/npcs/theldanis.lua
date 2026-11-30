@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "Mourn them if you like. I won't.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Then pray for them from me as well.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, High Priest.", next = "BACK" },
+        { text = "I had something else on my mind, High Priest.", next = "BACK" },
       },
     },
     hello = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "Arthas killed his own teacher.", next = "uther_arthas" },
         { text = "How did he come to rest here?", next = "uther_rest" },
-        { text = "Something else, High Priest.", next = "BACK" },
+        { text = "Let me ask you about something else, High Priest.", next = "BACK" },
       },
     },
     uther_arthas = {

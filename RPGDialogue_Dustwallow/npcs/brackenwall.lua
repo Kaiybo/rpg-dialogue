@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "I'll find the liar and let the Warchief judge him.", next = "BACK", reply = "Good, Thrall will want to see his face. Bring him to me, and I'll send him north in chains.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll find the liar and deal with him myself.", next = "BACK", reply = "I'll not weep for him, but I'd rather the Warchief had his say first. Bring me his name, at least, before you settle anything.", fx = { align = { order = -1 } } },
-        { text = "Something else, Krog.", next = "BACK" },
+        { text = "I'd like to talk about something else, Krog.", next = "BACK" },
       },
     },
     xlock = {
@@ -298,7 +298,7 @@ P:NPC {
       choices = {
         { text = "They watched us first. They got what they asked for.", next = "BACK", reply = "Maybe so, and Nazeer would say the same. Just don't brag about it in a Theramore tavern, or you'll be the spark I've spent all year putting out.", fx = { align = { order = -1 } } },
         { text = "You're right. Quiet keeps the peace. I'll say nothing.", next = "BACK", reply = "Good. Thrall's peace is held together by people who know when to keep their mouths shut, and you're one of them now.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Krog.", next = "BACK" },
+        { text = "Let's speak of something else, Krog.", next = "BACK" },
       },
     },
 

@@ -55,7 +55,7 @@ P:NPC {
         { id = "op_magatha_r1", text = "I've said much the same to the council, though less politely. The Chieftain keeps her close for his own reasons, and I keep my notes for mine." },
       },
       choices = {
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "I had something else on my mind, sage.", next = "BACK" },
       },
     },
     op_magatha_r2 = {
@@ -63,7 +63,7 @@ P:NPC {
         { id = "op_magatha_r2", text = "Clever, yes, and she lets you think she's being honest with you. That's the oldest trick on Elder Rise, and I'd hate to see you fall for it." },
       },
       choices = {
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "I have another question for you, sage.", next = "BACK" },
       },
     },
     op_magatha_r3 = {
@@ -71,7 +71,7 @@ P:NPC {
         { id = "op_magatha_r3", text = "That's the part that keeps me awake, traveller. The High Chieftain won't live forever, and she knows it better than any of us." },
       },
       choices = {
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "Let me ask you about something else, sage.", next = "BACK" },
       },
     },
     op_magatha_r4 = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "op_magatha_r4", text = "Then you know more than any outsider could tell you. Write it down somewhere, calf, because one day the council may want to hear it." },
       },
       choices = {
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "Let's speak of something else, sage.", next = "BACK" },
       },
     },
     hello = {
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think they want?", next = "forsaken_want" },
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "Let's speak of something else, sage.", next = "BACK" },
       },
     },
     forsaken_want = {
@@ -265,7 +265,7 @@ P:NPC {
     },
     whisper_closed = {
       lines = { { id = "wcl_default", text = "Nobody worth naming, {class}, and certainly nobody I'd name to a stranger in the middle of the lower rise. Ask me something about books." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, then?", next = "BACK" } },
     },
 
     sage = {
@@ -279,7 +279,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "The council distrusts anything it didn't think of first, and I think of so much. I don't mind, because the High Chieftain still sends for me, and the day he stops I'll know I've grown careless." } },
       choices = {
         { text = "Who on Elder Rise worries you most?", next = "op_magatha" },
-        { text = "Something else, sage.", next = "BACK" },
+        { text = "I had something else on my mind, sage.", next = "BACK" },
       },
     },
 
@@ -648,7 +648,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep paying that debt, Auld.", next = "BACK", reply = "Good, and don't let anyone on Elder Rise tell you to stop. They didn't watch the thorns grow over our camps.", fx = { align = { light = -1 } } },
         { text = "Killing them won't bring your people back, Auld.", next = "BACK", reply = "You sound like the elders, and I've had my fill of them. I know it won't, young one, but it lets me sleep, and that's something.", fx = { align = { light = 1 } } },
-        { text = "Something else, Auld.", next = "BACK" },
+        { text = "Let me take this another way, Auld.", next = "BACK" },
       },
     },
     tribe = {

@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Songs cross every border.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Bessany.", next = "BACK" },
+        { text = "Can we turn to something else, Bessany?", next = "BACK" },
       },
     },
   },
@@ -304,7 +304,7 @@ P:NPC {
       choices = {
         { text = "Peace starts somewhere.", next = "BACK", fx = { align = { order = 1 } }, reply = "It starts here, under the Keeper's eye. Where it goes after is up to all of you." },
         { text = "Enemies stay enemies.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps. But here they eat at one table, and that is not nothing." },
-        { text = "Something else, warden.", next = "BACK" },
+        { text = "Let me take this another way, warden.", next = "BACK" },
       },
     },
   },
@@ -363,7 +363,7 @@ P:NPC {
       choices = {
         { text = "Do ancients ever forget?", next = "lore2" },
         { text = "Memory sounds like a heavy thing to carry.", next = "lore2" },
-        { text = "Something else, Orokai.", next = "BACK" },
+        { text = "I had something else on my mind, Orokai.", next = "BACK" },
       },
     },
     lore2 = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "lost3_default", text = "The Circle is fewer than it was, and the world is very large. I can sense only those near enough to call to me, so I ask one druid at a time, and I am grateful for each one who answers." } },
       choices = {
         { text = "Then one at a time is how it's done.", next = "BACK", reply = "Yes. Patience is not slowness, small one; it is the refusal to give up." },
-        { text = "Something else, Orokai.", next = "BACK" },
+        { text = "Let me ask you about something else, Orokai.", next = "BACK" },
       },
     },
 
@@ -418,7 +418,7 @@ P:NPC {
       lines = { { id = "seed2_default", text = "I know, and I do not blame you. By the end he could not have known you from the bog that held him, and bringing me his seed is the last kindness anyone could do for him." } },
       choices = {
         { text = "I'm sorry it came to that.", next = "BACK", reply = "So am I. Let us see that it comes to that less often." },
-        { text = "Something else, Orokai.", next = "BACK" },
+        { text = "Let's speak of something else, Orokai.", next = "BACK" },
       },
     },
 
@@ -435,7 +435,7 @@ P:NPC {
       choices = {
         { text = "The world needs druids awake and walking in it.", next = "BACK", fx = { align = { order = -1 } }, reply = "It does now. I am less certain it always will, but I am an old tree and slow to change." },
         { text = "The Dream is where a druid's true work lies.", next = "BACK", fx = { align = { order = 1 } }, reply = "Malfurion would say so. Remember only that the Dream grows from the world, not the other way about." },
-        { text = "Something else, Orokai.", next = "BACK" },
+        { text = "Let's speak of something else, Orokai.", next = "BACK" },
       },
     },
 

@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "The Stormpikes have every right to dig there.", next = "BACK", reply = "That's how Ironforge sees it, an' I'm a King's man. Still, I'd want a better reason than a right if I were the one diggin' wi' orcs at my back.", fx = { align = { order = 1 } } },
         { text = "If the valley's the orcs' home, Ironforge should let it be.", next = "BACK", reply = "Ye'll no' make friends sayin' that in Ironforge, but ye might be right. I've held a valley against invaders myself, an' I know how it feels from the inside.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mountaineer.", next = "BACK" },
       },
     },
     dw_hist = {
@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to see Grim Batol someday.", next = "BACK", reply = "Then go wi' an army, an' leave a will. The Wetlands dwarves at Dun Modr can tell ye more, if ye can get them tae talk about it." },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Can we turn to something else, Mountaineer?", next = "BACK" },
       },
     },
     xdsham = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn my welcome in that mine, the hard way.", next = "BACK", reply = "Earn it, aye, an' the lads will remember ye for it. Mind the candles, for the vermin wear them on their heads an' they'll set yer beard alight.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep your welcome. The troggs will die all the same.", next = "BACK", reply = "Die all the same, will they? Then I'll no' waste my welcome, but I'll still be glad o' the work.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mountaineer.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "I'll find them there and say it anyway.", next = "BACK", reply = "Then they'll get it whether they like it or no', an' I'll no' stop ye. They're in the bunkhouse sulkin'.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pride heals on its own. They don't need me.", next = "BACK", reply = "Aye, it does, mostly, though a dwarf's pride heals slower than his fingers. Leave them tae their sulk, then, an' they'll come out for supper.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Let's speak of something else, Mountaineer.", next = "BACK" },
       },
     },
     xapala = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Then I'll honour him by holding the line the same way.", next = "BACK", reply = "That's what I'd hope for, an' he'd be glad o' it, wherever he is. Stand where ye're put, an' dinnae budge.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Names don't matter in war. Only who's left standing.", next = "BACK", reply = "They matter tae me, friend, for he's the one I'd have bought a drink. Maybe ye'll learn that someday.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Stormpike.", next = "BACK" },
+        { text = "I had something else on my mind, Stormpike.", next = "BACK" },
       },
     },
     hello = {
@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we can be the ones who share a table.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else, Stormpike.", next = "BACK" },
+        { text = "Let's speak of something else, Stormpike.", next = "BACK" },
       },
     },
     xorig_pass = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "The hardest post is the most honourable one.", next = "BACK", reply = "Aye, that's what I tell myself on the cold nights. Now an' then I even believe it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd have found a cosier post and a better excuse.", next = "BACK", reply = "Ye'd have made a fine officer, then. Most o' them are back in Ironforge wi' their feet up.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mountaineer.", next = "BACK" },
       },
     },
     dw_uld = {
@@ -328,7 +328,7 @@ P:NPC {
       choices = {
         { text = "Then digging up Uldaman is the dwarves' birthright.", next = "BACK", reply = "Aye, an' Ironband an' the League would cheer ye for sayin' so. Just remember it's my gate the birthright comes crawlin' through.", fx = { align = { order = 1 } } },
         { text = "Some vaults are sealed for good reason.", next = "BACK", reply = "Now there's a thought I've had on a dark night or two. Don't let Prospector Ironband hear ye say it, though, or ye'll get a lecture.", fx = { align = { order = -1 } } },
-        { text = "Something else, Cobbleflint.", next = "BACK" },
+        { text = "I have another question for you, Cobbleflint.", next = "BACK" },
       },
     },
     xdsham = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "I'll light the slopes for your riflemen.", next = "BACK", reply = "Light them, an' my lads will do the rest. That's the best help I've been offered all season.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather burn them myself than light targets.", next = "BACK", reply = "Burn them yerself, aye, but my rifles cannae see what ye're burnin'. Light first, burn after, an' we'll both be happy.", fx = { align = { order = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Let's speak of something else, Mountaineer.", next = "BACK" },
       },
     },
     xdruid = {
@@ -407,7 +407,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stay a while and tend whoever needs it.", next = "BACK", reply = "Bless ye, the lads could use it, though they'll no' say so. The bunkhouse is round the back.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bandages and jokes will do. Save prayers for worse.", next = "BACK", reply = "Aye, bandages an' bad jokes have kept this tower goin' for years. Save yer prayers, then, for when the troggs come in force.", fx = { align = { light = -1 } } },
-        { text = "Something else, Cobbleflint.", next = "BACK" },
+        { text = "Let me take this another way, Cobbleflint.", next = "BACK" },
       },
     },
     xapala = {
@@ -416,7 +416,7 @@ P:NPC {
       choices = {
         { text = "Ironforge says hold. Then we hold, Mountaineer.", next = "BACK", reply = "Hold we will, then, an' I'll take comfort that someone sees it my way. The King knows best, I suppose.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ironforge isn't here. Take your twenty and go.", next = "BACK", reply = "An' be hanged for desertin' my post? I'll no' do it, much as I'd like tae. But I thank ye for sayin' it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Cobbleflint.", next = "BACK" },
+        { text = "Let me take this another way, Cobbleflint.", next = "BACK" },
       },
     },
     hello = {
@@ -536,7 +536,7 @@ P:NPC {
       choices = {
         { text = "The Wildhammers have a fair grievance.", next = "BACK", reply = "Maybe they do, an' maybe it's three hundred years old. A grievance that old should be paid off or buried.", fx = { align = { order = -1 } } },
         { text = "Ironforge won fairly. The Wildhammers should let it go.", next = "BACK", reply = "Aye, well, don't say that in Aerie Peak, or ye'll be walkin' home. Their gryphons have long memories too.", fx = { align = { order = 1 } } },
-        { text = "Something else, Rockgar.", next = "BACK" },
+        { text = "Can we turn to something else, Rockgar?", next = "BACK" },
       },
     },
     dw_algaz = {
@@ -553,7 +553,7 @@ P:NPC {
         { id = "dw_algaz2_default", text = "Stubbornness, mostly, an' the Alliance comin' tae help in the end. Ironforge never fell, an' that's somethin' no dwarf will let ye forget, though half o' Khaz Modan burned while the gates held." },
       },
       choices = {
-        { text = "Something else, Rockgar.", next = "BACK" },
+        { text = "Can we turn to something else, Rockgar?", next = "BACK" },
       },
     },
     xdsham = {
@@ -573,7 +573,7 @@ P:NPC {
       choices = {
         { text = "I'll kill them, Rockgar. Their secrets can rot with them.", next = "BACK", reply = "Kill them, aye, an' learn nothin', for there's nothin' worth learnin'. Ye've a good head on ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd pry their secrets loose before I killed them.", next = "BACK", reply = "Pry first, is it? That's how the orcs came tae their dark sort in the first place. Watch yerself up there, an' come back the same as ye went.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Can we turn to something else, Mountaineer?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -620,7 +620,7 @@ P:NPC {
       choices = {
         { text = "I'll say those words before I go north.", next = "BACK", reply = "Thank ye. They were good lads, an' they'd want somebody tae say them proper.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The marsh claims the careless. Words won't change that.", next = "BACK", reply = "Aye, it does, an' I've seen it. But I said I'd like the words, an' I'll find someone who'll say them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rockgar.", next = "BACK" },
+        { text = "I had something else on my mind, Rockgar.", next = "BACK" },
       },
     },
     xapala = {
@@ -629,7 +629,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold the pass with you. Duty first.", next = "BACK", reply = "Duty first, aye, an' ye'll make a fine mountaineer. Take the north watch; it's quieter at night, if ye dinnae count the wind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go north alone if the army won't.", next = "BACK", reply = "Alone? Ye'd be one more name on my wall. I'll no' stop ye, but I'll no' bury ye either.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rockgar.", next = "BACK" },
+        { text = "I have another question for you, Rockgar.", next = "BACK" },
       },
     },
     hello = {
@@ -764,7 +764,7 @@ P:NPC {
       choices = {
         { text = "I'll bring back every piece, Bingles.", next = "BACK", reply = "Every piece! Oh, that's marvellous, you've no idea how much that hammer means to me. It's sentimental, and also slightly explosive.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Finders keepers, Bingles. Mind your tools.", next = "BACK", reply = "Mind my tools? I was minding them, thank you, right up until a trogg minded them better. I'd like them back, please, ideally without bite marks.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bingles.", next = "BACK" },
+        { text = "I had something else on my mind, Bingles.", next = "BACK" },
       },
     },
     xdruid = {
@@ -826,7 +826,7 @@ P:NPC {
       choices = {
         { text = "Then be careful, Bingles. Others' safety matters more than results.", next = "BACK", reply = "They do, yes, you're quite right, and I'll add a third safety valve tonight. Possibly a fourth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Progress needs risk. A few eyebrows are a fair price.", next = "BACK", reply = "That's exactly what I told Gnoarn! He didn't agree, but then he had fewer eyebrows to argue with.", fx = { align = { light = -1 } } },
-        { text = "Something else, Bingles.", next = "BACK" },
+        { text = "I had something else on my mind, Bingles.", next = "BACK" },
       },
     },
     xapala = {
@@ -835,7 +835,7 @@ P:NPC {
       choices = {
         { text = "Then I'll see your work done. Your people deserve a home.", next = "BACK", reply = "Thank you, that means more than I can say. Gnomeregan was home, and we'd very much like another one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The dwarves gave them a home. They should be grateful.", next = "BACK", reply = "We are grateful, very grateful, and we'd still like a place of our own. You try sleeping in a bed built for someone a foot and a half taller and twice as wide.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bingles.", next = "BACK" },
+        { text = "Let's speak of something else, Bingles.", next = "BACK" },
       },
     },
     hello = {

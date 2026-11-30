@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "Then turn them back. They were the Sentinels' friends once.", next = "BACK", reply = "Spoken like one who listens to Athridas. I will try, though the road comes first, and so do the carts upon it.", fx = { align = { light = 1 } } },
         { text = "Frightened or not, they attack travellers. They should die.", next = "BACK", reply = "You speak like a Sentinel on her third night without sleep. I do not say you are wrong, only that I hope you are.", fx = { align = { light = -1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let me ask you about something else, Priestess.", next = "BACK" },
       },
     },
     hello = {
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "Which comes more often?", next = "ne_both2" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let me take this another way, Priestess.", next = "BACK" },
       },
     },
     ne_both2 = {

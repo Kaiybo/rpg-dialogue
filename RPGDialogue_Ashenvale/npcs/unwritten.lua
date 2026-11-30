@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe up here.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Bolyun.", next = "BACK" },
+        { text = "Can we turn to something else, Bolyun?", next = "BACK" },
       },
     },
   },
@@ -554,7 +554,7 @@ P:NPC {
       },
       choices = {
         { text = "Every disaster's a sale.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Gapp.", next = "BACK" },
+        { text = "I have another question for you, Gapp.", next = "BACK" },
       },
     },
   },
@@ -968,7 +968,7 @@ P:NPC {
       },
       choices = {
         { text = "That takes courage.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Shandrina.", next = "BACK" },
+        { text = "I have another question for you, Shandrina.", next = "BACK" },
       },
     },
   },
@@ -1108,7 +1108,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to learn it.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
   },
@@ -1231,7 +1231,7 @@ P:NPC {
       },
       choices = {
         { text = "Some grief gives life.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Keeper.", next = "BACK" },
+        { text = "Let me take this another way, Keeper.", next = "BACK" },
       },
     },
   },
@@ -1348,7 +1348,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll sit with them.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, protector.", next = "BACK" },
+        { text = "Let me take this another way, protector.", next = "BACK" },
       },
     },
   },

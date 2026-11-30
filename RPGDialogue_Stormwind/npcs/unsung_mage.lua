@@ -40,7 +40,7 @@ P:NPC {
         { text = "Brew whatever sells; the old recipes are slow and dull.", next = "BACK", reply = "The old recipes kept my people alive through the War of the Ancients, and you would do well to respect them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do your sisters truly hate mages so much?", next = "li_mana2" },
         { text = "Then teach me to brew them.", next = "BUSINESS" },
-        { text = "Something else, Lilyssia.", next = "BACK" },
+        { text = "Let me ask you about something else, Lilyssia.", next = "BACK" },
       },
     },
     li_mana2 = {
@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "I'll be careful, for all our sakes.", next = "BACK", reply = "Then Elune go with you, and I mean that more kindly than it sounds.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep your prayers. I know what I'm doing.", next = "BACK", reply = "So did they, {g:brother|sister}, every one of them. I will pray anyway, quietly.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lilyssia.", next = "BACK" },
+        { text = "Let's speak of something else, Lilyssia.", next = "BACK" },
       },
     },
     xdsham = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Then I'll brew it honestly, under your name.", next = "BACK", reply = "Good. Then the arrow will carry my craft and your honesty, and that is enough.", fx = { align = { honor = 1 } } },
         { text = "Your name won't be on the arrow, Lilyssia.", next = "BACK", reply = "No, but it will be on my conscience. Brew carefully, or not at all.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lilyssia.", next = "BACK" },
+        { text = "Let's speak of something else, Lilyssia.", next = "BACK" },
       },
     },
     xdruid = {
@@ -264,7 +264,7 @@ P:NPC {
       choices = {
         { text = "I won't make you regret it, Eldraeith.", next = "BACK", reply = "Thank you. I will hold you to that, gently.", fx = { align = { light = 1 } } },
         { text = "Old memories, Eldraeith. What I study is my own affair.", next = "BACK", reply = "They are, but they are ours, and we cannot forget them. I hope your arts stay your own.", fx = { align = { light = -1 } } },
-        { text = "Something else, Eldraeith.", next = "BACK" },
+        { text = "I had something else on my mind, Eldraeith.", next = "BACK" },
       },
     },
     xdruid = {
@@ -431,7 +431,7 @@ P:NPC {
         { text = "Tailoring is learned by careful, patient practice at the loom.", next = "BACK", reply = "Quite right, darling, and that's how every masterpiece in this shop was made.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy another tailor's cut and call it your own design.", next = "BACK", reply = "Then everyone in the Mage Quarter will know, and they'll say so behind your back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then teach me.", next = "BUSINESS" },
-        { text = "Something else, Georgio.", next = "BACK" },
+        { text = "Let me take this another way, Georgio.", next = "BACK" },
       },
     },
     xdsham = {
@@ -613,7 +613,7 @@ P:NPC {
         { text = "A supplier should tell the buyer where every bolt came from.", next = "BACK", reply = "I always do, and that's why the tailors here trust me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call any cloth silk from the south; nobody will check.", next = "BACK", reply = "Every tailor in this quarter checks, friend, and they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll sew by hand, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Alexandra.", next = "BACK" },
+        { text = "I had something else on my mind, Alexandra.", next = "BACK" },
       },
     },
     xdsham = {
@@ -633,7 +633,7 @@ P:NPC {
       choices = {
         { text = "I'll pay on time, then, and never haggle.", next = "BACK", reply = "That's all I ask. You'll be a favourite customer.", fx = { align = { honor = 1 } } },
         { text = "Then forget I was here, Alexandra.", next = "BACK", reply = "Already forgotten. Come back whenever you like.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Alexandra.", next = "BACK" },
+        { text = "Can we turn to something else, Alexandra?", next = "BACK" },
       },
     },
     xdruid = {
@@ -814,7 +814,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be a thin thread, Lawrence, not the whole bolt.", next = "BACK", reply = "A thin thread, then, and I'll make it the one that holds the pattern together.", fx = { align = { light = 1 } } },
         { text = "The whole bolt in black would suit me fine.", next = "BACK", reply = "Then you'd be a very gloomy cloak, I'm afraid. I'll still sew it, though.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lawrence.", next = "BACK" },
+        { text = "Let me take this another way, Lawrence.", next = "BACK" },
       },
     },
     xdruid = {
@@ -979,7 +979,7 @@ P:NPC {
         { text = "A wand merchant should sell only wands she'd trust herself.", next = "BACK", reply = "Every wand on this rack I've tested, and some of them twice.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the dud wands to the apprentices; they'll think it's their fault.", next = "BACK", reply = "They'd learn soon enough, and then they'd never set foot in this shop again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What gives a wand its character?", next = "ar_char" },
-        { text = "Something else, Ardwyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Ardwyn.", next = "BACK" },
       },
     },
     ar_char = {
@@ -988,14 +988,14 @@ P:NPC {
       choices = {
         { text = "Polite. A tool should do as it's told.", next = "BACK", reply = "Then you'll like my stock, and I'll like you, which is a happy ending for a shopkeeper.", fx = { align = { order = 1 } } },
         { text = "Cross and loyal. A tool with spirit serves better.", next = "BACK", reply = "Spoken like one of Tabetha's, and I'll not argue. Just keep it away from my polite ones.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ardwyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Ardwyn.", next = "BACK" },
       },
     },
     ar_frost = {
       lines = { { id = "arf_default", text = "A frost wand, if you're a frost mage, though everyone will tell you to buy the opposite to cover your weakness. I say play to your strength and let your weakness learn to keep up." } },
       choices = {
         { text = "I'll buy fire, all the same, to cover myself.", next = "BACK", reply = "Then you're more careful than I am, and I'll sell it to you with my blessing." },
-        { text = "Something else, Ardwyn.", next = "BACK" },
+        { text = "I had something else on my mind, Ardwyn.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1171,7 +1171,7 @@ P:NPC {
         { text = "An old trinket should be sold for what it truly is.", next = "BACK", reply = "Yes, because a trinket sold under a false name has a way of coming back.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Say every trinket belonged to an archmage; it doubles the price.", next = "BACK", reply = "And the trinket would know, I think, and it would not be pleased.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why not inscribe them yourself?", next = "ch_rune2" },
-        { text = "Something else, Charys.", next = "BACK" },
+        { text = "I'd like to talk about something else, Charys.", next = "BACK" },
       },
     },
     ch_rune2 = {
@@ -1180,14 +1180,14 @@ P:NPC {
       choices = {
         { text = "Paying a master is worth every copper.", next = "BACK", reply = "It is, and it's the one thing in this shop I'll never haggle over.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn to cut my own and save the coin.", next = "BACK", reply = "Then send me a letter from inside the mountain, and I'll frame it beside the others.", fx = { align = { order = -1 } } },
-        { text = "Something else, Charys.", next = "BACK" },
+        { text = "I'd like to talk about something else, Charys.", next = "BACK" },
       },
     },
     ch_feather = {
       lines = { { id = "chf_default", text = "Light feathers, yes, and a mage buys them by the dozen after the first cliff. You'll want them for Slow Fall, and for impressing apprentices by stepping off the Sanctum's roof, which I'm told is frowned upon." } },
       choices = {
         { text = "Have you ever seen it done from the roof?", next = "BACK", reply = "Twice, and once it worked. The other one landed on the bargeman, and we don't speak of it." },
-        { text = "Something else, Charys.", next = "BACK" },
+        { text = "Let's speak of something else, Charys.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1207,7 +1207,7 @@ P:NPC {
       choices = {
         { text = "I'll pay, then, and keep my hands to myself.", next = "BACK", reply = "That's wise. The ring comes back either way.", fx = { align = { honor = 1 } } },
         { text = "Cursed rings sell well in Old Town, Charys.", next = "BACK", reply = "They sell well, and they come back here a week later with a very unhappy customer. I'd not bother.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Charys.", next = "BACK" },
+        { text = "Can we turn to something else, Charys?", next = "BACK" },
       },
     },
     xdruid = {
@@ -1377,7 +1377,7 @@ P:NPC {
         { text = "A robe merchant should cut every robe to fit its wearer.", next = "BACK", reply = "Exactly so, and that's why my robes are a little looser for kneeling.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell robes from the bottom of the pile at full price.", next = "BACK", reply = "And let the priests kneel in robes that split at the seams? Not from my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why slightly too long?", next = "wy_long" },
-        { text = "Something else, Wynne.", next = "BACK" },
+        { text = "I had something else on my mind, Wynne.", next = "BACK" },
       },
     },
     wy_long = {
@@ -1390,7 +1390,7 @@ P:NPC {
       choices = {
         { text = "Violet. Let them know a mage is coming.", next = "BACK", reply = "Then I'll cut it bold and line it well, and I'll pray it's fireproof enough for the attention.", fx = { align = { honor = 1 } } },
         { text = "Plain cloth. Nobody should see me coming.", next = "BACK", reply = "A sensible choice, and a rogue's one, though I'd never say so in the Sanctum.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Wynne.", next = "BACK" },
+        { text = "I have another question for you, Wynne.", next = "BACK" },
       },
     },
     xdsham = {

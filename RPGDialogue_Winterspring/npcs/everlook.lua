@@ -64,7 +64,7 @@ P:NPC {
       lines = { { id = "fle_default", text = "Every one? Sugar, most of 'em come in smellin' of wet furbolg, and I make 'em stand by the door till they drip dry! You're the first in a month I've let straight up to the fire, and I don't do that for just anybody." } },
       choices = {
         { text = "Then I'll take the warm seat, Vizzie.", next = "flirt_warm", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "flirt_warm" } } } },
-        { text = "Something else, sugar.", next = "BACK" },
+        { text = "I had something else on my mind, sugar.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "In a neutral town, a warrior keeps the blade sheathed and the temper too.", next = "BACK", reply = "Oh, bless you, sugar, because the last fella who drew steel by my fire knocked over a whole pot of stew. The bruisers love a guest who keeps {g:his|her} hands still.", fx = { align = { order = 1 } } },
         { text = "If someone starts trouble at your fire, I'll finish it, Bruisers or no.", next = "BACK", reply = "Oh no, no, no, sugar, please don't, because the bruisers bill me for every broken chair! Let them do the finishing, and you just keep eating your soup.", fx = { align = { order = -1 } } },
-        { text = "Something else, sugar.", next = "BACK" },
+        { text = "Can we turn to something else, sugar?", next = "BACK" },
       },
     },
     druid_q = {
@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "Kin or not, I'd share a fire with anyone up here.", next = "BACK", reply = "That's the spirit up here, sugar, because the cold doesn't care what colours you wear. Anybody who shares the fire and doesn't bring bugs is family to me.", fx = { align = { light = 1 } } },
         { text = "Opposite ends sounds right. Some lines shouldn't be crossed.", next = "BACK", reply = "Well, it's your business, sugar, and I won't pry, but you'd be surprised how quickly lines blur when you're both freezing. The bowls are the same size either way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vizzie.", next = "BACK" },
       },
     },
     dd_pamela = {
@@ -171,7 +171,7 @@ P:NPC {
       choices = {
         { text = "Knowing is better. She deserved the truth.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Some truths are better left buried, Vizzie.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "Let me ask you about something else, Vizzie.", next = "BACK" },
       },
     },
     hu_vizzie = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "What does a bug do in a warm inn?", next = "hu_vizzie_2" },
         { text = "Surely they're not all that bad.", next = "hu_vizzie_2" },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "Can we turn to something else, Vizzie?", next = "BACK" },
       },
     },
     hu_vizzie_2 = {
@@ -198,7 +198,7 @@ P:NPC {
         { text = "Count the blankets twice. Humans always take extra.", next = "BACK",
           reply = "Twice! Oh, sugar, I count them three times, and the spoons four. It's nice to finally have a guest who understands the hospitality business.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "I have another question for you, Vizzie.", next = "BACK" },
       },
     },
     hu_vizzie_x = {
@@ -212,7 +212,7 @@ P:NPC {
         { text = "I'll shut the door and leave the spoon, Vizzie. I promise.", tag = "Persuade", next = "hu_vizzie_soft",
           check = { pass = { any = { { disposition = { min = 50 } }, { trait = "kind" } } } },
           fail = { next = "hu_vizzie_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "Let me take this another way, Vizzie.", next = "BACK" },
       },
     },
     hu_vizzie_soft = {
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vizzie.", next = "BACK" },
       },
     },
     hu_vizzie_fail = {
@@ -231,7 +231,7 @@ P:NPC {
           text = "Promises, promises, sugar, and the last one promised too. I'll believe it when the spoon's still here in the morning." },
       },
       choices = {
-        { text = "Something else, Vizzie.", next = "BACK" },
+        { text = "Let me ask you about something else, Vizzie.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -406,7 +406,7 @@ P:NPC {
       choices = {
         { text = "A trained warrior holds the line, Umi. Your yeti won't move me.", next = "BACK", reply = "Oh, really? That's a challenge, and I love a challenge, so I'll add another forty decibels to the roar. You just wait, plate or no plate, everybody jumps eventually.", fx = { align = { order = 1 } } },
         { text = "I'd charge it on sight and smash it to bits. That's half the fun.", next = "BACK", reply = "No no no, not my yeti! It took three months and two of my fingertips' worth of burns, so please, at most a gentle tap. Then scream if you like, that's useful data.", fx = { align = { order = -1 } } },
-        { text = "Something else, before it starts ticking.", next = "BACK" },
+        { text = "I had something else on my mind, before it starts ticking.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -670,7 +670,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold the line and leave the glory to others.", next = "BACK", reply = "That's exactly the soldier we need, and they're rarer than any hero. Glory never held a gate at Chillwind, but steady folk like you have.", fx = { align = { honor = 1 } } },
         { text = "I'd sooner cut down their necromancers from behind than wait in a line.", next = "BACK", reply = "Necromancers die as well as any ghoul, I'll grant you, and the Dawn won't scorn the help. Only remember that someone has to stand in that line while you're behind them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gregor.", next = "BACK" },
+        { text = "Let me take this another way, Gregor.", next = "BACK" },
       },
     },
     xhuntcl = {

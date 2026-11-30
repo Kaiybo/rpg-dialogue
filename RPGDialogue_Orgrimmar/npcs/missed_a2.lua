@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "Do the grunts ever ask for the old axe back?", next = "w2broken2" },
         { text = "That's a thrifty way to work.", next = "w2broken2" },
-        { text = "Something else, Kelgruk.", next = "BACK" },
+        { text = "Let's speak of something else, Kelgruk.", next = "BACK" },
       },
     },
     w2broken2 = {
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Are their machines any good?", next = "w2venture2" },
         { text = "The Horde should drive them out.", next = "w2venture2" },
-        { text = "Something else, Gorina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gorina.", next = "BACK" },
       },
     },
     w2venture2 = {
@@ -528,7 +528,7 @@ P:NPC {
       choices = {
         { text = "What did she want with it?", next = "w2staff2" },
         { text = "So the staves pay better than you admit.", next = "w2staff2" },
-        { text = "Something else, Koru.", next = "BACK" },
+        { text = "Let's speak of something else, Koru.", next = "BACK" },
       },
     },
     w2staff2 = {
@@ -704,7 +704,7 @@ P:NPC {
       choices = {
         { text = "Which do you most enjoy fitting?", next = "w2fit2" },
         { text = "Every body is a puzzle, then.", next = "w2fit2" },
-        { text = "Something else, Kiro.", next = "BACK" },
+        { text = "Can we turn to something else, Kiro?", next = "BACK" },
       },
     },
     w2fit2 = {

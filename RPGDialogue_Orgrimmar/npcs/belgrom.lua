@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Only centaur. I didn't stop to ask who sent them.", next = "BACK", reply = "Fair enough, and they'd not have told you. I'll find the hand behind it some other way.", fx = { align = { order = -1 } } },
         { text = "They fought like an army. Someone drilled them.", next = "BACK", reply = "That's what I feared, and it's what Regthar said too. I'll put it in my report to the Warchief, with your name beside it.", fx = { align = { order = 1 } } },
-        { text = "Something else, Belgrom.", next = "BACK" },
+        { text = "Let me ask you about something else, Belgrom.", next = "BACK" },
       },
     },
     hu_view = {
@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Strike first. The humans never waited for us.", next = "BACK", reply = "Hah! You'd have done well in the old clans, before we learned to be patient. Keep that fire, {class}, the Horde will need it.", fx = { align = { light = -1 }, opinion = { humans = "hate" }, affinity = 1 } },
         { text = "The orcs struck first, once. That's how the camps began.", next = "BACK", reply = "Careful with that tongue. We came through the Portal as invaders, aye, and we paid for it with years in their pens, so I'd say the debt runs the other way now.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else, Belgrom.", next = "BACK" },
+        { text = "I'd like to talk about something else, Belgrom.", next = "BACK" },
       },
     },
     hello = {
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "eb_default", text = "Anyone would have! She had papers and maps and a voice like warm honey, and the Horde could use a little treasure. I'm not the first orc fooled by an elf, and I won't be the last." } },
       choices = {
         { text = "What happened to the warriors?", next = "elf_dead" },
-        { text = "Something else, Belgrom.", next = "BACK" },
+        { text = "I have another question for you, Belgrom.", next = "BACK" },
       },
     },
     elf_dead = {

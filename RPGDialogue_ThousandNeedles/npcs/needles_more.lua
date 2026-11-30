@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "What's the most you ever charged?", next = "w7_rates2" },
         { text = "You'd sell your own mother for a silver.", next = "w7_rates3" },
-        { text = "Something else, Zamek.", next = "BACK" },
+        { text = "Let me take this another way, Zamek.", next = "BACK" },
       },
     },
     w7_rates2 = {
@@ -231,7 +231,7 @@ P:NPC {
       choices = {
         { text = "Has anything ever gone wrong down there?", next = "w7_down2" },
         { text = "You should send someone else to count.", next = "w7_down3" },
-        { text = "Something else, Jandia.", next = "BACK" },
+        { text = "Can we turn to something else, Jandia?", next = "BACK" },
       },
     },
     w7_down2 = {
@@ -286,7 +286,7 @@ P:NPC {
     trouble_longhorn = {
       lines = { { id = "tl_default", text = "Twice, and he listens, and then he tells me he hasn't the braves to guard every crate on the mesa. He's right, and I hate that he's right, so I've started counting the crates myself every morning." } },
       choices = {
-        { text = "Something else, Jandia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jandia.", next = "BACK" },
         { text = "Farewell, Jandia.", next = "END" },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
       choices = {
         { text = "That's a hard place to learn a trade.", next = "w7_learn2" },
         { text = "And now you cook for tauren.", next = "w7_learn3" },
-        { text = "Something else, Turhaw.", next = "BACK" },
+        { text = "I'd like to talk about something else, Turhaw.", next = "BACK" },
       },
     },
     w7_learn2 = {
@@ -433,7 +433,7 @@ P:NPC {
     why_crossroads = {
       lines = { { id = "wc_default", text = "Some days I miss a good loud argument over supper, because the tauren won't argue, they just look at you sadly. But the Crossroads is all dust and grunts and Razormane, and up here the worst that happens is a harpy steals your washing." } },
       choices = {
-        { text = "Something else, Turhaw.", next = "BACK" },
+        { text = "Let me ask you about something else, Turhaw.", next = "BACK" },
         { text = "Farewell, Turhaw.", next = "END" },
       },
     },

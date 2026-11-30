@@ -810,13 +810,13 @@ P:NPC {
     },
     d_innervate2 = {
       lines = { { id = "dr_innervate2", text = "Rarely, and only the old ones, who remember that the Temple and the Enclave were once a single house. I have stopped minding, mostly." } },
-      choices = { { text = "Something else, shan'do.", next = "BACK" } },
+      choices = { { text = "I have another question for you, shan'do.", next = "BACK" } },
     },
     d_woke = {
       lines = { { id = "dr_woke", text = "I remember the smell of smoke, and Malfurion's voice calling us out of the barrow dens to stand at Hyjal, and how very loud the world had become. I slept again for a while after the battle, and when I woke the second time, Teldrassil was already growing." } },
       choices = {
         { text = "Did you want to wake?", next = "d_woke2" },
-        { text = "Something else, shan'do.", next = "BACK" },
+        { text = "I have another question for you, shan'do.", next = "BACK" },
       },
     },
     d_woke2 = {
@@ -825,7 +825,7 @@ P:NPC {
       choices = {
         { text = "The Dream's watch was worth the cost.", next = "BACK", reply = "I hope so, and I tell my students so, though I tell them more quietly than I once did.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
         { text = "The Circle should never have slept so long.", next = "BACK", reply = "You may be right, and the Sentinels would agree with you. I try to be awake for both of us now.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
-        { text = "Something else, shan'do.", next = "BACK" },
+        { text = "Let me ask you about something else, shan'do.", next = "BACK" },
       },
     },
     d_glance = {
@@ -1857,7 +1857,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask Elynna about my own colours.", next = "BACK" },
-        { text = "Something else, Me'lynn.", next = "BACK" },
+        { text = "I have another question for you, Me'lynn.", next = "BACK" },
       },
     },
   },
@@ -2062,7 +2062,7 @@ P:NPC {
       },
       choices = {
         { text = "Every hunter should keep such a reminder.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Eladriel.", next = "BACK" },
+        { text = "I have another question for you, Eladriel.", next = "BACK" },
       },
     },
   },
@@ -2237,7 +2237,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Astaia.", next = "BACK" },
+        { text = "Let's speak of something else, Astaia.", next = "BACK" },
       },
     },
   },
@@ -2594,7 +2594,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like trouble in the barrow den.", next = "BACK" },
-        { text = "Something else, Ulthir.", next = "BACK" },
+        { text = "Let me ask you about something else, Ulthir.", next = "BACK" },
       },
     },
     w_appr = {
@@ -2769,7 +2769,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair to everyone.", next = "BACK" },
-        { text = "Something else, Vaean.", next = "BACK" },
+        { text = "I had something else on my mind, Vaean.", next = "BACK" },
       },
     },
     w_came = {
@@ -2962,7 +2962,7 @@ P:NPC {
       },
       choices = {
         { text = "Silence can teach more than shouting.", next = "BACK" },
-        { text = "Something else, Voloren.", next = "BACK" },
+        { text = "I'd like to talk about something else, Voloren.", next = "BACK" },
       },
     },
   },
@@ -3120,7 +3120,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pass the word along.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Fyldan.", next = "BACK" },
+        { text = "I have another question for you, Fyldan.", next = "BACK" },
       },
     },
     w_trade = {
@@ -3310,7 +3310,7 @@ P:NPC {
       },
       choices = {
         { text = "Trianna is good for business, then.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Elynna.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elynna.", next = "BACK" },
       },
     },
   },
@@ -3463,7 +3463,7 @@ P:NPC {
       },
       choices = {
         { text = "I may pass through Auberdine.", next = "BACK" },
-        { text = "Something else, Saenorion.", next = "BACK" },
+        { text = "I'd like to talk about something else, Saenorion.", next = "BACK" },
       },
     },
     w_borrow = {
@@ -3543,7 +3543,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a good partnership.", next = "BACK", reply = "It is. Do not tell him I said so." },
-        { text = "Something else, Telonis.", next = "BACK" },
+        { text = "I'd like to talk about something else, Telonis.", next = "BACK" },
       },
     },
     x5_thread = {
@@ -3826,7 +3826,7 @@ P:NPC {
       },
       choices = {
         { text = "A clever way to begin a lesson.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Faldron.", next = "BACK" },
+        { text = "I have another question for you, Faldron.", next = "BACK" },
       },
     },
     w_tel = {
@@ -4046,7 +4046,7 @@ P:NPC {
       },
       choices = {
         { text = "Fashion needs a little daring.", next = "BACK" },
-        { text = "Something else, Trianna.", next = "BACK" },
+        { text = "Let's speak of something else, Trianna.", next = "BACK" },
       },
     },
   },
@@ -4198,7 +4198,7 @@ P:NPC {
       },
       choices = {
         { text = "Competent is a good word.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Sylvanna.", next = "BACK" },
+        { text = "Let me ask you about something else, Sylvanna.", next = "BACK" },
       },
     },
     w_self = {
@@ -4369,7 +4369,7 @@ P:NPC {
       },
       choices = {
         { text = "Watching is half of any craft.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Lalina.", next = "BACK" },
+        { text = "Let me ask you about something else, Lalina.", next = "BACK" },
       },
     },
     w_unmake = {
@@ -4542,7 +4542,7 @@ P:NPC {
       },
       choices = {
         { text = "A quiet lesson in foresight.", next = "BACK" },
-        { text = "Something else, Mythrin'dir.", next = "BACK" },
+        { text = "Let me ask you about something else, Mythrin'dir.", next = "BACK" },
       },
     },
     w_self = {
@@ -4715,7 +4715,7 @@ P:NPC {
       },
       choices = {
         { text = "I may visit Denalan myself.", next = "BACK" },
-        { text = "Something else, Chardryn.", next = "BACK" },
+        { text = "I had something else on my mind, Chardryn.", next = "BACK" },
       },
     },
     w_bad = {

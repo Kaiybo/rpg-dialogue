@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "Do you ever argue?", next = "w7_belgrom2" },
         { text = "Following blindly is dangerous.", next = "w7_belgrom3" },
-        { text = "Something else, Krueg.", next = "BACK" },
+        { text = "Let me ask you about something else, Krueg.", next = "BACK" },
       },
     },
     w7_belgrom2 = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "A traitor is worse than a beast. You're right.", next = "BACK", reply = "Good, then bring me horns as well as ogre ears, and we'll both be pleased.", fx = { align = { honor = 1 } } },
         { text = "Dead is dead. I'll kill whoever pays best.", next = "BACK", reply = "Hah! A mercenary's answer, but an honest one, and Belgrom's coin spends the same either way.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Krueg.", next = "BACK" },
+        { text = "Let me ask you about something else, Krueg.", next = "BACK" },
       },
     },
 
@@ -439,7 +439,7 @@ P:NPC {
       choices = {
         { text = "Which is your favourite?", next = "w7_names2" },
         { text = "Riders don't need names.", next = "w7_names3" },
-        { text = "Something else, Shyn.", next = "BACK" },
+        { text = "I had something else on my mind, Shyn.", next = "BACK" },
       },
     },
     w7_names2 = {
@@ -494,7 +494,7 @@ P:NPC {
     rain_care = {
       lines = { { id = "rc_default", text = "You don't, you stand well back while it shakes and then you laugh, because there's nothing else to do. After that you check its wings for rot, because the Feralas damp gets into everything, feathers and saddles alike." } },
       choices = {
-        { text = "Something else, Shyn.", next = "BACK" },
+        { text = "I had something else on my mind, Shyn.", next = "BACK" },
         { text = "Farewell, Shyn.", next = "END" },
       },
     },

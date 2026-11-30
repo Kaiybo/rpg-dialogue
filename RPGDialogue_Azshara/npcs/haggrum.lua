@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "Let him keep the secret.", next = "BACK", fx = { align = { honor = 1 } }, reply = "I will, friend, for as long as we both draw breath." },
         { text = "Tell him. He'd want to know.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Maybe, on the day one of us is dying. Not before." },
-        { text = "Something else, Haggrum.", next = "BACK" },
+        { text = "I'd like to talk about something else, Haggrum.", next = "BACK" },
       },
     },
   },

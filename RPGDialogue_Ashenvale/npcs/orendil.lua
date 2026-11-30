@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep believing for her.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Orendil.", next = "BACK" },
+        { text = "Let me take this another way, Orendil.", next = "BACK" },
       },
     },
   },

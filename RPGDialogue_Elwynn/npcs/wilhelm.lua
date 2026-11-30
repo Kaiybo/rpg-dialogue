@@ -55,19 +55,19 @@ P:NPC {
     },
     op_forsaken_1 = {
       lines = { { id = "op_forsaken_r1", text = "That's the hardest mercy there is, and I'm glad someone in this yard can manage it. Uther would have, I think, though he'd have kept his hammer close." } },
-      choices = { { text = "Something else, Brother.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Brother.", next = "BACK" } },
     },
     op_forsaken_2 = {
       lines = { { id = "op_forsaken_r2", text = "A great many good paladins say exactly that, and some of them say it in the Scarlet Crusade's red tabards now. Be careful what you let that thought turn you into." } },
-      choices = { { text = "Something else, Brother.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Brother.", next = "BACK" } },
     },
     op_forsaken_3 = {
       lines = { { id = "op_forsaken_r3", text = "The banshee queen, yes, and nobody can say what she wants. A sensible answer, and a paladin needs sense as much as he needs mercy." } },
-      choices = { { text = "Something else, Brother.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Brother.", next = "BACK" } },
     },
     op_forsaken_4 = {
       lines = { { id = "op_forsaken_r4", text = "Spoken like Ironforge, and I'll take the correction. The Light is older than any of our orders, and it's never once asked my permission." } },
-      choices = { { text = "Something else, Brother.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Brother.", next = "BACK" } },
     },
     xdsham = {
       big = true,

@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "I'll take a steady one and treat it well.", next = "BACK", reply = "Good, and I've one in mind that'll suit you. She's slept through a thunderstorm.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A horse should get used to its rider, not the reverse.", next = "BACK", reply = "That's how riders get thrown, and horses get blamed for it. I'll pick the horse, and you'll learn to be steady.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Katie.", next = "BACK" },
+        { text = "Can we turn to something else, Katie?", next = "BACK" },
       },
     },
     xdruid = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Grief for a living thing is never foolish, Katie.", next = "BACK", reply = "Thank you, and I'll tell the Brothers a priest said so. They'll pretend not to hear.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Brothers are right. Save your grief for people.", next = "BACK", reply = "Maybe they are, but I've sat up with both, and the grief's no smaller for the fur. I'll keep my tears as they are.", fx = { align = { light = -1 } } },
-        { text = "Something else, Katie.", next = "BACK" },
+        { text = "Let me take this another way, Katie.", next = "BACK" },
       },
     },
     xapala = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "Sound advice. The horse comes first.", next = "BACK", reply = "It does, and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Or I'll leave it behind if I'm being chased.", next = "BACK", reply = "Then you'll be walking home, and I'll be the one who has to fetch it. Tie it up, at least.", fx = { align = { order = -1 } } },
-        { text = "Something else, Randal.", next = "BACK" },
+        { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
     },
     xdruid = {
@@ -294,7 +294,7 @@ P:NPC {
       choices = {
         { text = "The old knights set the standard. I'll ride to it.", next = "BACK", reply = "That's a fine thing to aim for, and I'll help you get there. Sit deep, and don't fear the horse.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The old order is gone. I'll ride my own way.", next = "BACK", reply = "Your own way's fine, if it keeps you on. I'll teach you the old one anyway, in case you change your mind.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Randal.", next = "BACK" },
+        { text = "Let's speak of something else, Randal.", next = "BACK" },
       },
     },
     hello = {

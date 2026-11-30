@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "That sounds exhausting.", next = "w8_rest2" },
         { text = "Who watches when you sleep?", next = "w8_rest2" },
-        { text = "Something else, Katar.", next = "BACK" },
+        { text = "Can we turn to something else, Katar?", next = "BACK" },
       },
     },
     w8_rest2 = {

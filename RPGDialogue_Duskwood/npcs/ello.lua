@@ -58,19 +58,19 @@ P:NPC {
     },
     op_watch_1 = {
       lines = { { id = "op_watch_r1", text = "My kinswoman would agree with you, and she'd say it with a pike in her hand, which is a persuasive way to say anything. I'll keep writing all the same, because I'm a politician, and it's the only weapon I'm good with." } },
-      choices = { { text = "Something else, Lord Mayor.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Lord Mayor.", next = "BACK" } },
     },
     op_watch_2 = {
       lines = { { id = "op_watch_r2", text = "Thank you. I'll put that in the twelfth letter, that a traveller of some standing agrees with the Lord Mayor, and I'll underline it twice." } },
-      choices = { { text = "Something else, Lord Mayor.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Lord Mayor.", next = "BACK" } },
     },
     op_watch_3 = {
       lines = { { id = "op_watch_r3", text = "Both! Of course both; it's so obvious I'm embarrassed nobody on the council said it. I'll propose it as a motion and take the credit, if you don't mind." } },
-      choices = { { text = "Something else, Lord Mayor.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Lord Mayor.", next = "BACK" } },
     },
     op_watch_4 = {
       lines = { { id = "op_watch_r4", text = "I have, you know, twice, and I received a very courteous reply and a crate of something that exploded in the Town Hall. I'll write again, with your name in it." } },
-      choices = { { text = "Something else, Lord Mayor.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Lord Mayor.", next = "BACK" } },
     },
     xcl_stocks = {
       big = true,
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight for Darkshire until Stormwind remembers you.", next = "BACK", reply = "That is a loyalty Stormwind hasn't earned, and I'll not forget you offered it. The Night Watch will be glad of you.", fx = { align = { order = 1 } } },
         { text = "Stormwind won't come. You should stop asking and start hiring.", next = "BACK", reply = "Hiring with what, friend, my letters? I'll keep asking until the crown answers, because I don't know how to stop.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     xrogue = {
@@ -153,7 +153,7 @@ P:NPC {
         { text = "Stormwind owes the north nothing. Let them earn their bread.", next = "BACK",
           reply = "Well, I'd not put it quite so baldly in front of the council, but I confess the sentiment has occurred to me on long evenings.",
           fx = { align = { honor = -1 }, opinion = { lordaeron = "burden" } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Let's speak of something else, my lord.", next = "BACK" },
       },
     },
     hu_ello_x = {
@@ -168,7 +168,7 @@ P:NPC {
         { text = "The north paid with everything it had, my lord.", next = "BACK",
           reply = "I am sure it did, and I am sorry for it. Now, was there some other matter?",
           fx = { affinity = -1 } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     hu_ello_soft = {
@@ -186,7 +186,7 @@ P:NPC {
         { id = "huef_default", text = "That's very touching, I'm sure, and every refugee in the inn has a story much like it. Do something for Darkshire first, and perhaps the council will listen to stories." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I have another question for you, my lord.", next = "BACK" },
       },
     },
     hu_ello_n = {
@@ -201,7 +201,7 @@ P:NPC {
         { text = "Pride is what brought your northern kingdom down, my lord.", next = "BACK",
           reply = "That is a harsh thing to say to a man in his own hall, and the worst of it is that I can't think how to answer it.",
           fx = { align = { order = -1 }, opinion = { humans = "arrogant" } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Can we turn to something else, my lord?", next = "BACK" },
       },
     },
     hello = {
@@ -293,7 +293,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why does anyone stay?", next = "need_stay" },
-        { text = "Something else, my lord.", next = "BACK", fx = { learn = { "worgen" } } },
+        { text = "I have another question for you, my lord.", next = "BACK", fx = { learn = { "worgen" } } },
       },
     },
     need_stay = {
@@ -505,7 +505,7 @@ P:NPC {
       lines = { { id = "dp_default", text = "Then protect it, by all means, and the council will thank you in a formal motion. I only ask that whatever lives there doesn't follow you back to my town hall." } },
       choices = {
         { text = "I'll go gently.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     hunter = {

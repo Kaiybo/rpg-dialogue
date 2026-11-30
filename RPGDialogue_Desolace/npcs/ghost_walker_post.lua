@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "Felgur sat down? That's a feat.", next = "w7_feast2" },
         { text = "You should save the next wheel for me.", next = "w7_feast3" },
-        { text = "Something else, Harnor.", next = "BACK" },
+        { text = "Let's speak of something else, Harnor.", next = "BACK" },
       },
     },
     w7_feast2 = {
@@ -477,7 +477,7 @@ P:NPC {
       choices = {
         { text = "Why does it matter who carried it?", next = "w7_price2" },
         { text = "A hide is a hide. Pay the same for all.", next = "w7_price3" },
-        { text = "Something else, Kireena.", next = "BACK" },
+        { text = "I had something else on my mind, Kireena.", next = "BACK" },
       },
     },
     w7_price2 = {

@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember where the healers stand.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Aethalas.", next = "BACK" },
+        { text = "I'd like to talk about something else, Aethalas.", next = "BACK" },
       },
     },
   },
@@ -234,7 +234,7 @@ P:NPC {
     },
     why2 = {
       lines = { { id = "w2_default", text = "Hmph. Say that loud in Dun Baldar and see who buys yer ale. Either way, there's fighting to be done, and talkin' won't end it." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I have another question for you, then.", next = "BACK" } },
     },
     vanndar = {
       lines = { { id = "va_default", text = "General Vanndar Stormpike, and a harder old dwarf ye'll never meet. He holds Dun Baldar like it was Ironforge itself." } },
@@ -313,7 +313,7 @@ P:NPC {
       },
       choices = {
         { text = "A mug a week is real discipline.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Brogun.", next = "BACK" },
+        { text = "I have another question for you, Brogun.", next = "BACK" },
       },
     },
   },
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "Land should go back to its people.", next = "BACK", fx = { align = { honor = 1 } }, reply = "That's the whole of what we fight for, friend. Say it to the next one who doubts us." },
         { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Then you've never stood in a burnt field. Every soldier dreams of something." },
-        { text = "Something else, Keras.", next = "BACK" },
+        { text = "I have another question for you, Keras.", next = "BACK" },
       },
     },
   },
@@ -660,7 +660,7 @@ P:NPC {
       },
       choices = {
         { text = "A city with honest finders is a good city.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, huntress.", next = "BACK" },
+        { text = "Let me take this another way, huntress.", next = "BACK" },
       },
     },
   },
@@ -797,7 +797,7 @@ P:NPC {
       },
       choices = {
         { text = "A good sergeant knows where everything is.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, sergeant.", next = "BACK" },
+        { text = "I have another question for you, sergeant.", next = "BACK" },
       },
     },
   },
@@ -938,7 +938,7 @@ P:NPC {
       choices = {
         { text = "Faith speaks the same in any tongue.", next = "BACK", fx = { align = { light = 1 } }, reply = "That's what I've begun to believe, friend, and I believed it least of anyone when I arrived." },
         { text = "Their goddess isn't your Light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps not. But I'll keep drinking her tea, all the same." },
-        { text = "Something else, Dawnwatcher.", next = "BACK" },
+        { text = "Let me take this another way, Dawnwatcher.", next = "BACK" },
       },
     },
   },
@@ -1253,7 +1253,7 @@ P:NPC {
       },
       choices = {
         { text = "Walk with the Earth Mother.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, harbinger.", next = "BACK" },
+        { text = "Can we turn to something else, harbinger?", next = "BACK" },
       },
     },
   },
@@ -1420,7 +1420,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen for the rain song.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Ancient.", next = "BACK" },
+        { text = "Can we turn to something else, Ancient?", next = "BACK" },
       },
     },
   },
@@ -1584,7 +1584,7 @@ P:NPC {
       choices = {
         { text = "Vigilance is its own reward.", next = "BACK", fx = { align = { order = 1 } }, reply = "It is, though it is a quiet one. Most rewards in this city are." },
         { text = "Sometimes peace really is a gift.", next = "BACK", fx = { align = { order = -1 } }, reply = "Perhaps, from Elune. From the rest of the world, I prefer to stay awake." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -1747,7 +1747,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pass that on.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, emissary.", next = "BACK" },
+        { text = "Let me take this another way, emissary.", next = "BACK" },
       },
     },
   },

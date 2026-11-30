@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "I'll tend your riders whenever I pass through, Devrak.", next = "BACK", reply = "Then you'll be welcome here every time, and the riders will learn your smell. A wind rider never forgets who pulled the arrow out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm here to fly, not to nurse beasts.", next = "BACK", reply = "Then fly, and I'll find a goblin with ointment. Just don't be surprised if your beast takes the long way round over the harpies.", fx = { align = { light = -1 } } },
-        { text = "Something else, Devrak.", next = "BACK" },
+        { text = "Let me ask you about something else, Devrak.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stay a while and see who comes in hurt.", next = "BACK", reply = "Stay as long as you like, and I'll send the limping ones your way. The grunts will be grateful, even if they're too proud to say it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fools who walk out without water deserve their lesson.", next = "BACK", reply = "Maybe they do, but the lesson often kills them. I'd rather they lived to learn it twice.", fx = { align = { light = -1 } } },
-        { text = "Something else, Barg.", next = "BACK" },
+        { text = "I had something else on my mind, Barg.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -431,7 +431,7 @@ P:NPC {
       choices = {
         { text = "The loa deserve proper rites, not a merchant's bargain.", next = "BACK", reply = "You speak like a priest of the Darkspear, mon, and maybe you be right. But a merchant's bargain be better than no word at all.", fx = { align = { order = 1 } } },
         { text = "A bargain with the spirits is still a prayer, I suppose.", next = "BACK", reply = "It be a prayer, mon, a small one, and the loa never complained yet. Maybe they like a good bargain too.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Hula'mahi.", next = "BACK" },
+        { text = "Let me take this another way, Hula'mahi.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -590,7 +590,7 @@ P:NPC {
       choices = {
         { text = "Healing is the better gift. Anyone can pull a trigger.", next = "BACK", reply = "Maybe it is, and that priest would agree with you. But I'll still sell you a gun, just in case.", fx = { align = { light = 1 } } },
         { text = "Can't argue. Dead centaur need no priest at all.", next = "BACK", reply = "That's the truth, and I'm glad you see it. Buy the gun, and leave the priest a quiet day.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Uthrok.", next = "BACK" },
+        { text = "Can we turn to something else, Uthrok?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -769,7 +769,7 @@ P:NPC {
       choices = {
         { text = "I'll stay a while and help your healers, Omusa.", next = "BACK", reply = "Then you're welcome here as long as you stay. The healers will be glad of the help, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Taurajo has its own healers. I've roads to fly.", next = "BACK", reply = "Then fly, and the winds go with you. The healers will manage, as they always have.", fx = { align = { light = -1 } } },
-        { text = "Something else, Omusa.", next = "BACK" },
+        { text = "Let's speak of something else, Omusa.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -937,7 +937,7 @@ P:NPC {
       choices = {
         { text = "Faith shouldn't have a price. Ratchet could learn that.", next = "BACK", reply = "Ratchet could learn plenty, but it won't learn that. The goblins would charge for the lesson.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Goblins pay well. A temple there would turn a profit.", next = "BACK", reply = "It would, and that's exactly why I don't want one there. I've seen what goblins do to anything that turns a profit.", fx = { align = { light = -1 } } },
-        { text = "Something else, Bragok.", next = "BACK" },
+        { text = "Can we turn to something else, Bragok?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1109,7 +1109,7 @@ P:NPC {
       choices = {
         { text = "My faith protects me better than any goblin steel.", next = "BACK", reply = "Your faith, sure, until a centaur knocks the faith right out of you. I'll keep a mace ready for when you change your mind.", fx = { align = { light = 1 } } },
         { text = "Fair point. Show me what will crack a centaur's skull.", next = "BACK", reply = "Now we're talkin', pal! This one here's cracked more skulls than I can count, and it'll crack plenty more.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Ironzar.", next = "BACK" },
+        { text = "I have another question for you, Ironzar.", next = "BACK" },
       },
     },
     xwarcl = {

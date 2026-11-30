@@ -93,7 +93,7 @@ P:NPC {
     },
     telf2 = {
       lines = { { id = "t2_default", text = "He'll want fire tar from the Razormane spellcasters in the east of the Barrens, and a pouch of reagents, so he can make the sapta. Then you'll face the manifestation of fire on that mountaintop, and you'll strike quickly, because it only grows the longer you take." } },
-      choices = { { text = "Something else, Kranal.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Kranal.", next = "BACK" } },
     },
     hills = {
       lines = { { id = "hl_default", text = "The Crossroads is loud, full of grunts and kodo and traders shouting their prices, and the fire won't speak to me over that racket. Out here I can hear it, and the young ones who really want to find me always do." } },
@@ -101,7 +101,7 @@ P:NPC {
     },
     north = {
       lines = { { id = "no_default", text = "The road runs north to the Mor'shan gate and on into Ashenvale, so don't wander too far, or you'll find yourself in the elves' lands. They don't take kindly to orcs, and they take even less kindly to orcs carrying fire." } },
-      choices = { { text = "Something else, Kranal.", next = "BACK", fx = { learn = { "warsong" } } } },
+      choices = { { text = "Can we turn to something else, Kranal?", next = "BACK", fx = { learn = { "warsong" } } } },
     },
     brine = {
       lines = { { id = "bn_default", text = "Does she now? Brine's a good shaman, and stubborn as a thunder lizard, and she's not wrong, exactly. But a Horde surrounded by centaur and quilboar and elves needs both, {class}, and someone has to teach the young ones how to burn without becoming what we were." } },
@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "fl2_default", text = "Those I send back to their trainers in Orgrimmar with a word, quietly. The warlocks of the old Horde wanted fire too much, and you can still see what they left behind in Durotar's scorched earth. I won't make another of them." } },
       choices = {
         { text = "I'm a warlock. Not every one of us is the old Horde.", next = "BACK", reply = "Perhaps not, and I'll judge you by your deeds, {class}. But I'll watch your deeds closely.", when = { class = "WARLOCK" } },
-        { text = "Something else, Kranal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kranal.", next = "BACK" },
       },
     },
   },

@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll take the advice. A bow should be held right.", next = "BACK", reply = "Good, and you will see the arrow fly true the first time you try it. Soft hands, steady eye.", fx = { align = { order = 1 } } },
         { text = "My grip has served me well enough.", next = "BACK", reply = "It has, until the day the arrow pulls left at the wrong moment. Try it my way once, at least.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -200,7 +200,7 @@ P:NPC {
       },
       choices = {
         { text = "And after Darnassus?", next = "hr_first2" },
-        { text = "Something else, Jeena.", next = "BACK" },
+        { text = "Let's speak of something else, Jeena.", next = "BACK" },
       },
     },
     hr_first2 = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "If I earn it, I'll bring it to you.", next = "BACK", reply = "Then I will close the shop for the day, and tell everyone in Dolanaar why.", fx = { affinity = 2 } },
-        { text = "Something else, Jeena.", next = "BACK" },
+        { text = "I had something else on my mind, Jeena.", next = "BACK" },
       },
     },
     ne_bowyer = {
@@ -368,7 +368,7 @@ P:NPC {
       choices = {
         { text = "I'll learn to stand on my own.", next = "BACK", reply = "Then you will be a warlock I would trust beside me. Come back, and we will begin.", fx = { align = { honor = 1 } } },
         { text = "That's what it's for, trainer. Better it bleeds than me.", next = "BACK", reply = "It is, until it falls, and then it is only you. I would rather you could stand alone.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "I'll leave the heart of each patch.", next = "BACK", reply = "Thank you, and the patches will grow back stronger for it. Malorne would be proud of you.", fx = { align = { order = 1 } } },
         { text = "I'll take what I find. It all grows back.", next = "BACK", reply = "It does, if you leave the heart, and it does not if you do not. Please be gentle with them.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xrogue = {
@@ -951,7 +951,7 @@ P:NPC {
       choices = {
         { text = "Quality takes time. I'll wait for yours.", next = "BACK", reply = "Then you will have leather that lasts for years, and I will stitch it with care. Thank you, hunter.", fx = { align = { order = 1 } } },
         { text = "I'll stitch my own. Close enough is fine.", next = "BACK", reply = "Then it will creak when you most need it quiet. Come back when it does.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1191,7 +1191,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll use what I kill.", next = "BACK", reply = "Then you will be welcome at my bench, mage. Even the scraps make good spell pouches.", fx = { align = { light = 1 } } },
         { text = "A dead stag is no concern of mine.", next = "BACK", reply = "It will be, when the forest runs short of stags. Use what you kill, please.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1338,7 +1338,7 @@ P:NPC {
       choices = {
         { text = "My companion doesn't steal. I'll make sure of it.", next = "BACK", reply = "Thank you, hunter. The harbour cats already take a fish from every basket, and they never pay.", fx = { align = { order = 1 } } },
         { text = "If it's quick enough to take a fish, it's earned it.", next = "BACK", reply = "Then it will be very well fed, and I will be very poor. Please keep an eye on it.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xrogue = {

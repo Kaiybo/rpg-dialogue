@@ -3,6 +3,7 @@
 The pack's own version is `version` in `pack.lua`; bump both together.
 
 ## 1.45.0 (2026-11-30): Old Names, New Tales
+- Back replies that named the speaker are whole sentences now.
 - New branches for major NPCs.
 
 ## 1.44.0 (2026-11-30): Something Else to Say

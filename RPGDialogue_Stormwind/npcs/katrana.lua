@@ -52,23 +52,23 @@ P:NPC {
     },
     op_bolvar_1 = {
       lines = { { id = "op_bolvar_r1", text = "How loyal. He collects loyal people the way some men collect hounds, and he feeds them about as well. Do enjoy it while it lasts." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "I have another question for you, my lady.", next = "BACK" } },
     },
     op_bolvar_2 = {
       lines = { { id = "op_bolvar_r2", text = "Now that is refreshing, and you'd be surprised how many lords agree with you once the doors are shut. Do keep saying it, little hero; somebody ought to." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, my lady.", next = "BACK" } },
     },
     op_bolvar_3 = {
       lines = { { id = "op_bolvar_r3", text = "Tired, is he? Then he ought to rest, and leave the weight to those of us better built for it. I'll tell him you were worried; he'll be ever so touched." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, my lady.", next = "BACK" } },
     },
     op_bolvar_4 = {
       lines = { { id = "op_bolvar_r4", text = "The Silver Hand, yes, that admirable little club that lost Lordaeron. I'm sure it made him exactly what he is." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, my lady?", next = "BACK" } },
     },
     op_bolvar_5 = {
       lines = { { id = "op_bolvar_r5", text = "Does he? Then he listens to someone sensible, which is more than can be said for most of this city. Run along now, before you say something you can't take back." } },
-      choices = { { text = "Something else, my lady.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, my lady.", next = "BACK" } },
     },
     xpt_katrana = {
       big = true,
@@ -166,7 +166,7 @@ P:NPC {
           text = "The Regent decides, little one, after I advise him, and he is always so grateful for the advice. A king's absence leaves a great many decisions lying about, and someone must tidy them away." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
         { text = "Excuse me, my lady.", next = "END" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
         { text = "Our people are fickle, I'll grant you that.", next = "BACK",
           reply = "You see? Some of you do learn. Do try to keep it up, because it rarely lasts past a harvest.",
           fx = { align = { honor = -1 } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me ask you about something else, my lady.", next = "BACK" },
       },
     },
     hu_what = {
@@ -191,7 +191,7 @@ P:NPC {
           text = "To be human is to be in a very great hurry, little one, and to call the hurry ambition. We build and quarrel and build again on the ashes, and I confess I never tire of watching it." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
         { text = "Excuse me.", next = "END" },
       },
     },
@@ -350,7 +350,7 @@ P:NPC {
       },
       choices = {
         { text = "As you say, my lady.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     warlock = {
@@ -384,7 +384,7 @@ P:NPC {
     },
     rogue_answer = {
       lines = { { id = "ra_default", text = "Of course you are. Master Shaw's people say the same, and I find them very useful when they forget which of us they're watching." } },
-      choices = { { text = "Something else, my lady.", next = "BACK", fx = { learn = { "si7" } } } },
+      choices = { { text = "I had something else on my mind, my lady.", next = "BACK", fx = { learn = { "si7" } } } },
     },
     gnome = {
       lines = { { id = "gn_default", text = "Does it? Your little city poisoned itself with its own machines, and now Stormwind is asked to pay for the cleaning. I'm sure High Tinker Mekkatorque is very clever, but cleverness isn't a budget." } },

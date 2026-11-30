@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Gladly. Standing in front of people is the whole point of the job.", next = "BACK", reply = "There, you see, a warrior who understands the arrangement! You take the bruises, I take the credit, and everyone's happier for it.", fx = { align = { honor = 1 } } },
         { text = "Only if you pay me. Shields aren't free, Legacki.", next = "BACK", reply = "Pay you? Darling, the privilege of protecting me is worth more than gold, but fine, I'll think about it. I'll let you know the rate after the yeti's gone.", fx = { align = { honor = -1 } } },
-        { text = "Something else, darling.", next = "BACK" },
+        { text = "I have another question for you, darling.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -261,7 +261,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight carefully and strike the body. The horns stay whole.", next = "BACK", reply = "Oh, thank you, and Tinkee will thank you too, in her own peculiar way. Body shots, always body shots, and mind the horns.", fx = { align = { order = 1 } } },
         { text = "I'll hit them however I can. Cracked horns are your problem.", next = "BACK", reply = "They are my problem, yes, and that's exactly why I asked you nicely. A cracked horn is worth less than the ore in my boot.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "Take only what you need. Winterspring won't forgive greed.", next = "BACK", reply = "I do, I promise, and I count everything I take, so I'd know if I were greedy. Winterspring won't get one bolt more out of me than Tinkee needs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Build what you like. The snow has plenty to spare.", next = "BACK", reply = "Thank you, though I'd rather not test the snow's patience. Last time I took too much ore from one ridge, half the ridge followed me home.", fx = { align = { order = -1 } } },
-        { text = "Something else, Felnok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Felnok.", next = "BACK" },
       },
     },
     hello = {
@@ -571,7 +571,7 @@ P:NPC {
       choices = {
         { text = "I'll ask the Circle for you. You deserve to know.", next = "BACK", reply = "Would you? Even a whisper of green would be more than I've had in years, and I'd be grateful forever. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to let Darrowshire go, Jessica. Look forward now.", next = "BACK", reply = "I've tried, believe me, I've tried. But Darrowshire's the only home I've ever known, and I can't let go of all of it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jessica.", next = "BACK" },
+        { text = "Let's speak of something else, Jessica.", next = "BACK" },
       },
     },
     hello = {
@@ -861,7 +861,7 @@ P:NPC {
       choices = {
         { text = "Breaking that chain took courage. You chose rightly, Malyfous.", next = "BACK", reply = "It took fire, and the loss of it, and I still dream of the halls. But I'd not go back, druid, not for all the warmth beneath Blackrock.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A smith with no fire is still a smith. Stop brooding.", next = "BACK", reply = "Brooding, {g:he|she} calls it, as though grief were a thing to be stopped by asking. I'll brood as I like, ant, and forge while I do.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Malyfous.", next = "BACK" },
+        { text = "Let's speak of something else, Malyfous.", next = "BACK" },
       },
     },
     hello = {
@@ -1061,7 +1061,7 @@ P:NPC {
       choices = {
         { text = "Then I'll plant my feet and take the blow, as a warrior should.", next = "BACK", reply = "Good, and you will walk away bruised but standing, which is all a warrior can ask of Ursius. Plant your feet like a tauren and you will not fall.", fx = { align = { order = 1 } } },
         { text = "I'll meet him at a run. Fury breaks a charge.", next = "BACK", reply = "Many have tried it, and many were thrown into the snow like calves. I have seen the scars that bear leaves, and they are not the scars of a beast that breaks.", fx = { align = { order = -1 } } },
-        { text = "Something else, Storm.", next = "BACK" },
+        { text = "Let me take this another way, Storm.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1073,7 +1073,7 @@ P:NPC {
       choices = {
         { text = "A beast like that deserves to be faced, not trapped.", next = "BACK", reply = "Then we hunt the same way, you and I, and I think you will find her one day, or she will find you. Either way, it will be an honest meeting.", fx = { align = { honor = 1 } } },
         { text = "Cleverness answers cleverness. I'd bait her out and take her.", next = "BACK", reply = "Bait would be clever, and Shy-Rotam is cleverer still, so I wish you luck. She has walked around every snare I have ever set and left her tracks beside them, as if laughing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Storm.", next = "BACK" },
+        { text = "Can we turn to something else, Storm?", next = "BACK" },
       },
     },
     druid_q = {
@@ -1130,7 +1130,7 @@ P:NPC {
       choices = {
         { text = "I took what I needed and gave thanks for it.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The hills are full of bears. I'll take what I like.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Storm.", next = "BACK" },
+        { text = "Let's speak of something else, Storm.", next = "BACK" },
       },
     },
     hello = {
@@ -1281,7 +1281,7 @@ P:NPC {
       choices = {
         { text = "If we come down, I'll guard the beast before myself.", next = "BACK", reply = "That's the right answer, and the beast will know it. My first wind rider kept me alive through a fall over Ashenvale, and I owe that one every blanket I own.", fx = { align = { honor = 1 } } },
         { text = "If we come down, I'm leaving the beast and running.", next = "BACK", reply = "Then you'll run alone, and the furbolgs will find you before the night's out. Run if you like, but the beast will remember.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Yugrek.", next = "BACK" },
+        { text = "Let's speak of something else, Yugrek.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1479,7 +1479,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my steel quiet near the birds. Their peace matters.", next = "BACK", reply = "Then you are wiser than many warriors I've flown, and the birds will thank you in their way, probably by not biting.", fx = { align = { order = 1 } } },
         { text = "A warrior's armour rings. The birds will have to grow used to it.", next = "BACK", reply = "They will, in time, though they may peck at your pauldrons on the way. Don't take it personally; they peck at mine too.", fx = { align = { order = -1 } } },
-        { text = "Something else, Maethrya.", next = "BACK" },
+        { text = "Let's speak of something else, Maethrya.", next = "BACK" },
       },
     },
     xhuntcl = {

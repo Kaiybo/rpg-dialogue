@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "d0ln_default", text = "It goes to the High Tinker's people, when it's finished. Mekkatorque is planning for the day we go back, and someone has to know which corridor leads where, and which doors were sealed, and why." } },
       choices = {
         { text = "Have you ever met Mekkatorque?", next = "d0_live_mekk" },
-        { text = "Something else, Jemma.", next = "BACK" },
+        { text = "Let's speak of something else, Jemma.", next = "BACK" },
       },
     },
     d0_live_mekk = {
@@ -479,7 +479,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the shield in my heart, stance or no.", next = "BACK", reply = "Then ye'll be a fine warrior, an' a long-lived one. Go wi' my blessin'.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "When I'm angry, I'm a mountain falling. Good.", next = "BACK", reply = "Aye, an' mountains bury their own as often as their enemies. Mind that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, drill master.", next = "BACK" },
+        { text = "I had something else on my mind, drill master.", next = "BACK" },
       },
     },
     k_plate = {
@@ -603,7 +603,7 @@ P:NPC {
       lines = { { id = "d0hn_default", text = "Uldaman, if I ask nicely, an' back tae Loch Modan if I don't, where Ironband's lads still dig wi' troggs boilin' up at one end o' the site. But Uldaman's where the answers are, an' every digger in this hall kens it." } },
       choices = {
         { text = "I hope they send you to Uldaman.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Krom.", next = "BACK" },
+        { text = "Let's speak of something else, Krom.", next = "BACK" },
       },
     },
     d0_read = {
@@ -757,7 +757,7 @@ P:NPC {
       lines = { { id = "o_default", text = "Is it? We are the most curious people on Azeroth, and curiosity doesn't stop politely at the edge of what's approved. Since the fall there are a good many more of us than there were, which I put down to grief more than to curiosity." } },
       choices = {
         { text = "Grief is a poor reason to call up demons.", next = "odd2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     odd2 = {

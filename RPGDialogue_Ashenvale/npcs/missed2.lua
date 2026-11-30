@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "Glory is earned, not sought.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Then I will earn it, and stop seeking. Ertog would say the same." },
         { text = "Live first. Glory later.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha! Spoken like someone who has had their fill of it." },
-        { text = "Something else, Fahrak.", next = "BACK" },
+        { text = "Let's speak of something else, Fahrak.", next = "BACK" },
       },
     },
   },
@@ -329,7 +329,7 @@ P:NPC {
       },
       choices = {
         { text = "The forest is watching.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Framnali.", next = "BACK" },
+        { text = "Can we turn to something else, Framnali?", next = "BACK" },
       },
     },
   },
@@ -499,7 +499,7 @@ P:NPC {
       },
       choices = {
         { text = "Every seed is a promise.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Har'alen.", next = "BACK" },
+        { text = "Let's speak of something else, Har'alen.", next = "BACK" },
       },
     },
   },
@@ -674,7 +674,7 @@ P:NPC {
       },
       choices = {
         { text = "The nights must be very long.", next = "BACK" },
-        { text = "Something else, Vera.", next = "BACK" },
+        { text = "Can we turn to something else, Vera?", next = "BACK" },
       },
     },
   },
@@ -839,7 +839,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll rest in two places.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Feran.", next = "BACK" },
+        { text = "Let me take this another way, Feran.", next = "BACK" },
       },
     },
   },
@@ -953,7 +953,7 @@ P:NPC {
       lines = { { id = "tr2_default", text = "They became data, which is what the Society calls a failure it can learn from. I am not sorry, no. Sorrow is a waste of a mind that can no longer sleep, and I have a great deal of work to fill the nights instead." } },
       choices = {
         { text = "I'm Forsaken too. I know the long nights.", next = "BACK", reply = "Then use them, as I do. The Dark Lady has no use for idle dead.", when = { race = "Scourge" } },
-        { text = "Something else, Falthis.", next = "BACK" },
+        { text = "I'd like to talk about something else, Falthis.", next = "BACK" },
       },
     },
     w_enjoy = {
@@ -973,7 +973,7 @@ P:NPC {
       choices = {
         { text = "Knowledge has a price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Everything has a price. I simply keep better records than most." },
         { text = "Some things should stay unknown.", next = "BACK", fx = { align = { order = -1 } }, reply = "Spoken like someone who still has a pulse. It will pass." },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "I have another question for you, Apothecary.", next = "BACK" },
       },
     },
   },
@@ -1140,7 +1140,7 @@ P:NPC {
       },
       choices = {
         { text = "Clarity is a kind of freedom.", next = "BACK" },
-        { text = "Something else, Darkslayer.", next = "BACK" },
+        { text = "Let me ask you about something else, Darkslayer.", next = "BACK" },
       },
     },
   },

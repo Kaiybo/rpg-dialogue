@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Do they ever warn him?", next = "w2thrall2" },
         { text = "Watched like a pup? He is Warchief.", next = "w2thrall2" },
-        { text = "Something else, Far Seer.", next = "BACK" },
+        { text = "I have another question for you, Far Seer.", next = "BACK" },
       },
     },
     w2thrall2 = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "The land comes before any bargain.", next = "BACK", reply = "It does, and I'm glad to hear a young voice say it. The mountain remembers every tree, and it will remember who spoke for them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Horde needs what the goblins bring. Be practical.", next = "BACK", reply = "Practical is what the goblins call it, too, right before the hills burn. I'll not forbid trade, but I'll not forget the cost.", fx = { align = { order = 1 } } },
-        { text = "Something else, Far Seer.", next = "BACK" },
+        { text = "I have another question for you, Far Seer.", next = "BACK" },
       },
     },
     seereth = {

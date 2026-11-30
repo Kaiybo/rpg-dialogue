@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "we_default", text = "Ground, mostly, and bodies to raise on it. The Scourge don't think, but whatever thinks for them knows Brill is the last town between the Plaguelands and the Undercity's gate." } },
       choices = {
         { text = "Then the west road matters more than it looks.", next = "west_road" },
-        { text = "Something else, Deathguard.", next = "BACK" },
+        { text = "I had something else on my mind, Deathguard.", next = "BACK" },
       },
     },
     west_road = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "The Agamands. Are any of them still there?", next = "mills_family" },
-        { text = "Something else, Deathguard.", next = "BACK" },
+        { text = "Let me ask you about something else, Deathguard.", next = "BACK" },
       },
     },
     mills_family = {
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "ua_default", text = "A butcher, judging by the name, and he never told us more than that. I'd like to think whatever was left of the man was glad when you came through the door, but I'll never know, and neither will you." } },
       choices = {
         { text = "I'd like to think so too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Deathguard.", next = "BACK" },
+        { text = "Let's speak of something else, Deathguard.", next = "BACK" },
       },
     },
 

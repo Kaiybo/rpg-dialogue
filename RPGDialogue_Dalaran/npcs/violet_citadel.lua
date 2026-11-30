@@ -59,7 +59,7 @@ P:NPC {
         { id = "opn_kirintor_r_default", text = "It's very good at leaving things to itself. That's how we ended up behind a dome." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_alliance = {
@@ -67,7 +67,7 @@ P:NPC {
         { id = "opn_kirintor_r_alliance", text = "Founded among men, yes, and burned among them too. You're not wrong, and the Alliance would agree with you loudly, which is rather the trouble." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_neutral = {
@@ -75,7 +75,7 @@ P:NPC {
         { id = "opn_kirintor_r_neutral", text = "Knowledge shouldn't wear a tabard. I'm going to steal that, I'm afraid, and say it upstairs as if I'd thought of it myself." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I have another question for you, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_useful = {
@@ -83,7 +83,7 @@ P:NPC {
         { id = "opn_kirintor_r_useful", text = "A practical answer, and the one the council always arrives at after six hours of the impractical ones. Thank you for saving me the six hours." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     hello = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Then remember us. That's all I'd ask.", next = "BACK", reply = "I do, and I will. The council would rather I didn't say so aloud, so I'm saying it to you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your remembering is worth nothing to the dead.", next = "BACK", reply = "Perhaps not. It's all I have to give, and I'll go on giving it whether you take it or not.", fx = { align = { light = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let's speak of something else, Archmage.", next = "BACK" },
       },
     },
     m_hordemage = {
@@ -153,7 +153,7 @@ P:NPC {
       choices = {
         { text = "Let them stare. I'll give them something to see.", next = "BACK", reply = "Within the paths I've opened, please. The wards don't share my sense of humour.", fx = { align = { order = -1 } } },
         { text = "Tell them the Horde would trade knowledge fairly.", next = "BACK", reply = "I'll tell them, and the council will hear of it by supper, and I'll enjoy that more than I should.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     xorig_mq = {
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "I think I'll enjoy writing that letter.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me take this another way, Archmage.", next = "BACK" },
       },
     },
 
@@ -594,7 +594,7 @@ P:NPC {
         { id = "opn_necro_r_default", text = "There are fewer wiser heads than there used to be. Ask me again when the towers are finished." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
     opn_necro_r_forbid = {
@@ -602,7 +602,7 @@ P:NPC {
         { id = "opn_necro_r_forbid", text = "Every time, yes. Antonidas said the same, and he was right, and he died anyway, which is the part that keeps me in this room at night." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     opn_necro_r_study = {
@@ -610,7 +610,7 @@ P:NPC {
         { id = "opn_necro_r_study", text = "Carefully. Everyone says carefully, and Kel'Thuzad said it too. I don't disagree with you, which is precisely what frightens me." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
     opn_necro_r_watched = {
@@ -618,7 +618,7 @@ P:NPC {
         { id = "opn_necro_r_watched", text = "Never alone and never in secret. That's the one rule we broke with him, and it's a good one to put over a door. Now, please, I have wards to see to." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     hello = {

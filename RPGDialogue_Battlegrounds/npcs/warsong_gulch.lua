@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they still come at night?", next = "w2_night2" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
     },
     w2_night2 = {
@@ -49,7 +49,7 @@ P:NPC {
         { id = "w2_night2_l", text = "The clever ones come without light, and those we meet blade to blade in the tunnel. There are fewer clever ones every season. I do not know whether that means they are learning, or that we are." },
       },
       choices = {
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I had something else on my mind, Sentinel.", next = "BACK" },
       },
     },
     w2_off = {
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you lose someone close?", next = "w2_off2" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
     },
     w2_off2 = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Let vengeance go. Elune would not want it.", next = "BACK", reply = "Perhaps not. But Elune also gave us bows, and I have not yet decided which of her gifts to honour.", fx = { align = { light = 1 } } },
         { text = "Find him, Sentinel, and end him.", next = "BACK", reply = "I mean to. You understand the gulch better than the priestesses at the Grove, I think.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
     hello = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "Their old chieftain Hellscream killed Cenarius, I've heard.", next = "why_grom" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
     why_grom = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Then drive them from Ashenvale entirely. No mercy for the Warsong.", next = "BACK", reply = "You speak as the Sentinels feel, though Tyrande would remind us both that rage has cost our people dearly before.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Hold the forest, but there may be peace someday.", next = "BACK", reply = "Perhaps, in ten thousand years, and I have seen stranger things than that. Until then, I hold the Hold.", fx = { align = { light = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
 
@@ -136,7 +136,7 @@ P:NPC {
         { id = "fr_rogue", when = { class = "ROGUE" }, text = "You would know the tricks they use, shadow-walker, and I would rather you used them on the orcs who come for our banner than on anyone else." },
       },
       choices = {
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
         { id = "hm_default", text = "They built it with timber from the forest it threatens, which is the orc way of things, and they guard it as fiercely as we guard this place. I will give them that much, for the Warsong do not run from a fight." },
       },
       choices = {
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
 
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the timber worth it?", next = "w2_trees2" },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "I'd like to talk about something else, Outrider.", next = "BACK" },
       },
     },
     w2_trees2 = {
@@ -233,7 +233,7 @@ P:NPC {
         { id = "w2_trees2_l1", when = { race = "Tauren" }, text = "Orgrimmar's walls say yes, though I know your people would answer differently. We have no other forests, tauren. The elves have a thousand leagues of trees, and we take only the gulch." },
       },
       choices = {
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let's speak of something else, Outrider.", next = "BACK" },
       },
     },
     w2_peons = {
@@ -242,7 +242,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you protect them?", next = "w2_peons2" },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let me ask you about something else, Outrider.", next = "BACK" },
       },
     },
     w2_peons2 = {
@@ -250,7 +250,7 @@ P:NPC {
         { id = "w2_peons2_l", text = "That is the Outriders' work, and I take it seriously. Every peon who dies at the mill is a peon Orgrimmar has to send again from the docks. Hellscream fought for his warriors, and I fight for my peons." },
       },
       choices = {
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let me ask you about something else, Outrider.", next = "BACK" },
       },
     },
     hello = {
@@ -287,7 +287,7 @@ P:NPC {
       },
       choices = {
         { text = "The night elves say these trees are sacred.", next = "why_sacred" },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let me take this another way, Outrider.", next = "BACK" },
       },
     },
     why_sacred = {
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "The Horde takes what it needs. The elves can bleed for it.", next = "BACK", reply = "Ha! That is the Warsong spirit, though the Warchief would tell you to save your fury for those who come with swords.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Cut what we need and fight them fairly. That is enough.", next = "BACK", reply = "That is Thrall's way, and it is the right way, even if the elves never see it.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "I'd like to talk about something else, Outrider.", next = "BACK" },
       },
     },
 
@@ -318,7 +318,7 @@ P:NPC {
         { id = "fr_shaman", when = { class = "SHAMAN" }, text = "Your earth totems slow the runners, shaman, and slow runners die. Plant them in the tunnel and you will see." },
       },
       choices = {
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "I had something else on my mind, Outrider.", next = "BACK" },
       },
     },
 
@@ -336,7 +336,7 @@ P:NPC {
         { id = "gc_default", text = "He did, and that is why the elves hate us more than any other clan. Cenarius fell while Hellscream still had the demon in him, and he paid for every wrong he ever did when he killed Mannoroth." },
       },
       choices = {
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let me take this another way, Outrider.", next = "BACK" },
       },
     },
 

@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "That sounds like a good marriage.", next = "w8_eve2" },
         { text = "You deserve more than an hour.", next = "w8_eve2" },
-        { text = "Something else, Andrea.", next = "BACK" },
+        { text = "I'd like to talk about something else, Andrea.", next = "BACK" },
       },
     },
     w8_eve2 = {
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "Where were you both living then?", next = "w8_last2" },
         { text = "You kept your promise. She'd know that.", next = "w8_last2" },
-        { text = "Something else, Comar.", next = "BACK" },
+        { text = "I had something else on my mind, Comar.", next = "BACK" },
       },
     },
     w8_last2 = {
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "What on earth was he doing?", next = "w8_odd2" },
         { text = "You sell first and ask later, then.", next = "w8_odd2" },
-        { text = "Something else, Gruham.", next = "BACK" },
+        { text = "Let me ask you about something else, Gruham.", next = "BACK" },
       },
     },
     w8_odd2 = {
@@ -646,7 +646,7 @@ P:NPC {
         { text = "What do the herbalists in Darnassus make of your notes?", next = "w8_sail2" },
         { text = "You've grown fond of this damp place.", next = "w8_sail2" },
         { text = "I sail that route myself, brother.", next = "w8_sail2", when = { race = "NightElf" } },
-        { text = "Something else, Dewin.", next = "BACK" },
+        { text = "I have another question for you, Dewin.", next = "BACK" },
       },
     },
     w8_sail2 = {
@@ -803,7 +803,7 @@ P:NPC {
       choices = {
         { text = "What's special about the axe?", next = "w8_cap2" },
         { text = "He doesn't trust your work?", next = "w8_cap2" },
-        { text = "Something else, Brak.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brak.", next = "BACK" },
       },
     },
     w8_cap2 = {
@@ -873,7 +873,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a smith's pride worth having.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Brak.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brak.", next = "BACK" },
       },
     },
     rust = {
@@ -963,7 +963,7 @@ P:NPC {
         { text = "That's a lot of stitching.", next = "w8_mend2" },
         { text = "The sailors couldn't mend their own sail?", next = "w8_mend2" },
         { text = "I'm a tailor. What stitch did you use?", next = "w8_mend2", when = { profession = "Tailoring" } },
-        { text = "Something else, Jennabink.", next = "BACK" },
+        { text = "I have another question for you, Jennabink.", next = "BACK" },
       },
     },
     w8_mend2 = {
@@ -1122,7 +1122,7 @@ P:NPC {
         { text = "Do the raptors learn to avoid them?", next = "w8_bell2" },
         { text = "A turtle? That's not much of an alarm.", next = "w8_bell2" },
         { text = "I'm an engineer. A spring trigger would be quieter.", next = "w8_bell2", when = { profession = "Engineering" } },
-        { text = "Something else, Fradd.", next = "BACK" },
+        { text = "Let's speak of something else, Fradd.", next = "BACK" },
       },
     },
     w8_bell2 = {
@@ -1279,7 +1279,7 @@ P:NPC {
       choices = {
         { text = "So you sell rather than sew.", next = "w8_silk2" },
         { text = "Your grandmother sounds like a sensible dwarf.", next = "w8_silk2" },
-        { text = "Something else, Wenna.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wenna.", next = "BACK" },
       },
     },
     w8_silk2 = {
@@ -1438,7 +1438,7 @@ P:NPC {
         { text = "Did he come back?", next = "w8_bad2" },
         { text = "You gave a refund? I'm amazed.", next = "w8_bad2" },
         { text = "I brew. That's a mislabelled bottle, Kixxle.", next = "w8_bad2", when = { profession = "Alchemy" } },
-        { text = "Something else, Kixxle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kixxle.", next = "BACK" },
       },
     },
     w8_bad2 = {
@@ -1600,7 +1600,7 @@ P:NPC {
       choices = {
         { text = "Do you ever think of going back?", next = "w8_how2" },
         { text = "That knife's travelled a long way.", next = "w8_how2" },
-        { text = "Something else, Naela.", next = "BACK" },
+        { text = "Let me take this another way, Naela.", next = "BACK" },
       },
     },
     w8_how2 = {
@@ -1754,7 +1754,7 @@ P:NPC {
         { text = "Karl Boran, the hunter?", next = "w8_arch2" },
         { text = "Forty paces in fog? I doubt it.", next = "w8_arch2" },
         { text = "I'm a hunter. I could match that shot.", next = "w8_arch2", when = { class = "HUNTER" } },
-        { text = "Something else, Edwina.", next = "BACK" },
+        { text = "Let's speak of something else, Edwina.", next = "BACK" },
       },
     },
     w8_arch2 = {
@@ -1911,7 +1911,7 @@ P:NPC {
         { text = "What went wrong with the spells?", next = "w8_cast2" },
         { text = "A good merchant is worth more than a bad mage.", next = "w8_cast2" },
         { text = "I'm a mage. I'd say you chose wisely.", next = "w8_cast2", when = { class = "MAGE" } },
-        { text = "Something else, Falkan.", next = "BACK" },
+        { text = "Let's speak of something else, Falkan.", next = "BACK" },
       },
     },
     w8_cast2 = {
@@ -1963,7 +1963,7 @@ P:NPC {
       },
       choices = {
         { text = "Being needed is worth a lot.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Falkan.", next = "BACK" },
+        { text = "I had something else on my mind, Falkan.", next = "BACK" },
       },
     },
     fa_mages = {
@@ -2070,7 +2070,7 @@ P:NPC {
         { text = "Do they break that rule often?", next = "w8_crew2" },
         { text = "A fair rule. Discipline keeps a ship afloat.", next = "w8_crew2" },
         { text = "I'm from Kul Tiras stock. You run a tight ship.", next = "w8_crew2", when = { race = "Human" } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },
     w8_crew2 = {
@@ -2139,7 +2139,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find Valstag Ironjaw.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     crossing = {
@@ -2223,7 +2223,7 @@ P:NPC {
       choices = {
         { text = "Did he ever come back?", next = "w8_bye2" },
         { text = "That was kind of you.", next = "w8_bye2" },
-        { text = "Something else, Adam.", next = "BACK" },
+        { text = "Let me take this another way, Adam.", next = "BACK" },
       },
     },
     w8_bye2 = {
@@ -2371,7 +2371,7 @@ P:NPC {
       choices = {
         { text = "The elves drink ale?", next = "w8_out2" },
         { text = "Fair trade, steel for cloth.", next = "w8_out2" },
-        { text = "Something else, Don.", next = "BACK" },
+        { text = "Can we turn to something else, Don?", next = "BACK" },
       },
     },
     w8_out2 = {
@@ -2521,7 +2521,7 @@ P:NPC {
         { text = "I'll remember the pump, then.", next = "w8_best2" },
         { text = "So the floodgate wasn't your only work?", next = "w8_best2" },
         { text = "I'm an engineer. The quiet work is the real work.", next = "w8_best2", when = { profession = "Engineering" } },
-        { text = "Something else, Hargin.", next = "BACK" },
+        { text = "Can we turn to something else, Hargin?", next = "BACK" },
       },
     },
     w8_best2 = {
@@ -2590,7 +2590,7 @@ P:NPC {
       },
       choices = {
         { text = "Then don't tell him, but keep him close.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Hargin.", next = "BACK" },
+        { text = "Let me ask you about something else, Hargin.", next = "BACK" },
       },
     },
     gate = {
@@ -2674,7 +2674,7 @@ P:NPC {
       choices = {
         { text = "That's a true friend.", next = "w8_free2" },
         { text = "He's a grown dwarf. Let him manage.", next = "w8_free2" },
-        { text = "Something else, Junder.", next = "BACK" },
+        { text = "I had something else on my mind, Junder.", next = "BACK" },
       },
     },
     w8_free2 = {
@@ -2823,7 +2823,7 @@ P:NPC {
       choices = {
         { text = "That's a grim plan.", next = "w8_drag2" },
         { text = "Brave, in its way.", next = "w8_drag2" },
-        { text = "Something else, Murphy.", next = "BACK" },
+        { text = "Let me take this another way, Murphy.", next = "BACK" },
       },
     },
     w8_drag2 = {
@@ -2972,7 +2972,7 @@ P:NPC {
       choices = {
         { text = "Did you ever wonder what it said?", next = "w8_msg2" },
         { text = "The captain trusts you. That counts.", next = "w8_msg2" },
-        { text = "Something else, Timothy.", next = "BACK" },
+        { text = "Let me ask you about something else, Timothy.", next = "BACK" },
       },
     },
     w8_msg2 = {
@@ -3123,7 +3123,7 @@ P:NPC {
         { text = "What did Ardin find?", next = "w8_pot2" },
         { text = "A wet dog? That's a selling point?", next = "w8_pot2" },
         { text = "I'm an alchemist. I'd love that recipe.", next = "w8_pot2", when = { profession = "Alchemy" } },
-        { text = "Something else, Caitlin.", next = "BACK" },
+        { text = "Let's speak of something else, Caitlin.", next = "BACK" },
       },
     },
     w8_pot2 = {
@@ -3195,7 +3195,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll come back with his arms full.", next = "BACK" },
-        { text = "Something else, Caitlin.", next = "BACK" },
+        { text = "Let me take this another way, Caitlin.", next = "BACK" },
       },
     },
     ardin = {

@@ -69,19 +69,19 @@ P:NPC {
     },
     op_dragons_1 = {
       lines = { { id = "op_dragons_r1", text = "The court is gratified to hear it from someone who doesn't sign {g:his|her} letters 'Magistrate'. Write it down, sign it, and I'll send it to the Keep with the rest." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Magistrate.", next = "BACK" } },
     },
     op_dragons_2 = {
       lines = { { id = "op_dragons_r2", text = "The Keep says the same, word for word, in rather finer handwriting. The court notes your view, and the court also notes how many orcs it has buried this year." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Magistrate.", next = "BACK" } },
     },
     op_dragons_3 = {
       lines = { { id = "op_dragons_r3", text = "Spoken like a bailiff, and I mean that kindly. Soldiers first, then, and the truth when someone has time to climb the Spire and ask for it." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Magistrate.", next = "BACK" } },
     },
     op_dragons_4 = {
       lines = { { id = "op_dragons_r4", text = "Grim Batol, yes, I'd forgotten your people saw that firsthand. Then perhaps the question isn't whether dragons serve orcs, but who's holding whose leash this time." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Magistrate?", next = "BACK" } },
     },
     xcl_ubrs = {
       big = true,
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "The Crown will answer in its time, Magistrate. Keep writing.", next = "BACK", reply = "I'll keep writing, then, and keep the court's book open. The Crown has more patience than Lakeshire.", fx = { align = { order = 1 } } },
         { text = "Forget Stormwind. Free swords will serve Lakeshire better.", next = "BACK", reply = "They have so far, I'll admit, and I'll not turn any of them away. But a town still needs a king.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I had something else on my mind, Magistrate.", next = "BACK" },
       },
     },
     sol_nelf = {
@@ -163,7 +163,7 @@ P:NPC {
         { text = "Stormwind's own towns come before any elf's forest.", next = "BACK",
           reply = "The court could not have put it better, and it intends to put it exactly so in its forty-first letter.",
           fx = { align = { order = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Can we turn to something else, Magistrate?", next = "BACK" },
       },
     },
     sol_xnelf = {
@@ -198,7 +198,7 @@ P:NPC {
         { id = "sxf_default", text = "That is precisely what an envoy would say, and the court has heard a great many envoys. Bring the court something it can enter in the record, and it will listen." },
       },
       choices = {
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Can we turn to something else, Magistrate?", next = "BACK" },
         { text = "I'll leave you to your letters.", next = "END" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a decent way to pay it, Magistrate.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "I'd like to talk about something else, Magistrate.", next = "BACK" },
       },
     },
     hu_sol_x = {
@@ -264,7 +264,7 @@ P:NPC {
         { text = "It sounds like a people who never learn.", next = "BACK",
           reply = "The court has had that thought itself, usually around the fortieth letter. It would still rather not hear it from a guest.",
           fx = { align = { order = -1 }, opinion = { humans = "mixed" }, affinity = -1 } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me ask you about something else, Magistrate.", next = "BACK" },
       },
     },
     hello = {
@@ -718,7 +718,7 @@ P:NPC {
         { text = "Why the east wall?", next = "warrior_east" },
         { text = "A town should fight for itself before it begs for soldiers.", next = "BACK", reply = "We are fighting, friend, with farmers and fishermen. We're begging because we've run out of both.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll stand where the Marshal puts me.", next = "BACK", reply = "Good, and he'll put you somewhere useful, which is everywhere. Thank you, warrior.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
     warrior_east = {

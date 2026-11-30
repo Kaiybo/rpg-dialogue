@@ -1906,7 +1906,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Long ago, when the moon was new in the sky, a great beast called Omen was cast into the waters of Elune. Each year we remember that night, and the druids of Moonglade light the sky, and we remember our ancestors too.", fx = { learn = { "lunar_festival" } } } },
       choices = {
         { text = "Who was Omen?", next = "omen" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     omen = {

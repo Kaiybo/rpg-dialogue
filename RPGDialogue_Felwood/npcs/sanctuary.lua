@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight them to protect your work, Eridan.", next = "BACK", reply = "Thank you. The satyrs dig up my seedlings just to watch me plant them again, so you'll be doing me a great kindness.", fx = { align = { honor = 1 } } },
         { text = "I'll fight them for the bounty. The seedlings are your business.", next = "BACK", reply = "Fair enough, the bounty's honestly earned. I'll be glad of you anyway, even if you never look at a single seedling.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Eridan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Eridan.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -349,7 +349,7 @@ P:NPC {
       choices = {
         { text = "I'll trust my own strength. The fel can keep its gifts.", next = "BACK", reply = "Good, and the Earth Mother will be glad of it. I've watched three warriors walk into Jaedenar for that strength, and none came back as themselves.", fx = { align = { light = 1 } } },
         { text = "If that strength beats the Council, maybe it's worth the price.", next = "BACK", reply = "That is what they all say, the first time. Be careful what you pay with.", fx = { align = { light = -1 } } },
-        { text = "Something else, Greta.", next = "BACK" },
+        { text = "Let's speak of something else, Greta.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -415,7 +415,7 @@ P:NPC {
       choices = {
         { text = "Then we plant, and keep planting. The land will answer.", next = "BACK", reply = "Then we'll plant together, and I'll show you which soil still takes a seed. It's less than you'd hope.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Strike at the Shadow Council first. Healing means little while they live.", next = "BACK", reply = "That's what the warriors say, and they're not wrong. But someone has to plant behind them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Greta.", next = "BACK" },
+        { text = "I'd like to talk about something else, Greta.", next = "BACK" },
       },
     },
     hello = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Then I'll follow your lead and guard the menders.", next = "BACK", reply = "Thank you, and the menders will sleep better for it. They've been jumping at every snapped twig for weeks.", fx = { align = { order = 1 } } },
         { text = "I'll fight where I please. The menders can keep up.", next = "BACK", reply = "They'll try, but please don't leave them too far behind. The plants fight back.", fx = { align = { order = -1 } } },
-        { text = "Something else, Maybess.", next = "BACK" },
+        { text = "Can we turn to something else, Maybess?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -630,7 +630,7 @@ P:NPC {
       choices = {
         { text = "Slow and careful, then. I'll tend each grove properly.", next = "BACK", reply = "Thank you, and the groves will remember you, I think. I'll mark the first one for you on my map.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We haven't time to go slowly. The corruption is spreading.", next = "BACK", reply = "It is, and I feel it every day. But hurried cleansing doesn't take, and then we've wasted the water.", fx = { align = { order = -1 } } },
-        { text = "Something else, Maybess.", next = "BACK" },
+        { text = "Let me take this another way, Maybess.", next = "BACK" },
       },
     },
     hello = {
@@ -928,7 +928,7 @@ P:NPC {
       choices = {
         { text = "Then we'll be stubborn together. Felwood will be green again.", next = "BACK", reply = "Together, then, and I'll be glad of every patch we take back. I keep a tally, if you'd like to see it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some ground is too far gone. Wall it off and save the rest.", next = "BACK", reply = "Some ground, perhaps, but walls are how the elves lost this forest in the first place. I'd rather try.", fx = { align = { light = -1 } } },
-        { text = "Something else, Arathandris.", next = "BACK" },
+        { text = "Let's speak of something else, Arathandris.", next = "BACK" },
       },
     },
     hello = {

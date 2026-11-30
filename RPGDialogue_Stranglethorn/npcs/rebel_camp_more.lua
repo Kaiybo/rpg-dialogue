@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "And which would you rather have beside you?", next = "w8_best2" },
         { text = "You can't measure a soldier with a ledger.", next = "w8_best2" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     w8_best2 = {
@@ -64,7 +64,7 @@ P:NPC {
       lines = {
         { id = "dd_seth_k2a", text = "I'll write that down in the margin, and Doren can decide, because that's his job and not mine. But I'll sleep better tonight knowing the man at the top of it is gone." },
       },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Corporal.", next = "BACK" } },
     },
 
     hello = {
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "le_default", text = "Because the Colonel kept none, at the end, and men started disappearing without anyone knowing when. When we walked away from Kurzen I swore that every soldier in this camp would have his name written down, so that if he goes missing, somebody knows the hour." } },
       choices = {
         { text = "The Colonel kept no records?", next = "kurzen_records" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     kurzen_records = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "You can read Kurzen's drums?", next = "w8_watch2" },
         { text = "That's a useful skill for a sentry.", next = "w8_watch2" },
-        { text = "Something else, Merle.", next = "BACK" },
+        { text = "I have another question for you, Merle.", next = "BACK" },
       },
     },
     w8_watch2 = {
@@ -407,7 +407,7 @@ P:NPC {
       lines = { { id = "x7_raid2_l", text = "I found the nails a month later, hammered into a troll idol by the river, every one of them, in a spiral. As for the biscuit, they left two sacks of it at the edge of the camp the next week, and I like to think they'd tried it." } },
       choices = {
         { text = "Even trolls won't eat Stormwind biscuit.", next = "BACK", reply = "Now you know why the men are so thin, {class}." },
-        { text = "Something else, Bluth.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bluth.", next = "BACK" },
       },
     },
     x7_home = {
@@ -425,7 +425,7 @@ P:NPC {
       lines = { { id = "x7_home2_l", text = "Some days. I've a sister in Goldshire who thinks I'm a hero or a deserter, depending on her mood. When the Colonel's finished, the Lieutenant says we'll all march home together, and I'll show her which." } },
       choices = {
         { text = "You'll be a hero, Bluth.", next = "BACK", reply = "From your mouth to the Light's ear. I'd settle for not being thin." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     w8_bb = {
@@ -434,7 +434,7 @@ P:NPC {
         { text = "Why not trade with Nesingwary's camp instead?", next = "w8_bb2" },
         { text = "The goblins are bleeding you dry.", next = "w8_bb2" },
         { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2", when = { class = "PRIEST" } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },
     },
     w8_bb2 = {

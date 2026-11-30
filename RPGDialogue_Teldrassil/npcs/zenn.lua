@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "You're lying to me.", next = "business_lie" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     business_lie = {

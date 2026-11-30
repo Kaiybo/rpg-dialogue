@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "v_default", text = "Stonemaul village sat in the south, with dry stone and good hunting and ogres who were proud. Then the black dragons came down out of the bog, and fire came with them, and now Tharg's home is ruins full of dragon whelps." } },
       choices = {
         { text = "Somebody must have driven you out.", next = "village_who" },
-        { text = "Something else, Tharg.", next = "BACK" },
+        { text = "Let's speak of something else, Tharg.", next = "BACK" },
       },
     },
     village_who = {
@@ -163,7 +163,7 @@ P:NPC {
     },
     overlord_end = {
       lines = { { id = "oe_default", text = "Tharg is old and slow and his leg is bad, so nobody will make Tharg Overlord. But if Tharg was Overlord, the ogres would fight, because ogres should fight and ogres are not good at running." } },
-      choices = { { text = "Something else, Tharg.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Tharg.", next = "BACK" } },
     },
     rexxar = {
       lines = { { id = "r_default", text = "Tharg was there, yes, when the half-ogre came with his bear and asked the Stonemaul to help the Horde. Kor'gall was chief then, and Kor'gall said no, so Rexxar fought him, and Kor'gall did not get up." } },
@@ -198,7 +198,7 @@ P:NPC {
     },
     after_end = {
       lines = { { id = "ae_default", text = "Then Tharg will see it again, whole or broken, before Tharg dies. You helped make that true, little one, and Tharg will not forget." } },
-      choices = { { text = "Something else, Tharg.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Tharg?", next = "BACK" } },
     },
   },
 

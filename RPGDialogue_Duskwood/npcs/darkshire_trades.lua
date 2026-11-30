@@ -37,7 +37,7 @@ P:NPC {
       choices = {
         { text = "Then it walks. Your birds know best.", next = "BACK", reply = "Thank you, truly, and the birds will thank you by not screaming. There's a decent road east, if you keep to it.", fx = { align = { order = 1 } } },
         { text = "Your birds will learn to carry what I tell them.", next = "BACK", reply = "They'll learn to drop you over Stranglethorn, more like. You're welcome to try, but I won't be cleaning up afterward.", fx = { align = { order = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "I had something else on my mind, Felicia.", next = "BACK" },
       },
     },
     xmage = {
@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "I'll sit still and keep my hands in my lap.", next = "BACK", reply = "Good, and they'll carry you smooth as a summer breeze. I wish more of your lot listened.", fx = { align = { order = 1 } } },
         { text = "If the bird balks, I'll make my own way.", next = "BACK", reply = "Suit yourself, though the road through Duskwood is longer and darker than the sky. The roost will be here if you change your mind.", fx = { align = { order = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Felicia.", next = "BACK" },
       },
     },
     xrogue = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Then perhaps the Commander should hear about them.", next = "BACK", reply = "Maybe she should, and maybe I'll mention it next time she's by. I just keep the birds; she keeps the town.", fx = { align = { order = 1 } } },
         { text = "Best you keep not asking, Felicia.", next = "BACK", reply = "I'll keep not asking, then, as long as nobody gives me a reason to. The birds might tell me anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "Let's speak of something else, Felicia.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk to the fight and spare your birds.", next = "BACK", reply = "That's kind of you, and the birds would thank you if they could. Most riders don't think of them at all.", fx = { align = { honor = 1 } } },
         { text = "A mount's a mount. It should carry me where I need.", next = "BACK", reply = "Carry you, yes, into a fight, no. If you want a war beast, find one somewhere else.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "Can we turn to something else, Felicia?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt the wolves near the roost so the birds can rest.", next = "BACK", reply = "Would you? Then I'll sleep through a night for once, and so will they. Thank you.", fx = { align = { honor = 1 } } },
         { text = "Your birds will toughen up. Mine did.", next = "BACK", reply = "Maybe yours did, but mine are hill birds, and this wood isn't natural. Patience, not toughness.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "Let me take this another way, Felicia.", next = "BACK" },
       },
     },
     xapriest = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "That's a kindness, Felicia. The dead deserve to go home.", next = "BACK", reply = "It is, and the families write back sometimes, which is more than Stormwind does. Thank you for understanding.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bury them here. The living need those birds more.", next = "BACK", reply = "That's practical, I suppose, and a few families would agree with you. But I'll not refuse a mother her son.", fx = { align = { light = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "Let's speak of something else, Felicia.", next = "BACK" },
       },
     },
     xapala = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Keep sending them. Stormwind must answer in time.", next = "BACK", reply = "I will, as long as Lord Ebonlocke asks. The birds don't mind the flight, only the empty return.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stop asking Stormwind. Darkshire must save itself.", next = "BACK", reply = "Maybe it must, though I don't know what with. I'll keep flying the letters, all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "Let me take this another way, Felicia.", next = "BACK" },
       },
     },
     xdruid = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Fair. If I ever go that far, come and find me.", next = "BACK", reply = "That's an honest answer, and I'll hold you to it. Buy what you need, and keep your hands clean.", fx = { align = { light = 1 } } },
         { text = "Morbent Fel had power, Gavin. Don't pretend otherwise.", next = "BACK", reply = "Aye, he did, and look what it bought him: a hill full of dead and the whole Watch after his head. Power's no excuse.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },
     },
     xmage = {
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "Then I'll buy the dagger, Gavin, and learn to use it.", next = "BACK", reply = "Then you'll be the first mage who listened the first time. Keep it close, and keep it sharp.", fx = { align = { order = 1 } } },
         { text = "If my spells run out, a dagger won't save me.", next = "BACK", reply = "It might, if you stop laughing long enough to draw it. The one from Stormwind learned that.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "Let's speak of something else, Gavin.", next = "BACK" },
       },
     },
     xrogue = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Then you'll come back, which is more than the last one did. The knee, remember.", fx = { align = { honor = 1 } } },
         { text = "The back has always served me, Gavin.", next = "BACK", reply = "It has, I'm sure, against men. Worgen are another matter, and I'll say a word at your grave.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "An axe, then. Practical over pretty, every time.", next = "BACK", reply = "That's the spirit, and the axe will thank you. Ugly and alive, that's Duskwood's creed.", fx = { align = { order = 1 } } },
         { text = "I'll keep my sword. Skill wins more than weight.", next = "BACK", reply = "Skill wins, sometimes, until the ghoul keeps coming. Keep it sharp, at least.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "Can we turn to something else, Gavin?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -261,7 +261,7 @@ P:NPC {
       choices = {
         { text = "One good knife, well kept. That's all a hunter needs.", next = "BACK", reply = "That's a hunter talking, and one who's been at arm's length before. I'll pick you a good one.", fx = { align = { order = 1 } } },
         { text = "I'll take three. You never know which one you'll lose.", next = "BACK", reply = "Three, and you'll still lose one, I'd wager. Wise choice, all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "I have another question for you, Gavin.", next = "BACK" },
       },
     },
     xapriest = {
@@ -270,7 +270,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for the ones who don't come back.", next = "BACK", reply = "That's kind, priest, and Light knows they need it. I'll keep sharpening for the living.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Good blades can't save careless fighters, Gavin.", next = "BACK", reply = "No, they can't, and that's what keeps me up at night. A good blade is only half of it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "Let's speak of something else, Gavin.", next = "BACK" },
       },
     },
     xapala = {
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "Arm the Watch first. I'll make do with what I carry.", next = "BACK", reply = "That's generous, and the Watch will need every mace I can make. I'll remember you said it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sell me your best one. My work matters more.", next = "BACK", reply = "Your work, eh? I'll sell you one, but don't come telling me you're worth more than a watcher.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gavin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },
     },
     xdruid = {

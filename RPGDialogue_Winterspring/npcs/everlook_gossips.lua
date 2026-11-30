@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Put me down for Umi. She started it.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "I'll pass. Somebody's going to get hurt.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else, Harlo.", next = "BACK" },
+        { text = "I had something else on my mind, Harlo.", next = "BACK" },
       },
     },
     hello = {
@@ -286,7 +286,7 @@ P:NPC {
       choices = {
         { text = "Leave Seril be. Some men need their silence.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Keep asking. People need someone to pry them open.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Meggi.", next = "BACK" },
+        { text = "Let me ask you about something else, Meggi.", next = "BACK" },
       },
     },
     hello = {

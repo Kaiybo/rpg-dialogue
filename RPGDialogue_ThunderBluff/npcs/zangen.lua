@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "The old ways must be kept, whatever the cost.", next = "BACK", reply = "You speak like my grandmother, who kept the fire burning through three hard winters. Only take care the cost is not paid by the young, who never chose it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "People change. Let them find new ways.", next = "BACK", reply = "Perhaps they will, and the Earth Mother is patient with change. But a new trail is still walked on old ground, and I would have them remember that much.", fx = { align = { order = -1 } } },
-        { text = "Something else, Zangen.", next = "BACK" },
+        { text = "I had something else on my mind, Zangen.", next = "BACK" },
       },
     },
     artifact = {

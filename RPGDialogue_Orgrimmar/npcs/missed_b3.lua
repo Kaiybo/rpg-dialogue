@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "Isn't the river dangerous?", next = "w2river2" },
         { text = "I'd rather fish somewhere quiet, like this pond.", next = "w2river2" },
-        { text = "Something else, Shankys.", next = "BACK" },
+        { text = "I have another question for you, Shankys.", next = "BACK" },
       },
     },
     w2river2 = {
@@ -232,7 +232,7 @@ P:NPC {
       choices = {
         { text = "Does Zas'Tysh help with the feeding?", next = "w2feed2" },
         { text = "So the snakes eat your other charges?", next = "w2feed2" },
-        { text = "Something else, Tharl.", next = "BACK" },
+        { text = "Let me take this another way, Tharl.", next = "BACK" },
       },
     },
     w2feed2 = {
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "What does Tharl think of the names?", next = "w2names2" },
         { text = "Naming a roach after Doomhammer seems unwise.", next = "w2names2" },
-        { text = "Something else, Zas'Tysh.", next = "BACK" },
+        { text = "Can we turn to something else, Zas'Tysh?", next = "BACK" },
       },
     },
     w2names2 = {
@@ -515,7 +515,7 @@ P:NPC {
       choices = {
         { text = "Do they take no for an answer?", next = "w2venom2" },
         { text = "Venom fetches a good price, though.", next = "w2venom2" },
-        { text = "Something else, Xan'tish.", next = "BACK" },
+        { text = "Let me take this another way, Xan'tish.", next = "BACK" },
       },
     },
     w2venom2 = {
@@ -534,7 +534,7 @@ P:NPC {
       lines = { { id = "xt_orcs2_l", text = "I let de brown one sleep on de bench outside Zayus's hut, and after a while dey forget to be afraid of her. One old grunt even feeds her now, mon, and he pretends he's only droppin' his supper by accident." } },
       choices = {
         { text = "That's a gentle way to teach.", next = "BACK" },
-        { text = "Something else, Xan'tish.", next = "BACK" },
+        { text = "Let me ask you about something else, Xan'tish.", next = "BACK" },
       },
     },
     xt_where = {
@@ -680,7 +680,7 @@ P:NPC {
       choices = {
         { text = "Have you ever seen anything up there?", next = "w2night2" },
         { text = "Nothing could climb those cliffs.", next = "w2night2" },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "I have another question for you, scout.", next = "BACK" },
       },
     },
     w2night2 = {
@@ -841,7 +841,7 @@ P:NPC {
       choices = {
         { text = "Did you arrest him?", next = "w2odd2" },
         { text = "Five silver for a smiling face is a fair joke.", next = "w2odd2" },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "I had something else on my mind, scout.", next = "BACK" },
       },
     },
     w2odd2 = {
@@ -962,7 +962,7 @@ P:NPC {
       choices = {
         { text = "Which of those is the worst threat?", next = "w2barrens2" },
         { text = "That sounds like too many enemies for one plain.", next = "w2barrens2" },
-        { text = "Something else, Warcaller.", next = "BACK" },
+        { text = "Let me take this another way, Warcaller.", next = "BACK" },
       },
     },
     w2barrens2 = {

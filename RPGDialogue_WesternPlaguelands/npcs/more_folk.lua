@@ -891,7 +891,7 @@ P:NPC {
       lines = { { id = "mff2_1", text = "Years? Ach, ye've been listening to the fishermen, and they'd tell ye the lake was full of mermaids. The boatman's slow, that's all, and so is the post, and so is everything on this island since the sickness came to the big house." } },
       choices = {
         { text = "Slow. Aye, I'll grant you that.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     mf_iron = {

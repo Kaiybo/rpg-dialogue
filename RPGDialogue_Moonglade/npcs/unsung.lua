@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "A disciplined warrior rests when there's time. I'll sit a while.", next = "BACK", reply = "Then sit, and I'll fetch you a cup of water from the spring. The grove will keep watch while you rest.", fx = { align = { order = 1 } } },
         { text = "Sitting still makes me restless. I'll be on my way.", next = "BACK", reply = "I understand, and I won't keep you, but the bench will be here when you're ready for it. Go carefully.", fx = { align = { order = -1 } } },
-        { text = "Something else, Daeolyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Daeolyn.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Moonglade should stay hidden. The fewer strangers, the safer.", next = "BACK", reply = "There's sense in that, and the Keeper keeps it hidden for good reason. Still, I like a new face now and then.", fx = { align = { order = 1 } } },
         { text = "Let strangers come. Moonglade could teach them a great deal.", next = "BACK", reply = "I think so too, and I'm glad to hear a druid say it. A little peace could go a long way out there.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Daeolyn.", next = "BACK" },
+        { text = "I had something else on my mind, Daeolyn.", next = "BACK" },
       },
     },
     hello = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk gently here. A warrior can be careful.", next = "BACK", reply = "Then you'll find the herbs grow a little greener behind you. I'll watch for it, and tell you if they do.", fx = { align = { order = 1 } } },
         { text = "Plants are plants. I'll walk where I like.", next = "BACK", reply = "Of course, and they'll grow back, as they always do. But I'll walk behind you and straighten them, if you don't mind.", fx = { align = { order = -1 } } },
-        { text = "Something else, Malvor.", next = "BACK" },
+        { text = "I have another question for you, Malvor.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "Sell what heals. Hoarding medicine helps no one.", next = "BACK", reply = "You may be right, and I'll think on it again this season. I hate to keep healing from anyone who needs it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep the rarest ones here. Some things shouldn't leave the glade.", next = "BACK", reply = "That's what I lean toward too, most nights. The Dream gave them to us, and I'd not see them scattered carelessly.", fx = { align = { order = 1 } } },
-        { text = "Something else, Malvor.", next = "BACK" },
+        { text = "Let's speak of something else, Malvor.", next = "BACK" },
       },
     },
     hello = {
@@ -452,7 +452,7 @@ P:NPC {
       choices = {
         { text = "A warrior closes the distance and faces the enemy. No bow.", next = "BACK", reply = "Brave, and I'll admire it from here, warrior. Only don't come crying to me with your eyebrows burnt off.", fx = { align = { honor = 1 } } },
         { text = "A bow from cover suits me fine. Let them come to me.", next = "BACK", reply = "Good, then you've learned something already. The satyrs will curse you from the treetops, and you can smile and nock another.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Narianna.", next = "BACK" },
+        { text = "Let me take this another way, Narianna.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -512,7 +512,7 @@ P:NPC {
       choices = {
         { text = "A druid should fight with the land's gifts, not with bows.", next = "BACK", reply = "That's the Circle's view, and I've heard it from wiser druids than you. But the satyrs don't care about the land's gifts.", fx = { align = { order = 1 } } },
         { text = "Use whatever keeps you alive. The satyrs won't fight fair.", next = "BACK", reply = "Exactly, and that's why I keep the shop open. Take the yew; it's light enough for a cat to carry, if you ever wonder.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Narianna.", next = "BACK" },
+        { text = "I had something else on my mind, Narianna.", next = "BACK" },
       },
     },
     hello = {
@@ -890,7 +890,7 @@ P:NPC {
       choices = {
         { text = "Bread can make peace.", next = "BACK", fx = { align = { order = 1 } }, reply = "Bread and a quiet host. I like to think the Keeper helps a little." },
         { text = "They should have settled it outside.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then they would have been carried out, and not written letters." },
-        { text = "Something else, Dargon.", next = "BACK" },
+        { text = "Let's speak of something else, Dargon.", next = "BACK" },
       },
     },
   },

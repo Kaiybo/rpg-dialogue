@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "Tell him, Cavindra. He'd rather grieve than not know.", next = "BACK", reply = "You may be right, and I've written the letter a dozen times and burned it every time. Perhaps the thirteenth will reach him.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Wait until Celebras is free. Then send him good news.", next = "BACK", reply = "That's what I've told myself, and it's a comfort to hear someone else say it. Help me make it true, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Cavindra.", next = "BACK" },
+        { text = "Let me ask you about something else, Cavindra.", next = "BACK" },
       },
     },
     hello = {

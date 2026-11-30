@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "They'll hear you one day.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Warden.", next = "BACK" },
+        { text = "Let's speak of something else, Warden.", next = "BACK" },
       },
     },
   },

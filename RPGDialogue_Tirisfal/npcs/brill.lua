@@ -78,15 +78,15 @@ P:NPC {
     },
     op_horde_r1 = {
       lines = { { id = "ophd_r1", text = "That's the answer the Dark Lady likes to hear, and I'll not say she's wrong. Hold the line, and they'll go on holding it with us." } },
-      choices = { { text = "Something else, Executor.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Executor.", next = "BACK" } },
     },
     op_horde_r2 = {
       lines = { { id = "ophd_r2", text = "Hard words, but I've thought them myself on a long night's watch. Keep them in Brill and out of Orgrimmar, and we'll get along." } },
-      choices = { { text = "Something else, Executor.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Executor.", next = "BACK" } },
     },
     op_horde_r3 = {
       lines = { { id = "ophd_r3", text = "Then keep it here in Tirisfal, where the Crusade can see it. I judge allies by where they stand when the arrows start to fly." } },
-      choices = { { text = "Something else, Executor.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Executor.", next = "BACK" } },
     },
     xcl_sm = {
       big = true,
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Are all humans the Crusade, though?", next = "hu_zygand_2" },
         { text = "What about the humans who aren't Scarlet?", next = "hu_zygand_2" },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "Can we turn to something else, Executor?", next = "BACK" },
       },
     },
     hu_zygand_2 = {
@@ -150,7 +150,7 @@ P:NPC {
         { text = "Fight the Crusade, Executor, but spare the ones who surrender.", next = "BACK",
           reply = "Spare them, so they can tell the monastery how many of us hold Brill? Your conscience is noted, and so is the cost of it.",
           fx = { affinity = -1, align = { honor = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "Let me ask you about something else, Executor.", next = "BACK" },
       },
     },
     hello = {
@@ -262,7 +262,7 @@ P:NPC {
         { text = "Then they share the blame for Lordaeron.", next = "BACK",
           reply = "They do, in my ledger, and the Dark Lady keeps a longer one than mine. Remember that if a Sentinel ever tells you how much the kaldorei have suffered.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { night_elves = "hate" } } },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "Can we turn to something else, Executor?", next = "BACK" },
       },
     },
     ne_zygand_knew = {
@@ -276,7 +276,7 @@ P:NPC {
         { text = "Blame them all. The living owe us for Lordaeron.", next = "BACK",
           reply = "They do, every one of them, and don't let anyone tell you the dead have short memories. We have nothing else left to keep.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "I had something else on my mind, Executor.", next = "BACK" },
       },
     },
     crusade = {
@@ -506,7 +506,7 @@ P:NPC {
       choices = {
         { text = "Every Scarlet I kill is a debt paid. I want nothing for it.", next = "BACK", reply = "A rare sentiment, and an inexpensive one, which I appreciate. Go and pay a few more debts, then.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Next time I'll want more than a line in your ledger.", next = "BACK", reply = "Everyone does, eventually. Bring me a captain's head and we'll discuss what the town can afford, which is very little.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Magistrate.", next = "BACK" },
+        { text = "Let's speak of something else, Magistrate.", next = "BACK" },
       },
     },
 
@@ -524,15 +524,15 @@ P:NPC {
     },
     op_humans_r1 = {
       lines = { { id = "ophu_r1", text = "Kindly, yes, and in the town ledgers, where I've kept every one of their names. Remembering is cheap, and forgetting costs more than people think." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Magistrate.", next = "BACK" } },
     },
     op_humans_r2 = {
       lines = { { id = "ophu_r2", text = "I'd not put it so bluntly in front of Innkeeper Renee, but the deed to the town hall does carry my seal now, and not theirs." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Magistrate.", next = "BACK" } },
     },
     op_humans_r3 = {
       lines = { { id = "ophu_r3", text = "Few of us do, and I've stopped asking it of my clerks, because the answers slow the paperwork. You're a citizen of Brill, and for now that will have to serve." } },
-      choices = { { text = "Something else, Magistrate.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Magistrate.", next = "BACK" } },
     },
     xfpala = {
       big = true,
@@ -718,7 +718,7 @@ P:NPC {
       lines = { { id = "dd_doom_default", text = "On its own, very little; it is a weed, and a foul one. But it grows thickest where the plague soaked deepest into the soil, and a careful apothecary learns a great deal from what the land remembers." } },
       choices = {
         { text = "So the ground itself still carries the plague.", next = "dd_doom2" },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let me ask you about something else, Apothecary.", next = "BACK" },
       },
     },
     dd_doom2 = {
@@ -744,15 +744,15 @@ P:NPC {
     },
     op_new_plague_r1 = {
       lines = { { id = "opnp_r1", text = "We do, and that's why we're the only ones who could make it properly. I'll note your concern, and then I'll go on working." } },
-      choices = { { text = "Something else, Apothecary.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Apothecary?", next = "BACK" } },
     },
     op_new_plague_r2 = {
       lines = { { id = "opnp_r2", text = "Faster, you say, as though the Scourge waited on my kettle! But I'll take the encouragement, since it's rarer than nightshade in Brill." } },
-      choices = { { text = "Something else, Apothecary.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Apothecary.", next = "BACK" } },
     },
     op_new_plague_r3 = {
       lines = { { id = "opnp_r3", text = "If, yes. Everything in my trade rests on an if, and I'm very good at the ifs, so you may rest easy, or as easy as anyone rests in Brill." } },
-      choices = { { text = "Something else, Apothecary.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Apothecary.", next = "BACK" } },
     },
     xfpala = {
       big = true,
@@ -791,7 +791,7 @@ P:NPC {
       choices = {
         { text = "That's cold, even for the Society.", next = "hu_johaan_2" },
         { text = "Do you remember your old patients?", next = "hu_johaan_2" },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let me ask you about something else, Apothecary.", next = "BACK" },
       },
     },
     hu_johaan_2 = {
@@ -807,7 +807,7 @@ P:NPC {
         { text = "You failed your patients once. Don't make them your subjects now.", next = "BACK",
           reply = "Ah, a conscience, and a sharp one. I'll let it sit in the jar beside the others; I find they keep remarkably well in the dark.",
           fx = { align = { order = 1 }, opinion = { humans = "kin" } } },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let me take this another way, Apothecary.", next = "BACK" },
       },
     },
     hello = {
@@ -1163,7 +1163,7 @@ P:NPC {
       choices = {
         { text = "Somebody had to do it. Better a stranger than a neighbour.", next = "BACK", reply = "That's kindly put, and I think he knows it, somewhere under all the sulking. Leave him be for a day or two.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Sentiment is a living habit. He ought to let it go.", next = "BACK", reply = "Perhaps, dear, but I still order tea I can't taste. We all keep a habit or two from before.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gretchen.", next = "BACK" },
+        { text = "Let's speak of something else, Gretchen.", next = "BACK" },
       },
     },
 
@@ -1353,7 +1353,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve their rest, whatever they are now.", next = "BACK", reply = "That's a soft thing to say in Brill, love, and I'll not tell anyone you said it. Come back when you want a quiet corner.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I did it for Zygand's bounty. Kindness didn't come into it.", next = "BACK", reply = "Well, the gravediggers needn't know that, and I won't spoil their evening by telling them. Coin's honest enough, I suppose.", fx = { align = { light = -1 } } },
-        { text = "Something else, Renee.", next = "BACK" },
+        { text = "I have another question for you, Renee.", next = "BACK" },
       },
     },
 
@@ -1402,15 +1402,15 @@ P:NPC {
     },
     op_sylvanas_r1 = {
       lines = { { id = "opsy_r1", text = "So would most of my guests, and some of them already have. I only hope she remembers which of them came back." } },
-      choices = { { text = "Something else, Renee.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Renee.", next = "BACK" } },
     },
     op_sylvanas_r2 = {
       lines = { { id = "opsy_r2", text = "Hush, love, the Deathguard drink here. I'll not say you're wrong, mind; I'll only say it quietly." } },
-      choices = { { text = "Something else, Renee.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Renee.", next = "BACK" } },
     },
     op_sylvanas_r3 = {
       lines = { { id = "opsy_r3", text = "She frightens her own too, sometimes, but fear's a poor reason to stop listening. Sit by the fire a while; nothing's quite so frightening by the fire." } },
-      choices = { { text = "Something else, Renee.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Renee.", next = "BACK" } },
     },
     xfpala = {
       big = true,
@@ -1440,7 +1440,7 @@ P:NPC {
       choices = {
         { text = "How did you come to leave?", next = "hu_renee_2" },
         { text = "Do you hate them now?", next = "hu_renee_2" },
-        { text = "Something else, Renee.", next = "BACK" },
+        { text = "I have another question for you, Renee.", next = "BACK" },
       },
     },
     hu_renee_2 = {
@@ -1456,7 +1456,7 @@ P:NPC {
         { text = "Fear doesn't excuse burning people. The Crusade should pay.", next = "BACK",
           reply = "It doesn't excuse it, and I paid for mine, and I'm still paying. Only I'd ask you not to drink to it at my bar, because some debts aren't for toasting.",
           fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
-        { text = "Something else, Renee.", next = "BACK" },
+        { text = "Let me take this another way, Renee.", next = "BACK" },
       },
     },
     hello = {

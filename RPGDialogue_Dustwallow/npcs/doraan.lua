@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "x7_eat2_l", text = "They think a great many things, and none of them are true, which I find restful. As for the crocolisks, I lie very still, and the marsh does the rest; patience is a better hunter than teeth." } },
       choices = {
         { text = "Patience is a good hunter. I'll remember.", next = "BACK", reply = "Few of your kind do. That is why you are always so hungry." },
-        { text = "Something else, Doraan.", next = "BACK" },
+        { text = "Let me take this another way, Doraan.", next = "BACK" },
       },
     },
     x7_beauty = {

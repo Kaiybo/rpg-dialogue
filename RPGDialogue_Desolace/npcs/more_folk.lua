@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "The stone sings?", next = "w7_notes2" },
         { text = "You're keeping something from me.", next = "w7_notes3" },
-        { text = "Something else, Willow.", next = "BACK" },
+        { text = "I had something else on my mind, Willow.", next = "BACK" },
       },
     },
     w7_notes2 = {
@@ -378,7 +378,7 @@ P:NPC {
       choices = {
         { text = "Would you sing one for me?", next = "w7_song2" },
         { text = "Singing to animals seems a waste of breath.", next = "w7_song3" },
-        { text = "Something else, Aboda.", next = "BACK" },
+        { text = "Let me ask you about something else, Aboda.", next = "BACK" },
       },
     },
     w7_song2 = {
@@ -563,7 +563,7 @@ P:NPC {
       choices = {
         { text = "Longer than a wind rider? Really?", next = "w7_lost2" },
         { text = "Every fisher has a story like that.", next = "w7_lost3" },
-        { text = "Something else, Lui'Mala.", next = "BACK" },
+        { text = "Let me take this another way, Lui'Mala.", next = "BACK" },
       },
     },
     w7_lost2 = {
@@ -743,7 +743,7 @@ P:NPC {
       choices = {
         { text = "Where does the salt come from?", next = "w7_salt2" },
         { text = "Seems like a lot of fuss for leather.", next = "w7_salt3" },
-        { text = "Something else, Malux.", next = "BACK" },
+        { text = "I'd like to talk about something else, Malux.", next = "BACK" },
       },
     },
     w7_salt2 = {
@@ -918,7 +918,7 @@ P:NPC {
       choices = {
         { text = "Has one ever broken?", next = "w7_wood2" },
         { text = "I'd use bone, if wood's so dear.", next = "w7_wood3" },
-        { text = "Something else, Muuran.", next = "BACK" },
+        { text = "I have another question for you, Muuran.", next = "BACK" },
       },
     },
     w7_wood2 = {
@@ -1099,7 +1099,7 @@ P:NPC {
       choices = {
         { text = "Do you mean to go back to that shop?", next = "w7_mail2" },
         { text = "Your sister sounds practical.", next = "w7_mail3" },
-        { text = "Something else, Maxton.", next = "BACK" },
+        { text = "I had something else on my mind, Maxton.", next = "BACK" },
       },
     },
     w7_mail2 = {
@@ -1285,7 +1285,7 @@ P:NPC {
       choices = {
         { text = "Is it safe up there?", next = "w7_quiet2" },
         { text = "You need the quiet more than the beasts do.", next = "w7_quiet3" },
-        { text = "Something else, Shelgrayn.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shelgrayn.", next = "BACK" },
       },
     },
     w7_quiet2 = {
@@ -1469,7 +1469,7 @@ P:NPC {
       choices = {
         { text = "What happened with the sorceress?", next = "w7_door2" },
         { text = "You sound almost fond of them.", next = "w7_door3" },
-        { text = "Something else, Azore.", next = "BACK" },
+        { text = "Let me take this another way, Azore.", next = "BACK" },
       },
     },
     w7_door2 = {
@@ -1657,7 +1657,7 @@ P:NPC {
       choices = {
         { text = "Do you two ever do business together?", next = "w7_rival2" },
         { text = "Sounds like he's eating your lunch.", next = "w7_rival3" },
-        { text = "Something else, Hornizz.", next = "BACK" },
+        { text = "Let me take this another way, Hornizz.", next = "BACK" },
       },
     },
     w7_rival2 = {
@@ -1836,7 +1836,7 @@ P:NPC {
       choices = {
         { text = "Do the trolls know what's in the crates?", next = "w7_ship2" },
         { text = "Lying on the manifest? That's risky.", next = "w7_ship3" },
-        { text = "Something else, Bibbly.", next = "BACK" },
+        { text = "Let's speak of something else, Bibbly.", next = "BACK" },
       },
     },
     w7_ship2 = {
@@ -2006,7 +2006,7 @@ P:NPC {
       choices = {
         { text = "Why use bone instead of steel?", next = "w7_tools2" },
         { text = "Metal needles would last longer.", next = "w7_tools3" },
-        { text = "Something else, Narv.", next = "BACK" },
+        { text = "Can we turn to something else, Narv?", next = "BACK" },
       },
     },
     w7_tools2 = {
@@ -2186,7 +2186,7 @@ P:NPC {
       choices = {
         { text = "What did you do with them?", next = "w7_odd2" },
         { text = "You should have told him no.", next = "w7_odd3" },
-        { text = "Something else, Lah'Mawhani.", next = "BACK" },
+        { text = "Let me ask you about something else, Lah'Mawhani.", next = "BACK" },
       },
     },
     w7_odd2 = {
@@ -2358,7 +2358,7 @@ P:NPC {
       choices = {
         { text = "The net knot, then.", next = "w7_knot2" },
         { text = "Charms are just thread and wishful thinking.", next = "w7_knot3" },
-        { text = "Something else, Mai'Lahii.", next = "BACK" },
+        { text = "Let me take this another way, Mai'Lahii.", next = "BACK" },
       },
     },
     w7_knot2 = {
@@ -2532,7 +2532,7 @@ P:NPC {
       choices = {
         { text = "Can you make anything like it here?", next = "w7_isles2" },
         { text = "The Echo Isles will be ours again someday.", next = "w7_isles3" },
-        { text = "Something else, Wulan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wulan.", next = "BACK" },
       },
     },
     w7_isles2 = {
@@ -2705,7 +2705,7 @@ P:NPC {
       choices = {
         { text = "Is Maraudon really that deep?", next = "w7_forget2" },
         { text = "I'll buy rope before you can sell it to me.", next = "w7_forget3" },
-        { text = "Something else, Tukk.", next = "BACK" },
+        { text = "I have another question for you, Tukk.", next = "BACK" },
       },
     },
     w7_forget2 = {
@@ -2897,7 +2897,7 @@ P:NPC {
       choices = {
         { text = "Why not sell it?", next = "w7_best2" },
         { text = "An axe on a wall is a waste of steel.", next = "w7_best3" },
-        { text = "Something else, Hae'Wilani.", next = "BACK" },
+        { text = "I have another question for you, Hae'Wilani.", next = "BACK" },
       },
     },
     w7_best2 = {

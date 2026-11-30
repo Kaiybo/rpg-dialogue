@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "And you want the bear dead.", next = "revenge" },
         { text = "You've kept his secret all this time.", next = "secret" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     revenge = {
@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "q_default", text = "The Scourge came through our forests in the last war, and what it left of Quel'Thalas would not fill this valley. I would rather not walk through it again for a stranger, however kindly the stranger asks." } },
       choices = {
         { text = "Forgive me. I shouldn't have pressed.", next = "BACK", fx = { affinity = 1 }, reply = "There is nothing to forgive. You asked honestly, and that is rarer than you might think." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     dwarves = {
@@ -264,7 +264,7 @@ P:NPC {
       choices = {
         { text = "What should I feed it here at the Loch?", next = "hp_feed" },
         { text = "Can my beast learn tricks from wild beasts?", next = "hp_wild" },
-        { text = "Something else, Claude.", next = "hello" },
+        { text = "Let me ask you about something else, Claude.", next = "hello" },
       },
     },
     hp_feed = {

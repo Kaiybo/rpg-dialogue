@@ -67,7 +67,7 @@ P:NPC {
         { id = "op_theramore_r1", text = "Can't argue, and I won't, 'cause arguin' is work. Their docks are fine for fishin', mind, when the guards ain't marchin' up and down 'em." },
       },
       choices = {
-        { text = "Something else, Nat.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nat.", next = "BACK" },
       },
     },
     op_theramore_r2 = {
@@ -75,7 +75,7 @@ P:NPC {
         { id = "op_theramore_r2", text = "Ha! Now you're talkin' sense. Pull up a stump and sit a while, 'cause the fish don't salute anybody." },
       },
       choices = {
-        { text = "Something else, Nat.", next = "BACK" },
+        { text = "Let me take this another way, Nat.", next = "BACK" },
       },
     },
     op_theramore_r3 = {
@@ -83,7 +83,7 @@ P:NPC {
         { id = "op_theramore_r3", text = "Maybe so, but I been hearin' that for years and it ain't happened yet. I'll worry about it when the smoke's close enough to spoil the bait." },
       },
       choices = {
-        { text = "Something else, Nat.", next = "BACK" },
+        { text = "I have another question for you, Nat.", next = "BACK" },
       },
     },
     hello = {
@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "th_default", text = "The ogres don't come down this far, and the orcs leave me be. A fella with a fishin' pole ain't much of a threat to anybody but the fish, and the fish don't belong to the Horde or the Alliance." } },
       choices = {
         { text = "What do you make of Theramore yourself?", next = "op_theramore" },
-        { text = "Something else, Nat.", next = "BACK" },
+        { text = "I had something else on my mind, Nat.", next = "BACK" },
       },
     },
     drink = {

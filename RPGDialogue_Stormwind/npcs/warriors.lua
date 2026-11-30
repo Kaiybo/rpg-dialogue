@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Then teach me, Master Shen, twenty times if needed.", next = "BACK", reply = "Twenty times, then forty, and you will curse me for every one. That is how I know it is working.", fx = { align = { order = 1 } } },
         { text = "Something else does my standing for me, Master Shen.", next = "BACK", reply = "Until it is banished, and then you will be standing on nothing at all. Come back when you understand that.", fx = { align = { order = -1 } } },
-        { text = "Something else, Master Shen.", next = "BACK" },
+        { text = "I had something else on my mind, Master Shen.", next = "BACK" },
       },
     },
     xdruid = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep moving and never pause.", next = "BACK", reply = "Never is a long time, but for the length of a fight it is the right word. Go and practise.", fx = { align = { order = -1 } } },
         { text = "I'd rather spend it carefully than chase it.", next = "BACK", reply = "Careful is good, and I approve of it, but rage that is hoarded goes stale. Find the middle.", fx = { align = { order = 1 } } },
-        { text = "Something else, Master Shen.", next = "BACK" },
+        { text = "Let me take this another way, Master Shen.", next = "BACK" },
       },
     },
     ws_first_cruel = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep it on a short chain, as you'd want.", next = "BACK", reply = "As I'd want, yes, and as the people behind you would want too. Use it for the finish, never the start.", fx = { align = { order = 1 } } },
         { text = "A warrior who stops caring is a warrior who wins.", next = "BACK", reply = "Sometimes, and the rest of the time he's a warrior who wins alone, in an empty field. Remember that I warned you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Master Shen.", next = "BACK" },
+        { text = "Let me take this another way, Master Shen.", next = "BACK" },
       },
     },
     ws_whirl = {
@@ -823,7 +823,7 @@ P:NPC {
       choices = {
         { text = "Hold me to account, then. I'll keep it in line.", next = "BACK", reply = "I will, and I'll be watching, but I'll take your word for now. Every hand matters out there.", fx = { align = { order = 1 } } },
         { text = "What I bring holds a line better than your recruits.", next = "BACK", reply = "Maybe so, until it holds the line pointed at my recruits. Then we'll be having a very different conversation.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ander.", next = "BACK" },
+        { text = "Let me take this another way, Ander.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1019,7 +1019,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it for when nobody is behind me.", next = "BACK", reply = "That's the right use for it, and the rarest. I'd trust you with the line, then.", fx = { align = { honor = 1 } } },
         { text = "Corbin's right. Sometimes the fight is all that matters.", next = "BACK", reply = "Sometimes, aye, and then you'll find out who was standing behind you after all. I hope it's no one.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ander.", next = "BACK" },
+        { text = "I had something else on my mind, Ander.", next = "BACK" },
       },
     },
     ag_dungeon = {

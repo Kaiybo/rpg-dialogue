@@ -480,7 +480,7 @@ P:NPC {
         { text = "Why not sell it?", next = "w8_fine2" },
         { text = "It sounds beautiful.", next = "w8_fine2" },
         { text = "I work leather. Could I see the stitching?", next = "w8_fine2", when = { profession = "Leatherworking" } },
-        { text = "Something else, Masat.", next = "BACK" },
+        { text = "I have another question for you, Masat.", next = "BACK" },
       },
     },
     w8_fine2 = {
@@ -500,7 +500,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he remember?", next = "mas_mag2" },
-        { text = "Something else, Masat.", next = "BACK" },
+        { text = "Let's speak of something else, Masat.", next = "BACK" },
       },
     },
     mas_mag2 = {

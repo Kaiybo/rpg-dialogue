@@ -58,12 +58,12 @@ P:NPC {
         { text = "Darnassus should send more, whatever the Arch Druid's grief.", next = "BACK", reply = "I have written as much, more politely, three times this year. The answers come back courteous and empty, and I go on asking.", fx = { align = { order = -1 } } },
         { text = "The Arch Druid has earned his distance from this place.", next = "BACK", reply = "Perhaps he has, and I would not wish his memories on anyone. But the silithid do not care what any of us have earned.", fx = { align = { order = 1 } } },
         { text = "What do the old druids say of his son?", next = "d_old2" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     d_old2 = {
       lines = { { id = "dr_ma2_default", text = "That Valstann was young and eager, and begged his father to let him hold Southwind, and that the qiraji took him there. The oldest of the Hold's druids were at the Wall that day, and they speak of it the way one touches an old scar, briefly and then not again." } },
-      choices = { { text = "Something else, Commander.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "I'd like to talk about something else, Commander.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     op_fandral = {
       lines = {
@@ -462,7 +462,7 @@ P:NPC {
       choices = {
         { text = "I'll go where you send me, Commander.", next = "BACK", reply = "Then go to Vish Kozus, and he will send you where the line is thinnest, which is everywhere tonight.", fx = { affinity = 2, align = { order = 1 }, standing = { cenarion_hold = 1 } } },
         { text = "I'll fight where I judge best, Commander.", next = "BACK", reply = "Then judge well, warrior. I have lost three captains this season who judged badly, and the hives did not give any of them a second chance.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     x_shaman = {
@@ -936,7 +936,7 @@ P:NPC {
       lines = { { id = "xml_default", text = "Aye, that's what I was afraid of, and I'll thank ye not to say it so loud near the commander's tent. Write down what ye felt, every word, and leave it on my table, because two of us noticing is the start of proof." } },
       choices = {
         { text = "I'll write it all down.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
-        { text = "Something else, Larksbane.", next = "BACK" },
+        { text = "I had something else on my mind, Larksbane.", next = "BACK" },
       },
     },
     x_shaman = {
@@ -1112,7 +1112,7 @@ P:NPC {
       choices = {
         { text = "Then the Hold is what the whole Circle ought to be.", next = "BACK", reply = "Provided we live long enough to teach it to the others, yes. I'd like Darnassus and the Bluff to see that gate one day.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "War makes allies. Peace will see them apart again.", next = "BACK", reply = "Perhaps, and I won't pretend I haven't wondered it myself. But the ones who were at that gate won't forget it, assuming they live to be old.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
-        { text = "Something else, Windcaller.", next = "BACK" },
+        { text = "Let me take this another way, Windcaller.", next = "BACK" },
       },
     },
     op_circle = {
@@ -1545,7 +1545,7 @@ P:NPC {
       choices = {
         { text = "Then we strike the hives until there's nothing left.", next = "BACK", reply = "That's the Commander's plan too, more or less. I just hope there are enough of us left to see the end of it.", fx = { align = { order = -1 } } },
         { text = "Guard the roads first. The hives will keep.", next = "BACK", reply = "Spoken like a quartermaster, and I mean that as praise. An army that can't eat can't fight, whatever the generals say.", fx = { align = { order = 1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
 
@@ -1603,7 +1603,7 @@ P:NPC {
     },
     blindfold = {
       lines = { { id = "b_default", text = "Well enough to see you coming up the stairs, and well enough to see you staring now. Ask me about something else." } },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     rogue = {
       lines = { { id = "r_default", text = "Not in the least. The quiet ones I can hear perfectly well; it's the loud ones who hide things, because nobody listens to them closely." } },
@@ -1834,7 +1834,7 @@ P:NPC {
       choices = {
         { text = "A beast like that had to be put down.", next = "BACK", reply = "It did, and the drivers are already talking about the southern road again. Silithus has plenty of other monsters, but one fewer is something.", fx = { align = { light = -1 } } },
         { text = "It was only hunting. I'm sorry it came to that.", next = "BACK", reply = "That's a gentle way to see it, and the druids here would agree with you. Still, I'll admit I sleep easier knowing it won't be hunting my supply wagons.", fx = { align = { light = 1 } } },
-        { text = "Something else, Calandrath.", next = "BACK" },
+        { text = "I had something else on my mind, Calandrath.", next = "BACK" },
       },
     },
 

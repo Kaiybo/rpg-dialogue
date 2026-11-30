@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "A little. I talk to her when I'm afraid.", next = "BACK", fx = { affinity = 1 } },
         { text = "No. I wear it to remember what's at stake.", next = "BACK" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     skywall = {
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "Gone where?", next = "patrons2" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     patrons2 = {
@@ -374,7 +374,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold my tongue.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 }, learn = { "al_aketh" } } },
-        { text = "Something else, Elder.", next = "BACK", fx = { learn = { "al_aketh" } } },
+        { text = "Let me take this another way, Elder.", next = "BACK", fx = { learn = { "al_aketh" } } },
       },
     },
     refugees = {

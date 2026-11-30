@@ -293,7 +293,7 @@ P:NPC {
       },
       choices = {
         { text = "Even the proud had children.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Rayan.", next = "BACK" },
+        { text = "I had something else on my mind, Rayan.", next = "BACK" },
       },
     },
   },
@@ -434,7 +434,7 @@ P:NPC {
       },
       choices = {
         { text = "Both can be true.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Rageroar.", next = "BACK" },
+        { text = "Can we turn to something else, Rageroar?", next = "BACK" },
       },
     },
   },

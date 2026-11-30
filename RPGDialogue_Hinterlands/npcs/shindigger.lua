@@ -171,7 +171,7 @@ P:NPC {
       lines = {
         { id = "st_default", text = "Real as this cup, an' it's down there under the swamp, an' those trolls were singin' tae somethin' I'd rather no' meet. Brohann's welcome tae it; I've stuck tae dry land since." },
       },
-      choices = { { text = "Something else, Rhapsody.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Rhapsody.", next = "BACK" } },
     },
 
     brews = {
@@ -374,7 +374,7 @@ P:NPC {
       lines = {
         { id = "hr_default", text = "A tragic figure with excellent malt, which is the best sort of tragic figure. I keep an eye on him, discreetly, for a dwarf who drinks like that ought to have someone watching." },
       },
-      choices = { { text = "Something else, Gilveradin.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Gilveradin.", next = "BACK" } },
     },
 
     queldanil = {

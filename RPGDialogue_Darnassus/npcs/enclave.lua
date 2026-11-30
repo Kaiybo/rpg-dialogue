@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "The druids have reasons to watch me. Not you.", next = "BACK", reply = "That is a little hurtful, even if it is true. I suppose a ditch is not quite as alarming as whatever that is lurking behind you.", fx = { align = { order = 1 } } },
         { text = "Misunderstood suits us both. Dig on, Jenal.", next = "BACK", reply = "Misunderstood together, then, and that is a fine thing to be. Mind your little friend does not trample my channels on the way out.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hello = {
@@ -317,7 +317,7 @@ P:NPC {
       choices = {
         { text = "A warrior stands in the open so others can hide.", next = "BACK", reply = "Then you are braver than most, and I mean that kindly for once. Just be sure the others actually hide.", fx = { align = { honor = 1 } } },
         { text = "Quiet works. I'll learn to use it.", next = "BACK", reply = "Good, because the Gnarlpine will still be listening for the shouting. Let them listen while you walk past.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -958,7 +958,7 @@ P:NPC {
       choices = {
         { text = "My companion is family, as Cenarius would want.", next = "BACK", reply = "Then Cenarius smiles on you, and so do I. He ran with the stags himself, and he never once called one of them a tool.", fx = { align = { light = 1 } } },
         { text = "It's a hunting beast. Sentiment gets you killed.", next = "BACK", reply = "Perhaps, but so does a lack of it, hunter. The beast that loves you will fight harder than the one that fears you.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -1072,7 +1072,7 @@ P:NPC {
     },
     d_mark2 = {
       lines = { { id = "dr_mark2", text = "Thorns is a blessing with an edge to it, like a wild rose, which is the forest's favourite sort of joke. Put it on whoever stands in front, and let the wolves learn some manners." } },
-      choices = { { text = "Something else, Denatharion.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Denatharion.", next = "BACK" } },
     },
     d_roots = {
       big = true,
@@ -1080,7 +1080,7 @@ P:NPC {
       choices = {
         { text = "Better to bind a foe than kill it.", next = "BACK", reply = "Not always, but more often than the young believe. Cenarius bless the patient hand.", fx = { align = { honor = 1 } } },
         { text = "The roots only hold it still for the killing blow.", next = "BACK", reply = "That is how most use them, and I won't pretend otherwise. Only remember that you chose the blow.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Denatharion.", next = "BACK" },
+        { text = "I'd like to talk about something else, Denatharion.", next = "BACK" },
       },
     },
     d_bearback = {
@@ -1099,7 +1099,7 @@ P:NPC {
       choices = {
         { text = "The druids' sleep kept the world whole. It mattered.", next = "BACK", reply = "I believe it did, though I'd rather a Sentinel said so than a druid. Bless you for saying it.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
         { text = "The Sisterhood paid for the Circle's dreaming.", next = "BACK", reply = "They did, and the Circle has a long debt to pay. I try to pay a little of it every day.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
-        { text = "Something else, Denatharion.", next = "BACK" },
+        { text = "I had something else on my mind, Denatharion.", next = "BACK" },
       },
     },
     d_bless = {
@@ -1162,7 +1162,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you take that sleep yourself?", next = "ne_barrow2" },
-        { text = "Something else, Denatharion.", next = "BACK" },
+        { text = "Let me ask you about something else, Denatharion.", next = "BACK" },
       },
     },
     ne_barrow2 = {

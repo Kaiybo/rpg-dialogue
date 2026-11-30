@@ -44,7 +44,7 @@ P:NPC {
       lines = { { id = "x7_line2_l", text = "She would say more, and I would not argue with her, for she is older than me and has a sharper tongue. The iron takes the blow, the leather takes the shock, and the brave takes the credit, which is how it should be." } },
       choices = {
         { text = "The brave earns it by standing there.", next = "BACK", reply = "Just so. Neither iron nor leather has ever held a bridge alone." },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "Let me ask you about something else, smith.", next = "BACK" },
       },
     },
     x7_steel = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then the orcs keep your forge alive.", next = "x7_steel2" },
         { text = "I dig my own ore, as it happens.", next = "x7_steel2", when = { profession = "Mining" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     x7_steel2 = {
@@ -131,7 +131,7 @@ P:NPC {
     },
     set = {
       lines = { { id = "se_default", text = "Velora Nitely in the Undercity makes the legguards, and Thun'grim says she tells jokes while she works, though none of them ever land. I have never met her, and I think I am content with that." } },
-      choices = { { text = "Something else, Orm.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Orm.", next = "BACK" } },
     },
     kin = {
       lines = { { id = "ki_default", text = "Karn is my brother, and he teaches smithing by the lower fires, and Melor on Hunter Rise is a cousin I see at every gathering. The Stonehoofs are many, and most of us work with our hands." } },
@@ -139,7 +139,7 @@ P:NPC {
     },
     totem = {
       lines = { { id = "to_default", text = "Because the water cools the iron and the totem reminds me why I shape it. My father worked here, and his mother before him, when the bluffs were only a camp and the lifts were rope and willow." } },
-      choices = { { text = "Something else, Orm.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Orm.", next = "BACK" } },
     },
     smith = {
       lines = {
@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "x7_thrag_l", text = "Better than he thinks and worse than he says, which is right for his age. He talks to the young ones without stopping, and they learn from him what they would be too frightened to ask me." } },
       choices = {
         { text = "Have you told him he's doing well?", next = "x7_thrag2" },
-        { text = "Something else, Karn.", next = "BACK" },
+        { text = "Let's speak of something else, Karn.", next = "BACK" },
       },
     },
     x7_thrag2 = {
@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "or_default", text = "I am, and he makes the finest helms on the bluffs, and he will tell you so if you wait long enough. He only makes them for the worthy, while I teach anyone, and we both think the other is foolish for it." } },
       choices = {
         { text = "Which of you is right?", next = "orm_right" },
-        { text = "Something else, Karn.", next = "BACK" },
+        { text = "Let me take this another way, Karn.", next = "BACK" },
       },
     },
     orm_right = {
@@ -293,7 +293,7 @@ P:NPC {
     durotar_orcs = {
       lines = { { id = "do_default", text = "They're loud and proud and they burn their bread, and they came to us as friends when the centaur were burning our camps. Thrall's people taught us iron, and we taught them to share a meal without fighting over it, mostly." } },
       choices = {
-        { text = "Something else, Karn.", next = "BACK" },
+        { text = "I had something else on my mind, Karn.", next = "BACK" },
         { text = "Farewell, Karn.", next = "END" },
       },
     },
@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "ja_default", text = "Jahan Hawkwing has a stall at the Crossroads, where every traveller in the Barrens passes sooner or later. I'm a good stitcher and a poor seller, and Jahan is the reverse, so we've worked together for years." } },
       choices = {
         { text = "How did the two of you meet?", next = "jahan_meet" },
-        { text = "Something else, Ahanu.", next = "BACK" },
+        { text = "Let's speak of something else, Ahanu.", next = "BACK" },
       },
     },
     jahan_meet = {
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "x7_kodo2_l", text = "Her knees are gone, friend, and the road to the Crossroads would finish her. So I let her pull the water cart from the lake each morning, slowly, and she's a different beast for the rest of the day." } },
       choices = {
         { text = "Everyone needs work to be proud of.", next = "BACK", reply = "Kodo most of all. They're like old braves that way." },
-        { text = "Something else, Bulrug.", next = "BACK" },
+        { text = "Let me take this another way, Bulrug.", next = "BACK" },
       },
     },
     x7_feed = {
@@ -563,7 +563,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "The old cat in the far stall, whose hunter never came back from the Barrens. Nobody has claimed her in two years, so I feed her and she lets me, which is as close to friendship as a cat allows." } },
       choices = {
         { text = "Does she have a name?", next = "cat_name" },
-        { text = "Something else, Bulrug.", next = "BACK" },
+        { text = "Let's speak of something else, Bulrug.", next = "BACK" },
       },
     },
     cat_name = {

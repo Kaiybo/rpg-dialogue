@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do when you caught him?", next = "BACK", reply = "I told the Deathguard where he slept. They did the rest, and I didn't ask about it." },
-        { text = "Something else, Winslow.", next = "BACK" },
+        { text = "Let's speak of something else, Winslow.", next = "BACK" },
       },
     },
     ylife = {

@@ -56,7 +56,7 @@ P:NPC {
         { id = "opn_horde_r_default", text = "Aye, the Plague's changed how we all reckon our enemies. I'll still keep an eye on the orcs, mind, but the walkin' dead come first." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I had something else on my mind, Your Majesty.", next = "BACK" },
       },
     },
     opn_horde_r_trust = {
@@ -64,7 +64,7 @@ P:NPC {
         { id = "opn_horde_r_trust", text = "Then I hope ye're right, an' I hope ye're there tae tell me so if ye're wrong. I've buried enough friends who trusted an orc's smile." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I'd like to talk about something else, Your Majesty.", next = "BACK" },
       },
     },
     opn_horde_r_distrust = {
@@ -72,7 +72,7 @@ P:NPC {
         { id = "opn_horde_r_distrust", text = "Ha! Ye'd do well in my Senate, though ye'd frighten half o' them. I'll no' argue wi' ye, for I've seen what hungry orcs do." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "Can we turn to something else, Your Majesty?", next = "BACK" },
       },
     },
     opn_horde_r_wary = {
@@ -80,7 +80,7 @@ P:NPC {
         { id = "opn_horde_r_wary", text = "That's a soldier's answer, an' it's near enough the one I give the Regent. Peace is a fine thing tae have on the table, so long as the axe stays under it." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I have another question for you, Your Majesty.", next = "BACK" },
       },
     },
     opn_horde_r_hate = {
@@ -88,7 +88,7 @@ P:NPC {
         { id = "opn_horde_r_hate", text = "No, it doesnae, an' I'll no' insult the dead by pretendin' otherwise. But mind ye don't let the grudge do yer thinkin', or ye'll end up like the Dark Iron." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I had something else on my mind, Your Majesty.", next = "BACK" },
       },
     },
     xpt_magni = {
@@ -166,7 +166,7 @@ P:NPC {
       choices = {
         { text = "Kin should stand together, Your Majesty. Blood comes first.", next = "BACK", reply = "Aye, an' that's how it's always been among dwarves, so I'm glad tae have the both o' ye under my roof an' at my table.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A body's worth is in their deeds, not their family.", next = "BACK", reply = "Well said, an' that's a lesson the Senate could stand tae learn, but I'll still be glad tae see the both o' ye standin' together.", fx = { align = { order = -1 } } },
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I had something else on my mind, Your Majesty.", next = "BACK" },
       },
     },
     dd_mg_thaur = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "The Dark Irons must answer for that folly.", next = "BACK", reply = "Aye, they must, an' one day they will. But I'll no' pretend we Bronzebeards were blameless in the war that drove them tae it.", fx = { align = { light = -1 } } },
         { text = "Then remember it, and don't repeat it.", next = "BACK", reply = "Wisely said. A king who forgets history is a king who'll end up in a history book, as a warnin'.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I'd like to talk about something else, Your Majesty.", next = "BACK" },
       },
     },
     hello = {
@@ -598,7 +598,7 @@ P:NPC {
         { text = "It says the Dark Iron dig where they shouldn't.", next = "shaman_deep" },
         { text = "The elements are older than any king, Your Majesty.", next = "BACK", reply = "Older than kings, aye, an' they let us know it every time the mountain shakes, so I'll take that as their opinion o' the Senate as well.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "I serve Ironforge first, and the stone second.", next = "BACK", narr = "He slaps the arm of the throne hard enough that the nearest guard turns his head.", reply = "Good answer, an' a wise one tae give a king, though I'd wager the stone has its own thoughts about which comes first.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "Let me take this another way, Your Majesty.", next = "BACK" },
       },
     },
     shaman_deep = {
@@ -683,7 +683,7 @@ P:NPC {
       },
       choices = {
         { text = "A king with miner's hands. The deeps would like that.", next = "dw_clans", fx = { affinity = 1 } },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "Let me ask you about something else, my king.", next = "BACK" },
       },
     },
     dw_hold_kharanos = {
@@ -692,7 +692,7 @@ P:NPC {
       },
       choices = {
         { text = "Then send Kharanos more mountaineers, my king.", next = "dw_clans", fx = { trait = { practical = 1 } } },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "Let's speak of something else, my king.", next = "BACK" },
       },
     },
     dw_hold_stormpike = {
@@ -701,7 +701,7 @@ P:NPC {
       },
       choices = {
         { text = "They'd fight harder knowing their king said that.", next = "dw_clans", fx = { affinity = 1 } },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "Can we turn to something else, my king?", next = "BACK" },
       },
     },
     dw_hold_road = {
@@ -710,7 +710,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me how the clans came to the mountain, my king.", next = "dw_clans" },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "Let me ask you about something else, my king.", next = "BACK" },
       },
     },
     dw_clans = {
@@ -731,7 +731,7 @@ P:NPC {
       },
       choices = {
         { text = "Fire they called down themselves, my king.", next = "dd_mg_thaur" },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "Can we turn to something else, my king?", next = "BACK" },
       },
     },
     dw_clans_cost = {
@@ -740,7 +740,7 @@ P:NPC {
       },
       choices = {
         { text = "Then perhaps the debt can be paid down, my king.", next = "dw_wild" },
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "I had something else on my mind, my king.", next = "BACK" },
       },
     },
     dw_wild = {
@@ -760,7 +760,7 @@ P:NPC {
         { id = "dwwar_default", text = "Aye, they did, an' I'll never forget the sky over Khaz Modan full o' Wildhammer gryphons when the Horde had my lads pinned. We'll never share a hall again, maybe, but when the drums beat, they come, an' that's more than many a sworn ally has done." },
       },
       choices = {
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "I had something else on my mind, my king.", next = "BACK" },
       },
     },
     dw_wild_wary = {
@@ -768,7 +768,7 @@ P:NPC {
         { id = "dwwwy_default", text = "Ye sound like Senator Redstone, an' he'd buy ye a drink for sayin' it. Mind, I've no quarrel wi' a dwarf who counts his allies carefully, so long as he doesnae forget whose gryphons pulled him out o' the fire." },
       },
       choices = {
-        { text = "Something else, my king.", next = "BACK" },
+        { text = "I had something else on my mind, my king.", next = "BACK" },
       },
     },
     dw_wild_batol = {
@@ -786,7 +786,7 @@ P:NPC {
       choices = {
         { text = "Stormwind will stand by Ironforge, as Ironforge stood by us.", next = "hu_war_now", fx = { align = { honor = 1 } } },
         { text = "Every kingdom looks to itself first. Ours included.", next = "hu_war_now", fx = { align = { honor = -1 } } },
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I had something else on my mind, Your Majesty.", next = "BACK" },
       },
     },
     hu_war_now = {
@@ -794,7 +794,7 @@ P:NPC {
         { id = "hwn_default", text = "Well, I'll take that as honest, either way. I'll say this much: I liked yer king Varian, an' I'll keep on likin' him until somebody shows me where he's gone. The Regent does well enough wi' the boy an' the city, but a throne wi' a gap in it worries me, for I've a gap or two in my own house." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "I'd like to talk about something else, Your Majesty.", next = "BACK" },
       },
     },
   },

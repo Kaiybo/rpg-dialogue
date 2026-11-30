@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Trust matters. A warrior must follow when called.", next = "BACK", reply = "That's how I see it, and that's what keeps Freewind standing while the Galak circle us. You'd do well here.", fx = { align = { order = 1 } } },
         { text = "I stepped for myself, not for any chieftain.", next = "BACK", reply = "That's an answer Dorn might like, though I don't. Still, you stepped, and that's what counts.", fx = { align = { order = -1 } } },
-        { text = "Something else, Longhorn.", next = "BACK" },
+        { text = "I'd like to talk about something else, Longhorn.", next = "BACK" },
       },
     },
     op_centaur = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "op_centaur_r1", text = "That's my answer too, on most nights, and I'm too old to be ashamed of it. Keep your eyes on the ridges as you go." },
       },
       choices = {
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "I had something else on my mind, Cliffwatcher.", next = "BACK" },
       },
     },
     op_centaur_r2 = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "op_centaur_r2", text = "Someone has tried, and come back on a stretcher, but I'll not tell you you're wrong to hope. Go to Splithoof with a strong escort if you mean to try." },
       },
       choices = {
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "Let me take this another way, Cliffwatcher.", next = "BACK" },
       },
     },
     op_centaur_r3 = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "op_centaur_r3", text = "The clans manage that well enough without our help, though I'll admit it has saved Freewind more than once. You think like a cliffwatcher." },
       },
       choices = {
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "Let me ask you about something else, Cliffwatcher.", next = "BACK" },
       },
     },
     op_centaur_r4 = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "op_centaur_r4", text = "Nor I, calf, and the Earth Mother will have to forgive us both for that one day." },
       },
       choices = {
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "Let's speak of something else, Cliffwatcher.", next = "BACK" },
       },
     },
     xfpala = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Knowing the enemy wins wars. I'll scout for you.", next = "BACK", reply = "Then go quietly, and come back with numbers. Count the tents, not the riders; riders come and go, but a centaur never moves his tent without a reason.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Scouting is slow. Better to cut down their chiefs.", next = "BACK", reply = "Cut down a chief and another rises angrier, but I will not refuse you if you find one alone.", fx = { align = { order = -1 } } },
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "Let me take this another way, Cliffwatcher.", next = "BACK" },
       },
     },
     xlock = {
@@ -396,7 +396,7 @@ P:NPC {
       choices = {
         { text = "Some of them could still come home.", next = "BACK", reply = "Some might, and I would welcome them with open arms, though I fear Arnak's road has taken most of them too far.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "They chose their road. Let them walk it to the end.", next = "BACK", reply = "Then let them walk it, and let the Earth Mother judge them at the end, because I cannot.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Cliffwatcher.", next = "BACK" },
+        { text = "Can we turn to something else, Cliffwatcher?", next = "BACK" },
       },
     },
     x_warrior = {
@@ -620,7 +620,7 @@ P:NPC {
       choices = {
         { text = "Leave sacred things in peace. Some mysteries should stay mysteries.", next = "BACK", reply = "Perhaps you are right, but a mystery left alone is a mystery the centaur keep forever, and I am not sure that is safe.", fx = { align = { order = 1 } } },
         { text = "Every secret can be learned. I'll find this one out.", next = "BACK", reply = "Then find out, and tell me first, because I would give a great deal to understand the flame before I grow old.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Rau.", next = "BACK" },
+        { text = "Can we turn to something else, Rau?", next = "BACK" },
       },
     },
     xlock = {
@@ -763,7 +763,7 @@ P:NPC {
         { text = "A druid belongs in the wild, not with old carvings.", next = "BACK",
           reply = "Sheal said much the same, and I've wondered it on long nights up here. But the land remembers things too, and somebody ought to listen to that part of it.",
           fx = { align = { order = -1 } } },
-        { text = "Something else, Rau.", next = "BACK" },
+        { text = "Let me take this another way, Rau.", next = "BACK" },
       },
     },
     druid = {
@@ -869,7 +869,7 @@ P:NPC {
       choices = {
         { text = "Let it hatch in peace. Nature knows best.", next = "BACK", reply = "Then I will let it hatch, and I will watch from far away, and write down everything I see.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Something that rare should be studied, not left.", next = "BACK", reply = "Studied gently, then, because whatever is inside it deserves better than a scholar's knife.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hagar.", next = "BACK" },
+        { text = "Can we turn to something else, Hagar?", next = "BACK" },
       },
     },
     xrogue = {
@@ -1086,7 +1086,7 @@ P:NPC {
         { id = "op_grimtotem_r1", text = "That's what I've been saying to anyone who'll listen, and most won't. Thank you." },
       },
       choices = {
-        { text = "Something else, Thalia.", next = "BACK" },
+        { text = "I have another question for you, Thalia.", next = "BACK" },
       },
     },
     op_grimtotem_r2 = {
@@ -1094,7 +1094,7 @@ P:NPC {
         { id = "op_grimtotem_r2", text = "Maybe you're right, and maybe one day I'll be able to hear it. Not today, though, not with this cord still in my hand." },
       },
       choices = {
-        { text = "Something else, Thalia.", next = "BACK" },
+        { text = "Let's speak of something else, Thalia.", next = "BACK" },
       },
     },
     op_grimtotem_r3 = {
@@ -1102,7 +1102,7 @@ P:NPC {
         { id = "op_grimtotem_r3", text = "Enemies of the Horde and enemies of their own kin, which is worse. I'm glad you see it." },
       },
       choices = {
-        { text = "Something else, Thalia.", next = "BACK" },
+        { text = "Let me take this another way, Thalia.", next = "BACK" },
       },
     },
     xfpala = {
@@ -1346,7 +1346,7 @@ P:NPC {
       choices = {
         { text = "I do. He deserved worse than he got.", next = "BACK", reply = "Many here would say the same, and none of them would blame you. Sit, and have some stew, because you've earned a quiet evening.", fx = { align = { light = -1 } } },
         { text = "Not really. Killing him doesn't give Lakota her brother back.", next = "BACK", reply = "No, it doesn't, and you're wise to know it. But it means no other girl in these canyons will have to fear him, and that's something.", fx = { align = { light = 1 } } },
-        { text = "Something else, Abeqwa.", next = "BACK" },
+        { text = "I had something else on my mind, Abeqwa.", next = "BACK" },
       },
     },
     xfpala = {

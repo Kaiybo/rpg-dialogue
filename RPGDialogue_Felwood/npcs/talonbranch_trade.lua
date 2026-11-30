@@ -139,7 +139,7 @@ P:NPC {
       lines = { { id = "bv2_default", text = "Perhaps. Felwood doesn't care who's hungry, friend, it starves everyone the same. I keep my shelves for my own people and I don't apologise for it, but I don't wish the forest on anyone either." } },
       choices = {
         { text = "I'm Horde. Bloodvenom eats no better, believe me.", next = "BACK", when = { faction = "Horde" }, reply = "Then we share at least one misery. Buy what you need and go carefully past the Sentinels.", when = { faction = "Horde" } },
-        { text = "Something else, Malygen.", next = "BACK" },
+        { text = "I have another question for you, Malygen.", next = "BACK" },
       },
     },
     w_clean = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold you to that basket.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Malygen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Malygen.", next = "BACK" },
       },
     },
   },
@@ -306,7 +306,7 @@ P:NPC {
       lines = { { id = "fg2_default", text = "They hold an edge, I'll give the dwarves that, but they rust like any other, and they're heavy as sin. A dwarf came through last season and laughed at my swords, and then he bought one, because his axe had gone green from haft to blade." } },
       choices = {
         { text = "I'm a dwarf. Our axes don't go green.", next = "BACK", when = { race = "Dwarf" }, reply = "Give it a month in Felwood, and we'll see. Come back when it does, and I'll be gracious about it.", when = { race = "Dwarf" } },
-        { text = "Something else, Mylini.", next = "BACK" },
+        { text = "Let me ask you about something else, Mylini.", next = "BACK" },
       },
     },
     w_clean = {
@@ -325,7 +325,7 @@ P:NPC {
       },
       choices = {
         { text = "Wax before and after.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Mylini.", next = "BACK" },
+        { text = "Can we turn to something else, Mylini?", next = "BACK" },
       },
     },
   },

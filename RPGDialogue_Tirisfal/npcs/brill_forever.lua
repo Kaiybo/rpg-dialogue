@@ -84,7 +84,7 @@ P:NPC {
         { text = "Who was Bandarion?", next = "garek" },
         { text = "Why form a new order at all?", next = "why_order" },
         { text = "Who will meet me at the Keep?", next = "breton" },
-        { text = "Something else, Shari.", next = "hello" },
+        { text = "I have another question for you, Shari.", next = "hello" },
       },
     },
     breton = {
@@ -311,7 +311,7 @@ P:NPC {
       },
       choices = {
         { text = "Orcs know good food.", next = "BACK", reply = "They know a lot of food, which isn't quite the same thing, but I'll take it." },
-        { text = "Something else, William.", next = "BACK" },
+        { text = "I have another question for you, William.", next = "BACK" },
       },
     },
     d2_meat = {

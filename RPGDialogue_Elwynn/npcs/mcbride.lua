@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help steady them when the panic comes.", next = "BACK", reply = "I'd be grateful for it, because a calm voice saves more lives than a sharp blade. Stay close to the new ones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Panic culls the weak, Marshal. Better here than at the front.", next = "BACK", reply = "That's a hard view, and I don't share it. Every recruit I lose here is one less man at the front, so I'll train them, not cull them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me take this another way, Marshal.", next = "BACK" },
       },
     },
     xapala = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand on the line, Marshal.", next = "BACK", reply = "Good, then I'll know where to find you when it counts. The recruits fight better with a paladin beside them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll serve where my conscience sends me, Marshal.", next = "BACK", reply = "Then I hope your conscience sends you to the line, because that's where I need you. I'll not order a paladin, but I'll ask.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     hu_valley = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Defias by the vineyards, Marshal?", next = "hu_valley2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
     hu_valley2 = {
@@ -172,7 +172,7 @@ P:NPC {
           text = "We're short-lived and we know it, so we build in a hurry, fight in a hurry and pray in between. The brothers would say we're the Light's stubbornest children, and I'd say we're too busy to be anything else." },
       },
       choices = {
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
         { text = "That's all, Marshal.", next = "END" },
       },
     },
@@ -611,7 +611,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes, Marshal.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     warlock = {
@@ -626,13 +626,13 @@ P:NPC {
     },
     warlock2 = {
       lines = { { id = "warlock2_l", text = "Because the orcs had warlocks, and we lost the First War. That's all the answer I've ever been given, and it's enough to keep me writing the letters." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Marshal.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "rogue_l", text = "It was. Jorik Kerridan insists, and I've stopped arguing; a recruit who can't read a cipher can't find his teacher, and that's apparently the first lesson." } },
       choices = {
         { text = "Did you read it before you sent it?", next = "rogue2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me take this another way, Marshal.", next = "BACK" },
       },
     },
     rogue2 = {

@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Your scholars' work is worth the risk.", next = "BACK", reply = "It is, to me, and I'd be grateful for anything you find. But come back alive, that's the first rule here.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the crater keep it. No journal's worth a life.", next = "BACK", reply = "You're right, and I'd never ask anyone to die for a journal. But if you're passing by, keep an eye open.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     hello = {

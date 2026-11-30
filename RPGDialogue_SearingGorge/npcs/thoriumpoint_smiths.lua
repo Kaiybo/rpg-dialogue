@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Mark me in ink, then. I'll be careful.", next = "BACK", reply = "Ink it is, an' I'll hold ye tae it. Dinnae make a liar o' the ledger.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep the chalk. I won't stop taking risks.", next = "BACK", reply = "Chalk, then, an' I'll keep a wet rag handy. Off ye go.", fx = { align = { order = -1 } } },
-        { text = "Something else, Taskmaster.", next = "BACK" },
+        { text = "Can we turn to something else, Taskmaster?", next = "BACK" },
       },
     },
     hello = {

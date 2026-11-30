@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "How did you survive?", next = "w7_scar2" },
         { text = "You should have watched the sky.", next = "w7_scar3" },
-        { text = "Something else, Ruul.", next = "BACK" },
+        { text = "Let's speak of something else, Ruul.", next = "BACK" },
       },
     },
     w7_scar2 = {
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "h2_default", text = "They nest on the cliffs where the mountains meet the plains, and they swoop on herders and travelers alike. They're quick, they come from above, and they fight in flocks, which is everything the world beyond Mulgore will throw at you." } },
       choices = {
         { text = "So they're practice.", next = "practice" },
-        { text = "Something else, Ruul.", next = "BACK" },
+        { text = "Let me take this another way, Ruul.", next = "BACK" },
       },
     },
     practice = {

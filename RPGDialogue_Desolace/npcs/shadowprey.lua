@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "How did you learn about the bubble fissures?", next = "w7_shell2" },
         { text = "Somebody should make you check your own traps.", next = "w7_shell3" },
-        { text = "Something else, Jinar'Zillen.", next = "BACK" },
+        { text = "Let me ask you about something else, Jinar'Zillen.", next = "BACK" },
       },
     },
     w7_shell2 = {

@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll try not to hurry.", next = "BACK" },
-        { text = "Something else, Guillaume.", next = "BACK" },
+        { text = "I have another question for you, Guillaume.", next = "BACK" },
       },
     },
     d2_orc = {
@@ -355,7 +355,7 @@ P:NPC {
       lines = { { id = "cr2_default", text = "It carries to Innkeeper Bates, who has asked me three times to work only by day, as though day and night meant anything to us. I told him that I would stop hammering when the worgen stopped biting, and he has not raised it since." } },
       choices = {
         { text = "That seems to have settled it.", next = "BACK", reply = "It settled nothing. He now sends his complaints through Apothecary Renferrel, who enjoys delivering them." },
-        { text = "Something else, Guillaume.", next = "BACK" },
+        { text = "Let's speak of something else, Guillaume.", next = "BACK" },
       },
     },
     iron = {
@@ -467,7 +467,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll buy from the wall in future.", next = "BACK" },
-        { text = "Something else, Leo.", next = "BACK" },
+        { text = "Let's speak of something else, Leo.", next = "BACK" },
       },
     },
     hello = {
@@ -536,7 +536,7 @@ P:NPC {
       lines = { { id = "cu2_default", text = "They pass below, at dusk and again before dawn, when the Pyrewood folk change their skins. I light no fire and I do not smell of meat, and so far they have looked up the hill and seen nothing worth the climb. I keep a ward ready all the same." } },
       choices = {
         { text = "You've nerve, to sit so close to them.", next = "BACK", reply = "I have very little to lose, which is often mistaken for nerve. But thank you.", fx = { affinity = 1 } },
-        { text = "Something else, Leo.", next = "BACK" },
+        { text = "Let's speak of something else, Leo.", next = "BACK" },
       },
     },
     ley = {
@@ -670,7 +670,7 @@ P:NPC {
       lines = { { id = "fe2_default", text = "Now and then, on rafts, at night. They work for someone out there, I'm told, a necromancer who pays them in bones, and the High Executor sends people over to thin them out. I watch the boats go, and I count them coming back, and I keep the count to myself." } },
       choices = {
         { text = "A grim sort of bookkeeping.", next = "BACK", reply = "Somebody ought to know the number. It may as well be the man who's sitting here anyway." },
-        { text = "Something else, Killian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Killian.", next = "BACK" },
       },
     },
     dock = {

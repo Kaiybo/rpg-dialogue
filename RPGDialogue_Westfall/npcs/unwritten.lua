@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "d6_gryan3_a", text = "He was a soldier of Stormwind, and a good one, until he came home and found Westfall starving and the king's men gone. He wrote to the city for help, and when nobody answered, he put on his old armour and started calling the farmers to the hill." } },
       choices = {
         { text = "A soldier who wouldn't stop serving.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     d6_kit = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "You did right by that lad.", next = "BACK" },
-        { text = "Something else, Korelor.", next = "BACK" },
+        { text = "Can we turn to something else, Korelor?", next = "BACK" },
       },
     },
     d6_gryan = {
@@ -347,7 +347,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll not take bread I don't need.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Deni.", next = "BACK" },
+        { text = "Let me take this another way, Deni.", next = "BACK" },
       },
     },
     d6_return = {
@@ -362,7 +362,7 @@ P:NPC {
       lines = { { id = "d6_return2_a", text = "My father's mill, if it's standing, and his grave behind it, which I couldn't tend when we fled. If you ever go down there to drive them out, look for a mill with a blue door, and tell me whether the sails still turn." } },
       choices = {
         { text = "I'll look for the blue door.", next = "BACK", fx = { learn = { "moonbrook" } } },
-        { text = "Something else, Protector.", next = "BACK" },
+        { text = "I had something else on my mind, Protector.", next = "BACK" },
       },
     },
 
@@ -496,7 +496,7 @@ P:NPC {
       lines = { { id = "d6_carp2_a", text = "Scattered, like everyone, to the city or the hill or the hedgerows in red masks. A couple joined the Brotherhood, which is the joke I can't make, because the Defias were stonemasons and carpenters first, cheated by Stormwind's nobles, and I can't say I never felt the same." } },
       choices = {
         { text = "Being cheated doesn't excuse what they've done.", next = "BACK", fx = { learn = { "stonemasons" } } },
-        { text = "Something else, Leick.", next = "BACK" },
+        { text = "Can we turn to something else, Leick?", next = "BACK" },
       },
     },
     d6_build = {
@@ -514,7 +514,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope that cradle gets built.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
 
@@ -657,7 +657,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the stars look the same here?", next = "d6_sky3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     d6_sky3 = {
@@ -679,7 +679,7 @@ P:NPC {
       lines = { { id = "d6_golems2_a", text = "The soldiers say as much, that the red-masked thieves gave the iron men new orders, and now they strike at anyone who comes near. A tool is only as good as the hand that holds it, and these have been taken from the hands that made them." } },
       choices = {
         { text = "Will the fields heal once they're gone?", next = "d6_golems3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     d6_golems3 = {

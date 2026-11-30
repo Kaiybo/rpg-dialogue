@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "What's the argument really about?", next = "d6_smiths2" },
         { text = "Two smiths, one coal bin. Of course.", next = "d6_smiths2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     d6_smiths2 = {

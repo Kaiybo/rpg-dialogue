@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "The herds were here first. That's only fair.", next = "BACK", reply = "So the Earth Mother would say. Kauth says it too, now, though it took him a few seasons." },
-        { text = "Something else, Wildrunner.", next = "BACK" },
+        { text = "Let me ask you about something else, Wildrunner.", next = "BACK" },
       },
     },
     x7_watch = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Baine walks the posts?", next = "w7_night2" },
         { text = "Leaders shouldn't do a brave's work.", next = "w7_night3" },
-        { text = "Something else, Wildrunner.", next = "BACK" },
+        { text = "I had something else on my mind, Wildrunner.", next = "BACK" },
       },
     },
     w7_night2 = {
@@ -397,7 +397,7 @@ P:NPC {
       choices = {
         { text = "Who drives the kodo?", next = "w7_flour2" },
         { text = "Why not grow it up here?", next = "w7_flour3" },
-        { text = "Something else, Moodan.", next = "BACK" },
+        { text = "Let me ask you about something else, Moodan.", next = "BACK" },
       },
     },
     w7_flour2 = {
@@ -573,7 +573,7 @@ P:NPC {
       choices = {
         { text = "Did Baine apologise?", next = "w7_best2" },
         { text = "Dents mean it's failing.", next = "w7_best3" },
-        { text = "Something else, Harant.", next = "BACK" },
+        { text = "I have another question for you, Harant.", next = "BACK" },
       },
     },
     w7_best2 = {
@@ -752,7 +752,7 @@ P:NPC {
       choices = {
         { text = "How do you think of nothing?", next = "w7_think2" },
         { text = "Thinking of nothing is a waste of time.", next = "w7_think3" },
-        { text = "Something else, Uthan.", next = "BACK" },
+        { text = "Let's speak of something else, Uthan.", next = "BACK" },
       },
     },
     w7_think2 = {
@@ -936,7 +936,7 @@ P:NPC {
       choices = {
         { text = "Listening too loudly?", next = "w7_teach2" },
         { text = "An odd thing to say to a calf.", next = "w7_teach3" },
-        { text = "Something else, Rimblat.", next = "BACK" },
+        { text = "I had something else on my mind, Rimblat.", next = "BACK" },
       },
     },
     w7_teach2 = {
@@ -1114,7 +1114,7 @@ P:NPC {
       choices = {
         { text = "Am I one of those?", next = "w7_see2" },
         { text = "I don't need a seer to tell me my road.", next = "w7_see3" },
-        { text = "Something else, Seer.", next = "BACK" },
+        { text = "Let me ask you about something else, Seer.", next = "BACK" },
       },
     },
     w7_see2 = {
@@ -1300,7 +1300,7 @@ P:NPC {
       choices = {
         { text = "And when it doesn't lie at all?", next = "w7_weather2" },
         { text = "The spirits must tell you.", next = "w7_weather3" },
-        { text = "Something else, Narm.", next = "BACK" },
+        { text = "Let me take this another way, Narm.", next = "BACK" },
       },
     },
     w7_weather2 = {
@@ -1479,7 +1479,7 @@ P:NPC {
       choices = {
         { text = "Can I feed one?", next = "w7_eat2" },
         { text = "It's just a pack beast.", next = "w7_eat3" },
-        { text = "Something else, Harb.", next = "BACK" },
+        { text = "I have another question for you, Harb.", next = "BACK" },
       },
     },
     w7_eat2 = {
@@ -1659,7 +1659,7 @@ P:NPC {
       choices = {
         { text = "Does Cairne know?", next = "w7_finest2" },
         { text = "That's a strange thing to hide in a saddle.", next = "w7_finest3" },
-        { text = "Something else, Chaw.", next = "BACK" },
+        { text = "I had something else on my mind, Chaw.", next = "BACK" },
       },
     },
     w7_finest2 = {
@@ -1837,7 +1837,7 @@ P:NPC {
       choices = {
         { text = "What do they learn from the fire?", next = "w7_first2" },
         { text = "That sounds like a waste of an hour.", next = "w7_first3" },
-        { text = "Something else, Pyall.", next = "BACK" },
+        { text = "Let me take this another way, Pyall.", next = "BACK" },
       },
     },
     w7_first2 = {
@@ -2008,7 +2008,7 @@ P:NPC {
       choices = {
         { text = "Would you go again?", next = "w7_trip2" },
         { text = "You should let the caravans do it.", next = "w7_trip3" },
-        { text = "Something else, Wunna.", next = "BACK" },
+        { text = "I had something else on my mind, Wunna.", next = "BACK" },
       },
     },
     w7_trip2 = {
@@ -2178,7 +2178,7 @@ P:NPC {
       choices = {
         { text = "What do you do with the basket?", next = "w7_trade2" },
         { text = "You'll never make any coin like that.", next = "w7_trade3" },
-        { text = "Something else, Kawnie.", next = "BACK" },
+        { text = "Let me ask you about something else, Kawnie.", next = "BACK" },
       },
     },
     w7_trade2 = {
@@ -2360,7 +2360,7 @@ P:NPC {
       choices = {
         { text = "Do you still know him?", next = "w7_forge2" },
         { text = "Tauren should learn from tauren.", next = "w7_forge3" },
-        { text = "Something else, Marjak.", next = "BACK" },
+        { text = "Let's speak of something else, Marjak.", next = "BACK" },
       },
     },
     w7_forge2 = {
@@ -2542,7 +2542,7 @@ P:NPC {
       choices = {
         { text = "Does he still wear it?", next = "w7_tough2" },
         { text = "Pride makes everything harder.", next = "w7_tough3" },
-        { text = "Something else, Varia.", next = "BACK" },
+        { text = "Can we turn to something else, Varia?", next = "BACK" },
       },
     },
     w7_tough2 = {
@@ -2714,7 +2714,7 @@ P:NPC {
       choices = {
         { text = "Did the kodo come back?", next = "w7_loud2" },
         { text = "That doesn't sound like your fault.", next = "w7_loud3" },
-        { text = "Something else, Bronk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bronk.", next = "BACK" },
       },
     },
     w7_loud2 = {
@@ -3110,7 +3110,7 @@ P:NPC {
       choices = {
         { text = "A dwarf? Here?", next = "w7_odd2" },
         { text = "You should have turned him away.", next = "w7_odd3" },
-        { text = "Something else, Moorat.", next = "BACK" },
+        { text = "Let's speak of something else, Moorat.", next = "BACK" },
       },
     },
     w7_odd2 = {
@@ -3290,7 +3290,7 @@ P:NPC {
       choices = {
         { text = "Do you agree with the bow-lovers?", next = "w7_elders2" },
         { text = "The old ways are dying.", next = "w7_elders3" },
-        { text = "Something else, Kennah.", next = "BACK" },
+        { text = "Can we turn to something else, Kennah?", next = "BACK" },
       },
     },
     w7_elders2 = {
@@ -3463,7 +3463,7 @@ P:NPC {
       choices = {
         { text = "Why would he do that?", next = "w7_patient2" },
         { text = "He sounds foolish.", next = "w7_patient3" },
-        { text = "Something else, Vira.", next = "BACK" },
+        { text = "I had something else on my mind, Vira.", next = "BACK" },
       },
     },
     w7_patient2 = {
@@ -3644,7 +3644,7 @@ P:NPC {
       choices = {
         { text = "What did she sing?", next = "w7_learn2" },
         { text = "That's a hard way to learn.", next = "w7_learn3" },
-        { text = "Something else, Yonn.", next = "BACK" },
+        { text = "Let's speak of something else, Yonn.", next = "BACK" },
       },
     },
     w7_learn2 = {
@@ -3825,7 +3825,7 @@ P:NPC {
       choices = {
         { text = "Baine fishes?", next = "w7_bridge2" },
         { text = "Maybe the bait really is bad.", next = "w7_bridge3" },
-        { text = "Something else, Harn.", next = "BACK" },
+        { text = "I had something else on my mind, Harn.", next = "BACK" },
       },
     },
     w7_bridge2 = {

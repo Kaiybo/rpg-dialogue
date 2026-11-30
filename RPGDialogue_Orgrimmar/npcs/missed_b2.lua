@@ -191,7 +191,7 @@ P:NPC {
       choices = {
         { text = "And do the orcs here waste much?", next = "w2forge2" },
         { text = "Fire and iron seem far from the plains.", next = "w2forge2" },
-        { text = "Something else, Ox.", next = "BACK" },
+        { text = "Let me take this another way, Ox.", next = "BACK" },
       },
     },
     w2forge2 = {
@@ -210,7 +210,7 @@ P:NPC {
       lines = { { id = "ox_okothos2_l", text = "He tolerates us, as a tired bull tolerates a calf at his flank. When a student has learned all he can give, he sends them to me without a word, and I take that silence for the highest praise an orc can give." } },
       choices = {
         { text = "An orc's silence says a great deal.", next = "BACK" },
-        { text = "Something else, Ox.", next = "BACK" },
+        { text = "Let me ask you about something else, Ox.", next = "BACK" },
       },
     },
     ox_mithril = {
@@ -359,7 +359,7 @@ P:NPC {
       choices = {
         { text = "Was he right to make you?", next = "w2arm2" },
         { text = "A whole summer sounds cruel.", next = "w2arm2" },
-        { text = "Something else, Shayis.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shayis.", next = "BACK" },
       },
     },
     w2arm2 = {
@@ -478,7 +478,7 @@ P:NPC {
       choices = {
         { text = "What did the grunt mean?", next = "w2pleased2" },
         { text = "That sounds like a hard way to learn.", next = "w2pleased2" },
-        { text = "Something else, Snarl.", next = "BACK" },
+        { text = "Let's speak of something else, Snarl.", next = "BACK" },
       },
     },
     w2pleased2 = {
@@ -600,7 +600,7 @@ P:NPC {
       choices = {
         { text = "Has Saru let you use it yet?", next = "w2mark2" },
         { text = "A horse's tooth? That's funny.", next = "w2mark2" },
-        { text = "Something else, Ug'thok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ug'thok.", next = "BACK" },
       },
     },
     w2mark2 = {
@@ -637,7 +637,7 @@ P:NPC {
       lines = { { id = "ug_shayis2_l", text = "I listen to her more than to the master, because she explains things, and he only shouts that they are wrong. One day I will make an axe she cannot find a fault in, and that will be the day I know I am a smith." } },
       choices = {
         { text = "Good luck with that day.", next = "BACK" },
-        { text = "Something else, Ug'thok.", next = "BACK" },
+        { text = "Let me take this another way, Ug'thok.", next = "BACK" },
       },
     },
     hello = {
@@ -776,7 +776,7 @@ P:NPC {
       choices = {
         { text = "What did he learn from it?", next = "w2envy2" },
         { text = "The dwarves have had a long time to practise.", next = "w2envy2" },
-        { text = "Something else, Tumi.", next = "BACK" },
+        { text = "Let's speak of something else, Tumi.", next = "BACK" },
       },
     },
     w2envy2 = {
@@ -928,7 +928,7 @@ P:NPC {
       choices = {
         { text = "Did he come back?", next = "w2gift2" },
         { text = "That was a kind thing to do.", next = "w2gift2" },
-        { text = "Something else, Shoma.", next = "BACK" },
+        { text = "Let me ask you about something else, Shoma.", next = "BACK" },
       },
     },
     w2gift2 = {
@@ -1089,7 +1089,7 @@ P:NPC {
       choices = {
         { text = "Does Shoma mind the noise?", next = "w2target2" },
         { text = "I'd like to try a throw myself.", next = "w2target2" },
-        { text = "Something else, Zendo'jian.", next = "BACK" },
+        { text = "I have another question for you, Zendo'jian.", next = "BACK" },
       },
     },
     w2target2 = {

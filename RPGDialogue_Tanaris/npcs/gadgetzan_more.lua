@@ -656,7 +656,7 @@ P:NPC {
       lines = { { id = "bs_default", text = "The Goblin Sapper Charge, my pride and joy: ya strap it on, ya light it, and everything around ya has a very bad day, you included, a little. The insurance fellas call that collateral, and I call it a feature." } },
       choices = {
         { text = "That's a feature I could use.", next = "BACK" },
-        { text = "Something else, Nixx.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nixx.", next = "BACK" },
       },
     },
     gadgetzan = {
@@ -811,7 +811,7 @@ P:NPC {
     works_gnomish = {
       lines = { { id = "wg_default", text = "Because a goblin would sell it, take it apart to see which bit explodes, and then sell the pieces! Gnomish engineering is about making things that work beautifully, and the transporter needs that sort of patience, and a lot of very small screwdrivers." } },
       choices = {
-        { text = "Something else, Jhordy.", next = "BACK" },
+        { text = "Can we turn to something else, Jhordy?", next = "BACK" },
         { text = "Goodbye, Jhordy.", next = "END" },
       },
     },
@@ -1298,7 +1298,7 @@ P:NPC {
         { id = "hello_2", when = { profession = "Fishing" }, text = "A fellow angler! Then sit down, friend, because I've got opinions about the stonescale run, and nobody else in Steamwheedle will listen to 'em." },
       },
       again = {
-        { id = "hello_again1", text = "Something else, pal? I got nowhere to be." },
+        { id = "hello_again1", text = "I'd like to talk about something else, pal? I got nowhere to be." },
         { id = "hello_again2", text = "Go on, friend. The line's quiet anyhow." },
         { id = "hello_again3", text = "Ask away, pal, only keep it low, because the yellowtail spook easier than I do." },
       },

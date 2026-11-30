@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight where the Circle needs me, and earn it slowly.", next = "BACK", reply = "Slowly is the only way the Circle ever trusts anyone, warrior. I'll be glad to see your name come up in the reports.", fx = { align = { honor = 1 } } },
         { text = "I'll fight for the Circle when it pays. Friendship is a trade.", next = "BACK", reply = "Then you'll be paid in what the Circle can offer, and no more. I keep no shelf here for sellswords, warrior.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lorelae.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lorelae.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Trust should be earned in the field. That's right.", next = "BACK", reply = "It is, and I'm glad to hear a druid say it. The day you've done that work, you'll find your name in my ledger, right beside the elders'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Any druid should have what the Circle has. We're all its children.", next = "BACK", reply = "We are, and the Circle gives freely to its children, in time. But a child who never helps at home learns nothing, druid.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lorelae.", next = "BACK" },
+        { text = "Can we turn to something else, Lorelae?", next = "BACK" },
       },
     },
     dd_honored = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to see what you keep for the Circle's friends.", next = "BUSINESS" },
-        { text = "Something else, Lorelae.", next = "BACK" },
+        { text = "I have another question for you, Lorelae.", next = "BACK" },
       },
     },
     hello = {

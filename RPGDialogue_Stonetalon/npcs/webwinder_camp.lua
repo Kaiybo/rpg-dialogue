@@ -382,7 +382,7 @@ P:NPC {
       lines = { { id = "sr2_default", text = "In Ashenvale, yes, and I have buried friends there because of it. Here, the goblins are the axe and the Horde only another hand against them. I report what I see to Astranaar and let wiser heads decide what it means, {class}." } },
       choices = {
         { text = "I'm a night elf. Our wars don't follow us everywhere.", next = "BACK", reply = "Perhaps not, {g:brother|sister} of the forest, though in my experience they follow us further than we'd like.", when = { race = "NightElf" } },
-        { text = "Something else, Kaela.", next = "BACK" },
+        { text = "Can we turn to something else, Kaela?", next = "BACK" },
       },
     },
     elune = {

@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he mean by that?", next = "tha_zuul2" },
-        { text = "Something else, Tharlak.", next = "BACK" },
+        { text = "I have another question for you, Tharlak.", next = "BACK" },
       },
     },
     tha_zuul2 = {
@@ -206,7 +206,7 @@ P:NPC {
       choices = {
         { text = "That was a hard childhood.", next = "w8_mom2" },
         { text = "It made you a good guard.", next = "w8_mom2" },
-        { text = "Something else, Zuul.", next = "BACK" },
+        { text = "Let's speak of something else, Zuul.", next = "BACK" },
       },
     },
     w8_mom2 = {

@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "sr2_default", text = "It's four dead women who've agreed not to ruin each other, which is the same thing with less ceremony. We had a proper merchants' guild in Brill once, with a seal and a dinner, and I don't believe any of its officers came back." } },
       choices = {
         { text = "Then you four are the guild now.", next = "BACK", reply = "Don't say that to Mrs. Winters, she'll want the dinner." },
-        { text = "Something else, Abigail.", next = "BACK" },
+        { text = "Let me take this another way, Abigail.", next = "BACK" },
       },
     },
     crafter = {
@@ -210,7 +210,7 @@ P:NPC {
       lines = { { id = "se2_default", text = "Then it's young Oliver Dwor, who works so hard and has nobody to teach him, poor thing. I take him a candle every week so he needn't file in the dark, and he always says he doesn't need it and always uses it." } },
       choices = {
         { text = "You've adopted the whole street.", next = "BACK", reply = "Somebody ought to, dear. Being dead is no excuse for being neglected.", fx = { affinity = 1 } },
-        { text = "Something else, Mrs. Winters.", next = "BACK" },
+        { text = "Let me ask you about something else, Mrs. Winters.", next = "BACK" },
       },
     },
     news = {

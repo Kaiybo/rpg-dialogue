@@ -854,7 +854,7 @@ P:NPC {
       lines = { { id = "d0nf_default", text = "Gremlock Pilsnor at the Thunderbrew takes a barrel a week, an' Kazan Mogosh used tae take two for the quarry crews till the troggs came. Now Kazan takes one on his slate, an' I let him, for the crews have tae eat." } },
       choices = {
         { text = "That's generous of you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Gretta.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gretta.", next = "BACK" },
       },
     },
     d0_hands = {

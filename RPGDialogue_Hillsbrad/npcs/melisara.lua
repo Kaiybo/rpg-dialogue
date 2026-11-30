@@ -45,7 +45,7 @@ P:NPC {
       lines = { { id = "x7_darth2_l", text = "She resents nothing she can use, and she uses me. When I find a Syndicate camp in Alterac, it is Darthalia's deathguards who burn it, and the credit is shared out in the Undercity as Sharlindra pleases." } },
       choices = {
         { text = "Then it's a good arrangement.", next = "BACK", reply = "It is an arrangement. Among the Forsaken, that is the warmest word we have." },
-        { text = "Something else, Melisara.", next = "BACK" },
+        { text = "I have another question for you, Melisara.", next = "BACK" },
       },
     },
     x7_dalaran = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Then the Kirin Tor are wise to lock it.", next = "BACK", reply = "Wise, perhaps. But the Scourge learned long ago that locks only tell you where to dig.", fx = { align = { order = 1 } } },
         { text = "The Forsaken deserve whatever Dalaran hides.", next = "BACK", reply = "You speak like one of us. The Dark Lady would approve, I think, though she would not say so.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     w3_pikes = {
@@ -164,7 +164,7 @@ P:NPC {
       lines = {
         { id = "sh_default", text = "The Dark Lady's own lieutenant in the Undercity, and mine. She sees that what we recover reaches Lady Sylvanas, and she remembers the names of those who serve well, and those who don't." },
       },
-      choices = { { text = "Something else, Melisara.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Melisara?", next = "BACK" } },
     },
 
     banshee = {

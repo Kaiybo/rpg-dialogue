@@ -92,7 +92,7 @@ P:NPC {
     },
     humans = {
       lines = { { id = "hu_default", text = "The soldiers from Northwatch walk my beach sometimes, and they look at my hut, and they walk on. I've never given them reason to stop, and the sea would not like it if they did." } },
-      choices = { { text = "Something else, Islen.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Islen.", next = "BACK" } },
     },
     brine = {
       lines = { { id = "br_default", text = "Brine lives deep in the southern Barrens, alone, with the quilboar all around her and no protection but what she makes. She'll ask you why you've come, and you'd do well to have an honest answer." } },
@@ -107,7 +107,7 @@ P:NPC {
     },
     felwood = {
       lines = { { id = "fe_default", text = "It is not for me to decide if this water will be made pure, only to ask the spirits of water and let them judge whether the cause is just. Stopping the malice in Felwood seems noble enough, so give me a moment, and we'll hear what they say." } },
-      choices = { { text = "Something else, Islen.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Islen.", next = "BACK" } },
     },
     xanis = {
       lines = { { id = "xa_default", text = "Xanis and I sat by the same fire as children, before the tauren had a bluff to call home. He went up to the Spirit Rise to teach, and I came down to the sea to listen, and we both think the other chose wrongly." } },
@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "se4_default", text = "Sometimes it speaks of the drowned, the sailors from the ships Northwatch sank, who lie off this shore. I sing to them on the darkest nights, so they know someone remembers. The humans in the fort hear me and think it is the wind." } },
       choices = {
         { text = "I'm a shaman. Could I sing with you some night?", next = "BACK", reply = "You could, little one, if you come gently. The drowned do not mind new voices.", when = { class = "SHAMAN" } },
-        { text = "Something else, Islen.", next = "BACK" },
+        { text = "I had something else on my mind, Islen.", next = "BACK" },
       },
     },
   },
@@ -233,7 +233,7 @@ P:NPC {
     },
     jorn = {
       lines = { { id = "jo_default", text = "Jorn sends me those who've hunted the beasts of the Barrens, because he says a hunter must be prepared for every path. He prefers solid ground under his hooves, and I've never once seen him swim." } },
-      choices = { { text = "Something else, Mahren.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Mahren.", next = "BACK" } },
     },
     sea = {
       lines = { { id = "se_default", text = "Patiently, and with a long spear, and with the sea's salt stinging your nose. You learn the tides the way you'd learn a herd's paths, and you wait for the beast to come to the shallows." } },
@@ -248,7 +248,7 @@ P:NPC {
     },
     see = {
       lines = { { id = "sa_default", text = "It means you'll find, one day, that you know where a beast will be before it knows itself. Isha Awak lived his whole life knowing that, and now some of it lives in you." } },
-      choices = { { text = "Something else, Mahren.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Mahren.", next = "BACK" } },
     },
     islen = {
       lines = { { id = "mis_default", text = "She does, and she thinks I spend too much time with a spear in my hand and too little with my ears open. She may be right. Islen hears the water, I hear the wind, and between the two of us very little happens on this coast that we do not know." } },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "sl2_default", text = "Because they come back to the same sand every year, as my people came back to the same plains, and a hunter does not take what returns faithfully. The murlocs I would gladly thin, if they did not breed faster than I can throw." } },
       choices = {
         { text = "I'm a hunter. I'll thin the murlocs for you.", next = "BACK", reply = "Then go up the coast, where the nests are thickest, and mind their spears. They are small, but they are many.", when = { class = "HUNTER" } },
-        { text = "Something else, Mahren.", next = "BACK" },
+        { text = "Can we turn to something else, Mahren?", next = "BACK" },
       },
     },
   },

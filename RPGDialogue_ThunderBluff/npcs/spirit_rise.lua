@@ -102,7 +102,7 @@ P:NPC {
     tribe_teach = {
       lines = { { id = "tt_default", text = "They do, though I'd not say it to their faces, and neither will you. A tribe needs one who listens, one who builds and one who asks too many questions, and the spirits seem content with the three of us." } },
       choices = {
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Let me ask you about something else, elder.", next = "BACK" },
         { text = "Farewell, Tigor.", next = "END" },
       },
     },
@@ -128,7 +128,7 @@ P:NPC {
     },
     holy_ground = {
       lines = { { id = "hg_default", text = "The elders are right, and for once I agree with all of them. Before the bluffs held lifts and tents, Skychaser shaman climbed here alone to fast and listen, and the wind still remembers the ones who came up on their own hooves." } },
-      choices = { { text = "Something else, elder.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, elder.", next = "BACK" } },
     },
   },
 
@@ -172,7 +172,7 @@ P:NPC {
       choices = {
         { text = "Do they judge the grain?", next = "x7_siln2" },
         { text = "So she keeps the peace between you two.", next = "x7_siln2" },
-        { text = "Something else, Beram.", next = "BACK" },
+        { text = "Let's speak of something else, Beram.", next = "BACK" },
       },
     },
     x7_siln2 = {
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "Why should fire be so hard?", next = "x7_earn2" },
         { text = "The fire spirits nearly had me.", next = "x7_earn2", when = { class = "SHAMAN" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     x7_earn2 = {
@@ -258,7 +258,7 @@ P:NPC {
     },
     tigor_agree = {
       lines = { { id = "ta_default", text = "On the things that matter, yes: the spirits come first, a shaman serves the people, and Siln goes down into the caves far too often. We only argue about everything that comes after that, which keeps us both young." } },
-      choices = { { text = "Something else, Beram.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Beram.", next = "BACK" } },
     },
     carve = {
       lines = { { id = "cv_default", text = "A searing totem for a young shaman from Bloodhoof who burned through his last one in a week. It's cedar from the Stonetalon foothills, because cedar holds a fire spirit without cracking, which is more than I can say for pine." } },
@@ -405,7 +405,7 @@ P:NPC {
     },
     below_ask = {
       lines = { { id = "ba_default", text = "What it felt like to come back, whether they remember dying, and whether they hear the spirits at all. Thurston says the dead hear a great deal, but none of it is worth repeating, and I still can't tell if he was joking." } },
-      choices = { { text = "Something else, Siln.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Siln.", next = "BACK" } },
     },
     elders = {
       big = true,
@@ -585,7 +585,7 @@ P:NPC {
     },
     thurston_fond = {
       lines = { { id = "tf_default", text = "I am fond of silence, and he is its natural enemy. If something were to happen to him I would notice the quiet, and I suppose that is the nearest I come to sentiment." } },
-      choices = { { text = "Something else, Archmage.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Archmage?", next = "BACK" } },
     },
     mistake = {
       lines = { { id = "mi_default", text = "Casting while frightened. Fear makes a frostbolt wobble and a fireball go wherever it likes, and I have the scorch marks on this ceiling to prove it." } },
@@ -947,7 +947,7 @@ P:NPC {
     },
     visitors = {
       lines = { { id = "vi_default", text = "A few young shaman come to ask about the arcane, and Siln Skychaser comes to ask about death, which is a cheerier subject than you'd think. The elders never come, but they send bread, and I can't eat it, but I do appreciate the thought." } },
-      choices = { { text = "Something else, Thurston.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Thurston.", next = "BACK" } },
     },
     shymm = {
       lines = { { id = "sh_default", text = "He thinks I'm a disgrace to the dead, and he may be right, but somebody has to be. Underneath all that frost he's a fine teacher, and I've caught him smiling twice since the Plague, which must be some sort of record." } },
@@ -1343,7 +1343,7 @@ P:NPC {
         { id = "op_scarlet_r1", text = "Stopped, yes, though I pray for them all the same, because once they were village boys like mine. Go carefully if you go north." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Can we turn to something else, Father?", next = "BACK" },
       },
     },
     op_scarlet_r2 = {
@@ -1351,7 +1351,7 @@ P:NPC {
         { id = "op_scarlet_r2", text = "No, I suppose you can't, and I could not either, once. Fear is a terrible shepherd, child, and it led them a long way from their chapels." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Can we turn to something else, Father?", next = "BACK" },
       },
     },
     op_scarlet_r3 = {
@@ -1359,7 +1359,7 @@ P:NPC {
         { id = "op_scarlet_r3", text = "I understand it, child, though I'll not bless it. Come back with your soul still your own, and we'll call that a victory." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "I have another question for you, Father.", next = "BACK" },
       },
     },
     op_scarlet_r4 = {
@@ -1367,7 +1367,7 @@ P:NPC {
         { id = "op_scarlet_r4", text = "It was, I think, at the very start, and that's the saddest part of it. Every good cause has a first bad day, and theirs came early." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "I'd like to talk about something else, Father.", next = "BACK" },
       },
     },
     hello = {
@@ -1676,7 +1676,7 @@ P:NPC {
       lines = { { id = "x7_winter2_l", text = "I would, but the inn is full of talk, and up here the wind talks instead. Siln told me once that the winter wind carries the voices farthest, so if anyone is calling, this is the season I would hear it." } },
       choices = {
         { text = "Then keep listening, Gevreka.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, friend.", next = "BACK" },
+        { text = "I'd like to talk about something else, friend.", next = "BACK" },
       },
     },
     x7_ask = {

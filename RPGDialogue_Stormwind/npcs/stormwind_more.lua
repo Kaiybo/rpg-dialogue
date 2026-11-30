@@ -3014,7 +3014,7 @@ P:NPC {
       lines = {
         { id = "dd_mattingly_hk2a", text = "Perhaps you have, and perhaps you haven't, and I'm too old to change my mind about it. Keep your shield up and your eyes on the gate, and we'll both see who was right." },
       },
-      choices = { { text = "Something else, Major.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Major.", next = "BACK" } },
     },
 
     hello = {

@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the road open, however long it takes.", next = "BACK", reply = "Then you'll have my thanks every time I fly over it. Without that road, the Sanctuary would starve in a month.", fx = { align = { order = 1 } } },
         { text = "Roads are for patrols. I'd rather burn the satyrs out of their camps.", next = "BACK", reply = "Burn them if you can, and I'll not mourn a single satyr. But someone still has to keep the road.", fx = { align = { order = -1 } } },
-        { text = "Something else, Mishellena.", next = "BACK" },
+        { text = "I had something else on my mind, Mishellena.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "We will heal Felwood. You'll fly over green woods again.", next = "BACK", reply = "Elune, I hope so. I was young when I last flew over green woods here, and I barely remember the colour.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Felwood may be lost for good. Guard the beasts you have.", next = "BACK", reply = "I am, every day, and I'll keep guarding them. But I'd rather believe Felwood can come back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mishellena.", next = "BACK" },
+        { text = "I have another question for you, Mishellena.", next = "BACK" },
       },
     },
     hello = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk into Jaedenar and face them openly.", next = "BACK", reply = "Then you're braver than the rider was, and I hope luckier. Lok'tar, and watch the trees.", fx = { align = { honor = 1 } } },
         { text = "Then I'll find their camp and burn it while they sleep.", next = "BACK", reply = "That's how the Horde used to fight, and some days I miss it. Just come back with your wings whole.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brakkar.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brakkar.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help cleanse it. The beasts shouldn't suffer for us.", next = "BACK", reply = "Good. Clean that forest and my beasts will stop screaming every time we fly over it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde has its business here. The beasts will manage.", next = "BACK", reply = "The Horde has its business, aye, and I'll do it. But the beasts aren't the Horde's to waste.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brakkar.", next = "BACK" },
+        { text = "Let's speak of something else, Brakkar.", next = "BACK" },
       },
     },
     hello = {
@@ -441,7 +441,7 @@ P:NPC {
       choices = {
         { text = "Then I'll carry my own water and keep myself clean, Bale.", next = "BACK", reply = "Good, and you'll fight the better for it, friend. I've seen grunts go green around the mouth from one careless drink.", fx = { align = { light = 1 } } },
         { text = "Warriors drink what they find. A little sickness won't stop me.", next = "BACK", reply = "It will, friend, slowly, and you'll not know it until it's too late. Please, take a skin from my barrels.", fx = { align = { light = -1 } } },
-        { text = "Something else, Bale.", next = "BACK" },
+        { text = "Let me take this another way, Bale.", next = "BACK" },
       },
     },
     xhuntcl = {

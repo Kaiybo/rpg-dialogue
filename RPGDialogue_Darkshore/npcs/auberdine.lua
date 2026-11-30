@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Then find its source and burn it out.", next = "BACK", reply = "If we find it, perhaps. But fire is how the Highborne solved their problems, and look at the ruins they left along this shore.", fx = { align = { order = 1 } } },
         { text = "Some things heal on their own, given time.", next = "BACK", reply = "Spoken like a druid, and Tharnariun would agree. I am older and less patient than he is, I fear.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     hello = {
@@ -383,7 +383,7 @@ P:NPC {
       choices = {
         { text = "What did you do when the Well broke?", next = "kal_war2" },
         { text = "Do you blame the Highborne still?", next = "kal_war3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
     kal_war2 = {
@@ -594,7 +594,7 @@ P:NPC {
       choices = {
         { text = "That seems a harsh way to tell the story.", next = "hu_view2" },
         { text = "The Legion came for Kalimdor regardless of humans.", next = "hu_view2" },
-        { text = "Something else, Terenthis.", next = "BACK" },
+        { text = "I had something else on my mind, Terenthis.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -673,7 +673,7 @@ P:NPC {
       choices = {
         { text = "I'll track it back to its source.", next = "BACK", reply = "The source is somewhere in the Blackwood, hunter, where the furbolgs sleep on the moss. Elune guide your tracking, and come back to me first.", fx = { align = { order = 1 } } },
         { text = "Find the source yourself. I'll thin the furbolgs.", next = "BACK", reply = "Then thin them, and I will go looking for the source myself. My knees will curse you all the way to the Blackwood.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -939,7 +939,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand watch with you until we know.", next = "BACK", reply = "The watch will be easier with company, paladin, and the tide will tell us eventually. Bring a cloak, for the nights are cold here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The sea is the Sentinels' problem, not mine.", next = "BACK", reply = "It is, and they are stretched so thin you can see the gaps from here. I would be grateful for any help at all.", fx = { align = { order = -1 } } },
-        { text = "Something else, sister.", next = "BACK" },
+        { text = "I'd like to talk about something else, sister.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1278,7 +1278,7 @@ P:NPC {
       choices = {
         { text = "It was a fair bargain, and I'd make it again.", next = "BACK", reply = "It was, and I would make it again, though my sisters still grumble. The beach is safer for it.", fx = { align = { order = -1 } } },
         { text = "I should have been caught. You did Auberdine no favors.", next = "BACK", reply = "Perhaps you should have been, and perhaps I will answer for it yet. But Auberdine is still standing.", fx = { align = { order = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
     },
     moonkin = {
@@ -1448,7 +1448,7 @@ P:NPC {
       choices = {
         { text = "I swear I'll not touch her spirit.", next = "BACK", reply = "I will hold you to that oath, for she has suffered enough. Go, then, and walk carefully among my people.", fx = { align = { honor = 1 } } },
         { text = "The dead can be useful. I'll promise you nothing.", next = "BACK", reply = "Then I cannot let you go, and I will not help you. Leave her in peace.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1589,7 +1589,7 @@ P:NPC {
       choices = {
         { text = "Next time I'll take the advice and leave it off.", next = "BACK", reply = "Good, and you will be glad of it next crossing. Sleep well, warrior.", fx = { align = { order = 1 } } },
         { text = "My armor stays on. You never know what's coming.", next = "BACK", reply = "Then you will be seasick again, and I will not say I told you so. Sleep well.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1631,7 +1631,7 @@ P:NPC {
       choices = {
         { text = "I'll bless the rooms before I leave tonight.", next = "BACK", reply = "The guests will be grateful, priest, for they have had too many bad nights lately. Bless the hearth room too, if you would.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bad dreams are only dreams. Let them be.", next = "BACK", reply = "Perhaps, but they are troubling my guests, and I would rather they did not. Bless the rooms anyway, if you can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shaussiy.", next = "BACK" },
+        { text = "I had something else on my mind, Shaussiy.", next = "BACK" },
       },
     },
     xapala = {
@@ -1662,7 +1662,7 @@ P:NPC {
         { text = "The fishermen deserve safe water to row in.", next = "BACK", reply = "They do. A full boat means a full kitchen, and a happier town.", fx = { align = { light = 1 } } },
         { text = "The murlocs were there first. Let the fishermen go elsewhere.", next = "BACK", reply = "Then where would my kitchen get its fish? Rest, and we will not speak of it.", fx = { align = { light = -1 } } },
         { text = "The murlocs will be back sooner or later.", next = "dd_murk2" },
-        { text = "Something else, Shaussiy.", next = "BACK" },
+        { text = "I had something else on my mind, Shaussiy.", next = "BACK" },
       },
     },
     dd_murk2 = {

@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "Danlyia did the right thing.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -578,14 +578,14 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss it, the long life?", next = "ne_hyjal2" },
-        { text = "Something else, Laurna.", next = "BACK" },
+        { text = "Let me ask you about something else, Laurna.", next = "BACK" },
       },
     },
     ne_hyjal2 = {
       lines = {
         { id = "nhy2_default", text = "I miss never being tired. I do not miss watching everyone outside our people grow old while I stayed the same, and now at least I grow old beside them, which feels more like being alive than I expected." },
       },
-      choices = { { text = "Something else, Laurna.", next = "BACK", fx = { affinity = 1, learn = { "nordrassil" } } } },
+      choices = { { text = "I'd like to talk about something else, Laurna.", next = "BACK", fx = { affinity = 1, learn = { "nordrassil" } } } },
     },
   },
 
@@ -742,7 +742,7 @@ P:NPC {
       choices = {
         { text = "Just tell her plainly.", next = "BACK", fx = { align = { order = 1 } }, reply = "Plainly. Yes. I shall practise plainly on the cat tonight." },
         { text = "Send the list. She'll love it.", next = "BACK", fx = { align = { order = -1 } }, reply = "You think so? Oh, you have given me terrible courage." },
-        { text = "Something else, Jannok.", next = "BACK" },
+        { text = "I have another question for you, Jannok.", next = "BACK" },
       },
     },
   },
@@ -893,7 +893,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you tell?", next = "hunt_stable2" },
-        { text = "Something else, Seriadne.", next = "BACK" },
+        { text = "I have another question for you, Seriadne.", next = "BACK" },
       },
     },
     hunt_stable2 = {
@@ -1084,7 +1084,7 @@ P:NPC {
       },
       choices = {
         { text = "Every people wants a grand past.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Daryn.", next = "BACK" },
+        { text = "Let's speak of something else, Daryn.", next = "BACK" },
       },
     },
   },

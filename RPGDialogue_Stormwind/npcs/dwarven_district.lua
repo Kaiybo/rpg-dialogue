@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Plain fire for plain steel, then, Therum.", next = "BACK", reply = "Good. Plain fire's never once turned on the smith who lit it, an' that's more than the Dark Irons can say.", fx = { align = { light = 1 } } },
         { text = "The Dark Irons just didn't know what they were doing.", next = "BACK", reply = "They knew exactly what they were doin', an' that's what frightens me. Look at Blackrock now.", fx = { align = { light = -1 } } },
-        { text = "Something else, Therum.", next = "BACK" },
+        { text = "I had something else on my mind, Therum.", next = "BACK" },
       },
     },
     xdruid = {
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "I'll tell them, Kaita, and remind them to pay.", next = "BACK", reply = "Would ye? Then I'll throw in a bit o' extra coal fer yer trouble. Well, maybe.", fx = { align = { honor = 1 } } },
         { text = "Late payment's the Quarter's privilege, Kaita.", next = "BACK", reply = "That's what they think, an' that's why I charge 'em interest. Quietly.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kaita.", next = "BACK" },
+        { text = "Let's speak of something else, Kaita.", next = "BACK" },
       },
     },
     xdruid = {
@@ -453,7 +453,7 @@ P:NPC {
       choices = {
         { text = "Wise, Lilliam. Keep that one on paper.", next = "BACK", reply = "Wise, yes, and probably the reason I still have both eyebrows. It's on paper, firmly.", fx = { align = { order = 1 } } },
         { text = "Bind it properly and it'll do as it's told.", next = "BACK", reply = "That's what the last gnome said, and her workshop's now a crater with very good acoustics. I'll pass.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lilliam.", next = "BACK" },
+        { text = "I had something else on my mind, Lilliam.", next = "BACK" },
       },
     },
     xdruid = {
@@ -665,7 +665,7 @@ P:NPC {
       choices = {
         { text = "Pick and patience, then. Teach me the honest way.", next = "BACK", reply = "Good. It's slow, an' it's honest, an' it doesnae bring the roof down on ye.", fx = { align = { honor = 1 } } },
         { text = "A fireball's quicker, if you know where to aim it.", next = "BACK", reply = "Quicker, aye, an' ye'll be diggin' yerself out o' a cave-in. Pick an' patience, I said.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gelman.", next = "BACK" },
+        { text = "I had something else on my mind, Gelman.", next = "BACK" },
       },
     },
     xdruid = {

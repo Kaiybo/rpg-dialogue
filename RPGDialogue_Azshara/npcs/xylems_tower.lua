@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I'll go for your shard, and for the apprentice he ate.", next = "BACK", reply = "How very noble of you, and he'd have appreciated the thought, I'm sure. Do bring the shard back first, though.", fx = { align = { light = 1 } } },
         { text = "I'll go for the shard. The apprentice was your problem.", next = "BACK", reply = "He was, and frankly a disappointing one, but don't let him hear me say so. He's probably still listening, in there.", fx = { align = { light = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -331,7 +331,7 @@ P:NPC {
     },
     tablet_fail = {
       lines = { { id = "tf_default", text = "I want to read it, which is what one does with writing. If you were hoping for a confession, try the priests in Stormwind; they're better at that sort of thing." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
 
     morphaz = {
@@ -666,7 +666,7 @@ P:NPC {
       choices = {
         { text = "I'll be polite to the Archmage, which is more than you are.", next = "BACK", reply = "Ha! You'll find that I don't need to be, since I'm the one who sends you up. Be polite to him, or don't come back down.", fx = { align = { order = 1 } } },
         { text = "I'll be whatever I like to the Archmage. Just send me up.", next = "BACK", reply = "Very well, but don't blame me when you come down as a newt. He has a short temper with your sort.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sanath.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sanath.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -735,7 +735,7 @@ P:NPC {
       choices = {
         { text = "Your word holds you. Keep it, even if he's wrong.", next = "BACK", reply = "I will, and it's good to hear someone say it. I gave it before the tower had a roof, and I'll not break it now that it has one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If his work endangers the land, walk away. No oath is worth that.", next = "BACK", reply = "It's not so simple, druid, but I'll think on it. Perhaps one day I'll walk.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sanath.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sanath.", next = "BACK" },
       },
     },
     hello = {

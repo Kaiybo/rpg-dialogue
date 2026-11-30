@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I'll bring John back to you, Janice. Rest easy.", next = "BACK", reply = "Would you? Tell him to hurry, and tell him I've kept his supper warm, or I've tried to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Hand is gone, Janice. You should know the truth.", next = "BACK", reply = "Gone? But the knights were here only last spring, I remember the banners. Please don't say such things, it frightens me.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janice.", next = "BACK" },
+        { text = "Let me take this another way, Janice.", next = "BACK" },
       },
     },
     xrogue = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I'll find your package, Janice, and the knife too.", next = "BACK", reply = "Oh, would you? Thank you, and do check under the hay, because things keep wandering off.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A dead farm's things belong to whoever finds them.", next = "BACK", reply = "Dead farm? This is our farm, {class}, and those are our things, and I'll thank you to leave them where they are.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Janice.", next = "BACK" },
+        { text = "Can we turn to something else, Janice?", next = "BACK" },
       },
     },
     xhsham = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "The land can heal. I'll speak for it, Janice.", next = "BACK", reply = "Would you? I'd like to smell the wheat again, just once, before the winter. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The land's poisoned through, Janice. It won't come back.", next = "BACK", reply = "Won't come back? But Pa says it always comes back in spring. I'd rather believe Pa, if you don't mind.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janice.", next = "BACK" },
+        { text = "Can we turn to something else, Janice?", next = "BACK" },
       },
     },
     xmage = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "I'll carry word to Emma for you, Janice.", next = "BACK", reply = "Would you? Tell her I'm sorry about the letter, and that I think of her every evening.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some letters are best left unfinished, Janice.", next = "BACK", reply = "Perhaps you're right, though it seems a pity to leave it lying there. I'll just look at it a while longer.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janice.", next = "BACK" },
+        { text = "Let me ask you about something else, Janice.", next = "BACK" },
       },
     },
     xlock = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "It stays close, Janice. Nothing will harm you here.", next = "BACK", reply = "Thank you, and do keep it away from the window. John's coat is out there, and I can't bear to look.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My demon has seen far worse than your ghouls, Janice.", next = "BACK", reply = "I'm sure it has, and I'm sure you mean to comfort me, but please, keep it close all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janice.", next = "BACK" },
+        { text = "Let me take this another way, Janice.", next = "BACK" },
       },
     },
     hello = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "I'll give them a clean end. They deserve that much.", next = "BACK", reply = "They do, and I thank you for it. Let them run with the wind again, wherever they go.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A crippled wolf is an easy kill. That's all.", next = "BACK", reply = "Easy, yes, and that is the sorrow of it. I would ask you to remember what they were.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mulgris.", next = "BACK" },
+        { text = "Let's speak of something else, Mulgris.", next = "BACK" },
       },
     },
     xhsham = {
@@ -330,7 +330,7 @@ P:NPC {
       choices = {
         { text = "I'll listen for you, Mulgris, and answer it.", next = "BACK", reply = "Thank you. The earth will know your voice, and perhaps it will remember how to be whole.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The land here is lost. Save your strength.", next = "BACK", reply = "Lost, perhaps, but not forgotten, and the land remembers who listens. I will keep my strength for the end.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mulgris.", next = "BACK" },
+        { text = "Let me ask you about something else, Mulgris.", next = "BACK" },
       },
     },
     xmage = {
@@ -339,7 +339,7 @@ P:NPC {
       choices = {
         { text = "The Circle's way is honest. I respect it.", next = "BACK", reply = "Thank you. Honest is all a druid can hope to be, and it is enough for me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pride killed you, Mulgris, not the plague.", next = "BACK", reply = "Perhaps it did, and I have thought it myself on the long nights. I would not trade the Circle's way, even so.", fx = { align = { order = -1 } } },
-        { text = "Something else, Mulgris.", next = "BACK" },
+        { text = "Can we turn to something else, Mulgris?", next = "BACK" },
       },
     },
     xlock = {
@@ -351,7 +351,7 @@ P:NPC {
       choices = {
         { text = "Clean ends only, Mulgris. You have my word.", next = "BACK", reply = "Thank you. The wolves will rest easier, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My demon has to eat. The wolves are dying anyway.", next = "BACK", reply = "It must eat, and they are dying, and I cannot argue with either. Only let it be quick.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mulgris.", next = "BACK" },
+        { text = "I have another question for you, Mulgris.", next = "BACK" },
       },
     },
     hello = {
@@ -541,7 +541,7 @@ P:NPC {
       choices = {
         { text = "Then I'll find Pamela, for his sake and yours.", next = "BACK", reply = "Thank you. Find her, and tell her Aunt Marlene hasn't stopped looking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Darrowshire's dead, Marlene. Let them rest.", next = "BACK", reply = "Rest, perhaps, but not until I know where Pamela is. I can't rest without her.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marlene.", next = "BACK" },
+        { text = "I have another question for you, Marlene.", next = "BACK" },
       },
     },
     xhsham = {
@@ -550,7 +550,7 @@ P:NPC {
       choices = {
         { text = "I'll ask the spirits, and I'll find her.", next = "BACK", reply = "Thank you. If she's singing, I want to know where, and if she isn't, I want to know why.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "They are, I know, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marlene.", next = "BACK" },
+        { text = "Can we turn to something else, Marlene?", next = "BACK" },
       },
     },
     xmage = {
@@ -559,7 +559,7 @@ P:NPC {
       choices = {
         { text = "Joseph held the square bravely. I'll find what remains.", next = "BACK", reply = "Thank you. He'd want it known that he held, and I'd want her found.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The truth would only hurt you, Marlene.", next = "BACK", reply = "It might, but I've been hurting for years without knowing. I'd rather hurt with the truth.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Marlene.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marlene.", next = "BACK" },
       },
     },
     xlock = {
@@ -571,7 +571,7 @@ P:NPC {
       choices = {
         { text = "Somebody is coming for her now, Marlene. I am.", next = "BACK", reply = "Oh, thank you, {class}. I'll keep the lamp lit until you bring her back.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fear won't help Pamela. Let her go.", next = "BACK", reply = "I can't. I've tried, and I can't, and I won't stop looking until somebody finds her.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marlene.", next = "BACK" },
+        { text = "I have another question for you, Marlene.", next = "BACK" },
       },
     },
     hello = {
@@ -722,7 +722,7 @@ P:NPC {
       choices = {
         { text = "Then they need fighting fairly, in the open, steel on steel.", next = "BACK", reply = "Fairly, in the open? They'll ring every bell in Hearthglen and drown you in knights. Your funeral, {class}.", fx = { align = { honor = 1 } } },
         { text = "Strong walls have a weak gate somewhere. I'll find it.", next = "BACK", reply = "There's always one, and I was looking for it when they found me. If you find it, tell me where.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kirsta.", next = "BACK" },
+        { text = "Can we turn to something else, Kirsta?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -734,7 +734,7 @@ P:NPC {
       choices = {
         { text = "Dogs are honest hunters. It's their masters I'd fault.", next = "BACK", reply = "Fair, and true. The dogs were only doing their job, and doing it well.", fx = { align = { honor = 1 } } },
         { text = "Kill the handlers quietly and the dogs go home.", next = "BACK", reply = "Quietly is the only way, and you'd better be quieter than I was. Mind the stream.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kirsta.", next = "BACK" },
+        { text = "Let me ask you about something else, Kirsta.", next = "BACK" },
       },
     },
     hello = {
@@ -795,7 +795,7 @@ P:NPC {
       choices = {
         { text = "The Crusade deserves no mercy. Use me, and what I bring.", next = "BACK", reply = "There's someone after my own heart. Make it loud, whatever it is.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd rather not provoke the Crusade without need.", next = "BACK", reply = "Fair enough, and a good deal wiser than me. I'll find another way in.", fx = { align = { light = 1 } } },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "Let's speak of something else, scout.", next = "BACK" },
       },
     },
     who = {
@@ -961,7 +961,7 @@ P:NPC {
       choices = {
         { text = "I'll give them a soldier's end, swift and clean.", next = "BACK", reply = "Thank you. They deserve that, whatever they became.", fx = { align = { light = 1 } } },
         { text = "They served the Barovs by choice. They'll fall like the rest.", next = "BACK", reply = "Some of them did, and some of them only served supper. I'd ask you to remember the difference.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mistress Sarkhoff.", next = "BACK" },
+        { text = "I have another question for you, Mistress Sarkhoff.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -973,7 +973,7 @@ P:NPC {
       choices = {
         { text = "I'll lay the hounds to rest, for your sake and theirs.", next = "BACK", reply = "Thank you. They were good hounds, once, and the master was proud of them.", fx = { align = { light = 1 } } },
         { text = "The kennels aren't my concern, Eva, only the school.", next = "BACK", reply = "As you like, {g:sir|madam}. The kennels will wait for someone kinder.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mistress Sarkhoff.", next = "BACK" },
+        { text = "Can we turn to something else, Mistress Sarkhoff?", next = "BACK" },
       },
     },
     xhsham = {
@@ -982,7 +982,7 @@ P:NPC {
       choices = {
         { text = "Then we'll free the house and lay you both to rest.", next = "BACK", reply = "Thank you. Lucien will be glad to hear it, though he'll not say so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Barovs earned their ruin. Their servants too.", next = "BACK", reply = "Perhaps we did, {g:sir|madam}. We served them, and we stayed, and here we are.", fx = { align = { light = -1 } } },
-        { text = "Something else, Eva.", next = "BACK" },
+        { text = "I had something else on my mind, Eva.", next = "BACK" },
       },
     },
     hello = {

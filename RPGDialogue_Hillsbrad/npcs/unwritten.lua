@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "x7_report2_l", text = "I trust nothing, which is why I write them in the Deathstalkers' cipher. If the militia shoot one down, they'll find a list of turnips and a complaint about the weather, and they'll be right about the weather." } },
       choices = {
         { text = "A cipher about turnips. Clever.", next = "BACK", reply = "Darthalia thought so. She asked for the turnips to be real ones, for the kitchen." },
-        { text = "Something else, Lesh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lesh.", next = "BACK" },
       },
     },
     x7_orcs = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "The Horde stands together, living or dead.", next = "BACK", reply = "It stands together when it suits both halves. Today, it suits.", fx = { align = { honor = 1 } } },
         { text = "Use them while they're useful.", next = "BACK", reply = "Now you sound like the Executor. That's not entirely a compliment.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w3_spare = {
@@ -2016,7 +2016,7 @@ P:NPC {
       lines = { { id = "x7_supply2_l", text = "It keeps everyone in, which is worse. The Stormpike lads sing through the snowed-in weeks, and I've learned every verse of every drinking song in Dun Morogh, whether I wanted to or not." } },
       choices = {
         { text = "Better songs than silence.", next = "BACK", reply = "You haven't heard the Stormpike sing." },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     x7_wolf = {
@@ -2035,7 +2035,7 @@ P:NPC {
       choices = {
         { text = "Even enemies can share respect for the dead.", next = "BACK", reply = "They can. I'd not say so in front of Vanndar.", fx = { align = { honor = 1 } } },
         { text = "He was measuring you. Nothing more.", next = "BACK", reply = "Maybe so. If he was, he took the measure well.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w3_dwarves = {
@@ -2115,7 +2115,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't Tarren Mill honest fighting?", next = "xmill" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xmill = {

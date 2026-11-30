@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "oa2_default", text = "Not while he sleeps. Wake Naralex, and the water might run clean again in a season or two, and the beasts might go back to being only beasts. Leave him dreaming, and the green will keep creeping until the whole of the Barrens is the caverns' garden." } },
       choices = {
         { text = "I'm a druid. I'll do what I can to wake him.", next = "BACK", reply = "Then you'll carry the Circle's hope down there with you. Come back alive; we've lost enough druids to that dream.", when = { class = "DRUID" } },
-        { text = "Something else, Ebru.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ebru.", next = "BACK" },
       },
     },
   },
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "sp2_default", text = "Tonga Runetotem, at the Crossroads. Not every druid of Thunder Bluff thinks kindly of what Naralex tried here, but Tonga sent a runner up the hill asking what I'd found, and I sent back everything. Pride is a poor thing to keep when the water's turning." } },
       choices = {
         { text = "What did you tell him?", next = "spread3" },
-        { text = "Something else, Nalpak.", next = "BACK" },
+        { text = "I have another question for you, Nalpak.", next = "BACK" },
       },
     },
     spread3 = {
@@ -423,7 +423,7 @@ P:NPC {
       lines = { { id = "t2_default", text = "That the plains were given to us as they are, dry and wide, and that we learned to live by what they offer. A green Barrens would be another land with the same name. Arch Druid Hamuul hears those elders, and he hears me, and he has not yet said which of us is right." } },
       choices = {
         { text = "And what do you believe?", next = "tauren3" },
-        { text = "Something else, Falla.", next = "BACK" },
+        { text = "Can we turn to something else, Falla?", next = "BACK" },
       },
     },
     tauren3 = {

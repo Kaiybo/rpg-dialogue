@@ -41,7 +41,7 @@ P:NPC {
         { text = "The order still stands in Stormwind.", next = "w8_hand2" },
         { text = "Arthas broke more than a city.", next = "w8_hand2" },
         { text = "I'm a paladin. The oath still holds me.", next = "w8_hand2", when = { class = "PALADIN" } },
-        { text = "Something else, Aurius.", next = "BACK" },
+        { text = "I had something else on my mind, Aurius.", next = "BACK" },
       },
     },
     w8_hand2 = {

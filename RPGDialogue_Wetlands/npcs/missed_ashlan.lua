@@ -68,7 +68,7 @@ P:NPC {
         { text = "And the second best?", next = "w8_shot2" },
         { text = "A good shot needs a good gunsmith.", next = "w8_shot2" },
         { text = "I'm a hunter. I could give Roggo a contest.", next = "w8_shot2", when = { class = "HUNTER" } },
-        { text = "Something else, Ashlan.", next = "BACK" },
+        { text = "I had something else on my mind, Ashlan.", next = "BACK" },
       },
     },
     w8_shot2 = {

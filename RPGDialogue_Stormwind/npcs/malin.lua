@@ -54,7 +54,7 @@ P:NPC {
     },
     ml_argue = {
       lines = { { id = "mla_default", text = "Whether a mage owes anything to the kingdom that shelters him, mostly. He said Stromgarde had given him a tower and he'd give it his last breath, and he did, more or less, so I suppose he won." } },
-      choices = { { text = "Something else, Archmage.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Archmage.", next = "BACK" } },
     },
     ml_teach = {
       big = true,
@@ -62,14 +62,14 @@ P:NPC {
       choices = {
         { text = "I'll copy Frostbolt out tonight, every stroke.", next = "BACK", reply = "Good, and bring it to me when you're done. I'll show you the stroke Trelane always said was a mistake in the Kirin Tor's own primer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Copying is a scribe's work, not a mage's.", next = "BACK", reply = "Trelane would have set you two hundred pages for saying that, and he'd have been right to. Still, it's your hand.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
     ml_gem = {
       lines = { { id = "mlg_default", text = "Then you're keeping mana in a stone for later, which is very much what Trelane did with that phylactery of his, though he'd have bristled at the comparison. Mind you don't come to rely on the gem more than on yourself, because a mage who's empty without his agate is only half a mage." } },
       choices = {
         { text = "The gem's a reserve, not a crutch.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     hello = {

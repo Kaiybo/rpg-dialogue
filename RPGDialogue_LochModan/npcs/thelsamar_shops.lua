@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "I'll respect your birds. My companion can walk.", next = "BACK", reply = "Thank ye, that's more thought than most o' yer sort give. The birds will fly the sweeter for it, an' I'll no' have tae calm them down after.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your birds will learn to tolerate it.", next = "BACK", reply = "They'll learn tae peck it, more like, an' I'll no' stop them. Leave it on the ground or walk tae Ironforge.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thorgrum.", next = "BACK" },
+        { text = "I have another question for you, Thorgrum.", next = "BACK" },
       },
     },
     xdruid = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "That's a holy duty, Thorgrum, whatever name you pray to.", next = "BACK", reply = "Is it? I'd no' have called it that, but I'll take it, an' thank ye for sayin' so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are past caring who sits with them.", next = "BACK", reply = "Maybe they are, but I'm no', an' neither is the bird. We sit wi' them anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thorgrum.", next = "BACK" },
+        { text = "Let me ask you about something else, Thorgrum.", next = "BACK" },
       },
     },
     xapala = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Then I'll clear the skies of whelps for her.", next = "BACK", reply = "For her? Ye'd do that? Then she'll carry ye anywhere ye like, an' so will I.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fly safer routes, Thorgrum. A bird's not worth the risk.", next = "BACK", reply = "No' worth the risk? She's carried me through two wars, an' I'd no' trade her for all the gold in Ironforge.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thorgrum.", next = "BACK" },
+        { text = "Let's speak of something else, Thorgrum.", next = "BACK" },
       },
     },
     dd_tg_fall = {
@@ -257,7 +257,7 @@ P:NPC {
       choices = {
         { text = "Then I'll let them see me fight.", next = "BACK", reply = "Good, that's the way tae do it. Stand in a trogg fight once, an' ye'll have friends for life.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't need their trust. Fear works just as well.", next = "BACK", reply = "Fear, aye, they'll give ye that, an' a wide berth besides. But ye'll be lonely in a fight.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Morhan.", next = "BACK" },
+        { text = "Can we turn to something else, Morhan?", next = "BACK" },
       },
     },
     xdruid = {
@@ -317,7 +317,7 @@ P:NPC {
       choices = {
         { text = "Keep the jar, Morhan. Remembering them honours them.", next = "BACK", reply = "I will, an' I'll add tae it when I must. Thank ye for understandin'.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mend and sell, as you say. The dead don't need mail.", next = "BACK", reply = "They don't, but the next lad does, an' the mail's still good. Still, I keep the jar.", fx = { align = { light = -1 } } },
-        { text = "Something else, Morhan.", next = "BACK" },
+        { text = "Let's speak of something else, Morhan.", next = "BACK" },
       },
     },
     xapala = {
@@ -326,7 +326,7 @@ P:NPC {
       choices = {
         { text = "Then you're an honest smith, Morhan. I respect that.", next = "BACK", reply = "Honest, aye, an' proud o' it. Respect's worth more tae me than any sale.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A little gilding never hurt a sale, Morhan.", next = "BACK", reply = "It never hurt a sale, an' it's killed more than one dwarf. No' in my shop, friend.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Morhan.", next = "BACK" },
+        { text = "Can we turn to something else, Morhan?", next = "BACK" },
       },
     },
     hello = {
@@ -456,7 +456,7 @@ P:NPC {
       choices = {
         { text = "Real bread it is. Nothing beats it.", next = "BACK", reply = "Nothin' does, love, an' I'll be glad tae prove it. Have a heel o' the barley, an' tell me I'm wrong.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Conjured bread fills me just the same.", next = "BACK", reply = "Same, eh? Then ye've never had a proper loaf, an' I pity ye. Come back when ye're hungry for the real thing.", fx = { align = { order = -1 } } },
-        { text = "Something else, Honni.", next = "BACK" },
+        { text = "I have another question for you, Honni.", next = "BACK" },
       },
     },
     xdruid = {
@@ -516,7 +516,7 @@ P:NPC {
       choices = {
         { text = "That's a good basket, Honni. Keep it full.", next = "BACK", reply = "I will, love, as long as there's flour. There's widows in Thelsamar who'd never ask, so I dinnae make them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Folk should pay for bread. Free bread breeds idlers.", next = "BACK", reply = "Idlers? Ye've no' met the folk who take from it. I'll keep it full, an' ye can keep yer opinion.", fx = { align = { light = -1 } } },
-        { text = "Something else, Honni.", next = "BACK" },
+        { text = "Can we turn to something else, Honni?", next = "BACK" },
       },
     },
     xapala = {
@@ -525,7 +525,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand at the door with you, Honni.", next = "BACK", reply = "Would ye? Then we'll make a pair, an' the troggs willnae stand a chance against a peel an' a warrior.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Run, Honni. Ovens can be rebuilt.", next = "BACK", reply = "Run? From my own ovens? Ye've no' met many bakers, love. I'll stand, an' that's that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Honni.", next = "BACK" },
+        { text = "Let me ask you about something else, Honni.", next = "BACK" },
       },
     },
     hello = {
@@ -655,7 +655,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave the deep places alone.", next = "BACK", reply = "Wise, very wise. The deep has a habit o' wakin' up cranky, an' the troggs crawled out o' it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What's under the hills might be worth waking.", next = "BACK", reply = "Worth wakin'? Ye sound like the Dark Irons in their old days. I'll no' sell ye a pick for that.", fx = { align = { light = -1 } } },
-        { text = "Something else, Karm.", next = "BACK" },
+        { text = "Can we turn to something else, Karm?", next = "BACK" },
       },
     },
     xdruid = {
@@ -715,7 +715,7 @@ P:NPC {
       choices = {
         { text = "That's a kind thing, Karm. They'll remember it.", next = "BACK", reply = "I hope so. It's the least I can do, an' the most, some days.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A pick is a pick, Karm. Sell it again.", next = "BACK", reply = "It is, an' I've a shelf o' them I could. But a pick that went home wi' a dead miner goes back tae his kin.", fx = { align = { light = -1 } } },
-        { text = "Something else, Karm.", next = "BACK" },
+        { text = "I have another question for you, Karm.", next = "BACK" },
       },
     },
     xapala = {
@@ -724,7 +724,7 @@ P:NPC {
       choices = {
         { text = "Ironforge should order them closed. Lives before ore.", next = "BACK", reply = "They should, an' I've said it till I'm hoarse. I've written tae the King's council three times, an' never had a reply.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the miners choose. Their risk, their wage.", next = "BACK", reply = "Their risk, aye, an' their wage, but it's their families who pay when it goes wrong. I'll keep tellin' them which seams are safe.", fx = { align = { order = -1 } } },
-        { text = "Something else, Karm.", next = "BACK" },
+        { text = "I'd like to talk about something else, Karm.", next = "BACK" },
       },
     },
     hello = {

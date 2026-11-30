@@ -184,7 +184,7 @@ P:NPC {
         { id = "lc_default", text = "Nice try. Better tongues than yours have poked at me and come away with nothing, so buy something or move along." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
         { text = "Fine. Good day.", next = "END" },
       },
     },

@@ -40,7 +40,7 @@ P:NPC {
         { text = "A knife in a trogg's back is still a dead trogg.", next = "BACK", reply = "Aye, it is, but there's nae glory in it, an' nae story for the inn.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll stop counting and just keep killing.", next = "BACK", reply = "That's how it goes, in the end. The numbers stop meanin' anythin' after the first few hundred.", fx = { align = { light = -1 } } },
         { text = "I count so I remember what it costs.", next = "BACK", reply = "Hm. That's a priest's answer, but I'll no' laugh at it. Somebody ought tae remember.", fx = { align = { light = 1 } } },
-        { text = "Something else, Wallbang.", next = "BACK" },
+        { text = "Can we turn to something else, Wallbang?", next = "BACK" },
       },
     },
     hello = {

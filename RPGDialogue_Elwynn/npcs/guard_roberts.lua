@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "d6_lake2_a", text = "Fish, and nets, and the shore, and I don't think they'd say no to a guard who couldn't run. Jason Mathers on the pier will tell you all about it, at length, if you buy a fish first." } },
       choices = {
         { text = "I'll see Jason Mathers, then.", next = "BACK", fx = { learn = { "murlocs_east" } } },
-        { text = "Something else, Roberts.", next = "BACK" },
+        { text = "I had something else on my mind, Roberts.", next = "BACK" },
       },
     },
 

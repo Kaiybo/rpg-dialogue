@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Good wards are worth any price.", next = "BACK", reply = "A depositor who understands overhead, friend, which is rarer than you'd think and very welcome at my counter.", fx = { align = { order = 1 } } },
         { text = "You overcharge and blame the mages for it.", next = "BACK", reply = "Overcharge is such an ugly word, friend, and I'd prefer you said that the mages charge, and I merely pass it along.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gimblethorn.", next = "BACK" },
+        { text = "Let me take this another way, Gimblethorn.", next = "BACK" },
       },
     },
     xapriest = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Stormwind's right to keep watch.", next = "BACK", reply = "Aye, and the goblins would say the same about watching Stormwind, so everybody's watching everybody and the ale's still cold.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spying on neutral ground is dishonest.", next = "BACK", reply = "It is, but so's half of what happens in Gadgetzan, and I'd rather know who's dishonest than pretend nobody is.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bera.", next = "BACK" },
+        { text = "Can we turn to something else, Bera?", next = "BACK" },
       },
     },
     xapriest = {
@@ -655,7 +655,7 @@ P:NPC {
       choices = {
         { text = "The Shattered Hand serve the Horde with honor.", next = "BACK", reply = "They do, and they do it far from here, which is how I prefer it in Gadgetzan.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honor doesn't win wars. Shadows do.", next = "BACK", reply = "Shadows do not win wars, they only stab people in their beds, and I have seen enough of that to last a lifetime.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -832,7 +832,7 @@ P:NPC {
       choices = {
         { text = "My servant goes where I please.", next = "BACK", reply = "And my kitchen goes where I please, pal, which is to say, away from your little friend, so mind the stove.", fx = { align = { order = -1 } } },
         { text = "I'll keep my demon out of your soup.", next = "BACK", reply = "Bless you, friend, and if you do, I'll toss it a scrap of something charred so it doesn't feel left out.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Dirge.", next = "BACK" },
+        { text = "Let me take this another way, Dirge.", next = "BACK" },
       },
     },
     xapriest = {
@@ -1286,7 +1286,7 @@ P:NPC {
       choices = {
         { text = "I bind demons. I don't serve them.", next = "BACK", reply = "So said many of the Highborne before they knelt, and I will believe you when I see the end of it, not before.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Legion's power is mine to use.", next = "BACK", reply = "Then take your gear and go, because I will not have that said in front of my forge twice.", fx = { align = { light = -1 } } },
-        { text = "Something else, smith.", next = "BACK" },
+        { text = "Let me take this another way, smith.", next = "BACK" },
       },
     },
     xdruid = {

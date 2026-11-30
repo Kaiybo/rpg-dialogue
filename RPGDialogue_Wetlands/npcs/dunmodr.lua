@@ -50,7 +50,7 @@ P:NPC {
         { id = "opn_stromgarde_r_default", text = "Nor have I, an' at this rate I never will, so I'll take yer silence for a kindness." },
       },
       choices = {
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "Let me take this another way, Rhag.", next = "BACK" },
       },
     },
     opn_stromgarde_r_retake = {
@@ -58,7 +58,7 @@ P:NPC {
         { id = "opn_stromgarde_r_retake", text = "Aye, an' I'll drink tae it, if I ever get leave tae drink. Tell Captain Nials that if ye pass Refuge Pointe; she'll like hearin' it from someone who isnae under her command." },
       },
       choices = {
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "Let's speak of something else, Rhag.", next = "BACK" },
       },
     },
     opn_stromgarde_r_lost = {
@@ -66,7 +66,7 @@ P:NPC {
         { id = "opn_stromgarde_r_lost", text = "Ye might be right, an' that's a hard thing tae hear on a wall like this one, for they'd say the same about us. Don't say it tae Longbraid, I beg ye." },
       },
       choices = {
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rhag.", next = "BACK" },
       },
     },
     opn_stromgarde_r_proud = {
@@ -74,7 +74,7 @@ P:NPC {
         { id = "opn_stromgarde_r_proud", text = "They did leave, aye, after the Second War, an' we never understood it. But a proud man still bleeds the same as a humble one, an' they've bled plenty." },
       },
       choices = {
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "Can we turn to something else, Rhag?", next = "BACK" },
       },
     },
     hello = {
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Somebody must have planned it.", next = "span_who" },
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "I had something else on my mind, Rhag.", next = "BACK" },
       },
     },
     span_who = {
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "A soldier's body matters less than the bridge.", next = "BACK", reply = "Ye're right, an' that's the worst o' it. Rustlocke would've said the same, the stubborn fool, an' it doesnae make it any easier tae hear.", fx = { align = { light = -1 } } },
         { text = "When the bridge is safe, bring him home.", next = "BACK", reply = "That's a promise I made him over his own cairn o' stones, an' I'll keep it. Thank ye for sayin' it, for there's few here who'll speak his name.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Rhag.", next = "BACK" },
+        { text = "I had something else on my mind, Rhag.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Stromgarde worth Nials's stubbornness?", next = "opn_stromgarde" },
-        { text = "Something else, Rhag.", next = "BACK", fx = { learn = { "thandol_span" } } },
+        { text = "Can we turn to something else, Rhag?", next = "BACK", fx = { learn = { "thandol_span" } } },
       },
     },
 

@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "How many can you keep?", next = "rol_led2" },
-        { text = "Something else, Deputy Mayor.", next = "BACK" },
+        { text = "Let me take this another way, Deputy Mayor.", next = "BACK" },
       },
     },
     rol_led2 = {

@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "Faith steadies the hand better than coin. I'll pray with them.", next = "BACK", reply = "Then you'll be welcome at the evening fire, friend, because the drivers could use a bit of steadying.", fx = { align = { light = 1 } } },
         { text = "A crossbow answers faster than any prayer. Keep them armed.", next = "BACK", reply = "They're armed, believe me, but a crossbow and a prayer together never hurt anybody on this road.", fx = { align = { light = -1 } } },
-        { text = "Something else, Cork.", next = "BACK" },
+        { text = "Let me ask you about something else, Cork.", next = "BACK" },
       },
     },
     xapala = {
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "Find the leak and make an example of him.", next = "BACK", reply = "An example? Maybe, though I'd rather just have him stop talking, and Nijel's Point has a cell for that.", fx = { align = { honor = -1 } } },
         { text = "Find the leak and turn him over to Nijel's Point.", next = "BACK", reply = "That's the right way, and I'll put it in the ledger, which is how I like everything settled.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else, Rigger.", next = "BACK" },
+        { text = "Let me take this another way, Rigger.", next = "BACK" },
       },
     },
     xlock = {
@@ -1118,7 +1118,7 @@ P:NPC {
       },
       choices = {
         { text = "The beast decides. We just try to keep up.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Rexxar.", next = "BACK" },
+        { text = "Let's speak of something else, Rexxar.", next = "BACK" },
       },
     },
     ds_1 = {
@@ -1133,7 +1133,7 @@ P:NPC {
       lines = { { id = "ds2_default", text = "Old kodos walk there when their time comes, and nobody knows how they find the way. The tauren call it sacred and the centaur call it a quarry for bones, and some evenings I sit on the ridge and watch, because it's the only thing in Desolace that dies with any dignity." } },
       choices = {
         { text = "Should the Horde take whatever the land gives, then?", next = "big_wild" },
-        { text = "Something else, Rexxar.", next = "BACK" },
+        { text = "Let me take this another way, Rexxar.", next = "BACK" },
       },
     },
     ds_blade = {
@@ -1152,7 +1152,7 @@ P:NPC {
       choices = {
         { text = "Take only what you need, and leave the forest standing.", next = "BACK", reply = "That is what the tauren understand, and what the Warsong and the elves have both forgotten in Ashenvale.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Nobody owns the wilds. The strong take what they can.", next = "BACK", reply = "Then the strong will take until nothing is left, and the wilds will take them in the end.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rexxar.", next = "BACK" },
+        { text = "Let's speak of something else, Rexxar.", next = "BACK" },
       },
     },
     war = {
@@ -1167,7 +1167,7 @@ P:NPC {
         { text = "What happened at Theramore?", next = "war_daelin" },
         { text = "Tell me about the harpies of the Barrens.", next = "war_harpy" },
         { text = "I'd guess the Stonemaul ogres took some convincing to join the Horde.", next = "war_stonemaul" },
-        { text = "Something else, Rexxar.", next = "BACK" },
+        { text = "Let me ask you about something else, Rexxar.", next = "BACK" },
       },
     },
     war_old = {

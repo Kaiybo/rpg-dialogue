@@ -814,7 +814,7 @@ P:NPC {
       choices = {
         { text = "Selling both is just good sense.", next = "BACK", reply = "That's what Skindle says. I'd rather it were said by someone who doesn't own the building.", fx = { align = { order = -1 } } },
         { text = "A man who sells cures shouldn't sell the sickness.", next = "BACK", reply = "Maybe so, but if I stopped, the goblins on the docks would sell worse of both.", fx = { align = { order = 1 } } },
-        { text = "Something else, Garrett.", next = "BACK" },
+        { text = "Can we turn to something else, Garrett?", next = "BACK" },
       },
     },
     x7_hills = {
@@ -841,7 +841,7 @@ P:NPC {
         { text = "Who collects the venom for you?", next = "w8_ing2" },
         { text = "Name it anyway.", next = "w8_ing2" },
         { text = "I gather herbs. Would you buy from me?", next = "w8_ing2", when = { profession = "Herbalism" } },
-        { text = "Something else, Garrett.", next = "BACK" },
+        { text = "Can we turn to something else, Garrett?", next = "BACK" },
       },
     },
     w8_ing2 = {

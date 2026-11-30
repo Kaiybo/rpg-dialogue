@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Every part of healing matters, Farley. Even the mop.", next = "BACK", reply = "Bless you for that, and I'll tell Melika you said so. The mop doesn't get much credit.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "An inn's no infirmary. Send them up to the Abbey.", next = "BACK", reply = "The Abbey's a long walk for a man with a broken leg, friend. They can bleed on my floor for a bit.", fx = { align = { light = -1 } } },
-        { text = "Something else, Farley.", next = "BACK" },
+        { text = "Let me take this another way, Farley.", next = "BACK" },
       },
     },
     xapala = {

@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Take only what's needed. The land will thank you.", next = "BACK", reply = "That's it exactly, an' the valley will thank ye with fat boars for years tae come, which is the best thanks a hunter could ask for.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A boar's a boar. I'll take every one I see.", next = "BACK", reply = "Steady on, there's a difference between a hunter an' a famine, an' I'd rather have boars tae hunt next winter than a valley full o' empty snow.", fx = { align = { light = -1 } } },
-        { text = "Something else, Talin.", next = "BACK" },
+        { text = "Let me ask you about something else, Talin.", next = "BACK" },
       },
     },
     mail = {
@@ -164,7 +164,7 @@ P:NPC {
     mail_grelin = {
       lines = { { id = "mg_default", text = "Watchin' the Frostmane fer the Senate, so he says, an' writin' it all down fer his brother Senir in Kharanos. A clever man, Grelin, though he couldnae hit a boar if it sat on him." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     trick = {
       lines = { { id = "t_default", text = "Let it come tae ye. A boar charges in a straight line an' it cannae turn worth a copper, so step aside at the last moment an' it'll go right past wi' its tusks in the snow." },

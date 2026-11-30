@@ -823,7 +823,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "It has, and not by luck. Light's Hope stands on hallowed ground, where the Scourge's power falters. The Argent Dawn kept the faith here when there was little else left to keep." } },
       choices = {
         { text = "Who commands the Dawn here, besides you?", next = "dawn" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Commander.", next = "BACK" },
       },
     },
     dawn = {

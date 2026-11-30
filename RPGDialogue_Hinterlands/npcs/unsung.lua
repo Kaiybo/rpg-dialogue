@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "Then I'll honour them by flying into the fight bravely.", next = "BACK", reply = "That's the way tae do it. Old Stormclaw went down over Jintha'Alor wi' his rider still swingin', an' every bird in the aerie screamed for him that night.", fx = { align = { honor = 1 } } },
         { text = "Gryphons are weapons of war, Guthrum. Nothing more.", next = "BACK", reply = "Weapons? Ye've never flown one, have ye? They'll teach ye different, an' quick.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Guthrum.", next = "BACK" },
+        { text = "I have another question for you, Guthrum.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "I'll speak their names to the Light, Guthrum.", next = "BACK", reply = "Bless ye. They'd want their names said, an' the birds too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Words won't bring them home. I'll avenge them instead.", next = "BACK", reply = "Aye, I'd like tae see that, an' so would every rider at the Peak. Bring back their harness, if ye can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Guthrum.", next = "BACK" },
+        { text = "I have another question for you, Guthrum.", next = "BACK" },
       },
     },
     xlock = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "I'll treat your gryphons with respect, Guthrum.", next = "BACK", reply = "Good. They'll carry ye smoother for it, an' I'll sleep easier.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast is a beast. It'll carry me regardless.", next = "BACK", reply = "It will, aye, an' it'll remember ye. I've seen a bird wait three years tae nip a rider who kicked it once, an' it got him good.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Guthrum.", next = "BACK" },
+        { text = "I'd like to talk about something else, Guthrum.", next = "BACK" },
       },
     },
     hello = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Your work matters as much as any warrior's. Be proud.", next = "BACK", reply = "Thank ye. It's good tae hear somebody say it, for the riders never do.", fx = { align = { honor = 1 } } },
         { text = "Hauling coal isn't fighting. Warriors earn the glory.", next = "BACK", reply = "Aye, they do, an' they'd have no hammers wi'out my carts. I'll remember ye said that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Harggan.", next = "BACK" },
+        { text = "Let me take this another way, Harggan.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -301,7 +301,7 @@ P:NPC {
       choices = {
         { text = "A fair price for fair work. That's only right.", next = "BACK", reply = "That's how I do it, an' how I'll keep doin' it. Come back when yer plate needs mendin'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Plate's plate. I'll pay what I have to.", next = "BACK", reply = "Then ye'll pay fair, same as everyone, an' I'll no' gouge ye.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Harggan.", next = "BACK" },
+        { text = "Let me take this another way, Harggan.", next = "BACK" },
       },
     },
     xapriest = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for them, Harggan, and ride the road myself.", next = "BACK", reply = "Bless ye. Ride it carefully, an' watch the trees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't fix a road. Wider ledges would.", next = "BACK", reply = "Aye, they would, but the rock's too hard for wider. I've tried.", fx = { align = { light = -1 } } },
-        { text = "Something else, Harggan.", next = "BACK" },
+        { text = "Let me ask you about something else, Harggan.", next = "BACK" },
       },
     },
     xmage = {
@@ -319,7 +319,7 @@ P:NPC {
       choices = {
         { text = "Honest sweat built Aerie Peak. Nothing wrong with that.", next = "BACK", reply = "Aye, it did, an' I'm proud o' every cart. Thank ye.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "He could have done it. He just didn't care to.", next = "BACK", reply = "Maybe he could, an' maybe he couldnae. I'll never know, an' my back's paid for it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Harggan.", next = "BACK" },
+        { text = "I have another question for you, Harggan.", next = "BACK" },
       },
     },
     hello = {
@@ -366,7 +366,7 @@ P:NPC {
       choices = {
         { text = "I'd guard your carts for honest coin.", next = "BACK", reply = "Honest coin for honest guardin', aye. I'll take ye up on it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Easier to rob the trolls before they rob you.", next = "BACK", reply = "Ha! Rob the robbers, is it? I like the sound o' that, though the Thane might no'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Harggan.", next = "BACK" },
+        { text = "Let me take this another way, Harggan.", next = "BACK" },
       },
     },
     xlock = {

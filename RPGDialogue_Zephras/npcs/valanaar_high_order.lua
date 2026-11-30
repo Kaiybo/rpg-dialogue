@@ -419,7 +419,7 @@ P:NPC {
         { text = "What did they complain about?", next = "w8_arc2" },
         { text = "A supply ledger? That's precious?", next = "w8_arc2" },
         { text = "I'm a mage. Old records hide surprising things.", next = "w8_arc2", when = { class = "MAGE" } },
-        { text = "Something else, Dondallion.", next = "BACK" },
+        { text = "I had something else on my mind, Dondallion.", next = "BACK" },
       },
     },
     w8_arc2 = {
@@ -608,7 +608,7 @@ P:NPC {
         { text = "Who tested it?", next = "w8_dng2" },
         { text = "Why make it at all?", next = "w8_dng2" },
         { text = "I'm an alchemist. Your base is too strong.", next = "w8_dng2", when = { profession = "Alchemy" } },
-        { text = "Something else, Iaadaria.", next = "BACK" },
+        { text = "I have another question for you, Iaadaria.", next = "BACK" },
       },
     },
     w8_dng2 = {
@@ -789,7 +789,7 @@ P:NPC {
       },
       choices = {
         { text = "So the magisters wear your blue.", next = "oth_dye2" },
-        { text = "Something else, Othesia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Othesia.", next = "BACK" },
       },
     },
     oth_dye2 = {
@@ -971,7 +971,7 @@ P:NPC {
       choices = {
         { text = "What did the Supreme Magister do?", next = "w8_fun2" },
         { text = "Poor dwarf.", next = "w8_fun2" },
-        { text = "Something else, Gelia.", next = "BACK" },
+        { text = "Can we turn to something else, Gelia?", next = "BACK" },
       },
     },
     w8_fun2 = {
@@ -1155,7 +1155,7 @@ P:NPC {
       choices = {
         { text = "What did it look like?", next = "w8_fly2" },
         { text = "So you stayed to keep others safe.", next = "w8_fly2" },
-        { text = "Something else, Dockmaster.", next = "BACK" },
+        { text = "I have another question for you, Dockmaster.", next = "BACK" },
       },
     },
     w8_fly2 = {

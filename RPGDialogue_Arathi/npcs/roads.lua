@@ -46,7 +46,7 @@ P:NPC {
         { id = "opn_forsaken_r_default", text = "Agreed. We'll talk later; papers first." },
       },
       choices = {
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Let's speak of something else, Quae.", next = "BACK" },
       },
     },
     opn_forsaken_r_hate = {
@@ -54,7 +54,7 @@ P:NPC {
         { id = "opn_forsaken_r_hate", text = "I'd like to, believe me, but there's two of us on this ridge and a farm full of them down there. Papers first, fire later." },
       },
       choices = {
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "I have another question for you, Quae.", next = "BACK" },
       },
     },
     opn_forsaken_r_pity = {
@@ -62,7 +62,7 @@ P:NPC {
         { id = "opn_forsaken_r_pity", text = "Maybe. Kinelory would kiss you for saying it, and then she'd faint. I'll keep watching them all the same, people or not." },
       },
       choices = {
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Let me ask you about something else, Quae.", next = "BACK" },
       },
     },
     opn_forsaken_r_watch = {
@@ -70,7 +70,7 @@ P:NPC {
         { id = "opn_forsaken_r_watch", text = "Glad someone thinks so. I've watched so long that my feet have stopped complaining, but at least the watching does some good." },
       },
       choices = {
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "I had something else on my mind, Quae.", next = "BACK" },
       },
     },
     opn_forsaken_r_dangerous = {
@@ -78,7 +78,7 @@ P:NPC {
         { id = "opn_forsaken_r_plague", text = "That's the part that keeps me on this ridge. Whatever they are, what they're brewing doesn't care which flag you fly." },
       },
       choices = {
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Let me take this another way, Quae.", next = "BACK" },
       },
     },
     xdsham = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "Thank you. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
         { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Then I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "I had something else on my mind, Quae.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "The Light will stand against it. We'll stop it here.", next = "BACK", reply = "I hope so. I'll pray for it too, quietly, where Kinelory can't see me do it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then strike first and leave nothing standing. Mercy can wait.", next = "BACK", reply = "That's what my heart says, every night up here. My head keeps telling it to wait.", fx = { align = { light = -1 } } },
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Can we turn to something else, Quae?", next = "BACK" },
       },
     },
     xapala = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Patience first, then. Let's learn what they're planning.", next = "BACK", reply = "Patience it is, and thank you. Kinelory will hate it, but she'll thank you later.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If there's plague down there, I'll burn it out now.", next = "BACK", reply = "Then you'll spread it across the Highlands if you're wrong about the wind. Wait a little, please.", fx = { align = { order = -1 } } },
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Let me ask you about something else, Quae.", next = "BACK" },
       },
     },
     xlock = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Boring it is. I'll keep my creature back.", next = "BACK", reply = "Thank you. Boring keeps us alive, and I've grown very fond of boring since I came up this ridge.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them notice. What I keep could clear that farm alone.", next = "BACK", reply = "It could, and it might bring every Forsaken in Arathi down on our heads. Please, not yet.", fx = { align = { order = -1 } } },
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "I have another question for you, Quae.", next = "BACK" },
       },
     },
     hello = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "If it's plague, it has to be stopped at once.", next = "BACK", reply = "That's what I'm afraid of, and why I want the papers read properly before we do anything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their recipes could be useful to us, you know.", next = "BACK", reply = "Useful? I've seen what plague does, and I'd rather not see what we'd do with it. Let's burn it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Quae.", next = "BACK" },
+        { text = "Can we turn to something else, Quae?", next = "BACK" },
       },
     },
     courier = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "I'll stay close and keep you safe. I promise.", next = "BACK", reply = "Then I'll walk up to him a little taller. Thank you, truly.", fx = { align = { honor = 1 } } },
         { text = "I'll cover you, but if it goes wrong, I'm leaving.", next = "BACK", reply = "That's fair, and honest, which is more than most people bother with. I'll try very hard not to give you a reason.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kinelory.", next = "BACK" },
+        { text = "Let me ask you about something else, Kinelory.", next = "BACK" },
       },
     },
     xapriest = {
@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "Bring me the papers and we'll read them together.", next = "BACK", reply = "He'll like that. Two readers and one argument, and Phin will be very happy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Ciphers are dull. I'd rather just burn the courier.", next = "BACK", reply = "Phin would never forgive you, and neither would I. We need what's in those papers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kinelory.", next = "BACK" },
+        { text = "I have another question for you, Kinelory.", next = "BACK" },
       },
     },
     hello = {
@@ -379,7 +379,7 @@ P:NPC {
       choices = {
         { text = "There's no shame in shaking. You're braver than you think.", next = "BACK", reply = "Thank you. I'm not sure that's true, but I'll pretend it is until it's over.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shaking gets people killed. Steady yourself.", next = "BACK", reply = "You're right, and I'm trying. My legs just haven't heard the news.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kinelory.", next = "BACK" },
+        { text = "I had something else on my mind, Kinelory.", next = "BACK" },
       },
     },
     xlock = {
@@ -418,7 +418,7 @@ P:NPC {
       lines = {
         { id = "qu_default", text = "She would say that, wouldn't she? She's right, of course, but she also writes like a spider fell in the inkpot, so we each have our failings." },
       },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     warrior = {
       lines = { { id = "wr_default", text = "Oh, thank the Light, a proper warrior! Stand in the road and shout at them, please, and I'll be the one nobody notices." } },
@@ -465,7 +465,7 @@ P:NPC {
       choices = {
         { text = "Stay behind me and keep to the path, Professor.", next = "BACK", reply = "Very sensible, and I'll measure your stride as we go. Purely for science, you understand.", fx = { align = { order = 1 } } },
         { text = "Forget the path. We charge straight through and run for it.", next = "BACK", reply = "Charge? Through kobolds? My calculations give that a very poor survival rate, but I'll run fast.", fx = { align = { order = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "Let's speak of something else, Professor.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -494,7 +494,7 @@ P:NPC {
       choices = {
         { text = "I'll see you out safely, and smite only what attacks.", next = "BACK", reply = "Very proper, and very much appreciated. I'll stay behind you at a calculated distance.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anything that waves a pick at us gets smitten.", next = "BACK", reply = "That's most of them, by my count, so smite away, and I'll take notes.", fx = { align = { light = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "Let me take this another way, Professor.", next = "BACK" },
       },
     },
     xrogue = {
@@ -503,7 +503,7 @@ P:NPC {
       choices = {
         { text = "I'll fetch back what's yours, Professor.", next = "BACK", reply = "Thank you! The astrolabe is irreplaceable, and the notes even more so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A brass astrolabe, you say? I could find a buyer.", next = "BACK", reply = "A buyer? It's an heirloom! I'll want it back, if you please, unsold.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "I have another question for you, Professor.", next = "BACK" },
       },
     },
     xpriest = {
@@ -512,7 +512,7 @@ P:NPC {
       choices = {
         { text = "Someone always listens, Professor. Take heart.", next = "BACK", reply = "Thank you. I'll take heart, and I'll take my notes, if they're still in one piece.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Nobody listened. Your own wits got you through.", next = "BACK", reply = "My wits, yes, and a good deal of running. I'll take the credit, then.", fx = { align = { light = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "I had something else on my mind, Professor.", next = "BACK" },
       },
     },
     xhsham = {
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "The earth deserves to be heard, not footnoted.", next = "BACK", reply = "Heard, then, and footnoted afterwards, if the earth doesn't mind. I'll compromise.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Write it down, then. Knowledge should be kept properly.", next = "BACK", reply = "Exactly my view! Every tunnel catalogued, every mineral named, and every kobold noted.", fx = { align = { order = 1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "I have another question for you, Professor.", next = "BACK" },
       },
     },
     xmage = {
@@ -530,7 +530,7 @@ P:NPC {
       choices = {
         { text = "Learning first, Professor. The salvage can wait.", next = "BACK", reply = "Learning first, yes, though the goblins won't like it. I'll share my findings either way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The goblin has the right idea. Salvage pays.", next = "BACK", reply = "It does pay, I'll grant you, and my research grants are very small. Perhaps a little salvage.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "Let me take this another way, Professor.", next = "BACK" },
       },
     },
     xlock = {
@@ -541,7 +541,7 @@ P:NPC {
       choices = {
         { text = "Fair enough, Professor. My demon stays civil, for now.", next = "BACK", reply = "Thank you. Civil demons make for much better footnotes than uncivil ones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The books were right about some of us. Mind which kind I am.", next = "BACK", reply = "How refreshingly honest! I'll add a footnote to the books, then, with your permission.", fx = { align = { light = -1 } } },
-        { text = "Something else, Professor.", next = "BACK" },
+        { text = "I have another question for you, Professor.", next = "BACK" },
       },
     },
     hello = {
@@ -598,7 +598,7 @@ P:NPC {
       lines = {
         { id = "ko_default", text = "\"You no take candle!\" That's the whole of their philosophy, I'm afraid. They light the tunnels with them and fight over them like misers over coins." },
       },
-      choices = { { text = "Something else, Professor.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else, Professor.", next = "BACK", fx = { affinity = 1 } } },
     },
     coast = {
       lines = {

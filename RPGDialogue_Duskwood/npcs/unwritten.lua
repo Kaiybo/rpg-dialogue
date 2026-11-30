@@ -31,7 +31,7 @@ P:NPC {
       choices = {
         { text = "Did anyone search?", next = "blo_hope2" },
         { text = "Leave it as it is. Hope costs nothing.", next = "blo_hope2" },
-        { text = "Something else, Blomberg.", next = "BACK" },
+        { text = "Let's speak of something else, Blomberg.", next = "BACK" },
       },
     },
     blo_hope2 = {
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "What about the signpost?", next = "hut_yrs2" },
-        { text = "Something else, Hutchins.", next = "BACK" },
+        { text = "Let me take this another way, Hutchins.", next = "BACK" },
       },
     },
     hut_yrs2 = {
@@ -197,7 +197,7 @@ P:NPC {
         { id = "hut_yrs3_1", text = "A good sign, ha! I'll have that one, friend, and I'll use it on Blomberg tonight and he won't laugh at it either. That's how I know it's a good one, because he tries hardest not to laugh at the good ones." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hut_blo1 = {
@@ -677,7 +677,7 @@ P:NPC {
       },
       choices = {
         { text = "Something bigger than a murloc?", next = "jor_reef2" },
-        { text = "Something else, Jordan.", next = "BACK" },
+        { text = "I had something else on my mind, Jordan.", next = "BACK" },
       },
     },
     jor_reef2 = {

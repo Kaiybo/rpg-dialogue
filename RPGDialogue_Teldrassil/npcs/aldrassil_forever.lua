@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "Simple things are worth remembering.", next = "BACK" },
-        { text = "Something else, Sylassa.", next = "BACK" },
+        { text = "I have another question for you, Sylassa.", next = "BACK" },
       },
     },
     hello = {
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to fill one of those spaces.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Sylassa.", next = "BACK" },
+        { text = "Can we turn to something else, Sylassa?", next = "BACK" },
       },
     },
   },
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "Leaving some was wise.", next = "BACK", fx = { align = { order = 1 } }, reply = "The druids would say so. I only know it felt right at the time." },
         { text = "You should've taken it all.", next = "BACK", fx = { align = { order = -1 } }, reply = "A dwarf said that to me once, at length. I still do not regret it." },
-        { text = "Something else, Fanorran.", next = "BACK" },
+        { text = "Let me ask you about something else, Fanorran.", next = "BACK" },
       },
     },
   },
@@ -690,7 +690,7 @@ P:NPC {
       },
       choices = {
         { text = "Your hand knows best.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Terunne.", next = "BACK" },
+        { text = "I have another question for you, Terunne.", next = "BACK" },
       },
     },
   },

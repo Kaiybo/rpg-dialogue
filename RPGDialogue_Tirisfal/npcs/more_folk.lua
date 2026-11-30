@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "t_default", text = "The eldest son of Gregor Agamand, who owned the mills and most of the folk who worked them. Thurman was kind, which in that family was a kind of weakness, and I loved him for it." } },
       choices = {
         { text = "Why didn't he leave with you?", next = "thurman2" },
-        { text = "Something else, Yvette.", next = "BACK" },
+        { text = "I'd like to talk about something else, Yvette.", next = "BACK" },
       },
     },
     thurman2 = {
@@ -283,7 +283,7 @@ P:NPC {
       lines = { { id = "k2_default", text = "The voidwalker is the one I would trust, if I trusted any of them. It stands where it is put and takes the blows meant for its master, and it has never once pretended to like him, which is more honesty than you will get from most of Brill." } },
       choices = {
         { text = "You sound almost fond of it.", next = "BACK", reply = "I am fond of anything that does its work without conversation. Deathguard Royann in the cellar is another, and I have told her so." },
-        { text = "Something else, Ageron.", next = "BACK" },
+        { text = "I had something else on my mind, Ageron.", next = "BACK" },
       },
     },
 
@@ -346,7 +346,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "Once or twice, and never anything that mattered. Imps are spiteful rather than ambitious, and a singed tablecloth is about the limit of their imagination." } },
       choices = {
         { text = "That's reassuring, in a way.", next = "BACK", reply = "It is the only reassurance I offer, so make the most of it." },
-        { text = "Something else, Ageron.", next = "BACK" },
+        { text = "Can we turn to something else, Ageron?", next = "BACK" },
       },
     },
   },
@@ -436,7 +436,7 @@ P:NPC {
       lines = { { id = "y2_default", text = "Deathguard Saltain sends the newly risen out to put them down, and to bring back what is still worth sewing on. I do not care for the scavenging, but I will say for Saltain that he never sends anyone toward my crypt." } },
       choices = {
         { text = "Then you and he have an understanding.", next = "BACK", reply = "We have a silence, which among the Forsaken is very nearly the same thing." },
-        { text = "Something else, Caretaker.", next = "BACK" },
+        { text = "Let's speak of something else, Caretaker.", next = "BACK" },
       },
     },
     buried = {
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "The road's lucky to have you, then.", next = "BACK", reply = "The road doesn't know it's lucky, and I'd thank you not to tell it." },
-        { text = "Something else, Terrence.", next = "BACK" },
+        { text = "Let me ask you about something else, Terrence.", next = "BACK" },
       },
     },
     d2_living = {
@@ -1333,7 +1333,7 @@ P:NPC {
       lines = { { id = "st2_default", text = "It never is, though I let people go on telling it. If the Scarlet Crusade ever comes up the road in strength, Brill fights out of this cellar, and I'd rather the Crusade's spies heard about a bored guard and some ale." } },
       choices = {
         { text = "Then I'll keep telling the joke.", next = "BACK", reply = "Good. Tell it loudly, and tell it at the bar, where it'll travel.", fx = { affinity = 1 } },
-        { text = "Something else, Royann.", next = "BACK" },
+        { text = "Can we turn to something else, Royann?", next = "BACK" },
       },
     },
     ceiling = {
@@ -1536,7 +1536,7 @@ P:NPC {
       lines = { { id = "tr2_default", text = "Some of it, and nobody warns you. I can still set a rivet and judge a hide across the room, but fine stitching wants a steadiness I left in the ground, so I leave the fancy work to hands that came back in better order." } },
       choices = {
         { text = "You judge a hide well enough to run a shop.", next = "BACK", reply = "I do, and I'll not be pitied for the rest. Half this town is missing something, and most of them lost more than a neat stitch." },
-        { text = "Something else, Eliza.", next = "BACK" },
+        { text = "I have another question for you, Eliza.", next = "BACK" },
       },
     },
     skinner = {
@@ -1589,7 +1589,7 @@ P:NPC {
       lines = { { id = "r_default", text = "They come up from Deathknell in whatever they were buried in, which is never armor. I sell them a pair of boots first, because the road from the graveyard is long and their feet are in a dreadful state." } },
       choices = {
         { text = "Practical of you.", next = "BACK" },
-        { text = "Something else, Eliza.", next = "BACK" },
+        { text = "Let me take this another way, Eliza.", next = "BACK" },
       },
     },
   },
@@ -1715,7 +1715,7 @@ P:NPC {
       lines = { { id = "cu2_default", text = "Abe Winters does, since he sells the armor and I sell what goes through it, and we've agreed not to think too hard about that. Mrs. Winters sends people to both of us, whether they asked her or not." } },
       choices = {
         { text = "A town that looks after its own.", next = "BACK", reply = "It has to. There's nobody else going to look after a town full of corpses, is there?" },
-        { text = "Something else, Oliver.", next = "BACK" },
+        { text = "Let me take this another way, Oliver.", next = "BACK" },
       },
     },
     shop = {
@@ -1882,7 +1882,7 @@ P:NPC {
       lines = { { id = "ba2_default", text = "In a heartbeat, if I had one. But the soil won't heal in any time that matters, friend, and I'd be growing barley for a town that can't taste beer, so I've made my peace with the cellar." } },
       choices = {
         { text = "You've made the best of a bad harvest.", next = "BACK", reply = "That's all farming ever was, even in the good years. You plant, and then you make the best of whatever comes up.", fx = { affinity = 1 } },
-        { text = "Something else, Hamlin.", next = "BACK" },
+        { text = "Let's speak of something else, Hamlin.", next = "BACK" },
       },
     },
     cellar = {
@@ -1952,7 +1952,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Farmers stay put when there's a field to mind, but a basket goes where the hungry are. I walk Brill from the stables to the graveyard and back, and somebody always wants a mushroom." } },
       choices = {
         { text = "Even in the graveyard?", next = "BACK", reply = "Especially there. Mourners get peckish, and the Forsaken are always mourning something." },
-        { text = "Something else, Hamlin.", next = "BACK" },
+        { text = "I have another question for you, Hamlin.", next = "BACK" },
       },
     },
   },
@@ -2064,7 +2064,7 @@ P:NPC {
       lines = { { id = "fi2_default", text = "Some laugh and some go quiet, and one big fellow sat down on my anvil and didn't speak for an hour. I let him sit, and then I took his straps in four holes and sent him to Executor Arren, and he's a Deathguard in Brill now." } },
       choices = {
         { text = "You did more than fit his armor.", next = "BACK", reply = "I gave him somewhere to sit, that's all. The straps did the rest, because a man feels better in armor that fits him.", fx = { affinity = 1 } },
-        { text = "Something else, Rand.", next = "BACK" },
+        { text = "Let me take this another way, Rand.", next = "BACK" },
       },
     },
     shops = {
@@ -2243,7 +2243,7 @@ P:NPC {
       lines = { { id = "be2_default", text = "It is, and my arms told me so for the first month. But there's no grain in Tirisfal now and nobody to tally it for, and a suit of mail is a thing you can hold up at the end of the day and say that you made it." } },
       choices = {
         { text = "The anvil suits you better than the ledger did.", next = "BACK", reply = "Do you know, I think it does. Don't tell the missus I said so, because she liked being married to a clerk.", fx = { affinity = 1 } },
-        { text = "Something else, Abe.", next = "BACK" },
+        { text = "Let me take this another way, Abe.", next = "BACK" },
       },
     },
     taught = {
@@ -2467,7 +2467,7 @@ P:NPC {
       lines = { { id = "si2_default", text = "Against them you want reach and a clear road home. The Crusaders camped south of the village are trained and armoured, and I tell every customer that a new sword doesn't make a new swordsman, though not many of them hear it." } },
       choices = {
         { text = "I heard it.", next = "BACK", reply = "Then you're ahead of most, and you'll likely be back to buy a second one. That's all the proof I need.", fx = { affinity = 1 } },
-        { text = "Something else, Harold.", next = "BACK" },
+        { text = "Let me take this another way, Harold.", next = "BACK" },
       },
     },
     forge = {
@@ -2607,7 +2607,7 @@ P:NPC {
       lines = { { id = "sp2_default", text = "That Rupert Boch's pupils are well drilled and frightened of him, which is as it should be. And that the newly risen make careless masters at first, because a person who has already died once is slow to believe that anything worse can happen." } },
       choices = {
         { text = "Something worse can always happen.", next = "BACK", reply = "It can, and I have a shelf of books describing it. I am glad that one of us did not need to read them to know.", fx = { affinity = 1 } },
-        { text = "Something else, Gina.", next = "BACK" },
+        { text = "Can we turn to something else, Gina?", next = "BACK" },
       },
     },
     speak3 = {
@@ -2809,7 +2809,7 @@ P:NPC {
       lines = { { id = "la2_default", text = "He drank it thinking it would steady his hands, and it did, for good, along with the rest of him. They stood him in a corner of the apothecary's until it wore off, which took nine days, and he has labelled everything he owns ever since." } },
       choices = {
         { text = "A hard way to learn tidiness.", next = "BACK", reply = "There is no easy way. I merely try to sell people the lesson before they need it." },
-        { text = "Something else, Selina.", next = "BACK" },
+        { text = "I had something else on my mind, Selina.", next = "BACK" },
       },
     },
     vials = {
@@ -3009,7 +3009,7 @@ P:NPC {
       lines = { { id = "su2_default", text = "The magic has no allegiance. A Crusader's ward against the undead yields the same strange dust as a farmer's lucky buckle, and I admit to a small satisfaction when the first becomes a protection on a Deathguard's shield." } },
       choices = {
         { text = "That's a neat kind of justice.", next = "BACK", reply = "It is merely thrift, but I allow myself to enjoy it.", fx = { affinity = 1 } },
-        { text = "Something else, Vance.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vance.", next = "BACK" },
       },
     },
     first = {
@@ -3169,7 +3169,7 @@ P:NPC {
       lines = { { id = "bs2_default", text = "As long as my arm was at the time, which I grant you isn't quite the length it used to be. A fisherman's allowed that much. The fish was real enough, and it's still in there, because I put it back and I've been after it again ever since." } },
       choices = {
         { text = "I hope you never catch it.", next = "BACK", reply = "Do you know, so do I. It'd leave me with nothing to do tomorrow.", fx = { affinity = 1 } },
-        { text = "Something else, Clyde.", next = "BACK" },
+        { text = "I have another question for you, Clyde.", next = "BACK" },
       },
     },
     lake = {
@@ -3358,7 +3358,7 @@ P:NPC {
       lines = { { id = "by2_default", text = "Why not? We don't sleep, and the nights in Tirisfal are long. I've sold poles to three Deathguard this month, and they stand along the bank after their watch like herons and never say a word to each other." } },
       choices = {
         { text = "That's almost a cheerful thought.", next = "BACK", reply = "It's a profitable one, which is better. But I'll allow it's nice to see them at it." },
-        { text = "Something else, Martine.", next = "BACK" },
+        { text = "Let's speak of something else, Martine.", next = "BACK" },
       },
     },
     bait = {
@@ -3450,7 +3450,7 @@ P:NPC {
       },
       choices = {
         { text = "You've the measure of him.", next = "BACK", reply = "I'd the measure of men like him long before I died. They don't change much." },
-        { text = "Something else, Shelene.", next = "BACK" },
+        { text = "Let me ask you about something else, Shelene.", next = "BACK" },
       },
     },
     d2_pupils = {
@@ -3524,7 +3524,7 @@ P:NPC {
       lines = { { id = "ho2_default", text = "Clyde Kellen and Martine Tramblay, down at the water, and they send us the odd fish skin to see what we'll make of it. The Deathguard pass twice a watch, and Eliza Callen comes out from Brill to buy whatever my pupils finish that's fit to sell." } },
       choices = {
         { text = "So your pupils' work ends up on her rack.", next = "BACK", reply = "The good pieces do. The rest I cut up for laces, and there are a great many laces." },
-        { text = "Something else, Shelene.", next = "BACK" },
+        { text = "Can we turn to something else, Shelene?", next = "BACK" },
       },
     },
     hides = {
@@ -3681,7 +3681,7 @@ P:NPC {
       lines = { { id = "bt2_default", text = "Shelene lines gloves with it, and there's nothing softer. The apothecaries want it too, for straining things I've not asked about, and they pay double for a wing with no holes, which is how the Deathguard came to hear of me." } },
       choices = {
         { text = "Famous among apothecaries. That's a mixed blessing.", next = "BACK", reply = "It is! I get the best customers in Tirisfal and I don't dare ask any of them in for supper." },
-        { text = "Something else, Rand.", next = "BACK" },
+        { text = "Can we turn to something else, Rand?", next = "BACK" },
       },
     },
     shelene = {
@@ -3882,7 +3882,7 @@ P:NPC {
       lines = { { id = "po2_default", text = "I get along with anybody who settles their account. There's a fella called Deyrek stands by the tower all day watchin' my ship come in, never rides, never buys, just watches. I offered him a discount on a free trip and he still said no, which I gotta respect." } },
       choices = {
         { text = "A discount on a free trip.", next = "BACK", reply = "It's about the principle, friend. You always leave the customer feelin' like they got a deal, even when there ain't one." },
-        { text = "Something else, Zapetta.", next = "BACK" },
+        { text = "Let's speak of something else, Zapetta.", next = "BACK" },
       },
     },
     hin = {
@@ -4065,7 +4065,7 @@ P:NPC {
       lines = { { id = "zp2_default", text = "Nez'raz, yeah, down at the Grom'gol tower, and don't think I don't know it. So I land her like I'm settin' down a crate of eggs, every single time, and that weasel's got nothin' to write home about. Best thing that ever happened to my record, bein' spied on." } },
       choices = {
         { text = "So his spying made you the better pilot.", next = "BACK", reply = "Ha! Don't you dare tell him. I want him to keep payin' for the postage.", fx = { affinity = 1 } },
-        { text = "Something else, Hin.", next = "BACK" },
+        { text = "Let's speak of something else, Hin.", next = "BACK" },
       },
     },
     cold = {

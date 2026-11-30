@@ -232,7 +232,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight harder and die less.", next = "BACK", reply = "That's the spirit of a brave, though it's easier said than done. May you keep more of yourself than I did.", fx = { align = { order = -1 } } },
         { text = "I'll fight smarter, and pick my battles.", next = "BACK", reply = "Wise, and rarer than it should be. An old warrior's best weapon is knowing which fights to walk away from.", fx = { align = { order = 1 } } },
-        { text = "Something else, Vark.", next = "BACK" },
+        { text = "I have another question for you, Vark.", next = "BACK" },
       },
     },
     hu_view = {
@@ -470,7 +470,7 @@ P:NPC {
       choices = {
         { text = "Let the kodo die where their ancestors lie.", next = "BACK", reply = "That's what my heart says too, though my head isn't so sure. I'll pray to the Earth Mother on it tonight.", fx = { align = { order = 1 } } },
         { text = "Better a working life than a lonely death.", next = "BACK", reply = "Perhaps, and Smeed would say the same, though he'd say it with a price attached. You may be right; I'll think on it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Roon.", next = "BACK" },
+        { text = "I had something else on my mind, Roon.", next = "BACK" },
       },
     },
     hello = {

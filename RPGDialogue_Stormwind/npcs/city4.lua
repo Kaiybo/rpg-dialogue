@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Then I'll serve where you put me, General.", next = "BACK", reply = "Good. Discipline on the wall is all I ask, and the gates are where they stay.", fx = { align = { order = 1 } } },
         { text = "Your walls need what I bring, General, gates or not.", next = "BACK", reply = "It may, and I'll use it if the walls are breached. Until then, keep it outside my gates.", fx = { align = { order = -1 } } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let's speak of something else, General.", next = "BACK" },
       },
     },
     xdruid = {
@@ -357,7 +357,7 @@ P:NPC {
     },
     duty_what = {
       lines = { { id = "duty_what_l", text = "What Lothar's soldiers did when the orders ran out: find the nearest people in trouble and stand in front of them. Redridge, if you want my advice; Lakeshire's watch can't hold that bridge alone." } },
-      choices = { { text = "Something else, General.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind, General.", next = "BACK", fx = { affinity = 1 } } },
     },
     scouts = {
       lines = { { id = "scouts_l", text = "I need them everywhere. The army never trained many; a human with a bow and a hound was a poacher, in my day, and now I'd pay one in gold to tell me what the Blackrock orcs are doing in the Redridge hills." } },
@@ -382,7 +382,7 @@ P:NPC {
       lines = { { id = "sentinels_l", text = "So I hear, and I hear they do it well. Your Sentinels are all volunteers and all soldiers, which is more than I can say of the Watch; I'd learn from them if Darnassus weren't so far." } },
       choices = {
         { text = "They'd teach you, if you asked.", next = "sentinels_ask" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I had something else on my mind, General.", next = "BACK" },
       },
     },
     sentinels_ask = {
@@ -573,7 +573,7 @@ P:NPC {
       choices = {
         { text = "Then keep the file thin. I'll give you no reason.", next = "BACK", reply = "That's what they all say, pal, and the thin ones are always the most expensive. Renzik's watchin'.", fx = { align = { order = 1 } } },
         { text = "Files burn, Renzik. Mine especially.", next = "BACK", reply = "Files burn, sure, and Renzik keeps copies, pal, in three places, one of 'em fireproof. Try harder.", fx = { align = { order = -1 } } },
-        { text = "Something else, Renzik.", next = "BACK" },
+        { text = "Can we turn to something else, Renzik?", next = "BACK" },
       },
     },
     xdruid = {
@@ -778,7 +778,7 @@ P:NPC {
       choices = {
         { text = "Understood, Major. I'll keep my hands in sight.", next = "BACK", reply = "Good. Keep them there, and we'll get along.", fx = { align = { order = 1 } } },
         { text = "Your reports tell half of it, Major.", next = "BACK", reply = "Then I'll read the other half too, and I'll keep both eyes on you while I do.", fx = { align = { order = -1 } } },
-        { text = "Something else, Major.", next = "BACK" },
+        { text = "I had something else on my mind, Major.", next = "BACK" },
       },
     },
     xdruid = {
@@ -998,7 +998,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pay for my roll and keep your secret.", next = "BACK", reply = "Thank you, friend. Some secrets taste better with butter.", fx = { align = { honor = 1 } } },
         { text = "Six rolls? I'll take them, and pay you next time.", next = "BACK", reply = "Next time, is it? That's what the last one said, friend, and the one before. Still, take them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Let me take this another way, Thomas.", next = "BACK" },
       },
     },
     xdruid = {

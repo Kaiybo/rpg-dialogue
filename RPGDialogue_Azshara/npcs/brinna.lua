@@ -67,7 +67,7 @@ P:NPC {
         { text = "The orcs will never change. We should drive them out.", next = "BACK", reply = "Perhaps. But talk like that has filled a lot of graves already. Pick your arrows.", fx = { align = { light = -1 } } },
         { text = "The dead deserved rest, even the Highborne.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The Highborne earned their torment. I did it for you.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Brinna.", next = "BACK" },
+        { text = "Can we turn to something else, Brinna?", next = "BACK" },
       },
     },
     hello = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Grief makes good bows.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Brinna.", next = "BACK" },
+        { text = "Can we turn to something else, Brinna?", next = "BACK" },
       },
     },
   },

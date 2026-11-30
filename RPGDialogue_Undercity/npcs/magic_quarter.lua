@@ -369,7 +369,7 @@ P:NPC {
     },
     imp_void = {
       lines = { { id = "iv_default", text = "The voidwalker, which says nothing and does what it's told, and is therefore much more dangerous. A servant that never complains is a servant you stop watching, and that's the very first mistake I teach my pupils not to make." } },
-      choices = { { text = "Something else, Kerwin.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Kerwin?", next = "BACK" } },
     },
     imp_trouble = {
       lines = { { id = "it_default", text = "Then you've left it room, and it's found it. Write the binding again tonight, plainly and with no flourishes, and read it to the imp twice, and it will sulk, which is how you'll know you've won." } },

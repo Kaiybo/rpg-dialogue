@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "x7_draz2_l", text = "Ogres forget anything they cannot eat, {class}. The paint washes off in every rain, and Draz'Zilb has it painted again the next morning, and that is how you hold a swamp with words instead of axes." } },
       choices = {
         { text = "Words are cheaper than blood.", next = "BACK", reply = "And slower. But I have spilled enough blood to know the price of it." },
-        { text = "Something else, Ghok'kah.", next = "BACK" },
+        { text = "I had something else on my mind, Ghok'kah.", next = "BACK" },
       },
     },
     x7_axe = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "One good man doesn't wash away the camps.", next = "BACK", reply = "No. But he is the reason I will sell thread to a human, and not spit in his hand.", fx = { align = { honor = 1 } } },
         { text = "He was a jailer. He earned no thanks.", next = "BACK", reply = "Perhaps. Still, I remember his face, and I have forgotten many of my own captains.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     ybrack = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Does the banner still fly?", next = "w7_stitch2" },
         { text = "A banner's just cloth.", next = "w7_stitch3" },
-        { text = "Something else, Ghok'kah.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ghok'kah.", next = "BACK" },
       },
     },
     w7_stitch2 = {
@@ -214,7 +214,7 @@ P:NPC {
       lines = { { id = "x7_pot2_l", text = "Never, not since Brackenwall. When the black dragons burned the old village, Ogg'marr saved the pot first and his shoes second, and the ogres all said that was the right order. A village with no pot is just ogres in the mud." } },
       choices = {
         { text = "The pot first. That's real wisdom.", next = "BACK", reply = "Ha! Ogg'marr likes you. You understand what matters." },
-        { text = "Something else, Ogg'marr.", next = "BACK" },
+        { text = "Let me take this another way, Ogg'marr.", next = "BACK" },
       },
     },
     x7_mine = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "The crocolisk chased you?", next = "w7_hunt2" },
         { text = "Chopping's a good job.", next = "w7_hunt3" },
-        { text = "Something else, Ogg'marr.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ogg'marr.", next = "BACK" },
       },
     },
     w7_hunt2 = {
@@ -395,7 +395,7 @@ P:NPC {
       },
       choices = {
         { text = "Water and short reeds. I'll remember.", next = "BACK" },
-        { text = "Something else, Kagoro.", next = "BACK" },
+        { text = "I have another question for you, Kagoro.", next = "BACK" },
       },
     },
     x7_ogres = {
@@ -410,7 +410,7 @@ P:NPC {
       lines = { { id = "x7_ogres2_l", text = "Once. An ogre followed me for a whole morning and pointed at every print, shouting the name of the beast, and he was right every time. Ogres are not stupid about food, {class}; they are only stupid about everything else." } },
       choices = {
         { text = "Then hire him.", next = "BACK", reply = "Krog suggested the same. The ogre wanted to be paid in meat, and Ogg'marr would not give up any." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     yends = {
@@ -480,7 +480,7 @@ P:NPC {
       choices = {
         { text = "Did it work?", next = "w7_taught2" },
         { text = "Seems a waste of a day.", next = "w7_taught3" },
-        { text = "Something else, Kagoro.", next = "BACK" },
+        { text = "Let me ask you about something else, Kagoro.", next = "BACK" },
       },
     },
     w7_taught2 = {
@@ -586,7 +586,7 @@ P:NPC {
       choices = {
         { text = "What happened to the Dauntless?", next = "w7_marine2" },
         { text = "You chose to leave that life.", next = "w7_marine3" },
-        { text = "Something else, Reethe.", next = "BACK" },
+        { text = "Can we turn to something else, Reethe?", next = "BACK" },
       },
     },
     w7_marine2 = {
@@ -670,7 +670,7 @@ P:NPC {
       lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he showed me the door." } },
       choices = {
         { text = "I'm Horde. The Stonemaul may not forgive you easily.", next = "BACK", reply = "Then don't tell them where I am, and I'll not tell Theramore where you were. Fair?", when = { faction = "Horde" } },
-        { text = "Something else, Reethe.", next = "BACK" },
+        { text = "I have another question for you, Reethe.", next = "BACK" },
       },
     },
   },

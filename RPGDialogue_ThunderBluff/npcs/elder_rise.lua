@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Hamuul learned from the night elves. That's strength.", next = "BACK", reply = "You would say so, if you stood with the Bloodhoof. The Elder Crone would call it borrowing.", fx = { align = { order = -1 } } },
         { text = "Magatha is right to keep the old ways pure.", next = "BACK", reply = "I will tell her you said so. She does not hear it often from strangers.", fx = { align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     x7_measure = {
@@ -477,22 +477,22 @@ P:NPC {
     },
     d_rebirth2 = {
       lines = { { id = "dr_rb2_default", text = "Once, that I know of, an old brave who'd fallen in the Barrens with a smile on his face. Hamuul knelt over him and called, and the spirit simply didn't come, and Hamuul said afterwards that some people have finished their walk and know it." } },
-      choices = { { text = "Something else, Sheal.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Sheal.", next = "BACK" } },
     },
     d_tranq = {
       lines = { { id = "dr_tq_default", text = "Everything you have, for as long as you can hold it, and you can't move while you give it. You stand still in the middle of the fight and pour the Earth Mother's peace over everyone around you, and you'll feel every blow that lands on you while you do, so learn to stand still before you learn the spell." } },
       choices = {
         { text = "So that's why you taught me to be still first.", next = "d_tranq2" },
-        { text = "Something else, Sheal.", next = "BACK" },
+        { text = "Let me take this another way, Sheal.", next = "BACK" },
       },
     },
     d_tranq2 = {
       lines = { { id = "dr_tq2_default", text = "It is, and you're one of the few who's worked it out without being told. Everyone thinks I teach stillness because I'm slow, and I let them, because the ones who understand are the ones I'd trust with Tranquility." } },
-      choices = { { text = "Something else, Sheal.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
+      choices = { { text = "I had something else on my mind, Sheal.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     d_bark = {
       lines = { { id = "dr_bk_default", text = "A shield, yes, and more than that if you let it. The bark doesn't stop the axe from coming; it only lets you take the blow and keep your mind clear, which is how an old tree stands through a storm that topples the young ones." } },
-      choices = { { text = "Something else, Sheal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Sheal.", next = "BACK" } },
     },
     d_closed = {
       big = true,
@@ -508,7 +508,7 @@ P:NPC {
         { text = "My people have their own ways. That's enough.", next = "BACK",
           reply = "They do, and good ones, from what I've seen of your shamans. The Earth Mother made more than one road to her door.",
           fx = { align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "Something else, Sheal.", next = "BACK" },
+        { text = "I have another question for you, Sheal.", next = "BACK" },
       },
     },
     shaman_diff = {
@@ -611,7 +611,7 @@ P:NPC {
     moon_go = {
       lines = { { id = "mo_default", text = "Twice, and I ran most of the way, which Sheal says was showing off. The glade is beautiful and terribly still, and after a day there I couldn't wait to get back to grass I could run on." } },
       choices = {
-        { text = "Something else, Kym.", next = "BACK" },
+        { text = "I have another question for you, Kym.", next = "BACK" },
         { text = "Farewell, Kym.", next = "END" },
       },
     },
@@ -649,7 +649,7 @@ P:NPC {
     },
     d_cat2 = {
       lines = { { id = "dr_kc2_default", text = "Every bit of it, lying in the grass near the Golden Plains for a whole summer and watching them hunt. One old lioness let me follow her for three days before she turned round and growled, and I took that as my graduation." } },
-      choices = { { text = "Something else, Kym.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Kym.", next = "BACK" } },
     },
     d_travel = {
       big = true,
@@ -666,18 +666,18 @@ P:NPC {
     },
     d_travel2 = {
       lines = { { id = "dr_kt2_default", text = "The plainstriders, mostly, and a lot of falling over. Turak gave me the shape, but nobody can teach you to love it; you either feel the wind and laugh, or you're a sensible druid like Sheal, and I've never managed sensible." } },
-      choices = { { text = "Something else, Kym.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Kym.", next = "BACK" } },
     },
     d_dire = {
       lines = { { id = "dr_kd_default", text = "Bigger, heavier and much harder to knock over, which is the whole point. The young bear guards one friend, and the dire bear stands in front of the whole war band and lets the ogres break their clubs on it, and I'll tell you a secret: I'm hopeless at it, because I keep wanting to run." } },
       choices = {
         { text = "Then who taught you the dire bear?", next = "d_dire2" },
-        { text = "Something else, Kym.", next = "BACK" },
+        { text = "Let me ask you about something else, Kym.", next = "BACK" },
       },
     },
     d_dire2 = {
       lines = { { id = "dr_kd2_default", text = "Turak, with enormous patience, and Sheal, with none at all. Between them they made me stand in one place for a whole afternoon while the braves on Hunter Rise threw things at me, and I've never been so bored or so bruised in my life." } },
-      choices = { { text = "Something else, Kym.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Kym.", next = "BACK" } },
     },
     sheal = {
       lines = { { id = "sh_default", text = "Sheal says that about everyone except Hamuul and the moss. We're good friends, really, and she's the only one who can make me sit still, which I resent with my whole heart." } },

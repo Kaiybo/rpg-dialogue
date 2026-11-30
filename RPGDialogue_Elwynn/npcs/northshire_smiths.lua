@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Then your prayers are in every shield. Keep at it.", next = "BACK", reply = "I will, every one, and it's good to hear somebody believes it does some good. Paxton can laugh if he likes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Good iron matters more than prayers, Godric.", next = "BACK", reply = "Maybe so, but I'd sooner have both on a lad's arm than either one alone. I'll keep praying and keep hammering, and you can keep your opinion.", fx = { align = { light = -1 } } },
-        { text = "Something else, Godric.", next = "BACK" },
+        { text = "I'd like to talk about something else, Godric.", next = "BACK" },
       },
     },
     xapala = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "A torn hem is a mark of service, Dermot.", next = "BACK", reply = "I'd like to think so, and I'll think it the next time I prick my thumb. It's nice to hear somebody calls it service and not clumsiness.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They should be more careful. Robes cost coin.", next = "BACK", reply = "They should, but they're running through brambles after bleeding boys, and I can't fault them for that. I'll mend them and keep my grumbling small.", fx = { align = { light = -1 } } },
-        { text = "Something else, Dermot.", next = "BACK" },
+        { text = "Let me take this another way, Dermot.", next = "BACK" },
       },
     },
     xapala = {
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "Firm and loose, then. I'll practise till it's right.", next = "BACK", reply = "Good, an' dinnae let the soreness put ye off. The wrist learns slower than the head, but it learns.", fx = { align = { order = 1 } } },
         { text = "I'll grip it how I like, so long as it cuts.", next = "BACK", reply = "Then ye'll grip it wrong an' it'll still cut, right up till it doesnae. Dinnae come back with a numb arm an' complain about my steel.", fx = { align = { order = -1 } } },
-        { text = "Something else, Janos.", next = "BACK" },
+        { text = "I had something else on my mind, Janos.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -462,7 +462,7 @@ P:NPC {
       choices = {
         { text = "A word before battle never hurt anyone. Good, Janos.", next = "BACK", reply = "Aye, an' it's never hurt me neither. Keep it quiet, though, or Paxton'll have me in the chapel every mornin'.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Steel wins battles, Janos, not words.", next = "BACK", reply = "Steel helps, aye, an' I'll grant ye that, since I make it. But I've seen good steel lose tae bad luck, an' a wee word costs nothin'.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janos.", next = "BACK" },
+        { text = "Let's speak of something else, Janos.", next = "BACK" },
       },
     },
     xapala = {
@@ -583,7 +583,7 @@ P:NPC {
       choices = {
         { text = "Thank you, Brother. I'll try to deserve it.", next = "BACK", reply = "You've nothing to deserve, friend, because the Light gives freely. Only try not to need me too often.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save your prayers, Brother. The bandages are enough.", next = "BACK", reply = "They'll do the work, I suppose, but I'll pray all the same, because I can't help it. You needn't listen.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -643,7 +643,7 @@ P:NPC {
       choices = {
         { text = "The heart heals slowest. Walk with him as long as he needs.", next = "BACK", reply = "I will, as long as he'll let me. It's good to hear you see it too, because so many think a bruise is the only wound.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Recruits need to toughen up. Shame makes them careful.", next = "BACK", reply = "I don't think so, I'm afraid, because shame makes them hide, and hiding gets them killed. I'd sooner they learned courage than fear.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let's speak of something else, Brother.", next = "BACK" },
       },
     },
     xapala = {
@@ -652,7 +652,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk your rounds with you, Brother.", next = "BACK", reply = "That's very kind of you, and I'll not pretend I'm not relieved. We'll go at dusk, when they come out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A healer should learn to defend himself, Brother.", next = "BACK", reply = "I've been told that before, and I've tried, but my hands are better at mending than hurting. Perhaps you're right, all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother Paxton.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brother Paxton.", next = "BACK" },
       },
     },
     hello = {

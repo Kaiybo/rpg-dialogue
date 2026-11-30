@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "You should choose your friends yourself, Maybell.", next = "BACK", reply = "I've always thought so, and Pa's never agreed. You'd better go before he sees us talking.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Your Pa only wants you safe. Listen to him.", next = "BACK", reply = "He does, I know, and I love him for it. But he's not always right about who's dangerous.", fx = { align = { order = 1 } } },
-        { text = "Something else, Maybell.", next = "BACK" },
+        { text = "I have another question for you, Maybell.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I won't lie for you, Maybell. I'm sorry.", next = "BACK", reply = "I understand, and I'll not hold it against you. I'll just hope nobody asks.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe with me. Love's no crime.", next = "BACK", reply = "Oh, thank you, thank you! I'll not forget it, I promise.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Maybell.", next = "BACK" },
+        { text = "Let's speak of something else, Maybell.", next = "BACK" },
       },
     },
     hello = {

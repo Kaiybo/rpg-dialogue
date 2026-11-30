@@ -37,7 +37,7 @@ P:NPC {
         { text = "What does the panther spirit want?", next = "w8_sp2" },
         { text = "Gossiping trees? You're having me on.", next = "w8_sp2" },
         { text = "The loa speak through many beasts, cousin.", next = "w8_sp2", when = { race = "Troll" } },
-        { text = "Something else, Unbagwa.", next = "BACK" },
+        { text = "I have another question for you, Unbagwa.", next = "BACK" },
       },
     },
     w8_sp2 = {

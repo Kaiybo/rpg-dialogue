@@ -39,7 +39,7 @@ P:NPC {
         { text = "There are sheep in Elwynn, near Stormwind.", next = "w8_best2" },
         { text = "La'tanja has a point.", next = "w8_best2" },
         { text = "I grew up near farms like that.", next = "w8_best2", when = { race = "Human" } },
-        { text = "Something else, Kae'la.", next = "BACK" },
+        { text = "Can we turn to something else, Kae'la?", next = "BACK" },
       },
     },
     w8_best2 = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "What have you learned from the walls?", next = "w8_free2" },
         { text = "You should rest sometimes.", next = "w8_free2" },
-        { text = "Something else, La'tanja.", next = "BACK" },
+        { text = "Let me take this another way, La'tanja.", next = "BACK" },
       },
     },
     w8_free2 = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "It might mean everything.", next = "w8_fam2" },
         { text = "Have you asked Ranath about it?", next = "w8_fam2" },
-        { text = "Something else, Ysa'bel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ysa'bel.", next = "BACK" },
       },
     },
     w8_fam2 = {

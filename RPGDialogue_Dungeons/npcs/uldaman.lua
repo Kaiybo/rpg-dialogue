@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll warn you if I'm going to knock.", next = "BACK", reply = "Please do. I'll pack my tea first." },
-        { text = "Something else, Annora.", next = "BACK" },
+        { text = "I had something else on my mind, Annora.", next = "BACK" },
       },
     },
     w8_eat = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Do the League know you take it?", next = "w8_eat2" },
         { text = "You could just ask them for a meal.", next = "w8_eat2" },
-        { text = "Something else, Annora.", next = "BACK" },
+        { text = "I had something else on my mind, Annora.", next = "BACK" },
       },
     },
     w8_eat2 = {

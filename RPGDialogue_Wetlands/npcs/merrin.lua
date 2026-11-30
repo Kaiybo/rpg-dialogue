@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "How do you keep the diggers' spirits up?", next = "w8_rdg2" },
         { text = "You should all go back to Menethil.", next = "w8_rdg2" },
-        { text = "Something else, Merrin.", next = "BACK" },
+        { text = "I have another question for you, Merrin.", next = "BACK" },
       },
     },
     w8_rdg2 = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "The raptors must have come for a reason.", next = "attack_why" },
-        { text = "Something else, Merrin.", next = "BACK" },
+        { text = "Let me take this another way, Merrin.", next = "BACK" },
       },
     },
     attack_why = {
@@ -167,7 +167,7 @@ P:NPC {
       lines = {
         { id = "oh_default", text = "Angry, mostly, which is better than grievin' out loud, I suppose. He wants tae go back down an' kill every raptor in the Wetlands, an' if ye've a mind tae help him, he'll take it." },
       },
-      choices = { { text = "Something else, Merrin.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Merrin.", next = "BACK" } },
     },
 
     tarrel = {

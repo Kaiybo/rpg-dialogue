@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "A living tree must still be cut, sometimes.", next = "BACK", reply = "For a lodge pole, perhaps, with the proper words said. For a totem, never; I will not carve one story over another.", fx = { align = { order = -1 } } },
         { text = "Then your way is the right one.", next = "BACK", reply = "It is the Winterhoof way. Whether it is right, the ancestors will tell me when I join them.", fx = { align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     x7_mine = {
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "x7_mine3_l", text = "Then an eagle at the top, painted white, for the one who sees far and stays nowhere long. I carve many eagles for the young, and most of them come home older and want a tortoise instead." } },
       choices = {
         { text = "Then I'll come back for the tortoise one day.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, carver.", next = "BACK" },
+        { text = "I'd like to talk about something else, carver.", next = "BACK" },
       },
     },
     hello = {
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "A totem tells a story, and wood alone tells it in a whisper. The red is for the blood of the hunt, the white for the clouds over Mulgore, and the black for the night when the ancestors walk; without them, the story is half told." } },
       choices = {
         { text = "And who reads these stories?", next = "paint_read" },
-        { text = "Something else, Tah.", next = "BACK" },
+        { text = "Let me take this another way, Tah.", next = "BACK" },
       },
     },
     paint_read = {
@@ -166,7 +166,7 @@ P:NPC {
       lines = { { id = "tg_default", text = "Cairne gave them a place among us, and Magatha sits on the Elder Rise as if it were hers alone. I paint my totems and keep my opinions in my mouth, which is where an old carver should keep them." } },
       choices = {
         { text = "Wise of you. I'll keep mine there too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     shaman = {
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "Care in the making honours the spirits.", next = "BACK", reply = "That is what I have always believed, and it is good to hear it from one who speaks to them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The elements answer strength, not paint.", next = "BACK", reply = "Perhaps they do, but the ancestors answer care. I paint for them as much as for the elements.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tah.", next = "BACK" },
+        { text = "Can we turn to something else, Tah?", next = "BACK" },
       },
     },
     druid = {
@@ -430,7 +430,7 @@ P:NPC {
       lines = { { id = "ov_default", text = "They dug a mine in the hills of Mulgore and set their machines on the land, as if it were theirs to strip. Baine's braves have been chasing them off, but goblins are like weeds in a field: you pull one, two more come up." } },
       choices = {
         { text = "They'll find me less patient than the braves.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Brek.", next = "BACK" },
+        { text = "Let's speak of something else, Brek.", next = "BACK" },
       },
     },
     camp = {
@@ -1369,7 +1369,7 @@ P:NPC {
       choices = {
         { text = "The living need it more. Give it to the family.", next = "BACK", reply = "Chesmu would agree with you, and on hard winters I do. It is never an easy morning.", fx = { align = { order = -1 } } },
         { text = "A trust is a trust. Keep it sealed.", next = "BACK", reply = "That brave who came back late thanked me with tears in his eyes. I have kept them sealed ever since.", fx = { align = { order = 1 } } },
-        { text = "Something else, Atepa.", next = "BACK" },
+        { text = "I'd like to talk about something else, Atepa.", next = "BACK" },
       },
     },
     x7_ask = {
@@ -1750,7 +1750,7 @@ P:NPC {
       lines = { { id = "x7_reach2_l", text = "Every one! The Forsaken buy our herbs by the armful for their apothecaries, and I am told they are very particular about the roots. I do not ask what the roots become, and they do not tell me, and the block stays friendly." } },
       choices = {
         { text = "Better not to know.", next = "BACK", reply = "Exactly so! A wise auctioneer knows the price of everything and the purpose of nothing." },
-        { text = "Something else, quickly now.", next = "BACK" },
+        { text = "I had something else on my mind, quickly now.", next = "BACK" },
       },
     },
     x7_neutral = {
@@ -1766,7 +1766,7 @@ P:NPC {
       choices = {
         { text = "Coin is coin. The block should be open to all.", next = "BACK", reply = "So say the goblins, and they grow fat on it! I only wish I had their cut.", fx = { align = { order = -1 } } },
         { text = "The Horde should trade with the Horde.", next = "BACK", reply = "And here, so it does, loudly. Still, I would like a rematch with that gnome.", fx = { align = { order = 1 } } },
-        { text = "Something else, Stampi.", next = "BACK" },
+        { text = "Let's speak of something else, Stampi.", next = "BACK" },
       },
     },
     hello = {
@@ -1941,7 +1941,7 @@ P:NPC {
       choices = {
         { text = "I've ridden the Gold Road myself. It's no safer than that.", next = "BACK", reply = "Then you will know to fill your skins at the Crossroads and not after.", when = { minLevel = 15 }, fx = { affinity = 1 } },
         { text = "I'll keep clear of the Gold Road.", next = "BACK" },
-        { text = "Something else, Kuruk.", next = "BACK" },
+        { text = "Let's speak of something else, Kuruk.", next = "BACK" },
       },
     },
     x7_storm = {
@@ -2311,7 +2311,7 @@ P:NPC {
       choices = {
         { text = "Hammerfall is a long way from Mulgore.", next = "x7_next2" },
         { text = "I've rolled enough linen to be ready for that.", next = "x7_next2", when = { profession = { name = "First Aid", min = 150 } } },
-        { text = "Something else, Pand.", next = "BACK" },
+        { text = "I had something else on my mind, Pand.", next = "BACK" },
       },
     },
     x7_next2 = {
@@ -2337,7 +2337,7 @@ P:NPC {
       choices = {
         { text = "Every wound deserves care, living or not.", next = "BACK", reply = "That is what I came to, though it took me longer than it should have.", fx = { align = { light = -1 } } },
         { text = "Linen for the living should come first.", next = "BACK", reply = "When there is a choice to make, it does. There seldom is, on a quiet afternoon on Spirit Rise.", fx = { align = { light = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -3722,7 +3722,7 @@ P:NPC {
       lines = { { id = "x7_coal2_l", text = "Mulgore has few trees to spare, and wood burns too cool for good steel anyway. When the centaur raid the Gold Road, the forge goes cold for a week and Karn sits by it saying nothing at all, which is worse than any shouting." } },
       choices = {
         { text = "Then the road must be kept open.", next = "BACK", reply = "Tell that to the Kolkar! The braves at Camp Taurajo do their best, and so do the grunts at the Crossroads." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     x7_look = {
@@ -8319,7 +8319,7 @@ P:NPC {
       choices = {
         { text = "And what do you use on tusks?", next = "x7_shears2" },
         { text = "Karn doesn't seem the type to make shears.", next = "x7_shears2" },
-        { text = "Something else, Edine.", next = "BACK" },
+        { text = "Let me ask you about something else, Edine.", next = "BACK" },
       },
     },
     x7_shears2 = {
@@ -8467,7 +8467,7 @@ P:NPC {
       lines = { { id = "x7_best2_l", text = "Robes sell to mages and priests, and they're choosy about colour. A bag sells to everybody, the warriors most of all, and they buy it without once saying the word cloth aloud." } },
       choices = {
         { text = "Bags win wars nobody sings about.", next = "BACK", reply = "Ha! I'll stitch that on a sampler and hang it by the anvils." },
-        { text = "Something else, Boramu.", next = "BACK" },
+        { text = "I'd like to talk about something else, Boramu.", next = "BACK" },
       },
     },
     x7_cloth = {
@@ -8612,7 +8612,7 @@ P:NPC {
       },
       choices = {
         { text = "Counting lights is a good way to keep watch.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     x7_calves = {
@@ -8627,7 +8627,7 @@ P:NPC {
       lines = { { id = "x7_calves2_l", text = "No, but I let my ear twitch at the end of the song, and the singer ran home shouting that she had won. She had, a little. A calf who is not afraid of a guard grows into a brave who is not afraid of a centaur." } },
       choices = {
         { text = "Calves need their small victories.", next = "BACK", reply = "Hm. So do old guards, now and then." },
-        { text = "Something else, Arrgrah.", next = "BACK" },
+        { text = "Let me ask you about something else, Arrgrah.", next = "BACK" },
       },
     },
     hello = {

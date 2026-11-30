@@ -247,15 +247,15 @@ P:NPC {
     },
     op_the_light_r1 = {
       lines = { { id = "optl_r1", text = "Then hold it close, and see whether it holds you back. I've watched a great many hands reach for it, and very few come back warm." } },
-      choices = { { text = "Something else, Sarvis.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Sarvis.", next = "BACK" } },
     },
     op_the_light_r2 = {
       lines = { { id = "optl_r2", text = "Good. You'll learn faster than most, and you'll waste less of your second life on your knees." } },
-      choices = { { text = "Something else, Sarvis.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Sarvis.", next = "BACK" } },
     },
     op_the_light_r3 = {
       lines = { { id = "optl_r3", text = "That's an honest answer, and honesty is where the Forgotten Shadow begins. Come back to me when the waiting tires you." } },
-      choices = { { text = "Something else, Sarvis.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Sarvis.", next = "BACK" } },
     },
     xhpriest = {
       big = true,
@@ -380,7 +380,7 @@ P:NPC {
         { text = "Everyone dies. The elves just learned it late.", next = "BACK",
           reply = "Precisely, and I'm told they're taking the lesson very badly. Everyone dies, my friend; the kaldorei simply took the long way round to finding out.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Sarvis.", next = "BACK" },
+        { text = "Let me take this another way, Sarvis.", next = "BACK" },
       },
     },
     ne_sarvis_accept = {
@@ -394,7 +394,7 @@ P:NPC {
         { text = "Then we owe them nothing, not even an explanation.", next = "BACK",
           reply = "Now you sound like one of the Dark Lady's own. We owe the living nothing, and the elves least of all, since they've never once asked what we were before we died.",
           fx = { affinity = 1, align = { honor = -1 }, opinion = { night_elves = "hate" } } },
-        { text = "Something else, Sarvis.", next = "BACK" },
+        { text = "Let me ask you about something else, Sarvis.", next = "BACK" },
       },
     },
     paladin = {
@@ -660,7 +660,7 @@ P:NPC {
       choices = {
         { text = "They called me an abomination. I made them regret it.", next = "BACK", reply = "Good. Let them learn that the abomination answers back, and that it remembers every word.", fx = { align = { light = -1 } } },
         { text = "They begged the Light for help. Part of me pitied them.", next = "BACK", reply = "Pity is a living habit, and a dangerous one in Tirisfal. Keep it if you must, but keep it well away from the field.", fx = { align = { light = 1 } } },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "I had something else on my mind, Executor.", next = "BACK" },
       },
     },
 

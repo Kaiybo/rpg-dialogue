@@ -432,7 +432,7 @@ P:Pool {
         { text = "Who set the price?", next = "price_who", fx = { trait = { curious = 1 } } },
         { text = "Maybe the weakness is meant as a warning.", next = "price_warn" },
         { text = "Then I'll walk back instead.", next = "walk" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     price_who = {
@@ -442,7 +442,7 @@ P:Pool {
       },
       choices = {
         { text = "Do you still ask?", next = "price_ask" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     price_ask = {
@@ -462,7 +462,7 @@ P:Pool {
           text = "Perhaps it is. A body that comes back too easily forgets to be careful, and I have seen where carelessness leads: here, again and again, until the file runs to a second volume. So call it a warning, by all means, and heed it better than most." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
         { text = "Return me to life.", next = "BUSINESS" },
       },
     },

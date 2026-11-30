@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "t_default", text = "That's what keeps me up at night, {class}. If somebody out there is teaching raptors to rob the Horde, then it's not a hunt, it's a war, and I'm praying to the ancestors it's only lizards." } },
       choices = {
         { text = "Then I'll find the truth, whatever it is.", next = "truth" },
-        { text = "Something else, Gazrog.", next = "BACK" },
+        { text = "Can we turn to something else, Gazrog?", next = "BACK" },
       },
     },
     truth = {
@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "gr4_default", text = "Takk the Leaper, a raptor so big the hunters at Taurajo have a price on him. If he's the one teaching the others to steal, he's smarter than half my grunts. Go carefully, {class}, and if you see him, don't let him get above you." } },
       choices = {
         { text = "I'm a hunter. A raptor that clever might be worth taming.", next = "BACK", reply = "Then you're madder than I am, and you can keep him out of my tower.", when = { class = "HUNTER" } },
-        { text = "Something else, Gazrog.", next = "BACK" },
+        { text = "Can we turn to something else, Gazrog?", next = "BACK" },
       },
     },
   },
