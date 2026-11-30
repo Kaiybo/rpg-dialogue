@@ -53,19 +53,19 @@ P:NPC {
     },
     op_refugees_1 = {
       lines = { { id = "op_refugees_r1", text = "That's what Farley says, and he's got the empty pantry to prove it. I'll keep pointing them his way, then, and tell them a stranger spoke up for them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_refugees_2 = {
       lines = { { id = "op_refugees_r2", text = "Some, maybe, but I've watched a hundred of those carts go by and I've seen more children in them than knives. Watch close if you like; just watch fair." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_refugees_3 = {
       lines = { { id = "op_refugees_r3", text = "Gryan Stoutmantle's trying, up on Sentinel Hill, with farmers and pitchforks. Tell him I sent you, and that Goldshire misses Westfall's harvest." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_refugees_4 = {
       lines = { { id = "op_refugees_r4", text = "Did you, now? Then I'll stop talking about it as if I knew, and you can tell the next cart where the work is. They'll listen to you before me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xpt_falkhaan = {
       big = true,
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "A fair welcome for everyone is good order, Falkhaan.", next = "BACK", reply = "It is, and it's the only order I care about. You'll find the beds soft and the ale cold.", fx = { align = { order = 1 } } },
         { text = "Welcome is cheap. Let them earn their beds.", next = "BACK", reply = "They earn them by walking here, friend. Farley's not running a barracks.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "I'll go quietly and leave the deer in peace.", next = "BACK", reply = "That's the way to see it, and the deer will thank you. Mind the murlocs.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Deer that drink at dusk make for easy hunting.", next = "BACK", reply = "They do, aye, and I'd rather you didn't. Leave them that one quiet hour.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "That's the wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
         { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "Then you'll be fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "I'll leave the road wolves be unless they come near.", next = "BACK", reply = "Good, and most of them will learn to leave you be. Mind the ones that don't.", fx = { align = { honor = 1 } } },
         { text = "I'll take every wolf in those trees, near or not.", next = "BACK", reply = "Then you'll be back on this road tired and bitten, I expect. Mind yourself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Then I'll rest at the inn like an honest traveller.", next = "BACK", reply = "Good, and Farley will be glad of you. He keeps a quiet room for folk like you.", fx = { align = { order = 1 } } },
         { text = "A hedge costs nothing and keeps no ledger. I'll keep my hedge.", next = "BACK", reply = "Suit yourself, but don't come complaining to me about your back. Farley's beds are better.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "I'll take your advice and rest, Falkhaan.", next = "BACK", reply = "Good. Jasperlode's timbers will thank you, and so will the miners under them.", fx = { align = { order = 1 } } },
         { text = "I'll sleep when the work is done, not before.", next = "BACK", reply = "The work's never done, friend, and you'll find that out. The inn's down the road when you do.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm surprised you don't work at the inn with him.", next = "farley_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     farley_why = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you tell the Westfall folk?", next = "road_westfall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     road_westfall = {
@@ -274,7 +274,7 @@ P:NPC {
       choices = {
         { text = "How does Goldshire feel about the Westfall folk?", next = "op_refugees" },
         { text = "It's more than the city gives them.", next = "BACK", fx = { opinion = { westfall = "abandoned" }, learn = { "westfall" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "eastvale" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "eastvale" } } },
       },
     },
 
@@ -299,7 +299,7 @@ P:NPC {
       },
       choices = {
         { text = "Point taken.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -335,14 +335,14 @@ P:NPC {
       },
       choices = {
         { text = "I must have passed you then.", next = "novice_pass" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     novice_pass = {
       lines = {
         { id = "np_default", text = "Probably. I don't remember faces, I remember shoulders, and novices walk with theirs up round their ears. Yours have come down a good way." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     far = {
       lines = {

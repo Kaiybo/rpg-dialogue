@@ -84,7 +84,7 @@ P:NPC {
       },
       choices = {
         { text = "He honours you.", next = "BACK", reply = "He does. It is the best thing I ever made, that young hunter." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_peers3 = {
@@ -92,14 +92,14 @@ P:NPC {
         { id = "w7_peers3_l1", text = "Yes, and that is as it should be. The grass grows, and the old grass makes room, and an elder's work is to tell the stories." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ambush = {
       lines = { { id = "a_default", text = "I was in the forest, sharpening my blade after a hard hunt, when they came down out of the trees like a black storm over the plains. They surrounded me, and I barely dragged myself to safety, and even now I can hear their cries." } },
       choices = {
         { text = "Were you badly hurt?", next = "ambush_hurt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ambush_hurt = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Then you'll have your vengeance. The harpies earned it.", next = "BACK", reply = "Then may the Earth Mother forgive me for wanting it, and may your arrows fly true when you reach their nests.", fx = { align = { light = -1 } } },
         { text = "Let it go, elder. Hate is a heavy pack.", next = "BACK", reply = "It is heavy, and I have carried it many years, but I do not yet know how to set it down without falling.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     edana = {
@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "hn_default", text = "Strive to learn the strengths of your opponent, and take them for your own. Know your enemy well, and the battle turns in your favor before the first arrow flies." } },
       choices = {
         { text = "Even strength from corruption?", next = "hunting_fel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hunting_fel = {
@@ -142,14 +142,14 @@ P:NPC {
       choices = {
         { text = "Some power should never be studied.", next = "BACK", reply = "You may be right, young one, and if the green light ever speaks to me, I will remember you warned me.", fx = { align = { order = 1 } } },
         { text = "Any strength is worth understanding.", next = "BACK", reply = "That is a hunter's thought, and I share it, though I would study it from very far away and very upwind.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     story = {
       lines = { { id = "st_default", text = "When I was young, I tracked a great cat through these hills for six days, and on the seventh I found it watching me from a branch above my head. It had been hunting me the whole time, and it let me go." } },
       choices = {
         { text = "Why did it let you go?", next = "story_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     story_why = {

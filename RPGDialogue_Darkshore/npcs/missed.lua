@@ -70,7 +70,7 @@ P:NPC {
         { text = "Remembering those who never came back matters.", next = "BACK", reply = "It does. Someone must, or they are lost twice.", fx = { align = { light = 1 } } },
         { text = "Watching the boats won't bring anyone home.", next = "BACK", reply = "No. But it keeps them from being forgotten. Please, go on your way.", fx = { align = { light = -1 } } },
         { text = "Who never came back?", next = "y_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_lost = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "y_y_lost_v0", when = { race = "Human" }, text = "My brother Saeldris went to your kingdoms forty years ago. He wrote once, from Stormwind. If you ever hear his name, tell him his sister watches the boats." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_murloc = {
@@ -87,7 +87,7 @@ P:NPC {
         { id = "y_y_murloc", text = "The murlocs are building nearer every season. Glynda's Sentinels drive them back, and they return. I have heard that the dwarves would burn the whole beach to be rid of them. I do not think the beach would thank them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_stance = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Keep the dock open. We need allies.", next = "BACK", reply = "Yes. Even the noisy ones. Especially the noisy ones, perhaps.", fx = { align = { order = 1 } } },
         { text = "Close it. Kaldorei should guard their own.", next = "BACK", reply = "I hear you. I think you are wrong, but I have heard worse from wiser mouths.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "s_default", text = "The sea gives up dead creatures on the sand, and the murlocs build their huts nearer every season. The forest behind us is no better, for the Blackwood furbolgs who traded with my mother now attack anyone they see.", fx = { learn = { "furbolgs" } } } },
       choices = {
         { text = "Does the town feel safe to you?", next = "safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     safe = {
@@ -235,7 +235,7 @@ P:NPC {
         { text = "Onu deserves our quiet and our respect.", next = "BACK", reply = "Yes. He is very old, and very wise. Thank you for understanding.", fx = { align = { order = 1 } } },
         { text = "An Ancient's just a tree that talks.", next = "BACK", reply = "Shh! Please, go, before he hears you.", fx = { align = { order = -1 } } },
         { text = "Do you miss weaving?", next = "y_weave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     y_weave = {
@@ -244,7 +244,7 @@ P:NPC {
         { id = "y_y_weave_v0", when = { profession = "Tailoring" }, text = "I still weave, as you would understand. I am making a tapestry of the coast before the Sundering, from my grandmother's stories." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     y_twilight = {
@@ -252,7 +252,7 @@ P:NPC {
         { id = "y_y_twilight", text = "The Twilight's Hammer frighten me more than the furbolgs. Furbolgs are mad, but they are only mad. The cultists choose ruin, and they choose it carefully. Onu says they are digging for something under the Master's Glaive." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_stance = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "Keep the grove open. Onu is for everyone.", next = "BACK", reply = "That is what Onu himself says. I am glad you agree.", fx = { align = { order = 1 } } },
         { text = "Close it. Protect Onu at all costs.", next = "BACK", reply = "Perhaps. I worry, too. But I do not think Onu would allow it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "o_default", text = "It is like living beside a mountain that sometimes clears its throat. Onu has watched this coast since before my grandmother was born, and when he speaks, I put down whatever I am counting and listen." } },
       choices = {
         { text = "What does he speak of?", next = "speaks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     speaks = {

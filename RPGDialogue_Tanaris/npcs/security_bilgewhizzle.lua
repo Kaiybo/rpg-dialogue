@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "pj_bilge2_default", text = "My brother-in-law, sorry to say, and he didn't walk light at all, he walked like a fellow carrying two crates of Noggenfogger, which he was. Family's a liability too, pal, and I've got the invoices to prove it." } },
       choices = {
         { text = "So rogues aren't your only problem. Good to know.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     op_pirates = {
@@ -72,7 +72,7 @@ P:NPC {
         { id = "op_pirates_r1", text = "Okay, wow, I'll write 'strongly opposed' in the box, and I'll leave out the cranes, because the crane guy is my cousin." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     op_pirates_r2 = {
@@ -80,7 +80,7 @@ P:NPC {
         { id = "op_pirates_r2", text = "Honest jobs! I'll pitch it to the Cartel, and they'll laugh, and then they'll ask what it costs. Still, I like you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     op_pirates_r3 = {
@@ -88,7 +88,7 @@ P:NPC {
         { id = "op_pirates_r3", text = "Now that's a line item I can get behind, pal! I'll put it in the report and take the credit, if it's all the same to you." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     op_pirates_r4 = {
@@ -96,7 +96,7 @@ P:NPC {
         { id = "op_pirates_r4", text = "I'm gonna pretend I didn't hear that, and I'm also gonna keep an eye on you, because that's my actual job." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -155,14 +155,14 @@ P:NPC {
       choices = {
         { text = "A deal's a deal. Make them keep it.", next = "BACK", reply = "That's what I keep tellin' the boss, and it's nice to hear somebody else say it, because an arrangement nobody enforces is just a donation.", fx = { align = { order = 1 } } },
         { text = "Stop paying them. Hang a few instead.", next = "BACK", reply = "Hang 'em? Do you know what rope costs out here, buddy, and who'd I pay off next season if every bruiser in Tanaris was danglin' from the wall?", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     smallprint = {
       lines = { { id = "sp_default", text = "Nothing in the small print that would interest you, I promise. There isn't a magnifying glass small enough to read it anyway, and believe me, the lawyers tried." } },
       choices = {
         { text = "That's exactly what worries me.", next = "smallprint_worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     smallprint_worry = {
@@ -184,7 +184,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Everybody asks that, pal, and neither of us is admitting anything. He fixes pumps in Gadgetzan and I keep thieves off a dock, and the family's proud of exactly one of us, and it's whoever sent money home last." } },
       choices = {
         { text = "Which one?", next = "cousin_which" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cousin_which = {
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "You're right. They chose their side.", next = "BACK", reply = "Glad somebody around here sees it plain, deputy, because I've got enough on my plate without fellows arguing about who carried which crate.", fx = { align = { light = -1 } } },
         { text = "Not every hired hand is a criminal.", next = "BACK", reply = "Maybe not, pal, and maybe I'll sleep worse for it, but the Cartel pays me to keep the docks clean, not to read every docker's heart.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

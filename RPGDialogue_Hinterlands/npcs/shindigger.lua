@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever visit her?", next = "w2_gryphon2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2_gryphon2 = {
@@ -88,7 +88,7 @@ P:NPC {
         { id = "w2_gryphon2_l", text = "Once. She looked at me, an' then she looked at the bottle in my hand, an' then she turned her back. A gryphon's no' a fool, friend. I've been tryin' tae dry out ever since, hic, mostly on Tuesdays." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "You must miss flying.", next = "grounded_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grounded_miss = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Put down the bottle. The sky will wait for you.", next = "BACK", reply = "The sky's waited long enough, an' so has the bottle. Maybe one day I'll put it down, but no' today.", fx = { align = { order = 1 } } },
         { text = "Then brew. Every dwarf needs a calling.", next = "BACK", reply = "Aye, that's what I tell meself every mornin', an' the still agrees. It's no' flyin', but it's somethin'.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "You fell off? What happened then?", next = "swamp_fell", when = { questDone = TODO_QUEST("Rhapsody's Kalimdor Kocktail") } },
         { text = "What goes into a Kalimdor Kocktail?", next = "brews" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     swamp_fell = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "That temple is real, then.", next = "swamp_temple" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     swamp_temple = {
@@ -180,21 +180,21 @@ P:NPC {
       },
       choices = {
         { text = "Livers and gizzards seem an odd thing to put in a drink.", next = "brews_livers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     brews_livers = {
       lines = {
         { id = "bl_default", text = "Aye, an' don't knock it till ye've tried it! It's no' for flavour, mind, it's for the kick, an' the kick is considerable." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     gilveradin = {
       lines = {
         { id = "gi_default", text = "Gilveradin? He sells Honey Ripple bottles, or the empty ones anyway, an' some orc in Orgrimmar fills them wi' cheaper stuff. He talks like a book an' drinks like a dwarf, an' I've never had a better neighbour." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     rider = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell her, Rhapsody.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -255,7 +255,7 @@ P:NPC {
       },
       choices = {
         { text = "What was his opinion?", next = "w2_meet2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2_meet2 = {
@@ -263,7 +263,7 @@ P:NPC {
         { id = "w2_meet2_l", text = "That it was the finest thing he had ever tasted and also, somehow, a crime against the brewer's art. Both were true. I have never been so accurately described in a single sentence by a dwarf, drunk or sober." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w2_miss = {
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you been back since?", next = "w2_miss2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w2_miss2 = {
@@ -280,7 +280,7 @@ P:NPC {
         { id = "w2_miss2_l", text = "Because there is so little to go back to, and I spent two hundred years arranging not to be the elf my family wanted. I tell myself I would have gone home one day. Here, at least, I am merely charming, and nobody asks." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -318,14 +318,14 @@ P:NPC {
       },
       choices = {
         { text = "Who drinks it?", next = "ripple_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ripple_who = {
       lines = {
         { id = "rw_default", text = "Taverns in Orgrimmar, it seems, and anyone who wishes to appear more refined than they are. Dran Droffers stands to make five times my fee, I'm told, which I find admirable rather than offensive." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     orcs = {
@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "Your kin must disapprove.", next = "orcs_kin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     orcs_kin = {
@@ -345,7 +345,7 @@ P:NPC {
       choices = {
         { text = "Old wars shouldn't stop new trade.", next = "BACK", reply = "They shouldn't, perhaps, and yet they do. The trolls burned my grandfather's orchard outside Silvermoon, and I find I still count the trees when one of them asks my prices.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Some debts can't be paid in gold.", next = "BACK", reply = "No, they cannot, and I'm glad you understand. The forests of Quel'Thalas remember, and so do I.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "It's dishonest, and you know it.", next = "BACK", reply = "Dishonest? I prefer to call it presentation, and the customers prefer it too. Shall I wrap something for you?", fx = { align = { honor = 1 } } },
         { text = "Clever. The buyer's happy and the seller's rich.", next = "BACK", reply = "Precisely, and everyone goes home smiling. Half the wine in Lordaeron was never what the label said, and nobody ever complained of it.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of Rhapsody?", next = "here_rhapsody" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     here_rhapsody = {
@@ -381,7 +381,7 @@ P:NPC {
       lines = {
         { id = "qd_default", text = "At the lodge, with the rangers and their earnest talk of duty and the old alliances? I visit when my supplies run short, and I leave when the lectures begin." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
 

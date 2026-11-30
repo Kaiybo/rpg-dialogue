@@ -43,7 +43,7 @@ P:NPC {
         { id = "w2_treat_bear_l0", text = "Not here, among the anvils. The mountain would not care for it, and neither would the guards. I tell the children that a bear is a promise the forest keeps, and they seem content with that." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ej_druid = {
@@ -98,17 +98,17 @@ P:NPC {
     },
     silence = {
       lines = { { id = "si_default", text = "It worries me also, though I would not say so before the Circle. When those who have lived ten thousand years will not name a thing, {class}, it is seldom because they have forgotten it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     elsewhere = {
       lines = { { id = "e_default", text = "Then you have travelled widely, for they have dug into Tanaris, Feralas and the Thousand Needles as well. A single hive is a wound, but many hives so far apart are a sickness in the land, and that is why the Circle will wait no longer." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     together = {
       lines = { { id = "t_default", text = "In Moonglade and in the Circle's camps we do, though seldom anywhere else. The tauren came late to the druid's path and walk it with care, and Blackhoof, who carries this same plea to Orgrimmar, has stood the desert watch beside me." } },
       choices = {
         { text = "The Horde is no friend to your people.", next = "horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     horde = {
@@ -120,7 +120,7 @@ P:NPC {
         { id = "fg_druid", when = { class = "DRUID" }, text = "You feel it too, I think, the weight of so much stone and not one living root in it. I remind myself that fire is also a part of the balance, and that the dwarves at least keep theirs where it belongs." },
         { id = "fg_default", text = "It is, and I will not pretend the heat and the hammering sit easily with me. But this is where the dwarves pass by, and Gryth Thurden's gryphons beside me are restful company, for they at least remember the sky." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     dwarves = {
       lines = {

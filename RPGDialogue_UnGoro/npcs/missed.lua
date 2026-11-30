@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Will you bring one home?", next = "w9_tribe2" },
         { text = "They laugh at you?", next = "w9_tribe2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "w9_tribe2_d", text = "Not dis year, mon, and maybe not ever, because a ravasaur don't leave its crater any more dan a loa leave its shrine. But I might bring home what I learned, and dat be worth more dan a beast dat would bite de whole village." } },
       choices = {
         { text = "Knowledge travels better than raptors.", next = "BACK", reply = "Ya, mon, and it don't bite. Usually." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     different = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "And if it never works?", next = "why2" },
         { text = "A ravasaur cavalry would be a terrible sight.", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why2 = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Do you trust the scientists with what you know?", next = "refuge2" },
         { text = "Twice the price for bandages. That's the goblin way.", next = "refuge2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     refuge2 = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "The young hunters here don't agree.", next = "w9_hunt2" },
         { text = "What would you have hunted, then?", next = "w9_hunt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       lines = { { id = "w9_hunt2_d", text = "The young always want the largest kill, as I did, before my grandfather took my spear and made me watch a herd for a whole summer. Hunt the raptors if you must, for they are many, but leave the old ones be, and the crater will remember you kindly." } },
       choices = {
         { text = "I'll honour the old ones.", next = "BACK", reply = "Then the Earth Mother walks beside you here, even in this heat." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crater = {
@@ -204,7 +204,7 @@ P:NPC {
       lines = { { id = "ti_default", text = "So the old stories say, little one. The gnomes at Marshal's Refuge chase the crystals here, and the ones who study the Ruins speak of keepers and great machines. I only know that the earth here still feels newly made." } },
       choices = {
         { text = "What of the great beasts, the devilsaurs?", next = "beasts" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     beasts = {
@@ -228,7 +228,7 @@ P:NPC {
         { id = "yylife_d", text = "A hunter of the Thunderhorn tribe, when the tauren were still wanderers. I chased kodo across the Barrens and the Thousand Needles. I never saw this crater in life, only in dreams." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yothers = {
@@ -236,7 +236,7 @@ P:NPC {
         { id = "yyothers_d", text = "Many of us gather, at Moonglade and at the old places. We speak of the living, and of the young ones who honour us. You are spoken of, a little, now that you have come." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yscholars = {

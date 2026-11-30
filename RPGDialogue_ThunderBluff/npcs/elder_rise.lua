@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "w5_daily_l", text = "To listen. To the council, to the visitors on the bridges, to what the Bloodhoof say when they think no Grimtotem is near. Magatha has many ears. I am one of the more useful ones, because I am polite, and people forget that politeness is not the same as agreement." } },
       choices = {
         { text = "Is that why you're so polite with me?", next = "w5_daily2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w5_daily2 = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Every chieftain needs ears. Magatha is wise to use you.", next = "BACK", reply = "I will tell her you said so. She keeps a record of who understands her.", fx = { align = { order = -1 } } },
         { text = "Listening in secret is a betrayal of the council.", next = "BACK", reply = "A strong word. I would be careful whom you say it to, on the Elder Rise.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xorig_magatha = {
@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Because peace is cheaper than war, and the Elder Crone is wiser than the orcs who would rather fight first. She offered, the troggs answered with clubs, and now she knows what they are, which is worth something even at that price." } },
       choices = {
         { text = "Her diplomats paid that price, not her.", next = "troggs_cost", fx = { learn = { "troggs" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "troggs" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
     troggs_cost = {
@@ -143,21 +143,21 @@ P:NPC {
       choices = {
         { text = "A leader should go first into danger.", next = "BACK", reply = "Then you would understand the Elder Crone better than most Bloodhoof do. She has walked into more danger than any of the young bulls who whisper about her.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "A leader who dies first leads no one.", next = "BACK", reply = "A leader who never risks herself leads no one worth following. Keep your caution, if it comforts you, but don't mistake it for wisdom.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     maur = {
       lines = { { id = "m_default", text = "Grimtotem, all of them, and Maur Grimtotem mattered most, for he could speak a little of the tongue of the deep places. He went further into the Chasm than the others, because he believed he could reach the troggs where the others had failed." } },
       choices = {
         { text = "He must have hoped to find something.", next = "maur_find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     maur_find = {
       lines = { { id = "mf_default", text = "That is for the Elder Crone to say, and she has not said it to me. I deliver her wishes, {class}; I don't ask her to explain them, and you would be wise not to either." } },
       choices = {
         { text = "That sounds like something worth hiding.", next = "maur_hide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     maur_hide = {
@@ -165,7 +165,7 @@ P:NPC {
         { id = "mh_default", text = "Everything on Elder Rise is worth hiding from someone. The druids keep their secrets in the Hall of Elders and the Bloodhoof keep theirs in the chieftain's tent, and nobody calls those suspicious." },
         { id = "mh_cold", when = { disposition = { max = 34 } }, text = "You have a Bloodhoof tongue, I see. Take it somewhere it will be appreciated." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     magatha = {
       big = true,
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "The Horde saved the tauren. That debt is honorable.", next = "BACK", reply = "Honorable to whom? The orcs took our gratitude and gave us a war that was never ours, and the Elder Crone remembers who paid for it.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "The tauren should stand on their own.", next = "BACK", reply = "Magatha would be pleased to hear it from an outsider. Many think it and few say it, and fewer still say it so near the High Chieftain's lodge.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "grimtotem" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "grimtotem" } } },
       },
     },
     o_grim = {
@@ -256,14 +256,14 @@ P:NPC {
       lines = { { id = "w5_first_l", text = "A peacebloom, in a broken pot, when I was barely past my calf years. My father came home from the council exhausted and saw it on the step, and he sat beside it for a long time without saying anything. Then he said, \"Good.\" That was all." } },
       choices = {
         { text = "Just \"good\"?", next = "w5_first2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_first2 = {
       lines = { { id = "w5_first2_l", text = "From the Archdruid, that is a great deal. I have grown a thousand things since, and I still listen for it. Everyone wants to talk to me about my father. Nobody asks what I grew first. Thank you for asking." } },
       choices = {
         { text = "Then here it is again. Good.", next = "BACK", reply = "Ha! You are kind. Go on, before I make you sort seeds." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grow = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "The wind must be a hard teacher.", next = "grow_wind" },
         { text = "You'd rather grow than talk, I think.", next = "BACK", reply = "I would. Seeds don't ask questions, and they don't need answers." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     grow_wind = {
@@ -286,7 +286,7 @@ P:NPC {
       choices = {
         { text = "Ghede seems to enjoy complaining.", next = "soil_ghede" },
         { text = "The druids rely on him, then.", next = "BACK", reply = "More than they know, and more than he would admit." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     soil_ghede = {
@@ -300,14 +300,14 @@ P:NPC {
       lines = { { id = "m_default", text = "A grain the Circle is studying, grown from Tharlendris seeds in the soil of Un'Goro Crater, where everything grows too large and too fast. If we learn why it grows there, we might learn to heal lands that grow nothing at all." } },
       choices = {
         { text = "Which lands?", next = "morrow_lands" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     morrow_lands = {
       lines = { { id = "ml_default", text = "Felwood, where the demons poisoned the forest, and the Barrens, which get drier every year whatever the Circle does. My father is patient about those places, and I'm less so, because I've walked through them." } },
       choices = {
         { text = "Patience or haste, then: which one heals the land?", next = "morrow_way" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     morrow_way = {
@@ -316,7 +316,7 @@ P:NPC {
       choices = {
         { text = "Your father's right. Land heals at its own pace.", next = "BACK", reply = "You and my father would get along, which doesn't surprise me at all. Patience is easy, though, when it isn't your forest that's dying.", fx = { align = { order = 1 } } },
         { text = "You're right. Dig, and dig now.", next = "BACK", reply = "Thank you, I needed someone to say it besides me. My father will sigh, and I'll go and dig anyway, and the forest will be the better for it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     father = {
@@ -326,16 +326,16 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone on this rise trouble him?", next = "father_magatha" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     father_magatha = {
       lines = { { id = "fm_default", text = "Only Magatha, and everyone knows it. She watches all of us from the other end of this rise, and my father bows to her very politely, and neither of them has ever once turned their back on the other." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "grimtotem" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "grimtotem" } } } },
     },
     bfd = {
       lines = { { id = "b_default", text = "An old night elf temple off the coast of Ashenvale, sunk into the sea, and now full of naga and the Twilight's Hammer. Something the Hammer is doing down there has the Circle very worried, and a Twilight Lord named Kelris is said to lead them." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
     },
     circle = {
       lines = { { id = "c_default", text = "You keep learning, and you go to Moonglade when my father sends you, and one day you look around and realize the Circle has decided you're one of them. Nobody ever asks to join, they just keep showing up." } },
@@ -410,7 +410,7 @@ P:NPC {
       lines = { { id = "f_default", text = "To be still. A druid who can't sit quietly in the grass for an hour will never hear what the Earth Mother is saying, and the forms come only after that." } },
       choices = {
         { text = "Some of us aren't made for stillness.", next = "first_still" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     first_still = {
@@ -425,14 +425,14 @@ P:NPC {
       lines = { { id = "hm_default", text = "The best, and the slowest. He once spent a whole afternoon showing me a beetle, and it was years before I understood why." } },
       choices = {
         { text = "What did the beetle teach you?", next = "beetle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     beetle = {
       lines = { { id = "be_default", text = "That it carried something many times its own weight, slowly and without complaint, and never once tried to be anything but a beetle. Hamuul said a druid takes a form the same way, by accepting it whole, and not by wearing it like a cloak." } },
       choices = {
         { text = "Is that why you teach the bear first?", next = "beetle_form" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     beetle_form = {
@@ -444,7 +444,7 @@ P:NPC {
     },
     moonglade = {
       lines = { { id = "mg_default", text = "To Moonglade, in the north, where the Cenarion Circle gathers and the kaldorei have kept the old ways longer than our tribes have had names. Nara Wildmane sends our young ones there when they're ready, and they come home very quiet.", fx = { learn = { "cenarion_circle" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     kaldorei = {
       big = true,
@@ -452,12 +452,12 @@ P:NPC {
       choices = {
         { text = "The land matters more than banners. Work with them.", next = "BACK", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Horde comes first. The elves chose their side.", next = "BACK", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bear_slow = {
       lines = { { id = "bs_default", text = "It is, and that is what it's for. The bear stands where it chooses and lets the fight come to it, which is a lesson the young never want and always need." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     d_rebirth = {
       big = true,
@@ -513,7 +513,7 @@ P:NPC {
     },
     shaman_diff = {
       lines = { { id = "sd_default", text = "A shaman asks the elements for help, and a druid asks the land to let her become part of it for a while. Tigor Skychaser and I have argued over which is harder for many seasons, and neither of us has won." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 
@@ -583,7 +583,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Because that's where the Earth Mother actually is, running with the plainstriders and hunting with the lions. The Hall of Elders is beautiful, and it's also where the old ones go to talk for a very long time." } },
       choices = {
         { text = "The elders must have some wisdom worth hearing.", next = "plains_elders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     plains_elders = {
@@ -598,14 +598,14 @@ P:NPC {
       lines = { { id = "n_default", text = "Nara Wildmane is kin, though the Wildmanes are a big family and I couldn't tell you exactly how. She's the one who sends young druids off to Moonglade, and I'm the one who teaches them to run fast enough to get there." } },
       choices = {
         { text = "Why send them to Moonglade?", next = "moonglade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     moonglade = {
       lines = { { id = "mg_default", text = "Because that's where the Cenarion Circle meets, kaldorei and tauren both, and a young druid learns there's more to the craft than Mulgore. They come back changed and quieter, and usually wanting to tell me everything at once.", fx = { learn = { "cenarion_circle" } } } },
       choices = {
         { text = "Have you been there yourself?", next = "moon_go" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     moon_go = {
@@ -619,7 +619,7 @@ P:NPC {
       lines = { { id = "ct_default", text = "Like the whole world got louder and slower at once. You hear a plainstrider's heartbeat at forty paces and you'd swear the wind had stopped, and the first time it happened I laughed so hard I fell right out of it." } },
       choices = {
         { text = "Do you hunt as the cat?", next = "cat_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cat_hunt = {
@@ -628,7 +628,7 @@ P:NPC {
       choices = {
         { text = "Only what you need. That's the right way.", next = "BACK", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The thrill is part of it. Let them run.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d_cat = {
@@ -681,15 +681,15 @@ P:NPC {
     },
     sheal = {
       lines = { { id = "sh_default", text = "Sheal says that about everyone except Hamuul and the moss. We're good friends, really, and she's the only one who can make me sit still, which I resent with my whole heart." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     travel = {
       lines = { { id = "tv_default", text = "When you're ready and Turak says so, which will feel like forever and isn't. Until then, run everywhere on your own hooves, because the legs you build now are the legs the cheetah gets later." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hunter = {
       lines = { { id = "hu_default", text = "No, and I tried once, against Kary Thunderhorn on a wager. She put an arrow through the tassel on my horn at a full gallop, and I've been very polite to hunters ever since." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 

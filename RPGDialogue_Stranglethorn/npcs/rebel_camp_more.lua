@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "w8_best2_a", text = "Merle, in the dark, because I'd know where he was standing, and Yohwa in the daylight, because I'd know where the trolls were by the shouting. You can't measure them with a ledger, no, but a ledger tells you who didn't come back, and that's the one column I watch." } },
       choices = {
         { text = "That's a heavy column to keep.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "An army without records is a mob. You were right to leave.", next = "BACK", reply = "That's what I told myself the night I walked out, and I've kept a roster every day since. A man with a name can be counted, and a man who's counted can be missed.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
         { text = "Maybe he was right. Names are only a leash.", next = "BACK", reply = "A leash, maybe, but it's also how your mother learns where you're buried. I'll keep writing them down, even if the jungle doesn't care.", fx = { align = { order = -1 }, learn = { "kurzen" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't trust anyone here, do you?", next = "trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trust = {
@@ -143,14 +143,14 @@ P:NPC {
       lines = { { id = "be_default", text = "A clerk in the Stormwind barracks, copying out pay records for men who were off fighting somewhere I'd never see. I asked to join an expedition so I could see one, and I got Kurzen's, so you might say the Light has a sense of humor." } },
       choices = {
         { text = "Do you want to go home?", next = "home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "Every night. But Stormwind would call us deserters, and the Lieutenant says we'll go home when the Colonel's finished and not a day sooner. I've the date already written in the ledger, in pencil." } },
       choices = {
         { text = "Then let's make that date come sooner.", next = "BACK", fx = { affinity = 1, standing = { rebel_camp = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "Question everyone. One traitor can kill the whole camp.", next = "BACK", reply = "You sound like half the camp, and maybe half the camp is right. But line us up like prisoners and you might lose more good men than one traitor ever could.", fx = { align = { light = -1 } } },
         { text = "Find the traitor without treating every man like one.", next = "BACK", reply = "That's the hard way and the right one, I think, and the Lieutenant agrees. Keep your eyes open, though, because I can't watch every tent at once.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "rg_default", text = "Every watch, every hour, and who relieved whom. If you're thinking of slipping out past the sentries at night, don't, because I'll know by morning, and so will the Lieutenant." } },
       choices = {
         { text = "I was thinking of slipping in, Corporal.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "w8_watch2_a", text = "Read is a strong word, friend, I only guess, and I'm wrong as often as not. Don't go telling the Lieutenant I said it, or he'll have me standing double watches to listen, and then I'll never sleep again." } },
       choices = {
         { text = "I'll keep it to myself, for now.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -295,14 +295,14 @@ P:NPC {
       lines = { { id = "le_default", text = "Same as everyone, friend: the Colonel went strange and the Lieutenant didn't, and a man who isn't hearing voices is the better one to follow. That's the right answer, isn't it? It's the one everyone gives." } },
       choices = {
         { text = "It's a strange way to put it.", next = "leave_odd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     leave_odd = {
       lines = { { id = "lo_default", text = "Is it? I'm not one for speeches, that's all. The Colonel gave good speeches, mind, better than the Lieutenant's, and some nights out there I miss them." } },
       choices = {
         { text = "Careful who hears you say that.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -314,7 +314,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you saying Thorsen was careless?", next = "thorsen_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thorsen_more = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "Thorsen trusted his comrades. That's no crime.", next = "BACK", reply = "You're right, and I'd never say different over his grave. He was a good man, and good men trust people, more's the pity.", fx = { align = { honor = 1 } } },
         { text = "He should have trusted no one. That's how spies live.", next = "BACK", reply = "That's how I'd have done it, but then nobody ever called me a hero. Out here the quiet ones live longest, I reckon.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "do_default", text = "A good man, a careful man. Too careful, some say, sitting here in the mud when he could have marched on the Colonel months ago. But I'm only a private, and nobody asks a private." } },
       choices = {
         { text = "Who says he's too careful?", next = "doren_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     boots = {
@@ -444,7 +444,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see what I can do.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -485,7 +485,7 @@ P:NPC {
       choices = {
         { text = "Take what you need from Kurzen. He owes you that much.", next = "BACK", reply = "My thinking exactly, and I've told the Lieutenant as much. Every crate the Colonel loses is one less he can use to keep his deserters fed.", fx = { align = { honor = -1 } } },
         { text = "Stealing makes you no better than him. Buy what you need.", next = "BACK", reply = "Tell that to the lads with no boots, friend. I'll buy what I can at goblin prices, but the Colonel's stores are closer and a good deal cheaper.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -493,14 +493,14 @@ P:NPC {
       lines = { { id = "wh_default", text = "The Colonel brought us down here to fight the trolls, and for a while that's what we did. Then he changed, and men went into his compound and didn't come out the same, and one night the Lieutenant said he was leaving and asked who'd come." } },
       choices = {
         { text = "Changed how?", next = "wh_changed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     wh_changed = {
       lines = { { id = "whc_default", text = "Quieter, and colder, and he stopped looking at a man when he gave an order. There was talk of things in the dark of his compound that weren't soldiers, and I was the one counting the rations, so I noticed when the men started eating less and staring more." } },
       choices = {
         { text = "Do you think he can be saved?", next = "wh_saved" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "kurzen" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },
     wh_saved = {
@@ -510,7 +510,7 @@ P:NPC {
           reply = "If we can, aye. Stormwind would want its answers. I just doubt they'd like them." },
         { text = "Kill him and be done. Orders died with his mind.", next = "BACK", fx = { align = { order = -1 } },
           reply = "That's what half the camp says when the Lieutenant isn't listening. Light help me, I'm one of them." },
-        { text = "Something else.", next = "BACK", fx = { learn = { "kurzen" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },
 
@@ -518,12 +518,12 @@ P:NPC {
       lines = { { id = "pa_default", text = "Stubbornness, mostly, and the Lieutenant. Doren doesn't promise us anything he can't give, which in this jungle makes him the most trustworthy man south of Westfall, so we stay." } },
       choices = {
         { text = "Has anyone tried writing to Stormwind?", next = "pa_write" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     pa_write = {
       lines = { { id = "paw_default", text = "Corporal Sethman writes a report every week and sends it with the Booty Bay boats, and every week nothing comes back. Either the letters sink, or someone in Stormwind reads 'deserters' at the top and stops there." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     powder = {
@@ -531,20 +531,20 @@ P:NPC {
       choices = {
         { text = "Wax-sealed horn, kept close to the body. Simple.", next = "BACK", fx = { affinity = 1 },
           reply = "Close to the body. Of course. I've been keeping it in the crates, under the tarp, like a fool." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     nimetz = {
       lines = { { id = "ni_default", text = "None, {class}, and he could use it. He prays over every man who comes back cut, and he does it well, but there's one of him and a jungle full of spears. If you've a spare hour, he'd take it without a word of thanks, and mean the thanks all the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     eat = {
       lines = { { id = "ea_default", text = "Badly. Boar when the hunters are lucky, fish when the river is kind, and Stormwind biscuit when neither is. Brother Nimetz blesses it all before supper, and I've noticed it doesn't help the biscuit." } },
       choices = {
         { text = "I'll bring back meat if I find any.", next = "BACK", fx = { affinity = 1, standing = { rebel_camp = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

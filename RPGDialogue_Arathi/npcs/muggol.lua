@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Ever think of coming home to Ironforge?", next = "x_dwarf_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_dwarf_home = {
@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "The ale's worth the trip, at least.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_alch = {
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they'll get no hurried brews from me.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_shaman = {
@@ -67,7 +67,7 @@ P:NPC {
       },
       choices = {
         { text = "The wind keeps few secrets from those who listen.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not make them yourselves?", next = "writs_make" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     writs_make = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "A clan ought to make what it needs, Muggol.", next = "BACK", reply = "Aye, an' so it should, in a better year. When the Aerie's forges catch up wi' the spears, I'll tell Falstad ye said so.", fx = { align = { order = 1 } } },
         { text = "Buy from whoever does it best. That's just sense.", next = "BACK", reply = "Now that's a sensible head on ye! Gold's gold, an' when a writ brings good iron home tae the Aerie, nobody there asks whose hands shaped it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -120,14 +120,14 @@ P:NPC {
       },
       choices = {
         { text = "And where's your gryphon?", next = "why_gryphon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_gryphon = {
       lines = {
         { id = "wg_default", text = "Off huntin', the greedy beast, an' she'll come back when she's full. If ye see a gryphon carryin' off a sheep from Stromgarde, ye didnae see it, an' neither did I." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     safe = {
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "The trolls trouble the Aerie too?", next = "safe_trolls" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     safe_trolls = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Maybe peace is possible, given time.", next = "BACK", reply = "Ye've a kind heart, an' I'll no' laugh at it, but ye've never seen a Revantusk war party come over a ridge at dawn.", fx = { align = { light = 1 } } },
         { text = "Then drive them out for good.", next = "BACK", reply = "Ha! Now ye sound like a proper Wildhammer. We'll do it from the sky, wi' stormhammers, an' they'll no' forget it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -157,14 +157,14 @@ P:NPC {
       },
       choices = {
         { text = "You fought alongside the Alliance, didn't you?", next = "clan_alliance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     clan_alliance = {
       lines = {
         { id = "ca_default", text = "Aye, in the Second War, wi' Falstad Wildhammer an' the gryphon riders over every battlefield. We fight when we're needed an' go home when we're not, an' that's how a free clan should be." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 

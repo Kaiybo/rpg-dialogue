@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be there at dawn.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it trouble you to see them killed?", next = "known_trouble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     known_trouble = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "They followed orders. They deserve mercy if they yield.", next = "BACK", reply = "If they throw down their swords, I'll see them fed and under guard, and you have my word on that. The trouble is that Kurzen's men rarely throw anything down but ambushes.", fx = { align = { light = 1 } } },
         { text = "They chose Kurzen. No quarter for them.", next = "BACK", reply = "You say that like it's easy, and maybe it is for someone who never shared a mess tent with them. I'll still do what needs doing, but I won't enjoy it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "And the venom fern sample?", next = "medicine_fern" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     medicine_fern = {
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Using their own medicine against them. Clever.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "That's not much like the Stormwind army.", next = "tactics_honor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tactics_honor = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Fight dirty if it keeps you alive.", next = "BACK", reply = "That's the first lesson the jungle taught us, and it was taught the hard way. Glad to see someone else learned it without burying anyone.", fx = { align = { honor = -1 } } },
         { text = "Win honorably, or the victory won't mean much.", next = "BACK", reply = "That's a fine sentiment for a parade ground in Stormwind, and I'd have said the same once. Out here I'll take a victory that means little over a grave that means less.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "That's still desertion, by army law.", next = "leave_law" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     leave_law = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "You did the right thing. The law can bend.", next = "BACK", reply = "I'd like to think so, and I'll keep believing it until someone with a rope tells me otherwise. Thanks for saying it out loud, though, because the men need to hear it now and then.", fx = { align = { order = -1 } } },
         { text = "Duty means following orders, even bad ones.", next = "BACK", reply = "And Kurzen's orders brought a whole company into this jungle to rot, so forgive me if I don't salute that idea. Duty is to the people under you first, or it's nothing.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll brew for the camp, no charge.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xheal = {
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to all of them.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "I'll pay a fair price, Remy, and count my change.", next = "BACK", reply = "Fair, fair, everything's fair at Remy's, honest! Count it twice if you like, twice, I'll not mind.", fx = { align = { honor = 1 } } },
         { text = "Charms? I'll take two. Spirits love charms.", next = "BACK", reply = "Two, two? Now that's a customer, a real customer! The spirits will love them, I'm sure, sure.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Tell your fellow to stop, Remy. Owls aren't his to sell.", next = "BACK", reply = "Stop, stop? I'll tell him, I'll tell him, though he doesn't listen to Remy. Nobody listens to Remy.", fx = { align = { honor = 1 } } },
         { text = "A feather's a feather. If it sells, let him sell it.", next = "BACK", reply = "That's what I tell him, exactly, exactly! A feather's a feather, and coin's coin.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "I'll buy my steel from an honest smith, Remy.", next = "BACK", reply = "Honest, honest? Remy's honest, mostly! But suit yourself, friend, suit yourself.", fx = { align = { honor = 1 } } },
         { text = "Show me the helmet. I'm not fussy.", next = "BACK", reply = "There's a customer with sense, sense! It's only a little dented, barely, I promise.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "I'll take the murloc warning, Remy. Keep the collar.", next = "BACK", reply = "Finally, someone listens about the murlocs, finally! Stay away from the lake, I'm telling you.", fx = { align = { honor = 1 } } },
         { text = "I'll take the chewed collar. A bargain's a bargain.", next = "BACK", reply = "A bargain, a bargain! You'll not find a better chewed collar in all of Elwynn.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Books that whisper are best left on the shelf, Remy.", next = "BACK", reply = "That's what my fellow says too, after he turns the page, page. I'll leave them on the shelf.", fx = { align = { light = 1 } } },
         { text = "Tell your fellow I'm interested. Whispering books sound useful.", next = "BACK", reply = "I'll tell him, I'll tell him, and he'll be very pleased, pleased! Not a word to the tower, mind.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe with me, Remy. I won't tell Farley.", next = "BACK", reply = "Safe, safe, that's what Remy likes to hear! Farley will keep the ale coming.", fx = { align = { honor = 1 } } },
         { text = "Your silence has a price, Remy. Mine does too.", next = "BACK", reply = "A price, a price? Now we're talking business, friend. Remy always pays, always.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's make it official.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     home = {
@@ -246,7 +246,7 @@ P:NPC {
       },
       choices = {
         { text = "Why leave Redridge?", next = "home_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     home_why = {
@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "Better prices? Do the goblins undercut you, then?", next = "op_goblins" },
         { text = "All right. Tell me about the dust.", next = "dust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dust = {
@@ -264,7 +264,7 @@ P:NPC {
         { id = "du_default", text = "The kobolds pick it out of the mines, Fargodeep to the south and Jasperlode to the northeast, and carry it about in pouches. I buy it from whoever takes it off them, simple as that, simple as that!",
           fx = { learn = { "gold_dust" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     associates = {
       lines = {

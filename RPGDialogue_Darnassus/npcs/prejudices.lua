@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Why send them to a human city, if you distrust humans?", next = "behest_why" },
         { text = "You trust a goblin more than a human?", next = "behest_goblin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     behest_why = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "That's wise. Watch your allies as closely as your enemies.", next = "BACK", reply = "Now you're thinking like one of mine. Smile at the table, count the knives on it, and never sit with your back to the door.", fx = { align = { honor = -1 } } },
         { text = "If you can't trust your allies, you don't have an alliance.", next = "BACK", reply = "Then perhaps we don't have one, only a long truce with good manners. I would sooner know that now than learn it at Hyjal again.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     behest_goblin = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a strange thing to admire.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she alive?", next = "ithrenil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ithrenil = {
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you listen to?", next = "trade_listen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     trade_listen = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "Spying on your allies breeds the very betrayal you fear.", next = "BACK", reply = "Maybe it does, and maybe I'm only reading what was already written. I'd still rather know the betrayal than be surprised by it.", fx = { align = { order = 1 } } },
         { text = "Read them. An ally's letters are worth more than an enemy's.", next = "BACK", reply = "You learn quickly, and that worries me a little. An enemy's letter tells you what he wants, but an ally's tells you what he's hiding.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Count away. I'll give you nothing to find.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuman_cold = {
@@ -216,7 +216,7 @@ P:NPC {
         { id = "xf_default", text = "I've heard that speech before, nearly word for word, from a man who sold my student a week later. Try another, or better yet, try deeds." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "Fine. Good day.", next = "END" },
       },
     },
@@ -238,7 +238,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps you should think of them more often.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell her I said hello.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -359,7 +359,7 @@ P:NPC {
       },
       choices = {
         { text = "So you dig things out of the ground too.", next = "craft_dig" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     craft_dig = {
@@ -369,7 +369,7 @@ P:NPC {
       choices = {
         { text = "You take only what you need. That's the difference.", next = "BACK", reply = "It is the whole difference, and I'm glad someone outside the Enclave can see it. I pinch a stem and the plant blooms again by spring, but nothing grows back in a dwarf's trench.", fx = { align = { order = -1 } } },
         { text = "A hole is a hole, Firodren, whoever digs it.", next = "BACK", reply = "It is not, and I will not have that said in my garden. A hole you fill is a wound that heals, while theirs only ever gets deeper.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -390,7 +390,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever tell them what that grove was?", next = "dwarves_tell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dwarves_tell = {
@@ -400,7 +400,7 @@ P:NPC {
       choices = {
         { text = "He meant it. You should have believed him.", next = "BACK", reply = "Perhaps he did, and that is what keeps me up some nights. Still, sorry does not put a single tree back in the ground.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Sorry costs nothing. You were right not to.", next = "BACK", reply = "That is what I told myself on the walk home, though it does not feel as righteous as it did. Leave it there, if you would.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -413,7 +413,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't that the same pride you blame the dwarves for?", next = "tree_pride" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     tree_pride = {
@@ -423,7 +423,7 @@ P:NPC {
       choices = {
         { text = "Every people wounds the land. Yours too.", next = "BACK", reply = "Mine too, and I hate that you are right. We grew Teldrassil in a hurry and in pride, and the roots remember it even if we would rather not.", fx = { align = { order = 1 } } },
         { text = "Your people made a living tree. Dwarves only make holes.", next = "BACK", reply = "That is what I want to believe, and you say it more kindly than it deserves. Ask the druids how whole this tree truly is before you are sure.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -445,7 +445,7 @@ P:NPC {
       },
       choices = {
         { text = "You could start with a greeting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -467,7 +467,7 @@ P:NPC {
       },
       choices = {
         { text = "Come to Dun Morogh. Our pines have stood for centuries, uncut.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdwarf_kin = {
@@ -476,7 +476,7 @@ P:NPC {
       },
       choices = {
         { text = "I might, at that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdwarf_soft = {
@@ -494,7 +494,7 @@ P:NPC {
         { id = "xdfa_default", text = "Pretty words. The young one with the lantern had pretty words too, standing in the stumps of my oaks, so I will wait to see what your hands do." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
         { text = "Then I'll go.", next = "END" },
       },
     },
@@ -518,7 +518,7 @@ P:NPC {
       },
       choices = {
         { text = "That's good to hear.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

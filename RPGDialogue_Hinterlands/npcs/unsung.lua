@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Comrades, always. I'd never treat one as a mount.", next = "BACK", reply = "Good, an' they'll know it the moment ye mount. A gryphon can smell a rider's heart.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A gryphon's a gryphon. It flies where I tell it.", next = "BACK", reply = "It'll fly where ye tell it, aye, until it decides tae drop ye in the Vilebranch's lap. Mind yer manners up there.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Then keep Ironforge out. The Hinterlands should stay wild.", next = "BACK", reply = "Aye, an' we will, as long as there's a Wildhammer wi' a hammer tae throw. The sky's no' for tunnellin'.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Ironforge is kin. Work with them, not against them.", next = "BACK", reply = "Kin, aye, an' I'll no' say otherwise in front o' strangers. But kin can still keep their shovels off our hills.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Beasts deserve respect, whether they carry us or hunt beside us.", next = "BACK", reply = "Aye, that's the Wildhammer way, an' ye'll find my birds agree.", fx = { align = { honor = 1 } } },
         { text = "A beast serves its master. Respect is for people.", next = "BACK", reply = "My birds'll disagree wi' ye at the first chance, an' they've sharp beaks. Watch yerself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Then I'll treat your birds as comrades, not mounts.", next = "BACK", reply = "Then ye'll fly well, plate an' all, an' my birds'll be proud tae carry ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount is a mount, however proud it is.", next = "BACK", reply = "Proud, aye, an' it'll show ye how proud on the first turn. Hold on tight.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound like you don't think much of Ironforge.", next = "wild_ironforge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wild_ironforge = {
@@ -176,7 +176,7 @@ P:NPC {
       choices = {
         { text = "Kin should stand together, above or below.", next = "BACK", reply = "Aye, they should, an' when it matters, they do. I'll say no more.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "The sky suits you better than any mountain hall.", next = "BACK", reply = "It does, an' I'll no' argue. Ironforge can keep its halls; I'll keep the clouds.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sky = {
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "Lost riders?", next = "sky_lost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sky_lost = {
@@ -201,7 +201,7 @@ P:NPC {
       lines = {
         { id = "r_default", text = "From the egg, by hand, and ye don't leave its side for the first month. A gryphon remembers the face it saw first, and it'll follow that face into fire, which is the whole secret of the Wildhammer, if ye ask me." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     ground = {
       lines = {
@@ -209,7 +209,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll give it a try.", next = "BUSINESS", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -262,7 +262,7 @@ P:NPC {
         { text = "Water the flux a bit; nobody up here will notice.", next = "BACK", reply = "Every smith at the Peak would notice by the next blade, an' they'd come lookin' for me wi' hammers.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Hard work honours the earth more than any favour, Harggan.", next = "BACK", reply = "Fraggar says the same, an' I suppose he's right. I'll keep askin' anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, just steal a mule from the trolls.", next = "BACK", reply = "Steal a mule from the trolls? Ha! I'd lose an arm an' the mule both. Still, it's a thought.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdruid = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "Kinder isn't kind enough. Mine less, Harggan.", next = "BACK", reply = "Less, aye, an' I'll try. But the Peak needs iron, an' iron doesnae grow on trees.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A town needs iron. A few holes are the cost.", next = "BACK", reply = "That's what I tell meself, an' most days I believe it. Fraggar gives me a look every time I bring a new cart up, though.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "I'll watch your road. Aerie Peak needs that iron.", next = "BACK", reply = "Bless ye. The mules'll thank ye too, if they live long enough.", fx = { align = { honor = 1 } } },
         { text = "I'll watch it, for a cut of the iron.", next = "BACK", reply = "A cut, is it? Ach, fine, a wee one, an' only if the carts make it up.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -388,7 +388,7 @@ P:NPC {
       choices = {
         { text = "Someone should clear the trolls out.", next = "BACK", reply = "Aye, someone should, an' the riders try. But trolls are stubborn as stone.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
         { text = "Better to trade with them than fight for it.", next = "BACK", reply = "Trade wi' trolls? I'd like tae see it. Ye'd need a braver merchant than me.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     buyers = {
@@ -397,14 +397,14 @@ P:NPC {
       },
       choices = {
         { text = "Hammers that come back?", next = "buyers_hammers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     buyers_hammers = {
       lines = {
         { id = "bh_default", text = "Well, not on their own, mind ye, but a Wildhammer throws them true enough that it looks that way from below. Ask any of the riders to show ye; they'll be glad to, and ye'll be glad ye're standing behind them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     road = {
       lines = {
@@ -412,14 +412,14 @@ P:NPC {
       },
       choices = {
         { text = "So an owlbeast sat on your coal.", next = "road_owl" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     road_owl = {
       lines = {
         { id = "ro_default", text = "Sat on it, ate some of it, and then wandered off looking very sorry for itself. Ye'd think the beast would learn, but they never do, and neither do I, because I keep driving that road." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     smith = {
       lines = {
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "Thanks for the advice.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -482,7 +482,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you get her across?", next = "w2_mule2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w2_mule2 = {
@@ -490,7 +490,7 @@ P:NPC {
         { id = "w2_mule2_l", text = "I calculated the puddle's depth, its width and the mule's stubbornness, and concluded that I'd have to carry the stock across myself. Then she followed me. Ruppo says I'm the only gnome ever outwitted by a mule." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -528,7 +528,7 @@ P:NPC {
       choices = {
         { text = "And when you are attacked?", next = "danger_when" },
         { text = "You're braver than you look.", next = "danger_brave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger_when = {
@@ -537,7 +537,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't ask to see the device.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     danger_brave = {
@@ -546,7 +546,7 @@ P:NPC {
       },
       choices = {
         { text = "Only a gnome would price a wolf.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sides = {
@@ -557,7 +557,7 @@ P:NPC {
       choices = {
         { text = "Trade keeps both sides fed. There's no wrong in it.", next = "BACK", reply = "That's where I came out too, after some thought. A needle doesn't take sides, and I try to be at least as sensible as a needle.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A trader should stand with her own people.", next = "BACK", reply = "Perhaps she should. But my own people lost their city, and I learned then that a full strongbox is the only wall I can build. I'll keep both doors open.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     neighbours = {
@@ -567,7 +567,7 @@ P:NPC {
       choices = {
         { text = "The elves won't trade at all?", next = "neighbours_elves" },
         { text = "Do you trade with Shindigger?", next = "neighbours_brew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     neighbours_elves = {
@@ -576,7 +576,7 @@ P:NPC {
       },
       choices = {
         { text = "A wise entry. Leave it at that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     neighbours_brew = {
@@ -585,7 +585,7 @@ P:NPC {
       },
       choices = {
         { text = "From what I hear, that's the right decision.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_gnome = {
@@ -595,7 +595,7 @@ P:NPC {
       choices = {
         { text = "We'll have shelves again, in our own city.", next = "x_gnome_home" },
         { text = "Eleven minutes is a fine time.", next = "x_gnome_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_gnome_home = {
@@ -604,7 +604,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it dry, Gigget. You'll need it.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     x_lw = {
@@ -613,7 +613,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see the pattern.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_craft = {
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest of you to admit the little.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

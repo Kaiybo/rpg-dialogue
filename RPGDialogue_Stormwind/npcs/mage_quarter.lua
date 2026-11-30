@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "mgb_default", text = "The Flows of Magic, in two volumes, and I'm told the second is very good for pressing flowers. Read the chapter on the currents beneath Elwynn if you read nothing else, because Jennea Cannon believes they've shifted since the wars, and I'm beginning to fear she's right." } },
       choices = {
         { text = "I'll find a copy and read it.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     mg_school = {
@@ -183,7 +183,7 @@ P:NPC {
       choices = {
         { text = "Discipline keeps me honest, and I'll keep it close.", next = "BACK", reply = "Good. Keep it close, and you'll outlast most who wield what you do.", fx = { align = { order = 1 } } },
         { text = "Fear of power is no reason to refuse it.", next = "BACK", reply = "No, but fear is often the first sign of wisdom. I'd keep a little of it, dwarf.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "Then keep your chains on the books, Master Dumas.", next = "BACK", reply = "They'll stay on, and gladly. Your ancestors taught us that lesson, though we were slow to learn it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fear of power is its own trap. Knowledge should be free.", next = "BACK", reply = "Your ancestors said the same, and the sea swallowed their city. I'll keep the chains.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "Some knowledge should stay locked away. You're right to chain it.", next = "BACK", reply = "Thank you. It's an unpopular view in a tower full of students.", fx = { align = { order = 1 } } },
         { text = "Knowledge locked up only helps whoever holds the key.", next = "BACK", reply = "It helps whoever holds the key, and that's precisely why I hold it carefully.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "I'll respect magic, and stand with those who wield it.", next = "BACK", reply = "Then you'll be welcome on any field where my students stand. They need people like you.", fx = { align = { order = 1 } } },
         { text = "Magic is just one more thing to cut down.", next = "BACK", reply = "Then make sure you cut it down before it finishes, because it won't wait for you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -222,7 +222,7 @@ P:NPC {
       choices = {
         { text = "I'll report anything strange in the woods to the Sanctum.", next = "BACK", reply = "Please do. The Sanctum would be grateful, and so would the people in those woods.", fx = { align = { order = 1 } } },
         { text = "What happens in the wild is no business of mages.", next = "BACK", reply = "Until the strange things walk out of the woods and into Goldshire. Then it becomes everyone's business.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -231,7 +231,7 @@ P:NPC {
       choices = {
         { text = "Power given in faith is safer than power taken by study.", next = "BACK", reply = "Safer, perhaps, until it's withdrawn. I'd not stake my life on either alone.", fx = { align = { light = 1 } } },
         { text = "Studied power answers to the mind. That makes it safer.", next = "BACK", reply = "That's the Kirin Tor's answer, and I've watched it fail in Dalaran's own halls. Kel'Thuzad studied very carefully, too.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "A paladin follows the order's teaching, not mere certainty.", next = "BACK", reply = "A sound order and a humble knight, then. Uther would have liked you, I think.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A paladin must trust conscience above any teacher.", next = "BACK", reply = "Conscience, yes, if it's been tested. Certainty without testing is what frightened me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -316,7 +316,7 @@ P:NPC {
       choices = {
         { text = "I'd be glad to, Master Dumas.", next = "BACK", fx = { affinity = 2 } },
         { text = "I'll find my own way, without masters.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     burn = {
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "bc_default", text = "Some went too far into fire and some too far into the arcane itself, and they hungered for it the way a drunkard hungers for drink. That's why the Sanctum keeps watch on its students, and why I keep watch on the cellar of the tavern across the way." } },
       choices = {
         { text = "The Slaughtered Lamb?", next = "burn_lamb" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     burn_lamb = {
@@ -340,7 +340,7 @@ P:NPC {
       choices = {
         { text = "Then they should be shut down.", next = "BACK", reply = "Perhaps they should, and perhaps they will be one day. I'll not be the one to say it before the House.", fx = { align = { light = 1 } } },
         { text = "Every power has its use, Master Dumas.", next = "BACK", reply = "Every power has a use, and every shortcut a cost. Mind which you're paying for.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xylem = {
@@ -348,23 +348,23 @@ P:NPC {
         fx = { learn = { "xylem" } } } },
       choices = {
         { text = "Azshara seems a long way to go.", next = "xylem_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xylem_why = {
       lines = { { id = "xw_default", text = "The night elves' old ruins lie all over that coast, and the arcane is thick there, like dust in an attic. Xylem studies it, and keeps his own counsel about what he finds, which is what worries me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     sanctum = {
       lines = { { id = "s_default", text = "The heart of magic in this kingdom, now that Dalaran keeps to itself. We teach, we study, and we advise the court when the court remembers to ask, which is less often than it should." } },
       choices = {
         { text = "Who teaches here?", next = "sanctum_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sanctum_who = {
       lines = { { id = "sw_default", text = "Jennea Cannon, who believes everyone's fundamentals have gaps, and is usually right. Elsharin, who has been teaching apprentices since before I was one, and Larimaine Purdue, who teaches portals and will tell you that you aren't clever enough for them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mage = {
       big = true,
@@ -390,7 +390,7 @@ P:NPC {
     },
     skyborne2 = {
       lines = { { id = "skyborne2_l", text = "Whether your people lost as much as ours did, or whether you kept something we burned. Dalaran's libraries are ash and rubble the Kirin Tor are still sifting, and every scholar alive is hoping someone, somewhere, made copies." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     gnome = {
       lines = { { id = "gnome_l", text = "They have one; half my best apprentices this year came from Tinker Town, and they argue with me about everything, which I've decided is a compliment. Stay as long as you need." } },
@@ -505,7 +505,7 @@ P:NPC {
       choices = {
         { text = "Every path that heals deserves respect, Elsharin.", next = "BACK", reply = "They do, and I'm glad to hear a {class} say it. Quel'Thalas could use more healing.", fx = { align = { light = 1 } } },
         { text = "Some paths lead nowhere. Choose with care.", next = "BACK", reply = "I've walked a few of those myself, to my cost. I'll be careful.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -514,7 +514,7 @@ P:NPC {
       choices = {
         { text = "Old wounds should heal. I'd call you cousin gladly.", next = "BACK", reply = "Then cousin it is. It's a small thing, but small things are how old wounds close.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The exile was earned, Elsharin, and my elders were right.", next = "BACK", reply = "Perhaps it was. I'll not argue with ten thousand years, only with the cost.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -523,7 +523,7 @@ P:NPC {
       choices = {
         { text = "You should keep them in. The alleys aren't a classroom.", next = "BACK", reply = "Perhaps, but they'd find the alleys anyway. Better they learn while I'm still watching.", fx = { align = { order = 1 } } },
         { text = "Let them roam. The streets teach what books can't.", next = "BACK", reply = "They do, and some of my best students learned more in a week of alleys than a year of books.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -535,7 +535,7 @@ P:NPC {
       choices = {
         { text = "I'll walk carefully, then, and remember your warning.", next = "BACK", reply = "Good. That's more than most who walk your road ever say to me.", fx = { align = { light = 1 } } },
         { text = "Others failed because they were weak. I'm not.", next = "BACK", reply = "They all thought so, every one. I hope you're the first to be right.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -544,7 +544,7 @@ P:NPC {
       choices = {
         { text = "Patience is a weapon too. I'll learn it.", next = "BACK", reply = "Good. The Farstriders would welcome you for it; we once waited three days in a tree for a single troll scout.", fx = { align = { order = 1 } } },
         { text = "Waiting is wasted time. Strike first and strike hard.", next = "BACK", reply = "Then you'd not have lasted a season with the Farstriders. The Amani waited out our patrols for years, and struck the night someone grew impatient.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -556,7 +556,7 @@ P:NPC {
       choices = {
         { text = "The wild should be guarded, like the Sentinels guard it.", next = "BACK", reply = "I'd not argue with the Sentinels on that, nor with anyone who's walked Eversong at night. A wood left unguarded fills up with trolls.", fx = { align = { light = 1 } } },
         { text = "The wild is a resource. It should be used.", next = "BACK", reply = "That's how my people saw the Sunwell, and you can see where it led us. I'd be careful.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapriest = {
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "Faith outlasts every fountain of power. That's its strength.", next = "BACK", reply = "That's a comforting thought, and I'd like to believe it. Some days I do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith survived because it asked nothing of you. Power did.", next = "BACK", reply = "That's harsh, and perhaps true. My people are still learning what power cost us.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -574,7 +574,7 @@ P:NPC {
       choices = {
         { text = "Old promises bind us still. I'm glad you keep them.", next = "BACK", reply = "Thank you. The promise is all I have left of the old Alliance, and I'll keep it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your people chose to leave. You owe Stormwind nothing.", next = "BACK", reply = "Perhaps not, but I owe my own word something. I'll keep it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -659,12 +659,12 @@ P:NPC {
     },
     stay_more = {
       lines = { { id = "sm_default", text = "Fewer of my people than there were, and those who remain are angry and grieving. I hear very little from them, and I've learned not to ask the travellers too many questions." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     apprentices = {
       lines = { { id = "a_default", text = "Eager, clumsy and brave, as apprentices should be. One set his own sleeve alight last week and kept casting; I scolded him, and then I told him that was the right instinct, only aimed the wrong way." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
         { text = "I'll leave you to them.", next = "END" },
       },
     },
@@ -677,7 +677,7 @@ P:NPC {
     },
     practise_fight = {
       lines = { { id = "practise_fight_l", text = "There's always time for one breath, young one; there's never time for the mistake you'd make without it. That's the only lesson I've ever really taught." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     skyborne = {
       lines = { { id = "skyborne_l", text = "So the Kirin Tor say, and I've wondered, since I first heard of you, how much of our old learning you carried up into the sky. My people went east, yours went somewhere none of us ever thought to look." } },
@@ -701,22 +701,22 @@ P:NPC {
     },
     kaldorei_love = {
       lines = { { id = "kaldorei_love_l", text = "Very likely. Every quel'dorei does; it's the thing we're best at, and the thing that keeps nearly destroying us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gnome = {
       lines = { { id = "gnome_l", text = "Only in that I let them argue more. Gnome apprentices want to know why a spell works before they'll cast it, which humans never do, and I find it refreshing, if exhausting." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     others = {
       lines = { { id = "others_l", text = "Jennea is brilliant and impatient, Maginor is brilliant and knows it, and Larimaine is brilliant at portals and nothing else. I am the patient one, which in this building makes me the odd one out." } },
       choices = {
         { text = "There's still the cellar under the Lamb.", next = "others_lamb" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     others_lamb = {
       lines = { { id = "others_lamb_l", text = "I've seen what demons did to Quel'Thalas's borders, long before the Scourge came. I don't go down those stairs, and I don't teach anyone who does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 
@@ -818,7 +818,7 @@ P:NPC {
       choices = {
         { text = "Precision is a virtue. I'll not mock it.", next = "BACK", reply = "Thank you, and I mean that. Precision is all that keeps a portal from becoming a grave.", fx = { align = { order = 1 } } },
         { text = "Spirits aren't simple. You just haven't listened to one.", next = "BACK", reply = "Perhaps I haven't, and I'll admit it's a gap in my education. They're very loud in my experience.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xdruid = {
@@ -827,7 +827,7 @@ P:NPC {
       choices = {
         { text = "My elders are right. Some places should stay hard to reach.", next = "BACK", reply = "I respect it, truly, though I'll admit I find it professionally frustrating.", fx = { align = { order = 1 } } },
         { text = "They should allow it. Distance only keeps allies strangers.", next = "BACK", reply = "My thinking exactly, though I suspect your elders will need more convincing than you do.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -836,7 +836,7 @@ P:NPC {
       choices = {
         { text = "Good. A portal is too dangerous to leave unrecorded.", next = "BACK", reply = "Exactly. Every door in this tower has a ledger, and every ledger has my name on it.", fx = { align = { order = 1 } } },
         { text = "Every record has a gap, if someone looks hard enough.", next = "BACK", reply = "Possibly, but finding it would be very foolish. I'd advise you not to look.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -848,7 +848,7 @@ P:NPC {
       choices = {
         { text = "You're right. I'll treat every door I open as a danger.", next = "BACK", reply = "That's the right instinct. Most of my students take years to learn it.", fx = { align = { light = 1 } } },
         { text = "Whatever comes through my door answers to me.", next = "BACK", reply = "Then you'd better be right, because it won't answer to anyone else.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -857,7 +857,7 @@ P:NPC {
       choices = {
         { text = "We go where we're needed, however we get there.", next = "BACK", reply = "That's a soldier's answer, and I respect it, though I'd still bring a bucket.", fx = { align = { order = 1 } } },
         { text = "I'll walk, thank you. Portals are for mages.", next = "BACK", reply = "Suit yourself. The road's longer, but it never loses an apprentice.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -869,7 +869,7 @@ P:NPC {
       choices = {
         { text = "I'll spare my pet the discomfort and take the road.", next = "BACK", reply = "That's kind of you, and wise. The road's slower, but your pet will thank you.", fx = { align = { light = 1 } } },
         { text = "My pet will get used to it. It has to.", next = "BACK", reply = "It will, in time, though I'd prefer you didn't experiment on it in my tower.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -878,7 +878,7 @@ P:NPC {
       choices = {
         { text = "That should be reported, Larimaine. People must know the risks.", next = "BACK", reply = "It was reported, in very small writing. I'd thank you not to read it aloud.", fx = { align = { order = 1 } } },
         { text = "Your secret's safe. The Cathedral needn't hear everything.", next = "BACK", reply = "Thank you. The Cathedral has quite enough opinions about my tower already.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -887,7 +887,7 @@ P:NPC {
       choices = {
         { text = "Then I'll wait for a master. Rules exist for good reasons.", next = "BACK", reply = "A wise choice, and a rare one. I'll find you a master who won't lose you.", fx = { align = { order = 1 } } },
         { text = "I'll risk it. Someone has to help them learn.", next = "BACK", reply = "Then you're braver than I'd be, and I'll make sure they practise slowly.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -941,12 +941,12 @@ P:NPC {
       lines = { { id = "hw_default", text = "You anchor one end to a place you know intimately, open the other where you stand, and hold both in your mind at once without letting either slip. Most people can't hold one thought steadily, let alone two places." } },
       choices = {
         { text = "What if it slips?", next = "how_slip" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     how_slip = {
       lines = { { id = "hs_default", text = "Then you arrive somewhere else, or partly somewhere else, and I don't teach that part because nobody has ever come back to describe it, and so I'm very particular about my students." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     acuity = {
       big = true,

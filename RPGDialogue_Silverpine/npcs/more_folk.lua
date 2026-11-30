@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "What would you do first, back home?", next = "w3_home" },
         { text = "Sen'jin's waters remember us, wherever we walk.", next = "BACK", when = { race = "Troll" }, reply = "Dat be true, and dat be a fine thing to say. Tiev will carry it back to de Isles, when Tiev goes." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_home = {
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Sick from what?", next = "spirit_sick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     spirit_sick = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "Can it be healed?", next = "spirit_heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spirit_heal = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Islen's right. Patience heals more than force.", next = "BACK", reply = "Ya, ya, Tiev know it. Tiev just don't like it.", fx = { align = { order = 1 } } },
         { text = "Then don't wait. Heal what you can, now.", next = "BACK", reply = "Hah! You sound like Tiev when Tiev was young. Maybe Tiev still is.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "That's generous of you.", next = "stay_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stay_why = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Wallace seems a decent sort.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "What trick?", next = "sapta_trick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sapta_trick = {
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "I trust you, Tiev.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "The Horde is family. Trust them.", next = "BACK", reply = "Ya, family, even de strange cousins. Specially de strange cousins.", fx = { align = { light = 1 } } },
         { text = "Keep an eye on them. They're not like us.", next = "BACK", reply = "Tiev always keep an eye open, mon. Dat's just good sense, not mistrust.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll remember it too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -255,7 +255,7 @@ P:NPC {
       choices = {
         { text = "Can mail be made to stand up to claws?", next = "d2_break2" },
         { text = "Claws are a poor reason to blame the smith.", next = "d2_break2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_break2 = {
@@ -273,7 +273,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones you keep?", next = "d2_pupil2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d2_pupil2 = {
@@ -332,7 +332,7 @@ P:NPC {
       lines = { { id = "me_default", text = "We share a wall, a chimney and nothing else. Sebastian Meloche mends armor for the garrison, quickly and in great quantity, and it holds, and I can say nothing better of it. He tells people that I polish while the Deathguard die, which is unjust, but not wholly untrue." } },
       choices = {
         { text = "Which of you has the right of it?", next = "meloche2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     meloche2 = {
@@ -341,14 +341,14 @@ P:NPC {
       choices = {
         { text = "Meloche. A war is won with what's ready now.", next = "BACK", reply = "So the High Executor says, and so I am overruled. I shall go on doing it properly, and you may both be right in the short term.", fx = { align = { order = -1 } } },
         { text = "You. Work done properly doesn't need doing twice.", next = "BACK", reply = "Thank you. I shall not repeat it to Sebastian, since he has a hammer and a short temper, but it is pleasant to hear.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     crypt = {
       lines = { { id = "cr_default", text = "It is dry, it is stone, and it does not burn, which is more than could be said of any smithy I kept in life. The dead who were laid here do not complain of the hammering, and the living dead upstairs have learned not to." } },
       choices = {
         { text = "The noise must carry through the whole Sepulcher.", next = "crypt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     crypt2 = {
@@ -362,14 +362,14 @@ P:NPC {
       lines = { { id = "ir_default", text = "Very little comes from Silverpine itself now. The Deep Elem Mine had good seams, and it is full of spiders, and the Undercity sends what it can spare by bat, which is to say by the saddlebag. Johan Focht finds the rest in outcrops along the hills." } },
       choices = {
         { text = "Could the mine be worked again?", next = "iron2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     iron2 = {
       lines = { { id = "ir2_default", text = "If someone cleared it and kept it clear, yes, and I have said so to the High Executor in writing. He replied that he has a keep full of worgen to deal with first. I do not dispute his order of business, but I have kept a copy of the letter." } },
       choices = {
         { text = "For the day he changes his mind.", next = "BACK", reply = "For the day he runs out of plate, which will come sooner. I intend to be courteous about it.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wrong = {
@@ -429,7 +429,7 @@ P:NPC {
       choices = {
         { text = "The staff came from Shadowfang?", next = "d2_render2" },
         { text = "That sounds like a dangerous hobby.", next = "d2_render2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_render2 = {
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "Do you ever go down to the Sepulcher?", next = "d2_camp2" },
         { text = "It sounds lonely.", next = "d2_camp2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_camp2 = {
@@ -499,21 +499,21 @@ P:NPC {
       lines = { { id = "wy_default", text = "No. The Sepulcher has Lilly for its enchanting supplies, and one is enough for a crypt. I came south because the patrols that go to Pyrewood and the keep pass under this hill, and a patrol that can mend a ward on the road is a patrol that comes home." } },
       choices = {
         { text = "That's the reason you give. Is there another?", next = "why2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why2 = {
       lines = { { id = "wy2_default", text = "You are observant. There is the quiet, which I find I need, and there is the wall. I have spent a year looking at it, and I should like to be here on the day that something comes over it, or through, if only to be the one who saw." } },
       choices = {
         { text = "And if what comes over is unfriendly?", next = "BACK", reply = "Then I shall have been the first to know, and briefly. It still seems to me better than hearing of it third-hand in a crypt." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wall = {
       lines = { { id = "wl_default", text = "It is the largest thing men ever built in the north, and they built it to keep their own neighbours out. Gilneas shut that gate before the plague came, and not a word has passed it since, not a trader, not a refugee, not so much as smoke." } },
       choices = {
         { text = "They abandoned Lordaeron to its fate.", next = "wall2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     wall2 = {
@@ -522,14 +522,14 @@ P:NPC {
       choices = {
         { text = "A coward. He left his allies to die.", next = "BACK", reply = "That is the just answer, and on most days it is mine. A king who saves only his own has saved very little worth the name.", fx = { align = { honor = 1 } } },
         { text = "He saved his people. That is a king's first duty.", next = "BACK", reply = "If he did save them. Nobody knows what is behind that wall, and I notice that the silence could mean either thing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     custom = {
       lines = { { id = "cu_default", text = "Deathstalkers, chiefly, the ones High Executor Hadrec sends to watch Pyrewood and the keep. Now and then a volunteer who has lost the road, and once a troll who wanted to know if the wall was for sale. I see perhaps one face in three days." } },
       choices = {
         { text = "Do the worgen never find you up here?", next = "custom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     custom2 = {
@@ -594,7 +594,7 @@ P:NPC {
       choices = {
         { text = "You've gone after it?", next = "d2_deep2" },
         { text = "A shadow under the boat is enough for me.", next = "d2_deep2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d2_deep2 = {
@@ -613,7 +613,7 @@ P:NPC {
       choices = {
         { text = "And the Deathguard don't protect you?", next = "d2_small2" },
         { text = "Smart. Nobody raids a poor man.", next = "d2_small2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_small2 = {
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "You seem content with that.", next = "BACK", reply = "Content's a strong word, but it keeps me out of his reports, and that's worth something." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_living = {
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "It is. There's a keep on it, and the Rot Hide gnolls have had the run of it since the plague, digging up whatever was buried there. You can hear them on a still night, yipping across the water, and I'd not row out for all the fish in Lordamere." } },
       choices = {
         { text = "Do they ever cross to this shore?", next = "fenris2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fenris2 = {
@@ -677,7 +677,7 @@ P:NPC {
       lines = { { id = "dk_default", text = "It was a ferry landing, once. Boats ran from here across to Dalaran's shore and up to the Tirisfal side, with grain and wool and students in clean robes. The ferry's on the bottom now, a little way out, and I catch my best fish off its wheelhouse." } },
       choices = {
         { text = "You fish off a wreck.", next = "dock2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dock2 = {
@@ -686,28 +686,28 @@ P:NPC {
       choices = {
         { text = "Leave it be. The drowned deserve their quiet.", next = "BACK", reply = "Maybe they do. I'll move my lines to the pilings for a while and see whether I sleep any easier, in a manner of speaking.", fx = { align = { light = 1 } } },
         { text = "A grave that feeds people is doing some good.", next = "BACK", reply = "That's how I've squared it. Nobody down there is using the wheelhouse, and my customers have to eat.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     buyers = {
       lines = { { id = "by_default", text = "Innkeeper Bates, for the orcs and tauren who stop at the Sepulcher. Sarah Goode takes the scraps for her beasts, and Apothecary Renferrel sends a boy for the odd ones, the fish that come up wrong, with too many eyes or none." } },
       choices = {
         { text = "How many come up wrong?", next = "buyers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     buyers2 = {
       lines = { { id = "by2_default", text = "More each season, on the Fenris side. This side's clean enough, and I'd not sell it otherwise. But I keep the wrong ones in a separate barrel, and I tell Bates plainly which is which, because I'd sooner lose the trade than poison one of the Warchief's people." } },
       choices = {
         { text = "That's honest dealing.", next = "BACK", reply = "It's plain sense. A fisherman who poisons a customer doesn't get a second one.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     haul = {
       lines = { { id = "ha_default", text = "Boots, mostly, and once a lady's parasol, still furled. Closer to the wreck you'll snag crates, and some of them are sealed. I've opened three, and I'll tell you that waterlogged Dalaran textbooks are worth exactly nothing." } },
       choices = {
         { text = "And the fourth crate?", next = "BACK", reply = "Sharp of you. That one I left shut and dropped back in, because it hummed. I've learned which things in this forest to leave humming." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

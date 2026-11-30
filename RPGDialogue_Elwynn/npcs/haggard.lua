@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Judge me by my deeds, Marshal. That's all I ask.", next = "BACK", reply = "Fair enough, and that's how I'd judge any man. Sit, if you've a moment.", fx = { align = { order = 1 } } },
         { text = "The war's long past. Let the old fears go.", next = "BACK", reply = "Easy for you to say, friend, you weren't there. Old fears keep old soldiers alive.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "A guard keeps the people safe first. You did right.", next = "BACK", reply = "I like to think so, though the frostbite took more than I'd like. Thank you for saying it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "You should have asked. Fighting the forest only feeds the wolves.", next = "BACK", reply = "Maybe so, and I've thought on it more than once since. Too late now, for my lads.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "I'll fight for the ones beside me, not for glory.", next = "BACK", reply = "That's the right reason, and you'll last longer for it. I had a sergeant who said the same, and he outlived three captains.", fx = { align = { honor = 1 } } },
         { text = "Glory's what a soldier's remembered for, Marshal.", next = "BACK", reply = "Remembered by whom, though? The ones who came home remember the men who stood beside them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "I'd track for the Guard gladly.", next = "BACK", reply = "The Guard would be glad of you, and so would I. Dughan's always short.", fx = { align = { honor = 1 } } },
         { text = "I'd track for whoever paid most.", next = "BACK", reply = "That's honest, at least, and I'd still hire you. Times are tight.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "I'm no Defias, Marshal. You have my word on that.", next = "BACK", reply = "Good, and I'll keep my sword where it is, then. Sit down.", fx = { align = { honor = 1 } } },
         { text = "Honest men make noise, and they die young, Marshal.", next = "BACK", reply = "Some do, aye, and I've buried plenty. But I'd still take a noisy honest man over a quiet thief.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "She saved your company. The tents were a fair price.", next = "BACK", reply = "It was, and I'd say so to her face if I could find her. We still laugh about it.", fx = { align = { honor = 1 } } },
         { text = "She should have been more careful. Mistakes cost lives.", next = "BACK", reply = "She was, after, and I'll not argue it. But she saved more than she cost.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "A retired badge seems a small thing to lose.", next = "jack_matter" },
         { text = "You should tell the Keep.", next = "jack_keep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     jack_matter = {
@@ -231,7 +231,7 @@ P:NPC {
       choices = {
         { text = "I'll get it back.", next = "BUSINESS", when = { class = "WARRIOR" }, fx = { affinity = 2, align = { order = 1 } } },
         { text = "Then it's a danger to everyone.", next = "BACK", reply = "It is, and that's why I want it back. Find Jack, friend, and the badge with him.", fx = { align = { order = 1 }, learn = { "defias" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jack_keep = {
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "Familiar how?", next = "stalvan", fx = { learn = { "stalvan" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -279,7 +279,7 @@ P:NPC {
       lines = {
         { id = "gw_default", text = "Wherever the Guard was sent, and Darkshire a good deal of the time. We drank at the Scarlet Raven after the long nights; Smitts poured and I paid, mostly." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "night_watch" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "night_watch" } } } },
     },
     advice = {
       lines = {
@@ -340,7 +340,7 @@ P:NPC {
       lines = {
         { id = "st_default", text = "It's a name on a page in my chest, and I can't read it now. Smitts in Darkshire knows that story better than any man living, so ask him, not me." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "stalvan" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "stalvan" } } } },
     },
     blades = {
       lines = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "Not a word.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

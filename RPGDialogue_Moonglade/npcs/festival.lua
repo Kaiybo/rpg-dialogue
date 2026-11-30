@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Who makes them for you?", next = "rockets_make" },
         { text = "Do you really think the dead can see them?", next = "rockets_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rockets_make = {
@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "Goblin powder in a druids' glade? Bold.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rockets_dead = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "Remembering matters more than the show. Valadar's right.", next = "BACK", reply = "Oh, you sound just like him, and he'll be insufferable when I tell him. Still, I'll fire a rocket for the remembering, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If I were an elder, I'd want the biggest rocket you have.", next = "BACK", reply = "There, you see? I knew I wasn't the only sensible one in Moonglade! I'll make sure there's a very big one in your honour, someday far off.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would anyone want to wake Omen?", next = "candles_omen", fx = { learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     candles_omen = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask Valadar about him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Does he worry about Omen, too?", next = "brother_omen" },
         { text = "Does he really count the cakes?", next = "brother_cakes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brother_omen = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Trust Elune's blessing. It's mercy, as you say.", next = "BACK", reply = "Thank you, and I'll tell Valadar you agreed with me, which will annoy him nicely. Elune knows what she's doing, even when we don't.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A blessing that won't let him die sounds like a curse.", next = "BACK", reply = "Oh, don't say that, or you'll start Valadar off again, and he frets enough already. I have to believe it's a kindness.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     brother_cakes = {
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "They're lovely. Craft made with joy beats precision.", next = "BACK", reply = "Oh, thank you! I'll tell the next gnome you said so, and then I'll sell him three.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honestly? They'd never pass inspection in Ironforge.", next = "BACK", reply = "Oh, you're as bad as the gnome! Well, they'd never pass inspection in Darnassus either, and I still sell every one of them.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xforsaken = {
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "I remember them. That's the hard part.", next = "xforsaken_rem" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xforsaken_rem = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "I'll light one for them, then.", next = "BACK", reply = "Thank you, and I'll light one beside you, if you'll let me. Grief should never go up alone.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The dead are gone. Rockets won't change that.", next = "BACK", reply = "Maybe not, but I watched a widow laugh last year when a green one went up crooked, and she hadn't laughed since the autumn. That's something.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -185,7 +185,7 @@ P:NPC {
       choices = {
         { text = "Balance needs a celebration now and then. Agreed.", next = "BACK", reply = "Exactly, and I knew a druid would see sense eventually! Remulos would be the first to clap, I'm certain of it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The glade's quiet should be kept. Fire them over the lake.", next = "BACK", reply = "Over the lake? Oh, that would look lovely in the water, actually. You might have just made my festival better.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

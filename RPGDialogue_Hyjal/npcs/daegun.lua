@@ -61,15 +61,15 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Scraps that burn villages are still fire. I would not tell a widow her husband was killed by scraps." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Then we agree, and that is a lonely thing to agree on in a world so busy with its own wars." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Never again. Grom paid for our freedom when he killed Mannoroth, and I will not let that debt be run up a second time." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -125,7 +125,7 @@ P:NPC {
         { text = "What happened to you here?", tag = "Persuade", next = "why_secret",
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "Orc" }, { questDone = TODO_QUEST("Yashiro's Windwalk") } } } },
           fail = { next = "why_no", fx = { affinity = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_vengeance = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Vengeance keeps the blade sharp. Use it.", next = "BACK", reply = "It does, and I will not pretend otherwise, not to you. But there are nights by the fire when I look at my own hands and wonder whose they are.", fx = { align = { light = -1 } } },
         { text = "Fight for the living, not the dead.", next = "BACK", reply = "You speak like Thrall. I will try to remember the living when I light the next fire, though I warn you, the dead are louder.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     why_secret = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "They'd be proud of what you're doing.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_no = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Those fires will hurt the forest.", next = "bonfires_forest" },
         { text = "And when the warlord comes?", next = "windwalk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bonfires_forest = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "Burn a little to save the rest. I'd do the same.", next = "BACK", reply = "You see it, then. Good; the druids will not do that sum for me, and the demons will not wait while I argue it with them.", fx = { align = { order = -1 } } },
         { text = "Ask the druids first. It's their mountain.", next = "BACK", reply = "I have asked, and they answered with frowns and long silences. Still, you are right that it is their mountain, so I will go to the Circle again, and this time I will listen longer than I speak.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     windwalk = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is the warlord?", next = "xarkul" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xarkul = {
@@ -192,7 +192,7 @@ P:NPC {
         { id = "xk_default", text = "A doomguard named Xarkul, who has made Dae'gun his kingdom since the battle. The lesser demons answer to him, and when he falls, they will scatter like crows." },
         { id = "xk_dead", when = { questDone = TODO_QUEST("Yashiro's Windwalk") }, text = "Xarkul was a doomguard who made Dae'gun his kingdom, and now he is a carcass that even Marrosis, the vulture at Mourning's Rest, would refuse to eat. The lesser ones are scattering, and I will hunt them as they go." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     daegun = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde camped there?", next = "daegun_camp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     daegun_camp = {
@@ -212,7 +212,7 @@ P:NPC {
       choices = {
         { text = "That alliance should have lasted.", next = "BACK", reply = "It should have, and I was there to see it stand, which makes it all the harder to watch it fall apart over trees and old grudges.", fx = { align = { honor = 1 } } },
         { text = "Alliances of need end when the need does.", next = "BACK", reply = "Perhaps, and the Horde has learned that lesson too often, but I would like to believe something on this mountain was more than a bargain.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "Stillness?", next = "path_still" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     path_still = {
@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "Patience is the harder strength.", next = "BACK", reply = "It is. Few young warriors believe it until someone calmer than they are opens them up, and I would rather you learned it from me.", fx = { align = { order = 1 } } },
         { text = "I'd rather strike first and keep striking.", next = "BACK", reply = "Then you will win many fights and lose the last one, young warrior, and I hope you learn otherwise before that one finds you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bead = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "I'd fight beside the Horde again, gladly.", next = "BACK", reply = "Then you are rarer than you know, friend, and if we ever stand on the same field again, I will be glad to see you on my side of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hyjal was one battle. Ashenvale is the war.", next = "BACK", reply = "You are probably right, and that is what grieves me, because I bled on this mountain beside your people and now I am told to forget it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhealer = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "Mend first. Glory can wait.", next = "BACK", reply = "The shaman who saved me said exactly that, and cursed me in three tongues while he stitched me shut. You only said it once, which I appreciate.", fx = { align = { light = 1 } } },
         { text = "I'll keep you standing, and the demons won't.", next = "BACK", reply = "Then Dae'gun is in for a long night. I have never fought with a priest at my back, and I think I am going to like it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xblade = {
@@ -274,7 +274,7 @@ P:NPC {
       choices = {
         { text = "I'll learn it the patient way.", next = "BACK", reply = "Good. Come to my fire at dusk, then: I will move, and you will watch my feet and tell me where my blade is going.", fx = { align = { order = 1 } } },
         { text = "I learn faster by fighting. Point me at a demon.", next = "BACK", reply = "Hah, you sound as I did at your age, so go, and come back with your bruises, and then we will talk about watching feet again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "I command them. If one forgets that, I remind it slowly.", next = "BACK", reply = "That is what Gul'dan's warlocks told us, too, every one of them, and I watched what they became, so forgive me if I keep my hand near my blade.", fx = { align = { light = -1 } } },
         { text = "I know the price. I'll pay it carefully.", next = "BACK", reply = "Then you are wiser than my people were, and I will trust you a little, though the demons on this mountain will test that promise.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xorc = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand with you. That's the Horde.", next = "BACK", reply = "Lok'tar, then, and I am not too proud to say it warms me, because the fires are lonely up here and the debt is heavier with only one to carry it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Debts are personal. Pay yours alone.", next = "BACK", reply = "You are right, I suppose, and that is why I came alone, but it is a colder truth than I expected to hear from another orc.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

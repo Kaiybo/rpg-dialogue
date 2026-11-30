@@ -73,7 +73,7 @@ P:NPC {
         { text = "A dragonscale should be earned by the hunter who wears it.", next = "BACK", reply = "So it should. A hide bought from a trader never fits right, and every leatherworker knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Buy the scales cheap from others and don't risk the whelps yourself.", next = "BACK", reply = "No. Whoever wears armour bought cheap dies in it, and I'll not have my craft blamed.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you hate the humans still?", next = "yhate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     yhate = {
@@ -81,16 +81,16 @@ P:NPC {
       choices = {
         { text = "Forgive. Hatred is another camp.", next = "BACK", reply = "Hm. Another camp. I will remember those words.", fx = { align = { light = 1 } } },
         { text = "Remember. Your brother deserves it.", next = "BACK", reply = "Aye. My brother's arm never healed straight. I will remember.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ygrown = {
       lines = { { id = "ygrown_x", text = "Once, at a distance, flying over Lethlor Ravine. Its shadow covered my whole camp. I lay in the dust until it passed. I am brave, stranger, not stupid." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     yfamily = {
       lines = { { id = "yfamily_x", text = "A brother, Garthok, who works the forges in Orgrimmar. He sends me a letter every winter and complains about the heat. I send him a whelp scale and complain about the dust. That is our way." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "What do the shamans use the teeth for?", next = "w9_bones2" },
         { text = "That seems disrespectful.", next = "w9_bones2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -128,14 +128,14 @@ P:NPC {
       lines = { { id = "w9_bones2_d", text = "Fire charms, against the black flight's own breath, for a dragon's tooth remembers the heat it was made in. Some call it disrespect, but I think it is the only honour a black whelp will ever get, to be useful to those it was bred to burn." } },
       choices = {
         { text = "There's justice in that.", next = "BACK", reply = "There is. The dragons taught us that lesson themselves." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     name = {
       lines = { { id = "nm_default", text = "I learned to read the scales the way a shaman reads the wind, and I can tell you which flight a hide came from by the light that falls through it. The grunts said I must have a dragon's eye, and the name stuck to me like tar." } },
       choices = {
         { text = "So you can read any dragon's scales?", next = "flights" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     flights = {
@@ -147,12 +147,12 @@ P:NPC {
       choices = {
         { text = "Killing young dragons is a hard thing to justify.", next = "BACK", reply = "Hard? These are the brood of Deathwing, and they would burn Kargath to ash given the chance. I will not weep for them.", fx = { align = { light = 1 } } },
         { text = "Deathwing's brood deserves no mercy. Skin them all.", next = "BACK", reply = "Now you speak like an orc. Bring me hides and I will show you what they are good for.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camp = {
       lines = { { id = "c_default", text = "Kargath is full of shouting and smoke, and a tanner needs quiet and clean water, which is rare enough in the Badlands. Out here the gulch keeps the wind off my racks, and nobody steals my hides but the vultures." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -224,7 +224,7 @@ P:NPC {
         { text = "The Warlord's justice is harsh, but Kargath needs it.", next = "BACK", reply = "It does. Without the axe, this outpost would be overrun by its own grunts within a season.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A true orc settles his quarrels himself, not by your block.", next = "BACK", reply = "So did the old Horde, and we buried half of it. Bring your quarrels to me.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Did any of his warriors stay behind?", next = "ybladefist" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ybladefist = {
@@ -232,19 +232,19 @@ P:NPC {
       choices = {
         { text = "Take his head. A traitor is a traitor.", next = "BACK", reply = "Aye. That is the law of Kargath, and I am its hand.", fx = { align = { order = 1 } } },
         { text = "Hear him first. He was your shield-brother once.", next = "BACK", reply = "Hm. Perhaps. Then I would take his head anyway, but I would listen first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yweigh = {
       lines = { { id = "yweigh_x", text = "Each head is a name. I keep them all. When I sleep, I count them, as a shaman counts the stars. It does not weigh, but it does not go away, and that is the same thing in the end." } },
       choices = {
         { text = "How do you tell a spy from a deserter?", next = "ywatch" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ywatch = {
       lines = { { id = "ywatch_x", text = "The Dark Irons send spies dressed as traders, and the Blackrock send orcs who claim to have deserted. I look at their eyes. A true deserter is ashamed. A spy is only careful." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "Why keep them?", next = "w9_names2" },
         { text = "That's a heavy burden.", next = "w9_names2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -283,7 +283,7 @@ P:NPC {
       lines = { { id = "w9_names2_d", text = "Because a traitor is still an orc, and an orc's name should be spoken by someone, even if it is only the one who ended him. When I die, someone else can burn the hafts, and the names will go with the smoke, which is the old way." } },
       choices = {
         { text = "That is honourable.", next = "BACK", reply = "It is the only honour my work allows. I keep it close." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     traitors = {
@@ -291,14 +291,14 @@ P:NPC {
       choices = {
         { text = "Traitors deserve the axe.", next = "BACK", reply = "They do. A Horde that forgives betrayal will not be a Horde for long.", fx = { align = { order = 1 } } },
         { text = "Perhaps they had their reasons.", next = "BACK", reply = "Every traitor has reasons. That is why we do not listen to them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     darkiron = {
       lines = { { id = "d_default", text = "They build their city beneath the mountain and bow to a fire lord, and the Blackrock orcs above them bow to a dragon. If there is a nest of serpents in all of Azeroth, it is that peak." } },
       choices = {
         { text = "Then it should be cleansed.", next = "BACK", reply = "Yes. Go down there, and come back with the proof, and I will remember your name." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xbecome = {
@@ -306,7 +306,7 @@ P:NPC {
         { id = "xxbecome_0", text = "The warlord asked who among us could swing true and never miss. I said nothing, and the others pointed at me. I have not missed since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xspare = {
@@ -323,7 +323,7 @@ P:NPC {
         { id = "xxkargath_0", text = "A stronghold in a wasteland, named for a chieftain of the old Horde. We hold it against the Dark Irons and the Blackrock both, and we remember who betrayed us." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

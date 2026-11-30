@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "How is that different from dragonscale work?", next = "craft_other" },
         { text = "It sounds more like magic than craft.", next = "craft_magic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     craft_other = {
@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Only one? Why not learn all three?", next = "path_one" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     craft_magic = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "Maybe some things don't need explaining.", next = "BACK", reply = "No, they don't, and I've stopped trying to make them. The hides know their business better than I do.", fx = { align = { order = -1 } } },
         { text = "There's an explanation. You just haven't found it yet.", next = "BACK", reply = "Maybe, and you're welcome to sit on that rock overnight and find it. I'll be here with the kettle when you come back puzzled.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -102,7 +102,7 @@ P:NPC {
         { text = "Why must I give the others up?", next = "path_one" },
         { text = "Where do I find these essences?", next = "path_where" },
         { text = "I'm ready to commit.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     path_one = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Good. Mastery means picking one road and walking it.", next = "BACK", reply = "That's how I've always found it, and it's good to hear someone else say so. Pick yours carefully, and then don't look back.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Giving up two crafts for one? I'd rather keep my options open.", next = "BACK", reply = "I knew a tanner in Stormwind who kept all his options open, and his hides cracked in every one of them. Still, you'll find your own way, so come back and tell me how it goes.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     path_where = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you need to fight them for it?", next = "path_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     path_fight = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Wild elementals are a danger. They must be fought.", next = "BACK", reply = "They must, sometimes, and I'll not pretend otherwise. I only wish it didn't feel like fighting family.", fx = { align = { light = -1 } } },
         { text = "Then take only what you need from them, no more.", next = "BACK", reply = "That's all I ask of anyone who comes through here. The Gorge has little enough to spare.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "You came from Stormwind?", next = "gorge_home" },
         { text = "What have you learned here?", next = "gorge_learn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gorge_home = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Your family must miss you.", next = "gorge_family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     gorge_family = {
@@ -161,7 +161,7 @@ P:NPC {
       choices = {
         { text = "Family comes first. You should go back someday.", next = "BACK", reply = "Maybe I will, one day, when I've learned what this place has to teach. Don't tell my brother I said so.", fx = { align = { honor = 1 } } },
         { text = "Your craft is your family now.", next = "BACK", reply = "It is, mostly, and the hides don't write letters asking me to come home. Still, I miss the bread.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     gorge_learn = {
@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "You should move closer to Thorium Point.", next = "alone_point" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     alone_point = {
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "Safety matters more than study.", next = "BACK", reply = "It does, to most folk, and Oilfist would agree with you. I've never been very good at being safe.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "Some knowledge is worth the risk.", next = "BACK", reply = "That's my thinking exactly, and it's why I'm still out here. Mind the fire elementals on your way out.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -200,7 +200,7 @@ P:NPC {
       choices = {
         { text = "They're in pain. Someone should listen.", next = "BACK", reply = "Then you're braver than me, and I hope they listen back. Tell me what they say, if they say anything.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Furious is right. They need taming.", next = "BACK", reply = "Perhaps, but I've never tamed anything I didn't respect first. Go carefully with them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

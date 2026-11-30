@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Which families?", next = "hall_families" },
         { text = "Have you been to the bottom yourself?", next = "hall_bottom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hall_families = {
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "The clans split? Tell me about it.", next = "hall_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hall_war = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Old grudges should stay buried with the dead.", next = "BACK", reply = "They should, an' I'd sleep easier if they did, but the Dark Irons have never once let anythin' stay buried, least of all a grudge with a throne in it.", fx = { align = { order = -1 } } },
         { text = "The Dark Irons chose their side. Let them live with it.", next = "BACK", reply = "That's my thinkin' too, an' the book agrees, though I'd rather they lived with it in their own mountain than came up through my floor tae argue.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hall_bottom = {
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "So what woke them now?", next = "woke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Dark Irons, under Ironforge?", next = "woke_dark" },
         { text = "Do you believe in ghosts, Lorekeeper?", next = "woke_ghosts" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     woke_dark = {
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should tell the King.", next = "woke_king" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     woke_king = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see to it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     woke_ghosts = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve their rest, whatever stirred them.", next = "BACK", reply = "Aye, they do, an' I'll write down that ye said so, because it's the dead who've been wronged here, not the ones doin' the stirrin'.", fx = { align = { light = 1 } } },
         { text = "Dead is dead. Smash them and be done.", next = "BACK", reply = "That's quicker, I'll grant ye, but every one o' them has a name in my book, so mind ye don't smash the carvin' along wi' the thane.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Maybe they're right to be afraid.", next = "keepers_afraid" },
         { text = "I'd not blame them. Ghosts are no trifle.", next = "keepers_afraid", fx = { affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     keepers_afraid = {
@@ -185,7 +185,7 @@ P:NPC {
       choices = {
         { text = "You think he's a thief?", next = "thom_thief" },
         { text = "He seems harmless enough.", next = "thom_harmless" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     thom_thief = {
@@ -195,14 +195,14 @@ P:NPC {
       choices = {
         { text = "Then watch him, but let him help.", next = "BACK", reply = "That's my plan exactly, an' I've already counted every goblet in the lower vault twice, so if one walks off I'll know whose pockets tae turn out.", fx = { align = { order = -1 } } },
         { text = "Have him turned out before something goes missing.", next = "BACK", reply = "I've thought about it, believe me, but he's the only one who's seen them come up, an' I'd rather have his eyes down there than his absence.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     thom_harmless = {
       lines = {
         { id = "tha_default", text = "Harmless, aye, the way a draught under a door is harmless until your candle goes out. Count your coin after you've talked with him; I'll say no more than that." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     xkin = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "With your hands?", next = "patrol_hands" },
         { text = "Nobody asked you to patrol, did they?", next = "patrol_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     patrol_hands = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "A thief is a thief, Thom.", next = "BACK", reply = "Well, that's very hurtful, and very nearly accurate, but I'm a reformed sort of thief now, mostly, so I'd thank you to keep your voice down.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Dead kings don't need gold. I don't blame you.", next = "BACK", reply = "Oh, thank you, at last someone sensible, and I'll remember you said so when the dwarves come asking who's been in the third vault, I mean, patrolling it.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     patrol_who = {
@@ -329,14 +329,14 @@ P:NPC {
       },
       choices = {
         { text = "The Lorekeeper doesn't trust you.", next = "patrol_afadra" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     patrol_afadra = {
       lines = {
         { id = "pf_default", text = "Afadra? She doesn't trust ink unless it's her own. I like her, though, because she's the only one up here who looks at me long enough to be suspicious." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     dark = {
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "What were they after?", next = "dark_after" },
         { text = "You left the vaults to them?", next = "dark_left" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dark_after = {
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "That's worth telling the guards.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dark_left = {
@@ -365,7 +365,7 @@ P:NPC {
       },
       choices = {
         { text = "That was the sensible thing to do.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -376,7 +376,7 @@ P:NPC {
       choices = {
         { text = "And if you sold a few?", next = "heirlooms_sold" },
         { text = "I'll be checking with the Lorekeeper.", next = "heirlooms_check" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     heirlooms_sold = {
@@ -386,14 +386,14 @@ P:NPC {
       choices = {
         { text = "The dead's goods belong to the dead.", next = "BACK", reply = "Belong to the dead, yes, of course, absolutely, I was only cataloguing them, and you can't catalogue a thing without picking it up, can you?", fx = { align = { honor = 1 } } },
         { text = "If they're paying that much, I want a share.", next = "BACK", reply = "A share? Well, I don't know anything about any collectors, as I said, but if I did, I'd certainly remember a friendly face like yours.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     heirlooms_check = {
       lines = {
         { id = "hc_default", text = "Wonderful, please do, she'll be delighted to see you, and I'll be delighted to stay right here. There's no need to mention the goblet, she has so much on her mind already." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     gadgetzan = {
@@ -402,7 +402,7 @@ P:NPC {
       },
       choices = {
         { text = "The Steamwheedle Cartel sent you?", next = "gadgetzan_cartel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gadgetzan_cartel = {
@@ -410,7 +410,7 @@ P:NPC {
         { id = "gc_default", text = "Sent is a strong word, and Cartel's a stronger one. Let's say I know which way the desert wind blows, and I go where it blows, and sometimes it blows all the way to Ironforge.",
           fx = { learn = { "steamwheedle" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     xrogue = {
@@ -518,14 +518,14 @@ P:NPC {
       choices = {
         { text = "Who comes down here now?", next = "d0_empty_who" },
         { text = "I hear something, lady. Like a forge, far off.", next = "d0_empty_forge", when = { race = "Dwarf" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     d0_empty_who = {
       lines = { { id = "d0ew_default", text = "Scholars with books under their arms, and guards who walk past the old doors and do not go in. They write down the names on the stones, and not one of them has asked who carried the cups." } },
       choices = {
         { text = "I'm asking. That must count for something.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d0_empty_forge = {
@@ -538,14 +538,14 @@ P:NPC {
       },
       choices = {
         { text = "The Anvilmars are an old clan.", next = "thane_clan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thane_clan = {
       lines = {
         { id = "tc_default", text = "Old, and proud, and never quick to forgive. The Lorekeeper above will have their names written down, but she will not have written how loud they laughed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     grudge = {
       big = true,
@@ -555,7 +555,7 @@ P:NPC {
       choices = {
         { text = "A grudge kept that long becomes a curse.", next = "BACK", reply = "*She bows her head.* Yes. I told him so once, and he did not speak to me for a month.", fx = { align = { honor = -1 } } },
         { text = "A dwarf's grudge is his honour. He held to it.", next = "BACK", reply = "Perhaps. But honour should let a body sleep, and his does not.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     self = {
@@ -564,7 +564,7 @@ P:NPC {
       },
       choices = {
         { text = "Your loyalty outlived you both.", next = "BACK", reply = "*A faint smile, there and gone.* It is the only thing of mine that did.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   
@@ -575,7 +575,7 @@ P:NPC {
       },
       choices = {
         { text = "Were you happy serving them?", next = "yhappy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yhappy = {

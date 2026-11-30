@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "The painted sky was a kind thought.", next = "BACK", reply = "It was a practical one, friend. A calm patient gives cleaner samples, but I won't pretend I didn't enjoy watching it go up." },
         { text = "Does she talk about home?", next = "w3_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_home = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "More what?", next = "d2_notes2" },
         { text = "That sounds like praise, of a sort.", next = "d2_notes2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d2_notes2 = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Could it spread?", next = "d2_azshara2" },
         { text = "You're excited about a sickness.", next = "d2_azshara2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_azshara2 = {
@@ -86,7 +86,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it in mind.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     d2_heal = {
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "You're a hard man, Cuely.", next = "BACK", reply = "I'm a careful one. She'll be glad of it, when the elixir works." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -126,14 +126,14 @@ P:NPC {
       lines = { { id = "th_default", text = "Nausea, fever, a greenish tint, and she's been sick three or four times on my floor today, which is quite a lot for one tauren. Whatever's in those tide pools came from the naga's ruins, and I suspect it's been seeping into the sea for a very long time." } },
       choices = {
         { text = "Can you cure her?", next = "elixir" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     elixir = {
       lines = { { id = "el_default", text = "I'm brewing an elixir that may cure her or may not, and we won't know until she drinks it. That's rather the exciting part, isn't it?" } },
       choices = {
         { text = "That's no way to treat a patient.", next = "patient" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     patient = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Knowledge gained from her pain is still knowledge.", next = "BACK", reply = "It is, friend, and she'd say the same if she could still speak clearly. I'll write her name at the top of the findings.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "She's a person, not a sample. Remember that.", next = "BACK", reply = "I remember it every morning when I change her dressings, friend, which is more than the priests did. Don't lecture me in my own ward.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
@@ -151,7 +151,7 @@ P:NPC {
     },
     brother = {
       lines = { { id = "br_default", text = "Fuely studies slimes and oozes, and I study whatever the slimes and oozes do to people, so we share a bench and most of our arguments. We were chemists together in Lordaeron, before, and dying didn't change that much." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     kin = {
       lines = { { id = "ki_default", text = "In danger? She's been in danger since she drank from that pool, friend, and I'm the one keeping her upright. If you'd like to sit with her while she drinks the elixir, I'd welcome it, since she seems calmer around her own kind." } },
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "She must know you feed her spills to oozes.", next = "w3_secret" },
         { text = "A tidy stores room is a safe one.", next = "BACK", reply = "A tidy stores room is a dull one, friend, but I take your point, and so does Zinge, constantly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_secret = {
@@ -245,14 +245,14 @@ P:NPC {
       lines = { { id = "sl_default", text = "The creatures all seem alike in their make-up, but greatly affected by their surroundings, which makes them a perfect record of the land they live in. A slime from Felwood is a different thing from a slime in Un'Goro, and the difference tells you what the land has been through." } },
       choices = {
         { text = "And what has Felwood been through?", next = "felwood" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     felwood = {
       lines = { { id = "fe_default", text = "Infernals, demons and the Scourge, and the slimes there supposedly crept up through the earth during the attacks, around pools touched by fel. Bring me samples, test them on the equipment beside me, and we'll learn which are the most corrupt." } },
       choices = {
         { text = "And then?", next = "ungoro" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ungoro = {
@@ -265,7 +265,7 @@ P:NPC {
       choices = {
         { text = "The Forsaken have earned the right to choose.", next = "BACK", reply = "We have, with every bone we carried out of Lordaeron's ruin. Say it louder, if you like; the living should hear it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Devotion that blind is dangerous, chemist.", next = "BACK", reply = "Dangerous to whom, friend, the living? I'll keep my devotion, and they can keep their fear.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     purpose = {
@@ -274,21 +274,21 @@ P:NPC {
       choices = {
         { text = "So do I. She's earned that much.", next = "BACK", reply = "She has, a hundred times over, and every Forsaken who can still think owes her for it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Trust is fine. I'd still like to know.", next = "BACK", reply = "So would I, some nights, but wanting to know is how the living got into so much trouble. I'll wait to be told.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "new_plague" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "new_plague" } } },
       },
     },
     brother = {
       lines = { { id = "br_default", text = "Cuely and I have shared a bench since we were boys grinding willow bark for a lord's headaches. He studies what makes things sick and I study what's left afterwards, so between us we have the whole of a disease, start to finish." } },
       choices = {
         { text = "Do you ever quarrel?", next = "brother2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brother2 = {
       lines = { { id = "br2_default", text = "Only over the good pestle. He says scorpid venom is the more elegant study and I say an ooze has more to teach, and Master Apothecary Faranell says we may both be quiet and work. He's right, of course, and we go on smiling." } },
       choices = {
         { text = "You do smile a great deal.", next = "BACK", reply = "We made a promise about it, the day she freed us. It costs nothing, and it unsettles the living wonderfully.", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     jar = {
@@ -296,21 +296,21 @@ P:NPC {
       choices = {
         { text = "What do you feed it?", next = "jar2" },
         { text = "I'd keep a heavier lid on it.", next = "jar2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     jar2 = {
       lines = { { id = "jr2_default", text = "Scraps, and whatever Zinge's assistants spill. I've a brick on the lid at night since the business with Doctor Halsey's notes, which it ate, and which he believes were stolen by a rival. I've not found the right moment to tell him." } },
       choices = {
         { text = "I won't tell him either.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     equip = {
       lines = { { id = "eq_default", text = "Oh, gladly, nobody ever asks! It's a row of reagent wells and a lens, and you lay the sample across them and watch which well it runs from. A healthy ooze avoids the fel salts, and a corrupt one goes straight for them like a child to honey." } },
       choices = {
         { text = "Simple, and rather clever.", next = "BACK", reply = "Simple is all I trust. The complicated apparatus is at the other end of the hall, and so are the people missing fingers.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Do you visit Bloch?", next = "d2_peers2" },
         { text = "A lonely trade, then.", next = "d2_peers2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     d2_peers2 = {
@@ -379,7 +379,7 @@ P:NPC {
       choices = {
         { text = "Did you write for them?", next = "d2_lies2" },
         { text = "History is written by the guilty, then.", next = "d2_lies2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d2_lies2 = {
@@ -388,7 +388,7 @@ P:NPC {
       },
       choices = {
         { text = "A historian's revenge.", next = "BACK", reply = "The only kind available to us. I've enjoyed every moment of it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d2_song = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "A song remembers what matters.", next = "BACK", reply = "Perhaps. I'd still like to read it, if anyone ever writes it down." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -428,7 +428,7 @@ P:NPC {
       lines = { { id = "te_default", text = "Dorn Plainstalker in Thousand Needles sets his candidates their tests of faith and strength, and Braug Dimspirit in Stonetalon asks the first half of this one. I ask the second, which tests the mind, the part most candidates forget they have." } },
       choices = {
         { text = "What will you ask me?", next = "question" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     question = {
@@ -441,14 +441,14 @@ P:NPC {
       choices = {
         { text = "Understanding why didn't save anyone, Parqual.", next = "BACK", reply = "It didn't, and that's my great failure, I suppose. But it might save the next lot, if they ever listen.", fx = { align = { honor = -1 } } },
         { text = "Then I'll learn the history before I swing again.", next = "BACK", reply = "Splendid, and you'll be the first of my students who ever said so. Sit down, and I'll start with the Second War.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     monastery = {
       lines = { { id = "mo_default", text = "In the Scarlet Monastery, north in Tirisfal Glades, there's a library, and in it a book called Beginnings of the Undead Threat. The paladins there use it to train their recruits to hate us, so you'll find it well guarded and very well thumbed." } },
       choices = {
         { text = "Why that book in particular?", next = "monastery2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
     monastery2 = {
@@ -457,7 +457,7 @@ P:NPC {
     },
     life = {
       lines = { { id = "li_default", text = "I wrote the histories of a dozen noble houses in Lordaeron, and I could tell you which ones lied about their ancestors. Most of them did, and most of them are standing in this city now, pretending they never had any." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     books = {
       big = true,
@@ -465,7 +465,7 @@ P:NPC {
       choices = {
         { text = "The past is gone. The Dark Lady is right.", next = "BACK", reply = "She may be, and I'll not argue with her in her own city. I only wish she'd let me keep the books.", fx = { align = { order = 1 } } },
         { text = "Your books are yours. They had no right.", next = "BACK", reply = "They had every right, because she gave it to them, and that's the trouble with rights. Still, thank you for saying it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "A demon lord like that won't be without servants.", next = "razelikh_triad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     razelikh_triad = {
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "Allistarj first, then. For you, Kirith.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I take the amulet from their corpses.", next = "amulet_plan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     amulet_plan = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "Strike them one at a time, quiet and quick.", next = "BACK", reply = "A wise choice, and the one I'd have made in life. Shadow fights shadow best, but strike true, because they won't give you a second chance.", fx = { align = { honor = -1 } } },
         { text = "I'll face each of them openly, as a soldier would.", next = "BACK", reply = "Then you have a soldier's heart, and I honour it. Go openly, but go with friends at your back, as I wish I had.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll still blame himself.", next = "captain_blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     captain_blame = {
@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell him gently.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone else survive?", next = "regiment_rest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     regiment_rest = {
@@ -149,21 +149,21 @@ P:NPC {
       choices = {
         { text = "Someone failed you. Those orders should have reached you.", next = "BACK", reply = "Perhaps they should have, and I've had long enough in the stone to think on it. But blame is a poor thing for a spirit to carry.", fx = { align = { order = -1 } } },
         { text = "Soldiers hold without orders. You did your duty.", next = "BACK", reply = "We did, and it cost us everything, but we held. It is good to hear a living voice call it duty and not folly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alliance = {
       lines = { { id = "al_default", text = "Because you're the one standing here, and the Legion doesn't care what banner we fought under before it found us. My captain sent you, and he's no fool, so if he trusts you then I'll do the same, for the little time I have left." } },
       choices = {
         { text = "Then let's finish what your captain started.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     last = {
       lines = { { id = "la_default", text = "Only the truth to my captain, and maybe my name, if anyone in Stonard ever asks what became of the soldiers who went south. Tell them Kirith broke, but that he was freed, and that the one who freed him went on to finish the job." } },
       choices = {
         { text = "I'll tell them, Kirith.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve rest, not more duty.", next = "BACK", reply = "Rest will come, healer, and I'll welcome it when it does. But not while Razelikh still breathes and my brothers stay bound.", fx = { align = { order = -1 } } },
         { text = "A soldier's duty doesn't end. I understand.", next = "BACK", reply = "You understand, then, and that is a comfort to an old soldier. Most of the living who pass this stone only want to know where the treasure is.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

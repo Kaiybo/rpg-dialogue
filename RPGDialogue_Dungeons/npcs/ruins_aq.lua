@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll finish this, General.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Not all of us did. When Fandral raised the wall, those of us trapped on the wrong side retreated into the ruins and fought for every hand of ground. The bronze dragons kept time strangely here, and I still cannot say whether it has been years or centuries." } },
       choices = {
         { text = "Fandral sealed you in to die?", next = "fandral" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fandral = {
@@ -128,53 +128,53 @@ P:NPC {
       choices = {
         { text = "He made the right choice. The wall saved Kalimdor.", next = "BACK", reply = "Spoken like a soldier, and perhaps you're right. I only wish someone had asked the ones left behind.", fx = { align = { order = 1 } } },
         { text = "He abandoned his own people. That's unforgivable.", next = "BACK", reply = "Careful. Those are dangerous words in Darnassus, though I'll not pretend I haven't thought them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rajaxx = {
       lines = { { id = "r_default", text = "Rajaxx commands the qiraji army in the outer city, wave upon wave of them. He killed more of my soldiers in the old war than any other, and he has been waiting here as long as we have. When you face him, my elite and I will be at your side." } },
       choices = {
         { text = "Then we'll end him together.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ossirian = {
       lines = { { id = "o_default", text = "Ossirian the Unscarred, whom no blade has ever marked. The scholars say the crystals scattered through his chamber weaken him to one element or another. Drag him past them, or you'll die bouncing steel off his hide." } },
       choices = {
         { text = "And beyond him, the Temple.", next = "temple" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     temple = {
       lines = { { id = "t_default", text = "Where the Old God sleeps beneath the qiraji emperors. I don't pretend to know what waits there. I only know we bled a thousand years ago to keep it buried, and I'll not see that undone." } },
       choices = {
         { text = "Some things are better destroyed than buried.", next = "BACK", fx = { learn = { "cthun" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sentinels = {
       lines = { { id = "se_default", text = "Do they? Then some of us are remembered, at least. Tell me, {g:brother|sister}, does Tyrande still lead them, or has a thousand years carried her off too?" } },
       choices = {
         { text = "Tyrande still leads, from Darnassus atop Teldrassil.", next = "sentinels_teld" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sentinels_teld = {
       lines = { { id = "st_default", text = "A city in a tree, across the sea? Fandral's doing, I'd wager, for he always wanted a world-tree of his own. I'll see it when this war is over, if the sands let me go." } },
       choices = {
         { text = "You'll see it. I'll make sure of that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hold = {
       lines = { { id = "ho_default", text = "Arch Druid Staghelm's Circle, keeping a camp at the edge of the desert? Good, for someone ought to have been watching the wall all this time. I only hope they watched it closer than they watched us." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     war = {
       lines = { { id = "w_default", text = "It cost me everything, my friends and my name in the histories and whatever youth I had left. We fought beside the bronze, red and green dragons and still could not win, only hold. You are fighting the war we could not finish." } },
       choices = {
         { text = "I'll finish it for them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

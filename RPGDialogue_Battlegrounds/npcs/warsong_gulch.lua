@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "The orcs keep trying to carry it out, then.", next = "flag_runners" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     flag_runners = {
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "And the orcs built their mill right across the gulch.", next = "hold_mill" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hold_mill = {
@@ -163,7 +163,7 @@ P:NPC {
         { id = "co_default", text = "Our officers answer to Silverwing Grove in Ashenvale, and the Grove answers to Tyrande Whisperwind, High Priestess of Elune. Illiyana Moonblaze keeps the Grove's stores, if you have earned anything from the Sentinels." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "I will, and Elune guide my blade.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "Their runners must be fast to get it out.", next = "flag_runners" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flag_runners = {
@@ -328,7 +328,7 @@ P:NPC {
       },
       choices = {
         { text = "He also killed Cenarius, the elves' demigod.", next = "grom_cenarius" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     grom_cenarius = {
@@ -345,7 +345,7 @@ P:NPC {
         { id = "co_default", text = "The Outriders answer to Mor'shan Base Camp in the Barrens, where Captain Shatterskull keeps the camp and Kelm Hargunth keeps the supplies. If you have earned the clan's trust, Kelm will see you properly equipped." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -355,7 +355,7 @@ P:NPC {
       },
       choices = {
         { text = "Then take only what you must, as Thrall says.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -395,7 +395,7 @@ P:NPC {
       },
       choices = {
         { text = "Has it ever been damaged?", next = "w2_banner2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w2_banner2 = {
@@ -403,7 +403,7 @@ P:NPC {
         { id = "w2_banner2_l", text = "Once, an orc's axe cut the cloth along one edge. The priestesses offered to weave a new one, and I refused. The cut is mended now with silver thread, and it reminds every Sentinel who sees it that the banner can be lost." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     y_hist = {
@@ -414,7 +414,7 @@ P:NPC {
         { text = "Guarding the banner is a sacred duty, held without question.", next = "BACK", reply = "So Shandris teaches, and so we hold it here, night after night.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Leave the banner for an hour; the orcs won't dare.", next = "BACK", reply = "They dare every hour, {class}, which is precisely why the banner is never left.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Four centuries is a long time.", next = "y_long" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     y_long = {
@@ -423,7 +423,7 @@ P:NPC {
         { id = "y_y_long_v0", when = { race = "Orc" }, text = "For you, orc, it is a dozen lifetimes. For me, a season. Perhaps that is why we cannot understand each other." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     y_peace = {
@@ -433,7 +433,7 @@ P:NPC {
       choices = {
         { text = "Seek terms. The forest needs peace.", next = "BACK", reply = "Perhaps. But I have never seen an orc lay down his axe.", fx = { align = { order = 1 } } },
         { text = "No peace while they cut the trees.", next = "BACK", reply = "Yes. That is what Shandris says, and I agree.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -464,24 +464,24 @@ P:NPC {
       },
       choices = {
         { text = "Then the roof needs more archers.", next = "routes_roof" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     routes_roof = {
       lines = {
         { id = "rr_default", text = "It does, and the archers would agree with you, but most warriors prefer the field. Bring a friend with a bow and stand up there with them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     weary = {
       lines = {
         { id = "we_default", text = "My people have kept watch for centuries, and a few hours in a stone room is nothing beside that. Elune watches with me, and that is company enough." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xlead = {
       lines = { { id = "xle_default", text = "The Silverwing answer to the Sentinels, and the Sentinels answer to Tyrande Whisperwind. Her priestesses guide us, and her arrows have never missed an orc that deserved one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xorcs = {
       narr = "She does not turn her head, but her grip on her glaive tightens.",
@@ -489,16 +489,16 @@ P:NPC {
       choices = {
         { text = "Then fight them until not one remains.", next = "BACK", reply = "That is the Sentinel's way. Elune watches, and so do I.", fx = { align = { honor = -1 } } },
         { text = "Even orcs can change. Thrall seeks peace.", next = "BACK", reply = "Perhaps, but the Warsong do not, and they are the ones at our door.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xtaken = {
       lines = { { id = "xta_default", text = "Then I chase it, and every warden on the field with me, until it is ours again. A banner is not a piece of cloth, outsider, it is a promise to the forest." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xelf = {
       lines = { { id = "xel_default", text = "And you, sister. Stand with me a while if you can, and let the orcs see two of us waiting for them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 
@@ -538,7 +538,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the trees sound like?", next = "w2_axe2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w2_axe2 = {
@@ -546,7 +546,7 @@ P:NPC {
         { id = "w2_axe2_l", text = "Like a warrior who knows he is dying and does not cry out. A good tree falls slowly and loud. I respect that. I would not have told you so when I was young, but this gulch has made me think more than it should." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     y_hist = {
@@ -557,7 +557,7 @@ P:NPC {
         { text = "Warsong law says nobody leaves their post at the banner.", next = "BACK", reply = "Yes. Grom's people keep their posts, and so will you, here.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Orders are for grunts; real warriors chase the elves.", next = "BACK", reply = "Real warriors who chase the elves come back without the banner. Stay at your post.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you regret cutting them?", next = "y_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     y_regret = {
@@ -566,7 +566,7 @@ P:NPC {
         { id = "y_y_regret_v0", when = { race = "NightElf" }, text = "You are an elf. I will not apologise for the Warsong, but I have wondered whether we could have taken less, and asked first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     y_forest = {
@@ -576,7 +576,7 @@ P:NPC {
       choices = {
         { text = "Take only what we need.", next = "BACK", reply = "That is wise. Grom might not agree, but Thrall would.", fx = { align = { light = 1 } } },
         { text = "Cut it all. Let them weep.", next = "BACK", reply = "Hm. That is the old Warsong way. I am not sure I still believe in it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -607,24 +607,24 @@ P:NPC {
       },
       choices = {
         { text = "Then we hold the ramp.", next = "routes_ramp" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     routes_ramp = {
       lines = {
         { id = "rr_default", text = "Hold the ramp and they have to fight their way out, which is what we want. An elf who has to fight is an elf who is not running." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     fights = {
       lines = {
         { id = "fi_default", text = "More than I can count, and I have the scars to show for most of them. Every one of them was worth it, because the banner is still here." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xlead = {
       lines = { { id = "xle_default", text = "Grom's own clan rides under the Warsong banner still, though Grom himself died killing the demon Mannoroth. We honour him by holding what he took, and this gulch is part of it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xwhy = {
       narr = "He spits on the sawdust floor and leans on the haft of his axe.",
@@ -632,16 +632,16 @@ P:NPC {
       choices = {
         { text = "The elves have the right of it. Some trees are sacred.", next = "BACK", reply = "Then you are standing in the wrong mill, {class}.", fx = { align = { order = -1 } } },
         { text = "The Horde must survive. Cut what we need.", next = "BACK", reply = "Lok'tar! That is how a warrior speaks.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xsilver = {
       lines = { { id = "xsi_default", text = "They fight like ghosts, quiet and quick, and I respect it, though I would not say so in their hearing. They protect their trees the way we protect our banner." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xorc = {
       lines = { { id = "xor_default", text = "Then you know Grom's war cry, and you know it means something here. Stand by the banner and roar it when the elves come, and they will remember the Warsong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 

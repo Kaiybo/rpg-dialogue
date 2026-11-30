@@ -51,15 +51,15 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "I want to believe that, and some nights I do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "That's harsh, and I've said it myself after a bad week. Don't say it in front of Arko'narin, though, because she'd still die for the High Priestess." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Yes. That's the only answer that's ever brought anyone out of Shadow Hold." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     dd_kills = {
       lines = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "A night elf and a human make unlikely friends.", next = "friends_how" },
         { text = "Why didn't you go in with them?", next = "friends_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     friends_how = {
@@ -126,7 +126,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a good friendship.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     friends_stay = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "You kept your word. That's what friends do.", next = "BACK", reply = "Thank you, I needed to hear someone say it. Some nights I think waiting is the hardest thing I've ever done.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Waiting got you nothing. You should have followed them.", next = "BACK", reply = "I've told myself the same a hundred times, and it doesn't help. Maybe you're right, and maybe I'd be down there with them now.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     council = {
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "Why would they come to Felwood?", next = "council_why", fx = { learn = { "burning_legion" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council_why = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "And if she found her proof?", next = "council_proof" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     council_proof = {
@@ -166,7 +166,7 @@ P:NPC {
       choices = {
         { text = "Darnassus should root them out, whatever it costs.", next = "BACK", reply = "It will cost, and I'll be the one asking for it, but I can't see another way. Tyrande won't thank me for the letter.", fx = { align = { order = 1 } } },
         { text = "Sentinels won't fix this. A few good blades will.", next = "BACK", reply = "Maybe so, and I'd be glad of yours among them. But a few blades can't hold Jaedenar once they've cleared it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     jaedenar = {
@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think your friends are still alive?", next = "alive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     alive = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look for them in Jaedenar.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trey = {
@@ -196,7 +196,7 @@ P:NPC {
       choices = {
         { text = "Who did it to him?", next = "trey_who" },
         { text = "Arko'narin must be taking it hard.", next = "trey_arko" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trey_who = {
@@ -205,7 +205,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll go back for him.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trey_arko = {
@@ -216,7 +216,7 @@ P:NPC {
       choices = {
         { text = "She deserves peace, and Rakaiah deserves justice.", next = "BACK", reply = "She does, and I hope she gets both, one after the other. Thank you for seeing her grief, and not just her anger.", fx = { align = { light = 1 } } },
         { text = "Grief is for later. Rakaiah dies first.", next = "BACK", reply = "I know you're right about the order, and I know Arko'narin would say the same. Just don't let her forget to grieve when it's done.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     humans = {
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "What did you tell your uncle?", next = "humans_uncle" },
         { text = "One good knight doesn't make a whole kingdom trustworthy.", next = "humans_one" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     humans_uncle = {
@@ -244,7 +244,7 @@ P:NPC {
         { text = "Your uncle has buried more Sentinels than you. Hear him out.", next = "BACK",
           reply = "I know he has, and I know why he's bitter. But he's grieving ships that never came, and I'm grieving a man who did, and I can't make those weigh the same.",
           fx = { align = { light = -1 }, opinion = { alliance = "mixed" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     humans_one = {
@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuman = {
@@ -271,7 +271,7 @@ P:NPC {
       },
       choices = {
         { text = "She seems well trained.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xpala = {
@@ -282,7 +282,7 @@ P:NPC {
       choices = {
         { text = "I'll avenge him as he lived, with the Light.", next = "BACK", reply = "Thank you, and I think he'd be glad of it. He'd say the Light owes Rakaiah a reckoning anyway.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Promises didn't save him. Steel will answer for him.", next = "BACK", reply = "Perhaps, but I hope you'll carry his promise with you anyway. He'd have hated to be avenged in anger.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -293,7 +293,7 @@ P:NPC {
       choices = {
         { text = "Judge me by what I do in Jaedenar.", next = "BACK", reply = "I will, and I'll try to be fair about it. Bring my friends home, and I'll believe you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Believe what you like. Power is power.", next = "BACK", reply = "Then I'll believe what I see, and nothing more. I hope you prove me wrong about you.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhorde = {
@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "We do. Let's see them gone.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

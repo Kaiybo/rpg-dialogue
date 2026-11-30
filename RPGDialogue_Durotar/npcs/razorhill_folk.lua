@@ -73,19 +73,19 @@ P:NPC {
       choices = {
         { text = "To the death? You're too kind, Torka.", next = "eg_death" },
         { text = "Where on the isles?", next = "eg_where", fx = { learn = { "echo_isles" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     eg_death = {
       lines = { { id = "egd_default", text = "Their death, usually, if you're any good, and if you're not, I'll have a spare portion tonight. Don't make that face, I'm a cook, not a nursemaid." } },
       choices = {
         { text = "Fair point. I'll bring the eggs.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     eg_where = {
       lines = { { id = "egw_default", text = "All over the islands southeast of Sen'jin, but they bury some too deep to dig out safely. Take the ones on top, and stay away from the hexed trolls in the middle, Zalazane's lot, because those aren't the friendly kind." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     pears = {
@@ -93,12 +93,12 @@ P:NPC {
       choices = {
         { text = "Past the quilboar camps?", next = "pe_boar" },
         { text = "Orcs like sweet things?", next = "pe_sweet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pe_boar = {
       lines = { { id = "peb_default", text = "Right through the Razormane grounds, yes, and the quilboar don't share. Be careful, because the fruit's as spiny as the quilboars and you'll be picking needles out of your hands either way." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pe_sweet = {
       lines = { { id = "pes_default", text = "Everyone likes sweet things, they just don't admit it in front of a sergeant. I've seen Gar'Thok steal a spoon of jam when he thought I was looking at the fire." } },
@@ -121,14 +121,14 @@ P:NPC {
       lines = { { id = "gam_default", text = "Nobody complains to my face twice, I'll tell you that. A full belly holds the line better than a sharp axe, and I've been in enough lines to know." } },
       choices = {
         { text = "You were a soldier?", next = "ga_soldier" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ga_soldier = {
       lines = { { id = "gas_default", text = "Everybody my age was a soldier, whether they meant to be or not. I cooked for a warband in the old days, and afterward in the camps, and the food in the camps was worse than anything I'd ever burn." } },
       choices = {
         { text = "Then you've earned a better kitchen.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "co_default", text = "The trolls say it needs pepper, the tauren want to know what's in it, the Forsaken don't eat and still have opinions, and the orcs just want more. Nobody ever says it was good, because good means they ate it all and forgot to say so." } },
       choices = {
         { text = "For what it's worth, it smells good.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -204,7 +204,7 @@ P:NPC {
     },
     w2odd2 = {
       lines = { { id = "w2od2_default", text = "That kodo has outlived three drivers and every centaur raid on the southern road, so I'd say so. Now half the caravans put hats on their beasts, and Kargal swears the Razormane think it's some kind of war paint." } },
-      choices = { { text = "Maybe it is.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Maybe it is.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dd_darkstorm = {
       lines = {
@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "rem_default", text = "Kargal will sign it, and then he'll tell you the Crossroads need you more than he does, because they do. That's the way of the Barrens: every post sends you to the next one, and you see the whole land that way." } },
       choices = {
         { text = "Then I'll see it.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "rd_default", text = "Follow the western road out of Razor Hill, over the river and the bridge, and you'll see the outpost on the far side. After that it's the Barrens, flat and gold and full of things that want to eat you." } },
       choices = {
         { text = "What sort of things?", next = "rd_things" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rd_things = {
@@ -281,14 +281,14 @@ P:NPC {
       lines = { { id = "ka_default", text = "An old warrior, scarred from his face to his feet, and the best friend a scout could ask for. He says I'm the best scout he knows, which is generous, because I'm the only scout he knows." } },
       choices = {
         { text = "How did you meet?", next = "ka_meet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ka_meet = {
       lines = { { id = "kam_default", text = "In the camps, years ago, when we were both too thin to lift an axe. He carried my share of the water one bad summer, and I've been finding him recruits ever since to pay him back." } },
       choices = {
         { text = "That's a good debt to keep.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -296,19 +296,19 @@ P:NPC {
       lines = { { id = "sc_default", text = "Walk out, look, walk back, and tell the truth about what you saw, even when nobody wants to hear it. The walking is easy. The truth part is what gets scouts in trouble." } },
       choices = {
         { text = "What truth didn't they want?", next = "sc_truth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sc_truth = {
       lines = { { id = "sct_default", text = "That the humans at Tiragarde Keep weren't packing up to leave, for one. Gar'Thok didn't like hearing it, but he liked it better than finding out on his own." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     xhunt = {
       lines = { { id = "xh_default", text = "Watch for centaur hoofprints doubled back on themselves, because the Kolkar ride in circles before they strike. And if your {pet} gets nervous near the river, trust it before you trust me." } },
       choices = {
         { text = "Thanks, Takrin.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -365,14 +365,14 @@ P:NPC {
         { id = "w2lf2_hunter", when = { class = "HUNTER" }, text = "One old wolf, mon, who still sits by de gate every evenin' lookin' down de road. You keep yours close, hunter, an' if you ever leave one wit' me, come back, even if it be only to say goodbye." },
         { id = "w2lf2_default", text = "One old wolf, mon, who still sits by de gate every evenin' lookin' down de road. I can't give dat one away, an' I don't try anymore." },
       },
-      choices = { { text = "That's a sad thing.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "That's a sad thing.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     sj_wolves = {
       lines = { { id = "sj_wolves_l", text = "Dey be calmer because I sing to dem, mon, and de orcs in de barracks only shout. A wolf don't care what de words be, only de tone, and a shouted wolf be a nervous wolf." } },
       choices = {
         { text = "You sing to the wolves?", next = "sj_wolves2" },
         { text = "The orcs have kept wolves for generations.", next = "sj_wolves2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sj_wolves2 = {
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "Does he ever complain about the beasts?", next = "sj_torka2" },
         { text = "A garrison kitchen must waste a lot.", next = "sj_torka2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sj_torka2 = {
@@ -395,14 +395,14 @@ P:NPC {
       choices = {
         { text = "That crab has earned its name.", next = "BACK" },
         { text = "Where is the crab now?", next = "sj_torka3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sj_torka3 = {
       lines = { { id = "sj_torka3_l", text = "In de back pen, sulkin', with a ring of stones round it dat Torka laid himself. De grunts call it de prisoner now, mon, and dey toss it scraps on de way to de barracks, so I think it be de best-fed crab in Durotar." } },
       choices = {
         { text = "A lucky crab, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dd_eggs = {
@@ -458,7 +458,7 @@ P:NPC {
       lines = { { id = "how2_default", text = "They treat me fine, mon, because they need me, and I need them, and that be how the Horde work when it work. Some of the old grunts call me 'the troll girl', so I call them 'the green boys', and we all get along." } },
       choices = {
         { text = "That sounds like a fair trade.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -466,14 +466,14 @@ P:NPC {
       lines = { { id = "be_default", text = "Wolves, mostly, and cats and boars and one crab that bite everybody but me. A hunter left it six weeks ago and never come back, so now it be my crab." } },
       choices = {
         { text = "Does the crab have a name?", next = "be_crab" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     be_crab = {
       lines = { { id = "bec_default", text = "I call it Gar'Thok, mon, because it be grumpy and it pinch, but do not tell the real Gar'Thok. He would not laugh." } },
       choices = {
         { text = "Not a word.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -481,7 +481,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Feed {pet} what it like, not what be cheap, and talk to it in the evenings even when you be tired. A beast that know your voice will fight for it." } },
       choices = {
         { text = "I will. Thank you, truly.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

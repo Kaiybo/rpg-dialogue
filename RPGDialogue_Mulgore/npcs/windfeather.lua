@@ -49,7 +49,7 @@ P:NPC {
         { id = "op_quilboar_r1", text = "That's what I tell the elders, and they tell me I'm young and angry. I'm both, and I'm still right about Sharptusk." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     op_quilboar_r2 = {
@@ -57,7 +57,7 @@ P:NPC {
         { id = "op_quilboar_r2", text = "Try it, then, and take a spear with you when you go. If Sharptusk sits down to talk, I'll eat my own feathers." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     op_quilboar_r3 = {
@@ -65,7 +65,7 @@ P:NPC {
         { id = "op_quilboar_r3", text = "The Barrens already have more quilboar than grass, so they'd hardly notice. I'll take that, if the elders will." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand.", next = "BACK", reply = "Then walk with me a while, when you can. The road is lighter shared." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_after3 = {
@@ -118,14 +118,14 @@ P:NPC {
         { id = "w7_after3_l1", text = "I could, and I won't. This road is mine, and I mean to keep it safe until someone younger can take it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sharptusk = {
       lines = { { id = "s_default", text = "Chief of the Bristleback in Brambleblade Ravine, east of here, in a camp of thorns and stolen hides. He sends his raiders up onto the mesa, and when they come back with blood on them, he gives them bigger tusks to wear." } },
       choices = {
         { text = "So others have tried to kill him.", next = "others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     others = {
@@ -150,7 +150,7 @@ P:NPC {
         { text = "What do you think should be done about the quilboar?", next = "op_quilboar" },
         { text = "Then the land is yours by right.", next = "BACK", reply = "By right and by blood both, and I'll hold it the same way. The Earth Mother gave it to us after a long walk, and I won't give it up to Sharptusk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The quilboar have a claim to this land too.", next = "BACK", reply = "Maybe they did once, but they gave it up when they took up with the dead. Let them claim it peacefully, and maybe the elders would listen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     road = {

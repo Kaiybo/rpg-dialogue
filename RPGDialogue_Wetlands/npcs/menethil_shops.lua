@@ -37,7 +37,7 @@ P:NPC {
       choices = {
         { text = "I'll ask the air kindly. Your birds deserve safe skies.", next = "BACK", reply = "Kindly's the only way to ask anything of the air over Grim Batol, and I'd be grateful if it listened. Tell it the gryphons mean no harm, only passage.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The mountain owes you nothing. Fly smarter.", next = "BACK", reply = "Fly smarter, is it? Come up on one of my birds into a Grim Batol crosswind and tell me that again with your teeth chattering.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "I'll sit still and give the bird no trouble.", next = "BACK", reply = "Good, that's all a gryphon wants of a rider, and you'd be amazed how few manage it. Lean into the climb and you'll be in Thelsamar by supper.", fx = { align = { order = 1 } } },
         { text = "I'll fly the way I fight, hard and fast.", next = "BACK", reply = "Then you'll fly once and walk the rest of your life, because no bird of mine will take you twice. They're gryphons, not battering rams.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my beast well clear of the roost.", next = "BACK", reply = "Thank you, truly, for the birds are skittish enough in this damp without a wolf sniffing at their tails. Old Stormbeak once dropped a hunter in the bay over less.", fx = { align = { order = 1 } } },
         { text = "My beast goes where I go. The birds will cope.", next = "BACK", reply = "They'll cope by throwing you off over the mountains, most likely. A gryphon doesn't take kindly to a beast it can't see the bottom of.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Keep the roost where the garrison needs it, and make do.", next = "BACK", reply = "Make do is what this harbour's done since the day it was built, so I'll keep at it. The birds grumble, but they're used to the damp by now.", fx = { align = { order = 1 } } },
         { text = "Move the roost to higher ground, where the air is drier.", next = "BACK", reply = "I've thought of it, believe me, but the garrison needs the birds close and the higher ground's Dragonmaw country. So the damp roost stays.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -160,7 +160,7 @@ P:NPC {
       lines = {
         { id = "da_default", text = "Badly, and they let me know about it every morning. Their feathers never fully dry here, so I brush them twice a day and keep braziers going in the roost, and they still sulk." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     danger = {
@@ -230,7 +230,7 @@ P:NPC {
         { text = "Let them buy oil later. More profit for you that way.", next = "BACK", reply = "Aye, an' they'd come back cursin' my name wi' a seized trigger. No, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Oil your rifles properly. That's the dwarven way.", next = "BACK", reply = "Now that's a dwarf talkin', or near enough. Oil an' rags an' a bit o' stubbornness, an' a rifle will outlast any swamp.", fx = { align = { order = 1 } } },
         { text = "I'll make peace with the water. Old feuds can end.", next = "BACK", reply = "Make peace wi' the water? I'll believe that when I see a barrel that doesnae rust. Ye're welcome tae try, though.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "I'll fight face to face. Guns are for others.", next = "BACK", reply = "Suit yerself, but the orc on the ridge'll be shootin' at ye while ye walk up tae him. Come back when ye've a hole or two tae think it over.", fx = { align = { honor = 1 } } },
         { text = "Shoot first, then the axe. That's sense, not cowardice.", next = "BACK", reply = "That's sense, aye, an' it's kept more dwarves alive than any shield. Pick out a rifle, an' I'll show ye how tae keep it dry.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "I'll oil it every night, as you say.", next = "BACK", reply = "Good, ye've been listenin'. An oiled rifle an' a steady hand will see ye through the reeds better than any charm.", fx = { align = { order = 1 } } },
         { text = "I'll care for it my own way, thanks.", next = "BACK", reply = "Yer own way, is it? Then I'll see that rifle back on my counter in a fortnight wi' rust in the barrel, an' I'll say nothin'.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "The reds are slaves to the orcs. Strike the masters instead.", next = "BACK", reply = "Strike the masters, aye, an' that's sense, but tell that tae a dragon that's divin' at ye. I'll stick wi' the orcs an' leave the reds be.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Dragon or orc, it makes no odds. Kill whatever flies at you.", next = "BACK", reply = "That's my thinkin' exactly, though bullets do little against a red. Aim for the eye, if ye can, an' pray.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -353,7 +353,7 @@ P:NPC {
       lines = {
         { id = "dr_default", text = "Ye don't, no' properly. Oil it every night, keep it wrapped in leather, an' never set it down on the ground, for the ground here's more water than mud." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     stay = {
@@ -370,7 +370,7 @@ P:NPC {
       lines = {
         { id = "bo_default", text = "Louder, which scares the beasts, an' harder-hittin', which finishes them. A bow's quieter an' it doesnae rust, I'll grant ye, so ye'll find the bowyers just along the street if ye want one." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 
@@ -420,7 +420,7 @@ P:NPC {
         { text = "Sell powder to anyone with coin. What happens next isn't your affair.", next = "BACK", reply = "It is when they light it in my doorway, and I've seen that happen once.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Totems aren't gadgets. Tell the gnomes that from me.", next = "BACK", reply = "I'll tell them, for all the good it'll do. Last week one asked me for a totem with a crank on it, and I didn't know what to say.", fx = { align = { honor = 1 } } },
         { text = "Sell the gnomes whatever they think works, Neal.", next = "BACK", reply = "That's my policy, mostly, and it keeps the shelves moving. Nobody's blown the shop up yet, though one of them came close with a teakettle.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -441,7 +441,7 @@ P:NPC {
       choices = {
         { text = "Rations and rope will do. I'll leave the powder.", next = "BACK", reply = "A sensible choice, and one my shop will thank you for. The last fellow who bought powder in here sneezed on his way out.", fx = { align = { order = 1 } } },
         { text = "Sell me the powder. Doors are slow.", next = "BACK", reply = "You'd be surprised how often I hear that. I'll sell you a stick, but you didn't hear it was for doors from me.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -453,7 +453,7 @@ P:NPC {
       choices = {
         { text = "I'll buy only what I'll use, and leave some for others.", next = "BACK", reply = "That's kind of you, and the dwarves will be grateful. I can't keep shot on the shelf two days running with the garrison buying.", fx = { align = { honor = 1 } } },
         { text = "I'll take your whole stock and sell it on dear.", next = "BACK", reply = "Sell it on dear? Then you'd have every hunter in the garrison after you, and I'd not blame them. I'll keep a ration on it, thank you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -501,7 +501,7 @@ P:NPC {
       choices = {
         { text = "Then sell it with care. The marsh feeds this harbour too.", next = "BACK", reply = "With care, yes, and I'll try. Though I'll admit it's hard to keep track of where every grain of powder ends up.", fx = { align = { honor = 1 } } },
         { text = "Sell whatever pays. The marsh will get by.", next = "BACK", reply = "That's the merchant's view, and I've held it myself. But the marsh is all we've got, and I'd rather not poison it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -544,7 +544,7 @@ P:NPC {
       lines = {
         { id = "wh_default", text = "Because everyone who comes off a ship needs something, and gnomes come through on the way to Ironforge needing parts. I started with rope and bread, added powder when the gnomes asked, and now I've the oddest shop in the harbor." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     business = {
@@ -561,7 +561,7 @@ P:NPC {
       lines = {
         { id = "sh_default", text = "West across the sea to Auberdine in Darkshore, and south to Theramore in Dustwallow Marsh. The ships run regular, and you'll find the docks just past the inn." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -611,7 +611,7 @@ P:NPC {
         { text = "The only rule worth keeping is not getting caught.", next = "BACK", reply = "Spoken like a professional, though I'd keep that sort of talk out of Menethil's hearing.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll not buy what's stolen, Samor.", next = "BACK", reply = "A principled buyer, how refreshing. Then you'll want to buy elsewhere, for I couldn't swear to the history of half my shelf.", fx = { align = { honor = 1 } } },
         { text = "I won't ask. Show me what you've got.", next = "BACK", reply = "A buyer after my own heart. I'll show you the good jars, then, and we'll both forget we ever spoke.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -641,7 +641,7 @@ P:NPC {
       choices = {
         { text = "A fair fight needs no poison.", next = "BACK", reply = "Spoken like someone who's never been outnumbered in a dark alley. Down the stairs you go, then, and enjoy the bar.", fx = { align = { honor = 1 } } },
         { text = "A win is a win, however it's earned.", next = "BACK", reply = "Ah, a practical warrior, and a rare beast that is. Come and sit down, and we'll see what I have for an axe blade.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -653,7 +653,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my arrows clean, thank you.", next = "BACK", reply = "Then you're a better hunter than most of my customers, and I'll not try to sway you. Your arrows, your conscience.", fx = { align = { honor = 1 } } },
         { text = "A tipped arrow brings a raptor down quicker.", next = "BACK", reply = "I couldn't possibly confirm that, friend, though I won't deny it either. Browse as you like.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -680,7 +680,7 @@ P:NPC {
       choices = {
         { text = "Poison is a coward's tool. You profit from cruelty.", next = "BACK", reply = "Cruelty is a strong word for a jar of spider venom, friend. I only sell what the marsh already makes in abundance.", fx = { align = { honor = 1 } } },
         { text = "Nature poisons freely, so we should too.", next = "BACK", reply = "An unusual philosophy for a druid, but I won't argue with a customer. The marsh is generous, and so am I, for a price.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -735,7 +735,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you get it?", next = "who_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     who_where = {
@@ -749,7 +749,7 @@ P:NPC {
       lines = {
         { id = "ga_default", text = "Of course they know, and they let me be, because half their scouts buy from me. Captain Stoutfist pretends I don't exist, which is the best kind of permission." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
 

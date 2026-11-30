@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "The Baron's a good customer, then?", next = "baron" },
         { text = "What do the Blackwater crews like best?", next = "pirates" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     baron = {
@@ -136,7 +136,7 @@ P:NPC {
       choices = {
         { text = "Has the cellar ever flooded on purpose?", next = "safety_cellar" },
         { text = "A bucket. That's your whole safety plan.", next = "safety_rules" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     safety_cellar = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Pretty is pointless. Powder is for work.", next = "BACK", reply = "Pointless? Buddy, nobody ever paid a premium to watch a mine shaft go boom. Work powder is cheap, pretty powder is where the profit lives.", fx = { align = { order = 1 } } },
         { text = "Making it pretty is the whole art, Crazk.", next = "BACK", reply = "See, you get it, pal! Any fool can blow up a shed, but makin' the sky go gold and green over the harbour, that's art, and art sells.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -202,7 +202,7 @@ P:NPC {
       choices = {
         { text = "You should check. Selling to them helps them kill.", next = "BACK", reply = "Check? Pal, you want me askin' a big guy with a cutlass what his politics are? I'll keep my questions to how many and how soon, and keep my ears.", fx = { align = { honor = 1 }, learn = { "bloodsail" } } },
         { text = "Gold is gold. You can't police every customer.", next = "BACK", reply = "Exactly, buddy, I'm a fireworks dealer, not a magistrate. If the Baron wants every buyer checked, he can put a Bruiser on my stall and pay his wages.", fx = { align = { honor = -1 }, learn = { "bloodsail" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     prices = {
@@ -291,7 +291,7 @@ P:NPC {
       choices = {
         { text = "The fish glow near the Vile Reef?", next = "glow" },
         { text = "I'll take the cod.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     glow = {
@@ -312,7 +312,7 @@ P:NPC {
       choices = {
         { text = "Do you think he's telling the truth?", next = "heming_truth" },
         { text = "Is his fish any good?", next = "heming_fish" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     heming_truth = {
@@ -473,7 +473,7 @@ P:NPC {
       choices = {
         { text = "There must be a third lesson.", next = "lesson_third" },
         { text = "Why does the shadow matter?", next = "lesson_shadow" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lesson_shadow = {
@@ -526,7 +526,7 @@ P:NPC {
       choices = {
         { text = "Any advice for winning it?", next = "tourn_tips" },
         { text = "Do the Bruisers bet fair?", next = "tourn_bets" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     tourn_tips = {
@@ -678,7 +678,7 @@ P:NPC {
       choices = {
         { text = "You hit your foreman over a mule?", next = "past_mule" },
         { text = "The Venture Company can't have been kind to work for.", next = "past_venture" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     past_mule = {
@@ -701,7 +701,7 @@ P:NPC {
       choices = {
         { text = "Tell me about Moody.", next = "moody" },
         { text = "Horses in a jungle port? I'd never have guessed.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     moody = {
@@ -727,7 +727,7 @@ P:NPC {
       choices = {
         { text = "Have you tried to catch it?", next = "parrots_catch" },
         { text = "I could hunt it down for the Baron.", next = "parrots_hunt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     parrots_catch = {
@@ -864,7 +864,7 @@ P:NPC {
       choices = {
         { text = "It takes me apart? Completely?", next = "how_apart" },
         { text = "Who reads the notes in Gadgetzan?", next = "how_cousin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     how_apart = {
@@ -882,7 +882,7 @@ P:NPC {
       choices = {
         { text = "Has anybody ever not arrived?", next = "effects_lost" },
         { text = "There must be one side effect worse than the rest.", next = "effects_worst" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     effects_worst = {
@@ -1031,7 +1031,7 @@ P:NPC {
       },
       choices = {
         { text = "And some of them don't come back at all.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -1047,14 +1047,14 @@ P:NPC {
       lines = { { id = "d6_odd2_a", text = "An orc captain, of all people, who said a ship without a face gets lost at sea. He paid twice what she was worth and didn't haggle, which made him the most sentimental buyer I've had in eleven years." } },
       choices = {
         { text = "Does anyone ever come back for their things?", next = "d6_odd3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d6_odd3 = {
       lines = { { id = "d6_odd3_a", text = "Widows, sometimes, after the thirty days are up, and they find out what the Cartel thinks a wedding ring is worth. I tell them the price and then I tell them the next bid closes slowly, and they usually understand me, friend." } },
       choices = {
         { text = "That's kinder than the Cartel would like.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     d6_peace = {
@@ -1072,14 +1072,14 @@ P:NPC {
       },
       choices = {
         { text = "The Cartel profits whichever side wins.", next = "d6_peace3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d6_peace3 = {
       lines = { { id = "d6_peace3_a", text = "The Cartel profits whether anyone wins or not, friend, and that's the whole trick of it. Wars end and kings die, but somebody always has to sell what's left behind, and that somebody is usually standing behind this counter." } },
       choices = {
         { text = "A grim way to see the world.", next = "BACK", fx = { learn = { "steamwheedle" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -1236,7 +1236,7 @@ P:NPC {
     },
     spyglass_back = {
       lines = { { id = "spb_default", text = "Back? Chief, chief, this is Booty Bay, nothin' goes back, it goes forward, to the highest bidder, minus the Cartel's cut. If the navy wants it, the navy can bid like everybody else, and between you and me, they'd probably win, 'cause nobody else wants a spyglass that's been stolen twice." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
 
     factions = {
@@ -1246,7 +1246,7 @@ P:NPC {
           reply = "Disgrace, sure, chief, but a profitable one, and you're still standin' at my counter." },
         { text = "Gold doesn't care about banners. Good for the Cartel.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Now you're talkin' like a goblin, chief! I'd hug ya but I'm busy." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -1254,22 +1254,22 @@ P:NPC {
       lines = { { id = "sc_default", text = "Half? Chief, I'm scared of all of it, listen, listen, you know what happens to a goblin who knows too much in this town? He gets a real nice offer of a long sea voyage, and nobody ever sees him come back from it." } },
       choices = {
         { text = "Then why keep listening?", next = "sc_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sc_why = {
       lines = { { id = "scw_default", text = "'Cause knowin' stuff is the only thing I'm good at, chief, and it pays, a little. Baron Revilgaz knows I listen, and as long as I tell his Bruisers the important bits first, he lets me keep my ears, and I'm real attached to my ears." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "revilgaz" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "revilgaz" } } } },
     },
 
     hot = {
       lines = { { id = "ho_default", text = "Hot? Chief, nothin' in my house is hot, it's all very properly owned by whoever's sellin' it, as of about ten minutes before they post it. Just don't buy anything with a Bloodsail mark, 'cause they come lookin' for their stuff and they ain't polite." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     gnome = {
       lines = { { id = "gn_default", text = "Oh, oh, a fella bought forty pounds of copper tubing and a stuffed parrot, chief, same bid, and when I asked him why he just said 'calibration'. I still think about it, honest, I think about it every night." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     gossip_red = {
       big = true,
@@ -1348,7 +1348,7 @@ P:NPC {
       },
       choices = {
         { text = "Your grandfather sounds like quite a goblin.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -1387,19 +1387,19 @@ P:NPC {
       lines = { { id = "de_default", text = "Every copper of it, champ, plus interest, plus the interest on the interest, which the Cartel's accountants call 'heritage'. My dad paid on it, I pay on it, and some day my kid'll pay on it, and that's what I call a family business." } },
       choices = {
         { text = "Why did the Cartel make you pay for it?", next = "debt_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     debt_why = {
       lines = { { id = "dw_default", text = "'Cause it turned out the ship wasn't granddad's to sell, champ, it belonged to a trade prince's cousin, and the crew he sold were the cousin's crew. Granddad said it was a misunderstandin', and the Cartel said it was a ship, and the Cartel won." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
 
     lots = {
       lines = { { id = "lo_default", text = "Ah, champ, what a mornin'! A cutlass pulled out of a shark off the Wild Shore, a crate of Gadgetzan water nobody can explain, and a troll mask from the jungle that I'm told stares back at ya. I'm givin' the mask a story about a cursed king, just a small one." } },
       choices = {
         { text = "Was the cutlass really in a shark?", next = "lo_shark" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lo_shark = {
@@ -1409,23 +1409,23 @@ P:NPC {
           reply = "The truth, champ? The truth is a fisherman's net. Nobody bids on a net." },
         { text = "Every merchant dresses up his wares. No harm done.", next = "BACK", fx = { align = { light = -1 } },
           reply = "My kinda customer! Granddad would've loved ya." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
     graves = {
       lines = { { id = "gr_default", text = "Ha! Graves is the best auctioneer in this town and the worst company, champ, and I mean that with love. He reads every lot like it's a eulogy, and the thing is, the bidders trust him more than me, which hurts." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     axe = {
       lines = { { id = "ax_default", text = "A famous ogre's axe, champ, big and double-bladed, and chipped on one side from the night an ogre mage up at the Mosh'Ogg mound fought three heroes at once with it. Or it fell off a cart in Grom'gol, I forget which story I'm usin' this week." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     dwarf = {
       lines = { { id = "dw2_default", text = "Do I, champ! Bits of carved stone, an old rune-plate, and a helm the seller swore came from Uldaman, which means it came from somebody who heard of Uldaman. Your folk always outbid everybody on the old stuff, and I love ya for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     granddad_true = {
       big = true,

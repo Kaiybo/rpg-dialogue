@@ -49,19 +49,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "The forest is bleeding, and the Circle is taking notes. I'll grant that they mean well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Thank you. Say that in Nighthaven some day and watch the druids stroke their beards." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "Maybe so, though I'd trade Moonglade's courtesy for a dozen more archers on the Zoram Strand." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Then balance this for me, {class}: the orcs took three groves last month, and we took none back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they want with old ruins?", next = "naga_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     naga_want = {
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "So the Horde are there as well.", next = "naga_horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     naga_horde = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "An enemy of my enemy is still an enemy.", next = "BACK", reply = "You speak as many Sentinels speak, and I can't fault you for it. Still, I'll be glad of any blade the naga have to face that isn't mine.", fx = { align = { order = 1 } } },
         { text = "If they fight the naga, let them be.", next = "BACK", reply = "That's my own leaning, most days, though I'd not say it too loudly in Astranaar. Let the naga have two enemies instead of one.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why not strike them openly?", next = "horde_strike" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     horde_strike = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "Quiet war is still war. I'll do my part.", next = "BACK", reply = "Then Elune keep you in the shadows, friend. Quiet war is the only kind we can afford.", fx = { align = { honor = -1 } } },
         { text = "I'd rather face them openly, blade to blade.", next = "BACK", reply = "So would I, and so would every Sentinel I know. But Darnassus decides, and we wait.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "So you'd let them cut, to keep the peace?", next = "restraint2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     restraint2 = {
@@ -180,7 +180,7 @@ P:NPC {
           text = "Raene agrees with no one until she's buried somebody over it. She'll tell you Stormwind abandoned us, and she'll mean it, but it's Tyrande's order that holds her back and not your king's absence, and she knows that better than she admits." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "Elune guide you, Sentinel.", next = "END" },
       },
     },
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe him?", next = "kayneth_believe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kayneth_believe = {
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "Then put me where I'm needed.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kal_ruins = {
@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "hwa_d", text = "Then you understand me better than most of the travellers who stop here. I set my owls along the coast road and they tell me what moves at night, and I do not loose an arrow until I am sure, because a scout who shoots first has stopped being a scout." } },
       choices = {
         { text = "And when you are sure?", next = "hnt_watch2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hnt_watch2 = {

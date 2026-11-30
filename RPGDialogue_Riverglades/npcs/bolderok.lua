@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "The prophets lied to you?", next = "left_lies" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     left_lies = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "You were right to break with them.", next = "BACK", reply = "Clugfist thinks so too, and Clugfist is still alive, which is how Clugfist knows.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "A clan that betrays its masters may betray again.", next = "BACK", reply = "Clugfist does not betray friends, only liars. You are not a liar, so you are safe, probably.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     horde = {
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "And the humans in these glades?", next = "horde_humans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     horde_humans = {
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust the orcs, Clugfist?", next = "ho_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     -- Opinion pass: Clugfist asks the player whether the Horde will keep faith with Bolder'ok.
@@ -114,15 +114,15 @@ P:NPC {
     },
     ho_trust_yes = {
       lines = { { id = "hty_default", text = "Good! Clugfist thinks so too, but Clugfist likes hearing it from someone small and clever. Clugfist will tell the others." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ho_trust_no = {
       lines = { { id = "htn_default", text = "Hrm. Clugfist watches his back already, because the Twilight taught Clugfist that. But Clugfist will watch it harder now, and Clugfist will remember who said it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     ho_trust_brave = {
       lines = { { id = "htb_default", text = "Nobody says that to Clugfist before. The prophets called us cowards when we left, and Clugfist almost believed them. Clugfist does not believe them now." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     jomjom = {
       lines = {
@@ -132,20 +132,20 @@ P:NPC {
       },
       choices = {
         { text = "What friend was he looking for?", next = "jomjom_friend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     jomjom_friend = {
       lines = {
         { id = "jf_default", text = "Jom-jom does not say who, and Clugfist does not ask. When an ogre of Bolder'ok goes away, the Twilight usually have him, and it is better not to think about where." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     jomjom_after = {
       lines = {
         { id = "ja_default", text = "Jom-jom eats and sleeps and tells the story of the little one who saved him, and it gets bigger each time. Soon little one will be bigger than Clugfist in the story." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, standing = { bolderok = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1, standing = { bolderok = 1 } } } },
     },
     kroldok = {
       big = true,
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "The ogres in Krol'dok were your kin once.", next = "kd_kin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kd_kin = {
@@ -168,14 +168,14 @@ P:NPC {
       choices = {
         { text = "Then they've made their choice. Show no mercy.", next = "BACK", reply = "Clugfist knows, and Clugfist will not cry where the others can see. Bolder'ok will do what it must.", fx = { align = { light = -1 } } },
         { text = "Keep the fire lit for them anyway.", next = "BACK", reply = "Clugfist will keep it lit, a small one, at the edge of camp. Do not tell the others.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
       lines = {
         { id = "xl_default", text = "No. Clugfist saw what shadow did to ogres who listened too long to the prophets. But the Horde says you are friend, so Clugfist watches your hands and says nothing more." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "He sounds like a wise ogre.", next = "clugfist_wise" },
         { text = "Will he be angry with you?", next = "clugfist_angry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     clugfist_wise = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll listen next time.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     clugfist_angry = {
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good kind of angry.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xorc = {
@@ -256,7 +256,7 @@ P:NPC {
       },
       choices = {
         { text = "Every warband needs someone to carry the axes.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xshaman = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "It was a lie, Jom-jom. You were right to leave.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwar = {
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "Then stay behind me, and we'll walk out.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you think he went?", next = "friend_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     friend_where = {
@@ -326,7 +326,7 @@ P:NPC {
       choices = {
         { text = "Maybe he's alive. Don't give up on him.", next = "BACK", reply = "Jom-jom will try. Jom-jom likes thinking he is alive better than the other thing.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "He chose the Hammer. Let him go.", next = "BACK", reply = "Jom-jom knows he chose, but Jom-jom still saves him a bone at supper. Maybe Jom-jom will stop soon.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alone = {
@@ -335,26 +335,26 @@ P:NPC {
       },
       choices = {
         { text = "That can't have been easy.", next = "alone_easy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alone_easy = {
       lines = {
         { id = "ae_default", text = "No. The Twilight have ogres bigger than Jom-jom, and they have robe men who make the ground burn. Jom-jom ran, and hid, and waited for a little one to come." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     home = {
       lines = {
         { id = "ho_default", text = "Bolder'ok has a big fire and lots of meat and nobody making speeches about the sky falling. The orcs come sometimes and bring axes, and Clugfist lets Jom-jom carry them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     twilight = {
       lines = {
         { id = "tw_default", text = "No! The Twilight made ogres stand in the cold for chanting, and the prophets took ogres up on the stones, and the ogres did not come back down. Jom-jom likes Bolder'ok better." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
     },
   },
 

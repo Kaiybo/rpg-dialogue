@@ -46,13 +46,13 @@ P:NPC {
       lines = {
         { id = "opor_default", text = "Yeah, mon, I know it, and I hate that I know it. If every soldier left, the Blackrock would walk in, so I stand here and I hate it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_post_wrong = {
       lines = {
         { id = "opow_default", text = "You say it like it be easy, and I love you for saying it, mon. But Sha'ni would box my ears if she found out I deserted, so I'll keep standing, and you keep looking." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "Your last tour? Then what?", next = "shani_plans" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shani_plans = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find her, Thal'trak, one way or another. You have my word.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "What sort of ritual?", next = "mission_ritual" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mission_ritual = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "A soldier's orders come first. He's right.", next = "BACK", reply = "Maybe he is, mon, and I been telling myself the same thing every night. It don't make the nights any shorter, though.", fx = { align = { order = 1 } } },
         { text = "Orders be damned. She's your wife.", next = "BACK", reply = "That be what my heart say too, every day, mon. But a soldier who walks off his post don't help her, and she'd tell me so herself.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Is the Warlord right to keep you here?", next = "op_post" },
         { text = "You could go anyway.", next = "post_desert" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     post_desert = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go to Dreadmaul Rock for you.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "Krom'Grul paid for it. That's something.", next = "after_krom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     after_krom = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "It won't ever be enough. You'll carry her instead.", next = "BACK", reply = "Carry her, ya, I think you be right. Maybe that be what the spirits been trying to say to me all along.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then go kill more ogres. It helped me.", next = "BACK", reply = "More ogres? Ha, maybe it help for a day, mon. But I don't think Sha'ni would want me to turn into a killer for her sake.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you the truth, whatever it is.", next = "BACK", reply = "The truth, ya, whatever it be. That be all I ask, mon, and more than anyone else been willing to give me.", fx = { align = { honor = 1 } } },
         { text = "Some truths are better left unsaid, Thal'trak.", next = "BACK", reply = "Better left unsaid? Then you already know something, mon, or you think you do. Don't you keep it from me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

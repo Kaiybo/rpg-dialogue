@@ -31,14 +31,14 @@ P:NPC {
       choices = {
         { text = "You kept your silence. That's a promise kept.", next = "w8_tm2" },
         { text = "Did you know the risk when you left?", next = "w8_tm2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w8_tm2 = {
       lines = { { id = "w8_tm2_a", text = "Perhaps that is the one that counts. Tell her that, when you see her, and tell her the mill road in autumn was the last thing I thought of before Vishas began his questions." } },
       choices = {
         { text = "I'll tell her.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "vsl_1", text = "That the Monastery is four houses under one roof. The dead mage Thalnos in the graveyard outside, the Houndmaster and Arcanist Doan among the books, Herod drilling his men in the armoury, and in the cathedral, Mograine and Whitemane, who are the heart of it all." } },
       choices = {
         { text = "Tell me about Mograine and Whitemane.", next = "vs_learn2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     vs_learn2 = {
@@ -55,14 +55,14 @@ P:NPC {
       choices = {
         { text = "Raising the dead. They're no better than the Scourge.", next = "vs_learn3" },
         { text = "Then they must fall together, or not at all.", next = "BACK", reply = "Yes. Strike him down and do not let her finish her prayer." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     vs_learn3 = {
       lines = { { id = "vsl3_1", text = "They would say it is the Light's gift and our raising the Lich King's curse. I was raised by neither, I think, only left behind by both, and the Dark Lady gathered up what was left." } },
       choices = {
         { text = "Left behind, and still you served.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     vs_alive = {
@@ -70,14 +70,14 @@ P:NPC {
       choices = {
         { text = "And did you give him any?", next = "vs_alive2" },
         { text = "I'm Alliance. Why should I help a Forsaken spy?", next = "vs_alive2", when = { faction = "Alliance" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     vs_alive2 = {
       lines = { { id = "vsa2_1", text = "Not one, and that is the only victory I have to take with me. As for helping, I ask nothing for the Dark Lady; I ask only that someone tell Monika, and that Vishas stop singing his hymns over the next one on this table." } },
       choices = {
         { text = "No one deserves that table. I'll see to Vishas.", next = "BACK", reply = "Then I will rest a little easier, if the Forsaken are permitted to rest." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "w_default", text = "My wife, Monika, waits for me in Tarren Mill. Tell her what became of me, and tell her I held my tongue to the end, so she knows I was not broken." } },
       choices = {
         { text = "I'll find her.", next = "wife2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     wife2 = {
@@ -109,20 +109,20 @@ P:NPC {
       choices = {
         { text = "Vengeance is what you deserve.", next = "BACK", reply = "Vengeance, yes. It is all the Forsaken have ever been promised.", fx = { align = { light = -1 } } },
         { text = "She deserves peace, not more blood.", next = "BACK", reply = "Peace. I have forgotten what that word tastes like, but perhaps she has not.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     vishas = {
       lines = { { id = "v_default", text = "Interrogator Vishas, who calls his work the Light's mercy. He sings hymns while he cuts, and he believes every word of them, which is the worst part." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     why = {
       lines = { { id = "y_default", text = "The Dark Lady sends her servants to learn what the Crusade plans, and I was one of them. I learned a great deal, but I learned it from the inside of a cell." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     avenge = {
       lines = { { id = "a_default", text = "Then do it well, and do it for Monika as much as for me. Tell Vishas who sent you, if he lives long enough to hear it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = { _none = { { id = "tp_none", text = "I have no strength left for that. Tell Monika I am sorry." } } },

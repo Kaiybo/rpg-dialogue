@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Mercy is enough. I'd gladly kneel beside your faithful, Your Grace.", next = "BACK", reply = "Then kneel, child, and the Light and Elune can share you for an hour. I don't think either will mind.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My faith is Elune's, Your Grace, and I won't blur it with yours.", next = "BACK", reply = "I understand, and I'd not ask you to. Laurena would tell me I was foolish to hope otherwise.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "My power will serve the people standing near it, Your Grace.", next = "BACK", reply = "Then it will be well used, child. That's all the Church has ever asked of Dalaran.", fx = { align = { light = 1 } } },
         { text = "Curiosity built Dalaran, Your Grace, and I won't apologise for mine.", next = "BACK", reply = "Nor should you, but remember what else curiosity built. Dalaran knows that better than anyone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "My sword is for protecting people, not for punishing them.", next = "BACK", reply = "Then you've understood Faol better than half my priests. Go with the Light.", fx = { align = { light = 1 } } },
         { text = "Mercy is a priest's business. Mine is winning.", next = "BACK", reply = "Winning without mercy has a way of losing what you won. I'll pray you learn it gently.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "The wild has its own holiness, Archbishop.", next = "BACK", reply = "It does, and I'll say so in the next sermon, though I'll expect some letters about it.", fx = { align = { light = 1 } } },
         { text = "The forest is just meat and timber. The Light is for people.", next = "BACK", reply = "Then I'll pray for the forest too, child, since you won't. It's no trouble.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_light = {
@@ -270,7 +270,7 @@ P:NPC {
     },
     faol_man = {
       lines = { { id = "fm_default", text = "Patient with fools, impatient with cruelty, and never once too grand to kneel beside someone. I've never managed to be half of him." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     abandon = {
       big = true,
@@ -286,13 +286,13 @@ P:NPC {
     },
     none = {
       lines = { { id = "n_default", text = "Maybe there isn't, and the work is still worth doing. That was always the point." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     cathedral = {
       lines = { { id = "c_default", text = "Rebuilt after the Second War, brighter than before. I carried stones for it when I was younger and had a back. The stonemasons did the rest, and I still pray for every one of them." } },
       choices = {
         { text = "The stonemasons, you mean, the ones who were never paid.", next = "cathedral_masons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cathedral_masons = {
@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "Because the doors stay open, even to people I worry about. Brother Crowley believes he fights the plague. Perhaps he does. I pray for the ones he sends west, and for him." } },
       choices = {
         { text = "And if they're doing harm?", next = "crusade_harm" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
     },
     crusade_road = {
@@ -330,7 +330,7 @@ P:NPC {
     },
     crusade_harm = {
       lines = { { id = "ch_default", text = "Then the Light will see it, and so will we, and the doors will still be open for them to come home through. That's the hardest part of keeping a church, child. Hope that outlasts reason." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
     priest = {
       big = true,
@@ -343,7 +343,7 @@ P:NPC {
     },
     priest_fail = {
       lines = { { id = "pf_default", text = "Then you come back here, kneel, get up, and try again tomorrow. I've done it more times than any priest in this city, and that isn't a confession, child; it's a qualification." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     shadow = {
       big = true,
@@ -359,7 +359,7 @@ P:NPC {
       lines = { { id = "sf_default", key = true, text = "Once, that I know of. A bishop, after the First War, studied what the orcs' death-priests knew so we could fight it, and kept studying long after the fighting stopped. She preached that we need the dark as much as the light, and it ended badly; Dalaran's magi took every book she wrote, and I've never wanted to read them." } },
       choices = {
         { text = "She sounds as if she was wrong.", next = "shadow_wrong" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     shadow_wrong = {
@@ -396,7 +396,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand, Your Grace.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     paladin_doubt = {
@@ -635,7 +635,7 @@ P:NPC {
       choices = {
         { text = "I'll help you search, Gazin. A friend isn't left to prayers alone.", next = "BACK", reply = "Thank ye, friend. Henze would've liked ye, an' I'll be glad o' the company.", fx = { align = { honor = 1 } } },
         { text = "Wait a while longer. Rushing out blind helps no one.", next = "BACK", reply = "Aye, maybe ye're right, an' maybe it's only cowardice talkin'. I'll wait, but no' long.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -655,7 +655,7 @@ P:NPC {
       choices = {
         { text = "I'll ask every creature in Elwynn until one of them answers.", next = "BACK", reply = "Thank ye, friend. If one o' them answers, I'll buy it that pint.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Henze chose his danger. The forest owes him nothing.", next = "BACK", reply = "Maybe no', but I owe him, an' I'll keep askin'. That's what friends do.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -664,7 +664,7 @@ P:NPC {
       choices = {
         { text = "Whoever's paying them should face the King's justice.", next = "BACK", reply = "Aye, an' I'll stand at the trial wi' my own beard trimmed for it.", fx = { align = { order = 1 } } },
         { text = "Find the payer and settle it quietly, without any courts.", next = "BACK", reply = "Quiet's how Shaw likes it, an' maybe ye're right. Just make sure it's the right man.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -676,7 +676,7 @@ P:NPC {
       choices = {
         { text = "You're right. Some help costs more than it gives.", next = "BACK", reply = "Aye, it does, an' I'm glad ye see it. Henze would agree wi' me.", fx = { align = { light = 1 } } },
         { text = "Dead is dead, dwarf, and I'd bring him back any way I could.", next = "BACK", reply = "No' Henze, ye won't, no' while I'm breathin'. Keep yer cellar magic away from him.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -685,7 +685,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be the shield the next one needs.", next = "BACK", reply = "That's the spirit, friend. Henze would've raised a glass tae ye.", fx = { align = { honor = 1 } } },
         { text = "Some fights can't be won. Better to know when to run.", next = "BACK", reply = "Aye, an' I ran, an' I've regretted it every night since. Some fights ye stay for.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -697,7 +697,7 @@ P:NPC {
       choices = {
         { text = "I'll follow the trail and bring the evidence back for justice.", next = "BACK", reply = "Good. Bring it back tae the king's advisors, an' Henze's death won't be for nothin'.", fx = { align = { order = 1 } } },
         { text = "I'll follow it, and settle things myself when I get there.", next = "BACK", reply = "Then be careful, friend. Settlin' things yerself is how Henze ended up where he is.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -757,7 +757,7 @@ P:NPC {
     },
     proof_why = {
       lines = { { id = "pw_default", text = "Because the King's advisors wouldnae believe the Defias were in Elwynn without proof in their hands. Henze an' me thought we'd put it there." } },
-      choices = { { text = "Brave of you.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Brave of you.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     henze = {
       lines = { { id = "he_default", text = "Henze Faulk, stubborn as a rockslide an' braver than he's got sense for. He held them off on that island so I could run, an' so I ran." } },
@@ -777,7 +777,7 @@ P:NPC {
     script = {
       lines = { { id = "sc_default", text = "Rall read it first, then it went up tae the King's advisors. Proof the Defias are in Elwynn, in their own hand. Let them call it rumour now.",
         fx = { learn = { "defias" } } } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     priest = {
       lines = { { id = "pr_default", text = "Ach, the Cathedral's priests have done what they can, an' it's plenty. If ye've Light tae spare, spend it on Henze. I'll live." } },
@@ -844,7 +844,7 @@ P:NPC {
       choices = {
         { text = "Then I'll show them a shaman can be a friend to Stormwind.", next = "BACK", reply = "That would be a fine thing, love, and a hard one. Go gently with them.", fx = { align = { light = 1 } } },
         { text = "They'll have to learn the world's not simple. Better now.", next = "BACK", reply = "They'll learn it soon enough, love. I'd rather they had a few more years of thinking it was.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -865,7 +865,7 @@ P:NPC {
       choices = {
         { text = "Ask the Archbishop properly. A tree in his square needs his leave.", next = "BACK", reply = "That's the proper way, love, and he'll probably say yes. He's soft about trees.", fx = { align = { order = 1 } } },
         { text = "Don't ask. Plant it at night and let him find it.", next = "BACK", reply = "Ha! The children would love that, and the Archbishop would pretend not to notice.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -874,7 +874,7 @@ P:NPC {
       choices = {
         { text = "The men who recruit children should answer to the Watch.", next = "BACK", reply = "They should, love, and they never do. I'll keep the children away from the canal.", fx = { align = { order = 1 } } },
         { text = "A hungry child takes the coat that's offered. I don't blame them.", next = "BACK", reply = "Nor do I, love. I just wish I had more coats to give them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -883,7 +883,7 @@ P:NPC {
       choices = {
         { text = "Only gentle things, then. I'll keep it soft for them.", next = "BACK", reply = "Thank you, love. A little frost would make their whole week.", fx = { align = { light = 1 } } },
         { text = "Fire's part of the world, so they may as well get used to it.", next = "BACK", reply = "They've had enough of it, love, more than you know. Gentle things, please.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -892,7 +892,7 @@ P:NPC {
       choices = {
         { text = "I'll tell them the truth: it's hard, and it costs people.", next = "BACK", reply = "Thank you, love. They'll listen to you more than they listen to me.", fx = { align = { light = 1 } } },
         { text = "Let them dream. They'll learn soon enough.", next = "BACK", reply = "They will, love, and I'd rather they learned it from you than from a field.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -901,7 +901,7 @@ P:NPC {
       choices = {
         { text = "Then I'll come when I can. No child should sleep without comfort.", next = "BACK", reply = "Thank you, love. They'll sleep better knowing you're coming.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers don't fill bellies, Stephanie. Food would help them more.", next = "BACK", reply = "They don't, love, and food's always welcome. But a child who's frightened at night needs both.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -910,7 +910,7 @@ P:NPC {
       choices = {
         { text = "Someone must stand between them and the dark. Let them dream.", next = "BACK", reply = "Someone must, love, and I suppose it might as well be someone who was once an orphan.", fx = { align = { honor = 1 } } },
         { text = "You're right. Let them choose a safer trade while they can.", next = "BACK", reply = "I'd like that, love, though they never listen. They all want to be paladins.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -974,18 +974,18 @@ P:NPC {
       lines = { { id = "j_default", text = "He's in Ironforge, asking the dwarves for help. He writes that the beer is strong and the purses are slow to open, but then they open all the way." } },
       choices = {
         { text = "It can't be enough.", next = "john_enough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     john_enough = {
       lines = { { id = "je_default", text = "It has been, every winter so far. Every winter I wonder whether this is the one it won't be. Then I go back to sewing." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     needs = {
       lines = { { id = "n_default", text = "Shirts and trousers, mostly, because they grow out of everything. Duthorian sends me his young paladins with linen, but I'd take anyone's." } },
       choices = {
         { text = "Paladins bring you linen?", next = "needs_paladins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     needs_paladins = {
@@ -1012,7 +1012,7 @@ P:NPC {
     },
     pet2 = {
       lines = { { id = "pet2_l", text = "Oh, bless you. Little Timmy will cry when you go, mind, and then he'll ask for a cat again, and I'll have to say no again." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 
@@ -1070,7 +1070,7 @@ P:NPC {
       choices = {
         { text = "Ask your father straight out, Timmy, and keep asking.", next = "BACK", reply = "I will! I'll ask him every morning until he says yes.", fx = { align = { honor = 1 } } },
         { text = "Hide the kitten in the cellar. He'll never know.", next = "BACK", reply = "In the cellar? Mum would find her, and then I'd be in trouble too. But it's a good idea.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -1091,7 +1091,7 @@ P:NPC {
       choices = {
         { text = "Every house needs a boss, Timmy, and she can be it.", next = "BACK", reply = "She can be the boss of the bakery, and I'll be the boss of her. That's fair.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Cats don't have bosses, Timmy. Every cat is free.", next = "BACK", reply = "Then she's free to come home with me! I'll tell Dad you said so.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1100,7 +1100,7 @@ P:NPC {
       choices = {
         { text = "She'd be safest with someone honest, Timmy, not someone sneaky.", next = "BACK", reply = "Oh. Then she should stay with me, because I'm honest. Mostly.", fx = { align = { honor = 1 } } },
         { text = "A sneak and a kitten sounds like the perfect team.", next = "BACK", reply = "That's what I said! Mum says it's a terrible idea.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -1109,7 +1109,7 @@ P:NPC {
       choices = {
         { text = "That wouldn't be fair, Timmy, so ask him plainly instead.", next = "BACK", reply = "All right, I'll ask him honestly. It won't work, though.", fx = { align = { honor = 1 } } },
         { text = "A little spell never hurt anyone, Timmy.", next = "BACK", reply = "See? That's what I told Mum! Can you do it now?", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1118,7 +1118,7 @@ P:NPC {
       choices = {
         { text = "Every little one deserves someone to stand up for them, Timmy.", next = "BACK", reply = "That's what I think too! You can guard her and I'll guard you.", fx = { align = { light = 1 } } },
         { text = "A warrior has bigger things to guard than kittens, Timmy.", next = "BACK", reply = "Oh. Bigger things like dragons? I suppose that's fair.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -1127,7 +1127,7 @@ P:NPC {
       choices = {
         { text = "I'll pray she finds a loving home, Timmy, wherever it is.", next = "BACK", reply = "Thank you! I hope it's my home, though, really.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't change your father's mind. You'll have to ask nicely.", next = "BACK", reply = "I've asked nicely a hundred times. I'll try a hundred and one.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -1136,7 +1136,7 @@ P:NPC {
       choices = {
         { text = "Knighthood is a solemn oath, Timmy, even for kittens.", next = "BACK", reply = "Then I'll make her take it seriously. She'll be the best knight.", fx = { align = { order = 1 } } },
         { text = "Kneel, Sir Whiskers, and never mind the rules.", next = "BACK", reply = "Arise, Sir Whiskers! Dad can't say no now, it's the law!", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -1181,7 +1181,7 @@ P:NPC {
       lines = { { id = "d_default", text = "He keeps saying allergic, and I don't know what it means, but I don't think it has anything to do with kittens. And her sister needs a home too." } },
       choices = {
         { text = "Her sister?", next = "dad_sister" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dad_sister = {
@@ -1190,7 +1190,7 @@ P:NPC {
     },
     walk = {
       lines = { { id = "w_default", text = "Along the canal from the Cathedral, over the bridges, through Old Town where the man shouts, then up by the dwarves. She likes the dwarves, because they smell of smoke." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     bless = {
       lines = { { id = "bl_default", text = "Does that make her holy? Holy kittens definitely need homes. That's in a book, probably." } },
@@ -1280,7 +1280,7 @@ P:NPC {
       choices = {
         { text = "The Light and the spirits both shelter the living. I believe that.", next = "BACK", reply = "I'm not so sure, but I'll grant you've seen more of it than I have. Prove it to me in time.", fx = { align = { light = 1 } } },
         { text = "The Light alone is enough. I'll not pretend otherwise here.", next = "BACK", reply = "Good. Then you'll find the Cathedral a comfortable home.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1300,7 +1300,7 @@ P:NPC {
       choices = {
         { text = "I can learn to ask, High Priestess, rather than command.", next = "BACK", reply = "That's harder than it sounds, and you've taken the first step by saying it. Kneel when you're ready.", fx = { align = { light = 1 } } },
         { text = "I'd rather command a power than wait for one to answer.", next = "BACK", reply = "Then the Light will be patient with you, and so will I, though I'll pray you learn.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1309,7 +1309,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the line, and trust my healer to keep me.", next = "BACK", reply = "That's how the best pairs I've trained work. You'll come home more often.", fx = { align = { order = 1 } } },
         { text = "I'll charge when I see fit. Healers can keep up.", next = "BACK", reply = "They can't always, and the day they don't, you'll remember this. Look back once in a while.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1321,7 +1321,7 @@ P:NPC {
       choices = {
         { text = "My pet takes the blows so others don't. I honour that.", next = "BACK", reply = "Then you understand more about sacrifice than many of my priests.", fx = { align = { light = 1 } } },
         { text = "That's what a pet is for. Better it than me.", next = "BACK", reply = "Better it than you, perhaps, but it's still a life. I'd ask you to remember that.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -1330,7 +1330,7 @@ P:NPC {
       choices = {
         { text = "The oath and the Church should guide me together.", next = "BACK", reply = "Then you've found the balance most priests spend their whole lives looking for. Hold to it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll follow the Light as I feel it, not the Church's rules.", next = "BACK", reply = "That's how Whitemane began, child. I'd be careful with that thought.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -1385,7 +1385,7 @@ P:NPC {
       choices = {
         { text = "Mostly. I still keep notes.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "No. Someday somebody will draw it properly.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lessons = {
@@ -1402,22 +1402,22 @@ P:NPC {
     },
     lessons_fear = {
       lines = { { id = "lf_default", text = "Good. A priest who isn't frightened by it hasn't understood it. Be frightened, and come back anyway. That's all courage is, in this house." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     duty = {
       lines = { { id = "d_default", text = "I teach, mostly, and bless the services when His Grace is at the Keep, and sit up with the city's sick when they come to the doors at night. They always come at night." } },
       choices = {
         { text = "Why at night?", next = "duty_night" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     duty_night = {
       lines = { { id = "dn_default", text = "Because pride keeps them home by day, and fear brings them by night. Fear is the more honest of the two, and it knocks louder." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     josetta = {
       lines = { { id = "j_default", text = "Josetta could have stood where I stand, but she chose Goldshire. I've never decided whether she was wise or afraid, and perhaps she hasn't either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     novice = {
       lines = { { id = "n_default", text = "Then you were taught by people who'd sooner scrub a floor than preach about it, and you should keep that. The Cathedral has marble, and marble makes some priests forget floors." } },
@@ -1435,7 +1435,7 @@ P:NPC {
       choices = {
         { text = "That took honesty.", next = "BACK", fx = { affinity = 2 } },
         { text = "So that's why the quiet prayers matter to you.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lessons_mine = {
@@ -1445,7 +1445,7 @@ P:NPC {
       },
       choices = {
         { text = "Forgive me, High Priestess.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     warlock = {
@@ -1546,7 +1546,7 @@ P:NPC {
       choices = {
         { text = "Call it holy, Brother. The name matters less than the reverence.", next = "BACK", reply = "That's a generous way to put it, and I'll pray on it. Thank you.", fx = { align = { light = 1 } } },
         { text = "Stone is stone. Only the Light makes it holy.", next = "BACK", reply = "Perhaps, but the stone holds the Light very well. I'll keep watching the window.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -1566,7 +1566,7 @@ P:NPC {
       choices = {
         { text = "Light and moon share one sky. I'm glad to share your window.", next = "BACK", reply = "So am I. It's a lovely window, and big enough for two faiths.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The moon keeps her own counsel, Brother, and so do I.", next = "BACK", reply = "Then she and I share that too, I think. Come back any morning.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1575,7 +1575,7 @@ P:NPC {
       choices = {
         { text = "Then I'll kneel openly, because I've nothing to hide from the Light.", next = "BACK", reply = "Good. That's how the Light likes it, though it'll wait for the others.", fx = { align = { light = 1 } } },
         { text = "I'll keep my own counsel, Brother, and the Light can wait.", next = "BACK", reply = "It will, and very patiently. It's waited for Shaw's people for years.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -1587,7 +1587,7 @@ P:NPC {
       choices = {
         { text = "Then what I hold will only ever hold back worse things.", next = "BACK", reply = "That's a good reason, if it stays the reason. I'll pray it does.", fx = { align = { light = 1 } } },
         { text = "I'll use what I hold as I see fit. Let the Light watch.", next = "BACK", reply = "Then it will watch, and so will I, with hope.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1596,7 +1596,7 @@ P:NPC {
       choices = {
         { text = "I fight for the people of this kingdom.", next = "BACK", reply = "That's a fine reason, and I'll pray you remember it in the noise.", fx = { align = { light = 1 } } },
         { text = "I fight because I'm good at it. That's reason enough.", next = "BACK", reply = "It's a reason, but it won't sustain you forever. Find another while you can.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1608,7 +1608,7 @@ P:NPC {
       choices = {
         { text = "Waiting on the Light is still praying, Brother.", next = "BACK", reply = "You've understood it better than half the novices in my charge, and they've had a year of sermons. Thank you.", fx = { align = { light = 1 } } },
         { text = "Patience is just how you catch dinner.", next = "BACK", reply = "And prayer is how you catch something else entirely. I'll keep both.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -1617,7 +1617,7 @@ P:NPC {
       choices = {
         { text = "The Light belongs to no one. I'm only its servant.", next = "BACK", reply = "Then you'll kneel well, and long. That's what I'd hope for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light chose me, Brother. I've earned the right to wield it.", next = "BACK", reply = "That's what the loud ones say, and I worry for them. Kneel a little, anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -1675,7 +1675,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because it reminds the students, and me, that none of this is ours. We only borrow it, and we're expected to give it back better." } },
       choices = {
         { text = "Give it back better? How?", next = "altar_window" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     altar_window = {
@@ -1684,7 +1684,7 @@ P:NPC {
       choices = {
         { text = "The Light is meant for everyone, or it's meant for no one.", next = "BACK", reply = "I believe that too, and I try to teach it to the novices, with mixed success. Thank you.", fx = { align = { light = 1 } } },
         { text = "Some don't deserve healing. A priest must choose.", next = "BACK", reply = "Some priests do, and some of them end up in the Crusade. I'd rather heal everyone I can.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     pray = {
@@ -1693,14 +1693,14 @@ P:NPC {
         { text = "Listening is the part I skip, so I'll try harder.", next = "BACK", reply = "That's honest, and it's a good start. The Light is a patient listener too.", fx = { align = { light = 1 }, trait = { pious = 1 } } },
         { text = "I'd rather talk than listen, and the Light can wait its turn.", next = "BACK", reply = "Oh, it'll wait; it has waited on louder folk than you. But you might be surprised what you hear when you stop for breath.", fx = { align = { light = -1 } } },
         { text = "What do you hear, when you listen?", next = "pray_listen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pray_listen = {
       lines = { { id = "pl_default", text = "Nothing, most mornings, and I've come to think the nothing is part of the answer. Now and then there's a warmth, or a name comes to me, someone I ought to visit, and I've learned to go when it does." } },
       choices = {
         { text = "A name? Whose, the last time?", next = "pray_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pray_name = {
@@ -1717,14 +1717,14 @@ P:NPC {
       choices = {
         { text = "Have you ever lost a student?", next = "teach_fail" },
         { text = "What do you teach them second?", next = "teach_face" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     teach_face = {
       lines = { { id = "tf_default", text = "To rest. Novices think the Light will carry them through a third night without sleep, and it won't, because it isn't a mule. A priest who faints in the middle of a battle has helped nobody, however devout he was when he fell." } },
       choices = {
         { text = "That's more practical than I expected from a priest.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     teach_fail = {
@@ -1741,7 +1741,7 @@ P:NPC {
       lines = { { id = "ta_default", text = "She keeps the candles in the side chapel now, every morning, and she won't speak of it. I light one beside her each day, and neither of us says a word, and I'm content to let that be our prayer for now." } },
       choices = {
         { text = "That's a gentle sort of patience, Brother.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -1751,20 +1751,20 @@ P:NPC {
           fx = { learn = { "northshire_abbey", "brotherhood_northshire" } } } },
       choices = {
         { text = "And the prayer took, in the end?", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cathedral_folk = {
       lines = { { id = "cf_default", text = "High Priestess Laurena, who teaches the hardest lessons and makes them sound easy, and Brother Benjamin, who teaches on his feet and is wearing a groove in the eastern hall. Above us all there's the Archbishop, who I see mostly from a respectful distance." } },
       choices = {
         { text = "What's Archbishop Benedictus like, up close?", next = "cathedral_benedictus" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cathedral_benedictus = {
       lines = { { id = "cb_default", text = "Kind, careful and very tired, I think, with the King away and the whole city looking to the Cathedral for comfort. He remembers every novice's name and never seems to hurry, which in these days is a sort of miracle." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     crusade = {
@@ -1774,7 +1774,7 @@ P:NPC {
       choices = {
         { text = "The Scourge must be stopped at any cost. The Crusade understands that.", next = "BACK", reply = "They understand courage, and that's all they understand. I'd not follow them.", fx = { align = { light = -1 } } },
         { text = "A Light that tortures the living isn't the Light at all.", next = "BACK", reply = "That's what I believe, and what I pray Crowley learns before it's too late.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -1785,7 +1785,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it truly never the same?", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1796,7 +1796,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that, Brother.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xnelf = {
@@ -1881,7 +1881,7 @@ P:NPC {
         { text = "Spirits can be bargained with, Brother, like anything else.", next = "BACK", reply = "Bargained with? I'd sooner ask than haggle, but I suppose you know them better.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "They do, Brother, and so should we. Faith can be joyful.", next = "BACK", reply = "Then I'll take heart from that. A little joy wouldn't hurt this Cathedral.", fx = { align = { light = 1 } } },
         { text = "Spirits are wild things. Better to keep your faith quiet.", next = "BACK", reply = "Perhaps, but I'd like to hear one laugh before I die. Brother Joshua says I'm hopeless.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -1902,7 +1902,7 @@ P:NPC {
       choices = {
         { text = "Some of it is taught only in Moonglade, by those who keep its rules.", next = "BACK", reply = "Moonglade? I've never heard of it, and now I want to go. Brother Joshua will be appalled.", fx = { align = { order = 1 } } },
         { text = "There are no rules to it, Brother. It's wild, and it's freeing.", next = "BACK", reply = "That sounds wonderful, and terrifying. I'm jealous, really.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1911,7 +1911,7 @@ P:NPC {
       choices = {
         { text = "Quiet steps should serve the Light, then, not hide from it.", next = "BACK", reply = "That's a good thought. I'll try to squeak for the Light, then.", fx = { align = { light = 1 } } },
         { text = "I walk quietly so that no one knows I was there.", next = "BACK", reply = "That's what I do too, but for less interesting reasons. Mostly avoiding Brother Joshua.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -1920,7 +1920,7 @@ P:NPC {
       choices = {
         { text = "I'd sooner open than pull, Brother, if the Light allows it.", next = "BACK", reply = "That's what I'd hope for. Brother Joshua would like you.", fx = { align = { light = 1 } } },
         { text = "Pulling gets results, Brother, and waiting rarely does.", next = "BACK", reply = "Results, yes, but tired ones. I'll keep waiting a little longer.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1929,7 +1929,7 @@ P:NPC {
       choices = {
         { text = "We're both servants. My arm and your prayers serve the same people.", next = "BACK", reply = "That's exactly what I think. We're on the same side of the line.", fx = { align = { light = 1 } } },
         { text = "I can see what I hit. That makes my work more honest.", next = "BACK", reply = "Perhaps it does. I'll have to think about that, and probably lose sleep.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1941,7 +1941,7 @@ P:NPC {
       choices = {
         { text = "Every creature is the Light's, and deserves a quiet death.", next = "BACK", reply = "Thank you for saying so. I'll say a word for each of them tonight, the doe and her fawn first, and Brother Joshua can laugh at me if he likes.", fx = { align = { light = 1 } } },
         { text = "A hunter can't afford to be sentimental about the kill.", next = "BACK", reply = "I suppose not, though I'd hope you're sentimental later, when no one's looking.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -1950,7 +1950,7 @@ P:NPC {
       choices = {
         { text = "Some mysteries are best left to the Church's teaching.", next = "BACK", reply = "Brother Joshua would agree with you, and he'd be pleased. I'll keep wondering quietly.", fx = { align = { order = 1 } } },
         { text = "Keep asking, Brother. Questions are how we learn.", next = "BACK", reply = "I will, and thank you! Nobody ever tells me that.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -1986,11 +1986,11 @@ P:NPC {
     },
     pace = {
       lines = { { id = "p_default", text = "Sitting still makes me think about myself. Walking makes me think about everyone else. One of those is the job." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hardest = {
       lines = { { id = "h2_default", text = "Rest, because young priests heal until they fall over and call it devotion, when it's really vanity. The Light doesn't need you exhausted." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     e3_novices = {
       lines = {
@@ -2084,7 +2084,7 @@ P:NPC {
       choices = {
         { text = "Judge me by my deeds, Brother, not by orcish crimes.", next = "BACK", reply = "Your deeds will be judged in Lordaeron, dwarf, where everyone's are. Come and prove yourself there.", fx = { align = { light = 1 } } },
         { text = "The Crusade's fear has made it cruel. Look to yourself.", next = "BACK", reply = "Look to myself? I look to the dead every night, and they look back. You'd do well to remember them.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -2105,7 +2105,7 @@ P:NPC {
       choices = {
         { text = "Then burn it. Sometimes a forest must fall to save the rest.", next = "BACK", reply = "At last, a druid with sense. The Crusade could use you, if you'd cut your ties to heathen groves.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burned land never heals. The Crusade would kill what it means to save.", next = "BACK", reply = "It heals slower than plague spreads, druid. I've watched it happen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -2114,7 +2114,7 @@ P:NPC {
       choices = {
         { text = "Every accusation needs proof before anyone burns, Brother.", next = "BACK", reply = "Proof takes time, and time is what the Cult has in abundance. I'll not wait for it.", fx = { align = { honor = 1 } } },
         { text = "If they might be cultists, burning them is the safe choice.", next = "BACK", reply = "Exactly. You understand Lordaeron better than most in this city.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -2123,7 +2123,7 @@ P:NPC {
       choices = {
         { text = "Dalaran should be held to account for what it bred.", next = "BACK", reply = "It should, and it never will, because the Kirin Tor still wear their violet like a halo. One day.", fx = { align = { order = 1 } } },
         { text = "One traitor's crimes belong to him alone, not to Dalaran.", next = "BACK", reply = "So say the Kirin Tor, every one of them. I've heard it before.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -2132,7 +2132,7 @@ P:NPC {
       choices = {
         { text = "I'll fight the Scourge, but I'll keep my own judgement.", next = "BACK", reply = "Your own judgement is how the plague got in. I'd keep it on a short leash, if I were you.", fx = { align = { order = 1 } } },
         { text = "Then point me at the dead. I'll ask no questions.", next = "BACK", reply = "Now that's the kind of warrior the Crusade needs. Report to Brother Anton.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -2144,7 +2144,7 @@ P:NPC {
       choices = {
         { text = "Some of those beasts can still be saved, Brother.", next = "BACK", reply = "Saved? Nothing that touches the plague can be saved, hunter. Learn that before it learns you.", fx = { align = { light = 1 } } },
         { text = "Burn them all. The plague can't be risked.", next = "BACK", reply = "Good. That's the only safe answer, and few in this city will say it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -2153,7 +2153,7 @@ P:NPC {
       choices = {
         { text = "Judgement belongs to the divine, Brother, not to you or me.", next = "BACK", reply = "The divine is very busy, priest. Someone has to carry the torch.", fx = { align = { light = 1 } } },
         { text = "If judgement is needed, I'll carry it out myself.", next = "BACK", reply = "Then you'll make a fine Scarlet priest, if you have the stomach for it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -2222,14 +2222,14 @@ P:NPC {
     },
     burn_people = {
       lines = { { id = "bp_default", text = "I'm talking about stopping it before it reaches Stormwind. If you'd rather pray over a village and leave it to rise, the Cathedral's upstairs, and it's very beautiful, and it's never seen a ghoul." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = -1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = -1 } } },
     },
     raleigh = {
       big = true,
       lines = { { id = "ra_default", text = "Raleigh couldn't stomach the work, so now he calls it a crime. Every army has its deserters with stories. Ours just pray louder." } },
       choices = {
         { text = "He said innocents were tortured.", next = "raleigh_innocent" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     raleigh_innocent = {
@@ -2237,19 +2237,19 @@ P:NPC {
       choices = {
         { text = "The Light doesn't work that way.", next = "BACK", reply = "It does in Lordaeron. You'd learn that quickly enough.", fx = { affinity = -2, align = { light = 2 } } },
         { text = "In a plagued land, I'd suspect everyone too.", next = "BACK", reply = "Then you'd make a fine Crusader. Think on it.", fx = { align = { light = -2 } } },
-        { text = "Something else.", next = "BACK", fx = { affinity = -1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = -1 } },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because this is where the faithful come, and because the Archbishop is a good man who lets the doors stay open. I'm grateful, and I'm also using it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     tyrosus = {
       lines = { { id = "t_default", text = "Tyrosus left because the work got hard. The Dawn asks politely and hopes, but the Crusade doesn't hope; it acts, and you can tell him that next time." } },
       choices = {
         { text = "He'd say you've lost your way.", next = "BACK", reply = "He'd say it, and he'd be wrong. Tell him I said so.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "Acting beats hoping, and the Dawn could learn from you.", next = "BACK", reply = "They could, and they won't. Tell Tyrosus that, if you see him.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     paladin_oath = {
@@ -2263,7 +2263,7 @@ P:NPC {
     },
     paladin_oath2 = {
       lines = { { id = "paladin_oath2_l", text = "Mograine, the Highlord's son, and Abbendis's men, and many more. Go to the Monastery and ask them yourself, if Brother Anton thinks you're ready." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
   },
 

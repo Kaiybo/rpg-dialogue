@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "hy_default", text = "Hmmm. We stood at the foot of the mountain with the demigods and the night elves, and we held the line while the World Tree was saved. The fel fire took our bodies, root and branch and leaf, but we did not let the demons pass, and that is enough to rest on." } },
       choices = {
         { text = "And yet you didn't rest.", next = "hyjal_stay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hyjal_stay = {
@@ -111,19 +111,19 @@ P:NPC {
     },
     hyjal_end = {
       lines = { { id = "hye_default", text = "When the last corrupter is gone, perhaps, or when the forest no longer needs me. Hmmm. I do not expect it soon, but an Ancient counts time in rings, not days, and I am patient." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     brothers = {
       lines = { { id = "br_default", text = "Hmmm. Ancients of Lore, like me, who fell beside me and remain beside me, as we grew once, root tangled in root. Stoma knows the binding of strings, and Hastat holds knowledge of a quiver lost since our deaths, and each of us waits for a hunter worthy of what we can give." } },
       choices = {
         { text = "What do they ask for?", next = "brothers_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     brothers_ask = {
       lines = { { id = "bra_default", text = "Things that are hard to come by, as all true gifts should be. Hrrm. Hastat will want the sinew of a grown blue dragon, for instance, and you will not find one sleeping by the road." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     tasks = {
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "A leaf, fallen into fire?", next = "tasks_leaf" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tasks_leaf = {
@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "co_default", text = "Hrrm. Simone the Seductress, Klinfran the Crazed, Solenor the Slayer and Artorius the Doombringer. They wear other faces now and walk among your kind, and the grass wilts and the bark weeps wherever they pass. I feel each step of theirs, small one, like a beetle under the bark." } },
       choices = {
         { text = "How do I fight them?", next = "corrupters_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     corrupters_how = {
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "q_d", text = "Hm, a lamina. A quiver of old kaldorei make, wrapped and bound so that the arrows sit ready and do not tangle. The Sentinels' greatest archers carried them before the Sundering, and the art was lost with the Ancients who made them, all but me." } },
       choices = {
         { text = "Why give it to a stranger?", next = "quiver2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     quiver2 = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Can nothing be done for them?", next = "sees2" },
         { text = "The druids at the Emerald Sanctuary are trying.", next = "sees2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     sees2 = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "Do you blame them?", next = "deadwood2" },
         { text = "The Timbermaw to the north kept their minds.", next = "deadwood2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     deadwood2 = {
@@ -468,7 +468,7 @@ P:NPC {
       choices = {
         { text = "Then it should be burned out, root and branch.", next = "BACK", reply = "Hrm. Burned out, yes, but not with fire, or you will finish their work for them.", fx = { align = { order = -1 } } },
         { text = "The Cenarion Circle should be trusted to heal it.", next = "BACK", reply = "Hrm. The druids at Emerald Sanctuary try, and they are patient, which is right, though patience alone grows no trees.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hyjal_kin = {

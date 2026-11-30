@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "The Span should be rebuilt and the road home opened.", next = "BACK", reply = "It should, {g:lad|lass}, an' one day it will. Until then I'll stand on the ridge an' look at home.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Home is wherever you choose to stand your ground.", next = "BACK", reply = "Aye, an' I've chosen Arathi, for now. The anvil rings the same here as it did in Ironforge, even if the ale doesnae taste half as good.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdsham = {
@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Hammer and stone served Ironforge well. I honour them.", next = "BACK", reply = "Hammer an' stone, aye, an' they built a great city. But they were deaf tae the earth, an' that's no' nothing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ironforge has hammered long enough. It's time we listened.", next = "BACK", reply = "It is, an' I'm glad tae hear ye say it. Maybe one day Ironforge will learn what the earth's been tellin' us.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "Take it all back. The Highlands belong to Arathor.", next = "BACK", reply = "Every inch, aye, an' every ogre wi' it. Stromgarde's men will thank ye.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Take back the towns, and leave the hills wild.", next = "BACK", reply = "A fair thought, an' a gentle one. I'll put it tae the League, though I doubt they'll listen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Good work deserves fair coin. I'll pay your price.", next = "BACK", reply = "Fair coin for fair work, aye, an' I'll put a head on it that'll ring off a Boulderfist skull like a temple bell.", fx = { align = { honor = 1 } } },
         { text = "A hunter's purse is thin. I'll haggle you down.", next = "BACK", reply = "Ye can try, {g:lad|lass}, but I've haggled wi' worse than ye. Ye'll pay fair.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "A mace defends. I'll use it only when I must.", next = "BACK", reply = "That's the right way of it. I've seen what a mace does when it's used for anythin' else, an' I'd rather ye never did.", fx = { align = { light = 1 } } },
         { text = "A weapon's a weapon. Hit hard and pray later.", next = "BACK", reply = "Aye, I've known a few priests who think that way. They're the ones still alive.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Fighting for one's home is the most honourable cause there is.", next = "BACK", reply = "It is, an' I'll forge for it till me arms give out. Stromgarde's men have earned it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honor is a word kings use to send men off to die.", next = "BACK", reply = "Maybe so, but these men chose tae stand. I'll forge them the best I can.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they do it?", next = "league_can" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     league_can = {
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "I'll do what I can, Jannos.", next = "BACK", reply = "That's all I ask, {g:lad|lass}, an' more than most give. Every ogre ye fell is a stone back in the wall.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It's a lost cause, if you ask me.", next = "BACK", reply = "Maybe it is, an' maybe no'. I'll keep the forge lit till the League tells me otherwise.", fx = { align = { honor = -1 }, affinity = -1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     enemies = {
@@ -193,14 +193,14 @@ P:NPC {
       },
       choices = {
         { text = "I didn't know the Syndicate were in Arathi too.", next = "enemies_syndicate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     enemies_syndicate = {
       lines = {
         { id = "es_default", text = "Aye, thieves from Alterac in fine coats, and they've taken over the old farms north of here. They'd sell the whole Highlands to the ogres if they thought it'd bring back their old titles, the scoundrels." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dwarf = {
       lines = {
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "That's real loyalty.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

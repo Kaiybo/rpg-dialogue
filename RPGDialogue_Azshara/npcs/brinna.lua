@@ -47,13 +47,13 @@ P:NPC {
       lines = {
         { id = "opop_default", text = "Possible, perhaps. I'll keep my arrows fletched while we find out, and I'll tell the young ones you agree with them, which they'll enjoy far too much." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_orc_drive = {
       lines = {
         { id = "opod_default", text = "That's the Sentinel's answer, and it's the one I give when our captain asks. Keep it, but don't let it make you careless; the orcs can hate us back just as well." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dd_spirits = {
       lines = {
@@ -98,7 +98,7 @@ P:NPC {
       lines = { { id = "w_default", text = "From Ashenvale, across the bridge, never from here. The trees of Azshara grew up over what the Highborne left behind, and I won't put a bow made from that wood in a Sentinel's hands." } },
       choices = {
         { text = "Is that superstition, or something more?", next = "wood_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wood_stance = {
@@ -107,21 +107,21 @@ P:NPC {
       choices = {
         { text = "Good. I wouldn't touch that cursed wood either.", next = "BACK", reply = "Nor will I, and that's one of my lines. I'll carry wood from Ashenvale until the satyrs stop laughing.", fx = { align = { order = 1 } } },
         { text = "Wood is wood. Fear wastes good timber.", next = "BACK", reply = "Maybe, until your bow splits mid-draw with a satyr in front of you. Fear's cheaper than a funeral.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     border = {
       lines = { { id = "b_default", text = "Satyrs in the woods, naga on the shore, and an orc camp to the north that we watch and that watches us. The Sentinels let the old tauren by the road be, so long as he keeps his promises." } },
       choices = {
         { text = "And the orcs?", next = "border_orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     border_orcs = {
       lines = { { id = "bo_default", text = "They lost a dozen warriors to an elf mage they'd hired, I hear, and they've been quiet since. I'd almost pity them, if they weren't cutting down Ashenvale on the other side of the river." } },
       choices = {
         { text = "Should the Sentinels make peace with that camp?", next = "op_orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     bow = {

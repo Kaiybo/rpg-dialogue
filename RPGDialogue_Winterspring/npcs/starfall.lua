@@ -53,19 +53,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Most of my people would agree, and the blues seem to prefer it that way. Haleh, who leads the blues in Mazthoril, does not come down from her caves to make friends." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Some of them, perhaps. I have read that the Aspects stood with us once, at the Well, and that not all of them kept standing." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "The black flight burned more than one kaldorei village in the old days. The blues have only ever burned what came for their books." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "They guard it from you as much as for you, {class}, so keep your respect at a careful distance." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "The Highborne themselves must have paid a price.", next = "kel_ghosts", fx = { learn = { "highborne" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kel_ghosts = {
@@ -114,7 +114,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they deserve it?", next = "kel_deserve" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kel_deserve = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Their sentence is just. They chose their greed.", next = "BACK", reply = "You speak as the Sentinels speak, and I cannot say you're wrong, for I saw what their greed brought down on us. Still, I hope you never have to wander that long for your own mistakes.", fx = { align = { light = -1 } } },
         { text = "No crime earns forever. They should be freed.", next = "BACK", reply = "Elune is merciful, and I'd like to think she agrees with you. Yet who would free them, and what would they do first with their freedom, I wonder?", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     village = {
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "What chased him off?", next = "wildkin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wildkin = {
@@ -142,7 +142,7 @@ P:NPC {
         { id = "w_default", text = "Wildkin, mad and furious, as the ones in these valleys have been for as long as I've kept watch here. He'll tell you he got too close to something they were guarding, and I believe him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ruins = {
@@ -150,7 +150,7 @@ P:NPC {
         { id = "r_default", text = "Kel'Theril is the one you'll hear about most, but there are older stones all through these valleys. The Highborne liked the north, once, because the snow kept curious people away from their work." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     crystal = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "You trust Darnassus with it?", next = "crystal_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crystal_trust = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Power like that should be locked away.", next = "BACK", reply = "Then we agree, and Elune knows I sleep easier with it in Fandral's keeping. I would not want it within a day's ride of Everlook's auction house.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have kept it, if I'd known what it was.", next = "BACK", reply = "Then I am glad you didn't know, and I think you'd be gladder still, given time. I have seen what the Highborne left of Eldarath, and they knew exactly what they held.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Then the wise mage leaves it alone.", next = "BACK", reply = "Yes, and that is the hardest wisdom of all, to leave a power in its box when you know you could use it well. I have watched good mages fail at it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some mages really are worthy of it.", next = "BACK", reply = "Perhaps, and the Highborne were certain they were among them, every last one. Forgive me if ten thousand years have made me slow to believe anyone again.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kal_silence = {
@@ -278,19 +278,19 @@ P:NPC {
     },
     op_r1 = {
       lines = { { id = "op_r1_default", text = "Aye, they did, and Silvermoon's still licking its wounds. I'll put that in my notes, and the elves here will scold me for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
       lines = { { id = "op_r2_default", text = "Anasterian did pull out after the Second War, and I'll not defend it. They paid for it when the Scourge came through, though." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
       lines = { { id = "op_r3_default", text = "You'd get along with the priestesses of the Moon, then. I just dig up the pots and let the scholars argue." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
       lines = { { id = "op_r4_default", text = "Lost kin, aye. You say it gently, for someone talking about an exile ten thousand years old." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dd_crystal = {
       lines = {
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "You said \"us,\" so someone was with you.", next = "camp_friend" },
         { text = "What were you digging for?", next = "camp_amulet" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     camp_friend = {
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look for him out there.", next = "camp_promise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     camp_promise = {
@@ -367,7 +367,7 @@ P:NPC {
       choices = {
         { text = "No one gets left out there. I'll look.", next = "BACK", reply = "Bless ye, and may the stone keep yer feet steady out there. If ye find any trace of my friend, even a boot, bring word back to an old dwarf who's been waitin' too long.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You're right. The living matter more than the lost.", next = "BACK", reply = "Aye, ye're wiser than me, and that's not hard. Still, I'll be keeping a lantern lit by the tent, just in case he finds his way back on his own.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     camp_amulet = {
@@ -375,7 +375,7 @@ P:NPC {
         { id = "ca_default", text = "Nothing in particular, just whatever the ground would give up, but the day before they came I'd unearthed an amulet with blue feathers worked into it. Pretty thing, and I'd like it back." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kel = {
@@ -385,7 +385,7 @@ P:NPC {
       choices = {
         { text = "Who were the elves who built Kel'Theril?", next = "op_ask" },
         { text = "Could the pieces be found?", next = "kel_pieces" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kel_pieces = {
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "Who?", next = "aurora" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     aurora = {
@@ -402,7 +402,7 @@ P:NPC {
         { id = "a_default", text = "Aurora Skycaller, a high elf who lives near the Northpass Tower in the Eastern Plaguelands. It's a long walk and an ugly one, but she knows more about the old elves than anyone I've met." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     league = {
@@ -411,7 +411,7 @@ P:NPC {
       },
       choices = {
         { text = "Digging up here seems dangerous work.", next = "league_danger", fx = { learn = { "explorers_league" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     league_danger = {
@@ -422,7 +422,7 @@ P:NPC {
       choices = {
         { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "That's the League spirit, and I'd shake yer hand if mine weren't frozen to this trowel. The titans didnae leave all this lying about for nobody to read it.", fx = { align = { order = -1 } } },
         { text = "Some ruins should be left in peace.", next = "BACK", reply = "Ach, ye sound like my old mother, rest her. Mebbe some ruins should sleep, but I've never met one that didnae have something worth learnin' in it.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpick = {
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a fine pick, Jaron.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

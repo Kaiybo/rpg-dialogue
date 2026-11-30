@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Baine Bloodhoof keeps the village?", next = "welcomes_baine" },
         { text = "Even the Forsaken are welcome?", next = "welcomes_dead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     welcomes_baine = {
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "welcomes_dead_d", text = "They are, though the elders watch them closely and so do I. Their sky is always grey, friend, even in full sun, and I cannot read it, which troubles me more than anything they say aloud." } },
       choices = {
         { text = "Perhaps the grey is only grief.", next = "BACK", reply = "Perhaps. You see more kindly than I do, and I will try to see as you do." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warn = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Storms over the mine?", next = "warn_mine" },
         { text = "Birds avoiding the harpies seems simple enough.", next = "BACK", reply = "It is simple, and that is why I trust it. The sky speaks plainly to those who listen plainly." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     warn_mine = {
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "shaman_wind_d", text = "Then you know that the sky and the wind are cousins, but not friends. The wind tells you what is coming, and the sky tells you what has been, and a skyseer must listen to both and believe neither too quickly." } },
       choices = {
         { text = "I'll listen to both, then.", next = "BACK", reply = "Good. The elements will be pleased to be heard by someone so willing." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     voucher = {
@@ -105,14 +105,14 @@ P:NPC {
       lines = { { id = "s_default", text = "Today I see swoops circling high over the lake, which means fair weather, and a line of cloud on the western rim that means it will not last. The sky rarely lies, though it often says less than one would wish." } },
       choices = {
         { text = "Does it tell you more than the weather?", next = "sky_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sky_more = {
       lines = { { id = "sm_default", text = "At times it does. The harpies of Windfury Ridge have been flying further south than they used to, and the eagles have left the eastern hills where the goblins are cutting. The sky notices what is done to the land beneath it.", fx = { learn = { "venture_company" } } } },
       choices = {
         { text = "And what does it say of the days ahead?", next = "sky_ahead" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sky_ahead = {

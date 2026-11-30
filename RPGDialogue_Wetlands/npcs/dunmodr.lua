@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens if the rest of the Span falls?", next = "span_fall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     span_fall = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Then the Dark Irons must be crushed, every one.", next = "BACK", reply = "Aye, an' I'd swing the hammer maself if I had the dwarves for it. But crushin' takes an army, an' all Longbraid's got is the few o' us left standin' here.", fx = { align = { order = -1 } } },
         { text = "Guard the bridge first. Vengeance can wait.", next = "BACK", reply = "Spoken like ye've stood a watch or two. The Span's the throat o' Khaz Modan, an' I'll no' leave it open just tae feel better about the dead.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry for your loss.", next = "rustlocke_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rustlocke_more = {
@@ -179,14 +179,14 @@ P:NPC {
       },
       choices = {
         { text = "He can't hold Dun Modr for long.", next = "longbraid_hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     longbraid_hold = {
       lines = {
         { id = "lh_default", text = "The edge of it, aye, for a while yet. The fortress itself is lost tae the Dark Irons, an' Motley Garmason up by the Span would tell ye it was lost the day the bridge went." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "dark_iron" } } } },
     },
 
     help = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Refuge Pointe say?", next = "help_nials", when = { questDone = TODO_QUEST("Plea To The Alliance") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     help_nials = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll rebuild it, Rhag.", next = "BACK", fx = { affinity = 2, standing = { menethil = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -358,32 +358,32 @@ P:NPC {
       lines = { { id = "xwh_default", text = "*It crackles low, and the chains rattle as it strains in the direction of the Dark Iron camp, scattering sparks across the stones.*" } },
       choices = {
         { text = "The Dark Irons, then. They bind fire for their forges.", next = "xbind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xbind = {
       lines = { { id = "xbi_default", text = "*The flames gutter blue and thin, as if the very word chains has drawn the heat out of it, and then roar back angrier than before.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xunderstand = {
       lines = { { id = "xun_default", text = "*The elemental stills, and for a moment its fire burns steady and bright, like a lamp held up for you to see by.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xfree = {
       lines = { { id = "xfr_default", text = "*Its flames climb high and white, and the grass at its feet blackens and curls in a wide ring that it does not seem to notice.*" } },
       choices = {
         { text = "Burn the Dark Irons' camp to the ground.", next = "BACK", reply = "*The fire leaps with a sound like a forge-bellows laughing.*", fx = { align = { light = -1 } } },
         { text = "Go home. Leave the marsh unscorched.", next = "BACK", reply = "*The flames settle, dimmer, and the elemental bows low against its chains.*", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xshaman = {
       lines = { { id = "xsh_default", text = "*The elemental turns its whole burning face toward you, and the heat softens to the warmth of a hearth, as if it has found a voice it knows.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xmage = {
       lines = { { id = "xma_default", text = "*The flames recoil from you, wary and hissing, and the elemental draws back as far as its chains allow.*" } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   
     yforge = {
@@ -393,7 +393,7 @@ P:NPC {
       },
       choices = {
         { text = "They've made you work their forges.", next = "ywork" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ywork = {
@@ -411,7 +411,7 @@ P:NPC {
         { id = "ycaptiv_yhome_v0", when = { class = "MAGE" }, text = "*Its core flares white, and you sense in it a homesickness for a place of pure fire, far from any mortal land. Then the chains rattle, and the heat dims.*" },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

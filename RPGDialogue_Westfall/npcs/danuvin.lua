@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand in the line and let my deeds speak, Captain.", next = "BACK", reply = "That's how every man on this hill earned his place, {class}. Stand in the line and they'll forget the tales soon enough.", fx = { align = { order = 1 } } },
         { text = "Let them mutter. I don't need their good opinion to kill gnolls.", next = "BACK", reply = "Maybe not, but you'll fight better with them than against them. Just don't expect a seat at the fire until you've earned it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -167,7 +167,7 @@ P:NPC {
       },
       choices = {
         { text = "I will, Captain.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hu_blame_fail = {
@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "di_default", text = "It's the right word. The thieves don't just take crops, they take the right to grow them, and that's what Lord Stoutmantle is fighting for. So am I." } },
       choices = {
         { text = "And when it's won?", next = "dignity_after" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dignity_after = {
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "Eight paws, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     city = {
@@ -304,21 +304,21 @@ P:NPC {
     },
     city_bolvar = {
       lines = { { id = "cb_default", text = "Regret's cheap, friend. Let him send a company of soldiers down that road, and I'd forgive a company." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     city_noble = {
       lines = { { id = "cn_default", text = "Then where are they? Oh, standing in front of me, one of them at least. Well, it's a start, and I'll take it." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     city_wars = {
       lines = { { id = "cw_default", text = "So do we, and ours just happens to be on the road to their bread." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     drill = {
       lines = { { id = "dr_default", text = "Hoes first, then spears. A man who's swung a hoe all his life has the shoulders for it; what he needs to learn is when to stop." } },
       choices = {
         { text = "When to stop?", next = "drill_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     drill_stop = {

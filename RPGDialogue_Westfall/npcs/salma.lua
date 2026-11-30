@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "A full pot for anyone hungry is a blessing, Salma.", next = "BACK", reply = "It's no more than my mother taught me, dear, but I'll take the kind word. Sit and eat, if you're hungry.", fx = { align = { light = 1 } } },
         { text = "Murloc eyes? You should feed your own first.", next = "BACK", reply = "Saldean eats first, dear, and he grumbles about it, and then the rest of the pot goes out. Nobody in my house goes hungry.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "I'll eat, and I'll keep the thieves away.", next = "BACK", reply = "That's a fair trade, and you'll get the best of it. Seconds are on the stove, dear.", fx = { align = { honor = 1 } } },
         { text = "I'll eat, but the thieves aren't my problem.", next = "BACK", reply = "Then eat, dear, and I'll feed the ones who do care. A full belly might change your mind.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Keep sowing your rows. Steady work brings the soil back.", next = "BACK", reply = "That's what I tell Saldean, and he never listens. Steady and patient, like a pot on the boil.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the wild herbs take that plot. They know this dust better.", next = "BACK", reply = "Herbs would be nice, dear, but you can't make a stew of herbs alone. I'll keep my onions.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     sm_nelf = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "I'm learning to sit, Salma.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Not while the Defias are still out there.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     pot = {
@@ -332,7 +332,7 @@ P:NPC {
       lines = { { id = "re_default", key = true, text = "It takes vulture, goretusk snout, murloc eyes and okra to thicken the broth. It's Verna's recipe, and she wrote it out for me herself, so don't tell her I add salt." } },
       choices = {
         { text = "Verna's? I thought it was yours.", next = "recipe_verna" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     recipe_verna = {
@@ -383,14 +383,14 @@ P:NPC {
       },
       choices = {
         { text = "What does the pie need?", next = "pie" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     pie = {
       lines = { { id = "pi_default", text = "The crust's baked and the gravy's on. All it wants is eight goretusk livers, fresh. The boars out past the Molsen farm will do." } },
       choices = {
         { text = "I'll go boar hunting.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     furlbrows = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Should folk leave Westfall, or stay and see it through?", next = "op_leave" },
         { text = "Will you miss them?", next = "furlbrows_miss" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "old_blanchy" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "old_blanchy" } } },
       },
     },
     furlbrows_miss = {
@@ -418,7 +418,7 @@ P:NPC {
       choices = {
         { text = "It does, and the Light always finds the warm places first.", next = "BACK", reply = "That's a sweet thing to say, dear, and I'll believe it. The stove's always on.", fx = { align = { light = 1 } } },
         { text = "Warm or not, I doubt the Light looks in kitchens.", next = "BACK", reply = "Well, I doubt you've looked in many kitchens, dear. The Light's been in mine every morning.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fed_boy = {
@@ -438,7 +438,7 @@ P:NPC {
       },
       choices = {
         { text = "Suits me, Salma.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pet = {
@@ -450,7 +450,7 @@ P:NPC {
     },
     pet2 = {
       lines = { { id = "pet2_l", text = "Hunting out here? There's nothing left to hunt but vultures and the Furlbrows' poor old horse. Take the bone." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
 

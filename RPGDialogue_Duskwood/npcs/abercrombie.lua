@@ -49,19 +49,19 @@ P:NPC {
     },
     op_dead_1 = {
       lines = { { id = "op_dead_r1", text = "Oh. Yes, I suppose that's what they'd say at the Cathedral. Never mind, dear, never mind; it was only an old man's fancy." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_dead_2 = {
       lines = { { id = "op_dead_r2", text = "Would you? Would you really? Oh, how lovely to meet someone who understands. Come back soon, dear, and I may have something to show you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_dead_3 = {
       lines = { { id = "op_dead_r3", text = "Let her go. Everyone says it so easily, as if she were a sparrow. You're kind to say it gently, dear, but I'm afraid I'm too old to learn new tricks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_dead_4 = {
       lines = { { id = "op_dead_r4", text = "A sin! Such a heavy word for a little hobby, dear. You priests do so love your heavy words, and you never stay for supper." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "The dead deserve rest, Abercrombie, not company. Let them go.", next = "BACK", reply = "Let them go? But where would they go, friend, in a wood like this? No, no, I think they're much happier staying near the people who remember them.", fx = { align = { light = 1 } } },
         { text = "Every man finds comfort where he can. I won't judge you.", next = "BACK", reply = "That's very generous of you, very generous indeed, and you'd be surprised how few people say it. Do mind your health out there, you look a little pale.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -179,7 +179,7 @@ P:NPC {
       lines = { { id = "wr_default", text = "Wrong? No, dear, only unfinished, and people always confuse the two." } },
       choices = {
         { text = "Unfinished how?", next = "wrong_more" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wrong_more = {
@@ -196,7 +196,7 @@ P:NPC {
       lines = {
         { id = "wt_default", text = "It's for the doors and windows, dear, strung across to keep unwanted spirits out. One can't be too careful, living beside a cemetery." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     wife = {
@@ -214,7 +214,7 @@ P:NPC {
       choices = {
         { text = "Some would say grief should end at the grave.", next = "op_dead" },
         { text = "Strange how?", next = "didnt_strange" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     didnt_strange = {
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "Behind the shack?", next = "BACK", fx = { trait = { curious = 1 }, learn = { "embalmer" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "A scarecrow, out of what?", next = "dead_effigy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dead_effigy = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "Darkshire's folk seem to talk about you.", next = "town_unkind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     town_unkind = {
@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "The mayor's your friend?", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -282,7 +282,7 @@ P:NPC {
       choices = {
         { text = "The dead should be left to rest.", next = "BACK", reply = "Rest is exactly what she's getting, dear, a very long and peaceful rest. I'd never disturb her, never, I promise you.", fx = { affinity = -1, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "The dead don't much care how they're kept.", next = "BACK", reply = "No, they don't, do they? I've always thought so, though people do get so touchy about it. You and I would get along, I think.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
 
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the heart going?", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hunter = {

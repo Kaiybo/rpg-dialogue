@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "bb_default", text = "A rigger named Pell and a lad called Dory, both taken by a Bloodsail broadside off the Wild Shore last spring. We gave them to the sea proper, and Wendel cooked their favorite meals for a week, which is how a crew grieves when it can't afford to stop working." } },
       choices = {
         { text = "I'm sorry for your losses, Captain.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 

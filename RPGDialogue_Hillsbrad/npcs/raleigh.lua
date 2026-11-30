@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Wise words. A healer must look after themselves too.", next = "BACK", reply = "Yes, and it's the hardest lesson of all for the young ones, who think exhaustion is a kind of devotion.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A healer's duty doesn't stop for sleep while people bleed.", next = "BACK", reply = "Then you'll learn it the way I did, at the bottom of a ditch with your hands shaking. I hope someone's there to pick you up when you do.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xcl_cath = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "The Crusade wasn't wrong to be careful. Faith needs walls.", next = "BACK", reply = "Walls, yes, but the Crusade built so many walls they forgot what they were guarding. I'd rather keep a door open and pray I choose well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Faith that fears everything else isn't faith, Raleigh.", next = "BACK", reply = "No, it isn't, and it took me years and a good deal of blood to learn that. You learned it faster, by the look of you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -151,7 +151,7 @@ P:NPC {
       choices = {
         { text = "You left. That took more courage than staying.", next = "BACK", reply = "Courage, or only a bad stomach, I've never been sure. Thank you all the same; it's a kind thing to say to a man who still dreams of smoke.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man who carried torches should answer for them.", next = "BACK", reply = "I know it, and I answer for them every night on my knees. If the Light has a sterner court than that, I'll stand before it too.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Hand isn't dead while you remember it.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hu_ral_x = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Not every human believes that.", next = "BACK",
           reply = "No, and the ones in red tabards believe the opposite with all their hearts. Be careful on the road north." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -310,7 +310,7 @@ P:NPC {
         { text = "Why didn't you stop them?", next = "left_stop", fx = { trait = { stern = 1 } } },
         { text = "You did the right thing.", next = "left_right", fx = { affinity = 2, align = { light = 1 } } },
         { text = "You ran when it got hard, and that's all it was.", next = "BACK", reply = "Perhaps it was, and I've asked myself the same on worse nights than this. But I'd rather be a coward who stopped than a brave man who kept going.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     left_stop = {
@@ -323,7 +323,7 @@ P:NPC {
     left_right = {
       lines = { { id = "lr_default", text = "Leaving was right, but staying quiet afterward wasn't, and that's why I tell the truth to everyone Anton sends me. Most of them go home, and some go north with a different reason." } },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
         { text = "You still haven't forgiven yourself, have you?", tag = "Persuade", next = "stayed",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "PRIEST", "PALADIN" } }, { questDone = TODO_QUEST("In the Name of the Light") } } } },
           fail = { next = "stayed_no", fx = { affinity = -1 } } },
@@ -338,7 +338,7 @@ P:NPC {
       choices = {
         { text = "Whitemane questions?", next = "monastery_white" },
         { text = "Someone ought to send soldiers.", next = "monastery_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     monastery_white = {
@@ -346,12 +346,12 @@ P:NPC {
       choices = {
         { text = "I'll go.", next = "BACK", reply = "Go carefully, and remember they were people once, all of them, even the ones in red. The Light keep you.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Whitemane's business is her own, and I'll stay clear of it.", next = "BACK", reply = "Wise, perhaps, and I'll not judge you for it. I stayed clear of it too, for far too long.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     monastery_why = {
       lines = { { id = "my_default", text = "Whose soldiers? Stormwind's are spread thin, and nobody marches north against men in red who say they fight the Scourge. So it falls to people like you." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     anton = {
       lines = {
@@ -367,14 +367,14 @@ P:NPC {
       choices = {
         { text = "Is anything in the Crusade still worth saving?", next = "opn_crusade" },
         { text = "I'll tell him.", next = "BACK", fx = { affinity = 2, flag = { set = "scarlet_tell_anton" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     paladin = {
       lines = { { id = "p_default", text = "Before, yes: the Light and a hammer, like any paladin of Lordaeron. The Crusade took both and pointed them at whoever it liked. I still pray, but I've had to learn how again." } },
       choices = {
         { text = "How do you pray now?", next = "paladin_pray" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     paladin_pray = {
@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "You're doing something about it now.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stayed_no = {

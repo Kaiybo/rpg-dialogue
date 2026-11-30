@@ -89,7 +89,7 @@ P:NPC {
         { id = "w2_water_walk_l0", text = "Every mornin' before dawn, wi' two buckets an' a lantern. The recruits think I'm daft, but they line up for the brew all the same, so I reckon I'm daft in a useful way." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "The Thunderbrews must see you as a rival.", next = "brew_rival" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     brew_rival = {
@@ -164,20 +164,20 @@ P:NPC {
       },
       choices = {
         { text = "So Grelin drinks it on watch.", next = "customers_grelin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     customers_grelin = {
       lines = { { id = "cg_default", text = "Aye, an' that's why I'm always late fer Durnan, for Grelin's on the way an' he's no' a patient dwarf before his cup. Don't tell Durnan I put Grelin first." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     mage = {
       lines = { { id = "mg_default", text = "Ye'd think so, but every mage who's tried has boiled it dry or frozen it solid. Mornbrew wants tae be scalding, no' magicked." },
       },
       choices = {
         { text = "Then I'll leave it to the pot.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

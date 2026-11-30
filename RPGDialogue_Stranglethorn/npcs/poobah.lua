@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w8_time2_a", text = "The young ones do, a little, and one of them has learned to bow, after a fashion. It is lonely, yes, though a daughter of the plains does not complain, so you will kindly forget I said so, and remember instead that I said something regal." } },
       choices = {
         { text = "I'll remember only the regal parts.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Titles matter. You should be treated as one.", next = "BACK", reply = "You're kind to say it, and my mother would agree with you. Mukla, sadly, does not, and he has the key and the bigger arms.", fx = { align = { order = 1 } } },
         { text = "Titles mean nothing on an island like this.", next = "BACK", reply = "Perhaps not, but they're all I have left out here besides a cage and a bottle, so I'll thank you to let me keep mine. The Earth Mother made me a princess and I intend to stay one.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he want with you?", next = "mukla_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mukla_want = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Then he'll pay for keeping you.", next = "BACK", reply = "Mind his teeth if you go, because he bites when he's sulking. I won't weep for him, but I'd rather the one who frees me came back in one piece.", fx = { align = { light = -1 } } },
         { text = "If he's never hurt you, perhaps I can drive him off instead.", next = "BACK", reply = "That's gentler than I'd have asked for, and gentler than he deserves, I think. Still, the Earth Mother would like it better, and so would I if it works.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "This Zanzil held you?", next = "captive_zanzil" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     captive_zanzil = {
@@ -164,7 +164,7 @@ P:NPC {
       },
       choices = {
         { text = "Your luck is changing. I'm here.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -174,14 +174,14 @@ P:NPC {
       },
       choices = {
         { text = "What did you write?", next = "bottles_note" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bottles_note = {
       lines = {
         { id = "bn_default", text = "That a great gorilla holds me captive, and that on the clearest days I could see the Wild Shore to the northwest and big sailing ships to the southwest. It isn't poetry, but it worked, didn't it?" },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xtauren = {
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe. The Earth Mother hears all, though.", next = "BACK", reply = "The Earth Mother may hear it, but she's never been one to gossip, and I'm trusting you'll be the same. Thank you, truly.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It's too good a story not to tell.", next = "BACK", reply = "Then at least tell it well, and make me braver than I was, and make Mukla much uglier. If I'm to be laughed at in Thunder Bluff I want it to be a good story.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

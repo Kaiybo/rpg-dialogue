@@ -37,7 +37,7 @@ P:NPC {
         { text = "Cut corners on the enchantment; a weak glow looks just the same.", next = "BACK", reply = "It looks the same until the moment it matters, and then the enchantment fails.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Precision and patience make the best work. I'll learn.", next = "BACK", reply = "That's the right attitude, and rarer than you'd think. Come back with a steady hand and I'll show you a rune or two.", fx = { align = { order = 1 } } },
         { text = "Moods can be powerful too. Don't scorn them.", next = "BACK", reply = "I don't scorn them, I only don't trust them near a rod. A mood can't be measured, and what can't be measured can't be undone.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Bind it with strict rules and watch it closely, and keep working.", next = "BACK", reply = "That's what Dalaran tried, and it held for a long while. I keep the rules strict and the watching closer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No rule tamed it for my people. Put it down before it's too late.", next = "BACK", reply = "Your people paid a price I can only read about, and I'll not argue with it. But I can't put it down; it's all I know.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "Someone has to keep the old ways going. Good for you.", next = "BACK", reply = "Thank you. Jessara says I spend more time keeping old ways than earning money, and she's right.", fx = { align = { order = 1 } } },
         { text = "The old masters are gone. Make new methods.", next = "BACK", reply = "New methods are fine, so long as somebody remembers why the old ones worked. I'll leave the inventing to younger hands.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll keep what follows me away from your bench, Lucan.", next = "BACK", reply = "Thank you. Jessara keeps a box of ruined rods at the back, and I'd rather not add to it.", fx = { align = { light = 1 } } },
         { text = "A little green flame never hurt anyone worth worrying about.", next = "BACK", reply = "It hurt my cloak, and my reputation, and very nearly my bench. I'll keep you at arm's length, if you don't mind.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "Then a plain enchantment, honestly made, is what I'll take.", next = "BACK", reply = "A sensible choice, and the old masters would approve. Plain work holds longest.", fx = { align = { order = 1 } } },
         { text = "I want the fire down the blade. Let them see it.", next = "BACK", reply = "Then you'll have it, and you'll have it done properly. Only don't blame me when it singes your sleeve.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Some of the old craft should be found again, for everyone's sake.", next = "BACK", reply = "That's my hope too, and I work at it most evenings. Bring me any old runes you find.", fx = { align = { order = 1 } } },
         { text = "Lost is lost. Make new runes and move on.", next = "BACK", reply = "That's the young way, and maybe it's right. But I'd still like to know what we lost.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Trust is the heart of faith. I'd not trade it for certainty.", next = "BACK", reply = "Then you understand faith better than I understand runes. I'll leave the trust to you.", fx = { align = { light = 1 } } },
         { text = "Certainty is better, Lucan. I'd rather know than hope.", next = "BACK", reply = "Then you'd make a good enchanter. Come by sometime and I'll show you how certainty is made.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "My order's ways are enough. I'll trust the Light alone.", next = "BACK", reply = "I respect that, truly. The Light has no need of my dust, and I'll not pretend otherwise.", fx = { align = { order = 1 } } },
         { text = "I'll use every tool I can to protect the innocent.", next = "BACK", reply = "Then come by at dusk like the others, and I'll put a little shine on your hammer.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "c_default", text = "We take the magic out of one thing and bind it into another. You'll learn to break a glowing trinket into dust, and then to work that dust into a blade or a cloak with a copper rod." } },
       choices = {
         { text = "So you destroy things to make things?", next = "craft2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     craft2 = {
@@ -168,19 +168,19 @@ P:NPC {
       choices = {
         { text = "Old work should be preserved, not broken down.", next = "BACK", reply = "That's my feeling too, though I'm in the minority in this trade. Old work deserves respect.", fx = { align = { order = 1 } } },
         { text = "Better used than gathering dust on a shelf.", next = "BACK", reply = "Perhaps, and I can't argue with the coin. Still, I say a word for the maker before I unmake it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     supply = {
       lines = { { id = "s_default", text = "Much of it, yes, with the help of a few others. When Dalaran fell and Quel'Thalas burned, the old suppliers went with them, and the shops had nowhere else to turn." } },
       choices = {
         { text = "You must have known someone in Dalaran.", next = "dalaran" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dalaran = {
       lines = { { id = "d_default", text = "I studied there for a summer, long ago, and I wrote to an old teacher until the letters stopped coming. I don't speak of it often, and I'll not start today." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {
@@ -224,7 +224,7 @@ P:NPC {
         { text = "Sell cracked rods to the apprentices; they'll blame themselves.", next = "BACK", reply = "And they'd blame Lucan next, and I'll not have his name dragged through that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll be gentle with them, Jessara. Fear isn't respect.", next = "BACK", reply = "Good. They break things when they're frightened, and I'm the one who pays for it.", fx = { align = { order = 1 } } },
         { text = "A little fear keeps them sharp.", next = "BACK", reply = "Sharp, aye, and twitchy, and my shelves can't take it. Gentle, please.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -245,7 +245,7 @@ P:NPC {
       choices = {
         { text = "Moonwell water is sacred. I'll tell him myself.", next = "BACK", reply = "Would you? Good, he might actually listen to you. He never listens to me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everything has a price, Jessara, even moonwell water.", next = "BACK", reply = "Not moonwell water, apparently, and not to us. Lucan will have to live with it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "Remembering the masters keeps the craft honest.", next = "BACK", reply = "Maybe it does, but it doesn't keep the shop open. Somebody has to keep the books.", fx = { align = { order = 1 } } },
         { text = "You're right. The future matters more than old names.", next = "BACK", reply = "Thank you, finally, someone sensible! I'll tell Lucan, and he'll sulk.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "Good. Let the Defias sleep in the dirt.", next = "BACK", reply = "Exactly. They can find their own dust, or sleep in the open like honest bandits.", fx = { align = { honor = 1 } } },
         { text = "Coin's coin. You could sleep on the money.", next = "BACK", reply = "I could, and I'd not sleep at all. No, they'll get none from me.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -272,7 +272,7 @@ P:NPC {
       choices = {
         { text = "I'd rather learn the craft than pay someone else.", next = "BACK", reply = "Good. You'll be one of the clever ones, then, and you'll pay me less.", fx = { align = { order = 1 } } },
         { text = "I'd sooner pay someone to do it for me.", next = "BACK", reply = "Then you'll pay Lucan, and complain to me about it. That's how it usually goes.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -284,7 +284,7 @@ P:NPC {
       choices = {
         { text = "Skill matters more than any trinket. I'll trust my aim.", next = "BACK", reply = "Then you're wiser than most of my customers. Keep your coin.", fx = { align = { order = 1 } } },
         { text = "If it's lucky, I'll take two.", next = "BACK", reply = "Ha! You'll be lucky to find one that works, but I'll sell you two anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -293,7 +293,7 @@ P:NPC {
       choices = {
         { text = "Then the Church keeps faith in small things too.", next = "BACK", reply = "More than I can say for the Mage Quarter. I'll take the Church's coin happily, and they always pay on time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Church has more gold than prayers, it seems.", next = "BACK", reply = "More gold than prayers, maybe, but they pay on time. That's a kind of faith.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "It is, and thank you for seeing it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let him talk. Knowledge shared is never wasted.", next = "BACK", reply = "You say that because you've never heard the whole lecture. Twice.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -344,7 +344,7 @@ P:NPC {
       lines = { { id = "o_default", text = "Most of the Mage Quarter's shops: Stormwind Staves, Duncan's Textiles, Ancient Curios. They've all been sending to us since Dalaran fell, and Lucan won't refuse any of them." } },
       choices = {
         { text = "Is that too much for one shop?", next = "orders2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     orders2 = {
@@ -352,12 +352,12 @@ P:NPC {
       choices = {
         { text = "He's right. The city does need it.", next = "BACK", reply = "It does, and that's what frightens me. One tired man can't hold up a whole city.", fx = { align = { light = 1 } } },
         { text = "He should look after himself first.", next = "BACK", reply = "That's what I keep telling him, and he never listens. Maybe he'll listen to you.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lucan = {
       lines = { { id = "l_default", text = "Someone must, because he never says no. Every apprentice who wanders in thinks they're the next archmage, and he gives each one an hour he hasn't got." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -401,7 +401,7 @@ P:NPC {
         { text = "Sell old lines cheap; the big one'll snap it anyway.", next = "BACK", reply = "Then nobody ever lands the big one, friend, and nobody ever comes back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then fish the canals fairly, Catherine. Leave some for next year.", next = "BACK", reply = "I do, and I always have. My mother fished the same stones before me, and she'd box my ears from the grave if I emptied them.", fx = { align = { order = 1 } } },
         { text = "Fish while they're biting. Next year's not certain.", next = "BACK", reply = "They're not certain, no, but the fish will be. Fish fair, at least.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -422,7 +422,7 @@ P:NPC {
       choices = {
         { text = "Fishing needs limits and seasons, or the canal empties.", next = "BACK", reply = "Arnold says exactly the same thing, which annoys me no end. I'll keep it in mind.", fx = { align = { order = 1 } } },
         { text = "Let everyone fish as they please. The canal will manage.", next = "BACK", reply = "It manages, for now, but Arnold keeps a count, and he's worried. I'd listen to him.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -431,7 +431,7 @@ P:NPC {
       choices = {
         { text = "Patience and method win. I'll learn to sit still.", next = "BACK", reply = "That's the way of it. Sit still, strike last, and you'll catch the clever ones.", fx = { align = { order = 1 } } },
         { text = "Strike first and ask questions later, I say.", next = "BACK", reply = "Then you'll catch nothing but weeds, but I'll sell you the bait all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -440,7 +440,7 @@ P:NPC {
       choices = {
         { text = "The Watch was right to fine him. Rules are rules.", next = "BACK", reply = "They were, and I'd have fined him twice. So would Arnold, mind.", fx = { align = { order = 1 } } },
         { text = "A fine for trying something new seems unfair.", next = "BACK", reply = "Maybe, but you didn't have to chip the barges loose. That mage had it coming.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "I could use a quiet afternoon. Everyone could, now and then.", next = "BACK", reply = "Then you've found the right spot. The canal's as quiet as this city gets, so sit a while.", fx = { align = { order = 1 } } },
         { text = "A warrior should be training, not fishing.", next = "BACK", reply = "Then go and train, and come back when you've earned a quiet afternoon.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -461,7 +461,7 @@ P:NPC {
       choices = {
         { text = "I'll take only what I need from the rivers.", next = "BACK", reply = "Good. The rivers will be kind to you, then, and to the next fisher too.", fx = { align = { honor = 1 } } },
         { text = "I'll fish the river empty if they're biting.", next = "BACK", reply = "Then they'll stop biting, soon enough, and you'll know why. Fish fair.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapriest = {
@@ -470,7 +470,7 @@ P:NPC {
       choices = {
         { text = "There's more to a quiet morning than fish, Catherine.", next = "BACK", reply = "There is, and I'll grant you that much. But the fish still won't bite.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If you're fishing, fish. Pray somewhere else.", next = "BACK", reply = "My thoughts exactly, though I'd never say it to the Bishop's face.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -479,7 +479,7 @@ P:NPC {
       choices = {
         { text = "That's real service, Catherine, whether they thank you or not.", next = "BACK", reply = "Thank you. I'll keep my pole, and the next drunk will thank me, even if the noble won't.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, let the noble swim. He'll learn to watch his step.", next = "BACK", reply = "Ha! Next time, I just might. He'd learn quicker than the soldiers did.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Small fry and old boots, mostly, and the odd fat fish nobody can explain. The children say there are crocolisks down there, but I've fished these canals for years and never seen so much as a tail." } },
       choices = {
         { text = "Are you sure there aren't?", next = "canals2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     canals2 = {
@@ -530,12 +530,12 @@ P:NPC {
       choices = {
         { text = "Better to tell them the truth.", next = "BACK", reply = "Maybe so, but the truth gets children drowned. I'll keep my story.", fx = { align = { honor = 1 } } },
         { text = "A useful story never hurt anyone.", next = "BACK", reply = "That's my view too. Every child who's frightened of the canal crocolisks is a child who doesn't fall in the canal.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     best = {
       lines = { { id = "b_default", text = "A longjaw mud snapper out of Crystal Lake, big as my arm, and Arnold still says it was smaller. He was there, so I suppose he'd know, but he's wrong." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {
@@ -579,7 +579,7 @@ P:NPC {
         { text = "Sell everyone the same size and say it'll stretch.", next = "BACK", reply = "It won't, friend, and they'll be back with complaints and wet hems.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A proper fit is worth paying for. Thank you, Lisbeth.", next = "BACK", reply = "You're welcome, dear. Come back in a week and I'll have it ready.", fx = { align = { honor = 1 } } },
         { text = "I'll make do. Fancy clothes don't fight.", next = "BACK", reply = "They don't, but they'll keep you warmer while you do. Suit yourself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -599,7 +599,7 @@ P:NPC {
       choices = {
         { text = "Then sew me something sturdy. A druid must suit the place.", next = "BACK", reply = "That's the spirit, dear. I'll make you something that'll survive a canal and a forest both.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my loose hems. Snags are better than stiff cloth.", next = "BACK", reply = "Then you'll be back within a week with torn hems, dear, and I'll sew them for you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -608,7 +608,7 @@ P:NPC {
       choices = {
         { text = "I'll wear my scorch marks honestly. They're earned.", next = "BACK", reply = "Good for you, dear. A scorched robe shows you've been working.", fx = { align = { honor = 1 } } },
         { text = "I'll take whichever one hides the scorching best.", next = "BACK", reply = "Then I'll make it look better scorched, dear, which is my particular gift.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -620,7 +620,7 @@ P:NPC {
       choices = {
         { text = "Say the prayer, Lisbeth. I could probably use it.", next = "BACK", reply = "Then I'll say it twice, dear, and you can have the second one free.", fx = { align = { light = 1 } } },
         { text = "Keep your prayers. I didn't come here for those.", next = "BACK", reply = "Fair enough, dear. You'll have one anyway, after you leave.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -629,7 +629,7 @@ P:NPC {
       choices = {
         { text = "A well-made shirt is worth its price. I'll take one.", next = "BACK", reply = "There's a sensible soldier. Rema will be pleased.", fx = { align = { order = 1 } } },
         { text = "A soldier should learn to bear a little chafing.", next = "BACK", reply = "So they all say, dear, and then they come back from the march with blisters and beg me for padding. Take one now.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -641,7 +641,7 @@ P:NPC {
       choices = {
         { text = "Quiet clothes make for a quiet hunt.", next = "BACK", reply = "Exactly so. I've lined that cloak with felt so it won't so much as whisper in Elwynn's brush.", fx = { align = { order = 1 } } },
         { text = "I wear what I like. The deer can deal with it.", next = "BACK", reply = "The deer will deal with it by running, dear. Do as you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -650,7 +650,7 @@ P:NPC {
       choices = {
         { text = "Humility matters more than a good fit, Lisbeth.", next = "BACK", reply = "Humility is fine, dear, but a robe that trips you on the Cathedral steps isn't very holy.", fx = { align = { light = 1 } } },
         { text = "A healer should look the part. Fit me properly.", next = "BACK", reply = "Good. Now stand still, arms out, and let me measure you properly.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
@@ -659,7 +659,7 @@ P:NPC {
       choices = {
         { text = "The colours should hold. They stand for something.", next = "BACK", reply = "Then yours will hold longer than you do, dear, and that's a promise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's only cloth, Lisbeth. Nobody looks at a hem.", next = "BACK", reply = "They look, dear, believe me, they always look. Let me make yours worth looking at.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -702,7 +702,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because the roads aren't safe from here to Westfall, and even the clerks want a padded vest under their coats. Rema thinks the nobles know something they're not telling us, and I'm starting to agree." } },
       choices = {
         { text = "What do you think they know?", next = "armour2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     armour2 = {
@@ -710,12 +710,12 @@ P:NPC {
       choices = {
         { text = "Trust the regent, because he'll keep us safe.", next = "BACK", reply = "I hope he will, dear, I truly do. He's the best we've got.", fx = { align = { order = 1 } } },
         { text = "If the nobles hide things, people should demand answers.", next = "BACK", reply = "Maybe they should, dear, but I sell clothes. I'll leave the demanding to braver folk.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     canal = {
       lines = { { id = "c_default", text = "Damp, always, and the cloth hates it, so I keep everything on the top racks. But you see the whole city pass by on the bridges, and I wouldn't trade it for a dry shop anywhere else." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {

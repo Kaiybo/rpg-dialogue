@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "w5_rebuild_l", text = "The drying racks. Kaya used to hang the hides with me in the mornings, and she sang to them. If I build the racks first, then when she comes home there will be something here that is as it was, and she can sing again." } },
       choices = {
         { text = "And if the Grimtotem come back?", next = "w5_rebuild2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_rebuild2 = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Rebuild. The land is yours, and they won't take it again.", next = "BACK", reply = "Thank you. It helps to hear someone say it as if it were simple.", fx = { align = { honor = 1 } } },
         { text = "Leave this place. Your life matters more than racks.", next = "BACK", reply = "Perhaps it does. But the racks are where Kaya will look for me first.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     attack = {
@@ -87,7 +87,7 @@ P:NPC {
     },
     why = {
       lines = { { id = "w_default", text = "I have asked the ashes that every day, and they do not answer. We sat on the road between Stonetalon and the Barrens, and I think the Grimtotem simply wanted that road to belong to no one but themselves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     grimtotem = {
       lines = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Then she may still be alive.", next = "hope" },
         { text = "I know snares. Did she learn them well?", next = "snares", when = { class = "HUNTER" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hope = {

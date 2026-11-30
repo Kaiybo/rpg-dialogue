@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "Couldn't you have warned him?", next = "w3_warn" },
         { text = "At least they didn't hurt him.", next = "BACK", reply = "No, they don't hurt. That's rather the problem with the Forsaken, as a physician sees it; nothing tells us when to come in." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_warn = {
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "They died in the plague, every one, and I tried every cure in my books and a few I invented. None of them worked, and I've kept the notes, because a failed cure still teaches you what the sickness wants." } },
       choices = {
         { text = "I'd guess you still look for a cure.", next = "patients_cure" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     patients_cure = {
@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Potions, mostly, of the ordinary sort, for the Deathguard and the city. What Master Apothecary Faranell does in the back rooms is his business, and I've found it healthy not to ask." } },
       choices = {
         { text = "And what happens in those back rooms?", next = "society_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     society_back = {
@@ -102,25 +102,25 @@ P:NPC {
       lines = { { id = "jo_default", text = "When I woke, the Society asked for anyone who could read a label and hold a flask steady, and I could do both. Master Apothecary Faranell interviewed me himself, and he asked me exactly one question." } },
       choices = {
         { text = "What was the question?", next = "join_faranell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     join_faranell = {
       lines = { { id = "jf_default", text = "Whether I could watch a man die without looking away. I told him I'd watched four hundred, and that I'd never once looked away, because they deserved a witness, and he wrote something down and said I'd do." } },
       choices = {
         { text = "That's a grim thing to be hired for.", next = "join_grim" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     join_grim = {
       lines = { { id = "jg_default", text = "It's a grim city, and a grim Society, and I'm a grim sort of doctor these days. Still, I teach the young ones to measure properly and wash their glassware, and I like to think that saves someone somewhere, even if I never learn who." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     flask = {
       lines = { { id = "fl_default", text = "A tonic for the Deathguard, to slow the rot in their joints so they can march to Brill and back without dropping a finger on the road. It moves a little on its own, which I'm told is a sign it's working, and which I choose to believe." } },
       choices = {
         { text = "Does it work on all the Forsaken?", next = "flask_works" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flask_works = {
@@ -128,17 +128,17 @@ P:NPC {
         { id = "fw_default", text = "On most, for a while, and then the body forgets the dose and the rot goes on as it likes. The dead are poor patients, I'm afraid, since none of us ever quite heals." },
         { id = "fw_undead", when = { race = "Scourge" }, text = "On most of us, for a while, and you'll have felt your own joints stiffen on a long march, I expect. Come back when your knees start grinding, and I'll measure you a dose for the price of the ingredients." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     living = {
       lines = { { id = "lv_default", text = "Of course, and better than it helps us, since a living body wants to heal and only needs a push. Your Horde's healing potions are brewed in this very room by people who can't drink them, which I think is a rather fine joke, if a quiet one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     lesson = {
       lines = { { id = "le_default", text = "Stir with the hand you write with, and never with the hand you eat with, which is why you've that burn on your thumb. After that, label everything, because the second worst thing in alchemy is an explosion and the worst is a mystery." } },
       choices = {
         { text = "Precision first, then. I'll remember it.", next = "BACK", fx = { affinity = 1, trait = { careful = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "Do you still remember her poultices?", next = "w3_poultice" },
         { text = "She sounds like the heart of the village.", next = "BACK", reply = "She was, and she'd have hated hearing it said, so I'll say it for her now she can't stop me." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_poultice = {
@@ -227,19 +227,19 @@ P:NPC {
       choices = {
         { text = "Keep singing, Martha. It's clearly working.", next = "BACK", reply = "I shall, and I'll sing a little louder now that someone's on my side. It's the only green thing in the Undercity.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants don't care about songs, Martha.", next = "BACK", reply = "Perhaps not, but they care about light, and my song lasts longer than the noon hour. Leave me my silly habit.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     farm = {
       lines = { { id = "fa_default", text = "It's still there, out past Brill, but the Scarlets burned the barn and the field's gone to weeds. I walked out to see it once, and I don't think I'll go again." } },
       choices = {
         { text = "Why not?", next = "farm_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     farm_why = {
       lines = { { id = "fw_default", text = "Because the weeds were doing beautifully, and I couldn't decide whether to be glad or heartbroken. That's no way to feel about a place you loved." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     herbs = {
       lines = {
@@ -248,14 +248,14 @@ P:NPC {
       },
       choices = {
         { text = "Why does it all come up grey?", next = "herbs_rot" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     herbs_rot = {
       lines = { { id = "hr_default", fx = { learn = { "scourge" } }, text = "The plague got into the soil when the Scourge came through, and the soil remembers, just as we do. My mother used to say the land heals slower than people, and I used to think she meant it kindly." } },
       choices = {
         { text = "Who buys your herbs now?", next = "herbs_society" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     herbs_society = {
@@ -264,33 +264,33 @@ P:NPC {
       choices = {
         { text = "You should ask what they're making with it.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "Better not to know, Martha. Take the coin.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     husband = {
       lines = { { id = "hu_default", text = "Thomas, dearie, a farmer with a great many questions and very few answers, and he'd have liked you. He took sick the same week as the cows, and he didn't wake up again afterward, the way I did." } },
       choices = {
         { text = "Have you looked for him among the Forsaken?", next = "husband_look" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     husband_look = {
       lines = { { id = "hl_default", text = "Every face in the city, for a whole year, and then I asked Bauhaus to look in his census, and Thomas wasn't in it. I've decided that means he's resting properly, and I'll thank you not to tell me otherwise." } },
       choices = {
         { text = "Then he's at peace, Martha.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     living = {
       lines = { { id = "li_default", text = "Oh, very little, dear, since you've hands that can feel the soil warm up in the morning, and I'd give anything for that. But I can tell you where the herbs hide in Tirisfal, and in return you can tell me what the sun feels like on the Barrens, because I've quite forgotten." } },
       choices = {
         { text = "Hot, Martha. Hot and endless and golden.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid = {
       lines = { { id = "dr_default", text = "Do you think so? Oh, you've made my evening, truly, because nobody down here can tell a happy plant from a sulking one. I'll tell the apothecaries a druid said so, and they can laugh at that if they like." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 

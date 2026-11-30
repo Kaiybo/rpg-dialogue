@@ -87,12 +87,12 @@ P:NPC {
       lines = { { id = "i_default", text = "Fishermen who've had a bad day, refugees who've had a bad year, and soldiers who've had a bad war. Brianna pours, and I make sure nobody goes through the window." } },
       choices = {
         { text = "Who goes through the window most?", next = "window" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     window = {
       lines = { { id = "w_default", text = "The same three men every week, and they always apologise to Brianna in the morning. She's patient, which is more than I am." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     barricades = {
       lines = { { id = "b_default", text = "The Marshal wants the experienced hands up there, and I've only been in the watch two years. I'll get there, mark me, but for now it's the inn and the drunks." } },
@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Then the watch should push them back into the hills.", next = "BACK", reply = "With what men? Talk to the Marshal; he'll tell you how many we've got.", fx = { align = { order = -1 } } },
         { text = "Hold the town. The town's what matters.", next = "BACK", reply = "That's what the Magistrate says, and I'll do it. But the farms will be gone by spring.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     inside = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "Why aren't you to mind Wiley?", next = "wiley" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     wiley = {
@@ -121,7 +121,7 @@ P:NPC {
         { id = "wiley_1", text = "Because the Marshal says he's useful, and that what he's useful for isn't my business. He's polite to me on the stairs, and I count the spoons after he's passed, and so far we've both been satisfied." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     twoyears = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "twoyears_1", text = "No, it isn't, and Guard Howe never tires of saying so. But I've broken up more fights in two years than he saw in his first ten, and a gnoll at least doesn't cry on you afterwards." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fought = {
@@ -253,12 +253,12 @@ P:NPC {
       lines = { { id = "s_default", text = "Half the families have gone north to Stormwind, or west to Darkshire, since the orcs burned the bridge. The rest stay because they've nowhere else to go, or they're too stubborn to leave." } },
       choices = {
         { text = "Which are you?", next = "which" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     which = {
       lines = { { id = "w_default", text = "Both, I suppose. My family's been here since before there was a bridge to burn, and I'll not be the one who leaves." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     work = {
       lines = { { id = "wk_default", text = "Marshal Marris for the gnolls, Magistrate Solomon for the orcs, and Foreman Oslow if you can swim. There's no shortage of work in Lakeshire, only of hands to do it.", fx = { learn = { "everstill_bridge" } } } },
@@ -270,7 +270,7 @@ P:NPC {
       choices = {
         { text = "Then thank you for walking them.", next = "BACK", reply = "You're welcome, {class}. It's good to hear that, now and again.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A town that can't defend itself should be abandoned.", next = "BACK", reply = "Then you'll not be welcome here long. Good day to you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     families = {
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the Magistrate stay?", next = "solomon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     solomon = {
@@ -287,7 +287,7 @@ P:NPC {
         { id = "solomon_1", text = "He says a town that loses its magistrate has already started packing. I think it's simpler than that, and he can't bear to leave the place worse than he found it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     rooftops = {
@@ -295,7 +295,7 @@ P:NPC {
         { id = "rooftops_1", text = "You saw that. A Blackrock scout came in over the smithy roof last year and was through three gardens before anyone shouted. Since then I've walked with my chin up, and Bailiff Conacher laughs at me for it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     thinned = {
@@ -303,7 +303,7 @@ P:NPC {
         { id = "thinned_1", text = "So the Marshal said, and I walked my round that night without once reaching for my sword. It won't last, {class}, since there are always more of them at Stonewatch, but Lakeshire slept, and that was your doing." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     e3_east = {
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "h_honest", text = "Honest folk look at the town, and the rest look at me. It isn't always true, but it's true often enough to keep me watching." } },
       choices = {
         { text = "And which am I?", next = "me" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     me = {
@@ -428,7 +428,7 @@ P:NPC {
     },
     travellers = {
       lines = { { id = "t_default", text = "More than you'd think, with the bridge half built. Soldiers coming to fight the orcs, refugees going the other way, and adventurers who never seem to stop moving." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hills = {
       big = true,
@@ -436,7 +436,7 @@ P:NPC {
       choices = {
         { text = "Fair. Every man to his post.", next = "BACK", reply = "Now you understand the watch.", fx = { align = { order = 1 } } },
         { text = "A good guard goes where he's needed.", next = "BACK", reply = "And leaves the bridge open behind him. No, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     others = {
@@ -445,7 +445,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Ashlock see what you see?", next = "sees" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sees = {
@@ -453,7 +453,7 @@ P:NPC {
         { id = "sees_1", text = "He sees the people and I see what they carry, and we compare in the evening. He'll tell you a man looked tired, and I'll tell you he had a sword under his cloak, and the two of us make up one decent watchman." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     riders = {
@@ -461,7 +461,7 @@ P:NPC {
         { id = "riders_1", text = "Dispatches for the Marshal, mostly, and now and then a face from Stormwind that goes straight to the town hall and comes out looking grim. Ariena Stormfeather says the birds are flown harder this year than last." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     keys = {
@@ -584,16 +584,16 @@ P:NPC {
       lines = { { id = "b_default", text = "Slow, with the gnolls stealing the iron and the rains coming. But it's coming, stone by stone, and it'll be a good bridge when it's done.", fx = { learn = { "everstill_bridge" } } } },
       choices = {
         { text = "Who's stealing the iron?", next = "iron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     iron = {
       lines = { { id = "i_default", text = "Gnolls, from the camps north of the lake. Oslow wants it back, and he's asking anyone who'll listen." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     oslow = {
       lines = { { id = "o_default", text = "He's hard but fair, and he knows every stone in that bridge, and he'll not have a crooked one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     burn = {
       big = true,
@@ -601,7 +601,7 @@ P:NPC {
       choices = {
         { text = "That's a good answer. Keep building.", next = "BACK", reply = "I will.", fx = { align = { light = 1 } } },
         { text = "Then you're wasting your time.", next = "BACK", reply = "It's my time to waste.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     show = {
@@ -610,7 +610,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes a joint like that?", next = "joint" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     joint = {
@@ -618,7 +618,7 @@ P:NPC {
         { id = "joint_1", text = "Patience, and a foreman who makes you lift it out and set it again when it's a hair off. I cursed Oslow for that the first month, and I've not cursed him since the spring flood went by and nothing moved." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crew = {
@@ -627,7 +627,7 @@ P:NPC {
         { id = "crew_2", when = { origin = "human_stonemason_child" }, text = "Dmitri, Jess, Trent, Matthew and me. Five men, where the old Stonemasons' Guild would have sent fifty, and I'll not say a word against the guild in front of one of its children." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     stone = {
@@ -635,7 +635,7 @@ P:NPC {
         { id = "stone_1", text = "The quarry by Stonewatch, once, which the orcs sit on now. So we pull what we can from the old bridge out of the lake bed, and every block we raise is one we don't have to cut." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     e3_trent = {
@@ -749,16 +749,16 @@ P:NPC {
       lines = { { id = "r_default", text = "Soon, a week or two at most, and then the lake rises and we stop work until spring. Oslow wants the main span up before then, and I'll be surprised if we make it." } },
       choices = {
         { text = "How can I help you make it?", next = "help" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     help = {
       lines = { { id = "h_help", text = "Get the iron back from the gnolls, and Oslow's tools back from the lake. Those two things, and we might just do it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     fail = {
       lines = { { id = "f_default", text = "Then the stones slip, and the bridge comes down, and somebody's under it. That's why I watch the sky." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     worry = {
       big = true,
@@ -766,7 +766,7 @@ P:NPC {
       choices = {
         { text = "Then worry on. It keeps the bridge standing.", next = "BACK", reply = "I will. Thank you.", fx = { align = { order = 1 } } },
         { text = "Sometimes you've got to take the risk.", next = "BACK", reply = "Not with mortar, you don't.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mix = {
@@ -775,7 +775,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you burn the lime?", next = "lime" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lime = {
@@ -783,7 +783,7 @@ P:NPC {
         { id = "lime_1", text = "In a kiln behind the smithy, which Verner Osgood lets me use when his forge is cold. He complains about the smell and I complain about his coal, and the bridge gets built anyway." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wrong = {
@@ -791,7 +791,7 @@ P:NPC {
         { id = "wrong_1", text = "Once, in the summer. I swore it would rain and we lost a day under canvas for nothing, and Dmitri's not let me forget it. But I've been right eleven times, and nobody keeps count of those but me." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     sway = {
@@ -799,7 +799,7 @@ P:NPC {
         { id = "sway_1", text = "Have you, now? Then keep it dry over Lake Everstill for a fortnight and I'll name the keystone after you. No, don't tell me it doesn't work that way; let me have the thought a while longer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     e3_canvas = {
@@ -923,7 +923,7 @@ P:NPC {
       },
       choices = {
         { text = "You guarded the big bridge too?", next = "bigbridge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     bigbridge = {
@@ -931,7 +931,7 @@ P:NPC {
         { id = "bigbridge_1", text = "For six years. I was on the town end the night it went, and there was nothing on the far side to guard by morning. Foreman Oslow's crew are putting it back, and I've asked for my old post when they're done.", fx = { learn = { "everstill_bridge" } } },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wife = {
@@ -939,7 +939,7 @@ P:NPC {
         { id = "wife_1", text = "Lindsay, yes. She can see the bridge from her counter, which she says is a comfort, and which means I can't so much as loosen my collar. She's the reason half this town has thread and flint, and the reason I've never caught a chill." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     small = {
@@ -950,7 +950,7 @@ P:NPC {
       choices = {
         { text = "Then it's the most important post in Lakeshire.", next = "BACK", reply = "I wouldn't go that far in front of the Marshal, but I'm glad somebody sees it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "If it matters that much, two guards aren't enough. You're a gesture.", next = "BACK", reply = "We may be. A gesture's still what you've got when the soldiers are elsewhere.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gryphons = {
@@ -958,7 +958,7 @@ P:NPC {
         { id = "gryphons_1", text = "They've got used to me, and I to them. Ariena Stormfeather says they know my step, and that the big grey one watches for me, though I think he's watching for the fish in my dinner pail." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     keeshan = {
@@ -966,7 +966,7 @@ P:NPC {
         { id = "keeshan_1", text = "Then you're going up toward Render's Camp, and I'm sorry for it. Keeshan crossed this bridge with his company in the spring, and I've watched the road for him every day since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     roost = {
@@ -975,7 +975,7 @@ P:NPC {
         { id = "roost_2", when = { questActive = TODO_QUEST("Messenger to Westfall") }, text = "The Marshal's couriers and the Magistrate's letters, and I see you're carrying one of those yourself. Ariena will have a bird ready, because she always does for that seal." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     e3_scarf = {
@@ -1100,7 +1100,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the coal?", next = "coal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     coal = {
@@ -1108,7 +1108,7 @@ P:NPC {
         { id = "coal_1", text = "Gnolls had the wagon on the north road, and they've no more use for coal than for the iron they take off the bridge crew. I'm told they threw it at each other, which I'd pay to have seen if I hadn't already paid for the coal." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     customers = {
@@ -1116,7 +1116,7 @@ P:NPC {
         { id = "customers_1", text = "Verner Osgood, who buys flux by the sack, and Kimberly Hiett for her fletching thread, and Crystal Boughman, who goes through salt and spice as if the war depended on her stew. Franklin Hamar at the inn sells the finer cloth, and we send each other customers." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     prices = {
@@ -1127,7 +1127,7 @@ P:NPC {
       choices = {
         { text = "That's fair. You're keeping the trades alive here.", next = "BACK", reply = "Thank you. I'd rather be thought honest than cheap.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Everyone has a reason. The poor still pay it.", next = "BACK", reply = "They do, and I know every one of them by name. I've not found the answer.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     work = {
@@ -1135,7 +1135,7 @@ P:NPC {
         { id = "work_1", text = "More than there are hands for. The guard needs cloaks and the soldiers need straps mended, and everyone's boots are a year past saving. Ask Dorin Songblade what the armoury's short of, and bring a long list." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bridge = {
@@ -1143,7 +1143,7 @@ P:NPC {
         { id = "bridge_1", text = "So I hear, and Oslow's crew bought me out of rope the same day. When that bridge opens, a wagon will get here from Stormwind in two days, and I'll cut every price on this stall and sleep for a week." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     crafts = {
@@ -1152,7 +1152,7 @@ P:NPC {
         { id = "crafts_2", when = { profession = "Blacksmithing" }, text = "Every one. You'll want to know Verner Osgood, who has the only working forge east of Goldshire and will lend you the anvil if you admire his hammer first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     e3_gryphon = {
@@ -1276,7 +1276,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you and Gloria get on?", next = "gloria" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gloria = {
@@ -1284,7 +1284,7 @@ P:NPC {
         { id = "gloria_1", text = "Famously, so long as her spices stay on her side. I had a bolt of white linen that smelled of pepper for a month, and she had a customer who found a button in the salt, so we've drawn a line down the hearthstone." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wear = {
@@ -1292,7 +1292,7 @@ P:NPC {
         { id = "wear_1", text = "Wool, and grey or brown wool at that, cut to be mended and not to be looked at. The guard's cloaks are patched until there's more patch than cloak, and I supply the patches at cost, since I'd sooner see them warm." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wasted = {
@@ -1303,7 +1303,7 @@ P:NPC {
       choices = {
         { text = "You're right. Dignity matters most when times are hard.", next = "BACK", reply = "Just so! And it costs less than people think, at my prices.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Vanity doesn't stop gnolls. Sell them armour instead.", next = "BACK", reply = "Dorin sells the armour, friend. I sell what's worn under it, and you'd miss that sooner.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     make = {
@@ -1311,7 +1311,7 @@ P:NPC {
         { id = "make_1", text = "Cloaks, and lined ones. The guard on the hill roads would bless your name, and Marshal Marris has been asking Stormwind for winter kit since last winter. Make them plain and make them thick, and nobody here will care about the stitching." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     size = {
@@ -1319,7 +1319,7 @@ P:NPC {
         { id = "size_1", text = "Thread comes in one size, I'm happy to say, and cloth cuts as small as you like. I once fitted a gnomish engineer who wanted eleven pockets, and I've been rather proud of that coat ever since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     overhear = {
@@ -1328,7 +1328,7 @@ P:NPC {
         { id = "overhear_2", when = { questActive = TODO_QUEST("Missing In Action") }, text = "More than I'd choose to, and this week it's all Corporal Keeshan. The soldiers say he'd not have been taken without leaving a great many orcs behind him, and they say it into their cups." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     e3_gentleman = {
@@ -1452,7 +1452,7 @@ P:NPC {
       },
       choices = {
         { text = "Who wins?", next = "wins" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     wins = {
@@ -1460,7 +1460,7 @@ P:NPC {
         { id = "wins_1", text = "Whoever's cooking, dear. When he roasts, it's plain, and when I do, it's seasoned, and the family eats both and says nothing, which is the only sensible course with Femmels." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     eat = {
@@ -1468,7 +1468,7 @@ P:NPC {
         { id = "eat_1", text = "Fish from the lake, when the murlocs let the boats out, and boar and condor from the hills, when the gnolls let the hunters back. Flour comes by gryphon, so bread's dear, and I've taught half the town to stretch it with ground acorns." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     rations = {
@@ -1479,7 +1479,7 @@ P:NPC {
       choices = {
         { text = "A good meal is worth a day's rest to a soldier.", next = "BACK", reply = "There, now. I knew you had sense under that armour.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Comforts make soldiers soft. Let them eat biscuit.", next = "BACK", reply = "Then you can have the biscuit, and I'll keep my pepper for those who've earned it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     cooking = {
@@ -1487,7 +1487,7 @@ P:NPC {
         { id = "cooking_1", text = "The big condors, for a start, and the tough old boars, which want long stewing. And if you've the stomach for it, the spiders up by the foothills, whose legs fry up better than you'd ever believe." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     goulash = {
@@ -1495,7 +1495,7 @@ P:NPC {
         { id = "goulash_1", text = "So that was you! She fed the whole guardhouse on it, and Marshal Marris had two bowls, which I've never seen him do. I supplied the paprika, mind, so we'll call it a shared victory." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kitchen = {
@@ -1504,7 +1504,7 @@ P:NPC {
         { id = "kitchen_2", when = { questActive = TODO_QUEST("Redridge Goulash") }, text = "She's a fine cook, and she's sent you out for goulash makings, I hear. Get the condor meat fresh, dear, and don't let anyone tell you the spider part is optional." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     e3_thin = {
@@ -1628,7 +1628,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't it dangerous, out there?", next = "danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     danger = {
@@ -1636,7 +1636,7 @@ P:NPC {
         { id = "danger_1", text = "It is, with the Blackrock orcs holding the valley beyond her. But she's skinned things bigger than an orc, and she says they've only troubled her the once and didn't trouble her twice." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hides = {
@@ -1644,7 +1644,7 @@ P:NPC {
         { id = "hides_1", text = "Boar, mostly, thick and good for boots, and condor skin if you want something light. The big black worgs the orcs keep have a fine heavy pelt, though you'll have a disagreement with the owner first." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     grim = {
@@ -1655,7 +1655,7 @@ P:NPC {
       choices = {
         { text = "Using the whole animal is a kind of respect.", next = "BACK", reply = "That's what Wilma says, in nearly those words. You'd get on with her.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It's still a trade built on killing.", next = "BACK", reply = "So is a butcher's, friend, and a soldier's. I only make the boots.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     making = {
@@ -1663,7 +1663,7 @@ P:NPC {
         { id = "making_1", text = "Boots first, since every pair in Lakeshire's worn through, and then belts and straps for the guard. Dorin Songblade will buy good strapping without haggling, which from Dorin is high praise." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hunters = {
@@ -1671,7 +1671,7 @@ P:NPC {
         { id = "hunters_1", text = "The few who still go into the hills, yes, and they come back with fewer hides and longer stories each month. The gnolls have taken to skinning what they kill themselves, and badly, which offends me nearly as much as the killing." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     damp = {
@@ -1680,7 +1680,7 @@ P:NPC {
         { id = "damp_2", when = { profession = "Leatherworking" }, text = "The way you already know, with salt and smoke, and by never trusting a damp morning. I rub the finished pieces with boar tallow besides, which the Stormwind guild would turn its nose up at, and which works." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     e3_smell = {

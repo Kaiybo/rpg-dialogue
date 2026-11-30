@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "And what do you do about it?", next = "job_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     job_how = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Kindness first. Frightened men break faster.", next = "BACK", reply = "That's my thinking, and I've seen it borne out more nights than I can count. A man who knows somebody's on his side holds a gate longer.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A firm hand. Soft treatment makes soft soldiers.", next = "BACK", reply = "You'd get on with half the officers in Stormwind, then. I'll keep my cask and my kind words, and we'll see whose men are still standing in spring.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lads = {
@@ -87,14 +87,14 @@ P:NPC {
       choices = {
         { text = "Then I'll lend a hand outside.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "Gnolls and Defias both? Which is worse?", next = "lads_enemy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lads_enemy = {
       lines = { { id = "le_default", text = "The gnolls are worse for the farms, friend, because they come in packs and take whatever's loose. The Defias are worse for the lads, because half of them used to be honest stonemasons, and it's a hard thing to fight a man you might have bought a drink for." } },
       choices = {
         { text = "Did you know any of them?", next = "lads_mason" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
     lads_mason = {
@@ -104,46 +104,46 @@ P:NPC {
           reply = "So can I, friend, on the quiet nights. Doesn't make them any less dangerous on the road." },
         { text = "Cheated or not, they're outlaws now. They hang.", next = "BACK", fx = { align = { order = 1 } },
           reply = "That's the law, and I'm a sergeant of it. I just hope I'm not the one who has to watch." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rainer = {
       lines = { { id = "ra_default", text = "Rainer's a good man who's been given too much ground and too few men, so he writes reports instead of sleeping. He'll never say thank you, but he signs my requests for extra rations without reading them, which is the same thing in a deputy." } },
       choices = {
         { text = "Does Stormwind ever answer his reports?", next = "ra_reports" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ra_reports = {
       lines = { { id = "rr_default", text = "Stormwind answers with more forms, friend, and the odd recruit who's never held a sword. The lads joke that the reports go straight into Lady Prestor's fireplace, though I'd never say that where the Marshal could hear." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "stormwind_guard" } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "stormwind_guard" } } } },
     },
     cask = {
       lines = { { id = "ca_default", text = "Elwynn cider, mostly, pressed from orchards just down the road, and a little Thunder Ale that comes from Ironforge by way of the Goldshire inn. The cider's for the lads, and the Thunder Ale's for the days the lads have earned it." } },
       choices = {
         { text = "And the apples? Something about an apple business?", next = "apple" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     apple = {
       lines = { { id = "ap_default", text = "Ha, you've heard about that. It's a small thing, friend, a treat for the lads that I need a willing pair of legs for, and small things are half of what keeps a garrison going. Ask me properly and I'll tell you what I need." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "I keep the Thunder Ale for exactly your sort, friend, because a dwarf who's handed cider looks at you like you've insulted his mother. Don't tell the lads, but you'll get the good cask." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     prayers = {
       lines = { { id = "pr_default", text = "More than they'd admit, {class}. They come to me because I'm here and the chapel in Goldshire's a walk, and I do my best, but I'm a sergeant with a cask, not a priest. If you've a blessing to spare for the lads, they'd be glad of it." } },
       choices = {
         { text = "I'll say a word for them before I go.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } },
           reply = "Thank you. I'll let them think it was my idea; it's good for my reputation." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     young = {
       lines = { { id = "yo_default", text = "So have I, friend, and some of them have lied about their age to me with their mothers' letters still in their pockets. I pour them milk with a splash of cider and call it a soldier's drink, and I watch them twice as closely as the rest." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
   },
 

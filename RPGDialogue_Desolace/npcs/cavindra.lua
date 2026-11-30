@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "Can he be saved?", next = "celebras_saved" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     celebras_saved = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "And if there isn't another way?", next = "celebras_choice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     celebras_choice = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "I'll bring him back to you, whatever it takes.", next = "BACK", reply = "Would you? Then I'll wait here, and I'll keep my roots in the ground until you come back with him.", fx = { align = { honor = 1 } } },
         { text = "If he's too far gone, I'll end it quickly.", next = "BACK", reply = "I hate that you said it, and I think you're right, so please, if it comes to that, be gentle.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "What did he say to you?", next = "vy_said" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     vy_said = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Then I'll make him eat every word.", next = "BACK", reply = "Yes, please, and make him choke on them, and then come back and tell me how it sounded.", fx = { align = { light = -1 } } },
         { text = "He's a liar. Don't give his words a home.", next = "BACK", reply = "I'm trying, I really am, but they keep coming back at night, louder each time I close my eyes.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "Your sisters are still inside?", next = "escape_sisters" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     escape_sisters = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Running was the right choice. You warned us.", next = "escape_shame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     escape_shame = {
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Your father would be proud you survived.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "Who or what is Noxxion?", next = "noxxion" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     noxxion = {
@@ -171,7 +171,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring the rod back.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "The centaur killed their own father?", next = "zaetar_kin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     zaetar_kin = {
@@ -192,7 +192,7 @@ P:NPC {
       choices = {
         { text = "They're your kin. They deserve a chance.", next = "BACK", reply = "Thank you, I've always thought so, though it's not a popular opinion among the keepers.", fx = { align = { order = -1 } } },
         { text = "Kin or not, they must answer for it.", next = "BACK", reply = "Perhaps they must, but I'm not sure who would judge them, or whether the judge would be any better.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dream = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll listen for you, while I'm within.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     remulos = {
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Free Celebras first. Then there's better news to carry.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

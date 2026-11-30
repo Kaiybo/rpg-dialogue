@@ -338,7 +338,7 @@ P:NPC {
         { text = "A coin for a story, then.", next = "stories" },
         { text = "Your turn. Ask me something.", next = "asks" },
         { text = "What will you spend it on, really?", next = "coin_spend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     coin_spend = {
@@ -353,7 +353,7 @@ P:NPC {
       choices = {
         { text = "I'd wager the nobles give the least of all.", next = "coin_nobles" },
         { text = "And adventurers like me?", next = "coin_adv" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     coin_nobles = {
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "Goose fat? On armour?", next = "lv_shine2" },
         { text = "Who's your best customer?", next = "lv_shine_cust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lv_shine2 = {
@@ -483,7 +483,7 @@ P:NPC {
       choices = {
         { text = "Pride won't keep you warm. Take the bed.", next = "BACK", reply = "You're probably right, and my back agrees with you. It's only that the sermon's long, and the Light makes me feel very small.", fx = { align = { order = 1 } } },
         { text = "A man should choose his own roof. I understand.", next = "BACK", reply = "Thank you, friend, that's a kindness most don't spare. The canal arches aren't much, but they don't ask me to repent.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lv_guards = {
@@ -494,7 +494,7 @@ P:NPC {
       choices = {
         { text = "Do they ever arrest you?", next = "lv_stockade" },
         { text = "The guards have a job to do. Respect it.", next = "lv_guards_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lv_guards_stance = {
@@ -509,7 +509,7 @@ P:NPC {
       lines = { { id = "lsk_default", text = "Once, for the loaf, and one night in there was enough to cure me of thieving for good. That was before the riots, mind; I hear it's worse now, with Thredd's lot running the inside and the Warden pretending they don't." } },
       choices = {
         { text = "What riots?", next = "n_stockade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lv_work = {
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "Give way to every threat and you'll lose everything.", next = "BACK", reply = "You're likely right, and I've lost a farm and a lantern to prove it. Perhaps I'll stand my ground next time, friend, if the kobold's small.", fx = { align = { honor = 1 } } },
         { text = "Sometimes the lantern's not worth the fight. You were wise.", next = "BACK", reply = "Thank you, friend! You're the first to say so, and it's the best review that story's ever had.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "kobolds" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "kobolds" } } },
       },
     },
     s_murloc = {
@@ -648,7 +648,7 @@ P:NPC {
       choices = {
         { text = "Do you ever bid on anything?", next = "d_auction2" },
         { text = "They earn their fee. Someone has to keep it honest.", next = "d_auction_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d_auction2 = {
@@ -718,7 +718,7 @@ P:NPC {
       lines = { { id = "dcs_default", text = "And who'd believe me, friend, a beggar with stories about everything? That's the trouble with being a liar: the one time you see something true, you've already spent all your credit." } },
       choices = {
         { text = "I'd believe you, Topper.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     d_canal_who = {
@@ -746,7 +746,7 @@ P:NPC {
       lines = { { id = "do2_default", text = "The frog was Wednesday's lesson, friend, and it was a lesson about frogs. There are more of them every year, more orphans, I mean, not frogs, what with Westfall and Redridge and the war before that, and the Matron's doing what she can with very little." } },
       choices = {
         { text = "The city should do more for them.", next = "d_orphans_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d_orphans_stance = {
@@ -764,7 +764,7 @@ P:NPC {
       },
       choices = {
         { text = "They lost a whole city. You lost a farm.", next = "d_gnomes2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "gnomeregan" } } },
       },
     },
     d_gnomes2 = {
@@ -797,7 +797,7 @@ P:NPC {
       choices = {
         { text = "What do you make of Lady Prestor?", next = "n_prestor" },
         { text = "Bolvar's a good man. The city's in safe hands.", next = "n_king_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     n_prestor = {
@@ -842,7 +842,7 @@ P:NPC {
       choices = {
         { text = "Thredd's finished. I saw to it.", next = "n_stockade_done", when = { cleared = "The Stockade" } },
         { text = "Who's Bazil Thredd?", next = "n_thredd" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     n_thredd = {
@@ -876,7 +876,7 @@ P:NPC {
       choices = {
         { text = "The masons were wronged. Westfall is the price.", next = "n_masons_stance" },
         { text = "Did you know any of them?", next = "n_masons_knew" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "stonemasons" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "stonemasons" } } },
       },
     },
     n_masons_stance = {
@@ -1139,7 +1139,7 @@ P:NPC {
       choices = {
         { text = "The spirits give to those who honour them.", next = "BACK", reply = "Then I'll honour them, friend, if they'll tell me how. A little rain on Westfall would make an old farmer weep.", fx = { align = { light = 1 } } },
         { text = "The spirits owe no one anything. Neither does the city.", next = "BACK", reply = "No, I suppose they don't, and the city's taught me that well enough. Still, a man can ask the sky for rain.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlock = {
@@ -1216,7 +1216,7 @@ P:NPC {
       lines = { { id = "xw2_default", text = "My father stood, friend, at the gate with a scythe, and he was a braver man than me and a deader one. I think about that more than I'd like, and I've never decided which of us got it right." } },
       choices = {
         { text = "He did what he thought right. So did you.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1234,7 +1234,7 @@ P:NPC {
     },
     xhunt2 = {
       lines = { { id = "xhu2_default", text = "I was a terrible shot myself, friend, and the foxes knew it. Keep that beast of yours away from the canal, mind, because the Duchess, my cat, doesn't share." } },
-      choices = { { text = "You speak of the Duchess as if she's family.", next = "lv_duchess" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "You speak of the Duchess as if she's family.", next = "lv_duchess" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xapriest = {
       big = true,
@@ -1247,7 +1247,7 @@ P:NPC {
     },
     xapriest2 = {
       lines = { { id = "xap2_default", text = "You know, friend, a priest blessed me once and I could see better after, so perhaps there's something in it. I'll tell you about it some time; it's a good story, and it's the only one I've never had to make up." } },
-      choices = { { text = "Tell me now, Topper.", next = "lv_blind_priest" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Tell me now, Topper.", next = "lv_blind_priest" }, { text = "I have another question for you.", next = "BACK" } },
     },
     xapala = {
       big = true,

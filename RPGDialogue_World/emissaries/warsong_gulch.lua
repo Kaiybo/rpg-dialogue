@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "Why a banner? Why not simply burn the mill?", next = "flags_why" },
         { text = "A flag-runner must need more than fast legs.", next = "flags_run" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flags_why = {
@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Sentinels do with them?", next = "marks_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     marks_why = {
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "gm_default", text = "Wolf pens, a big saw that the goblins helped us build, and a palisade cut from the first trees we felled. It's loud and it smells of sap and smoke, and I've never been anywhere I'd rather sleep." } },
       choices = {
         { text = "And the night elves come for it?", next = "gulch_elves" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gulch_elves = {
@@ -383,14 +383,14 @@ P:NPC {
       choices = {
         { text = "You could trade for wood instead.", next = "wood_trade" },
         { text = "The night elves say the forest is sacred.", next = "wood_sacred" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wood_trade = {
       lines = { { id = "wt_default", text = "With whom? The goblins charge more for a plank than it's worth, and the night elves would rather put an arrow in us than sell us a branch. So we cut it ourselves, and we pay for it in blood instead of gold." } },
       choices = {
         { text = "And the night elves call that theft.", next = "wood_sacred" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wood_sacred = {
@@ -412,7 +412,7 @@ P:NPC {
       choices = {
         { text = "Why a banner? Why not just burn their hold?", next = "flags_why" },
         { text = "Carrying the flag must take some nerve.", next = "flags_run" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flags_why = {
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the clan do with them?", next = "marks_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     marks_why = {
@@ -459,14 +459,14 @@ P:NPC {
       choices = {
         { text = "He killed their god? No wonder they hate you.", next = "grom_god" },
         { text = "He freed the orcs from the demons, didn't he?", next = "grom_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     grom_god = {
       lines = { { id = "gg_default", text = "Cenarius, they call him, and he came at us with the trees themselves as his army. The night elves say we owe them for it forever, but he struck first and we answered, and that's the way of war." } },
       choices = {
         { text = "So Hellscream freed you in the end.", next = "grom_free" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     grom_free = {
@@ -507,7 +507,7 @@ P:NPC {
       choices = {
         { text = "Make the offerings. The spirits keep the balance.", next = "BACK", reply = "Our shamans will be glad to hear you say it, and I confess I sleep easier when they make them. If the spirits are restless, it costs us little to keep them calm.", fx = { opinion = { the_elements = "respect" }, align = { order = 1 } } },
         { text = "The spirits don't feed the Horde. Cut what you need.", next = "BACK", reply = "That is the warrior's answer, and many in the Horde would agree with you. Still, I would not want to be the orc the spirits remember when they finally decide to answer.", fx = { opinion = { the_elements = "useful" }, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_war = {

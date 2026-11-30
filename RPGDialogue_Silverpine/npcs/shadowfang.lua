@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "What will you tell him?", next = "hadrec_report" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hadrec_report = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Tell him all of it. He deserves the truth.", next = "BACK", reply = "All of it, then, and I'll stand there while he hears it. Vincent deserves that much.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leave out the blame. It helps nobody now.", next = "BACK", reply = "It helps me to say it, even if it helps nobody else. But I hear you, and I'll keep it short.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "Why keep you alive at all?", next = "captured_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     captured_why = {
@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "His children? He calls the worgen that?", next = "captured_children" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     captured_children = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Whatever they were, they have to be put down.", next = "BACK", reply = "They do, and I'll do it. Whatever he was reading to them, it wasn't a bedtime story.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "He's to blame, not the beasts he made.", next = "BACK", reply = "He is, but his beasts still bite. I'll blame him and kill them, both.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = "worgen" } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = "worgen" } },
       },
     },
 
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about him.", next = "vincent_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     vincent_who = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you want done for him?", next = "vincent_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     vincent_name = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Then we'll hunt it down together.", next = "BACK", reply = "Together, then, and I'll be glad of the company. That dog has been owed for a month.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "Carve his name first. Vengeance can wait.", next = "BACK", reply = "First, yes, and then the dog. Vincent would want it in that order.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "Then go and fetch it. I'll guard the door.", next = "BACK", reply = "Then I'll be quick, and you'll hold the door, and we'll both get out of here alive.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stay with me. Your blade can wait for the plan.", next = "BACK", reply = "You're right, and I hate that you're right. The plan first, then the blade.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -215,7 +215,7 @@ P:NPC {
       lines = {
         { id = "la_default", text = "Either way, you're here and the dogs are upstairs, and that's an arrangement I like. I'll tell the Sepulcher a living soldier came for me, and they won't believe it, which will make it all the sweeter." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
 
@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "Who sent you?", next = "who_sent" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     who_sent = {
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "They waited a long time to ask.", next = "who_late" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     who_late = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "Fear doesn't excuse leaving a forest to wolves.", next = "BACK", reply = "It doesn't, and I'll not pretend it does. But you'll find no worse critic of the Kirin Tor than me tonight.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "A broken city looks after itself first. That's sense.", next = "BACK", reply = "That's what the council said, almost word for word. I've never been sure they were right.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you know him, in Dalaran?", next = "arugal_known" },
-        { text = "Something else.", next = "BACK", fx = { learn = "worgen" } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = "worgen" } },
       },
     },
     arugal_known = {
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anything of that man remain?", next = "arugal_judge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     arugal_judge = {
@@ -344,7 +344,7 @@ P:NPC {
       choices = {
         { text = "He was desperate. Desperate men can still be pitied.", next = "BACK", reply = "Pity, yes, and I've tried. It's hard to pity a man whose voice keeps you awake through the floor.", fx = { align = { light = 1 } } },
         { text = "He made monsters. Pity is wasted on him.", next = "BACK", reply = "You may be right, and I suspect you are. Still, I knew him once, and that's hard to forget.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -354,7 +354,7 @@ P:NPC {
       choices = {
         { text = "Tell your council a Forsaken saved you.", next = "BACK", reply = "I shall, in writing, and I'll enjoy their faces when they read it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell them nothing. Let them stay afraid.", next = "BACK", reply = "Afraid men build walls, and walls are why you're out here and I'm in a cell. But I'll respect it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     m_horde = {
@@ -363,14 +363,14 @@ P:NPC {
       choices = {
         { text = "Put me in your report, by name.", next = "BACK", reply = "Spell it for me, then, slowly, and I'll underline it twice for the council.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Leave me out. The Horde needs no thanks from Dalaran.", next = "BACK", reply = "As you like. I'll write that a stranger came, which is true, and nobody will believe it anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     m_teach = {
       lines = { { id = "mt_default", text = "In a cell? Well, why not. The Citadel teaches every first-year that a ward is a question you ask the world, and that the world answers honestly if you ask precisely, and Arugal asked his very precisely indeed, which is why this door has taken me a month." } },
       choices = {
         { text = "Then I'll learn to ask precise questions.", next = "BACK", reply = "Good, and write the answers down. I wish I'd had ink in here.", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hammer = {
@@ -379,7 +379,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll look in the stables.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Then how will you open the courtyard door?", next = "mage_door" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     mage_door = {
@@ -400,7 +400,7 @@ P:NPC {
       choices = {
         { text = "You should be. That's patient, careful work.", next = "BACK", reply = "Thank you. It's the only thing that kept me sane in that cell.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "A fireball would have been quicker.", next = "BACK", reply = "Quicker, yes, and louder, and Arugal would have heard it from the top of the tower. Patience, friend.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "The Forsaken say they're building something there.", next = "ambermill_forsaken" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ambermill_forsaken = {
@@ -427,7 +427,7 @@ P:NPC {
       lines = {
         { id = "aa_default", text = "Well, I'll write that down, once I have a quill again. The Kirin Tor have never once asked anyone who's actually walked the place, and that says something about the Kirin Tor." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
 

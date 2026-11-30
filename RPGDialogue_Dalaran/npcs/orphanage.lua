@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "wy_default", text = "Because the magi stayed and fixed the city when everything was broken, and I want to be one of the ones who stays. Also you get a purple robe, and nobody can tell you to go to bed." } },
       choices = {
         { text = "Do you remember when it was broken?", next = "remember" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     remember = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "Set the rules and make them stick. That's leading.", next = "BACK", reply = "That's what I think too, and I'm going to make a rule about bedtimes first, though Josie will probably say I'm being bossy again.", fx = { align = { order = 1 } } },
         { text = "Let them choose. People follow who they trust.", next = "BACK", reply = "Oh, I hadn't thought of it like that, so maybe if I'm nicer to Korben he'll stop hiding under the stairs every time I call him.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Have you ever been inside the Violet Citadel?", next = "kirin2" },
         { text = "Archmage Celindra didn't smile once when I met her.", next = "kirin_cel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kirin_cel = {
@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "k2_default", text = "Once, as far as the bottom stair, before a guard picked me up by the collar and carried me home like a sack of flour. He said the upper floors weren't safe since the crash, and I said I wasn't scared, and he said that was exactly the trouble." } },
       choices = {
         { text = "What crash?", next = "kirin3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     kirin3 = {
@@ -100,7 +100,7 @@ P:NPC {
       },
       choices = {
         { text = "One day you will be, Brock.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     little = {
@@ -108,14 +108,14 @@ P:NPC {
       choices = {
         { text = "Lilly cries at night?", next = "little2" },
         { text = "You care about them more than you let on.", next = "little_care" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     little2 = {
       lines = { { id = "l2_default", text = "Only the first nights, and only a little, and I told her the bells in Stormwind are just resting. Now Josie rings a spoon on a pot at supper so Lilly's got bells here too, which was my idea, except Josie says it was hers." } },
       choices = {
         { text = "It was a kind idea, whoever had it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     little_care = {
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "sp_default", text = "Not properly, not yet, but I stared at a candle once until my eyes hurt and I think it flickered. Paige said that was the draught from the window, and then she shut the window, so now we'll never know." } },
       choices = {
         { text = "Who'll teach you, without a master?", next = "spell2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     spell2 = {
@@ -135,14 +135,14 @@ P:NPC {
       choices = {
         { text = "Wait until a master chooses you. That's the proper way.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait for permission. Find the books yourself.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdead = {
       lines = { { id = "xd_default", text = "Sorry, I'm not supposed to, because Paige says the ones who come in now are guests of the Archmage and I have to be polite. Did it hurt, being dead? You don't have to say, Josie only told me to ask." } },
       choices = {
         { text = "It's not something I'd wish on you, Brock.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },
@@ -191,7 +191,7 @@ P:NPC {
       lines = { { id = "w8_lost2_a", text = "Cody laughed and said the Count could be his apprentice, but Paige said no rabbits in the bread, ever. Now I count them every night before bed, all four, and then I count them again in case I got it wrong." } },
       choices = {
         { text = "That's good rabbit-keeping.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -220,12 +220,12 @@ P:NPC {
       lines = { { id = "ra_default", text = "The Baron is the oldest and he thinks he's in charge, like Brock. The Duchess Elisabun lets him sleep on her, the Countess Bunidict bites, but only people she likes, and the Count goes downstairs to visit Luna, which isn't allowed." } },
       choices = {
         { text = "A rabbit visits a wolf?", next = "rabbits2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rabbits2 = {
       lines = { { id = "r2_default", text = "Every day, and Luna just looks at him and puts her head down, because Liam taught her not to eat family. Paige says it's the strangest thing she's ever seen, and she used to live in Stromgarde." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     titles = {
       big = true,
@@ -233,35 +233,35 @@ P:NPC {
       choices = {
         { text = "Everyone should. Keep giving them their titles.", next = "BACK", reply = "I knew it, and I'm going to tell Paige a real adventurer said so, and then I'm going to tell the Countess, because she worries about things like that.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Paige is right. They're only rabbits.", next = "BACK", reply = "Oh, well, maybe they don't know, but I know, and I think the Baron would be very sad if he heard you, so please don't say it near his cushion.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     care = {
       lines = { { id = "ca_default", text = "Clover and carrot tops and the crusts Cody saves, only the crusts, because Paige says bread's bad for them. The Baron eats first because he's the Baron, and if anybody eats before him he thumps his foot until the whole floor shakes." } },
       choices = {
         { text = "So the Baron rules the others?", next = "care2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     care2 = {
       lines = { { id = "c2_default", text = "He thinks he does, but really the Duchess does, because she sits wherever she likes and he has to go round her. Josie says that's how it works in real castles too, and she read it in a book, so it must be true." } },
       choices = {
         { text = "What happens when one of them gets sick?", next = "care3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     care3 = {
       lines = { { id = "c3_default", text = "The Countess was sick once and wouldn't eat, and I sat up with her for three whole nights. Then an apprentice from the garden came and said she'd nibbled one of the glowing flowers, and he made her well, and I wrote him a letter to say thank you with all the words spelled right." } },
       choices = {
         { text = "You're a good keeper, Dallas.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cats = {
       lines = { { id = "ct_default", text = "Nyx and Roger want them ever so badly, but Paige keeps the stair door shut, and the Countess bit Roger on the nose once anyway. Now he just sits on the bottom step and looks sad about it." } },
       choices = {
         { text = "So a rabbit outranks a cat.", next = "cats2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     cats2 = {
@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "w8_scary2_a", text = "Really? Then I'm going to change the ending so it lands very softly, like a feather, and nobody spills their soup. Don't tell Korben it's true, though, or he'll start counting the clouds as well as the boards." } },
       choices = {
         { text = "I won't tell him.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -355,7 +355,7 @@ P:NPC {
       choices = {
         { text = "It might, but brave people are working to save it.", next = "BACK", reply = "Then I'll think about the brave people instead of the falling, and maybe one day I'll be brave too and fly up there to help them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Never. Nothing could knock that island down.", next = "BACK", reply = "I knew it, I knew Brock was making it up, and I'm going to tell him right now that you said so, and he'll have to say sorry.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xskyborne = {
@@ -366,7 +366,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Once upon a time there was a girl called Josie who lived in a city with a purple roof, and one night a ship came out of the clouds with no ropes holding it up at all. Do you want the next bit? It's the best bit." } },
       choices = {
         { text = "Go on, then.", next = "story2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     story2 = {
@@ -376,7 +376,7 @@ P:NPC {
       },
       choices = {
         { text = "And did she ever come home?", next = "story3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     story3 = {
@@ -385,28 +385,28 @@ P:NPC {
       choices = {
         { text = "Come home. A promise to a friend comes first.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Stay. Nobody gets a second chance at the sky.", next = "BACK", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     laurain = {
       lines = { { id = "la_default", text = "Arcanist Laurain, and she laughs every time I ask, and then she says the ride is bumpy and goes between the planes and I'm too small to hold on. I'm not too small, I'm nearly as tall as the railing." } },
       choices = {
         { text = "Between the planes? What does that mean?", next = "laurain2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     laurain2 = {
       lines = { { id = "l2_default", text = "Brock says it means the ship goes somewhere in the middle of the sky where there's no up and no down, and everybody's sick over the side. I think he made it up, but Laurain said the bit about being sick was true." } },
       choices = {
         { text = "Maybe wait until you're a little taller.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     others = {
       lines = { { id = "ot_default", text = "Lilly likes them, and Dallas likes them if there are rabbits in them, and Korben only listens to the endings to check everybody's safe. Brock pretends he isn't listening, but he always is, because he asks what happened next." } },
       choices = {
         { text = "Do you ever tell sad stories?", next = "others2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     others2 = {
@@ -462,7 +462,7 @@ P:NPC {
       lines = { { id = "w8_watch2_a", text = "I know, I know, everybody says that. But if the lamps go blue again, somebody has to be awake to tell Paige, and Luna can't talk, and Nyx wouldn't bother." } },
       choices = {
         { text = "Then you're the one who matters most.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "You're safe. The magi guard this city well.", next = "BACK", reply = "Paige said that too, but you said it with your normal face and not your cooking face, so I think maybe I believe you a little bit more.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep listening. Grown-ups don't always know everything.", next = "BACK", reply = "I knew it, and I'm going to keep listening every night, and if the lamps flicker again I'll count every board until somebody tells me why.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pace = {
@@ -501,28 +501,28 @@ P:NPC {
       lines = { { id = "bo_default", text = "The ninth one from the door, the one under Lilly's bed, and the one at the top of the stairs, which is the loudest. I put a tiny chalk mark on each of them, so small that nobody can see it but me." } },
       choices = {
         { text = "What if something steps over them?", next = "boards2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     boards2 = {
       lines = { { id = "b2_default", text = "Then I'd hear the rabbits, because the Baron thumps his foot whenever a stranger comes upstairs, so that's a second watch. Dallas says I'm using his rabbits for guards, and I said they're everybody's rabbits." } },
       choices = {
         { text = "And if the rabbits sleep through it?", next = "boards3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     boards3 = {
       lines = { { id = "b3_default", text = "Then there's Luna, and Luna never sleeps all the way, she keeps one ear up, Liam showed me. So that's three watches, which is more than the Citadel has, probably." } },
       choices = {
         { text = "That's a better watch than many towns keep.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lamps = {
       lines = { { id = "la_default", text = "All the lamps on our street went blue, and then out, and then blue again, and there was a sound like somebody humming very low under the floor. Paige hung a blanket over the window so we couldn't see, but I could still hear it." } },
       choices = {
         { text = "Did anyone tell you what it was?", next = "lamps2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     lamps2 = {
@@ -532,21 +532,21 @@ P:NPC {
       },
       choices = {
         { text = "The real thing is usually less frightening.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grow = {
       lines = { { id = "gr_default", text = "A guard on the walls, with a lantern that never flickers, or one of the magi who walk round checking the wards at night. Brock says Archmage Celindra checks them every single night, so she must be the bravest one of all." } },
       choices = {
         { text = "Why not be a soldier somewhere far away?", next = "grow2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grow2 = {
       lines = { { id = "g2_default", text = "Because if I'm here, I'll know everybody's all right, and if I go away, I won't know. I'd rather keep watch over a few people properly than a whole kingdom badly." } },
       choices = {
         { text = "That's wiser than most generals, Korben.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xguard = {
@@ -611,7 +611,7 @@ P:NPC {
       },
       choices = {
         { text = "Not one of the Baron's family, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -638,12 +638,12 @@ P:NPC {
       lines = { { id = "lu_default", text = "In the snow by the wall, when she was tiny and crying, and the guards said leave her, but I didn't. I carried her all the way here in my coat, and Paige shouted, and then she gave Luna some milk." } },
       choices = {
         { text = "You did the right thing.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     rabbits = {
       lines = { { id = "ra_default", text = "Never, because I told her they're family, and you don't eat family. Count Ash Bunnington comes down to sit on her paws, and she just sighs and lets him." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xhunter = {
       lines = { { id = "xh_default", text = "Yes, please! Do you just feed them, or do you have to be very brave and look them in the eye for a long time? I've been looking Luna in the eye all week." } },
@@ -655,7 +655,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "She can sit, if she feels like it, and lie down, which she always feels like, and she can find anybody in the whole orphanage by sniffing their sock. I hid Brock's sock in the flour once, and she found it, and then Paige found us." } },
       choices = {
         { text = "What happened then?", next = "tricks2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tricks2 = {
@@ -666,7 +666,7 @@ P:NPC {
       lines = { { id = "hu_default", text = "Because hunters get to go everywhere and they always have a friend with them, so they're never on their own. And you don't have to read big books like the magi, which is good, because I'm not very good at the long words." } },
       choices = {
         { text = "Where would you go first?", next = "hunter2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hunter2 = {
@@ -739,7 +739,7 @@ P:NPC {
       lines = { { id = "w8_frd2_a", text = "Josie says I can be in every story now, as long as I don't tell anybody the endings first. I've never told anybody, not once, and that's how you know I'm a good friend." } },
       choices = {
         { text = "You're a very good friend.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -777,28 +777,28 @@ P:NPC {
       lines = { { id = "jo_default", text = "It took ever so long, and the driver sang the same song the whole way, and he only knew one verse. We went through a big tunnel under the mountains where the dwarves live, and it was warm in there and smelled like bread and smoke." } },
       choices = {
         { text = "And after the tunnel?", next = "journey2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     journey2 = {
       lines = { { id = "j2_default", text = "Rain, for days and days, through a wet place full of frogs, and then a boat, and then mountains with snow on top like sugar. I was sick on the boat, but only once, and the man said once didn't count." } },
       choices = {
         { text = "Who brought you here in the end?", next = "journey3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     journey3 = {
       lines = { { id = "j3_default", text = "A lady from the church with a list, and she said my name very carefully when she gave me to Paige. Paige said welcome home, Lilly, and I said it isn't home, and she said, not yet." } },
       choices = {
         { text = "It will be, Lilly. Give it time.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     countess = {
       lines = { { id = "co_default", text = "She's grey and white and one of her ears won't stand up, and she bites Brock and Dallas and even Paige, but never me. I sit very, very still, and she comes and sits on my feet, and that's how you know." } },
       choices = {
         { text = "How did she choose you?", next = "countess2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     countess2 = {
@@ -811,7 +811,7 @@ P:NPC {
       choices = {
         { text = "Everyone cries, Lilly. There's no shame in it.", next = "BACK", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Brave people keep their tears where nobody sees.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdwarf = {
@@ -861,7 +861,7 @@ P:NPC {
       lines = { { id = "w8_buy2_a", text = "A baker never tells, friend, or there'd be no pies sold at all to anyone important. I'll only say she has a very stern face and a very sweet tooth, and the children know exactly who she is." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -887,43 +887,43 @@ P:NPC {
     },
     mulgore = {
       lines = { { id = "mu_default", text = "Got the recipe from a trader who'd been further west than I'll ever go, and the children like it better than anything I make on my own. I don't ask where my spices come from, and they don't ask where the bread does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     children = {
       lines = { { id = "ch_default", text = "More than there are chairs, and fewer than there were after the fall, thank the Light. Some find families, some find trades, and a few, like Brock, find their way into the Kirin Tor's good graces by sheer nerve." } },
       choices = {
         { text = "Brock, in the Kirin Tor's good graces?", next = "children2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     children2 = {
       lines = { { id = "c2_default", text = "He marched up to an archmage in the street and asked to be her apprentice, bold as a bishop. She told him to come back when he could spell thaumaturgy, and he's been practising it in the flour on my table ever since." } },
       choices = {
         { text = "Can he spell it yet?", next = "children3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     children3 = {
       lines = { { id = "c3_default", text = "Nearly, and he'll get there, because that boy doesn't know the word no unless it's coming out of his own mouth. I'd not bet against him, and I've not bet against anything in this kitchen since the wolf moved in." } },
       choices = {
         { text = "My coin's on Brock too.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     day = {
       lines = { { id = "da_default", text = "Long before dawn, with the ovens lit and the cats underfoot and the whole street still dark. By the time the children wake there's warm bread on the table, and a little left over for the window." } },
       choices = {
         { text = "Who buys from the window?", next = "day2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     day2 = {
       lines = { { id = "d2_default", text = "Masons off the night shift, white with stone dust and hungry as bears, and apprentices who forgot to eat because they were reading. Now and then an archmage, too, who pays in exact coin and never stops to chat." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     pie = {
       lines = { { id = "pi_default", text = "Cherry pie, every last one of them, though Liam swears it's the banana bread and Lilly won't touch anything that isn't plain. The cherries come up from Hillsbrad when the roads are kind, and when they aren't, the whole house sulks for a week." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     kirin = {
       big = true,
@@ -931,7 +931,7 @@ P:NPC {
       choices = {
         { text = "The Kirin Tor owe them. Let the council pay its debt.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Kindness given freely is worth more than any council's coin.", next = "BACK", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xtauren = {
@@ -996,7 +996,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -1022,34 +1022,34 @@ P:NPC {
     },
     cats = {
       lines = { { id = "ca_default", text = "Nyx and Roger, and they think the kitchen's theirs and I'm the help. Between them, a wolf and four rabbits, this is less an orphanage than a menagerie with children in it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     feed = {
       lines = { { id = "fe_default", text = "Cody's bread, my soup, and a lot of sagefish, because the Kirin Tor pay for the roof but not the larder. I came here from Stromgarde after the wars, and I've fed soldiers on less, but soldiers don't ask for second helpings of pie." } },
       choices = {
         { text = "They're lucky to have you.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     strom = {
       lines = { { id = "st_default", text = "In Stromgarde, aye, for the garrison, when there were trolls in the hills before there were ever orcs. You learn to stretch a pot there, because the supply carts are always late and the soldiers never are." } },
       choices = {
         { text = "Why did you leave?", next = "strom2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     strom2 = {
       lines = { { id = "s2_default", text = "After the wars the kingdom shrank to a fortress and a lot of empty fields, and the ogres and the Syndicate helped themselves to the rest of the Highlands. There wasn't much left to cook for, and the Kirin Tor were asking for anyone who could feed children." } },
       choices = {
         { text = "Do you miss it?", next = "strom3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     strom3 = {
       lines = { { id = "s3_default", text = "I miss Stromgarde as it was, which is a place nobody can go back to, so I don't waste good soup on it. These children are what the wars left behind, and they're something I can actually do something about." } },
       choices = {
         { text = "And you're doing it well, Paige.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     prices = {
@@ -1058,25 +1058,25 @@ P:NPC {
       choices = {
         { text = "Quite right. A fixed price is the honest one.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A price ought to bend for those who can't pay.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kids = {
       lines = { { id = "ki_default", text = "Fed, mostly clean, and loud, which is how children ought to be. It's the quiet ones I watch, and just now that's Korben, who's counting the floorboards again." } },
       choices = {
         { text = "Why does Korben count?", next = "kids2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kids2 = {
       lines = { { id = "k2_default", text = "Since the night the lamps went wrong and the city hummed like a struck bell, he keeps watch the only way a small boy can. I've told him the magi have it in hand, and I'll keep telling him until it's true." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xhorde = {
       lines = { { id = "xh_default", text = "I'm from Stromgarde, and I won't pretend I've forgotten what the Horde did in the Highlands. But the Archmage let you in, and you're in my kitchen, and in my kitchen you're a customer, so mind the cats like everybody else." } },
       choices = {
         { text = "Fair enough, Paige.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xcook = {
@@ -1149,7 +1149,7 @@ P:NPC {
       lines = { { id = "ra_wy2_l", text = "By the bakery, mostly, because they come to Cody's window in the morning all white with stone dust, and I carry the loaves out to them. One of them let me hold his chisel once, and it was ever so heavy, and he said a good mason never drops it on his foot more than once." } },
       choices = {
         { text = "Is that the mason who's coming?", next = "ra_why3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ra_why3 = {
@@ -1164,14 +1164,14 @@ P:NPC {
       choices = {
         { text = "Why does Korben count?", next = "ra_korben2" },
         { text = "Two boys, one floor. That's a problem.", next = "ra_korben2", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ra_korben2 = {
       lines = { { id = "ra_ko2_l", text = "Because of the lamps, the night they went blue, and he wants to hear anything that comes in. I don't think anything's coming, except maybe a mason, but I let him have the edges, because he needs them more than I do." } },
       choices = {
         { text = "That's kind of you, Randal.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ra_else = {
@@ -1187,14 +1187,14 @@ P:NPC {
       lines = { { id = "ra_lv_l", text = "A bit, because Lilly's only just stopped crying at night and Dallas would have to count the rabbits on his own. But Cody says apprentices sleep at their master's and come back for supper on rest days, so it isn't like going away, not really." } },
       choices = {
         { text = "You'll still be family to them.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ra_rug = {
       lines = { { id = "ra_ru_l", text = "Paige said the same, and she turned it round so the path would be on the other side, and now I'm wearing that side out instead. She told me to sit and peel the turnips if I wanted something to do with myself, but I peeled them all in no time and then I had to walk again." } },
       choices = {
         { text = "Maybe you could help Cody instead?", next = "ra_rug2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ra_rug2 = {
@@ -1215,7 +1215,7 @@ P:NPC {
       lines = { { id = "ra_st_l", text = "I've been carrying the bread sacks up the stairs for Paige, two at a time, to practise, and my arms only shake a little now. Do you think a mason would notice that, if he looked at my arms?" } },
       choices = {
         { text = "He'll notice you never stop working.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "le_default", text = "I have been to Auberdine, which hardly counts, since one can see the great tree from its docks. So I learn the world from what it sends me, such as Stranglethorn pearls, dwarven powder and cloth that smells of other people's hearths." } },
       choices = {
         { text = "The world is rougher than its goods.", next = "rough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rough = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "And who sets the house's share?", next = "x_lot2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     x_lot2 = {
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the other houses ever disagree?", next = "x_lot3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_lot3 = {
@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "It's true. Ironforge doesn't sleep.", next = "BACK", reply = "Remarkable. We keep the night hours, and it seems you keep all of them." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_gn = {
@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "q_default", text = "Because in the forest the loud thing is the thing that is eaten, or the thing that goes hungry. Our hunters and scouts have known that since before your grandsires' grandsires, and good leather is cut with it in mind." } },
       choices = {
         { text = "How do you cut leather for silence?", next = "cut" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     cut = {
@@ -287,7 +287,7 @@ P:NPC {
       },
       choices = {
         { text = "Why give up the hunt for a shop?", next = "x_tq2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     x_tq2 = {
@@ -296,7 +296,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the scouts tell you how it served?", next = "x_tq3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_tq3 = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "Silence is a tool. Its use is the wearer's affair.", next = "BACK", reply = "Just so. A blade does not choose its throat, and leather chooses even less.", fx = { align = { light = -1 } } },
         { text = "You should ask. Some buyers mean harm.", next = "BACK", reply = "Perhaps I should, and perhaps I would only be lied to more gently.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_lw = {

@@ -87,7 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair enough. Keep her, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -97,7 +97,7 @@ P:NPC {
       },
       choices = {
         { text = "You swam away?", next = "morning_swam" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     morning_swam = {
@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Anyone would have swum.", next = "morning_judge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     morning_judge = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Living isn't a crime. You survived to remember them.", next = "BACK", reply = "Ya, maybe, mon, and I tell myself that every mornin', but it don't stop me hearin' dem in the waves.", fx = { align = { honor = -1 } } },
         { text = "Then stand now. Take up a spear yourself.", next = "BACK", reply = "You think I haven't tried, mon? Every time I pick one up, me hands shake like de boat did dat night.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Looking for what?", next = "naga_what" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     naga_what = {
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a grim thought.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you learn that?", next = "bubbles_learn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bubbles_learn = {
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -168,7 +168,7 @@ P:NPC {
         { text = "Vengeance is owed. Every naga pays.", next = "BACK", reply = "Ya, mon, every one, and I'll keep payin' till de sea runs out of dem or I run out of coin.", fx = { align = { light = -1 } } },
         { text = "This won't heal you. Mourn them instead.", next = "BACK", reply = "Mourn dem? Mon, I been mournin' for a year, and it don't make de naga any fewer.", fx = { align = { light = 1 } } },
         { text = "The naga I killed. Did it help at all?", next = "after", when = { questDone = TODO_QUEST("Other Fish to Fry") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a start. Keep going back.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they have family here?", next = "crew_family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     crew_family = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe it's kindness, not blame.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -303,7 +303,7 @@ P:NPC {
         { id = "w7_left3_l1", text = "Tukk would sell the lute back to the next bard and the gloves to anybody with only a left hand, and he would split the coin with me fairly, I'll give him that. But folk come back for things, sometimes years later, and I like to be the one who still has them." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     pot = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Where do the fishermen cast their nets?", next = "pot_nets" },
         { text = "A tauren cooking for trolls. That's the Horde for you.", next = "BACK", reply = "That's Shadowprey, anyway. Out here we eat together or we don't eat." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pot_nets = {
@@ -340,7 +340,7 @@ P:NPC {
       lines = { { id = "restless_d", text = "They do, though most of them don't know the name for it. The trolls make offerings at the water's edge every night, and the travellers from the Kodo Graveyard come in with a look as if something walked beside them the whole way down." } },
       choices = {
         { text = "Desolace has too many unquiet dead.", next = "BACK", reply = "It does, and nobody's sung for most of them. Maybe you could, {class}." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -350,7 +350,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the two peoples really get along?", next = "trolls_along" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     trolls_along = {
@@ -361,7 +361,7 @@ P:NPC {
       choices = {
         { text = "That's what the Horde should be.", next = "BACK", reply = "I think so too, and I wish more of the Horde would come to Shadowprey and see it for themselves.", fx = { align = { order = 1 } } },
         { text = "Every people should keep to its own.", next = "BACK", reply = "Perhaps, but the naga did not keep to their own, and I would rather have a troll beside me than no one.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my ears open on the coast.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "That's kind of you both.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     people = {
@@ -477,7 +477,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll trust Grey Wing over any sky.", next = "BACK", reply = "Most do, once they have flown with her. She has never been wrong, and I have." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w7_storm3 = {
@@ -485,7 +485,7 @@ P:NPC {
         { id = "w7_storm3_l1", text = "Every rider can read the sky, until the sky lies. I lost a messenger bound for Sun Rock three winters ago because the west looked clear, and I have trusted my beasts over my eyes ever since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -495,7 +495,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the naga trouble them?", next = "dock_naga" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dock_naga = {
@@ -506,7 +506,7 @@ P:NPC {
       choices = {
         { text = "Move them inland. Safety first.", next = "BACK", reply = "Perhaps you are right, and the trolls would thank you, but the riders would miss the sea wind.", fx = { align = { honor = -1 } } },
         { text = "Keep them on the dock. Fear can't rule you.", next = "BACK", reply = "That is what I tell myself, and the riders seem to agree, because they sleep soundly on the dock now.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -516,7 +516,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do they avoid it?", next = "see_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     see_names = {
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Grey Wing. I'll remember the name.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     see_why = {
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "And who flies in?", next = "passengers_in" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     passengers_in = {
@@ -562,7 +562,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you sound it for one naga?", next = "watch_horn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     watch_horn = {
@@ -573,7 +573,7 @@ P:NPC {
       choices = {
         { text = "Sound it every time. Better tired than taken.", next = "BACK", reply = "That is what I do, and the fishermen curse me for it at dawn. I would rather be cursed.", fx = { align = { order = 1 } } },
         { text = "Trust your judgement. A horn loses its meaning.", next = "BACK", reply = "So Lui'Mala says, usually when I have woken her. Perhaps you are both right, and I will go on not listening.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     wind = {
@@ -582,7 +582,7 @@ P:NPC {
       },
       choices = {
         { text = "And the second?", next = "BACK", reply = "The second is to come back tomorrow. The wind does not teach in a hurry.", fx = { trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tauren = {
@@ -590,7 +590,7 @@ P:NPC {
         { id = "tauren_d", text = "Sikewa and Aboda came for the kodo, and I came because a wind rider needed a master and nobody else would live on a dock. I thought I would hate the salt, and instead I have come to need it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

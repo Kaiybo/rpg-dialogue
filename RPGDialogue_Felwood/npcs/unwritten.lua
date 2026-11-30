@@ -65,16 +65,16 @@ P:NPC {
         { text = "A smith who stays where others flee has earned respect.", next = "BACK", reply = "Hm. Most just complain about the smell. You are not most.", fx = { align = { honor = 1 } } },
         { text = "Only a fool would set up shop in this rotting place.", next = "BACK", reply = "Then a fool is selling you your weapon. Pay me, and leave the fool to his work.", fx = { align = { honor = -1 } } },
         { text = "Was it a hard road?", next = "xroad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xroad = {
       lines = { { id = "xroad_default", text = "No harder than any. I was ambushed twice, once by Sentinels and once by a bear with green fur and no reason left in it. I kept the bear's claws. The Sentinels I let go." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xweapon = {
       lines = { { id = "xweapon_default", text = "Something heavy that does not need to be sharp to kill. The ooze here eats an edge in a week. A good mace does not care what it hits, and Felwood has many things that should be hit." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xforsaken = {
       lines = { { id = "xforsaken_default", text = "The alchemist laughs too much and collects things that should be burned. But the Horde has made them allies, and an ally is an ally. Do you trust them?" } },
@@ -85,7 +85,7 @@ P:NPC {
     },
     xwarrior = {
       lines = { { id = "xwarrior_default", text = "Strike the corrupted things hard and early, before the poison spreads to you. And clean your weapon every night, even when you are tired. The blade that is cared for will care for you." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xkin = {
       lines = { { id = "xkin_default", text = "She has not much reach in this place, young one, but I carry her in my chest anyway. When you return to Mulgore, put your hands in the grass for me. I miss the feel of it." } },
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Demons poisoned this forest long ago, and the poison never left. The furbolgs went mad from it, the satyrs thrive in it, and the river runs green with it." } },
       choices = {
         { text = "Can it ever be healed?", next = "danger2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     danger2 = {
@@ -128,12 +128,12 @@ P:NPC {
       choices = {
         { text = "Then the forest must be cleansed, whatever it takes.", next = "BACK", reply = "Bold words. Felwood has eaten bolder.", fx = { align = { light = 1 } } },
         { text = "Some poisons are worth understanding, not destroying.", next = "BACK", reply = "Say that to Winna. She'll love you for it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tribe = {
       lines = { { id = "tr_default", text = "We are warriors, mostly, and few in number. My tribe taught me that a weapon is a promise you make to yourself, so I make my promises well." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     w_best = {
       lines = {
@@ -207,7 +207,7 @@ P:NPC {
       lines = { { id = "f_default", text = "The demons came in the war against the Legion and left their corruption in the soil. The satyrs and the Shadow Council keep it festering still, in Jaedenar and beyond." } },
       choices = {
         { text = "Who are the Shadow Council?", next = "council" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     council = {
@@ -234,7 +234,7 @@ P:NPC {
       choices = {
         { text = "Were there towns here?", next = "before2" },
         { text = "It's hard to picture, looking at it now.", next = "before2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     before2 = {
@@ -253,7 +253,7 @@ P:NPC {
       choices = {
         { text = "Why keep watch here, of all places?", next = "festival2" },
         { text = "Moonglade must be a sight on that night.", next = "festival2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     festival2 = {
@@ -342,14 +342,14 @@ P:NPC {
         { text = "He deserves a proper burial.", next = "BACK", reply = "He does. Bring back what's left of him, and Jessir will see to the rest.", fx = { align = { light = 1 } } },
         { text = "The living matter more than bones.", next = "BACK", reply = "Then do it for me, if not for him. I'm still living.", fx = { align = { light = -1 } } },
         { text = "What were you two scouting in Jaedenar?", next = "jaedenar" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     jaedenar = {
       lines = { { id = "ja_default", text = "The Shadow Council's hold, and how deep it runs. Satyrs, felguard and cultists, all of them feeding the corruption that's killing Felwood. We got further than anyone, and look what it bought us." } },
       choices = {
         { text = "What did you see down there?", next = "shadowhold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shadowhold = {
@@ -365,12 +365,12 @@ P:NPC {
       choices = {
         { text = "Vengeance is a fair price for what she did.", next = "BACK", reply = "Then we understand each other.", fx = { align = { honor = -1 } } },
         { text = "Justice, not vengeance. Let it be clean.", next = "BACK", reply = "Clean or messy, I just want it done.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "To Darnassus, to tell the Sentinels what Jaedenar has become. Then to sleep for a week, if the dreams let me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     yark_long = {
       lines = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "What did they want to know?", next = "yark_want" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yark_want = {
@@ -388,7 +388,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you blame yourself for his death?", next = "yark_blame" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     yark_blame = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Silence was your duty. You did right.", next = "BACK", reply = "Yes. That is what the Sentinels will say, and I will try to believe it.", fx = { align = { order = 1 } } },
         { text = "A life was worth a few words. Trey mattered.", next = "BACK", reply = "You speak like him. That is a kind of comfort, and a kind of wound.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     yark_elf = {
@@ -406,7 +406,7 @@ P:NPC {
         { id = "yyark_elf_d", text = "Then stay close to Jaedenar and watch for anything that crawls out of the cave. I need to reach Talonbranch Glade and send word to Darnassus, and I cannot do it if the Shadow Council follows me there." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_trey = {
@@ -541,7 +541,7 @@ P:NPC {
     },
     pray = {
       lines = { { id = "pr_default", text = "The cave stays dark and silent while you speak. For a moment the air feels a little lighter, or perhaps you only hope it does." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     ytre_face = {
       lines = {
@@ -549,7 +549,7 @@ P:NPC {
       },
       choices = {
         { text = "Close his eyes.", next = "ytre_close" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ytre_close = {
@@ -559,7 +559,7 @@ P:NPC {
       },
       choices = {
         { text = "Look for anything else he carried.", next = "ytre_carried" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ytre_carried = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "Carry the letter to Stormwind. It must be delivered.", next = "BACK", reply = "The letter is light in your hand, and heavy all the same.", fx = { align = { honor = 1 } } },
         { text = "Leave it with him. It belongs to the dead.", next = "BACK", reply = "You tuck the letter back behind his breastplate, where it has lain all this time.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     ytre_hands = {
@@ -578,7 +578,7 @@ P:NPC {
         { id = "yytre_hands_d", text = "You fold his hands across his chest, over the torn symbol of the Silver Hand. They are stiff and cold, and the gauntlets are scarred from a hundred blows, but they lie still now, as though in prayer." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w_ground = {

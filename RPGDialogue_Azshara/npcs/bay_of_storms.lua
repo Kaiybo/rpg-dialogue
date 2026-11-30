@@ -52,19 +52,19 @@ P:NPC {
       lines = {
         { id = "opdf_default", text = "You say they can choose better, and yet they kneel to Ragnaros still, and stoke his fires, and call it worship. Choose as you like, mortal, but bring me his lieutenants all the same." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_di_answer = {
       lines = {
         { id = "opda_default", text = "Then we are agreed, though not for your reasons. Their choices do not interest me, only the fire they feed, and I would see it quenched." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_di_kin = {
       lines = {
         { id = "opdk_default", text = "Shame is a thing for those who stay dry. Use it as you will, little dwarf, and use it against the fire if you can." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xcl_mc = {
       big = true,
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "I'll break them, Duke, but I serve the Light, not you.", next = "BACK", reply = "Serve whatever you like, so long as you break what I point at. The Light and the sea can share an enemy.", fx = { align = { order = -1 } } },
         { text = "Command me, then. Fire's servants must be put down.", next = "BACK", reply = "Good. That is the only answer I wished to hear, and I will remember who gave it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Patience and an honest shot. That's the whole of the hunter's art.", next = "BACK", reply = "An honest shot, yes, and the tide will reward it. You understand more than most.", fx = { align = { honor = 1 } } },
         { text = "Patience, yes, and a trap the prey never sees.", next = "BACK", reply = "A trap the prey never sees is a drowning, mortal. You would make a fine Waterlord.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mage_hy = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "Then I'll serve, and see the fire's servants ended.", next = "BACK", reply = "Good. Serve, and the sea will remember your name when the fire is ended.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'm no one's tool, Duke. I choose my own fights.", next = "BACK", reply = "Then choose this one, mortal, and choose well. The Firelord will choose for you otherwise.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "Who is Neptulon?", next = "lords_neptulon" },
         { text = "You speak as if you broke this land.", next = "lords_broke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     lords_neptulon = {
@@ -247,7 +247,7 @@ P:NPC {
     },
     lords_broke = {
       lines = { { id = "lb_default", text = "The sea came in when the elves' great well tore itself apart, and the sea is ours. We did not break the land, mortal; we only took what fell to us, and a whole kingdom fell." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     war = {
@@ -258,7 +258,7 @@ P:NPC {
       choices = {
         { text = "You mean Ragnaros.", next = "war_fire" },
         { text = "Why fight air and earth too?", next = "war_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     war_fire = {
@@ -270,12 +270,12 @@ P:NPC {
         { text = "Should the Dark Iron be forgiven for waking him?", next = "op_darkiron" },
         { text = "Then I'll fight fire for you.", next = "BACK", reply = "Then you are a better tool than most, mortal, for courage is rarer than greed on these shores. Ragnaros has burned unchecked for too long, and the deep remembers those who stood against him.", fx = { affinity = 1, trait = { brave = 1 }, align = { honor = 1 } } },
         { text = "I'll fight fire when it pays, Duke.", next = "BACK", reply = "Pay it shall, mortal, for the Waterlords reward their tools generously. Bring me ashes, and you will have your due.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     war_others = {
       lines = { { id = "wo_default", text = "Because they would do the same to us, given the chance. In the deserts of Silithus, air and earth stand together guarding things from your kind, and I do not know why, and anything I do not know, I mistrust." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     mortals = {
@@ -287,7 +287,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "SHAMAN" }, { reputation = { faction = "Hydraxian Waterlords", min = "friendly" } }, { questDone = TODO_QUEST("Stormers and Rumblers") } } } },
           fail = { next = "why_fail", fx = { affinity = -1 } } },
         { text = "And if we prove unworthy?", next = "mortals_fail" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     why_mortals = {
@@ -325,14 +325,14 @@ P:NPC {
       },
       choices = {
         { text = "I didn't know the plague could touch elementals.", next = "plague_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     plague_how = {
       lines = { { id = "ph_default", text = "It touches everything that flows. That is why the dead's masters chose it, I think: a sickness that rides the rivers can reach every corner of a land. I do not know who made it, but I know I would drown them gladly." } },
       choices = {
         { text = "So would I.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -341,14 +341,14 @@ P:NPC {
       choices = {
         { text = "All four elements must stand in balance.", next = "BACK", reply = "Balance, you say, as the land-folk say, and the sea laughs. Listen longer, shaman, and you will hear.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Water has my respect, Duke, above the rest.", next = "BACK", reply = "Good. Few shamans say so, and fewer mean it. Speak to the water in your prayers, and it may yet answer you.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     skyborne = {
       lines = { { id = "sk_default", text = "Then you owe a debt to the wind, and the wind is no friend of mine. I will deal with you fairly, elf, for your deeds and not your debts, but do not expect me to forget whose breath carried you here." } },
       choices = {
         { text = "My deeds will speak for me.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     emberseer = {
@@ -523,13 +523,13 @@ P:NPC {
       lines = {
         { id = "opdr_default", text = "Rightly, perhaps, and I have paid for being right every day since. Do not envy it, {race}; there are easier truths to carry." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_dem_wrong = {
       lines = {
         { id = "opdw_default", text = "Then you sound like the priestesses, and they at least had the courage to say it to my face. Keep your clean hands, mortal, while there are still people like me to dirty theirs for you." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xpt_loramus = {
       big = true,
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "Then lend me your eyes, and I'll lend you my hammer.", next = "BACK", reply = "Gladly, paladin, and between us we'll see a great many things the Legion would rather hide. Keep your hammer close.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I've faced demons before without a hunter's tricks.", next = "BACK", reply = "Before, perhaps, but not the ones that hide. Your Light is bright, but it is not eyes.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -590,7 +590,7 @@ P:NPC {
       choices = {
         { text = "We remember what it cost. We won't touch it.", next = "BACK", reply = "Then you'll live longer than the Shen'dralar will, I think. The Nether forgets nothing.", fx = { align = { light = 1 } } },
         { text = "Power like that could be turned against demons.", next = "BACK", reply = "It could, for a while, and then it would turn. I have seen it turn many times.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhsham = {
@@ -599,7 +599,7 @@ P:NPC {
       choices = {
         { text = "Then I'll look at it too, whatever my spirits prefer.", next = "BACK", reply = "Look carefully, then, shaman, and never alone. What hangs open there has eyes.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Spirits keep their distance for a reason. That's wisdom, not fear.", next = "BACK", reply = "Wisdom, perhaps, and I'll not mock it. But someone has to look, and I've been looking a long time.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -626,7 +626,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold to healing and leave demons to you.", next = "BACK", reply = "Good, priest, and you'll sleep better for it. I've had my fill of priests who thought otherwise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadow is my weapon, and I'll use it as I see fit.", next = "BACK", reply = "Then I'll watch your shadow as closely as I watch theirs. The Highborne said the same.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdruid = {
@@ -707,7 +707,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "NightElf" }, { questDone = TODO_QUEST("Azsharite") } } } },
           fail = { next = "price_fail", fx = { affinity = -1 } } },
         { text = "Why live alone?", next = "who_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     price = {
@@ -720,13 +720,13 @@ P:NPC {
     },
     price_fail = {
       lines = { { id = "pf_default", text = "That is not a question you have earned. Hunt something first; then perhaps I will tell you what hunting costs." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     who_alone = {
       lines = { { id = "wa_default", text = "Because my own people look at me as if I were the thing I hunt, and other peoples look at me as if I were mad. My hounds look at me as if I were their master, which is restful, and almost true." } },
       choices = {
         { text = "Was it worth it, using the enemy's power against him?", next = "op_demons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -737,7 +737,7 @@ P:NPC {
       choices = {
         { text = "Show me how to see them.", next = "see_how" },
         { text = "You see demons everywhere.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     see_how = {
@@ -757,14 +757,14 @@ P:NPC {
       choices = {
         { text = "He's held them a long time, it seems.", next = "razelikh_triad" },
         { text = "Why don't you kill him yourself?", next = "razelikh_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     razelikh_triad = {
       lines = { { id = "rt_default", text = "He has, through three servants: Sevine of the Shadowsworn, Allistarj, and the ogre Grol. He gave them and their followers deathless lives, and bound those lives to the Blasted Lands, so that they can never leave and never fall, and never stop serving him." } },
       choices = {
         { text = "Then how can they be beaten?", next = "razelikh_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     razelikh_name = {
@@ -783,7 +783,7 @@ P:NPC {
     },
     razelikh_why = {
       lines = { { id = "rw_default", text = "Because I watch more than one door, and if I leave this one, something will come through it. So I teach, and arm, and send others, and I count the ones who come back." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     hounds = {
@@ -791,7 +791,7 @@ P:NPC {
       choices = {
         { text = "Using demons to fight demons is dangerous.", next = "BACK", reply = "Dangerous, yes, and I've lived with that danger for ten thousand years. My hounds have never once turned on me.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
         { text = "Any weapon is fair against the Legion.", next = "BACK", reply = "Exactly, and the Legion uses every weapon against us. I'll not be less clever than they are.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -805,7 +805,7 @@ P:NPC {
     },
     priest_pray = {
       lines = { { id = "pp_default", text = "To Elune, once, long ago. She did not answer, and so I went looking for answers elsewhere, and found them. Do not pity me for it, priest; pity the demons." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     warlock = {
       lines = { { id = "wl_default", text = "You command them as a child commands a fire, by feeding it. One day the fire will be hungrier than you are generous, warlock, and I would rather not be standing near you on that day." } },
@@ -979,7 +979,7 @@ P:NPC {
       choices = {
         { text = "I'll strike it in its sleep, and gladly.", next = "BACK", reply = "Then the one will remember you, small thing, and sing your name in the deep. Strike it where it sleeps.", fx = { align = { honor = -1 } } },
         { text = "I'll face it awake. Your sons deserve an honest vengeance.", next = "BACK", reply = "Honest, and brave, and foolish, and the one's sons were all three. The one will mourn you if you fall.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
@@ -988,7 +988,7 @@ P:NPC {
       choices = {
         { text = "A god isn't measured by favours. Faith asks nothing back.", next = "BACK", reply = "Faith that asks nothing is strange to the one, small thing. The one will think on it.", fx = { align = { light = 1 } } },
         { text = "Then I'll do what no god did, and avenge your sons.", next = "BACK", reply = "Then the one will call you friend, small thing, and the deep folk will sing it. Avenge them.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -997,7 +997,7 @@ P:NPC {
       choices = {
         { text = "Then I'll face it head on, for your sons.", next = "BACK", reply = "Then the one will honour you, small thing, whatever happens. Stand, and keep standing.", fx = { align = { honor = 1 } } },
         { text = "Then I'll be cleverer. Strength alone is what killed your sons.", next = "BACK", reply = "Cleverer, yes, and the one's sons were not. The one likes you, small thing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1009,7 +1009,7 @@ P:NPC {
       choices = {
         { text = "I'll do what you ask and honour the deep folk's ways.", next = "BACK", reply = "Then the deep folk will welcome you, and the one will remember. Bring them fish, small thing; they like fish.", fx = { align = { order = 1 } } },
         { text = "Your songs mean nothing to me. I hunt for my own reasons.", next = "BACK", reply = "Then hunt for your own reasons, small thing, and the one will not sing of you. That is your loss.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     troll_ar = {
@@ -1027,7 +1027,7 @@ P:NPC {
       choices = {
         { text = "The waters should have a lord. Better you than the naga.", next = "BACK", reply = "The one agrees, and the one is glad the land-folk see it. The naga are a poison in the tide.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The sea is free. No god or duke commands it.", next = "BACK", reply = "The sea is free, yes, and so is the one. The Waterlords will learn that.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -1057,7 +1057,7 @@ P:NPC {
       choices = {
         { text = "Grief humbles every god. I'm sorry for your sons.", next = "BACK", reply = "Grief does, small thing, and the one is grateful for your words. The one's sons would have liked you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Worship is power. Keep them singing, Arkkoroc.", next = "BACK", reply = "They will sing, small thing, as long as the one is god. But songs do not bring back sons.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1119,7 +1119,7 @@ P:NPC {
       choices = {
         { text = "Then you are a god, great one.", next = "BACK", fx = { affinity = 2 } },
         { text = "You're a giant, not a god.", next = "god_insult" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     god_insult = {
@@ -1135,7 +1135,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you her heads.", next = "sons_vow" },
         { text = "How many sons have you lost?", next = "sons_count" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sons_vow = {
@@ -1146,7 +1146,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "The one counts them every tide, and the number grows smaller, and the one does not say it aloud. A god should not grieve where the makrura can see." } },
       choices = {
         { text = "Even gods may grieve.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     temple = {
@@ -1160,7 +1160,7 @@ P:NPC {
       lines = { { id = "na_default", text = "The one laughs. A demon lord, sending small things to the one's door! The one will give you the name, small thing, and something of equal worth besides, but first you will do something for the one." } },
       choices = {
         { text = "Name your price.", next = "sons" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

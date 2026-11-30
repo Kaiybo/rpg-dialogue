@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "pu_default", text = "I was, and the best in the Merchants' Row, if I say so myself, and I do. The watch caught me twice in ten years, and the second time I'd already spent the money." } },
       choices = {
         { text = "Do you regret it?", next = "purse_regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     purse_regret = {
@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "le_default", text = "Count the doors before you count the coins. Every room has more ways out than its owner thinks, and a rogue who doesn't know them is just a burglar with a short future." } },
       choices = {
         { text = "And the second lesson?", next = "lesson_two" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lesson_two = {
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "be_default", text = "Bess Gale, the best pair of hands in Merchants' Row, and the only partner who never once shorted me on a split. She could lift a ring off a dancing man and put it back before the song ended, just to prove she could." } },
       choices = {
         { text = "What became of her?", next = "bess_fate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     bess_fate = {
@@ -107,14 +107,14 @@ P:NPC {
       lines = { { id = "qu_default", text = "Gregory Charles, who guarded a nobleman once and still stands like he's waiting for an assassin, and Carolyn Ward, who keeps her own counsel and a knife in her sleeve. Then there are the friends of Ravenholdt, who visit from the Alterac foothills and never stay long." } },
       choices = {
         { text = "Ravenholdt?", next = "quarter_ravenholdt" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quarter_ravenholdt = {
       lines = { { id = "qr_default", fx = { learn = { "ravenholdt" } }, text = "A manor in the hills where the best of our trade gather, and they don't advertise, so don't ask me for directions. They despise the Syndicate up in Alterac, which is one thing we agree on, since those are thugs in stolen silk." } },
       choices = {
         { text = "What's wrong with the Syndicate?", next = "quarter_syndicate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quarter_syndicate = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "There's honor among thieves, then. Good.", next = "BACK", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A thief's a thief. The Syndicate's just better at it.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pack = {
@@ -139,7 +139,7 @@ P:NPC {
     },
     work = {
       lines = { { id = "wo_default", text = "Always, if you're quiet and loyal, because the Deathstalkers are forever short of eyes in Silverpine and the Dark Lady likes to know things before they happen. Tell them I sent you, and they'll still not trust you, but they'll watch you more kindly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
 
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "Test me, then.", next = "w3_test", when = { class = "ROGUE" } },
         { text = "A guard can feel a look?", next = "w3_look" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w3_look = {
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "no_default", text = "A lord with lands near Andorhal, who paid well and trusted me completely. When the plagued grain came, he ate the bread like everyone else, and there was no blade I could put between him and that." } },
       choices = {
         { text = "That wasn't your failing.", next = "noble_fail" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     noble_fail = {
@@ -246,14 +246,14 @@ P:NPC {
     },
     service = {
       lines = { { id = "se_default", text = "Eyes in Hillsbrad and Silverpine, knives in the Scarlet camps, and silence afterwards. The Deathstalkers take the best of my students, and I take that as a compliment." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
     doors = {
       lines = { { id = "do_default", text = "Habit, and a good one. A bodyguard learns to count the ways out of a room before he counts the people in it, and I have counted four here, one of which you are standing in, which I would ask you to correct." } },
       choices = {
         { text = "Does it ever stop, the counting?", next = "doors_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     doors_stop = {
@@ -266,27 +266,27 @@ P:NPC {
     },
     guard_friends = {
       lines = { { id = "gf_default", text = "A worthy answer, if a costly one. Stand to their left, keep your eyes on the doors, and never, ever let them eat anything you haven't seen made." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     guard_lady = {
       lines = { { id = "gl_default", text = "Then we serve the same mistress, and I'll train you accordingly, without kindness. Kindness is what I gave my lord, and you have heard how that ended." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     guard_none = {
       lines = { { id = "gn_default", text = "Sensible, and it will keep you alive a good while, I don't doubt. It will not, however, give you anything to stay alive for, and I say that as one who has tried both." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     slip = {
       lines = { { id = "sl_default", text = "You might, and I should be glad to see you try, because the attempt would teach me something about you and nothing about me. Just bear in mind that the last student who tried it is now posted to the Scarlet camps, and very happy there, I'm told." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mennet = {
       lines = { { id = "me_default", text = "Because Mennet Carkad tells every recruit they have promise, and he tells it so warmly that they believe him. I have buried enough promising young people, in two lives, to prefer evidence." } },
       choices = {
         { text = "Encouragement makes good recruits. Mennet's right.", next = "BACK", reply = "He's right often enough to be dangerous. Show me some evidence and I'll warm to you as he did.", fx = { align = { order = -1 } } },
         { text = "Trust is earned. You're right to wait.", next = "BACK", reply = "Good. Then we agree, and you'll understand why I'm watching you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

@@ -46,19 +46,19 @@ P:NPC {
       lines = {
         { id = "opot_default", text = "A second chance! Kum'isha's people gave them a first one, and a second, and the third came with axes. Perhaps your world will be luckier, {race}, but Kum'isha would not wager crystals on it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_orcs_hate = {
       lines = {
         { id = "opoh_default", text = "So says the one who came through no door and lost no world. Kum'isha has more cause to say it than you, and still Kum'isha does not, because hate buys nothing." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_orcs_sorry = {
       lines = {
         { id = "opos_default", text = "Sorry. Kum'isha has waited a long time to hear an orc say it, and finds it is smaller than expected, and heavier. Bring crystals, orc, and we will speak no more of it." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "I'll never take a darker teacher, Kum'isha.", next = "BACK", reply = "Then hold to that, shaman, harder than they did. Kum'isha has heard such promises before, and the fel was very patient.", fx = { align = { light = 1 } } },
         { text = "If a darker teacher served me better, I might listen.", next = "BACK", reply = "Then you are already halfway down their road, and Kum'isha will watch you walk it. Most do not notice the first step.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "I fight for those behind me, not for plunder.", next = "BACK", reply = "That is a rarer thing than you know, and Kum'isha will remember your face for it. Most who say it are lying, but you may not be.", fx = { align = { honor = 1 } } },
         { text = "Every war has spoils. Better they end up in my pack.", next = "BACK", reply = "Spoils, yes, always spoils. Kum'isha watched the orcs carry the spoils of the draenei cities away in carts, and every one of those carts is rust now.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "I hunt to eat and nothing more. There's no greed in that.", next = "BACK", reply = "Hm. No greed in hunger, that is true, and Kum'isha will allow it. Bring fragments, then, and eat well.", fx = { align = { honor = 1 } } },
         { text = "I hunt for pelts and coin. Call it greed if you like.", next = "BACK", reply = "Kum'isha calls it greed, and you call it coin, and the gate calls it the same thing. Bring fragments anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid_talk = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "The Horde has turned from the fel. We remember our path.", next = "BACK", reply = "Some remember, and Kum'isha has met one or two. But the fel was in their blood, shaman, and blood remembers longer than minds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What was done is done, Kum'isha. I owe you nothing.", next = "BACK", reply = "No, you owe nothing, and Kum'isha asks nothing. But the stones of this place remember, and so does Kum'isha.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -180,7 +180,7 @@ P:NPC {
       choices = {
         { text = "Where is home?", next = "who_home" },
         { text = "You must have come a long way to get here.", next = "who_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     who_home = {
@@ -197,7 +197,7 @@ P:NPC {
     },
     who_how = {
       lines = { { id = "wo_default", text = "That is not a tale I tell to strangers in the dust. Kum'isha is here, Kum'isha cannot leave, and Kum'isha does not care to remember the road between." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     greed_own = {
       big = true,
@@ -211,11 +211,11 @@ P:NPC {
     },
     greed_still = {
       lines = { { id = "gs_default", text = "Everything and nothing. I collect so I can leave, which is the one greed I permit myself; whether that makes me better or only more honest, I leave for wiser heads." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     who_sneer = {
       lines = { { id = "ws_default", text = "You would like that, would you not, a sad story to carry home with the loot. Kum'isha gives you crystals to find, not his life." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     draenethyst = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Where would I find a sphere?", next = "draenethyst_where" },
         { text = "A rift? To where?", next = "who_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     draenethyst_where = {
@@ -244,14 +244,14 @@ P:NPC {
         { text = "Then nobody is free of it.", next = "greed_others" },
         { text = "Not everyone. Some fight for others.", next = "BACK", reply = "Some, perhaps, and they are rare as fragments. Kum'isha has met few, but you may be one.", fx = { align = { honor = 1 } } },
         { text = "You're right. Coin decides everything.", next = "BACK", reply = "Then you understand the gate, and you understand your world. Kum'isha does not say it to be cruel.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     greed_others = {
       lines = { { id = "go2_default", text = "Perhaps, somewhere, and yet you came to the broken draenei because you heard he pays. Bring me a sphere for nothing, then, and I will believe you." } },
       choices = {
         { text = "Fair point.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Every shape is worth saving.", next = "BACK", reply = "Every shape? Then you have not seen what Kum'isha has seen, little priest. Still, it is not unpleasant to hear someone young say it.", fx = { align = { light = 2 }, affinity = 1 } },
         { text = "Perhaps you're right. Some things stay broken.", next = "BACK", reply = "Yes. Some things stay broken, and Kum'isha is one of them. Thank you for not lying.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     orc = {
@@ -491,7 +491,7 @@ P:NPC {
       choices = {
         { text = "The Light isn't a reagent. It can't be bottled.", next = "BACK", reply = "No, perhaps not, but everything else can, and I'm patient. I'll leave the Light to your sort, for now.", fx = { align = { light = 1 } } },
         { text = "Perhaps it can. Study it, and share what you learn.", next = "BACK", reply = "Splendid! A priest with an open mind is rarer than a basilisk with good manners. I'll write to you when I've cracked it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -521,7 +521,7 @@ P:NPC {
       choices = {
         { text = "It's corruption, Drazial, and bottling it will only spread it.", next = "BACK", reply = "Corruption, perhaps, but corruption with rules, and rules can be learned. I'll take the chance.", fx = { align = { light = 1 } } },
         { text = "If it can be studied, it can be understood. Carry on.", next = "BACK", reply = "Thank you, I will. The Kirin Tor will want my notes one day, and I shall make them ask very nicely.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -530,7 +530,7 @@ P:NPC {
       choices = {
         { text = "The spirits here are in pain. That's not for sport.", next = "BACK", reply = "In pain, perhaps, but pain teaches as well as anything. Still, I'll try to be gentle about it.", fx = { align = { honor = 1 } } },
         { text = "I'll help you win the argument, Drazial.", next = "BACK", reply = "Wonderful! My sister will be insufferable when she loses, and I'll enjoy every moment.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -592,33 +592,33 @@ P:NPC {
       choices = {
         { text = "Fel is fel. Bottling it doesn't make it clean.", next = "BACK", reply = "No, it doesn't, and I've never claimed otherwise. But bottled fel is a great deal safer than wild fel.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "Power is power. Use it while you can.", next = "BACK", reply = "While I can, yes, because my people need every edge they can get. Quel'Thalas is ash, and ash doesn't care how clean your methods were.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     elixirs = {
       lines = { { id = "e_default", text = "Each takes one gift from these beasts and lends it to you for an hour or so: the boar's endurance, the hyena's strength, the scorpok's quickness. The first is free, for science, and the rest you'll pay for in organs." } },
       choices = {
         { text = "Any side effects?", next = "elixirs_side" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     elixirs_side = {
       lines = { { id = "es_default", text = "None that have lasted, so far, and the subjects have stopped complaining about the taste. Do keep a record of anything unusual, though; it all goes in the notes." } },
       choices = {
         { text = "I'll keep notes.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     sister = {
       lines = { { id = "s_default", text = "Lynnore, my sister. She studies the mind and spirit of the beasts and leaves me the body, which she considers the lesser half of the work; I consider it the half that bites." } },
       choices = {
         { text = "Do you two get along?", next = "sister_along" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sister_along = {
       lines = { { id = "sa_default", text = "We've shared a camp in the Blasted Lands without killing each other, which in this place counts as devotion. Don't tell her I said that." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
     warrior = {
       lines = { { id = "w_default", text = "I thought you might be. The snickerfang's strength in a single draught; you'll swing that weapon like you were born to it, at least until it wears off." } },
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "What does quickness feel like from the inside?", next = "scorpok_feel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     scorpok_feel = {
@@ -655,14 +655,14 @@ P:NPC {
       choices = {
         { text = "Good. You test on yourself first, as you should.", next = "BACK", reply = "I always do, it's the only honest way to work. And a little honey never hurt anyone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Test on volunteers. Your mind is too valuable to risk.", next = "BACK", reply = "Volunteers are so unreliable, though, they describe everything as tingly. I'll keep testing on myself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     subjects = {
       lines = { { id = "su_default", text = "Mostly soldiers from Nethergarde who wander out on patrol and can be talked into anything for a warm drink, which mine isn't. One of them drank the boar elixir and ran the whole road to the keep and back without stopping, and he still hasn't forgiven me for the cramp." } },
       choices = {
         { text = "Do they know what they're drinking?", next = "subjects_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     subjects_know = {
@@ -671,7 +671,7 @@ P:NPC {
       choices = {
         { text = "Then every drink is a gamble with someone's life.", next = "BACK", reply = "It is, and they know it, and they drink anyway. I only offer, and they choose.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "They chose to drink. That's on them, not you.", next = "BACK", reply = "Exactly, and I'm glad you see it. I label every flask in two languages, which is more than the Dalaran alchemists ever did.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     keep = {
@@ -683,14 +683,14 @@ P:NPC {
       },
       choices = {
         { text = "There's another elf at the keep. An ambassador.", next = "keep_ardalan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     keep_ardalan = {
       lines = { { id = "ka_default", text = "Ardalan, yes, who wants the Alliance and the Horde to put down their swords and face the Legion together. It's a lovely idea, and he'll be making speeches about it long after the ogres have eaten the both of us, but I do admire a man who can talk that long without notes." } },
       choices = {
         { text = "He's right, though. The Legion is the real enemy.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     neighbours = {
@@ -698,21 +698,21 @@ P:NPC {
         text = "There's a bent, broken creature by the Rise of the Defiler who collects draenethyst crystals and looks at me as if I smelled of something rotten. Further south there's an old man at a demon altar, and he keeps worse company than either of us." } },
       choices = {
         { text = "Have you studied the crystal collector?", next = "neighbours_kumisha" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     neighbours_kumisha = {
       lines = { { id = "nk_default", text = "I asked him once whether I might take a little of his blood, purely for comparison, and he told me I reeked of greed and turned his back on me. I suppose that's a no, though I've written it down as 'pending.'" } },
       choices = {
         { text = "You might ask more politely next time.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "Quel'Thalas is ash and grief since the Scourge came through it, and there's very little left at home to study except what was lost. Here, at least, everything is alive and furious, and a bloodmage can do some good work with furious." } },
       choices = {
         { text = "Do you think the study will help your people?", next = "home_people" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     home_people = {
@@ -721,7 +721,7 @@ P:NPC {
       choices = {
         { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Perhaps, and Lynnore would agree with you. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
         { text = "Strength first. Grief can wait until they're safe.", next = "BACK", reply = "Exactly, and that's what I keep telling my sister. Grief will keep, and the trolls will not.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -776,7 +776,7 @@ P:NPC {
       choices = {
         { text = "Discipline. Rage burns out, but training holds.", next = "BACK", reply = "Discipline, then, and I'll write it down. Rage burns out, you say, and I've seen that in the basilisks too.", fx = { align = { order = 1 } } },
         { text = "Rage. Discipline breaks long before fury does.", next = "BACK", reply = "Rage, then, and I'll note it. Though I've seen many beasts burn themselves out on fury.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -788,7 +788,7 @@ P:NPC {
       choices = {
         { text = "Our bond isn't something for your vials, Bloodmage.", next = "BACK", reply = "No, I suspect it isn't, and I'll respect that. Some bonds should stay unmeasured.", fx = { align = { light = 1 } } },
         { text = "Study away. Whatever makes us stronger is worth knowing.", next = "BACK", reply = "Splendid! You and your beast would teach me more in a week than a hundred basilisks. I'll be gentle.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -797,7 +797,7 @@ P:NPC {
       choices = {
         { text = "The Light asks for faith, not proof. That's its strength.", next = "BACK", reply = "Faith, yes, and I'll grant it works, somehow. I'd just like to know how, and so would you, I think.", fx = { align = { light = 1 } } },
         { text = "Keep your jars, then. Results will settle it.", next = "BACK", reply = "Results, yes, and I'm patient. My jars and your Light, and we'll see which helps more people.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -827,7 +827,7 @@ P:NPC {
       choices = {
         { text = "Patience is a discipline. I'll study it, Lynnore.", next = "BACK", reply = "Then you'll be a fine rogue, and a patient one. Watch the basilisks, and learn.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner bottle the strength and be done with it.", next = "BACK", reply = "My brother would say the same, and he has the scorch marks on his sleeves to show for it. Watch the basilisks first.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhsham = {
@@ -836,7 +836,7 @@ P:NPC {
       choices = {
         { text = "A spirit isn't data, Lynnore. It deserves respect.", next = "BACK", reply = "It does, and I try to give it, in my way. But my people need what it knows.", fx = { align = { honor = 1 } } },
         { text = "Study it as you like. Knowledge is knowledge.", next = "BACK", reply = "I'm glad someone understands. Drazial thinks I'm too soft with them, and the priests at Nethergarde think I'm too hard, so I must be doing something right.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -893,36 +893,36 @@ P:NPC {
       choices = {
         { text = "Some humanoids like ogres?", next = "basilisks_ogres" },
         { text = "And you want their brains.", next = "basilisks_brains" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     basilisks_ogres = {
       lines = { { id = "bo_default", text = "Ogres, yes, and a good many adventurers. I didn't say which; you may draw your own conclusions." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     basilisks_brains = {
       lines = { { id = "bb_default", text = "I must study them, and I can't study them while they're attached to a basilisk that wants to eat me. The compound I make from them is my thanks; more of it can always be made, for a price." } },
       choices = {
         { text = "Science is a bloody business.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     spirit = {
       lines = { { id = "s_default", text = "Some of these creatures recover from wounds faster than flesh should allow, as if something untied to their bodies were mending them. Call it spirit, call it will; the vultures have more of it than anything I've ever seen." } },
       choices = {
         { text = "Can it be bottled for us?", next = "spirit_bottle" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     spirit_bottle = {
       lines = { { id = "sb_default", text = "For a while, yes; that's what the vulture's gizzard compound does. It won't make you a better person, only a quicker-mending one, which in the Blasted Lands is the more useful of the two." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     brother = {
       lines = { { id = "br_default", text = "Drazial says a great many things, most of them loudly. I don't look down on his work; I only think it's the easy half, which is a different thing entirely." } },
       choices = {
         { text = "He's fond of you, you know.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     priest = {
@@ -951,7 +951,7 @@ P:NPC {
       },
       choices = {
         { text = "Who needs it more than me?", next = "vultures_need" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     vultures_need = {
@@ -960,14 +960,14 @@ P:NPC {
       choices = {
         { text = "Then heal them, whatever the source of the cure.", next = "BACK", reply = "I will, whatever the source, and I'll answer for it later. My people can't wait for a clean cure.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Be careful. A cure from tainted beasts may carry the taint.", next = "BACK", reply = "I've thought of that, and I measure every drop. But my people need something, and soon.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     price = {
       lines = { { id = "pr2_default", text = "Not gold, which is no use to me out here. Brains and gizzards, fresh, and as many as you can stomach to cut, because every compound I make costs me a basilisk, and the basilisks of these lands are not infinite, however it may look from the road." } },
       choices = {
         { text = "Does killing them for study ever trouble you?", next = "price_trouble" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     price_trouble = {
@@ -976,7 +976,7 @@ P:NPC {
       choices = {
         { text = "Then take only what you need, and no more.", next = "BACK", reply = "I try to, and it's harder than Drazial thinks. They're not just beasts to me anymore.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They're beasts. Knowledge is worth any number of them.", next = "BACK", reply = "My brother would agree with you, and maybe he's right. But I'm not sure I can think that way.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     keep = {
@@ -986,21 +986,21 @@ P:NPC {
       },
       choices = {
         { text = "Why Thadius Grimshade?", next = "keep_thadius" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     keep_thadius = {
       lines = { { id = "kt_default", text = "Because he wants things he isn't supposed to want and admits it, which makes him honest in a way the others aren't. He asked me once how the basilisks heal, and I think he was asking for himself, though he laughed before I could say so." } },
       choices = {
         { text = "Perhaps he fears growing old.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     home = {
       lines = { { id = "ho_default", text = "I miss what it was, which is not the same as missing what it is now. Quel'Thalas has been ash and mourning since the Scourge came, and I find the basilisks better company than grief." } },
       choices = {
         { text = "Grief isn't something to run from.", next = "home_grief" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     home_grief = {
@@ -1009,7 +1009,7 @@ P:NPC {
       choices = {
         { text = "That's not cold. That's how you endure.", next = "BACK", reply = "Thank you, that's kinder than I expected. Enduring is what my people do best now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Work can't hold grief forever. It'll spill out.", next = "BACK", reply = "Perhaps it will, and perhaps I'll let it, someday. But not here, and not yet.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     kumisha = {
@@ -1017,12 +1017,12 @@ P:NPC {
         text = "Kum'isha, he calls himself, and he's the most interesting mind in these wastes, basilisks included. He has thought about one thing, his draenethyst crystals and the way home, for longer than either of us has been alive, and it has worn him down to a single purpose." } },
       choices = {
         { text = "That sounds more sad than interesting.", next = "kumisha_sad" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kumisha_sad = {
       lines = { { id = "ks_default", text = "It can be both, and usually is. He told me I stank of greed, and I suppose he's right, since what I want from him is the inside of his head, which he will never give me." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
 

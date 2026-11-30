@@ -46,14 +46,14 @@ P:NPC {
         { id = "w2ct2_aid", when = { profession = "First Aid" }, text = "Never enough, and you'd know it better than anyone, since you wrap them yourself. Tell the healers in the field to bring the bloody ones back if they can be boiled, because a washed bandage is still a bandage." },
         { id = "w2ct2_default", text = "Never enough. I tell the healers in the field to bring the bloody ones back if they can be boiled, because a washed bandage is still a bandage, and the Horde can't afford to be proud about it." },
       },
-      choices = { { text = "I'll bring you what I can.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll bring you what I can.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rs_strange = {
       lines = { { id = "rs_strange_l", text = "A human banner from Southshore, still with its lion on it, which a grunt brought in thinking it would be funny. I cut it up for bandages and sent it to the Valley of Honor, so it's doing more good now than it ever did on a pole." } },
       choices = {
         { text = "Did the grunt laugh?", next = "rs_strange2" },
         { text = "A fitting end for an Alliance banner.", next = "rs_strange2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rs_strange2 = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Why don't the Forsaken need bandages?", next = "rs_cities2" },
         { text = "So the whole Horde shares its cloth.", next = "rs_cities2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rs_cities2 = {
@@ -76,14 +76,14 @@ P:NPC {
       choices = {
         { text = "A strange trade, but a fair one.", next = "BACK" },
         { text = "And what does Thunder Bluff send you?", next = "rs_cities3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rs_cities3 = {
       lines = { { id = "rs_cities3_l", text = "Kodo-hide thread, which is the toughest I have ever worked, and blessings, which the tauren put on every bale. I've stopped laughing at the blessings, because their cloth never rots in the damp the way ours does." } },
       choices = {
         { text = "Tauren blessings seem to work.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "I'd give without anyone knowing.", next = "BACK", reply = "Then you've a better heart than most who come to my door. I'll keep your name to myself, if that's what you want.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If I give, I want it known.", next = "BACK", reply = "Then give, and I'll see that Orgrimmar knows it. Pride's a fine reason to clothe a cold orc.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tailor = {

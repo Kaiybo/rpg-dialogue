@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Did he learn?", next = "w9_met2" },
         { text = "That's a fine story.", next = "w9_met2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "w9_met2_d", text = "Never, mon, not once, and I married him anyway, because a loud man be an honest man. Tell him I said dat, if you see him, and tell him to stop standin' at his post starin' at de road, because I ain't comin' down it." } },
       choices = {
         { text = "I'll tell him gently.", next = "BACK", reply = "Gentle be good. He always cried at de sad songs, my Thal'trak." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "How did you die?", next = "platoon_death" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     platoon_death = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll pay for every minute of it.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you want done with him?", next = "krom_fate" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     krom_fate = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Then he dies, and slowly.", next = "BACK", reply = "I won't stop you, an' I won't pretend I'd mind hearin' him scream. Just bring the ring home first, because Thal'trak matters more than my anger.", fx = { align = { honor = -1 } } },
         { text = "He'll die quick and clean, like a warrior should.", next = "BACK", reply = "You'd give dat brute a warrior's death? Fine, then, you got more honor than he ever showed me, and I suppose that counts for somethin'.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll want to know if you suffered.", next = "thaltrak_lie" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     thaltrak_lie = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "He deserves the truth, all of it.", next = "BACK", reply = "Then tell him all of it, and tell him I didn't beg. He grieve hard, dat one, but he never forgive a lie, and neither would I.", fx = { align = { order = 1 } } },
         { text = "I'll spare him the worst of it.", next = "BACK", reply = "Be kind to him, then, as I can't be anymore. He'll know you held somethin' back, though, because he always knew when I did, mon.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -175,7 +175,7 @@ P:NPC {
       lines = {
         { id = "ri_default", text = "Somethin' old and ugly, with fire and chanting and blood on de altar, and they wanted a living sacrifice for the end of it. I never learned who taught them, because they killed me before the chanting was done." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     xspirit = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "I'll see you all freed. Vengeance can come after.", next = "BACK", reply = "You'd put us before your own blood-price? My platoon would have liked you, mon, and I think I do too, for whatever a ghost's liking be worth.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Vengeance first. The dead can wait a little longer.", next = "BACK", reply = "Spoken like a true soldier, mon, and I can't fault it. We've waited this long under the drums, so a little more won't break us.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

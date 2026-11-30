@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "How do you apologise to a kodo?", next = "w9_feed2" },
         { text = "Do they ever go hungry?", next = "w9_feed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "w9_feed2_d", text = "Shade, cool water on the neck and a lot of patience, which I learned from a tauren who passed through and laughed at me for trying to shout one into eating. Shouting works on grunts, not on kodo, and some days I'm not sure it works on grunts." } },
       choices = {
         { text = "Wise advice from a tauren.", next = "BACK", reply = "Aye. I owe him, and I tell every kodo so." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gt_best = {
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "From a spring in the rocks behind the town, which runs slow and gets slower every summer, and from the barrels the wind riders bring up when they can spare the weight. Warlord Goretooth says we'll find more, and I say we'd better." } },
       choices = {
         { text = "What happens if the spring runs dry?", next = "water_dry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     water_dry = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "The beasts come first. You're right, Greth.", next = "BACK", reply = "At least someone sees sense. The Warlord will curse me for it, but he can curse me from the back of a living wolf.", fx = { align = { light = 1 } } },
         { text = "The outpost comes first. The beasts can suffer with us.", next = "BACK", reply = "Then you can carry the grunts' packs yourself when the wolves drop, and we'll see how far you get.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Buzzards, which won't attack a healthy beast but will follow a sick one for a day, waiting. Then there are the coyotes, which hunt in packs, and the basilisks in the hills, which turn a beast to stone if it looks at them too long." } },
       choices = {
         { text = "Turn it to stone?", next = "wilds_basilisk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     wilds_basilisk = {
@@ -147,7 +147,7 @@ P:NPC {
 
     tame = {
       lines = { { id = "ta_default", text = "Some say the coyotes would make good hunting beasts, if anybody had the patience, and I've seen a hunter or two try it. The buzzards, though, I'd leave to the sky, because nobody wants a pet that's always waiting for them to die." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 
     xhunter = {
@@ -205,7 +205,7 @@ P:NPC {
         { text = "Sell junk to the doomed ones. They won't be back to complain.", next = "BACK", reply = "How practical of you. I won't do it, but I'll admit the thought is very tidy.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "And the soldiers? Do they buy?", next = "kargath_force" },
         { text = "Why leave Orgrimmar for this?", next = "kargath_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     kargath_force = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see what the scouts wear.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kargath_why = {
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "A sharp eye for an opening.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gorge = {
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they listen?", next = "gorge_listen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gorge_listen = {
@@ -241,7 +241,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll buy light before I go.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhunter = {
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "Bring one up from the cellar.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -286,7 +286,7 @@ P:NPC {
       choices = {
         { text = "Which kind am I?", next = "w9_size2" },
         { text = "That's a cold way to run a stall.", next = "w9_size2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -294,7 +294,7 @@ P:NPC {
       lines = { { id = "w9_size2_d", text = "You came back, so you're the first kind, for now. Cold keeps you sane in Kargath, because I've sold the same pair of boots to three grunts in a row, and only the third one lived to wear them out." } },
       choices = {
         { text = "Then I'll wear these out.", next = "BACK", reply = "Do that, and I'll sell you the next pair at the same price." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -302,17 +302,17 @@ P:NPC {
       lines = { { id = "he_default", text = "Cracks leather, warps the wood on a bow, and turns plate into an oven, so the grunts who wear it come back half cooked. I sell to the ones who learn that lesson early." } },
       choices = {
         { text = "How do you keep your stock from cracking?", next = "heat_stock" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heat_stock = {
       lines = { { id = "hes_default", text = "Oil, shade and a cool cellar dug into the rock under the inn, which Shul'kar the innkeeper lets me use for a share of the profits. It's the coolest place in Kargath, and the leather likes it better than I do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     buyers = {
       lines = { { id = "bu_default", text = "Scouts, mostly, and the Expeditionary Force's runners, and anyone heading into the Searing Gorge who's got sense. Now and then a Forsaken comes through from the north and buys a dagger and looks at me like I'm the strange one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     haggle = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "A fair price for everyone. That's honest trade.", next = "BACK", reply = "It is, and you'd be surprised how few people see it that way. Buy what you need and keep your coin for the road.", fx = { align = { honor = 1 } } },
         { text = "No other merchant? Then you could charge double.", next = "BACK", reply = "I could, and then nobody would trust my prices again. A fair price is how I stay in business when the road gets dangerous.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 

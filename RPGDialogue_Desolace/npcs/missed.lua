@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "You keep the books for him, then?", next = "plasm_books" },
         { text = "Selling ghosts to centaur. Bold.", next = "BACK", reply = "Bold is free, friend. It's the overhead that kills ya." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     plasm_books = {
@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "What's in Maraudon that they guard so hard?", next = "mara_tomb" },
         { text = "You've been listening closely.", next = "mara_listen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     mara_tomb = {
@@ -103,14 +103,14 @@ P:NPC {
       lines = { { id = "hw_default", text = "I came down here to find my brother some buyers, because he's got a head for product and none for people. I figured the Maraudine were the biggest clan, so they'd have the biggest purse, and it turns out what they've got is the biggest cages." } },
       choices = {
         { text = "You tried to sell to the Maraudine?", next = "how_sell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     how_sell = {
       lines = { { id = "hs_default", text = "I got as far as hello, sweetheart. Then one of them picked me up by the collar like a sack of oats, and I've been in here ever since, listening to them argue about whether goblins taste better roasted.", fx = { learn = { "centaur" } } } },
       choices = {
         { text = "What did they decide?", next = "how_decide" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     how_decide = {
@@ -122,7 +122,7 @@ P:NPC {
     },
     want = {
       lines = { { id = "w_default", text = "Search me. They've got prisoners from the other clans in the cages down the row, and those they shout at, but me they just come and stare at. I think I'm the entertainment, and I resent not being paid for it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     brother = {
       lines = { { id = "b_default", text = "Hornizz is worried? Good, he ought to be, this was his idea in everything but the details. He's camped up at the Kodo Graveyard with his crates, and when I get there he's going to hear about this until one of us retires." } },
@@ -130,7 +130,7 @@ P:NPC {
     },
     plan = {
       lines = { { id = "p_default", text = "We go north, fast, and we don't stop to loot. Once I'm past the last of the spears I can find my own way to my brother's camp, and you can go back to whatever a {class} does for fun around here." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll be at peace, then.", next = "BACK", reply = "I pray so. Cenarius taught us to hope, even here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w7_sisters3 = {
@@ -256,21 +256,21 @@ P:NPC {
         { id = "w7_sisters3_l2", when = { faction = "Horde" }, text = "They could, and they have tried. The trolls of Shadowprey have come down the strand to help us twice, which my brother at Nijel's Point would find very hard to hear, so I have not told him." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     zaetar = {
       lines = { { id = "z_default", text = "Zaetar, the first son of Cenarius, who was a keeper of the groves as Marandis is. Long ago he came to this land and loved Theradras, a princess of the earth elementals, though all his kin begged him not to.", fx = { learn = { "cenarion_circle" } } } },
       choices = {
         { text = "What came of that love?", next = "zaetar_children" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     zaetar_children = {
       lines = { { id = "zc_default", text = "The centaur came of it. They were born misshapen and full of rage, and when they saw how fair their father was they hated him for it, and they killed him. Every clan that tramples this land is his child and his murderer both.", fx = { learn = { "centaur" } } } },
       choices = {
         { text = "And the princess?", next = "zaetar_theradras" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     zaetar_theradras = {
@@ -285,25 +285,25 @@ P:NPC {
       lines = { { id = "s_default", text = "It is the only place in Desolace where I can hear water, and I cannot bear to be far from it here. The trolls of the village let us be, for they know the centaur are no friends of theirs, and we ask nothing of them but the shore." } },
       choices = {
         { text = "The naga don't trouble you?", next = "strand_naga" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     strand_naga = {
       lines = { { id = "sn_default", text = "They watch us from the shallows, and my sisters watch them back with their spears ready. The naga were Highborne once, before the Sundering, and I think they remember enough to be wary of the forest's daughters." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     brother = {
       lines = { { id = "b_default", text = "He is, among the Alliance, asking of them what I ask of you. Marandis is very grave about it, and he would not approve of how much I talk, but we want the same thing, and the Circle cares little whose banner the help comes under." } },
       choices = {
         { text = "The Horde will see it done first.", next = "BACK", when = { faction = "Horde" }, reply = "Then do, and I shall enjoy telling him so! Only be careful, for I would rather you came back than won." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     land = {
       lines = { { id = "l_default", text = "It was green once, or so the oldest of us say. Then the centaur were born into it, and they have warred across it ever since, and the demons came after and found it already half dead. A land can only be hated for so long before it stops growing." } },
       choices = {
         { text = "Could it ever be healed?", next = "BACK", when = { class = "DRUID" }, reply = "I have to believe so, and so must you, or why else would we serve the Circle? But not while Theradras sits at its root." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dead = {

@@ -85,7 +85,7 @@ P:NPC {
         { id = "w2rt2_rogue", when = { class = "ROGUE" }, text = "Every night, mon, an' you'll learn it too if you work de shadows. De trick be to stop fightin' de cold an' let it sit wit' you like an old dog. It keeps you awake, an' awake be what keeps you alive." },
         { id = "w2rt2_default", text = "Every night, mon. De trick be to stop fightin' de cold an' let it sit wit' you like an old dog. It keeps you awake, an' awake be what keeps a scout alive." },
       },
-      choices = { { text = "A hard way to live.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A hard way to live.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "They were here first. Maybe they have a claim.", next = "BACK", reply = "A claim, maybe, but they make it with spears on our caravans. Speak to the spirits about it, {class}, and see what they say.", fx = { align = { order = -1 } } },
         { text = "This land is the Horde's now. That's the end of it.", next = "BACK", reply = "Dat be what the Warchief say, and I stand with him. The Kolkar going to learn it, one way or the other, and I'd rather it be the quiet way.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     rogue = {

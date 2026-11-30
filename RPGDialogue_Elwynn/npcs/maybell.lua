@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Tell your father the truth, Maybell. It's the honest way.", next = "BACK", reply = "Tell Pa? He'd lock me in the cellar till I'm thirty. I'll think on it, but not today.", fx = { align = { honor = 1 } } },
         { text = "Keep it secret. Love is worth a little lying.", next = "BACK", reply = "Oh, thank you! I knew I could trust you. The spirits will keep quiet, won't they?", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll keep watch by the river while you're there.", next = "BACK", reply = "Would you really? Then I'll go a little later, and I'll not mind the dark half so much.", fx = { align = { order = 1 } } },
         { text = "You shouldn't be out there at all, Maybell.", next = "BACK", reply = "I know I shouldn't, but I can't help it. Don't tell Pa, please.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "I'll not help you sneak about, Maybell.", next = "BACK", reply = "That's fair, and I'd not want to get you in trouble. I'll manage on my own, I always do.", fx = { align = { order = 1 } } },
         { text = "Keep downwind and step on the grass. You'll do fine.", next = "BACK", reply = "Thank you, I'll try that tonight. I'll be quiet as a mouse in the grass.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Tell your Pa the truth, Maybell. Secrets only fester.", next = "BACK", reply = "It would, if Pa weren't Pa. I'll tell him one day, I promise, when he's in a better mood.", fx = { align = { order = 1 } } },
         { text = "Proper be hanged. Love finds its own way across rivers.", next = "BACK", reply = "That's just what I keep telling myself, and it's lovely to hear somebody else say it. Thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid_q = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "It matters. Happy beasts make a good farm.", next = "BACK", reply = "I've always thought so, and the cows seem to agree. I'll tell Pa you said so, and he'll grumble.", fx = { align = { order = -1 } } },
         { text = "Your Pa's right. A farm runs on work.", next = "BACK", reply = "He would say that, and he does, every morning. I'll still sing to them when he's not looking.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Then she might help you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "Good for you.", next = "BACK", reply = "Thank you, and I'll tell Tommy Joe you said so. He'll grin all day.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Feud or no feud, your families deserve the truth.", next = "BACK", reply = "I know they do, and they'll get it one day. Just not before Pa's had his supper.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -230,14 +230,14 @@ P:NPC {
       choices = {
         { text = "Did he take it?", next = "billy_took", when = { questDone = TODO_QUEST("Lost Necklace") } },
         { text = "Little brothers are like that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     billy_took = {
       lines = {
         { id = "bt_default", text = "I don't ask Billy questions I don't want answered; it's how we get along. You could try it yourself." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     billy_river = {
       lines = {
@@ -252,7 +252,7 @@ P:NPC {
       lines = {
         { id = "bp_default", text = "With what? He only takes pie, and the only pie he likes is baked at the Stonefields'. That's the whole feud in one boy's stomach." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "maybell_tommy" } } } },
     },
 
     escape = {
@@ -312,7 +312,7 @@ P:NPC {
       },
       choices = {
         { text = "Your nerve will come back, so keep trying.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tommy_fence = {
@@ -332,7 +332,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it, then. I won't pry.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

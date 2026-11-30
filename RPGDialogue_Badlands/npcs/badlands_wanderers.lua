@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Binding elementals sounds dangerous.", next = "plan_danger" },
         { text = "Why start with rock?", next = "plan_rock" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     plan_danger = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Knowledge always carries risk. He's right to press on.", next = "BACK", reply = "That's exactly what he says, and I'm sure he'll be delighted to have someone agree with him. I'll be the one sweeping up afterward, as usual.", fx = { align = { order = -1 } } },
         { text = "Some powers shouldn't be bound at all.", next = "BACK", reply = "Thank you! I'll tell him you said so, and he'll write it down as entry number twelve, and then he'll carry on regardless.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     plan_rock = {
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "Where?", next = "plan_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     plan_where = {
@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "Servo sounds like a good friend.", next = "servo" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
 
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Why an invisibility potion?", next = "work_invis" },
         { text = "I'll get you what you need.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     work_invis = {
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "You'd leave Lotwil behind?", next = "work_leave" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     work_leave = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Loyalty like that is rare.", next = "BACK", reply = "Rare, perhaps, or just stubborn, and I've never been able to tell which. He'd say it was loyalty and then ask me to hold something that sparks.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd save myself first. No shame in it.", next = "BACK", reply = "No shame at all, and a great deal of sense. I've thought about it, believe me, but then who would catch him when he trips?", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a grand name for a cart.", next = "assembly_name" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     assembly_name = {
@@ -157,7 +157,7 @@ P:NPC {
       choices = {
         { text = "A grand name gives people something to aim for.", next = "BACK", reply = "It does, I suppose, if what they're aiming for is a very long sign. I've given up arguing; Lotwil always wins on length.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let your work speak. Names are just noise.", next = "BACK", reply = "I couldn't agree more, though you'll never convince Lotwil of it. He thinks a name is half the invention.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
         { id = "sv_default", text = "Lotwil's mechanical guardian, built to keep the camp safe, which it does by standing very still and looking large. It's never once complained about a single experiment, and I envy it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good reason to stay.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "Test it slowly. Never rush a new brew.", next = "BACK", reply = "Slowly, yes, a drop at a time, and with a bucket nearby. You're a careful alchemist, and I like that very much.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
         { text = "Double the dose and see what happens.", next = "BACK", reply = "Please don't, and if you do, please don't do it here. The last person who doubled a dose is still looking for his eyebrows.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },
@@ -241,7 +241,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you feel the binding from here?", next = "x_mage_bind" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     x_mage_bind = {
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk it, and tell you what I find.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_dwarf = {
@@ -259,7 +259,7 @@ P:NPC {
       },
       choices = {
         { text = "None taken. A good forge is a good forge.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     x_hunter = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "And is it growing?", next = "x_hunter_count" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_hunter_count = {
@@ -277,7 +277,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep count when I pass.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -317,7 +317,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a dangerous kind of trust.", next = "krasus_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     krasus_trust = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "Good servants don't need every reason.", next = "BACK", reply = "No, they don't, though it helps to trust the one giving the orders. I've trusted Krasus with more than my life.", fx = { align = { order = 1 } } },
         { text = "I'd want the whole truth before I risked my life.", next = "BACK", reply = "You'd be wise to, in most cases, and I'd not fault you for it. But if I told you everything, you'd sleep no better than I do, and I sleep very little.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -341,7 +341,7 @@ P:NPC {
       choices = {
         { text = "Black dragons? Why do they nest there?", next = "ravine_dragons" },
         { text = "Are you here to fight them?", next = "ravine_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ravine_dragons = {
@@ -351,7 +351,7 @@ P:NPC {
       choices = {
         { text = "Then they should be hunted down, every one.", next = "BACK", reply = "Every one, yes, though that is a task for armies and not for one tired envoy. I'll settle for keeping them chained.", fx = { align = { light = -1 }, learn = { "black_dragonflight" } } },
         { text = "Even dragons may be turned from darkness.", next = "BACK", reply = "Turned? I have heard it said, and I would like to believe it. But I have not yet met the black dragon who wished to be turned.", fx = { align = { light = 1 }, learn = { "black_dragonflight" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "black_dragonflight" } } },
+        { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "black_dragonflight" } } },
       },
     },
     ravine_fight = {
@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell me about the Sign.", next = "sign" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -375,7 +375,7 @@ P:NPC {
         { text = "Dark Irons made it? Odd allies for you.", next = "sign_dwarves" },
         { text = "Why would ogres want it?", next = "sign_ogres" },
         { text = "I'll find it.", next = "END", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sign_dwarves = {
@@ -385,7 +385,7 @@ P:NPC {
       choices = {
         { text = "Use whatever works, whoever made it.", next = "BACK", reply = "Whatever works, yes, and I'll admit the Dark Iron smiths knew their craft. I'd only ask that you keep your eyes open while you use it.", fx = { align = { honor = -1 } } },
         { text = "Tools made by evil hands carry their taint.", next = "BACK", reply = "They may, and I have wondered the same thing on long nights. Still, I'd rather see those two bound by a tainted chain than loose in the sky.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     sign_ogres = {
@@ -393,7 +393,7 @@ P:NPC {
         { id = "so_default", text = "They don't, I think; it's heavy and it shines, and that's enough for an ogre. Which is the only reason I'm hopeful, because something cleverer would have known to break it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -404,7 +404,7 @@ P:NPC {
       choices = {
         { text = "A promise kept is worth respecting.", next = "BACK", reply = "Thank you, that means more than you know. My word is one of the few things I have left that's entirely mine.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Secrets like that get people killed.", next = "BACK", reply = "They do, and I've seen it happen. I'm sorry I can't say more, and I'll understand if you think less of me for it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Where are your people now?", next = "alone_quel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     alone_quel = {
@@ -423,7 +423,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry for what your people lost.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

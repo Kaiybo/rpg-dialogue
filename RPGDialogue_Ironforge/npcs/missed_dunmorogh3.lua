@@ -43,7 +43,7 @@ P:NPC {
         { id = "w2_family_regret_l0", text = "Never. But I'll admit, on a spring mornin' when the lambs are out on the hill an' Veron's walkin' among them, I put the hammer down for a minute an' just watch. Then I pick it back up." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -73,7 +73,7 @@ P:NPC {
       lines = { { id = "s_default", text = "The rams never took tae me, nor I tae them, so I went tae the Great Forge as a lad an' came home wi' a trade. It suits everyone, for a ranch wi' wolves an' worse in the hills needs sharp steel as much as it needs fences." } },
       choices = {
         { text = "Who runs the ranch, then?", next = "family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     family = {
@@ -87,7 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not hunt him yourself?", next = "hunt", when = { ["not"] = { questDone = TODO_QUEST("Protecting the Herd") } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hunt = {
@@ -96,20 +96,20 @@ P:NPC {
     },
     dwarven = {
       lines = { { id = "d_default", text = "Weight in the head an' a short haft, so all the strength o' yer back goes intae the blow. Human blades are made fer reach, but a dwarf fights close, an' close is where a hammer does its talkin'." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     most = {
       lines = { { id = "xmost_default", text = "Tack buckles an' shears fer the family, an' hammers fer whoever comes by. The rams wear through more iron than ye'd think, fer they've a way o' chewin' anythin' that isnae nailed down." } },
       choices = {
         { text = "Who does Veron sell rams to?", next = "veron" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     veron = {
       lines = { { id = "xveron_default", text = "Dwarves, fer the most part, an' only those he thinks will treat the beast right. He's turned away a rich lad or two who looked at a ram like it was a cart wi' legs." } },
       choices = {
         { text = "Should he sell to anyone with coin?", next = "sell" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sell = {
@@ -121,7 +121,7 @@ P:NPC {
     },
     ultham = {
       lines = { { id = "xultham_default", text = "He's the finest rider in Khaz Modan, an' he knows it, an' he'll tell ye if ye stand still long enough. I've seen him stay on a ram that was tryin' tae climb a cliff, so I'll grant he's earned his brag." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     smithadv = {
       lines = { { id = "xsmithadv_default", text = "Weight in the head an' a short haft, as I said, an' never trust the first quench. Heat it, cool it slow, heat it again, an' ye'll have steel that bends afore it breaks." } },
@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "Why does the Light only half answer?", next = "d0_wounds_light" },
         { text = "Let me tend them. I'm a priest.", next = "d0_wounds_heal", when = { class = "PRIEST" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     d0_wounds_light = {
@@ -217,14 +217,14 @@ P:NPC {
       lines = { { id = "a_default", text = "We'd tracked them tae a camp below the lake an' crept in tae see what they carried. They had a sentry we never saw, an' in a breath there were four on us, so I told Muiredon tae run fer help while I held them." } },
       choices = {
         { text = "You knew you couldn't hold four.", next = "knew" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     knew = {
       lines = { { id = "k_default", text = "I knew it fine. But one of us had tae carry word tae Ironforge, an' he's the faster runner an' has a wife waitin', so it wasnae a hard sum tae do." } },
       choices = {
         { text = "That's what the Silver Hand is for.", next = "hand" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hand = {
@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Watchin' Ironforge, an' no' fer the first time. They're Thaurissan's folk out o' Blackrock, an' the Senate keeps sayin' there's nae proof they've come this far north, so proof is what Muiredon an' I were after.", fx = { learn = { "dark_iron" } } } },
       choices = {
         { text = "What proof would satisfy the Senate?", next = "proof" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     proof = {
@@ -334,7 +334,7 @@ P:NPC {
         { id = "w2_strange_say_l0", text = "\"Thank you,\" very gravely, an' then she ate two bowls o' stew. She comes back every winter now, on two legs, an' she always sits in the same spot by the fire. I've learned no' tae pet the cats." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -364,7 +364,7 @@ P:NPC {
       lines = { { id = "m_default", text = "Belm first, fer a bed an' a hot meal, an' then Ragnar Thunderbrew, who'll have ye huntin' boar fer his ribs before ye've finished yer mug. If it's work ye're after, Senator Stonehallow is usually about wi' somethin' on his mind." } },
       choices = {
         { text = "And who should I avoid?", next = "avoid" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     avoid = {
@@ -380,20 +380,20 @@ P:NPC {
         { id = "s_gnome", when = { race = "Gnome" }, text = "I do, an' more o' yer folk than any other, this past while. They come in from Gnomeregan wi' naethin' but what they're wearin', an' I make sure every one o' them gets a seat by the fire before anyone asks them a question.", fx = { learn = { "gnomeregan" } } },
         { id = "s_default", text = "Every sort! Recruits out o' Coldridge wi' their first scars, gnomes who've lost their city, humans up from Stormwind who cannae believe the cold, an' lately the odd night elf, who gets stared at somethin' terrible." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     thunderbrews = {
       lines = { { id = "xthunderbrews_default", text = "The finest brewers in Khaz Modan, if ye ask them, an' they'll tell ye whether ye ask or no'. Ragnar runs the distillery now, an' every cask in Ironforge has their name burned intae it." } },
       choices = {
         { text = "And the Barleybrews?", next = "barley" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     barley = {
       lines = { { id = "xbarley_default", text = "Down at Brewnall, wi' a better recipe an' nae room tae brew it, or so they say. It's an old feud an' a friendly one, mostly, though I'd no' mention one family's ale in the other's hall." } },
       choices = {
         { text = "Do all strangers get the same welcome here?", next = "strangers" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     strangers = {
@@ -405,7 +405,7 @@ P:NPC {
     },
     belm = {
       lines = { { id = "xbelm_default", text = "A good dwarf an' a better cook, an' he'll feed ye before he asks yer name. He's always lookin' fer a hand wi' somethin' or other, so if ye've an hour tae spare, ye'll no' leave hungry." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -455,7 +455,7 @@ P:NPC {
         { id = "w2_remember_how_l0", text = "Only that it was in Lordaeron, under Uther's command, an' that he held a bridge till the orcs stopped comin'. A human soldier wrote tae us after. I keep the letter in my coat, an' I read it once a year, tonight." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -496,38 +496,38 @@ P:NPC {
       choices = {
         { text = "Is one of them for someone of yours?", next = "d0_seats_yours" },
         { text = "My people keep a chair for the fallen too.", next = "BACK", when = { race = "Human" }, reply = "Do ye, now? Then we've more in common than the beards suggest. Sit in this one an' fill it for a while." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     d0_seats_yours = {
       lines = { { id = "d0sy_default", text = "My father's, the one at the head. He marched beside the Silver Hand in the Second War an' came home wi' a limp an' a story about Uther that he told every Harvest Festival till he died, an' I tell it now, badly." } },
       choices = {
         { text = "Tell it to me sometime.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     festival = {
       lines = { { id = "f_default", text = "It's fer givin' thanks, an' no' only fer the harvest. Every loaf on that table is there because somebody stood in front o' the Horde or the Scourge an' didnae step aside, an' once a year we stop an' say so aloud." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     uther = {
       lines = { { id = "u_default", text = "Uther the Lightbringer, first o' the paladins. He led the Silver Hand through the Second War, an' he died in Lordaeron defendin' his king's ashes from the prince he'd trained himself." } },
       choices = {
         { text = "Where does he lie?", next = "tomb" },
         { text = "A human hero, honored by dwarves?", next = "human", when = { race = "Dwarf" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     tomb = {
       lines = { { id = "t_default", text = "In a tomb in the Western Plaguelands, south o' Andorhal, wi' the dead walkin' the fields all round it. That's why few go, an' why it means so much when somebody does." } },
       choices = {
         { text = "Has the Scourge left the tomb alone?", next = "alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     alone = {
       lines = { { id = "al_default", text = "So travellers say, an' I've heard it from too many tae doubt it. The plague has rotted everythin' fer miles, yet the tomb stands clean, an' ye may make o' that what yer faith allows." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     human = {
       lines = { { id = "hu_default", text = "Aye, an' why not? My own father marched beside the Silver Hand, an' he said Uther never once asked whether the dwarf next tae him prayed the same way. A hero like that belongs tae whoever he bled fer." } },
@@ -535,7 +535,7 @@ P:NPC {
     },
     fireworks = {
       lines = { { id = "fw_default", text = "Ye've never been tae a dwarven wake, have ye? We dinnae send our dead off wi' whisperin'. We make a noise the mountain can hear, so they'll know they're missed." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     lost = {
       lines = { { id = "l_default", text = "Then this table's theirs as much as yers. Sit a while an' say their names over a full plate, for that's all the ceremony there is tae it, an' it's all that's ever been needed." } },

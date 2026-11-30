@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stop them.", next = "BACK", reply = "Good. Go, and be thorough about it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w7_ruin3 = {
@@ -123,7 +123,7 @@ P:NPC {
         { id = "w7_ruin3_l1", text = "Beasts do not plant thorns on purpose. The quilboar do. That is the difference, and it is everything." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     rite = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "I'll fight to protect, not for glory.", next = "BACK", reply = "Then the Earth Mother will keep speaking to you, and you will not go hollow. Hold to that, young one, and remember it after your first victory.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Glory gives the young a reason to fight at all.", next = "BACK", reply = "It does, and I will not deny the young their songs. But a reason is not the same as a purpose, and the hollow ones learn that too late.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bristleback = {
@@ -161,7 +161,7 @@ P:NPC {
       choices = {
         { text = "Peace should be tried first.", next = "BACK", reply = "The elders say so, and so do I, when the quilboar will listen. Try it, if you can, but keep your spear close while you do.", fx = { align = { light = 1 } } },
         { text = "Spears are the only answer they'll understand.", next = "BACK", reply = "For now, perhaps, and I will not send braves to die on a hope. But the Earth Mother watches how we answer, and I would have us answer well.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     earthmother = {
@@ -172,7 +172,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Then you will take shapes that are not your own, and you will be tempted to stay in them. Return to yourself every night, young one, so the beast remembers who is in charge." } },
       choices = {
         { text = "I'll remember who I am.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     outsider = {

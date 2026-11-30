@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why not just tell them?", next = "secret_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     secret_why = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "A cheesemonger. That's an odd friend for a watchman.", next = "trias_cheese" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trias_cheese = {
@@ -153,7 +153,7 @@ P:NPC {
     road = {
       lines = { { id = "r_default", text = "Worgen in the woods to the north, and a house on the hill nobody goes near, and the Defias passing through from Westfall like they own the place. I count what I see and report what I'm allowed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     docket = {
       lines = { { id = "d_default", text = "I shouldn't even have looked at it, and I only skimmed. Names, dates, and a plan that wanted something very badly. Don't tell me any more than that." },

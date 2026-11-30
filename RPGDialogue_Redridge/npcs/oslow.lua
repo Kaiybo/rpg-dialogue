@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "Then let's finish it, Oslow. I'll help.", next = "BACK", reply = "Now that's the kind of talk I like to hear on a work site. Grab a hammer or a spear, whichever suits, and we'll have it done before the rains.", fx = { align = { order = 1 } } },
         { text = "Forget the bridge, Oslow, and defend the town.", next = "BACK", reply = "The town's no good without a way out of it, friend, and that's what this bridge is. Defend it by all means, but the crossing is the defence.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "The Marshal should send soldiers. Your crew shouldn't stand alone.", next = "BACK", reply = "That's what I've been telling him for a year, and the Marshal agrees, until the Blackrock come down the north road. Tell him yourself, maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget soldiers. Build it quick, and rebuild when it falls.", next = "BACK", reply = "Quick and cheap falls down, and I've a reputation to keep. I'll build it right or not at all, and the orcs can wait.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "Will it hold this time?", next = "collapse_hold" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     collapse_hold = {
@@ -256,14 +256,14 @@ P:NPC {
       },
       choices = {
         { text = "Where exactly did it sink?", next = "tools_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tools_where = {
       lines = { { id = "tw_default", text = "The deepest water east of the bridge, with murlocs on the way down and something big out there the fishermen call the Lake Thresher. Ask Baren about it, then swim fast." } },
       choices = {
         { text = "I'll fetch your toolbox.", next = "BUSINESS", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "everstill_bridge" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "everstill_bridge" } } },
       },
     },
 
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you need back?", next = "supplies_need" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     supplies_need = {
@@ -286,7 +286,7 @@ P:NPC {
     },
     supplies_verner = {
       lines = { { id = "sv_default", text = "Verner's begging for iron to shoe horses, and a gnoll's using a pike as a back-scratcher. Don't mention it near his forge; he's got hammers." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     paxton = {
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "rb_default", text = "Rethban Caverns, north of town. Bart Rethban found the seam: soft for iron, but it smelts dark and flat, and scribes love it. Redridge gnolls dig there now." } },
       choices = {
         { text = "Then I'll take it off them.", next = "BUSINESS", fx = { trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     novice = {
@@ -335,7 +335,7 @@ P:NPC {
       },
       choices = {
         { text = "If you say so.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dwarf = {

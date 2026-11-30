@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you know any of them?", next = "targorr_known" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     targorr_known = {
@@ -132,13 +132,13 @@ P:NPC {
       },
       choices = {
         { text = "You think he'll be freed?", next = "delay_freed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     delay_freed = {
       lines = { { id = "df_default", text = "I think a man kept alive for politics is a man who'll be traded for politics. And when he walks, he'll walk straight back up this valley." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     courts = {
       big = true,
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Justice delayed is still justice. Let the crown decide.", next = "BACK", reply = "The crown has had years to decide, and Targorr still eats three meals a day in the Stockade. I'll wait for justice when justice stops waiting on a noble's say-so.", fx = { align = { order = 1 } } },
         { text = "If the law won't act, someone must.", next = "BACK", reply = "That's all I've been saying, and it's good to hear it from someone who isn't me. Most folk nod along and then find somewhere else to be.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     stockade = {

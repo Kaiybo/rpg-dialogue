@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Keep your shelves tidy, Dawn. Order serves everyone here.", next = "BACK", reply = "Thank you, I try, though Master Theocritus moves things about to test me. Order is the one spell I'm truly good at.", fx = { align = { order = 1 } } },
         { text = "Let the mages scoff. My lightning answers when theirs fizzles.", next = "BACK", reply = "I'll not argue, and I'll not tell him you said so either. Some things are best left on the shelf.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Gathered with care and sorted well, they serve everyone who climbs here.", next = "BACK", reply = "That's kindly put, and I'll tell the gnomes you said so. They'll be very pleased with themselves.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Plants needn't sit still for anyone. They grow as they will.", next = "BACK", reply = "They do, don't they, and I rather like that about them. Don't tell Master Theocritus I said so.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "I'll keep one for the hard moment and fight fair until then.", next = "BACK", reply = "That's the wise way, and the scrolls will last longer for it. Mind the gnolls on the road.", fx = { align = { order = 1 } } },
         { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Then you'll be very strong for a very short time, and very poor after. I'll sell them to you all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "A steady hand matters more than any scroll, I think.", next = "BACK", reply = "It does, and you'd be surprised how few hunters know it. Still, the scroll's here if you want it.", fx = { align = { honor = 1 } } },
         { text = "Any edge in a hunt is worth buying, scroll or not.", next = "BACK", reply = "Then I'll sell you one of each, and gladly. Just don't tell my master I'm encouraging you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "He's right to be careful. I'd never bargain the way Morganth did.", next = "BACK", reply = "I'm glad to hear it, and I'll tell him you said so. He'll not believe me, but I'll tell him.", fx = { align = { light = 1 } } },
         { text = "Morganth's only crime was losing. Power goes to those who take it.", next = "BACK", reply = "That's exactly what Morganth would say, I'm afraid. I think you'd best go before my master comes down.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapriest = {
@@ -119,7 +119,7 @@ P:NPC {
       choices = {
         { text = "I'll stand between his books and those gnolls gladly.", next = "BACK", reply = "That's kind of you, and he'd be grateful, though he'd never say so. Mind the stairs.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "His wards can stand without me. I'm nobody's doorman.", next = "BACK", reply = "Fair enough, and I'll not press you. He'd say the same about himself.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -163,7 +163,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Quiet, until it isn't. He spends whole days at the top of the tower without speaking, and then he wants six things fetched from Stormwind by supper because he's thought of a new way to watch Morganth." } },
       choices = {
         { text = "Who is Morganth?", next = "theo_morganth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     theo_morganth = {
@@ -172,29 +172,29 @@ P:NPC {
       choices = {
         { text = "Watching isn't enough. Someone should end him.", next = "BACK", reply = "Master Theocritus would like that, though he'd never say it aloud. Morganth's tower is across the river in Redridge.", fx = { align = { order = -1 } } },
         { text = "Patience is wiser than charging into a mage's tower.", next = "BACK", reply = "That's what my master says, and he's been patient a long while. I sometimes wonder if he's waiting for someone else to do it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gnomes = {
       lines = { { id = "gn_default", text = "The Servants of Azora, he calls them. They came to him after Gnomeregan fell, and they cook, clean and carry in exchange for a roof and a quiet place to tinker, and I'd be lost without them." } },
       choices = {
         { text = "They seem content enough here.", next = "gnomes_happy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gnomes_happy = {
       lines = { { id = "gh_default", text = "Most days, though they grumble about the stairs in their own tongue when they think I don't understand. I've learned enough of it to know they're not wrong." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "gnomeregan" } } } },
     },
     sales = {
       lines = { { id = "s_default", text = "Empty vials, by far. Every alchemist between here and Goldshire runs out of glass sooner than herbs, and Alchemist Mallory by the city gates sends for a crate nearly every month." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     mage = {
       lines = { { id = "m_default", text = "Buy scrolls you understand before scrolls you admire, and carry a spare vial for water you can trust. Kitta Firewind, who teaches enchanting downstairs, will tell you the same, though she'll take longer about it." } },
       choices = {
         { text = "Practical advice. Thank you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -242,7 +242,7 @@ P:NPC {
         { text = "Don't study runes when you can copy someone else's work.", next = "BACK", reply = "Oh, don't! A copied rune fails the moment you need it most, and usually loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Test it properly, Kitta. Careful work outlasts guesses.", next = "BACK", reply = "Ha, you sound like Theocritus! I'll test it, I promise, at least fifty times.", fx = { align = { order = 1 } } },
         { text = "Forget the tests. Try it and see what happens.", next = "BACK", reply = "That's how I learned most of what I know, and how I lost an eyebrow. I like you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "It would mind. Living things aren't yours to inscribe, Kitta.", next = "BACK", reply = "You're probably right, and I'd not want to hurt it. I'll stick to blades.", fx = { align = { honor = 1 } } },
         { text = "If the tree takes no harm, I see no reason not to try.", next = "BACK", reply = "That's just what I hoped you'd say! I'll try it on a little sapling first, gently.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -281,7 +281,7 @@ P:NPC {
       choices = {
         { text = "I'll trust my own aim before any enchantment.", next = "BACK", reply = "Then you're a better hunter than most who come up here. Come back if you change your mind.", fx = { align = { order = 1 } } },
         { text = "If it makes the shot surer, enchant whatever you like.", next = "BACK", reply = "Wonderful, I've been dying to try one on a bow! Bring it up whenever you like.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -290,7 +290,7 @@ P:NPC {
       choices = {
         { text = "A disciplined mage should master the patient crafts too.", next = "BACK", reply = "That's what I've always said, and it's lovely to hear a mage agree. You'll make a fine enchanter.", fx = { align = { order = 1 } } },
         { text = "Spells are for living in the moment. Leave the runes to crafters.", next = "BACK", reply = "That's what Theocritus says too, and he's wrong as well. Come back when you're bored of moments.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep what I carry well away from your bench.", next = "BACK", reply = "Thank you, I'd be grateful, and so would the dust. It sulks for days after.", fx = { align = { light = 1 } } },
         { text = "A hungry blade sounds like a better blade to me.", next = "BACK", reply = "It's better at eating its owner, I'd wager. I'll not be enchanting it for you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapriest = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "It would be for the wicked only. You have my word.", next = "BACK", reply = "Then I'll make you the finest rune I can manage. Come back when you've the dust.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A glowing hammer cows a crowd. That's worth something too.", next = "BACK", reply = "It might, but that's what the noble's son said too. I'll not make one for show.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -365,18 +365,18 @@ P:NPC {
       lines = { { id = "h2_default", text = "You take something that already holds a little magic, like a charmed ring or a staff, and you unmake it into dust. Then you bind that dust to something else with a runed rod, and if you've done it right, the magic stays." } },
       choices = {
         { text = "So you destroy one thing to improve another.", next = "how_destroy" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     how_destroy = {
       lines = { { id = "hd_default", text = "I prefer to say we free the magic from something nobody wanted. That ugly green ring you pulled off a kobold has a far better life as an enchantment on your boots." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     tower = {
       lines = { { id = "t_default", text = "Because Master Theocritus lets me, and because it's quiet, and because the city's mages look down their noses at a craft that makes boots better. Up here nobody laughs at me for it." } },
       choices = {
         { text = "Do the city's mages really look down on it?", next = "tower_city" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tower_city = {
@@ -384,23 +384,23 @@ P:NPC {
       choices = {
         { text = "Magic should serve ordinary people.", next = "BACK", reply = "It should, and I'm glad someone else thinks so. The farmers deserve it most.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Some magic should stay with the trained few.", next = "BACK", reply = "Theocritus would agree with you, and I'll not argue it here. But I'll keep enchanting knives.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dust = {
       lines = { { id = "d_default", text = "From anything with a green or blue shimmer to it that you don't mean to keep. Bring me a few and I'll show you how to unmake them, and Dawn Brightstar upstairs sells the vials and odds and ends you'll want later." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     danger = {
       lines = { { id = "da_default", text = "Only when people are careless or greedy, and enchanters can't afford to be either. The ones who reach too far end up like that Morganth in Redridge, and Master Theocritus spends his days watching him for that very reason." } },
       choices = {
         { text = "What did Morganth do?", next = "danger_morganth" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     danger_morganth = {
       lines = { { id = "dm_default", fx = { learn = { "morganth" } }, text = "He studied shadow magic he'd been told to leave alone, and Stormwind cast him out for it. Now he's in an old tower in Redridge with gnolls doing his bidding, which is what happens when a mage stops listening to anyone." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
   topics = {

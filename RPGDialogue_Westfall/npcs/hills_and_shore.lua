@@ -37,7 +37,7 @@ P:NPC {
         { text = "Water the lager down; out here, nobody will taste it.", next = "BACK", reply = "Water my lager? By forge and by stone, I'd sooner be buried out here all alone!", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Your lager's honest work. Keep brewing it, Grimbooze.", next = "BACK", reply = "Ye've a heart that knows barley and hops when it sees, and I'll brew on for ye till my beard reaches my knees!", fx = { align = { honor = 1 } } },
         { text = "Drop the rhymes. They're ruining a good beer.", next = "BACK", reply = "Ye'd rob a poor brewer of all of his art? The rhymes are the lager, the lager's the heart, so ye'll take them together or none, friend, apart.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xlock = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "I'll share the boar and the barrel with the militia.", next = "BACK", reply = "Ye'd share with the militia? Then share with them twice, for a lager with friends is a lager that's nice!", fx = { align = { honor = 1 } } },
         { text = "I'll keep the boar and the barrel for myself.", next = "BACK", reply = "A greedy old hunter with boar and with brew, and I'll not say a word, for I'd do it too!", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "Plant in neat rows and rest the soil. Order feeds a field.", next = "BACK", reply = "Neat rows and some rest, aye, my father agreed, and the hills and the barley both follow his lead!", fx = { align = { order = 1 } } },
         { text = "Let it grow wild, Grimbooze. The hills know best.", next = "BACK", reply = "Wild is the barley and wild is the vine, but a wee bit of order makes lager taste fine, so I'll keep to my rows and the hills keep to mine!", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Ironforge brewers are many and loud, and a Thunderbrew there is just one of the crowd. Out here there's the barley the farmers left sown, and nobody minds if I brew on my own." } },
       choices = {
         { text = "The barley belongs to the farmers, though.", next = "why_barley" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why_barley = {
@@ -166,25 +166,25 @@ P:NPC {
       choices = {
         { text = "Then pay them more. It's their land.", next = "BACK", reply = "More, ye say, and more I'd pay if the gnolls didn't take every copper away, but I'll find what I can for the farmers who stay!", fx = { align = { honor = 1 } } },
         { text = "Abandoned fields belong to whoever works them.", next = "BACK", reply = "Then the barley is mine, for I've worked it, it's true, though I'll still send a barrel to Saldean too!", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     rhyme = {
       lines = { { id = "r_default", text = "I've rhymed since a lad in the halls of my clan, for my mother said rhyming would make me a man. It never quite did, but it sells a fair keg, so I'll rhyme till I'm buried, or lose my last leg." } },
       choices = {
         { text = "Can you stop if you try?", next = "rhyme_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rhyme_stop = {
       lines = { { id = "rs_default", text = "I can, but it hurts me, and the words come out flat, like ale with no head on it, and who wants that? There, ye see? That was nearly a rhyme, and I wasn't even trying." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     defias = {
       lines = { { id = "d_default", text = "The Defias come by with their masks and their blades, and they buy a few barrels for drinking in raids. They pay for it, mostly, and leave me alone, since even a cutthroat won't torch the only still between here and Goldshire." } },
       choices = {
         { text = "You sell to outlaws?", next = "defias_sell" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } },
+        { text = "I have another question for you.", next = "BACK", fx = { learn = { "defias" } } },
       },
     },
     defias_sell = {
@@ -193,12 +193,12 @@ P:NPC {
       choices = {
         { text = "Selling to the Defias helps them. Stop it.", next = "BACK", reply = "Stop it, ye say, and they'd stop me instead, with a knife in the dark and a crack on the head, so I'll pour and keep quiet and stay out of bed!", fx = { align = { light = 1 } } },
         { text = "A brewer stays alive by staying out of it.", next = "BACK", reply = "Ye've a head for the hills and the wisdom to match, and I'll keep my old still and my door on the latch!", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     daniels = {
       lines = { { id = "da_default", text = "Then take him a keg, and be quick on the road, for there's gnolls in the hills who'd be glad of the load. And tell him from me that his last batch of coin was a little bit light, but I'll let it go, since we're friends." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Then share the beach fairly. Fight only if they push.", next = "BACK", reply = "Fair it is, then, though they never ask what's fair. I'll keep my oar close anyway.", fx = { align = { order = 1 } } },
         { text = "Drive the murlocs off the shore. The beach is yours.", next = "BACK", reply = "Mine, you say? Most days it feels like theirs, and I'm just borrowing it. Still, I'd not mind a few less of them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "I'll push them back into the sea.", next = "BACK", reply = "Do that, and I'll have a decent catch for the first time in a season. Mind the big one with the spear.", fx = { align = { honor = 1 } } },
         { text = "Let them have the beach. There's more inland.", next = "BACK", reply = "Inland's where the gnolls are, friend, and the Defias. The beach is all some of us have.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the shore so you can fish in peace.", next = "BACK", reply = "That's kind, and I'll take it, though they'll be back by spring. They always are.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt them, but your nets are your own concern.", next = "BACK", reply = "Fair enough, my nets are mine to mend. Thin them out, and I'll see to the rest.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "I'll say proper words for them all, Kriggon.", next = "BACK", reply = "That's more than my father ever had, and I'd be grateful. The ones up on the bluff have waited long enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The sea keeps what it takes. Leave it be.", next = "BACK", reply = "It does, and I'll keep burying what it gives back. Somebody has to.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "Somebody has to keep that shore in order. Drive them back.", next = "BACK", reply = "Somebody does, and it's not been me. I'll not stop you trying.", fx = { align = { order = 1 } } },
         { text = "The murlocs were here first. Share the shore with them.", next = "BACK", reply = "Maybe they were, and I've thought about it on long nights. But it's hard to share with things that steal your nets.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -363,18 +363,18 @@ P:NPC {
       lines = { { id = "f_default", text = "Longjaw mud snapper in the shallows, and a few bigger things further out when the weather's kind. I salt what I can and walk it up to Sentinel Hill, where the militia's always hungry." } },
       choices = {
         { text = "Does the militia pay fairly?", next = "fish_pay" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fish_pay = {
       lines = { { id = "fp_default", text = "As fair as they can, which isn't much. Gryan's people are farmers like the rest of us, and you can't squeeze silver out of a man who's got none." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "people_militia" } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "people_militia" } } } },
     },
     murlocs = {
       lines = { { id = "m_default", text = "They are when there's enough of them, and lately there's always enough. They've huts all down the coast now, and they take the best of the catch before it ever gets near my line." } },
       choices = {
         { text = "Has anyone tried to drive them off?", next = "murlocs_drive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     murlocs_drive = {
@@ -383,25 +383,25 @@ P:NPC {
       choices = {
         { text = "Burn them out. People need this shore.", next = "BACK", reply = "Maybe, but they'll only come back angrier, I reckon. Still, I'd not stop you.", fx = { align = { light = -1 } } },
         { text = "Share the shore. Fighting them only brings more.", next = "BACK", reply = "That's what I've come round to, mostly. The sea's big enough, if we let it be.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     lighthouse = {
       lines = { { id = "l_default", text = "A family kept it once, until Old Murk-Eye brought his murlocs up out of the water and killed them. It's still lit most nights all the same, and folk say the one tending it is the ghost of a pirate captain whose ship broke on the rocks when the light went dark." } },
       choices = {
         { text = "It sounds like a ghost story to me.", next = "lighthouse_ghost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lighthouse_ghost = {
       lines = { { id = "lg_default", text = "I've seen a pale light moving up there with no one carrying it, and whatever it is, it keeps ships off the rocks. That's enough for me to keep fishing down here and leave it be." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     stay = {
       lines = { { id = "s_default", text = "Because the fish are still here, even if the farmers aren't. The Defias don't bother a man with nothing but a boat and a bucket, and the Furlbrows and Saldeans are still hanging on, so I'm not the last fool in Westfall." } },
       choices = {
         { text = "That's not foolish, Kriggon. It's stubborn courage.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

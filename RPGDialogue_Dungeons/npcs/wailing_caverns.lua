@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "n_default", text = "At first, only beauty, the world as it was meant to be, green and endless. Then the green began to rot at the edges, and voices I couldn't see started whispering that I would never leave." } },
       choices = {
         { text = "Whose voices were they?", next = "voices" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     voices = {
@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "The Circle must be warned at once.", next = "BACK", reply = "Yes. I'll go to Moonglade when I can stand, and I'll tell Remulos everything. You've given me the chance to do that, at least.", fx = { align = { order = 1 }, learn = { "nightmare" } } },
         { text = "Maybe the Dream should be left alone.", next = "BACK", reply = "Perhaps, but the Dream doesn't leave us alone. You've seen what it did to the beasts here, and that was only one sleeper's nightmare.", fx = { align = { order = -1 }, learn = { "nightmare" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fang = {
@@ -75,21 +75,21 @@ P:NPC {
       choices = {
         { text = "They chose their path. It isn't your fault.", next = "BACK", reply = "You're kind to say it, but I opened the door they walked through. I'll carry that, and I'll try to deserve the forgiveness you're offering.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "You led them here. You owe them.", next = "BACK", reply = "I do, and I won't argue. If any of them can still be saved, I'll spend the rest of my life trying.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     barrens = {
       lines = { { id = "b_default", text = "This land was green once, before the Sundering and before war after war stripped it. I found springs in these caverns that still remembered, and I thought I could coax them into singing again." } },
       choices = {
         { text = "Can the Barrens still be healed?", next = "heal" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     heal = {
       lines = { { id = "hl_default", text = "I believe so, but slowly, and not by one druid dreaming alone in the dark. It will need tauren and night elves and anyone else willing to plant and wait. That's a lesson I learned too late." } },
       choices = {
         { text = "Tauren and night elves, working together?", next = "heal_together" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heal_together = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "The land should come before any war.", next = "BACK", reply = "Then you'd make a better druid than I did, friend. Hold to that when someone hands you a reason to forget it.", fx = { align = { order = -1 } } },
         { text = "The Alliance and Horde have their reasons for war.", next = "BACK", reply = "They do, and I won't pretend those reasons are empty. I only wish the springs didn't have to pay for them.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     mutanus = {
@@ -105,43 +105,43 @@ P:NPC {
       lines = { { id = "mu_default", text = "Mutanus the Devourer. I think the nightmare shaped him out of everything I feared down here, and when I began to wake, he came to keep me sleeping. If he's dead, then something in me is quieter for it." } },
       choices = {
         { text = "Was he real, or only part of the dream?", next = "mutanus_real" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     mutanus_real = {
       lines = { { id = "mr_default", text = "Real enough to bleed, you saw that yourself. That's what frightens me most, that a dream can leak out and take on flesh and teeth. I don't know what that means for the rest of the world's sleepers." } },
       choices = {
         { text = "Then other sleepers may be in danger.", next = "mutanus_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     mutanus_others = {
       lines = { { id = "mo_default", text = "Many of my order dream for years at a time, and some of them have not woken on schedule. I pray I'm wrong, but I'll be saying so to the Circle all the same." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     disciple = {
       lines = { { id = "di_default", text = "He did? Faithful soul, he must have sat by that mouth of stone and listened to me scream in my sleep for months. I'll thank him on my knees when I see him." } },
       choices = {
         { text = "He needed strangers to do what he couldn't.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_warn = {
       lines = { { id = "dw_default", text = "The colours go too bright, and the animals stop looking at you as a friend. If you feel the Dream holding on when you try to leave, don't push deeper to find the cause. Come back at once, and tell someone." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     malfurion = {
       lines = { { id = "ml_default", text = "My shan'do sleeps in the barrow dens with the eldest of the Circle and walks the Dream far deeper than I ever dared. If anyone has felt this sickness, he has, and that thought gives me no comfort at all." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     now = {
       lines = { { id = "nw_default", text = "Now I find my disciples who are still themselves and tell them they waited for a reason. After that, I go to Moonglade, if my legs will carry me, and I never sleep that deeply again." } },
       choices = {
         { text = "I'm glad we reached you in time.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

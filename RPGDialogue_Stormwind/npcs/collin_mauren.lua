@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that safe?", next = "craft_safe" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     craft_safe = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "That's what happened to Dalaran's worst, isn't it?", next = "craft_power" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     craft_power = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Yes. Understanding first, power after.", next = "BACK", reply = "I'm glad to hear it, and gladder that you said it without hesitating. Come back when you've a strange reagent, and we'll understand it together.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Power first; understanding catches up.", next = "BACK", reply = "Then I hope it catches up before the spell does, friend. In my experience it usually arrives just in time to help write the apology.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gaxim = {
@@ -141,14 +141,14 @@ P:NPC {
         { text = "What do people here make of gnomes, after Gnomeregan?", next = "op_gnomes" },
         { text = "How did a spellcrafter end up friends with a gnome?", next = "gaxim_met" },
         { text = "What does he want to blow up, exactly?", next = "gaxim_plan" },
-        { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     gaxim_met = {
       lines = { { id = "gm_default", text = "He came through Stormwind years ago selling a device that sorted reagents by weight, and it sorted my whole shelf onto the floor in about a second. I bought it anyway, because nobody had ever tried to help me so enthusiastically, and we've written to each other ever since." },
       },
       choices = {
         { text = "I'd have bought it too.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gaxim_plan = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "Clever. He gets what he needs, and you keep your hands clean.", next = "gaxim_hands" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gaxim_hands = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "A friend's judgement is his own. You did right to trust him.", next = "BACK", reply = "That's kind of you, and it's what I tell myself most nights. Gaxim has never blown up anything that didn't, on reflection, deserve it.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "You should have refused until he told you the target.", next = "BACK", reply = "You may well be right, and it's a question I put to myself more than I'd like. Gaxim would only grin and say the target was rocks, mostly.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     vale = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "What burned the Vale in the first place?", next = "vale_burned" },
         { text = "You've never been? You should see it for yourself.", next = "vale_travel" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     vale_burned = {
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "My money's on the goblins.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     vale_travel = {
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "Knowledge you haven't earned with your own feet is only borrowed.", next = "BACK", reply = "That's a hard thing to hear from someone with mud on their boots, because it's true. Still, my feet and the Vale disagree about almost everything.", fx = { align = { honor = 1 } } },
         { text = "Others can fetch it for you. That's only sensible.", next = "BACK", reply = "Thank you, that's my opinion too, and you're welcome to fetch me a basilisk scale or two while you're out there being sensible.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -206,7 +206,7 @@ P:NPC {
       choices = {
         { text = "So the message rides the wind?", next = "devil_spell" },
         { text = "Westfall's dangerous now. Was it worth sending someone?", next = "devil_westfall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     devil_spell = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "That could change the way armies talk to each other.", next = "devil_army" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     devil_army = {
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "The Alliance needs every edge. You should tell the Keep.", next = "BACK", reply = "You're probably right, and it keeps me up at night. But once the Keep has it, I'll never know where it went or who it burned.", fx = { align = { order = 1 } } },
         { text = "Keep it quiet. Generals ruin every good invention.", next = "BACK", reply = "Ha, you'd get on with Gaxim. He says a general is just a gnome who never learned to enjoy the explosion.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     devil_westfall = {
@@ -232,7 +232,7 @@ P:NPC {
           fx = { learn = { "westfall" } } },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "What was Dalaran like?", next = "learned_dalaran" },
         { text = "What sort of mistakes?", next = "craft_failure" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     learned_dalaran = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "And what they threw away became your craft.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     craft_failure = {
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "What other odd reagents have you tried?", next = "craft_reagents" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     craft_reagents = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "A ward that sighed? I'd like to have heard that.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "The Lamb's cellar? What's down there?", next = "quarter_lamb" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     quarter_lamb = {
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "The city should shut that cellar and be done with it.", next = "BACK", reply = "They tried, before my time, and the cellar only moved somewhere else. I'd rather it were where the guard knows the door.", fx = { align = { light = 1 } } },
         { text = "Better they study where the city can watch them.", next = "BACK", reply = "That's my thinking too, though I do wish they'd watch a little more closely. The smell comes up through the floor of the Lamb.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -298,7 +298,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it hurt?", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "I watch the price closely. That's the whole discipline.", next = "BACK", reply = "Then you're better at it than most who walk down those cellar stairs. I only hope you're still watching it in ten years.", fx = { align = { light = 1 } } },
         { text = "Whatever it costs, the power is worth it.", next = "BACK", reply = "I was afraid you'd say that. I'll not argue with you, but I'll hope, quietly, that you're wrong about the cost.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdalaran = {
@@ -342,7 +342,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd be honoured, Collin.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     mage = {
@@ -350,7 +350,7 @@ P:NPC {
       },
       choices = {
         { text = "It wants to be fire.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

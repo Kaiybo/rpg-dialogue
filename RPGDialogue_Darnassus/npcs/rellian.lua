@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did it come from?", next = "sickness_where" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     sickness_where = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "The source might be in the tree itself.", next = "sickness_tree" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     sickness_tree = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then someone has to say it plainly.", next = "BACK", reply = "Plainly, then, and I hope your voice carries further than mine has. The Enclave hears a truth more easily from a stranger than from one of its own.", fx = { align = { order = -1 } } },
         { text = "Bring proof first. Rumour helps no one.", next = "BACK", reply = "You sound like the elders, and in this you are right, which stings a little. Bring me seeds and I will bring the Arch Druid the proof.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },
 
@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "You trust him that far?", next = "denalan_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     denalan_trust = {
@@ -132,7 +132,7 @@ P:NPC {
         { id = "cb_default", text = "I burn them in a stone pit away from any roots, and I stand there until the ash is cold. Nothing that poisonous should be buried in Teldrassil's soil." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
         { text = "Goodbye, Rellian.", next = "END" },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll come to you first.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     felmoss = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. Somebody needs to put it together.", next = "BACK", fx = { affinity = 1, learn = { "fel_moss" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ne_fandral = {

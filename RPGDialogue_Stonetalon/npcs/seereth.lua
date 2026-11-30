@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Is there no way to quiet them?", next = "w5_sleep2" },
         { text = "I hear them too. Sleeping in running water helps a little.", next = "BACK", when = { class = "SHAMAN" }, reply = "Running water? I will try it. Thank you, {class}. A shaman's trick from one who knows." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w5_sleep2 = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Then stop the cutting, whatever it takes.", next = "BACK", reply = "That is what I tell the elders. They tell me to be patient. I am tired of patience.", fx = { align = { order = -1 } } },
         { text = "Patience. The Horde must choose its battles carefully.", next = "BACK", reply = "Patience for whom? The spirits do not have it. But I hear you.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     spirits = {
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be calmed?", next = "spirits_calm" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     spirits_calm = {
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why send you alone?", next = "spirits_alone" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     spirits_alone = {
@@ -161,7 +161,7 @@ P:NPC {
       choices = {
         { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "It is, and I'm glad to hear it said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },
         { text = "Orgrimmar should have sent more. That's their duty.", next = "BACK", reply = "Perhaps they should, but Orgrimmar has a whole Horde to look after. I'd rather do what I can here than wait for help that may not come.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Then they get no mercy from me.", next = "BACK", reply = "Then the spirits of these hills will be glad of you. Start at Windshear Crag, where the saws never stop.", fx = { align = { light = -1 } } },
         { text = "Drive them out, but the hired hands just want wages.", next = "BACK", reply = "That's a kinder heart than mine, and maybe a wiser one. Spare the ones who run, then, but break the machines.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "venture_company" } } },
+        { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "venture_company" } } },
       },
     },
 
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "What else do you know of her?", next = "elders_magatha" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     elders_magatha = {
@@ -202,7 +202,7 @@ P:NPC {
       },
       choices = {
         { text = "The spirits sent it to you.", next = "BACK", fx = { trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     shaman_s = {
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll lend my voice.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

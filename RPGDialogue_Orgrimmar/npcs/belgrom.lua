@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "You'd break the Warchief's peace?", next = "hu_stance" },
         { text = "They have Northwatch in the Barrens too.", next = "BACK", reply = "They do, and they march out of it to harry the Crossroads whenever they like. That's what their truce looks like up close, {class}.", fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Those warriors deserve justice, not your reputation.", next = "BACK", reply = "They do, and I'll not pretend my pride isn't in it too. But dead is dead, and justice and my name both end at her throat.", fx = { affinity = -1, align = { honor = 1 }, learn = { "rimtori" } } },
         { text = "Vengeance is vengeance. I'll see her dead.", next = "BACK", reply = "Good, that's the answer I wanted. Bring me proof she's gone, and Valormok will have its graves avenged.", fx = { affinity = 1, align = { honor = -1 }, learn = { "rimtori" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "rimtori" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "rimtori" } } },
       },
     },
     agents = {
@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "ko_default", text = "Insects, if you can believe it, big ones crawling up out of the ground at the Field of Giants. I thought he was chasing beetles, but his letters keep getting more worried, and Korran isn't a troll who frightens easily." } },
       choices = {
         { text = "Then perhaps you should listen to him.", next = "BACK", fx = { learn = { "silithid" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     warchief = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Hiding a mistake from your Warchief isn't honest.", next = "BACK", reply = "Honest, no, but a commander learns which truths to carry and when. He'll have the whole of it, I swear, once there's an ending worth telling.", fx = { align = { order = 1 } } },
         { text = "Wise. Tell him when it's finished, not before.", next = "BACK", reply = "You understand command, then. A story told half-done is a weakness, and a story told finished is a victory.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hall = {

@@ -86,7 +86,7 @@ P:NPC {
         { text = "Some of them fight the Scourge harder than we do.", next = "forsaken_defend", fx = { align = { light = 1 }, npcFlag = { set = { "hm_millfriend" } } } },
         { text = "You're right. Burn the Mill and everything in it.", next = "forsaken_burn", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Why are you so sure they'll come?", next = "road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forsaken_defend = {
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "I've seen it with my own eyes.", next = "forsaken_seen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forsaken_seen = {
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you really go up there yourself?", next = "road" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Who did you see?", next = "tom", when = { ["not"] = { class = "WARLOCK" } } },
         { text = "Who did you see? I'll not judge.", next = "tom", when = { class = "WARLOCK", npcFlagBefore = "hm_softened" } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     tom = {
@@ -139,7 +139,7 @@ P:NPC {
           fail = { next = "tom_no", fx = { affinity = -1 } } },
         { text = "That isn't Tom any more. Tom died in the plague.", next = "tom_dead", fx = { align = { light = -1 } } },
         { text = "Maybe some of Tom is still in there.", next = "tom_alive", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tom_truth = {
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "You were frightened, Hal. Anyone would be.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tom_no = {
@@ -162,7 +162,7 @@ P:NPC {
       lines = {
         { id = "td_default", text = "That's what the priests say, and it's what I tell myself every morning when I bait the hooks. Tom's dead and in the Light, and that thing on the road is just wearing him." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     tom_alive = {
       lines = {
@@ -171,7 +171,7 @@ P:NPC {
           text = "There it is again, the soft word for the Mill. I knew you'd say it, and I wish to the Light I knew you were wrong." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
         { text = "I'll leave you be.", next = "END" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it the Forsaken, or something else?", next = "fishing_bend" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fishing_bend = {
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "That's sensible, Hal.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -202,14 +202,14 @@ P:NPC {
       choices = {
         { text = "Then I'll prove it with deeds, not words.", next = "xwarlock_deeds", fx = { align = { honor = 1 } } },
         { text = "Your fear doesn't concern me. Your bait does.", next = "xwarlock_bait", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarlock_deeds = {
       lines = {
         { id = "xwd_default", text = "Deeds, is it? Magistrate Maleb up the street has plenty of work against the Syndicate for you. Come back with Southshore's thanks, and I'll think about mine." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xwarlock_bait = {
       lines = {
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me the bait.", next = "BUSINESS" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -228,7 +228,7 @@ P:NPC {
       choices = {
         { text = "All of them, Hal. That's the Light's work.", next = "BACK", reply = "Good, then we're agreed, and I'll not lose a wink over any of them. My father always said the Light keeps no company with the restless dead.", fx = { align = { order = 1 } } },
         { text = "Some might be saved, not burned. I'd ask first.", next = "xlight_ask", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlight_ask = {
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "Who would you want saved, Hal?", next = "tom" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a start, Hal.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },
@@ -339,7 +339,7 @@ P:NPC {
         { text = "And after the war?", next = "orcs_camps" },
         { text = "Thrall's orcs aren't the ones who burned it.", next = "orcs_thrall", fx = { align = { light = 1 } } },
         { text = "Then you've every right to hate them.", next = "orcs_right", fx = { align = { light = -1 }, npcFlag = { set = { "cj_agreed" } } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     orcs_camps = {
@@ -351,7 +351,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "Orc", disposition = { min = 45 } }, { class = "SHAMAN" } } } },
           fail = { next = "camps_no", fx = { affinity = -1 } } },
         { text = "The Warchief was a slave at Durnholde. Remember that.", next = "camps_thrall" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     camps_truth = {
@@ -361,7 +361,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you're not as hard as you make out.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     camps_no = {
@@ -374,7 +374,7 @@ P:NPC {
       lines = {
         { id = "cth_default", text = "I know it, and so does every Forsaken in this town, and none of us mentions it in front of Krusk. Blackmoore had him in the keep while I stood on a fence down the hill, and I'll grant that's an odd thing to remember when I'm selling his people their bandages." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     orcs_thrall = {
       lines = {
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever tried to?", next = "orcs_camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     orcs_right = {
@@ -390,7 +390,7 @@ P:NPC {
         { id = "or_default", text = "Every right, and no use for it, which is the trouble. The Dark Lady needs their axes, so I smile and sell them thread, and I keep the rest for the long nights." },
         { id = "or_orc", when = { race = "Orc" }, text = "An orc agreeing that I'm right to hate orcs. Either you're very honest or very clever, and I'm not sure which would worry me more." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     home = {
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever go back?", next = "home_door" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     home_door = {
@@ -409,20 +409,20 @@ P:NPC {
       choices = {
         { text = "Your sister was frightened, not cruel.", next = "home_sister", fx = { align = { light = 1 } } },
         { text = "Then Southshore deserves whatever comes for it.", next = "home_curse", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     home_sister = {
       lines = {
         { id = "hs_default", text = "Frightened, yes, I've told myself so a hundred times. It doesn't stop me hating every lit window in that town, and there's a fisherman on their jetty who curses this hill every morning, and I find I hate him most of all." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     home_curse = {
       lines = {
         { id = "hc_default", text = "Whatever comes, and the apothecaries are working on it. I'll admit there are nights I think of my sister's shutter when they talk about the new plague, and I'm not sure what I'm hoping." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     town = {
@@ -431,7 +431,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of Krusk?", next = "town_krusk" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     town_krusk = {
@@ -441,7 +441,7 @@ P:NPC {
       choices = {
         { text = "He's an ally. Treat him as one.", next = "BACK", reply = "An ally, is he? The Dark Lady made that bargain, not me, and I'll sell him his bandages honestly, which is all the alliance he'll get from my counter.", fx = { align = { order = 1 } } },
         { text = "Keep your grudge. It's yours, not the Dark Lady's.", next = "BACK", reply = "That's the truest thing anyone's said to me in this town. She can keep her treaties, and I'll keep my father's memory, and we'll both mind our own business.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -459,7 +459,7 @@ P:NPC {
       lines = {
         { id = "xoj_default", text = "That's what the Warchief's people always say, and I'll own it's a fair thing to ask. I'll watch what you do, then, but I'll watch it from behind the counter." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xorc_war = {
       lines = {
@@ -467,7 +467,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you see in the camps?", next = "orcs_camps" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -478,7 +478,7 @@ P:NPC {
       choices = {
         { text = "Then we look after our own and no one else.", next = "BACK", reply = "Aye, cousin, that's the only wisdom the grave ever taught me. The living made their choice, and the orcs made theirs, and now we make ours.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "The orcs took us in. That counts for something.", next = "xdead_counts", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdead_counts = {
@@ -487,7 +487,7 @@ P:NPC {
       },
       choices = {
         { text = "Why can't you manage it?", next = "orcs" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -497,7 +497,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a start, Christoph.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

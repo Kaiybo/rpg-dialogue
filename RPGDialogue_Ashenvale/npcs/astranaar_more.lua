@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Post me where I'm needed, Sentinel.", next = "BACK", reply = "Then I'll post you east, and gladly, where the lightning is thickest. Elune guide your storms.", fx = { align = { order = 1 } } },
         { text = "I'll choose my own post.", next = "BACK", reply = "As you like, but choose well, and tell me where. A shaman unaccounted for is a shaman I worry about.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xdruid = {
@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "The Sisterhood holds this forest. The Circle should follow its lead.", next = "BACK", reply = "I'd be glad if the Circle thought so, but I'll not hold my breath. You speak like a Sentinel, druid.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The forest isn't the Sisterhood's to command. We answer to Cenarius.", next = "BACK", reply = "Cenarius would want the orcs gone too, I think. But I'll not argue theology with a druid.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "I'll ride with the Sentinels and serve Ashenvale.", next = "BACK", reply = "Then I'll be the one to tell Darnassus your name, and gladly. The nightsabers will be glad of you.", fx = { align = { order = 1 } } },
         { text = "I hunt alone. The Sentinels can manage.", next = "BACK", reply = "As you like, hunter. The forest will still be grateful, if you hunt the right things.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Then you'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
         { text = "Coin is coin. I take the best offer.", next = "BACK", reply = "Then I'll be watching who pays you, rogue. The Sentinels keep careful lists.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Then your law was wise. I'll respect it here.", next = "BACK", reply = "Thank you. The law is old, but it was written in grief, and we keep it.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is long enough to forgive.", next = "BACK", reply = "For you, perhaps, who did not drown. For us it is yesterday.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapriest = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "I'll serve the wounded as faithfully as any sister.", next = "BACK", reply = "Then the Sisterhood will hear of it, and gladly. The wounded don't care whose priest you are.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I serve my own faith, not the Sisterhood's approval.", next = "BACK", reply = "Your faith is your own, and I'll not question it. Only serve well, and that's enough for me.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapala = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Orders keep an army whole. I follow them.", next = "BACK", reply = "Then we understand each other, paladin. A Sentinel could ask for no better ally.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My conscience comes first, whatever my orders say.", next = "BACK", reply = "An honest answer, and one I'll remember. I hope your conscience and your orders rarely quarrel.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "Fair. If it ever slips, cut it down.", next = "BACK", reply = "Fair enough, and I'll hold you to it. The Sentinels will not hesitate.", fx = { align = { order = 1 } } },
         { text = "What I keep answers to me, not to your Sentinels.", next = "BACK", reply = "Then make sure it answers well. The Sentinels' patience is very thin for demons.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dd_honor = {
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "So everyone here reports to you.", next = "proven2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     proven2 = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the Horde be reasoned with?", next = "warsong_t2" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     warsong_t2 = {
@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1, learn = { "sentinels" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     scout_t = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll do enough.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     kal_lead = {
@@ -314,7 +314,7 @@ P:NPC {
       choices = {
         { text = "Then keep watch, Daelyshia. We need eyes like yours.", next = "BACK", reply = "I will, and gladly, as long as the birds will fly. Thank you, shaman.", fx = { align = { order = 1 } } },
         { text = "Fly higher. Low is dangerous.", next = "BACK", reply = "Higher is where the arrows are, shaman. Low and fast keeps them alive.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -323,7 +323,7 @@ P:NPC {
       choices = {
         { text = "Your roost, your rules. I'll change beyond the bridge.", next = "BACK", reply = "Thank you, and the birds will be grateful. It's a small thing, but it matters to them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My shape is my own. The birds will get used to it.", next = "BACK", reply = "They might, in a century or two. Until then, please, beyond the bridge.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -341,7 +341,7 @@ P:NPC {
       choices = {
         { text = "Fair. I won't put your birds in that danger.", next = "BACK", reply = "Thank you, truly. They've lost enough to the Warsong already.", fx = { align = { light = 1 } } },
         { text = "A bird or two is a fair price for good scouting.", next = "BACK", reply = "Not to me, and not to them. You'll walk, rogue.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -350,7 +350,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my hands still. Your birds, your rules.", next = "BACK", reply = "Thank you, and they'll fly gentler for it. Frost is the last thing they need.", fx = { align = { order = 1 } } },
         { text = "If something attacks mid-air, I'm casting, sulk or not.", next = "BACK", reply = "Fair, I suppose, and they'll forgive you once you've landed. Just don't make a habit of it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xapriest = {
@@ -359,7 +359,7 @@ P:NPC {
       choices = {
         { text = "I'll tend any bird that comes in wounded.", next = "BACK", reply = "Thank you, priest. I'll send for you if one comes in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Birds heal on their own. I've people to tend.", next = "BACK", reply = "They do, mostly, but not all of them. I'll manage, then.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xapala = {
@@ -368,7 +368,7 @@ P:NPC {
       choices = {
         { text = "We should defend, not strike first.", next = "BACK", reply = "That's my leaning too, and the birds would agree. Defence keeps them out of it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Strike them now, before they cut another grove.", next = "BACK", reply = "Maybe, but leave my birds out of it, please. They don't know about war.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -429,14 +429,14 @@ P:NPC {
       },
       choices = {
         { text = "Have the orcs ever brought one down?", next = "low2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     low2 = {
       lines = {
         { id = "lo2_default", text = "Not one of mine, and not for want of trying. I lost a saddle to an arrow last spring, and I keep it on the wall so the birds and I both remember." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "warsong" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "warsong" } } } },
     },
     birds = {
       lines = {
@@ -444,7 +444,7 @@ P:NPC {
       },
       choices = {
         { text = "They sound like Sentinels.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     hunter_d = {

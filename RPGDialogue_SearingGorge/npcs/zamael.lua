@@ -46,13 +46,13 @@ P:NPC {
       lines = {
         { id = "opthr_default", text = "You're kinder than I was at your age, and kinder than I deserve to hear. If even one of them looks up at the Moon and wonders, then perhaps my tablet was worth the dying." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_th_sword = {
       lines = {
         { id = "opths_default", text = "I cannot argue, for I know what they do in the dark, and I did some of it once. But I hope, for your sake, that you never need the mercy you would deny them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "What did you do while you served them?", next = "tale_deeds" },
         { text = "Something must have turned you back toward the Moon.", next = "tale_vision" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     tale_deeds = {
@@ -112,14 +112,14 @@ P:NPC {
       },
       choices = {
         { text = "What happened to you then?", next = "tale_death" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tale_death = {
       lines = {
         { id = "tde_default", text = "They found the tablet and called it blasphemy, and they killed me for it on this ridge. My spirit would not fade, and they keep it here to mock the goddess, or perhaps only to mock me." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     prayer = {
@@ -129,7 +129,7 @@ P:NPC {
       choices = {
         { text = "Who should hear it?", next = "prayer_astarii" },
         { text = "Why not ask for forgiveness?", next = "prayer_forgive" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     prayer_astarii = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "That honesty is worth something.", next = "BACK", reply = "Perhaps, and it is all I have left to give. Thank you for hearing it, {g:brother|sister}.", fx = { align = { honor = 1 } } },
         { text = "Pride, even in penance. You'd rather suffer.", next = "BACK", reply = "You may be right, and I have wondered it myself in the long nights. Even so, I will not ask for what I have not earned.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -159,14 +159,14 @@ P:NPC {
       choices = {
         { text = "Could any of them be turned back, as you were?", next = "op_hammer" },
         { text = "The cult seems to have come to the Gorge for a reason.", next = "hammer_gorge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hammer_gorge = {
       lines = {
         { id = "hg_default", text = "The fire under the mountain, and anything older that sleeps beneath it, for they go wherever the world is wounded. Be careful of their relics, mortal, because I helped make some of them." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     free = {
@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry, Zamael.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "They'll hear your story as a warning. I'll see to it.", next = "BACK", reply = "Then I can rest easier, if a ghost can rest at all. Elune keep you on the road home.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Your name should be forgotten. Let the prayer stand alone.", next = "BACK", reply = "That is a just answer, and I will not quarrel with it. Only see that the prayer is heard.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xfaith = {
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "Late faith is still faith. The Light turns no one away.", next = "BACK", reply = "You are kind to say it, {g:brother|sister}, and I pray Elune is as patient as you believe your Light to be.", fx = { align = { light = 1 } } },
         { text = "Faith that comes only after the vision is just fear.", next = "BACK", reply = "It may have been fear, at first, and I will not lie to you about it. But it stayed when the fear was gone.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

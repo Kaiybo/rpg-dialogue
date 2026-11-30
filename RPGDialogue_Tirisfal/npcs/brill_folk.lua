@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "They're vermin. I'll keep killing them until they stop coming.", next = "BACK", reply = "Good. That's the only treaty a gnoll understands, and Brill can't afford to offer another.", fx = { align = { light = -1 } } },
         { text = "They're only hungry. The plague took their game too.", next = "BACK", reply = "Hungry or not, they dig up our dead. Pity them if you must, but do it after they're buried.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -94,14 +94,14 @@ P:NPC {
       choices = {
         { text = "Kill them cleanly. Mocking their faith is beneath us.", next = "BACK", reply = "Beneath us, is it? The Crusade burns our people alive and calls it mercy, and you'd have me spare their feelings. Bring me the rings and keep your scruples to yourself.", fx = { align = { light = 1 } } },
         { text = "Good. Let them see their Light fail them.", next = "BACK", reply = "Exactly that, and I hope they feel it right to the end. Every ring in that box is one fewer prayer going up from the Scarlet Monastery.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     quest_where = {
       lines = { { id = "qw_default", text = "Solliden Farmstead to the west is crawling with them, and their watch posts line the road north toward the Monastery. Start at the farmstead, because the young ones there are careless and their rings come off easily." } },
       choices = {
         { text = "And the Monastery itself?", next = "quest_monastery" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     quest_monastery = {
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "v_default", text = "Lord Varimathras is the Dark Lady's lieutenant, and he sees to it that our war on the Crusade is waged properly. He's no Forsaken, being a demon of the old sort, but he serves her, and that's the only question that matters in Brill." } },
       choices = {
         { text = "A demon, serving the Forsaken? Can he be trusted?", next = "varim_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     varim_trust = {
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "vn_default", text = "Only so I remember who to watch, {class}. In Brill we say our loyalty aloud and often, and the ones who say it quietly get noticed, by me if by nobody else." } },
       choices = {
         { text = "I'll be sure to say it loudly, then.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -139,14 +139,14 @@ P:NPC {
       lines = { { id = "c_default", text = "They were Lordaeron's own once: soldiers, priests and farmers' sons who watched the plague take their kin and decided the cure was fire. Now they burn anything that walks without a heartbeat, and they'd burn Brill to its foundations if the Deathguard let them." } },
       choices = {
         { text = "Some of them must have been your neighbors.", next = "crusade_kin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     crusade_kin = {
       lines = { { id = "ck_default", text = "One of them was my brother-in-law, if the face I saw at Solliden was his, though I didn't stop to ask. He called me an abomination and loosed an arrow at me, and I took his ring, so I'd say the family accounts are settled." } },
       choices = {
         { text = "That's a hard thing to carry, Burgess.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -155,7 +155,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Brill is quiet by day and quieter at night, apart from the bats and Gordo the abomination dragging his feet past the tavern. The trouble always comes in from the fields, so I stand by the town hall and watch the road, and I send people like you to do the walking." } },
       choices = {
         { text = "Who else should I know in Brill?", next = "watch_town" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     watch_town = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "She gave us everything. I'll serve her the same way.", next = "BACK", reply = "Then we're of one mind, and you'll find no truer purpose in Lordaeron. Serve her well and the past can rot as it likes.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'd rather remember who I was. All of it.", next = "BACK", reply = "All of it? Then I hope you find more pleasant memories than I did. Most of mine ended on a wall with the Scourge coming over it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -221,7 +221,7 @@ P:NPC {
       choices = {
         { text = "Did you get the horse back?", next = "w3_back" },
         { text = "Falling's the first lesson, really.", next = "BACK", reply = "It's the lesson everyone learns whether I teach it or not. I just try to make sure they learn it on soft ground." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w3_back = {
@@ -259,14 +259,14 @@ P:NPC {
       lines = { { id = "ho_default", text = "A living horse is frightened of everything and a dead one is frightened of nothing, which sounds better than it is, because it'll walk you straight off a cliff if you let it. You don't steer with kindness, you steer with your will, and the horse always knows which you're using." } },
       choices = {
         { text = "Do they remember being alive?", next = "horses2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     horses2 = {
       lines = { { id = "ho2_default", text = "Sometimes one of them will stop at a field gate and just stand there, as if it's waiting to be let in for the night. I don't push them on when they do, though Zachariah says I'm sentimental and that bones don't remember pasture." } },
       choices = {
         { text = "Let them stand. They've earned that much.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     others = {
@@ -275,49 +275,49 @@ P:NPC {
       choices = {
         { text = "Only the Undercity's proven friends should ride them.", next = "BACK", reply = "Proven friends, aye, and the Dark Lady decides who those are. Still, I'm glad you understand that a skeletal horse isn't just a pony with fewer manners.", fx = { align = { order = 1 } } },
         { text = "A horse is a horse. Sell to anyone with coin.", next = "BACK", reply = "Coin's coin, I'll grant you, but the Dark Lady decides who rides her horses. I'll sell to whoever she says and let the rest grumble.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     lesson = {
       lines = { { id = "le_default", text = "Getting on, which sounds simple until the horse decides it's a statue and you're a fly. You put your foot in the stirrup and your will in the reins at the same moment, and if either one's late, you'll be sitting in the mud of Brill's main road." } },
       choices = {
         { text = "And the second lesson?", next = "lesson2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lesson2 = {
       lines = { { id = "l2_default", text = "Stopping, which is harder, because a dead horse has no reason to want to. You think of a wall in front of it, a real one you remember, and the beast believes you, and that's why the old soldiers make the best riders." } },
       choices = {
         { text = "Why the old soldiers?", next = "lesson3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     lesson3 = {
       lines = { { id = "l3_default", text = "Because they remember walls better than anyone, {class}, having stood on so many of them. The farmers think of fences and the horse jumps them, which is a lesson of its own, and a muddy one." } },
       choices = {
         { text = "I'll think of a very tall wall.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     zach = {
       lines = { { id = "za_default", text = "Zachariah sells the horses and I teach the riding, and he thinks that makes him the important one. He's a fair dealer and a poor rider, and he'd tell you the first and deny the second." } },
       choices = {
         { text = "Where does he get dead horses?", next = "zach2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     zach2 = {
       lines = { { id = "z2_default", text = "From the same place we all came from, the fields and stables the plague emptied, raised by the Undercity's people and sent up to Brill. I don't ask whose horse each one was, though now and then one of them knows the way to a farm that isn't there anymore." } },
       choices = {
         { text = "That's a sad thing, Velma.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xlife = {
       lines = { { id = "xl_default", text = "Every day, out to the fields north of here, on a grey mare who wouldn't cross running water for love or apples. I don't know what became of her, and I've stopped looking for her face among Zachariah's stock, mostly." } },
       choices = {
         { text = "Some things are better not found.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xliving = {

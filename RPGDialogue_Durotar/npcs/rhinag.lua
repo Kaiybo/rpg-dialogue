@@ -46,14 +46,14 @@ P:NPC {
         { id = "w2af2_troll", when = { race = "Troll" }, text = "Harder, cousin, because now I know why he does it. You'd do de same; a Darkspear teacher who goes soft be a teacher wit' dead students. But I'll sit by deir mats when dey get stung, like he sat by mine." },
         { id = "w2af2_default", text = "Harder, mon, because now I know why he does it. But I'll sit by deir mats when dey get stung, like he sat by mine, an' I won't tell dem either." },
       },
-      choices = { { text = "A good teacher, then.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "A good teacher, then.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     rh_rituals = {
       lines = { { id = "rh_rituals_l", text = "Because he say a troll who wants the old knowledge must prove he can hunt, and not just fight. Boars, then scorpids, then things that think back at you, mon, and every one with a ritual before and after." } },
       choices = {
         { text = "What does the ritual ask of you?", next = "rh_rituals2" },
         { text = "It sounds like a long road.", next = "rh_rituals2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     rh_rituals2 = {
@@ -68,14 +68,14 @@ P:NPC {
       choices = {
         { text = "Slizzy's beast looked half dead to me.", next = "rh_quiet2" },
         { text = "Do the farmers trust her?", next = "rh_quiet2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rh_quiet2 = {
       lines = { { id = "rh_quiet2_l", text = "Half dead, and all fight, de same as me today. De farmers trust anyone who keep de scorpids off de feed, mon, and Slizzy keeps watch at night so I can sleep, which I be grateful for." } },
       choices = {
         { text = "Then the farm's in good hands.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Why go without the antidote?", next = "pride" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     pride = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Respect for the prey keeps you alive.", next = "BACK", reply = "It does, mon, and I learn it with a scar to remind me. The beasts be wiser than we think, and the wise hunter knows it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Or strike faster next time. Study wastes time.", next = "BACK", reply = "Faster, maybe, but faster be what got me hurt. I'll study the next one, mon, and strike after.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     korghan = {
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Rocktusk Farm raise boars for Orgrimmar's tables, and the scorpids come up out of the rocks to steal the feed. I keep dem back, mostly, and today mostly wasn't enough, mon." } },
       choices = {
         { text = "Honest work. Somebody has to do it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     heal = {

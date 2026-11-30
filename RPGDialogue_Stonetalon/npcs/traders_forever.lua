@@ -55,14 +55,14 @@ P:NPC {
       lines = { { id = "w5_worst_l", text = "Ah. A Venture Company foreman come to Tuu'li, laughin', an' ask what de spirits see for him. Tuu'li close his eyes, an' see nothin', mon. Not darkness. Nothin'. So Tuu'li tell him de spirits be shy today, an' take his coin." } },
       choices = {
         { text = "What happened to him?", next = "w5_worst2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "A tree fall on him de next week, mon, one of de ones his own crew been cuttin'. Xaphod say it be coincidence. Tuu'li say maybe. But since dat day, when Tuu'li see nothin', he don't take de coin. Some fortunes, you give for free." } },
       choices = {
         { text = "Some fortunes shouldn't be sold at all.", next = "BACK", reply = "Ya, mon. That be the first true thing Tuu'li learn in dis job." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     mystic = {
@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "So it's a trick.", next = "trick" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trick = {
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "Comfort is worth paying for. No harm done.", next = "BACK", reply = "Dat be what Tuu'li always say, mon, and you be the first to agree out loud. Take a vial, and walk away a little happier.", fx = { align = { honor = -1 } } },
         { text = "A lie is a lie, however kindly it's told.", next = "BACK", reply = "A lie, maybe, but a kind one, and the world got plenty of the other kind already. Tuu'li will think on it, mon, between customers.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     fortune = {
@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "That's every adventurer's fortune.", next = "every" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     every = {
@@ -108,7 +108,7 @@ P:NPC {
         { id = "p_default", text = "Because everybody who comes up this road is going somewhere far away, mon, and they all have somebody waiting at the other end. A gift wrapped nice means you thought of them, even if you bought it from a troll at the side of the road." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xaphod = {
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust him?", next = "trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trust = {
@@ -125,7 +125,7 @@ P:NPC {
         { id = "t_default", text = "With my life, mon, never with my money. He would say the same about me, and we both be right, so de partnership works." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     road = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Even the Venture Company goblins?", next = "road2" },
         { text = "Night elves stop at a troll's stall?", next = "road2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road2 = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "So you do hear something, sometimes?", next = "voodoo2" },
         { text = "Then your fortunes aren't all a trick.", next = "voodoo2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     voodoo2 = {
@@ -251,7 +251,7 @@ P:NPC {
       lines = { { id = "w5_deal_l", text = "Sold a crate of mining picks to a Venture Company crew in the morning, pal, then sold a box of bandages to the druids who'd been fightin' 'em by afternoon. Same day, same spot. That's the beauty of a crossroads. Everybody's buying from the middle." } },
       choices = {
         { text = "You don't mind selling to both sides?", next = "w5_deal2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w5_deal2 = {
@@ -259,7 +259,7 @@ P:NPC {
       choices = {
         { text = "Somebody has to sell in the middle. It's honest trade.", next = "BACK", reply = "That's what I keep tellin' Tuu'li! Finally, a customer with sense.", fx = { align = { honor = 1 } } },
         { text = "Arming both sides makes you part of the killing.", next = "BACK", reply = "Hey, I sell picks and bandages, pal. The killing they bring themselves.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     picks = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "That's opportunistic.", next = "opportunistic" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     opportunistic = {
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "Charge what the market bears. That's fair trade.", next = "BACK", reply = "Now there's a customer who understands economics, pal. I'm puttin' you on my mailing list, and my kitten likes you too.", fx = { align = { honor = -1 } } },
         { text = "Charge a fair price, even when you could charge more.", next = "BACK", reply = "Ooh, a moralist in Stonetalon, now I've seen everything, pal. I'll think about it, honest, right after I've counted today's take.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     kitten = {
@@ -288,7 +288,7 @@ P:NPC {
       },
       choices = {
         { text = "You're selling a stowaway kitten?", next = "stowaway" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     stowaway = {
@@ -296,7 +296,7 @@ P:NPC {
         { id = "st_default", text = "I'm finding her a loving home, pal, at a price that reflects the loving. Tuu'li says she has a mystic aura, which bumps her up a bit, and she's fed and brushed and everything, so you're getting quality." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bootybay = {
@@ -305,7 +305,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the harpies bother you?", next = "harpies" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     harpies = {
@@ -313,7 +313,7 @@ P:NPC {
         { id = "h_harpies", text = "Only when they're buying, which is never, so yeah, they bother me. Tuu'li waves his hands and mutters, and they mostly fly away, and I don't ask whether it's real magic or they just think he's crazy." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     venture = {
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the difference, really?", next = "difference" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     difference = {
@@ -331,7 +331,7 @@ P:NPC {
         { id = "d_default", text = "The difference, pal, is that I sell you a pick, and they'd sell you the mountain, then cut down the trees, then charge you for the stumps. Me, I'm small, honest money, and small honest money doesn't get anybody chased out of the mountains by angry elves." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

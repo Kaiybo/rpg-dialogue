@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "You used a friend's trust?", next = "w9_trust2" },
         { text = "He'll never forgive that.", next = "w9_trust2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Betraying a friend is the lowest crime.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Spoken like someone who's never been offered anything worth the price." },
         { text = "In war, every advantage is fair.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha! At last, a grunt with some sense. Pity you serve the wrong chief." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "Winning? They're renegades hiding in a mountain.", next = "why_power" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why_power = {
@@ -128,7 +128,7 @@ P:NPC {
       choices = {
         { text = "Freedom built on demons and dragons isn't freedom.", next = "BACK", reply = "Spoken like a dog who's never tasted real meat. The Blackrock feast while Kargath eats dust, and you call that freedom.", fx = { align = { order = 1 } } },
         { text = "Strength is strength. I can see the appeal.", next = "BACK", reply = "Of course you can, because you've got eyes. Kargath will never give you what the Blackrock gave me, so think on that on the long road home.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Soldiers died because of what you told them.", next = "secrets_cost" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     secrets_cost = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "You held the map. That's worse.", next = "BACK", reply = "Worse, is it? A map never killed anyone, whelp, and the hands that used it belong to braver orcs than you.", fx = { align = { honor = 1 } } },
         { text = "War's war. Information's a weapon like any other.", next = "BACK", reply = "Now you talk like someone who's lived through a war. Kargath forgets that when it calls me traitor, and it won't remember until it's too late.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -160,14 +160,14 @@ P:NPC {
       },
       choices = {
         { text = "And if I make it?", next = "fate_kargath" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     fate_kargath = {
       lines = {
         { id = "fk_default", text = "Then Goretooth will have me killed, and I'll die knowing the Blackrock have Kargath's measure. I'd call that a fair trade, though you won't." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     xhorde = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "What we were nearly destroyed us. Thrall saved us.", next = "BACK", reply = "Thrall saved us by teaching us to bow to humans. I'll take the old blood and the old fire over that kind of salvation every time.", fx = { align = { light = 1 } } },
         { text = "Maybe we did go soft. You're still a traitor.", next = "BACK", reply = "Traitor to a Horde that forgot itself, aye, and I'll wear the name gladly. At least you have the guts to admit what you see.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xorc = {
@@ -189,7 +189,7 @@ P:NPC {
       choices = {
         { text = "A free orc is no one's tool.", next = "BACK", reply = "Pretty words for a mule in a free orc's harness. Go back to Kargath and tell me how free you feel.", fx = { align = { honor = 1 } } },
         { text = "Everyone's someone's tool. You just chose badly.", next = "BACK", reply = "Badly, you say, from where you stand on that dirt. Come up and see the forges in Blackrock Spire, and then tell me again.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

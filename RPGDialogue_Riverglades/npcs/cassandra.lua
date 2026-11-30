@@ -76,7 +76,7 @@ P:NPC {
         { text = "A soldier who can't pay should still get fed.", next = "BACK", reply = "That's what I tell the quartermaster every week, love, and he hates hearing it as much as you'd think.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If they can't pay, they can go hungry like anyone else.", next = "BACK", reply = "Then you've never watched a hungry boy pick up a sword, love. I have, and I'll not do it again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Is there anything they need?", next = "dd_cages2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dd_cages2 = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Feed them up and send them back. Demar needs every sword.", next = "BACK", reply = "He does, and they'll go, because they're soldiers and that's what soldiers do. I'll just make sure they go with full bellies.", fx = { align = { order = 1 } } },
         { text = "They've done enough. Let them rest, whatever Demar says.", next = "BACK", reply = "Don't let the Commander hear you say it, love, but I've been hiding the youngest in my kitchen for two days, and nobody's come looking yet.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "What are the green bits?", next = "w9_stew2" },
         { text = "It smells wonderful.", next = "w9_stew2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "w9_stew2_d", text = "Herbs, love, I just told you. Well, mostly herbs, and a bit of riverweed that Bertrand swears by, and he's the only one in Farholde who's never once been sick, so I trust him on it." } },
       choices = {
         { text = "Then I'll have a bowl.", next = "BACK", reply = "Good, sit down. You look like you've been living on hope and hardtack." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -138,14 +138,14 @@ P:NPC {
       lines = { { id = "fe_default", text = "Fish from the sea, boar from the hills when the hunters are lucky, and bread from flour that comes in by sea and costs too much. I stretch it, and I stretch it, and somehow it stretches." } },
       choices = {
         { text = "It can't always be enough.", next = "fed_enough" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fed_enough = {
       lines = { { id = "fn_default", text = "Some weeks. When it's thin, I feed the ones riding out first and the rest of us eat what's left, and nobody complains, because everybody here remembers the siege." } },
       choices = {
         { text = "The riders first? That seems right.", next = "fed_riders" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     fed_riders = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "Good. The sick need it more than the rules do.", next = "BACK", reply = "That's what I tell myself when Demar counts the sacks. Don't tell him, mind, or I'll be cooking for the riders alone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Orders are orders, even in a kitchen.", next = "BACK", reply = "They are, and I follow them, mostly. The sick ones only get the scrapings, honest.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -162,14 +162,14 @@ P:NPC {
       lines = { { id = "go_default", text = "Who's courting whom, who drank too much at the port, and whether the Commander's ever going to sleep. Mostly it's worry, love, dressed up as gossip." } },
       choices = {
         { text = "Folk here seem worried about something.", next = "gossip_worry" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gossip_worry = {
       lines = { { id = "gw_default", text = "The cultists in their fortress up the river, the soldiers coughing in the chapel, and the Horde over at Rog'mar. Nobody says Stormwind's coming to help, and nobody's said it in years." } },
       choices = {
         { text = "Maybe I can change that.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
       },
     },
 
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "si_default", text = "I was a girl, and I remember being hungry, and I remember the night the Brotherhood rode out of the gate and didn't stop. After that I decided nobody in this keep would ever go hungry again if I could help it." } },
       choices = {
         { text = "And you've kept that promise.", next = "BACK", fx = { affinity = 2, learn = { "siege_of_farholde" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

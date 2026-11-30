@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "fw_default", text = "The plague, because it went into the soil and stayed there, and a tree drinks whatever the soil gives it. The wolves only kill what moves, but the plague poisons what stands still, and these pines can't walk away." } },
       choices = {
         { text = "Can it ever be cleaned?", next = "forest_hope" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     forest_hope = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "The land should be healed for its own sake.", next = "BACK", reply = "For its own sake, yes, and for the creatures that still try to live in it. The Earth Mother does not ask whether a wound deserves healing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dead forest suits the dead well enough.", next = "BACK", reply = "Perhaps it does, for now, but the dead will not always be the only ones walking here. I will keep planting.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because Cairne Bloodhoof gave his word to the Warchief, and the Warchief gave his to the Dark Lady, and a Runetotem keeps the words her elders give. Also because a forest is a forest, whoever lives in it, and this one is crying out." } },
       choices = {
         { text = "Do all the tauren feel that way?", next = "why_tauren" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why_tauren = {
@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "Then you're right to be here. Healers go where it hurts.", next = "BACK", reply = "That is what I told the elders at the Bluff, though more slowly. Thank you; it is good to hear it from another.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Your kin may be right. Some things shouldn't be mended.", next = "BACK", reply = "Perhaps, and I have wondered it on the cold nights. But I have never yet walked past a wounded thing, and I will not start here.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -114,21 +114,21 @@ P:NPC {
       lines = { { id = "sb_default", text = "Anything that lives where it shouldn't. Tonga writes that the beasts around the Wailing Caverns are changing, growing larger and stranger, and if there's some wild power in those caves pushing life outward, I want to know what it feels like." } },
       choices = {
         { text = "Isn't that power dangerous?", next = "shell_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     shell_danger = {
       lines = { { id = "sd_default", text = "Very possibly, and I'd only study it, not pour it on the pines. A druid who uses a power before she understands it ends up with a forest worse than the one she started with, and Silverpine already has one mage's mistake running through it on four legs." } },
       choices = {
         { text = "I'll keep an eye out for Tonga's messenger.", next = "BACK", fx = { learn = { "wailing_caverns" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     shell = {
       lines = { { id = "s_default", text = "That life wants to go on, even after the body that carried it is gone, and that's a strange lesson to learn surrounded by Forsaken. The shell should be cold and dull by now, but it's warm, as if something in the Barrens is still feeding it." } },
       choices = {
         { text = "Could that power heal this forest?", next = "shell_use" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shell_use = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Take your time. A rushed cure is a new sickness.", next = "BACK", reply = "You speak with the patience of the plains, friend. I will take my time, and the shell will keep until I understand it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Silverpine can't wait. Use it and learn as you go.", next = "BACK", reply = "Silverpine has waited for years already, and a little longer will not kill it. I will not make a new sickness in haste.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Why do the apothecaries want to know that?", next = "neigh_apoth" },
         { text = "And the others at the Sepulcher?", next = "neigh_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     neigh_apoth = {
@@ -155,21 +155,21 @@ P:NPC {
       choices = {
         { text = "You should stop answering them, Mura.", next = "BACK", reply = "Perhaps I should, but they always ask so politely. I will keep watching what they do with my answers.", fx = { align = { honor = 1 } } },
         { text = "Their work keeps the Forsaken alive. Help them.", next = "BACK", reply = "It does, and I have seen it. I will help where I can, and pray to the Earth Mother that I am right.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     neigh_others = {
       lines = { { id = "no_default", text = "Gwyn Farrow, who sells mushrooms here, wants to know which ones I'd eat, which is none of them. Old Wallace the Blind sits out in the cold and says the trees whisper to him, and I haven't the heart to tell him I hear them too." } },
       choices = {
         { text = "What do the trees say?", next = "neigh_trees" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     neigh_trees = {
       lines = { { id = "nt_default", text = "Nothing in words, only a slow sort of ache, the way an old bull's knees ache before the rain. When I hear it ease a little, I know I've done something right that day." } },
       choices = {
         { text = "I hope you hear it ease more often.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Not alone and not quickly, and the Circle's elders would tell you not at all. I think the earth heals what it's given time and help to heal, and the only question is whether anyone here will give it either." } },
       choices = {
         { text = "Then I'll give it some of my time.", next = "druid_stance" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     druid_stance = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "Balance needs patience. I'll do it gladly.", next = "BACK", reply = "Then the pines will feel it, and so will I. Start by the north wall, where my one green sapling is.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'd rather burn the rot out and let it regrow.", next = "BACK", reply = "Fire has its season on the plains, but not in a sick forest. Here it would only leave ash. Be patient.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -194,14 +194,14 @@ P:NPC {
       lines = { { id = "ho_default", text = "Every morning, when the fog comes in grey instead of gold. I miss the smell of grass after the rain and the sound of the kodo in the valley, and I miss being somewhere the ground isn't sad." } },
       choices = {
         { text = "Then why not go back?", next = "home_back" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     home_back = {
       lines = { { id = "hb_default", text = "Because Mulgore doesn't need me, and this place does. The Earth Mother gave us the plains, but I don't think she meant for us to stay inside them forever, and somebody of our people ought to be here when the Forsaken finally ask for help." } },
       choices = {
         { text = "I'm glad it's you, Mura.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Official ones, mostly, sealed and dull. Requisitions for the High Executor, reports for Magistrate Sevren in Brill, and the odd private note from a Deathguard to someone he used to love, which I find very touching and never open." } },
       choices = {
         { text = "You never open any of them?", next = "letters_never" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     letters_never = {
@@ -287,7 +287,7 @@ P:NPC {
       choices = {
         { text = "An honest courier is worth his weight in silver.", next = "BACK", reply = "He is, and I'd thank you to mention it to whoever hires next. Silver's very welcome.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A courier who doesn't read is wasting his chances.", next = "BACK", reply = "Wasting my chances, perhaps, but keeping my neck, which I've grown fond of. I'll stay ignorant.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -295,14 +295,14 @@ P:NPC {
       lines = { { id = "r_default", text = "Dangerous enough to keep honest men off it, which is good for business. There are worgen in the hills past Pyrewood, and gnolls by the river, and the bridge at the Tirisfal border has Scourge stragglers who don't know they've lost the war." } },
       choices = {
         { text = "How do you get through alive?", next = "road_how" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     road_how = {
       lines = { { id = "rh_default", text = "I don't stop, I don't look in anyone's eyes, and I don't carry anything a worgen would want, which is most things. I also know which Deathguard post has the friendliest fire, and I time my walking accordingly." } },
       choices = {
         { text = "That's a sensible way to live, or not live.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -313,7 +313,7 @@ P:NPC {
       },
       choices = {
         { text = "So anyone could pay you to carry anything.", next = "employer_any" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     employer_any = {
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "Then you ought to be careful who you serve.", next = "BACK", reply = "I am careful, more careful than you'd guess. Careful is why I'm still carrying letters and not lying in the lake.", fx = { align = { order = 1 } } },
         { text = "Good. A clever man works for whoever pays best.", next = "BACK", reply = "Exactly, and you'd be amazed how many people find that shocking. Good day to you.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -330,14 +330,14 @@ P:NPC {
       lines = { { id = "nw_default", text = "Brill's magistrate wants more Deathguard and won't get them, and the apothecaries want more pumpkins and will. Here at the Sepulcher the High Executor is short of everything except enemies, which he has in a wonderful variety." } },
       choices = {
         { text = "Any news you're not supposed to share?", next = "news_secret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     news_secret = {
       lines = { { id = "ns_default", text = "None at all, because I don't read the letters, as I believe I mentioned. I will say that some very well-dressed humans keep turning up in Hillsbrad and the Alterac hills, and that they never seem to need a messenger, which is rude of them." } },
       choices = {
         { text = "Who are they?", next = "news_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     news_who = {
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "Thieves and traitors. They should hang.", next = "BACK", reply = "Some of them should, I'm sure, but they pay their postage on time. I'll leave the hanging to the magistrates.", fx = { align = { honor = 1 }, learn = { "syndicate" } } },
         { text = "Every house fights for what's theirs. I can't blame them.", next = "BACK", reply = "Neither can I, between us, though I'd never say so in Southshore. Every lord thinks his land is his.", fx = { align = { honor = -1 }, learn = { "syndicate" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "syndicate" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "syndicate" } } },
       },
     },
 
@@ -357,14 +357,14 @@ P:NPC {
       },
       choices = {
         { text = "Who sent you a letter of introduction?", next = "satchel_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     satchel_who = {
       lines = { { id = "sw_default", text = "Friends of a friend, who need a reliable man on the Brill road and pay him properly. Now, I'm going to walk out of that door, and you're going to remember that the Deathguard like me very much." } },
       choices = {
         { text = "You're carrying for the Syndicate, aren't you?", next = "satchel_accuse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     satchel_accuse = {
@@ -376,7 +376,7 @@ P:NPC {
       choices = {
         { text = "I'll be telling the deathstalkers about you.", next = "END", reply = "Then I'll be gone before they arrive, and you'll have a very dull story to tell them. Good day.", fx = { affinity = -2, align = { order = 1 }, learn = { "syndicate" } } },
         { text = "Your secret's safe. Everyone needs to earn a living.", next = "BACK", reply = "Thank you. You're a reasonable person, and I'll remember it, whoever I'm carrying for.", fx = { affinity = 1, align = { order = -1 }, learn = { "syndicate" } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "syndicate" } } },
+        { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "syndicate" } } },
       },
     },
   },

@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your orders, Marshal, and earn that trust.", next = "BACK", reply = "Good, that's all I ask. Check the board by the door and we'll see how you do.", fx = { align = { order = 1 } } },
         { text = "I'll fight my way, Marshal. Judge me by results.", next = "BACK", reply = "Results I'll take, but I'll still want to know how you got them. My town, my rules.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Put me on your roster, Marshal. I'll follow your orders.", next = "BACK", reply = "Good, and you'll find the roster by the door. Fargodeep first, if you please.", fx = { align = { order = 1 } } },
         { text = "I'll clear the mines my own way, roster or no roster.", next = "BACK", reply = "Clear them however you like, so long as the farmers can go back to work. I'll do the paperwork.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xlock = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Nothing will come up those stairs while I'm down there.", next = "BACK", reply = "That's all I ask, and I'll hold you to it. My guards have enough to worry about.", fx = { align = { light = 1 } } },
         { text = "What happens below those stairs is my business, Marshal, not the Guard's.", next = "BACK", reply = "It becomes the Guard's business the moment it comes up those stairs. Remember that.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_q = {
@@ -154,7 +154,7 @@ P:NPC {
       choices = {
         { text = "The farmers come first. I'll help.", next = "BACK", reply = "Good, and the farmers will be glad of it. The wolves are thickest by the river.", fx = { align = { order = 1 } } },
         { text = "The wolves were here before the farmers.", next = "BACK", reply = "Maybe so, but the farmers are the ones paying taxes. I'll keep the wolves thin and the families fed.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapriest = {
@@ -246,7 +246,7 @@ P:NPC {
       },
       choices = {
         { text = "That's all I ask, Marshal.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dg_xnelf_fail = {
@@ -571,7 +571,7 @@ P:NPC {
       lines = {
         { id = "aw_default", text = "Someone who was owed money and never got it. That's all I'll guess aloud, because a marshal who guesses aloud is a marshal who starts riots." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "defias" } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "defias" } } } },
     },
     rebuff = {
       lines = { { id = "rb_default", text = "I don't take lessons in keeping the peace from someone who hasn't kept any. Good day." } },
@@ -595,7 +595,7 @@ P:NPC {
       },
       choices = {
         { text = "How big is the bounty?", next = "BUSINESS", fx = { trait = { greedy = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -699,7 +699,7 @@ P:NPC {
       lines = {
         { id = "ap_default", text = "It's a report. Politics is hard to keep track of these days, so I've stopped trying and I keep track of kobolds instead." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     farmhand = {
@@ -721,7 +721,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Good, and I'll be glad to hear it echo back to me. Somebody has to say it.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
         { text = "Shouting won't feed Westfall, so I'll leave it to the city.", next = "BACK", reply = "It won't, you're right, but neither will silence. Do what you think best.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -739,7 +739,7 @@ P:NPC {
       lines = {
         { id = "nl_default", text = "Then we've something in common. Take a sword and be useful out here. The younger ones of good houses used to, before the city got comfortable." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
 
     footmen = {
@@ -749,7 +749,7 @@ P:NPC {
       choices = {
         { text = "I will. And one for you, Marshal.", next = "BACK", reply = "Thank you, and I'll take mine quietly, if you don't mind. Go to the bridge.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 }, standing = { goldshire = 2 } } },
         { text = "I'm no priest, Marshal, and prayers won't bring them back.", next = "BACK", reply = "No, they won't, and I'd not hoped they would. I just thought somebody should say the words.", fx = { align = { light = -2 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     warrior = {
@@ -781,7 +781,7 @@ P:NPC {
     },
     hunter2 = {
       lines = { { id = "hunter2_l", text = "The river by the Brackwell farm, then, and the old camp at Forest's Edge. If you're right, I'll owe you a drink, and if you're wrong, take a number." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     rogue = {
       big = true,
@@ -801,7 +801,7 @@ P:NPC {
     },
     dwarf2 = {
       lines = { { id = "dwarf2_l", text = "Once, over a song, and the song started it. If you want work, the Jasperlode and Fargodeep mines are full of kobolds, and a dwarf knows a mine better than any footman I've got." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     -- 0.71.0 depth: Dughan himself (sub-hub): his past, his guards and Stormwind's answer, his neighbours, a farmers' militia, what he asks of you.
@@ -868,7 +868,7 @@ P:NPC {
       },
       choices = {
         { text = "Ledgers and lanterns. That's good advice.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -881,7 +881,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { origin = "human_city_guard" }, { townStanding = { town = "goldshire", min = 30 } } } } },
           fail = { next = "dg_letter_no", fx = { affinity = -1 } } },
         { text = "Then count me as one more pair of hands.", next = "BACK", fx = { affinity = 2, standing = { goldshire = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dg_letter = {
@@ -899,7 +899,7 @@ P:NPC {
       },
       choices = {
         { text = "So would I, Marshal.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dg_letter_no = {
@@ -918,7 +918,7 @@ P:NPC {
       choices = {
         { text = "What about McBride?", next = "dg_mcbride" },
         { text = "And Gryan Stoutmantle?", next = "dg_gryan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dg_mcbride = {
@@ -936,7 +936,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm not sure he can hold.", next = "dg_gryan2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dg_gryan2 = {
@@ -945,7 +945,7 @@ P:NPC {
       },
       choices = {
         { text = "Then send me west when I'm ready.", next = "BACK", fx = { affinity = 1, learn = { "westfall", "people_militia" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -958,7 +958,7 @@ P:NPC {
         { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "That's what my gut says too, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them arm. Folk have a right to defend their own.", next = "BACK", reply = "That's the other half of my gut talking, and the louder half some nights. I'll weigh it before the month's out.", fx = { align = { order = -1 } } },
         { text = "What will you tell them?", next = "dg_militia2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dg_militia2 = {
@@ -967,7 +967,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a marshal's answer.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -988,7 +988,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll hear it from me first, Marshal.", next = "BACK", fx = { affinity = 2, standing = { goldshire = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -1007,7 +1007,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk it tonight, Marshal.", next = "BACK", fx = { affinity = 2, standing = { goldshire = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     dg_road = {
@@ -1016,7 +1016,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone ever come asking?", next = "dg_road2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dg_road2 = {
@@ -1025,7 +1025,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you for keeping it, Marshal.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     dg_squire = {
@@ -1043,7 +1043,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pray for them, Marshal.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dg_tired = {

@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Why is Moonglade so peaceful?", next = "peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     peace = {
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that peace ever break?", next = "peace_break" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     peace_break = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Neutral ground matters. Keep it sacred.", next = "BACK", reply = "It is sacred, and the Keeper would say so more gently than I do. Every quarrel left at that water's edge is one less grave in Ashenvale.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Peace imposed by blades isn't really peace.", next = "BACK", reply = "Perhaps it isn't, but I've never had to draw my blade here, and that's the point of carrying it. A peace that holds is worth more than one that's pure.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trials = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "What happens in the Trial of the Lake?", next = "lake" },
         { text = "What's the pendant?", next = "pendant" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     lake = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever failed?", next = "failed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     failed = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "The trial should be hard. That's its worth.", next = "BACK", reply = "It should, and that's why the ones who come back with Dendrite's nod walk differently. A trial you can't fail teaches nothing.", fx = { align = { honor = 1 } } },
         { text = "I'd find a shortcut, if one existed.", next = "BACK", reply = "There isn't, and the lake has seen every young druid try to find one. The only way across is through, and the water knows it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pendant = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "Who broke it, and why?", next = "pendant_broke" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     pendant_broke = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "So the pendant is a lesson in itself.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     sworn = {
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever regret it?", next = "regret" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     regret = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Your oath is your honor. Hold to it.", next = "BACK", reply = "I will, and you're kind to say so. The Keeper has never once asked me to stay, which is exactly why I do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You've paid enough. Go see the world, Tajarri.", next = "BACK", reply = "It's a kind thought, and some mornings I'm tempted to take it. But the shrine would miss me, I think, and I'd miss it more.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     scimitar = {
@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood. I'll mind my manners.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -186,7 +186,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be patient. Thank you, Tajarri.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlight = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "All prayer is welcome where there's reverence.", next = "BACK", reply = "I've always thought so. Kneel by the water, then, where the old druids kneel, and don't mind if one of them frowns at you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll keep my faith to myself here.", next = "BACK", reply = "You needn't, though I understand it. The shrine has heard stranger prayers than yours and never minded.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "w5_never_l", text = "Then I pay it back myself, out of my own wages, one coin at a time. It'll take me four years. Thork says it wasn't my fault. Thork also hasn't offered to pay it for me, I notice." } },
       choices = {
         { text = "Should you have to pay it back at all?", next = "w5_never2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_never2 = {
@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "A keeper answers for his box, whatever took it. Pay it back.", next = "BACK", reply = "Aye. That's the hard road, and the only one where I can look them in the eye.", fx = { align = { honor = 1 } } },
         { text = "The Horde should cover it. You aren't to blame for raptors.", next = "BACK", reply = "Tell that to Thork, and loudly, because he hasn't heard it from me yet.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     raptors = {
@@ -96,12 +96,12 @@ P:NPC {
       choices = {
         { text = "The guards earned that silver. It comes back.", next = "BACK", reply = "Good, because that's the only answer the guards will accept. Bring it back to this strongbox, and I'll count every coin of it in front of them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let it go. Pay them from somewhere else.", next = "BACK", reply = "You sound like Thork, and I've already told Thork no. Pay a guard from some other purse and he learns that his own pay was never safe.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     shiny = {
       lines = { { id = "sh_default", text = "Then they've got expensive taste. I've seen magpies with more sense, and they at least don't bite." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     guards = {
       lines = { { id = "g_default", text = "Badly. A grunt who isn't paid still stands his watch, because he's Horde, but he stands it angry, and angry guards look at me when I walk past." } },
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Harpies to the north, centaur to the west, quilboar to the south, and now raptors in the strongbox. Thork holds it together, and the rest of us try not to make his job harder." } },
       choices = {
         { text = "That's a lot of enemies for one town.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dogran = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "You sleep on the guards' pay?", next = "tower2" },
         { text = "A raptor got past you. That must sting.", next = "tower2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tower2 = {
@@ -138,7 +138,7 @@ P:NPC {
       choices = {
         { text = "Takk? Who's that?", next = "grounds2" },
         { text = "Raptors with a lair full of silver. I'd go.", next = "grounds2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     grounds2 = {

@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "Does the ogre usually step aside?", next = "w9_best2" },
         { text = "You don't sound impressed.", next = "w9_best2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "w9_best2_d", text = "So far, aye, which is the only reason he's still alive and still breaking my shields. I mend them without complaint, mostly, because a man who stands that close to the Firegut is worth a lot of hammering." } },
       choices = {
         { text = "Keep his shields coming.", next = "BACK", reply = "I will. He keeps me in work, and I keep him in one piece." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fs_supply = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Learn from your enemies. Pride won't win this war.", next = "BACK", reply = "You're likely right, and that's what galls me most about it. Bring me a Dark Iron blade off one of those brutes and I'll study it, though I'll curse the whole time.", fx = { align = { honor = -1 } } },
         { text = "Some things you don't learn from the Dark Irons.", next = "BACK", reply = "That's how I see it, too, and you can tell my pride I said so. Whatever they put in that steel, I'd wager it isn't only coal and sweat.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ironfoe = {
@@ -166,14 +166,14 @@ P:NPC {
       },
       choices = {
         { text = "Who made it?", next = "ironfoe_maker" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     ironfoe_maker = {
       lines = {
         { id = "im_default", text = "A Dark Iron by the name of Forgewright, Ragged John says, back when some of the Dark Irons still had friends on this side of the mountain. John says a lot of things, mind, but that one I believe, because nobody would make it up." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "windsor" } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "windsor" } } } },
     },
     heat = {
       lines = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "A soldier's weapon is his life. I'll care for it.", next = "BACK", reply = "Good, because I've buried soldiers who didn't, and their swords were the first thing to fail them. Shade and oil, and you'll have the blade a long while.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll fight with it till it breaks, then buy another.", next = "BACK", reply = "That's a quartermaster's dream and a smith's nightmare, friend. Suit yourself, but don't come crying when it snaps halfway through a Blackrock skull.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     past = {
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "You stayed anyway. That says something.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -264,7 +264,7 @@ P:NPC {
       choices = {
         { text = "Why not buy the gloves?", next = "w9_hands2" },
         { text = "Do the burns ever heal?", next = "w9_hands2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "w9_hands2_d", text = "Because a baker who can't feel the bread can't tell when it's done, and a burn heals, but bad bread is remembered. My mother baked in the camps with hands worse than mine, and the guards never once tasted a bad loaf from her." } },
       choices = {
         { text = "She taught you well.", next = "BACK", reply = "She did. Eat, and you'll taste it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     gu_goblins = {
@@ -318,14 +318,14 @@ P:NPC {
       choices = {
         { text = "They're traitors. They should be cut down.", next = "BACK", reply = "Now you talk sense, and you can have a warm loaf for it. They chose the dragon over the Warchief, and a choice like that has a price.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Some might still come home, if they're shown the way.", next = "BACK", reply = "You've a softer heart than I do, stranger. If one ever walks down from that mountain hungry, I'll feed him, but I'll watch his hands while he eats.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "blackrock" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "blackrock" } } },
       },
     },
     flour = {
       lines = {
         { id = "fl_default", text = "From Kargath, a sack at a time, on the wind riders Vahgruk keeps here, and they complain about the weight the whole way. Nothing grows up here but thorns and trouble, so every loaf I sell flew in first." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     goblins = {
       lines = {
@@ -334,14 +334,14 @@ P:NPC {
       choices = {
         { text = "That's not right. They're cheating your customers.", next = "BACK", reply = "Right, wrong, it all comes out in the same bread. The travelers pay what they'll pay, and I've an oven to keep fed and no time to play the guard.", fx = { align = { honor = 1 } } },
         { text = "Smart. Let them haggle; you still get paid.", next = "BACK", reply = "You've got a head for trade, then, which most who come through here don't. I'd sooner count my coin than count the goblins' sins.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     oven = {
       lines = {
         { id = "ov_default", text = "You dig a hole, line it with flat stones and cover it, and then you wait while the mountain does the rest. Some mornings it does too much, and I lose a whole batch to the fire under the rock." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     visitors = {
       lines = {
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "What about the fools heading for the mountain?", next = "fools" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     fools = {
@@ -359,7 +359,7 @@ P:NPC {
       choices = {
         { text = "Someone has to face the Spire.", next = "BACK", reply = "Aye, someone does, and it always seems to be the ones I've just fed. Eat, then, and come back alive so I can tell you I told you so.", fx = { align = { honor = 1 } } },
         { text = "I'll go when the odds favour me, not before.", next = "BACK", reply = "Hah, you'll be waiting a long while, but at least you'll be alive to wait. That's more than most of the brave ones manage.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
   },

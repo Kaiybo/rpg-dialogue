@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "Theradras may be real all the same.", next = "gelkis_real" },
         { text = "So who is stronger, then?", next = "strong_op" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     strong_op = {
@@ -82,19 +82,19 @@ P:NPC {
     },
     so_magram = {
       lines = { { id = "som_default", text = "Ha! Yes! Warug will tell the whole camp what you said, loud, so the Gelkis hear it from across the valley." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     so_gelkis = {
       lines = { { id = "sog_default", text = "Bah! Then go and pray with them, and see how much their mother helps when Warug comes over the hill." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     so_neither = {
       lines = { { id = "son_default", text = "The Kolkar laugh at nothing, because the Kolkar are stupid! But you are rude, and Warug almost likes that." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     so_gnome = {
       lines = { { id = "sogn_default", text = "Ha! The little one is brave! Warug does not believe you, but Warug will take another gadget, if you have one." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     gelkis_real = {
       lines = {
@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "Pride like that can break a clan.", next = "gelkis_pride" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     gelkis_pride = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "The strong should rule. You're right.", next = "BACK", reply = "Ha! Warug knew it, strong one, and you will run with the Magram when the Gelkis fall.", fx = { align = { order = -1 } } },
         { text = "Strength without wisdom just gets you killed.", next = "BACK", reply = "Wisdom is for old shamans with no legs left, strong one, and Warug still has four good ones.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the past means nothing to the Magram.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     gizmo = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "You killed him?", next = "gizmo_killed" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     gizmo_killed = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "That's cruel, Warug.", next = "BACK", reply = "Cruel is the desert, strong one, and Warug only lives in it, but Warug still winds the little machine.", fx = { align = { light = 1 } } },
         { text = "The desert is hard. I understand.", next = "BACK", reply = "Yes, you understand, strong one, and that is why Warug talks to you and not the others.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     tauren_w = {
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Today, then.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

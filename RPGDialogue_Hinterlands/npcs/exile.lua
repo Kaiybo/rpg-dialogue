@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the texts say that he didn't want heard?", next = "w2_temple2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w2_temple2 = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Then you were right to speak against him.", next = "BACK", reply = "Right, yes. It is a poor comfort among the Witherbark, but it is the only one I have, and the loa have not offered me another.", fx = { align = { light = 1 } } },
         { text = "A god's power is worth the risk of being eaten.", next = "BACK", reply = "So Jammal'an said, and Jammal'an is dead, and the spirits be judging him now. I will not argue with a fool twice.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone else share your doubts?", next = "exile_others" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     exile_others = {
@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you want to go home?", next = "exile_home" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     exile_home = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Then let me end Jammal'an. Vengeance is owed.", next = "BACK", reply = "You would do this for a stranger, for an exile? Then the loa have not forgotten me entirely, and I will pray they guide your blade.", fx = { align = { light = -1 } } },
         { text = "Go back and reason with them. Blood won't free them.", next = "BACK", reply = "Reason with them? They would feed me to the Soulflayer before I finished my first word. You do not know the Atal'ai, stranger, nor the god they sing to.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -160,14 +160,14 @@ P:NPC {
       },
       choices = {
         { text = "Why not believe it?", next = "prophecy_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     prophecy_why = {
       lines = {
         { id = "pw_default", text = "Because gods who demand blood rarely pay what they promise, and Hakkar has demanded a great deal of blood. My ancestors learned that once before, and it cost them their place in the empire and the favour of the older loa." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     hakkar = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Some gods ought to stay drowned.", next = "BACK", reply = "Yes, drowned and forgotten, as the other tribes and the loa wished. I said as much at the temple steps, and the scar on my back is what the priests gave me for it.", fx = { align = { order = 1 } } },
         { text = "Power is power. Perhaps they'll master him.", next = "BACK", reply = "Master him? No one masters Hakkar, stranger; he masters you, and then he eats you, soul and all. Do not wish for it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -188,14 +188,14 @@ P:NPC {
       },
       choices = {
         { text = "They must be dangerous to you.", next = "witherbark_danger" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     witherbark_danger = {
       lines = {
         { id = "wd_default", text = "To me, less than to you. They hate the Wildhammer for taking their lands and the Revantusk for leaving the old ways, and a stranger is easier to hate than either, for no loa speaks for a stranger." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     loa = {
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "The loa forgive those who turn back.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },

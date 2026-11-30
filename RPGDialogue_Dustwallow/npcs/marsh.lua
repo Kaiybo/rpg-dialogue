@@ -308,7 +308,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some say a mage should serve the city that shelters her, but I've found I serve better from out here, where no one tells me how." } },
-      choices = { { text = "Every hand matters. Theramore needs its mages.", next = "BACK", reply = "It does, and I'll answer when she calls, I promise. I just answer from a little further off than most.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You owe nobody your solitude. Stay out here.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Every hand matters. Theramore needs its mages.", next = "BACK", reply = "It does, and I'll answer when she calls, I promise. I just answer from a little further off than most.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You owe nobody your solitude. Stay out here.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -351,7 +351,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the peace and stay clear of Theramore.", next = "BACK", reply = "That's the sensible thing, and I'll not tell anyone you were here. Nobody listens to old Jarl anyway.", fx = { align = { order = 1 } } },
         { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "Then you'll answer a great many of them, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Theramore's soldiers keep this road safe. Show them some respect.", next = "BACK", reply = "Respect them, aye, and I do, when they're not clanking past my door at midnight. Still, they keep the road, I'll grant you.", fx = { align = { order = 1 } } },
         { text = "Then I'll leave the plate behind and fight the marsh's way.", next = "BACK", reply = "Now you're thinking like a marsh man. Leave the plate, and the raptors'll leave you, mostly.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -372,7 +372,7 @@ P:NPC {
       choices = {
         { text = "Whatever lurks out here, Theramore should hear about it.", next = "BACK", reply = "It should, but they'll not listen to old Jarl. Tell them yourself, and maybe they'll hear it.", fx = { align = { order = 1 } } },
         { text = "What a man does off the road is his own business.", next = "BACK", reply = "It is, until he's carrying something he shouldn't. Mind your own business, then, but keep your eyes open.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhcast = {
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "I believe you, Jarl. I'll go and look.", next = "BACK", reply = "Finally, someone who listens. Go careful, and take a torch, because whatever it is doesn't like light.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Probably swamp gas. You've been out here too long.", next = "BACK", reply = "That's what they all say, and maybe they're right. But swamp gas doesn't hum, and I know what I heard.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -390,7 +390,7 @@ P:NPC {
       choices = {
         { text = "Trust your eyes, Jarl. The marsh shows you true.", next = "BACK", reply = "It does, if you watch it long enough. Thank you for not laughing at me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Lights and voices? The marsh water's gone to your head.", next = "BACK", reply = "That's what the Theramore lot say too, and they've been here half as long. Suit yourself, but watch the water at night.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_q = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Tell Theramore's guard what you've seen.", next = "BACK", reply = "I've tried, and they laughed at me. Maybe they'll listen to you, if you tell them.", fx = { align = { order = 1 } } },
         { text = "Keep your own counsel. Theramore hasn't earned it.", next = "BACK", reply = "That's my thinking exactly, and I've kept it for years. Sit a while, and I'll tell you what I've seen.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -437,7 +437,7 @@ P:NPC {
       choices = {
         { text = "Then I'll ask, and I'll pass it on to Theramore.", next = "BACK", reply = "Would you? Swamp Eye would be glad of it, and so would I. Come sit, and I'll tell you what we've seen.", fx = { align = { order = 1 } } },
         { text = "You're right to keep it to yourself. Theramore ignores you.", next = "BACK", reply = "I'm glad someone understands. Swamp Eye and I will keep our own counsel, then.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -446,7 +446,7 @@ P:NPC {
       choices = {
         { text = "I'll leave your house alone, Jarl. You've earned that.", next = "BACK", reply = "Thank you, that's kind of you. Swamp Eye will be glad to hear it, too.", fx = { align = { order = 1 } } },
         { text = "Then I'll just have to move the reeds more cleverly.", next = "BACK", reply = "Then Swamp Eye will see you coming, as he always does. Good luck to you, sneak.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -490,11 +490,11 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "Strangers, mostly, and too many of them lately. Deserters, smugglers and folk wearing black shields who think nobody's looking." } },
-      choices = { { text = "Black shields?", next = "b1_2" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Black shields?", next = "b1_2" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "Theramore asked me about the Shady Rest Inn, as if I'd have anything to do with that place. I keep to myself and I tell the truth, and the folk who ran that inn did neither." } },
-      choices = { { text = "Who should I trust?", next = "b1_3" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Who should I trust?", next = "b1_3" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     b1_3 = {
       lines = { { id = "b1_3_l", text = "If you want to know what's really going on out here, follow the tracks and don't trust any travelers you meet on the road." } },
@@ -510,11 +510,11 @@ P:NPC {
     },
     x_1 = {
       lines = { { id = "x_1_l", text = "Didn't say they were, friend. I said some of them are too quick to point fingers at an old man in a swamp." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "I've been asked to move into town more than once, and every time I say no. A man's home is his home, even if it's in a bog." } },
-      choices = { { text = "Your home, your choice. Stay put.", next = "BACK", reply = "That I will, and I'll die here, too, I expect. Thank you for not trying to talk me out of it.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You'd be safer in the city. Swallow your pride.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Your home, your choice. Stay put.", next = "BACK", reply = "That I will, and I'll die here, too, I expect. Thank you for not trying to talk me out of it.", fx = { affinity = 1, align = { order = 1 } } }, { text = "You'd be safer in the city. Swallow your pride.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -552,7 +552,7 @@ P:NPC {
       choices = {
         { text = "We'll find Reethe properly, Ogron, and bring him to Theramore.", next = "BACK", reply = "Ogron like that, because Theramore people will see Ogron help. Ogron go with you, and Ogron carry heavy things.", fx = { align = { order = 1 } } },
         { text = "Forget Theramore's rules. We'll deal with Reethe our own way.", next = "BACK", reply = "Ogron not want that, because then Theramore people say ogre smash again. Please, we do it the Theramore way.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xfpala = {
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "Thank you, Ogron. We're both more than we look.", next = "BACK", reply = "Yes, yes, that is it exactly! Ogron glad you understand, friend.", fx = { align = { light = 1 } } },
         { text = "Let them be scared. Fear is useful.", next = "BACK", reply = "Maybe for you, but Ogron tired of scared. Ogron would rather people smile at Ogron.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -570,7 +570,7 @@ P:NPC {
       choices = {
         { text = "The line is everything. Nobody fights alone in it.", next = "BACK", reply = "That is it, yes! Ogron want to stand in line someday, if they let Ogron.", fx = { align = { order = 1 } } },
         { text = "A line is slow. Strike hard and strike first.", next = "BACK", reply = "Ogres say that too, and ogres always end up tired and running. Ogron like the line better.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -582,7 +582,7 @@ P:NPC {
       choices = {
         { text = "You've earned my trust, Ogron. Fish and all.", next = "BACK", reply = "Ogron happy to hear it! Ogron share turtle with you, if you hungry.", fx = { align = { honor = 1 } } },
         { text = "I'll trust you when Reethe's caught, and not before.", next = "BACK", reply = "That is fair, and Ogron understand. Ogron will help catch Reethe, and then you trust Ogron.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
@@ -612,7 +612,7 @@ P:NPC {
       choices = {
         { text = "Choosing kindness takes courage. The Light honors that, Ogron.", next = "BACK", reply = "Ogron not know the Light, but Ogron glad it honors Ogron. Thank you, friend.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Ogres don't change. I'll believe it when I see it.", next = "BACK", reply = "Then you watch, and Ogron show you. Ogron patient, like turtle.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -621,7 +621,7 @@ P:NPC {
       choices = {
         { text = "You've kept your word. I'll speak for you to the guard.", next = "BACK", reply = "Ogron very grateful, friend. Maybe guard smile at Ogron now.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell them what they want to hear, and they'll leave you be.", next = "BACK", reply = "Ogron not want to lie, because lying is what clan did. Ogron tell truth, and hope they listen.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -630,7 +630,7 @@ P:NPC {
       choices = {
         { text = "You chose well, Ogron. Smashing needs a reason.", next = "BACK", reply = "Ogron think so too. Smash for something, and smash only when need to.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Ogres are ogres. You'll go back eventually.", next = "BACK", reply = "No, Ogron not go back, not ever. Ogron stay here and help, even if Ogron lonely.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -639,7 +639,7 @@ P:NPC {
       choices = {
         { text = "Then we'll find the liars, and bring them to Theramore.", next = "BACK", reply = "Yes, and Theramore see Ogron help. Ogron go with you, friend.", fx = { align = { order = 1 } } },
         { text = "We'll find them, and deal with them ourselves.", next = "BACK", reply = "Ogron not want that, because then Ogron is smashing ogre again. Bring them to Theramore, please.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -681,11 +681,11 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "Ogron's clan always fight, always smash, and Ogron tired of it. Ogron want to be friend instead, and humans give Ogron chance when nobody else would." } },
-      choices = { { text = "Do the soldiers trust you?", next = "b1_2" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Do the soldiers trust you?", next = "b1_2" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "Some soldiers still scared of Ogron, and they look at Ogron like Ogron going to eat them. Ogron not eat people, Ogron eat fish." } },
-      choices = { { text = "I'm glad you're here.", next = "b1_3" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'm glad you're here.", next = "b1_3" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     b1_3 = {
       lines = { { id = "b1_3_l", text = "So Ogron help, and maybe one day they not be scared anymore." } },
@@ -701,11 +701,11 @@ P:NPC {
     },
     x_1 = {
       lines = { { id = "x_1_l", text = "Ogron know, and Ogron sorry. Ogron not do it, but Ogron sorry anyway, because somebody should be." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Many people say Ogron can never be anything but ogre. Ogron says they wrong, but Ogron still have to prove it." } },
-      choices = { { text = "Anyone can change. I believe you.", next = "BACK", reply = "Thank you, friend. Ogron keep trying, and maybe someday everyone believe.", fx = { affinity = 1, align = { light = 1 } } }, { text = "An ogre is an ogre. Prove it first.", next = "BACK", fx = { affinity = -1, align = { light = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Anyone can change. I believe you.", next = "BACK", reply = "Thank you, friend. Ogron keep trying, and maybe someday everyone believe.", fx = { affinity = 1, align = { light = 1 } } }, { text = "An ogre is an ogre. Prove it first.", next = "BACK", fx = { affinity = -1, align = { light = -1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {
@@ -742,7 +742,7 @@ P:NPC {
       choices = {
         { text = "I'll take your word, Private, for now.", next = "BACK", reply = "That's all I ask, and more than most give me lately. I've served the Lady well, whatever the spirits say.", fx = { align = { honor = 1 } } },
         { text = "I'll watch you, Hendel, and wait for you to slip.", next = "BACK", reply = "Watch all you like, and you'll see a soldier doing his duty. I've nothing to hide from you or the marsh.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -754,7 +754,7 @@ P:NPC {
       choices = {
         { text = "Report it to Theramore. They need to know.", next = "BACK", reply = "I have, and they've told me to keep watching. I'll send another, for what good it does.", fx = { align = { order = 1 } } },
         { text = "Forget the reports. I'll hunt the thing down tonight.", next = "BACK", reply = "Then go careful, and bring a torch. I'd not want your death on my report either.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     druid_q = {
@@ -762,7 +762,7 @@ P:NPC {
       choices = {
         { text = "Shooting at shapes in fog is how wars start.", next = "BACK", reply = "It is, and I tell my lads that every night. A heron's no Horde raider, however big it looks in the fog.", fx = { align = { honor = 1 } } },
         { text = "Better a dead heron than a dead guard.", next = "BACK", reply = "That's what my lads say, and I can't fault them for it. Still, a dead heron is a waste of an arrow.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -789,7 +789,7 @@ P:NPC {
       choices = {
         { text = "Theramore remembers. I'll say a prayer for every soldier here.", next = "BACK", reply = "Thank you, that means more than you'd think. The lads need someone to remember them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith won't hold this tower. Sharpen your swords, Private.", next = "BACK", reply = "We do, every night, and they're sharp enough. It's the men holding them who are tired.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapala = {
@@ -798,7 +798,7 @@ P:NPC {
       choices = {
         { text = "Orders are orders. Hold the peace, even when it chafes.", next = "BACK", reply = "They are, and I'll hold it, chafing or not. The Lady asked, and I'm a soldier.", fx = { align = { order = 1 } } },
         { text = "The peace is only paper. Trust your sword hand.", next = "BACK", reply = "Maybe it is, but it's the Lady's paper, and I'll hold it. My sword hand will just have to wait.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -810,7 +810,7 @@ P:NPC {
       choices = {
         { text = "Good. Orders are what keep a post like this alive.", next = "BACK", reply = "They do, and I'll keep to them as long as I'm here. Somebody's got to watch the north.", fx = { align = { order = 1 } } },
         { text = "Maybe you should ask. Orders aren't everything.", next = "BACK", reply = "Maybe I should, and maybe I'd not like the answers. I'll keep my head down and my eyes on the road.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -849,11 +849,11 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "The inn burned, and Theramore says it was a Horde attack. Some of the locals say otherwise, though I wouldn't put much stock in swamp gossip." } },
-      choices = { { text = "Do you believe the locals?", next = "b1_2" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Do you believe the locals?", next = "b1_2" }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "Whatever happened, it's put everyone on edge. The marsh was quiet before, or as quiet as a marsh ever gets." } },
-      choices = { { text = "I'll keep that in mind.", next = "b1_3" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'll keep that in mind.", next = "b1_3" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     b1_3 = {
       lines = { { id = "b1_3_l", text = "If you're investigating, talk to Captain Vimes in Theramore, and leave the rumors where you found them." } },
@@ -869,11 +869,11 @@ P:NPC {
     },
     x_1 = {
       lines = { { id = "x_1_l", text = "Is that what you think? Come back when you've stood a month in the marsh and tell me again." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Lady Proudmoore believes peace is worth the risk. Plenty of us in the ranks think it's madness, though few will say so aloud." } },
-      choices = { { text = "Peace is worth the risk. Lady Jaina is right.", next = "BACK", reply = "The Lady always is, they say. I'll keep my post either way, and hope she's right.", fx = { affinity = 1, align = { order = 1 } } }, { text = "The Horde can't be trusted. The ranks are right.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Peace is worth the risk. Lady Jaina is right.", next = "BACK", reply = "The Lady always is, they say. I'll keep my post either way, and hope she's right.", fx = { affinity = 1, align = { order = 1 } } }, { text = "The Horde can't be trusted. The ranks are right.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -926,7 +926,7 @@ P:NPC {
       lines = { { id = "pj_mok2_default", text = "Nazeer say it to the grunts when he think Mok'Morokk busy eating, and Mok'Morokk always eating, so Nazeer say it a lot. Someday Mok'Morokk stop eating and listen, and then Nazeer be very sorry." } },
       choices = {
         { text = "Maybe Nazeer should be more careful, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xpt_mokmorokk = {
@@ -944,7 +944,7 @@ P:NPC {
       choices = {
         { text = "Keep your eye on me, Overlord. I'll serve Brackenwall well.", next = "BACK", reply = "Good, small shiny dead one. Mok'Morokk keep both eyes on you, then, for being so nice.", fx = { align = { order = 1 } } },
         { text = "I don't answer to an ogre, shiny or not.", next = "BACK", reply = "Then you not answer to Mok'Morokk, and Mok'Morokk not feed you. Fair trade!", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -956,7 +956,7 @@ P:NPC {
       choices = {
         { text = "A real boss would hunt the dragon himself, Overlord.", next = "BACK", reply = "Real boss make others hunt dragon! That is what boss is for. You go hunt it.", fx = { align = { honor = 1 } } },
         { text = "Let others die for the dragon's head. That's what bosses do.", next = "BACK", reply = "Yes! Small one understand boss work very well. Mok'Morokk like you.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -965,7 +965,7 @@ P:NPC {
       choices = {
         { text = "I'll help the Stonemaul, Overlord. Your people deserve a home.", next = "BACK", reply = "Good, small one! Bring big fire, and Stonemaul go home and sing about you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A dragon? Find someone else to get eaten.", next = "BACK", reply = "Then go away, small coward one. Mok'Morokk find someone braver.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhrogue = {
@@ -974,7 +974,7 @@ P:NPC {
       choices = {
         { text = "I'll watch for you, Overlord. Loyalty matters.", next = "BACK", reply = "Good! You watch Draz'Zilb, and Mok'Morokk watch you. Everybody watch everybody.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Maybe Draz'Zilb deserves the job, then.", next = "BACK", reply = "What? No! Mok'Morokk boss, Draz'Zilb not boss. You go now, before Mok'Morokk forget you nice.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhsham = {
@@ -983,7 +983,7 @@ P:NPC {
       choices = {
         { text = "Shamans ask, and never take. That's the difference, Overlord.", next = "BACK", reply = "Ha! Mok'Morokk still not understand. But orc shaman never try to be boss, so they fine.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Power is power. Your magi have the right idea.", next = "BACK", reply = "Shh! Not so loud, or Draz'Zilb hear and get ideas. Mok'Morokk boss, not magi.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -1013,7 +1013,7 @@ P:NPC {
       choices = {
         { text = "Take your home back from the dragon one day.", next = "BACK", reply = "One day, yes, when dragon children gone. Then Stonemaul go home and Mok'Morokk boss there too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forget the old home. You're boss here now.", next = "BACK", reply = "Mok'Morokk think that too, most days. But other ogres still cry, and crying ogres not good at fighting.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcl_ony = {
@@ -1085,11 +1085,11 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "The black dragon Onyxia, she come and kill our chief, and our home at Stonemaul burn. The ogres who live had to run, and Mok'Morokk led them here." } },
-      choices = { { text = "And the orcs took you in?", next = "b1_2" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "And the orcs took you in?", next = "b1_2" }, { text = "I have another question for you.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "Now Brackenwall is our home, and the orcs give us protection. Mok'Morokk say thank you to Thrall, because that what a smart ogre do." } },
-      choices = { { text = "Will the Stonemaul ever go home?", next = "b1_3" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Will the Stonemaul ever go home?", next = "b1_3" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     b1_3 = {
       lines = { { id = "b1_3_l", text = "But Mok'Morokk not forget. One day Stonemaul ogres take back what is ours, and the dragon pay." } },
@@ -1105,11 +1105,11 @@ P:NPC {
     },
     x_1 = {
       lines = { { id = "x_1_l", text = "Ha! Then you good for Mok'Morokk, and you go smash things Mok'Morokk not want to smash himself." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some ogres say Mok'Morokk should rule alone, without orcs. Others say the Horde keep us safe from dragon. Mok'Morokk not decide yet." } },
-      choices = { { text = "The Horde keeps you safe. Stay loyal.", next = "BACK", reply = "Hmph. Horde keep Stonemaul safe, and Horde bring food. Mok'Morokk stay, for now.", fx = { affinity = 1, align = { order = 1 } } }, { text = "An overlord bows to no one. Rule alone.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "The Horde keeps you safe. Stay loyal.", next = "BACK", reply = "Hmph. Horde keep Stonemaul safe, and Horde bring food. Mok'Morokk stay, for now.", fx = { affinity = 1, align = { order = 1 } } }, { text = "An overlord bows to no one. Rule alone.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {
@@ -1148,7 +1148,7 @@ P:NPC {
       choices = {
         { text = "It chose. The Light doesn't forget.", next = "BACK", reply = "A confident answer, and perhaps the right one. I shall note it, and watch to see whether the Light agrees.", fx = { align = { light = 1 } } },
         { text = "It doesn't matter. Power is power.", next = "BACK", reply = "A practical answer, and one the overlord would understand. I find I prefer the question, but I respect the reply.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1157,7 +1157,7 @@ P:NPC {
       choices = {
         { text = "Strength should serve wise counsel, not the other way round.", next = "BACK", reply = "Spoken like an advisor, and I could not have put it better. Do not say so near the overlord, however.", fx = { align = { order = 1 } } },
         { text = "Strength rules, and wits should know their place.", next = "BACK", reply = "Ah, the ogre view, from someone who is not an ogre. You would fit in well at the overlord's table, small one.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1169,7 +1169,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hunt the brood until the Stonemaul are avenged.", next = "BACK", reply = "Then you will have my gratitude, and the overlord's, if he remembers it. Bring me every scale you find.", fx = { align = { honor = 1 } } },
         { text = "Your chieftain's death isn't my fight, advisor.", next = "BACK", reply = "No, it is not, and I would never ask it of you. Still, the brood threatens more than the Stonemaul, as you will learn.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhcast = {
@@ -1178,7 +1178,7 @@ P:NPC {
       choices = {
         { text = "Perhaps the Stonemaul need a wiser leader.", next = "BACK", reply = "Careful, small one, the walls of Brackenwall are thin. I did not hear you say that, and you did not say it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Mok'Morokk leads. Your duty is to advise him well.", next = "BACK", reply = "And I do, every day, whether he listens or not. You are loyal, and that is rarer than wisdom here.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -1187,7 +1187,7 @@ P:NPC {
       choices = {
         { text = "The Horde has changed. We'll never go back to fel magic.", next = "BACK", reply = "I hope you are right, and I believe you, mostly. The Horde of today is not the Horde of Gul'dan.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Gul'dan had power, at least. Not every warlock was a fool.", next = "BACK", reply = "He was not a fool, and that was the trouble. A clever warlock does far more harm than a foolish one.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     druid_q = {
@@ -1195,7 +1195,7 @@ P:NPC {
       choices = {
         { text = "Then drive the brood out, and the marsh will heal.", next = "BACK", reply = "That is the plan, small one, though plans are easy and dragons are not. I will help however I can.", fx = { align = { light = 1 } } },
         { text = "Power is power. Learn what the dragons know.", next = "BACK", reply = "A dangerous thought, and an interesting one. Be careful what you learn from dragons, because they teach very expensive lessons.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1254,11 +1254,11 @@ P:NPC {
     },
     b1_1 = {
       lines = { { id = "b1_1_l", text = "Brackenwall is the home of the Stonemaul ogres who fled the black dragon, and of the orcs who sheltered us. It is not grand, but it is ours." } },
-      choices = { { text = "Is it safe here?", next = "b1_2" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Is it safe here?", next = "b1_2" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     b1_2 = {
       lines = { { id = "b1_2_l", text = "The marsh is dangerous, with Theramore to the east and Onyxia's brood to the south. We must be clever to survive here, and cleverness is my duty." } },
-      choices = { { text = "Ogres aren't known for cleverness.", next = "b1_3" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Ogres aren't known for cleverness.", next = "b1_3" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     b1_3 = {
       lines = { { id = "b1_3_l", text = "Do not underestimate the ogres of Brackenwall, friend. We may seem slow, but we remember everything." } },
@@ -1274,11 +1274,11 @@ P:NPC {
     },
     x_1 = {
       lines = { { id = "x_1_l", text = "And the Stonemaul value Thrall, though some of us remember when orcs and ogres fought side by side in darker days. I prefer these days." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Mok'Morokk is strong, and strength holds our people together. But strength alone is a poor master, and I whisper what he does not think of." } },
-      choices = { { text = "Strength holds a people together. Follow him.", next = "BACK", reply = "He holds them, yes, and I hold him, in my way. We shall see which of us holds longer.", fx = { affinity = 1, align = { order = 1 } } }, { text = "A leader without wisdom fails. You should lead.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Strength holds a people together. Follow him.", next = "BACK", reply = "He holds them, yes, and I hold him, in my way. We shall see which of us holds longer.", fx = { affinity = 1, align = { order = 1 } } }, { text = "A leader without wisdom fails. You should lead.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {

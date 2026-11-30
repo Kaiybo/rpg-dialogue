@@ -96,14 +96,14 @@ P:NPC {
       choices = {
         { text = "Doesn't that ever feel lonely?", next = "w5_days2" },
         { text = "I walk too. It's the only thing that quiets my head.", next = "BACK", when = { race = "Scourge" }, reply = "Then there are two of us walking these bridges, and neither of us has anywhere to be. I find that oddly comforting." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w5_days2 = {
       lines = { { id = "w5_days2_l", text = "Lonely? I spent eleven years married to Yuriv. Loneliness is a gift by comparison. Some evenings I stand by the bonfire on the Elder Rise and listen to the tauren sing, and I do not understand a word, and it is the most peaceful hour of my week." } },
       choices = {
         { text = "Then may the songs keep you company.", next = "BACK", reply = "They do, in their way. It is more than I hoped for, when I came here." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     yuriv = {
@@ -145,7 +145,7 @@ P:NPC {
       choices = {
         { text = "Maybe you could let the anger go.", next = "BACK", reply = "And keep what, then, the bread? The bread is gone, darling, and the anger is all that stayed loyal to me.", fx = { align = { order = 1 } } },
         { text = "Keep the anger. It's yours.", next = "BACK", reply = "Finally, someone who doesn't want to save me. It's mine, and it's earned, and Yuriv can feel it from whatever crusade he's still marching.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kin = {
@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Right? Perhaps, but he's dead and I'm still here, so you tell me what his Light bought him. Go ahead and pray for him if you like, because I've given up doing it." } },
       choices = {
         { text = "I'll pray for him, and for you.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

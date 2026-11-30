@@ -64,18 +64,18 @@ P:NPC {
       lines = { { id = "xpath_default", text = "Through Hamuul Runetotem, who was the first of us to come to Moonglade. He said the shu'halo had walked with Cenarius long before the kaldorei found us again, and that we should walk with his teachers too." } },
       choices = {
         { text = "Were your people welcomed?", next = "xwelcome" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwelcome = {
       lines = { { id = "xwelcome_default", text = "Not at first. Some of the elder druids remembered only that we march with the orcs. But Remulos spoke for us, and Malfurion's own students taught Hamuul, and the doubts quieted, slowly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xstudy = {
       lines = { { id = "xstudy_default", text = "Herbs, and the way the moonlight falls on the lake. And patience, which is the hardest study of all. My teacher says a druid who hurries is only a hunter with leaves in her hair." } },
       choices = {
         { text = "Will you ever enter the Dream?", next = "xdream2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xdream2 = {
@@ -87,11 +87,11 @@ P:NPC {
     },
     xmulgore = {
       lines = { { id = "xmulgore_default", text = "Every day. The wind there smells of open sky and grass that never ends. Here it smells of moonflowers and still water. Both are good. I am lucky to know two homes." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xelf = {
       lines = { { id = "xelf_default", text = "Here, yes, most of them. They are slow to laugh, but when they do, it is a gift. One of the old druids sang to me in the old tongue on my first night here. I did not understand a word, and I wept." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     hello = {
@@ -122,19 +122,19 @@ P:NPC {
       choices = {
         { text = "The Circle should stay above the war.", next = "BACK", reply = "Yes. If we take sides, who will speak for the land?", fx = { align = { honor = -1 } } },
         { text = "Sooner or later, everyone must pick a side.", next = "BACK", reply = "Perhaps. But I pray that day is far away.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     glade = {
       lines = { { id = "gl_default", text = "It is a holy place, guarded by Remulos, son of Cenarius. The Emerald Dream lies very close here, and some nights, if you listen, you can almost hear it." } },
       choices = {
         { text = "What is the Emerald Dream?", next = "dream" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     dream = {
       lines = { { id = "dr_default", text = "The world as it was meant to be, before anyone touched it. The elder druids walk there in their sleep. I am not yet wise enough to follow them." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     w_friend = {
       lines = {
@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "xfight_default", text = "More than once. An orc and a human came to blows by the lake last spring, over a word neither would repeat. We put them both in roots until they cooled. They left the glade the next morning, still glaring, but alive." } },
       choices = {
         { text = "Is that justice, holding both alike?", next = "xjustice" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xjustice = {
@@ -241,11 +241,11 @@ P:NPC {
     },
     xwardens = {
       lines = { { id = "xwardens_default", text = "Druids, mostly, of every people the Circle accepts, and a few who are not druids but swore to Remulos anyway. We are few. We do not need to be many, for the glade itself is on our side." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xlunar = {
       lines = { { id = "xlunar_default", text = "When the new year turns, the village fills with fireworks and pilgrims, and the spirits of the elders come home. It is the busiest time of the year for the wardens, and the most beautiful." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xdruid = {
       lines = { { id = "xdruid_default", text = "As a guest at your own hearth. Help those who are new here, and remember that the druid from the other side of the war is still your kin in the Circle. That is harder than it sounds." } },
@@ -280,7 +280,7 @@ P:NPC {
       lines = { { id = "pl_default", text = "Moonglade is sacred to the druids, a place where the Emerald Dream lies close to the waking world. Nighthaven is its village, Lake Elune'ara its heart, and the Shrine of Remulos stands in the north." } },
       choices = {
         { text = "Who is Remulos?", next = "remulos" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     remulos = {
@@ -378,7 +378,7 @@ P:NPC {
       choices = {
         { text = "Every life deserves the chance to be healed.", next = "BACK", fx = { align = { order = -1 } }, reply = "A young heart's answer, and not a wrong one. Keep it, even when the rot makes it hard." },
         { text = "Some things are kinder cut down than mended.", next = "BACK", fx = { align = { order = 1 } }, reply = "The forest agrees with you more often than I would like. A fallen tree feeds a hundred seedlings." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "Why do so many fall in the east?", next = "lost2" },
         { text = "Can nothing be done for them?", next = "lost2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     lost2 = {
@@ -411,7 +411,7 @@ P:NPC {
       choices = {
         { text = "Are there others like it?", next = "lost2" },
         { text = "It attacked me. I had no choice.", next = "seed2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     seed2 = {
@@ -427,7 +427,7 @@ P:NPC {
       choices = {
         { text = "Were you glad when they woke?", next = "old2" },
         { text = "Why did the druids sleep so long?", next = "old2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     old2 = {
@@ -450,7 +450,7 @@ P:NPC {
       lines = { { id = "kal2_default", text = "No people ever learns enough, and that is no shame. I only ask that you keep the lesson close, so that your children do not have to learn it as your ancestors did, in fire and the sea." } },
       choices = {
         { text = "I will remember it, Orokai.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -458,7 +458,7 @@ P:NPC {
       lines = { { id = "out_default", text = "As a seed from another wind, carried far from where it fell. The glade does not ask which banner you march under, only whether you come here to grow or to burn, and so far you have done neither." } },
       choices = {
         { text = "I came to learn, not to burn anything.", next = "BACK", reply = "Then the glade will learn you in return. Walk gently, and it will make room." },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

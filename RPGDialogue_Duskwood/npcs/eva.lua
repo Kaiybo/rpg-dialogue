@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "So far they have, Madame.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "They're servants now, not voices, and they know it.", next = "BACK", fx = { trait = { cruel = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -297,7 +297,7 @@ P:NPC {
       lines = {
         { id = "cd_default", text = "Good, because believers tip badly. The cards were right long before you arrived, and they've never once asked my permission." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = -1 } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = -1 } } },
     },
     cards_again = {
       lines = {
@@ -340,7 +340,7 @@ P:NPC {
         { id = "nm_default", text = "A tutor with something behind his back, and a wizard on the hill above Raven Hill who buys the dead. Duskwood grows them the way other places grow apples.",
           fx = { learn = { "morbent_fel" } } },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     night_spirits = {
       lines = {
@@ -348,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you help them?", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to her?", next = "mary_eyes" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mary_eyes = {
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "That's terrible.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -386,7 +386,7 @@ P:NPC {
       lines = {
         { id = "gk_default", text = "Of course not. Would you tell someone you love that you'd seen her die in a card? I tell her to stay indoors, and she thinks I'm simply old." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
+      choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
 
     thread = {
@@ -395,7 +395,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe you should.", next = "thread_ask" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     thread_ask = {
@@ -404,7 +404,7 @@ P:NPC {
         { id = "ta_after", when = { questDone = TODO_QUEST("Translation to Ello") },
           text = "I should have asked. I know what walked down that road and whose thread held it together, because the cards told me, and I didn't want to hear them." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "embalmer" } } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "embalmer" } } } },
     },
 
     priest = {
@@ -429,7 +429,7 @@ P:NPC {
       choices = {
         { text = "It does know my name.", next = "BACK", reply = "Then mind you don't answer every time it calls, child. A door like that is easier opened than closed.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Whatever's beyond that door, I keep it shut.", next = "BACK", reply = "For now, perhaps, and I hope for always. The cards are seldom wrong, but I've seen them surprised once or twice.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dwarf_shaman = {

@@ -89,7 +89,7 @@ P:NPC {
         { id = "w2_young_hunter_l0", text = "Me, an' every recruit Sten sends me. I'll grant ye, the recruits are keen. But a wolf takes the weak boars an' leaves the strong; a recruit takes whatever's nearest, an' the strong ones get stronger." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "What's Grelin doing near the trolls?", next = "mail_grelin" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     mail_grelin = {
@@ -177,7 +177,7 @@ P:NPC {
     trick_late = {
       lines = { { id = "tl_default", text = "Then ye'll learn, an' ye'll limp back tae Anvilmar an' Durnan will laugh at ye over his mornbrew. Everybody learns it once." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
     hunter = {
       lines = {
@@ -187,7 +187,7 @@ P:NPC {
       choices = {
         { text = "Patience, then. I can learn that.", next = "BACK", reply = "Patience is half the huntin'. The rest is bein' cold an' hungry an' no' complainin' about it, which takes longer tae learn.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd rather trust my instincts than the snow.", next = "BACK", reply = "Ha, so did I at yer age, an' I came home wi' no boar an' a bruise the size o' my fist, so trust the snow until yer instincts earn it.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     troggs = {
@@ -195,7 +195,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll see Balir about the troggs.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
   },

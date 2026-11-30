@@ -136,14 +136,14 @@ P:NPC {
       lines = { { id = "stt_default", text = "Two things. They raise your standing with the Dawn, which opens doors that stay shut to strangers, and the quartermasters will accept them, with coin, for some of our better gear." } },
       choices = {
         { text = "And what does the Dawn do with the stones?", next = "stones_use" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     stones_use = {
       lines = { { id = "su_default", text = "Study them, purify them, and make very sure nobody carries them home as a keepsake. They're the Scourge's hand on its soldiers, and I want that hand empty." } },
       choices = {
         { text = "I'll keep bringing them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "Anything taken to an extreme is a hazard to the world, and the Crusade is zealotry taken as far as it will go. How many innocents have they burned in the name of the Light, and how many of them could have stood with us?" } },
       choices = {
         { text = "They fight the Scourge, though.", next = "crusade_fight" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     crusade_fight = {
@@ -161,7 +161,7 @@ P:NPC {
         { text = "Then the Crusade has to be stopped too.", next = "BACK", reply = "Stopped, or turned, if any of them can still be turned. I'd rather the second, but I'll accept the first.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "We need every sword. Work with them where we can.", next = "BACK", reply = "Where we can, aye, and carefully, with one hand on the hilt. I'll not trust them further than that.", fx = { align = { order = 1 } } },
         { text = "Can the Crusade be brought back to its senses?", next = "op_scarlet_crusade" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -169,14 +169,14 @@ P:NPC {
       lines = { { id = "li_default", text = "Guilty, I'm afraid. I read most of the tongues of the Eastern Kingdoms, a little Thalassian, and an embarrassing amount of Dwarven, and now I'm trying to read a man who writes in moans." } },
       choices = {
         { text = "Who writes in moans?", next = "linguist_book" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     linguist_book = {
       lines = { { id = "lb_default", text = "Umbranse's masterpiece, so called. It may be nonsense, or it may be the only honest account of how the dead speak, and the trouble is that both would look much the same on the page." } },
       choices = {
         { text = "Tell me which, when you decide.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -184,7 +184,7 @@ P:NPC {
       lines = { { id = "ba_default", text = "That the Crusade may have been steered by a demon for longer than any of them knows. Many of them are simply frightened men who wanted to save their homes, and somebody very old and very cruel made good use of that." } },
       choices = {
         { text = "Will they believe it, if they're told?", next = "balnazzar_believe", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "Reach out. Frightened men can still be redeemed.", next = "BACK", reply = "Then we'll reach out, and some will take our hand. The rest we'll grieve for later.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let it rot. They chose their masters.", next = "BACK", reply = "Some did, and some were led there blind. I'd rather we found out which before we let it rot.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -202,21 +202,21 @@ P:NPC {
       lines = { { id = "ty_default", text = "A good man who has carried the Dawn for longer than any one man ought to. He left the Silver Hand when it became the Crusade, and he's never stopped grieving the difference, though he'd never say so." } },
       choices = {
         { text = "They say he refuses visitors.", next = "tyrosus_recluse" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     tyrosus_recluse = {
       lines = { { id = "tr_default", text = "He refuses idle ones, and the Plaguelands breed a great many idle questions. I take the visitors and the letters, he takes the decisions, and between the two of us the chapel holds." } },
       choices = {
         { text = "You're the face, and he's the will?", next = "tyrosus_face" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     tyrosus_face = {
       lines = { { id = "tf_default", text = "Something like that, though I'd put it more kindly to his face. A leader who listens to everyone hears nothing, and he's chosen to listen to very few, me among them, Light help him." } },
       choices = {
         { text = "He chose well, I think.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -224,7 +224,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Most do, and the rest are learning, slowly, the way old soldiers learn anything. There's a knight inside who still lowers his voice when an orc walks past, and I've asked him to stop, twice." } },
       choices = {
         { text = "And you? You don't mind us?", next = "horde_you" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     horde_you = {
@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "I trust anyone who bleeds against the Scourge.", next = "BACK", reply = "A fair answer, and the Dawn's own creed. Welcome, then; Tyrosus will be glad of you.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "No. I'll use the Dawn while it serves my people.", next = "BACK", reply = "Honest, at least, and that's worth something. Serve your people, and we'll serve the living with you.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -241,14 +241,14 @@ P:NPC {
       lines = { { id = "ru_default", text = "Rather too much, and not comfortably. The Cult writes its necromancy the way clerks write ledgers, neat and joyless, and that frightens me more than any ranting would." } },
       choices = {
         { text = "Why does neatness frighten you?", next = "runes_neat" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     runes_neat = {
       lines = { { id = "rn_default", text = "Because madmen burn out, {class}, and clerks don't. Whoever taught the Cult to raise the dead taught them to keep accounts of it, and that's a patience the living rarely match." } },
       choices = {
         { text = "Then we'll have to be more patient still.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "We need everyone, but healers most of all, for the Plaguelands wound in ways a bandage won't mend. Speak to Leonid; he'll find you work, and he'll pray with you afterward whether you ask him to or not." } },
       choices = {
         { text = "I'll find him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

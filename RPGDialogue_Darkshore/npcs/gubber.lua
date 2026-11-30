@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "That's good advice, Gubber.", next = "howto_wise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     howto_wise = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Patience beats strength most days.", next = "BACK", reply = "That's what Ma always said, and Ma was right about most things except the weather. I'll tell her you said it, if she ever asks.", fx = { align = { order = 1 } } },
         { text = "I'd rather go and find the fish myself.", next = "BACK", reply = "You can, I guess, but the fish don't like being found, they like coming to you. You'll see, after you've chased them a while.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope the surprise is a good one.", next = "crab_surprise" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     crab_surprise = {
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "That is a surprise.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss them?", next = "family_miss" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     family_miss = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "I'll clear out the murlocs for you.", next = "BACK", reply = "You would? Gosh, that'd be the best thing to happen at this dock all year, and I'd catch you the biggest fish I could, for luck.", fx = { align = { light = -1 } } },
         { text = "They're only hungry, same as you.", next = "BACK", reply = "I guess they are, but they don't have to tip my boat over to eat, do they? I never tipped nobody's boat when I was hungry.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     fisher_g = {
@@ -187,7 +187,7 @@ P:NPC {
         { text = "Kurdram's not wrong. They do look down on us.", next = "BACK",
           reply = "Well, they're awful tall, so I guess they gotta look down at somebody. I don't mind it none, so long as they don't look down at my line.",
           fx = { align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xnelf = {

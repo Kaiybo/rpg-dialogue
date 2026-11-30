@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "My loyalty is to the Alliance, my lady, and it stays there.", next = "BACK", reply = "How reassuring to hear it said so firmly. One does wonder, of course, why it needed saying at all.", fx = { align = { order = 1 } } },
         { text = "The court's trust isn't worth chasing. I'll go my own way.", next = "BACK", reply = "Then go, by all means, and do try not to trip on anything important on your way out of the kingdom.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "My people are no ruin, my lady, and we'll stand by the Alliance.", next = "BACK", reply = "Stand by it, then, darling, and we'll see how long the Alliance remembers to stand by you. These things are never quite even.", fx = { align = { honor = 1 } } },
         { text = "Then my people needn't trouble themselves with this court at all.", next = "BACK", reply = "Exactly so, and I'm delighted we agree. The court will scarcely notice the absence, I promise you.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xmage = {
@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Magic should serve the crown, my lady.", next = "BACK", reply = "What a sensible little thing you are. Keep thinking that way, and the court will find you very useful indeed.", fx = { align = { order = 1 } } },
         { text = "My magic answers to me, not to the court.", next = "BACK", reply = "How charming, and how very dangerous for you. Do let me know how that goes, little one; I'll be watching with interest.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "I serve the kingdom, my lady, not the court.", next = "BACK", reply = "A distinction only the very young believe in, darling. The kingdom is the court, as you'll learn soon enough.", fx = { align = { honor = 1 } } },
         { text = "Then point me where the pay is best, my lady.", next = "BACK", reply = "Now that is a refreshingly honest answer. You'll go far, little one, though perhaps not anywhere you'd choose.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -124,7 +124,7 @@ P:NPC {
       choices = {
         { text = "A hunter should respect the quarry, my lady.", next = "BACK", reply = "Respect, how touching. The quarry rarely returns the courtesy, darling, as you'll find one day.", fx = { align = { honor = 1 } } },
         { text = "The chase is nothing. All that matters is the kill.", next = "BACK", reply = "Oh, you're rather sweet when you're ruthless. I could almost like you for it, little one.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapriest = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "Faith isn't wine, my lady. The kingdom needs more of it.", next = "BACK", reply = "More of it, how charming. Do tell the Archbishop; he'll be so pleased to hear someone agrees with him.", fx = { align = { light = 1 } } },
         { text = "Moderation is wise, my lady. Zeal does as much harm as good.", next = "BACK", reply = "Finally, someone in this hall with a little sense. Zeal is so very tiresome, and so very expensive to bury.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xapala = {
@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Honour can't be priced, my lady. You'd do well to remember it.", next = "BACK", reply = "I remember everything, darling, it's something of a gift. And I've never once seen honour pay for its own bread.", fx = { align = { honor = 1 } } },
         { text = "A fair question, my lady. Every order should prove its worth.", next = "BACK", reply = "You learn quickly. How rare, and how refreshing in someone who carries a hammer.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hu_starve = {
@@ -282,35 +282,35 @@ P:NPC {
       choices = {
         { text = "Someone has to remind you of the people.", next = "BACK", reply = "And who reminds the people of the price of their reminders? Run along to your Cathedral, little priest, and pray for my soul.", fx = { affinity = -2, align = { light = 2, honor = 1 } } },
         { text = "You're right; prayer doesn't balance a treasury.", next = "BACK", reply = "There, you see? Even the Light's own servants come round in the end, given a little arithmetic.", fx = { align = { order = 1, light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     court = {
       lines = { { id = "c_default", text = "Alterac's misfortunes were Stormwind's gain, as they say. I came south, I made myself useful, and the Regent was wise enough to notice. That's all there is to it, really." } },
       choices = {
         { text = "Do you miss Alterac?", next = "court_alterac" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     court_alterac = {
       lines = { { id = "ca_default", text = "Miss it? It was cold, and full of men who couldn't keep a kingdom. Stormwind is so much warmer, and so much better kept." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     king = {
       lines = { { id = "k_default", text = "A dear boy, who asks the most charming questions at council. We answer them, and then we decide things, and it's an arrangement that suits everyone." } },
       choices = {
-        { text = "And the Regent? What does the court think of him?", next = "op_bolvar" }, { text = "Something else.", next = "BACK" } },
+        { text = "And the Regent? What does the court think of him?", next = "op_bolvar" }, { text = "I have another question for you.", next = "BACK" } },
     },
     defias = {
       lines = { { id = "d2_default", text = "Thieves with a grievance and a red scarf. Hang the loud ones and the quiet ones go home. It's always worked before." } },
       choices = {
         { text = "They were the stonemasons who rebuilt this city.", next = "BACK", fx = { affinity = -1, opinion = { defias = "masons_wronged" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     letters = {
       lines = { { id = "l_default", text = "Lakeshire is always begging for something. Soldiers this year, a bridge the last. If we answered every village, the city would be guarded by its cooks." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     advise = {
       lines = {
@@ -341,7 +341,7 @@ P:NPC {
         { id = "am_default", text = "Oh, I haven't decided yet, and that's the charming thing about you. Come back when you've grown a little more, and we'll see what you're afraid to lose." },
         { id = "am_hero", when = { minLevel = 55 }, text = "Yours is pride, I think, in being needed. Every hero has it. It's the easiest bone in the world to throw." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     advise_shut = {
       lines = {
@@ -364,15 +364,15 @@ P:NPC {
     },
     warlock_strong = {
       lines = { { id = "ws_default", text = "Now you sound like someone worth knowing. Do keep that to yourself in the Cathedral district, though; the Watch can be tiresome about the Slaughtered Lamb." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     warlock_leash = {
       lines = { { id = "wle_default", text = "How dull of you. Still, a leash is only a matter of who's holding the other end, and I suspect you'll find out soon enough." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     warlock_hers = {
       lines = { { id = "wh_default", text = "The Regent's ear, darling, and it comes far better trained than any imp. It doesn't scorch the carpets, either." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "ro_default", text = "Does one? Then you'll have heard that I reward discretion and remember indiscretion, so tell me, little one: who are you listening for?" } },
@@ -395,7 +395,7 @@ P:NPC {
     },
     gnome_war = {
       lines = { { id = "gw_default", text = "And built very fine flying machines for it, most of which exploded. The crown remembers, little one; it simply can't afford to remember everything at once." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     dwarf = {
       lines = { { id = "dw_default", text = "And Ironforge reminds us of it at every council, in that charming burr. King Magni's friendship is very valuable to the crown, which is precisely why it should never be taken for granted, by either side." } },
@@ -407,7 +407,7 @@ P:NPC {
     },
     dwarf_warn = {
       lines = { { id = "dwa_default", text = "Merely advice, freely given. I give it generously, and the wise ones take it." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
 

@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "Then let's both help folk stand straight, Brother.", next = "BACK", reply = "Gladly, friend, and I'll count you a fellow worker in it. The Light won't mind the company.", fx = { align = { light = 1 } } },
         { text = "Souls are the Light's business. Spirits should keep away.", next = "BACK", reply = "Perhaps, but I've seen spirits do good that the Light was too far away to reach. I'll not judge them for it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xdruid = {
@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Then we serve together, Brother, each in our proper place.", next = "BACK", reply = "That's well put, and I'll tell Sammuel a druid said so. He'll pretend not to hear.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Perhaps, but I'll follow the land and not any church.", next = "BACK", reply = "Then follow it faithfully, and we'll serve the same end by different roads. I'll not ask more.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "I hunt to protect, not to kill.", next = "BACK", reply = "That's a fine thing to say, and I believe you. Keep the farmers' flocks whole and you'll do more good than half my students.", fx = { align = { light = 1 } } },
         { text = "I hunt for the meat and the coin, Brother.", next = "BACK", reply = "Honest, at least, and there's no shame in feeding yourself. The farmers still benefit.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "I'll try to keep those shadows from growing, Brother.", next = "BACK", reply = "That's all I'd ask of anyone, and more than most will try. When they trouble you, come and sit by the forge and we'll talk it through.", fx = { align = { light = 1 } } },
         { text = "Shadows keep me alive, Brother. I'll keep them.", next = "BACK", reply = "They might, for a while, but shadows grow when you're not watching. I'll pray you notice.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "Steadiness is worth learning. I'll heed your lesson, Brother.", next = "BACK", reply = "Good, and you'll find it serves you in the tower as well as the field. Come and train with us.", fx = { align = { order = 1 } } },
         { text = "Books teach me well enough. I need no sermons.", next = "BACK", reply = "Then I'll not preach at you, friend. But a gnoll doesn't care how many books you've read.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Perhaps one day I'll turn, Brother. Keep the door open.", next = "BACK", reply = "It's always open, friend, and I'll be glad to see you at it. I'm behind the smithy most mornings.", fx = { align = { light = 1 } } },
         { text = "I've no need of redemption. My path is chosen.", next = "BACK", reply = "Then I'll pray for you anyway, quietly. The door won't close.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -238,14 +238,14 @@ P:NPC {
       },
       choices = {
         { text = "Who gets the yard at noon?", next = "smithy_noon" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     smithy_noon = {
       lines = {
         { id = "sn_default", text = "Lyria, by her account, and me, by mine. The Light hasn't ruled on it yet, though I suspect it's on her side." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
     },
     priest = {
       lines = {
@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "And what do priests know that you don't?", next = "priest_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     priest_know = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "I'm still learning that myself.", next = "BACK", reply = "So am I, and I'm no better at it than I was ten years ago. Tell me if Josetta's secret rubs off on you.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Sitting still while someone dies isn't for me.", next = "BACK", reply = "It isn't for most of us, and I'll not judge you. But somebody has to do it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     squire = {
@@ -281,7 +281,7 @@ P:NPC {
       lines = {
         { id = "sp_default", text = "Then it's working, because an oath that never feels pointless was never tested. Come and see me on those days, and I'll make tea." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 2 } } },
     },
     practise = {
       lines = {
@@ -296,7 +296,7 @@ P:NPC {
     },
     practise_choose = {
       lines = { { id = "practise_choose_l", text = "It is. That's why we practise it here, on straw dummies, so that when it's real, you've already wept over it once." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarf = {
       lines = {

@@ -56,15 +56,15 @@ P:NPC {
     },
     op_alterac_r1 = {
       lines = { { id = "opal_r1", text = "Spoken like a soldier, and soldiers are terrible customers. I'll keep my friends' names to myself, then." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_alterac_r2 = {
       lines = { { id = "opal_r2", text = "Now there's a reasonable sort of person, and I know people who like reasonable sorts. Keep that thought, friend, and keep it quiet." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_alterac_r3 = {
       lines = { { id = "opal_r3", text = "Ha! You know your history, and so do my acquaintances, though they'd much rather you didn't mention it in company." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Old books, old stones, old anything, really, as long as some scholar upstairs thinks it'll tell him how the world works. I don't ask what they do with it, because the answers are always longer than the questions." } },
       choices = {
         { text = "You must travel far to find these things.", next = "trade_find" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     trade_find = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "A good business, if it's honest.", next = "trade_honest" },
         { text = "Do you ever deal with the Syndicate?", next = "op_alterac" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     trade_honest = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Careful, Andron. Somebody might be listening.", next = "BACK", reply = "Somebody's always listening, friend, that's half my business. Keep your voice down and buy something.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Who's to know? Keep your friends quiet and rich.", next = "BACK", reply = "A person after my own heart! Quiet and rich, the best kind of friends, and I'll introduce you to a few.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -125,14 +125,14 @@ P:NPC {
       lines = { { id = "fr_default", text = "Oh, all sorts! There's Jediga out in Azshara, who's very sharp, and some gentlemen up in the Alterac hills who like to know what goes on in the city. They're very generous for gentlemen in the hills." } },
       choices = {
         { text = "What do they want to know?", next = "friends_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     friends_know = {
       lines = { { id = "fk_default", text = "Little things, nothing important! Who's coming and going, what the Apothecarium's buying, that sort of gossip. I write it all down in a book so I don't forget, because I do forget, terribly." } },
       choices = {
         { text = "You write it down? That seems unwise.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "A highborne tablet, and Markri was very good at calling things up, elementals especially. Some of the mages upstairs want to learn the old spells, and they'll pay a fortune to be the first to try them." } },
       choices = {
         { text = "Is that safe?", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "le_default", text = "Of course they do. The ledger's on the bookshelf behind me; take it with my regards, and tell them I'd like it to be you who comes next time, because you've a trustworthy face." } },
       choices = {
         { text = "I'll be sure to tell them.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
   },

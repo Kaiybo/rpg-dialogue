@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "I'll try to be more careful out there.", next = "BACK", reply = "Try harder than ye have been, then, an' take a friend. Two can drag one home.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Careful never killed a trogg, Ghak.", next = "BACK", reply = "No, but it's kept a fair few dwarves alive tae kill the next one. Off wi' ye, then.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Why not use what grows here?", next = "reagents_why" },
         { text = "Is the Badlands that dangerous?", next = "badlands" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     reagents_why = {
@@ -104,14 +104,14 @@ P:NPC {
       },
       choices = {
         { text = "Something in the deep ground?", next = "reagents_deep" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     reagents_deep = {
       lines = {
         { id = "rd_default", text = "Dinnae ask me what, for I'm a healer an' no' a scholar. All I know is the bites from the excavation troggs go green faster than the ones from the Valley, an' the League's diggers are the ones who come tae me sweatin' an' seein' things." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "troggs" } } } },
+      choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "troggs" } } } },
     },
     badlands = {
       lines = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "And you'd send me there for gizzards?", next = "badlands_send" },
-        { text = "Something else.", next = "BACK", fx = { learn = { "dark_iron" } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "dark_iron" } } },
       },
     },
     badlands_send = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "That's a fair trade. I'll bleed for them.", next = "BACK", reply = "Fair, aye, an' brave wi' it. Bring me the reagents, an' there'll be a miner who walks home on two legs because o' ye.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Only if I'm paid for it. Nobody bleeds for free.", next = "BACK", reply = "Paid, eh? I'll pay what I can, which isnae much, an' the miner'll thank ye if ye let him. That's the only coin I've got.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do the Mountaineers laugh?", next = "patients_laugh" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     patients_laugh = {
@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind lie, Ghak.", next = "BACK", fx = { affinity = 1 }, when = { disposition = { min = 65 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "You were here when the orcs came?", next = "learn_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     learn_war = {
@@ -174,7 +174,7 @@ P:NPC {
       choices = {
         { text = "Healing the enemy is the mark of a good healer.", next = "BACK", reply = "That's what my old teacher said, an' I didnae believe him at the time. I believe him now, mostly.", fx = { align = { honor = 1 } } },
         { text = "Every orc you mended killed dwarves later.", next = "BACK", reply = "Aye, some o' them did, an' I've thought about that every night since. But a healer doesnae choose who bleeds.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -184,14 +184,14 @@ P:NPC {
       },
       choices = {
         { text = "The Mo'grosh are that strong?", next = "worst_ogres" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     worst_ogres = {
       lines = {
         { id = "wo_default", text = "Strong enough tae fold plate like parchment. If Magistrate Bluntnose hires ye tae go after them, come see me first, an' come see me after, if ye can still walk." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xpriest = {
@@ -202,7 +202,7 @@ P:NPC {
       choices = {
         { text = "The Light and your salves together, then.", next = "BACK", reply = "Together, aye, an' I'll no' argue wi' a priest who knows a salve's worth. Ye'll do well in this town.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "The Light doesn't need your salves, Ghak.", next = "BACK", reply = "Maybe no', but the miner wi' a hole in his leg does. Keep yer prayers, an' I'll keep my bottles, an' we'll both be busy.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xalch = {
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "Your poultice wins. My potions are for the fight.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
   },
@@ -306,7 +306,7 @@ P:NPC {
         { id = "w2_find_who_l0", text = "Probably Jern, which is why I'll never let him have it. A dwarf needs one thing in his pocket that might be wonderful, an' this is mine." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hello = {
@@ -377,7 +377,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you think built it?", next = "ruins_who" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     ruins_who = {
@@ -388,7 +388,7 @@ P:NPC {
       choices = {
         { text = "Follow the evidence, wherever it leads.", next = "BACK", reply = "Wherever it leads, aye, an' Ironforge can stamp its feet. Ye'd make a fine field hand.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Ironforge's scholars know better than a field hand.", next = "BACK", reply = "Better? Ye've no' met them, then. They've never held a trowel in their lives, an' they argue about stones they've never touched.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
+        { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "explorers_league" } } },
       },
     },
 
@@ -396,14 +396,14 @@ P:NPC {
       lines = {
         { id = "jr_default", text = "Because somebody has tae, an' Jern's got the ledgers an' I've got the legs. He's a good dwarf, mind, an' he's no' wrong that the dig needs supplies more than it needs another dwarf wi' a trowel an' opinions." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
     league = {
       lines = {
         { id = "lg_default", text = "The past o' the dwarven race, is the short answer, an' every scrap o' it we can find. The long answer takes a pint an' an evenin' at the Stoutlager, an' Hearthstove has heard it so often he hides when I start." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "explorers_league" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "explorers_league" } } } },
     },
 
     xnelf = {
@@ -412,7 +412,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look, though I promise nothing.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },
@@ -506,7 +506,7 @@ P:NPC {
         { id = "w2_worst_lad_l0", text = "Gave him one o' mine, an' told him it was a trade for the scrap. Mine was worth ten o' the goblin's, an' he knew it, an' he's never once come back tae Thelsamar wi'out stoppin' tae say hello." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -541,14 +541,14 @@ P:NPC {
       },
       choices = {
         { text = "What hammer had he lost?", next = "jordan_hammer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     jordan_hammer = {
       lines = {
         { id = "jh_default", text = "His father's, or the memory o' it. The real thing was left behind when his family fled the north, an' he never talked about it much, but he struck every hammer he made as if he were tryin' tae make that one again." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
 
     craft = {
@@ -559,7 +559,7 @@ P:NPC {
       choices = {
         { text = "A plain weapon, well made, beats any fancy one.", next = "BACK", reply = "Aye, an' ye've the sense tae see it. Most folk walk out o' here wi' shiny steel that bends on the first trogg skull.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A weapon is only as good as the one swinging it.", next = "BACK", reply = "True enough, an' I'll no' argue. But a good arm deserves a good blade, an' a bad blade can ruin a good arm.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -567,7 +567,7 @@ P:NPC {
       lines = {
         { id = "rt_default", text = "Forty years at the anvil does for a dwarf's shoulders what the troggs never could. Morhan's a good smith an' a better talker, an' between the two o' us we keep Thelsamar armed." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     xsmith = {
@@ -576,26 +576,26 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen to it, Bailor.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     town = {
       lines = { { id = "tn_default", text = "Somebody must. Morhan Coppertongue does the forge work now, Vrok Blunderblast sells the guns, an' the mountaineers carry what the pair o' them make. I sit by the door an' tell them all what's wrong wi' it." } },
       choices = {
         { text = "And do they thank you for it?", next = "town_thanks" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     town_thanks = {
       lines = { { id = "tt_default", text = "Morhan does, in his way, by doin' the next one better an' no' mentionin' it. Vrok tells me a rifle needs nae balance, which shows ye what gunsmiths know about weapons." } },
       choices = {
         { text = "What do the mountaineers carry?", next = "town_mount" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     town_mount = {
       lines = { { id = "tm_default", text = "A rifle for the troggs at a distance an' an axe for the ones that get close, an' they get close more often than Captain Rugelfuss would like. I'd have every one o' them carry a second blade, but nobody asks an old smith." } },
-      choices = { { text = "It sounds like good advice to me.", next = "BACK", fx = { affinity = 1 } }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "It sounds like good advice to me.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     metjordan = {
       lines = { { id = "mj_default", text = "Have ye? Then tell me, does he still stand wi' his weight on his left foot when he strikes? I told him a hundred times it'd ruin his hip, an' he'd nod an' go on doin' it." } },

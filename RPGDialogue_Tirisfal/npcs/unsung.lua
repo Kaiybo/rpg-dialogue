@@ -43,7 +43,7 @@ P:NPC {
         { text = "A soldier wins however he can. Backstabbing counts.", next = "BACK", reply = "It counts as a win, I suppose, but not as soldiering. Leave the knives to the rogues upstairs.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll carry their courage with me.", next = "BACK", reply = "Carry it well, then, and carry it further than they managed. They'd have liked a paladin who kept going after the end.", fx = { align = { honor = 1 } } },
         { text = "Their certainty failed them. I'll trust my own.", next = "BACK", reply = "Then trust it, but test it every day, because certainty is the first thing the Scourge eats.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "I'll stand behind your line and keep it whole.", next = "BACK", reply = "Good. I saw a line hold half a night at Andorhal with one chaplain shouting behind it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll stand where I like. Lines are for soldiers.", next = "BACK", reply = "Then you'll find yourself standing alone when the Scourge comes, and a lone priest is a short fight.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "Then I'll guard the rear, and you hold the front.", next = "BACK", reply = "There's a sensible soldier. Watch my back and I'll make sure nothing reaches yours.", fx = { align = { order = 1 } } },
         { text = "I'll fight where I like, Dannal, front or back.", next = "BACK", reply = "Fight where you like, then, but stay alive doing it, which is more than I managed.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "I'll learn it properly, Dannal. Every cut.", next = "BACK", reply = "Good. Learn the blade and the shield, and your demon can do the rest.", fx = { align = { order = 1 } } },
         { text = "My magic is all the blade I need.", next = "BACK", reply = "That's what the last one said, and I put him in the ground myself. Humour me anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Then serve Sylvanas well.", next = "BACK", reply = "I will, as long as there's anything left of me to serve with.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Your loyalty is your own. You owe no one.", next = "BACK", reply = "Perhaps not, but I choose to owe her, and that's my business. A soldier needs somewhere to stand.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w_memory = {
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather know who I was.", next = "w_memory2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w_memory2 = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "The past is gone. I'll be what I choose.", next = "BACK", reply = "That's how the Dark Lady's soldiers think. You'll do well here.", fx = { align = { order = -1 } } },
         { text = "I'll find out who I was, however long it takes.", next = "BACK", reply = "Then look, but keep your sword arm busy while you do. The Scourge doesn't wait for the curious.", fx = { align = { order = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     w_scarlet = {
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "They were my people once. It's strange to fight them.", next = "BACK", reply = "They burned my village's dead in a pit, including people I may have loved. Be strange about it later, after you've won.", fx = { align = { light = 1 } } },
         { text = "They hunt us like vermin. I'll show them no mercy.", next = "BACK", reply = "Good, because they will show you none. Just don't become what they think you are.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     pain = {
@@ -161,7 +161,7 @@ P:NPC {
     },
     enemies = {
       lines = { { id = "e_default", text = "The mindless dead and the Rattlecages in the fields, which are the Scourge's leftovers, and the Scarlet Crusade, who camp south of here and burn anything that walks without a heartbeat. Executor Arren will give you work against both." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xhsham = {
       big = true,
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "The old war is done. We fight the Scourge together now.", next = "BACK", reply = "That's the way I see it too. Stand where I can see you, and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I keep my own counsel about old wars, Dannal.", next = "BACK", reply = "Then keep it, and keep your weapon pointed at the Scourge. That's all the counsel I need from you.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Then we'll pay attention together, and fight as one.", next = "BACK", reply = "Spoken like a soldier, and I'll take that from any shape. Watch my flank and I'll watch yours.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I fight my own way, Dannal, not in anyone's drill.", next = "BACK", reply = "Then fight your way, but fight it where I can see you, because I've no wish to dig another grave.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "Does the habit ever fade?", next = "w3_habit" },
         { text = "Perhaps the habit has a reason.", next = "BACK", reply = "A reason, yes, which is that we were taught to beg. The Forgotten Shadow teaches us to stand." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w3_habit = {
@@ -267,7 +267,7 @@ P:NPC {
         { text = "Take power wherever you find it. The source doesn't matter.", next = "BACK", reply = "It matters a great deal, because borrowed power can be taken back. Ask any priest of the Light how it felt.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I fight for something bigger than myself, Cleric.", next = "BACK", reply = "Something bigger, is it? The Light was bigger too, and see how much good it did us. Keep your eyes open.", fx = { align = { light = 1 } } },
         { text = "I believe in my own arm, Cleric. It hasn't failed me.", next = "BACK", reply = "Then you already understand the Forgotten Shadow better than most of my novices. Keep trusting it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "The hunt is sacred, Cleric. There's more to it than aim.", next = "BACK", reply = "Perhaps it is, for you, and I'll not tell you otherwise. Only remember that the sky doesn't draw your bow.", fx = { align = { light = 1 } } },
         { text = "My faith is in my aim, Cleric, and nothing more.", next = "BACK", reply = "Then you've grasped the heart of it already, hunter, and you never had to sit through a sermon.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
@@ -290,7 +290,7 @@ P:NPC {
       choices = {
         { text = "I serve the Dark Lady's will, not only my own.", next = "BACK", reply = "The Dark Lady's will and yours walk the same road for now. Make sure you notice if they ever part.", fx = { align = { order = 1 } } },
         { text = "I serve my own will, and nobody else's.", next = "BACK", reply = "Then you'll never kneel again, and that is all the Forgotten Shadow asks of anyone.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -330,12 +330,12 @@ P:NPC {
       choices = {
         { text = "A faith in yourself makes sense to me.", next = "BACK", reply = "Then you're halfway home already, and the rest is practice. Come and see Sarvis when you're ready.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "I think the Light is still there for us.", next = "BACK", reply = "It burns those of us who touch it, and it let us rot. Believe what you like, but ask yourself why it took so long to answer.", fx = { affinity = -2, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     past = {
       lines = { { id = "p_default", text = "I prayed every morning and every evening, like everyone in Lordaeron, and the plague took me between two prayers. If the Light could not be bothered to save a man in the middle of praying to it, then I see no reason to keep asking." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     light = {
       lines = { { id = "l_default", text = "You are not wrong to feel it, but you are wrong to trust it, and it will hurt you each time you reach for it. Take what it gives, if you must, and never thank it." } },
@@ -347,7 +347,7 @@ P:NPC {
       choices = {
         { text = "My will is my own. The spirits only lend their strength.", next = "BACK", reply = "Lend, yes, and lenders call in their debts. Keep that will of yours close, shaman.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Humility before the spirits isn't weakness, Cleric.", next = "BACK", reply = "Perhaps not, but I knelt once before something I trusted, and it let me die. Forgive me if I'm slow to kneel again.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_q = {
@@ -356,7 +356,7 @@ P:NPC {
       choices = {
         { text = "Balance isn't cruelty. Death is part of the cycle.", next = "BACK", reply = "A cycle that ate Lordaeron whole, and calls it balance. I'll leave your goddess her cycle and keep my own counsel.", fx = { align = { light = 1 } } },
         { text = "You're right. Only the will can be trusted.", next = "BACK", reply = "Then you've learned in a day what took me a lifetime and a death. Hold on to it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -429,7 +429,7 @@ P:NPC {
         { text = "The dead can't taste it. Sell them the mouldy loaves.", next = "BACK", reply = "Ha! They can't taste it, but they can see the green bits, and some of them still have standards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It was listening. You may owe it that apology.", next = "BACK", reply = "Then perhaps I'll say grace again tonight, and see whether anything answers. Thank you, {class}.", fx = { align = { light = 1 } } },
         { text = "It owes you one, Joshua. Don't let it forget.", next = "BACK", reply = "It does, and I'll tell it so, if it ever comes near enough to listen.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhpriest = {
@@ -438,7 +438,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tell them they're still people.", next = "BACK", reply = "Good, and they'll walk out a little straighter, I expect. Bread for the belly and words for the rest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bread is more use to them than comfort.", next = "BACK", reply = "Perhaps, but I sell both, in a manner of speaking. The bread's just easier to price.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -447,7 +447,7 @@ P:NPC {
       choices = {
         { text = "I'll pay your honest price, Kien.", next = "BACK", reply = "Thank you, and I'll try to keep it honest. Soldiers have little enough as it is.", fx = { align = { honor = 1 } } },
         { text = "I'll take what I need from the Crusade's packs.", next = "BACK", reply = "Then the Crusade will come looking for its packs, and I'd rather they didn't find you in my shop.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -459,7 +459,7 @@ P:NPC {
       choices = {
         { text = "Then I'll share my catch with whoever's hungry.", next = "BACK", reply = "That's a good heart, and someone will be glad of it. The living travellers especially.", fx = { align = { honor = 1 } } },
         { text = "Then I'll sell my catch in Brill, for a better price.", next = "BACK", reply = "Brill's prices are better, I'll grant you, and the living there are hungrier. Off you go, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -471,7 +471,7 @@ P:NPC {
       choices = {
         { text = "I'll buy what I need and leave the imp outside.", next = "BACK", reply = "That's thoughtful of you, and I'll be sure to keep a crust for it on the step.", fx = { align = { order = 1 } } },
         { text = "My imp eats whatever it likes, Joshua. Pray it likes bread.", next = "BACK", reply = "Then it eats whatever it likes outside my shop, if you please. The bread's for customers.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     hello = {
@@ -515,7 +515,7 @@ P:NPC {
       choices = {
         { text = "Some memories are better left buried.", next = "BACK", reply = "They are, and I'm glad you understand. Some faces are best nodded to and left alone.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "You should talk to them. Remembering keeps us human.", next = "BACK", reply = "Perhaps I should, and perhaps one day I will. Not today, though, if it's all the same.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhsham = {
@@ -524,7 +524,7 @@ P:NPC {
       choices = {
         { text = "Give me the same loaves as the Forsaken. Fair is fair.", next = "BACK", reply = "Fair is fair, and you'll get no argument from me. The same loaves, then, and the same price.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The fresh ones, then. Let the dead eat the rest.", next = "BACK", reply = "Fresh ones, then, and I'll not take it personally. The dead are used to leftovers.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -533,7 +533,7 @@ P:NPC {
       choices = {
         { text = "Try again. I'll find you soil that isn't poisoned.", next = "BACK", reply = "That's kind, and I'd like to try again, if you find any. I'll keep the pot by the window.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let it go, Kien. Dead men don't need rosemary.", next = "BACK", reply = "Perhaps not, but this dead man would like some all the same. I'll keep trying, thank you.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -832,7 +832,7 @@ P:NPC {
         { text = "Let the buyers test it. If it kills them, they'll stop complaining.", next = "BACK", reply = "That's how the apothecaries talk, and it's exactly why I don't care for them. Get out of my workroom.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Light comes when it's needed. I trust it.", next = "BACK", reply = "When it comes, perhaps it does, but I've watched it not come, and I'll keep my shelves stocked all the same.", fx = { align = { light = 1 } } },
         { text = "Right. More draughts, fewer prayers.", next = "BACK", reply = "That's the sensible view, and the one my bottles would agree with. Peacebloom never once failed to show up.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -841,7 +841,7 @@ P:NPC {
       choices = {
         { text = "Prayer reaches what bottles can't. Both have their place.", next = "BACK", reply = "They do, and I'll grant you that a prayer finishes what I can't. Bring me your patients and I'll bring you mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bottles are honest. Prayer is a guess.", next = "BACK", reply = "A guess that sometimes works, and that's more than I'll say for some of my early batches. Still, I'm glad you like bottles.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -850,7 +850,7 @@ P:NPC {
       choices = {
         { text = "I'll carry draughts, Carolai, and learn to brew them.", next = "BACK", reply = "Good, and do it properly, with clean vials and fresh leaves. A sloppy draught is worse than none, because you'll trust it.", fx = { align = { order = 1 } } },
         { text = "I'll take my chances. Draughts are for the timid.", next = "BACK", reply = "The timid are the ones still walking, {class}, and I've watched the brave ones carried in. Buy one anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -862,7 +862,7 @@ P:NPC {
       choices = {
         { text = "I'll pick only what I need, and leave the rest to grow.", next = "BACK", reply = "That's the way to do it, and the patches will thank you next season.", fx = { align = { honor = 1 } } },
         { text = "I'll strip every patch I find. Herbs grow back.", next = "BACK", reply = "They do, slowly, and the next alchemist after you will curse your name. Leave a little, if you can bear it.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarlock = {
@@ -874,7 +874,7 @@ P:NPC {
       choices = {
         { text = "Then I'll buy healing draughts for the recruits too.", next = "BACK", reply = "That's generous of you, and the recruits will need them more than you think. Bless your coin purse.", fx = { align = { light = 1 } } },
         { text = "I'll buy for myself. The recruits can bleed for themselves.", next = "BACK", reply = "Fair enough, and I'll sell to them myself when they come in bleeding. Somebody always pays in the end.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hello = {
@@ -914,7 +914,7 @@ P:NPC {
       choices = {
         { text = "Some secrets are worth keeping.", next = "BACK", reply = "Some are, and Johaan's are probably among them. I find it easier to sleep that way.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd want to know what they're brewing.", next = "BACK", reply = "So would I, on a bad night, but asking Johaan questions is a good way to end up on his workbench. Be careful.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     herbs = {
@@ -927,7 +927,7 @@ P:NPC {
       choices = {
         { text = "Reliable suits me. I'll carry your draughts.", next = "BACK", reply = "Then I'll stock an extra one for you. A wound is a wound, and a draught is a draught.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The spirits haven't failed me yet. I'll trust them.", next = "BACK", reply = "Then I hope they keep that record, shaman. If they ever falter, my shelves will be here.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     druid_q = {
@@ -936,7 +936,7 @@ P:NPC {
       choices = {
         { text = "Medicine is medicine. Use what the land gives you.", next = "BACK", reply = "That's my view, and Johaan's, and the leaves have never complained. Medicine is medicine, as you say.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd not trust anything grown in plagued earth, Carolai.", next = "BACK", reply = "Then don't drink my draughts, and I'll not be offended, but you'll be the one bleeding on the road.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1004,7 +1004,7 @@ P:NPC {
         { text = "Patch the Deathguard quickly and badly. They can't feel it anyway.", next = "BACK", reply = "They can't feel it, dear, but they can lose a leg for it. I'll stitch them properly, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll keep trying, Nurse, for every patient.", next = "BACK", reply = "Good, dear, and you'll be surprised how many of them you'll get back on their feet. Trying is half of it.", fx = { align = { light = 1 } } },
         { text = "The dead can't be mended. I'll not pretend otherwise.", next = "BACK", reply = "Perhaps not mended, dear, but patched and walking, and that's a great deal. I'll keep trying even if you won't.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhpriest = {
@@ -1013,7 +1013,7 @@ P:NPC {
       choices = {
         { text = "Whatever heals them is worth using, Neela.", next = "BACK", reply = "That's what I've always said, dear, and it's lovely to hear a priest agree. I'll take any mercy going.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light hurts us. Leave it to the living.", next = "BACK", reply = "It does sting the poor dears, but it works, and I'd rather they stung than fell apart. Use what you like, dear.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1022,7 +1022,7 @@ P:NPC {
       choices = {
         { text = "I'll check after every fight, Nurse. I promise.", next = "BACK", reply = "Good, and I'll be checking too, whether you like it or not. Come and see me after the next one.", fx = { align = { order = 1 } } },
         { text = "I'll bleed later, Nurse. The fight comes first.", next = "BACK", reply = "Then you'll bleed later in my chair, dear, and I'll scold you for every stitch. Do be careful.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1034,7 +1034,7 @@ P:NPC {
       choices = {
         { text = "I'll look after it, as it looks after me.", next = "BACK", reply = "That's the right way round, dear, and your beast will be the better for it. Bring it in if it's hurt.", fx = { align = { honor = 1 } } },
         { text = "It's a beast, Nurse. It'll heal or it won't.", next = "BACK", reply = "It might not, dear, and then you'll be walking alone. Feed it, rest it, and let me look at it sometime.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xmage = {
@@ -1045,7 +1045,7 @@ P:NPC {
       choices = {
         { text = "I'll learn, and bandage others too.", next = "BACK", reply = "Good, dear, because you'll be the only one in the party who can. Hold still and I'll show you the knot.", fx = { align = { light = 1 } } },
         { text = "I'll learn, but I bandage myself first.", next = "BACK", reply = "That's sensible enough, dear, so long as you get round to the others after. Nobody bleeds alone in my ward.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -1081,7 +1081,7 @@ P:NPC {
       choices = {
         { text = "That's admirable, nurse.", next = "BACK", reply = "That's kind of you, dear, though it doesn't feel admirable, only useful. It's what I'm good for.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Helping didn't save them. Look after yourself now.", next = "BACK", reply = "Perhaps it didn't, dear, but it kept me busy, and busy is better than mourning. I'll look after myself when there's nobody left to look after.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     dead = {
@@ -1098,7 +1098,7 @@ P:NPC {
       choices = {
         { text = "A healer should know every way to mend, Neela.", next = "BACK", reply = "That's the spirit, dear, and the bandage won't mind being asked. Come and practise on Deathguard Saltain's arm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll learn it to save my own skin, nothing more.", next = "BACK", reply = "That's reason enough to learn, dear, and I'll teach you anyway. Your skin is worth saving too.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     druid_q = {
@@ -1107,7 +1107,7 @@ P:NPC {
       choices = {
         { text = "Then stitch whoever comes, living or dead.", next = "BACK", reply = "I always do, dear, and the thread doesn't care who it holds together. Bring them all in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save your thread for the Forsaken. The living have priests.", next = "BACK", reply = "The living have priests, dear, but the priests don't come out to Brill much. I'll stitch whoever turns up.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1176,7 +1176,7 @@ P:NPC {
       choices = {
         { text = "Have you tried?", next = "w3_tried" },
         { text = "Perhaps he's waiting for the right rider.", next = "BACK", reply = "That's what I tell myself, and it's a merchant's lie, but it's a comfortable one." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     w3_tried = {
@@ -1195,7 +1195,7 @@ P:NPC {
         { text = "Sell the broken nags as warhorses. The dead don't check teeth.", next = "BACK", reply = "They don't have teeth to check, half of them. No, I sell only the soundest bones.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Silver Hand's chargers were noble. I'll honour that.", next = "BACK", reply = "They were, and the Silver Hand's riders sat them well. I'll find you one that holds its head high.", fx = { align = { honor = 1 } } },
         { text = "Nobility didn't save them. I'll take the bones.", next = "BACK", reply = "Bones it is, then, and a fine choice. They'll carry you to the Bulwark and never once ask why.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhpriest = {
@@ -1204,7 +1204,7 @@ P:NPC {
       choices = {
         { text = "That's kind of you, Zachariah. They earned their rest.", next = "BACK", reply = "They did, and they'll get it, in my stable at least. A bell won't trouble them here.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're only bones, Zachariah, so don't get sentimental.", next = "BACK", reply = "Bones they are, and bones they'll stay, but I'll keep them away from the bells anyway. Habit, you understand.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1213,7 +1213,7 @@ P:NPC {
       choices = {
         { text = "A mount that never bolts is a soldier's best friend.", next = "BACK", reply = "It is, and you'll not find a steadier one in Lordaeron. Ride it into the Crusade's lines and it'll carry you out again.", fx = { align = { order = 1 } } },
         { text = "I'd rather a beast with some sense of danger.", next = "BACK", reply = "Then you'll want a living horse, and you'll have to feed it and calm it and bury it eventually. Mine save you all that.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1225,7 +1225,7 @@ P:NPC {
       choices = {
         { text = "Living beasts for me, Zachariah. The dead should rest.", next = "BACK", reply = "That's your choice, hunter, and I'll not argue. They've had their rest and come back anyway.", fx = { align = { light = 1 } } },
         { text = "A mount that never tires is worth any smell.", next = "BACK", reply = "There's a hunter with sense. Ride downwind, and the deer will never know what's coming.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -1236,7 +1236,7 @@ P:NPC {
       choices = {
         { text = "I'll earn the Undercity's trust, then.", next = "BACK", reply = "Good, and they'll come round, given time. I'll keep a horse saddled for you.", fx = { align = { order = 1 } } },
         { text = "Respect's a slow road. I'll find my own way.", next = "BACK", reply = "Your own way, then, and I'll be here when you change your mind. They always do.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
@@ -1274,12 +1274,12 @@ P:NPC {
       choices = {
         { text = "That's a good use for the plague's dead.", next = "BACK", reply = "It is, and I've never once heard a horse complain. They're working again, which is what they always wanted.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "They should have been left to rest.", next = "BACK", reply = "Perhaps they should, but they're up now, and they seem happy enough to carry someone. I'll not send them back.", fx = { affinity = -2, align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     better = {
       lines = { { id = "b_default", text = "A living horse needs rest and food and gets frightened of everything in Tirisfal. A dead horse goes until you stop, and it doesn't care if you're riding it through the Plaguelands." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xhsham = {
       big = true,
@@ -1287,7 +1287,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn the Undercity's trust first.", next = "BACK", reply = "Good, and they'll come round soon enough, given a few dead Crusaders. The horses will wait.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my own mount. I want no favours.", next = "BACK", reply = "Your choice, shaman, and a proud one. Your wolf, or whatever you ride, will get along fine without mine.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
@@ -1296,7 +1296,7 @@ P:NPC {
       choices = {
         { text = "Unnatural or not, they serve. I'll not judge them.", next = "BACK", reply = "That's all I ask, druid, and all they ask too. Thank you for not making a fuss.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They should rest. Some things belong in the ground.", next = "BACK", reply = "Then I'd have to go back too, by that reckoning. I'll keep my horses, and you keep your thoughts.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {

@@ -80,7 +80,7 @@ P:NPC {
         { id = "w2fs2_herb", when = { profession = "Herbalism" }, text = "Listening, the same as you do when you gather. I watched which weeds grew best and where, and I planted beside them, because a weed that thrives in Durotar knows more about this soil than any farmer." },
         { id = "w2fs2_default", text = "Listening. I watched which weeds grew best and where, and planted beside them, because a weed that thrives in Durotar knows more about this soil than any farmer ever will." },
       },
-      choices = { { text = "Wisdom from weeds.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Wisdom from weeds.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = { { id = "h_default", text = "I am Rokar Bladeshadow, and these days I'm a farmer, whatever the name suggests. I grow what this red ground will give me, and Harroc does the digging that my back won't do anymore." } },
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "p_default", text = "They do, because a pig will eat anything and Durotar offers little else. I wanted to know whether this land could be made to grow something, the way the land we came from once did before we ruined it." } },
       choices = {
         { text = "Durotar reminds you of Draenor?", next = "draenor" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     draenor = {
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "n_default", text = "It isn't, and I earned it a long time ago doing work I don't describe to strangers. A few of the young ones from Orgrimmar still find their way out here to ask me questions, and I answer some of them." } },
       choices = {
         { text = "What do you tell the ones you answer?", next = "name2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     name2 = {
@@ -127,14 +127,14 @@ P:NPC {
     },
     safe = {
       lines = { { id = "s_default", text = "Safe enough for an orc who listens. The harpies keep to Razorwind Canyon and the thunder lizards are too stupid to hold a grudge, so it's only the crocolisks along the river that Harroc has to be warned about, and I warn him weekly." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ywhy = {
       lines = {
         { id = "yywhy_d", text = "Because I had used it too long and too well, and the blood drank me as I drank it. When Thrall freed us, I made a promise to the ancestors. I grow things now. It is penance and peace both." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yharroc = {
@@ -142,7 +142,7 @@ P:NPC {
         { id = "yyharroc_d", text = "He is a good boy and a hard worker, and he wants to be a grunt. I do not stop him. I only tell him that every grunt needs a farmer at his back. He will decide, in time." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     yold = {
@@ -235,7 +235,7 @@ P:NPC {
     },
     w2dug2 = {
       lines = { { id = "w2dg2_default", text = "I did, and I didn't ask why, because he had the look he gets when someone mentions the old Horde. I kept the arrowhead, though. It's on a string round my neck, for luck, and so far it's working." } },
-      choices = { { text = "Wise not to ask.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Wise not to ask.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
       lines = { { id = "h_default", text = "I'm Harroc, and I dig for Rokar Bladeshadow. He says what goes where and I put it there, and between us we've grown more green in this patch than you'll see between here and the river." } },
@@ -261,13 +261,13 @@ P:NPC {
     },
     grow = {
       lines = { { id = "grow_default", text = "Tough things, with roots that go down a long way looking for water. We haul every bucket up from the Southfury ourselves, and Rokar makes me pour it at dusk so the sun doesn't drink it before the roots do." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     grunt = {
       lines = { { id = "gr_default", text = "I thought so when I came here. I asked Rokar to teach me to fight, since everyone says he was something fearsome once, and he handed me this shovel and said to come back when the row was straight." } },
       choices = {
         { text = "Is the row straight yet?", next = "grunt2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     grunt2 = {
@@ -283,7 +283,7 @@ P:NPC {
         { id = "yygrew_d", text = "In the camps, mostly, though I was small when Thrall freed us. I remember the walls, and the cold, and my mother singing. Then I remember Durotar, and the sun, and that's better." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     yjoin = {
@@ -300,7 +300,7 @@ P:NPC {
         { id = "yyteach_d", text = "To be patient, and to listen to the ground, and to keep quiet when I'm angry. He was a warrior once, but he never talks about it. I think he's tired of fighting." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     ydig = {
@@ -309,7 +309,7 @@ P:NPC {
         { id = "yydig_d", text = "You want to dig? Here, take the hoe. No, the other way. That's it. Now dig, and don't think about anything else. That's how Rokar says to do it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },
@@ -357,14 +357,14 @@ P:NPC {
         { id = "w2ds2_orc", when = { race = "Orc" }, text = "It is, and that's the point, blood of my blood. We ate grey mush in the camps for years, and now there's honey from our allies on our own meat. Taste it, and tell me that isn't a victory." },
         { id = "w2ds2_default", text = "It is strange, and that's the point. Orcs ate grey mush in the camps for years, and now there's honey from our allies on our own meat. Taste it, and tell me that isn't a victory." },
       },
-      choices = { { text = "It sounds like one.", next = "BACK" }, { text = "Something else.", next = "BACK" } },
+      choices = { { text = "It sounds like one.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     jn_table = {
       lines = { { id = "jn_table_l", text = "It does, because the Barrens send grain, Mulgore sends meat and bread, and the Darkspear bring fish up from Sen'jin. Durotar itself gives us cactus and boar, and we eat those first, so the land knows we're grateful." } },
       choices = {
         { text = "The Horde feeds itself together.", next = "jn_table2" },
         { text = "Cactus is hardly a feast.", next = "jn_table2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     jn_table2 = {
@@ -372,7 +372,7 @@ P:NPC {
       choices = {
         { text = "The Horde should feed itself, and never raid again.", next = "BACK", reply = "That's the Warchief's hope, and mine. A full harvest is a quieter victory than any battle, and a longer one.", fx = { align = { light = 1 } } },
         { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "Spoken like the old Horde, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     jn_kin = {
@@ -380,7 +380,7 @@ P:NPC {
       choices = {
         { text = "Did anyone drink it?", next = "jn_kin2" },
         { text = "The Forsaken have strange gifts.", next = "jn_kin2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     jn_kin2 = {
@@ -418,7 +418,7 @@ P:NPC {
       choices = {
         { text = "The first to fall and the one who freed you?", next = "grom2" },
         { text = "Where is his monument?", next = "monument" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     grom2 = {
@@ -434,7 +434,7 @@ P:NPC {
     },
     monument = {
       lines = { { id = "m_default", text = "It stands in Demon Fall Canyon, in the south of Ashenvale, on the spot where he died. I give a tribute to those willing to carry it there and lay it at the base, and I ask only that they come back and tell me it was done." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     feast = {
       lines = { { id = "f_default", text = "It is new, and I'm not ashamed of that. On Draenor we raided for what we ate, and in the camps we ate what we were thrown, so a year in which orcs planted, tended and gathered is a thing no orc alive has seen before." } },
@@ -442,7 +442,7 @@ P:NPC {
     },
     fireworks = {
       lines = { { id = "fw_default", text = "The dead of the Horde were not quiet people, {class}, and they would not thank us for a quiet remembrance. Let the sky crack a little, so they know we haven't forgotten how to make noise." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     stood = {
       lines = { { id = "st_default", text = "Then you've felt how still it is there, even with the demons' leavings in the rocks around it. I'm told the stillness is his, and that the canyon has never dared to be loud since." } },

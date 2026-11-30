@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose soldiers?", next = "dead_whose" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     dead_whose = {
@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a grim kind of kindness.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
@@ -115,14 +115,14 @@ P:NPC {
       choices = {
         { text = "Tell me about the flayed ones.", next = "why_raveners" },
         { text = "Does it matter who raised them?", next = "why_matter" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why_raveners = {
       lines = {
         { id = "wr_default", text = "The raveners, yes, the ones with the skin peeled back. They drink the life out of whatever they catch and keep it, as though it were theirs to keep. Kill them and the life spills out again, and the ground drinks it up, and I approve." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     why_matter = {
       big = true,
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "It matters. Whoever did this must answer.", next = "BACK", reply = "Then go and find your name, little meat, and drag it here by the ankle if you like, but put the bodies down on your way so I can get on with my work.", fx = { align = { order = 1 } } },
         { text = "Put them down first. Blame can wait.", next = "BACK", reply = "Finally, a two-legged thing with sense, and I may even remember your smell kindly, which is the warmest thing a vulture has to give.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -145,14 +145,14 @@ P:NPC {
         { text = "Then thank you. I mean that.", next = "BACK", reply = "You do, I can hear it, and it is so strange a sound that I do not know where to put it, so I will keep it with the bones I like best.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "So death feeds life. Forgive me if that's cold comfort.", next = "BACK", reply = "Cold? Nothing that feeds the grass is cold, little meat, it is only that you prefer to be on the eating end of the circle and not the eaten.", fx = { align = { light = -1 } } },
         { text = "Do the other Wild Gods respect you?", next = "cycle_gods" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cycle_gods = {
       lines = {
         { id = "cg_default", text = "The pretty ones, the stags and the birds of song, tolerate me the way you tolerate a gravedigger at a wedding. The raven at the Cradle understands me, and so do the wolves, and the rest can find their own dead." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
     ring = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should know what became of him.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -175,7 +175,7 @@ P:NPC {
       choices = {
         { text = "They deserve rest, and prayers.", next = "BACK", reply = "Pray if you must, priest, but pray quickly, because the hungry ones do not wait for the end of a hymn before they bite.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're corpses. I'll burn them down and move on.", next = "BACK", reply = "Good, a priest who understands the work, and I will follow along behind you and tidy up what the fire leaves, which is the proper order of things.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xhuman = {
@@ -186,7 +186,7 @@ P:NPC {
       choices = {
         { text = "I'll give them the rites they never got.", next = "BACK", reply = "They will like that, I think, and so will I, because the ones who are spoken for lie down much more quietly than the ones who are forgotten.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No rites. I'll just end it quickly.", next = "BACK", reply = "Quick is kind enough, I suppose, though they shouted their names very loudly once, and it seems a pity that nobody will answer them.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xforsaken = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "I chose this. The dead here didn't.", next = "BACK", reply = "Chose it? Hm, that is a strange thing to choose, but I will grant you the difference, and I will keep the polite part of my promise either way.", fx = { align = { honor = 1 } } },
         { text = "Don't hold your breath, bird.", next = "BACK", reply = "Ha, I do not breathe the way you mean, bird or no bird, and I can wait far longer than you can stand, so we will see which of us is patient.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
   },

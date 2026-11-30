@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "Save it for them. The camp comes first.", next = "BACK", reply = "Good, and the grunts will eat better for it. You've got sense, for one of the dead.", fx = { align = { order = 1 } } },
         { text = "I'll take my share like anyone else.", next = "BACK", reply = "Your share, then, and not a crumb more. Everyone eats the same in Valormok.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xlock = {
@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "A clear head is wise here. Milk it is.", next = "BACK", reply = "Good. Milk never stabbed anyone in the back, which is more than I can say for that mage.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll drink what I like, Kurll, grog or no grog.", next = "BACK", reply = "Not in my camp, you won't. Drink in Orgrimmar if you must.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt what the land can spare and no more.", next = "BACK", reply = "Good. The land here has little enough to spare, and the furbolg watch everything.", fx = { align = { light = 1 } } },
         { text = "I'll hunt what I like. The furbolg can complain.", next = "BACK", reply = "They'll more than complain, hunter, and I'll not feed what you bring from those woods. Hunt carefully.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xhsham = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Keep your rules, Kurll. Discipline keeps this camp alive.", next = "BACK", reply = "They do, shaman, and I'll keep them, whatever anyone grumbles. Thank you for saying it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the warriors forage. They've earned fresh food.", next = "BACK", reply = "They've earned it, aye, and they'll have it in Orgrimmar. Not here, not with the naga watching.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xrogue = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Sharp eyes keep a camp alive. You're right.", next = "BACK", reply = "Good. You'll live longer, priest, and so will the ones you heal.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little grog never hurt anyone's courage.", next = "BACK", reply = "Courage gets orcs killed, if it comes out of a bottle. Not in my camp.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "gr_default", text = "Because a drunk sentry is a dead sentry, and this camp has buried enough orcs already. The elves at the Thalassian camp killed good warriors who never saw them coming, and I won't sell anything that makes that easier." } },
       choices = {
         { text = "Jediga won't thank you for it.", next = "grog_jediga" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     grog_jediga = {
@@ -186,12 +186,12 @@ P:NPC {
       choices = {
         { text = "You're right. Sober camps survive.", next = "BACK", reply = "They do, and the ones who live long enough will drink in Orgrimmar. Glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Warriors have earned a drink.", next = "BACK", reply = "They have, and they'll get it, back home. Not here, not while the naga watch the shore.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     supply = {
       lines = { { id = "s_default", text = "The wind riders bring it from Orgrimmar, a sack or two at a time, and I don't waste a crumb. Kroum grumbles about carrying milk, but he's never once missed a delivery." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
   },
 
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "I'll fight the elves fairly, face to face.", next = "BACK", reply = "Fair, then, and I'll respect it. Face to face is the orc way.", fx = { align = { honor = 1 } } },
         { text = "Every elf here owes blood. I'll collect it however I can.", next = "BACK", reply = "However you can, and I'll sharpen the hammer for it. Valormok remembers its dead.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my blades sharp and my kills clean, Gruul.", next = "BACK", reply = "Good. A clean kill and a sharp knife, that's a hunter worth respecting.", fx = { align = { light = 1 } } },
         { text = "A dull knife hurts more. Sometimes that's the point.", next = "BACK", reply = "Then you're a crueller hunter than I'd like, and I'll not sharpen for it. Clean kills, or none.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xhsham = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Honest iron for an honest blade. I'd want no other.", next = "BACK", reply = "Good. That's a shaman who knows steel, and I'll sharpen yours with care.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Elf stone or iron, use whatever kills naga fastest.", next = "BACK", reply = "Elf stone breaks, shaman, and so will your blade with it. Honest iron or nothing.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "I'll defend this camp, but I won't torment anyone.", next = "BACK", reply = "Fair enough, priest, and I'll not ask more. Defending this camp is all I need.", fx = { align = { light = 1 } } },
         { text = "Shadow suits them. I'll make them suffer.", next = "BACK", reply = "They've earned it, and I'll not stop you. Make them remember Valormok.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdruid = {
@@ -369,7 +369,7 @@ P:NPC {
       lines = { { id = "e_default", text = "The Thalassian elves came to us as friends, and Belgrom Rockmaul believed them. Then they turned on us, and good warriors died in these woods, and now Ag'tor wants the blood of the mage who led them." } },
       choices = {
         { text = "Ag'tor must have a plan.", next = "elves_plan" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     elves_plan = {
@@ -377,13 +377,13 @@ P:NPC {
       choices = {
         { text = "They'll pay for what they did.", next = "BACK", reply = "They will, and I'll sharpen every blade for it. Lok'tar.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Revenge just gets more orcs killed.", next = "BACK", reply = "Maybe it does, but standing still gets them killed too. I'll sharpen the blades and let Ag'tor decide.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     naga = {
       lines = { { id = "n_default", text = "Something heavy that cracks scales, like a mace or a big axe. A sword will do, but it bounces off a naga's hide if you swing it like an elf, so swing it like an orc." },
         { id = "n_orc", when = { race = "Orc" }, text = "Something heavy, {g:brother|sister}, like a mace or a big axe that cracks scales. You know how to swing it, so swing it hard and keep swinging." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
   },
 

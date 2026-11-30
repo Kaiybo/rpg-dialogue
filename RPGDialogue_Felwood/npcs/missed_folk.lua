@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Tauren and night elves, working together?", next = "circle_together" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     circle_together = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "That's rarer than it ought to be.", next = "circle_rare" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     circle_rare = {
@@ -115,7 +115,7 @@ P:NPC {
         { id = "circle_rare_default", text = "It is. Taronn Redfeather says that the forest is teaching us manners, and that it is a harsh teacher. I think that he is right on both counts." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     saving = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Don't burn it. What lives can still be healed.", next = "BACK", reply = "That is what we are here to prove. Thank you, for I needed to hear someone else say it today.", fx = { align = { light = 1 } } },
         { text = "Burn it. Some rot is too deep to cure.", next = "BACK", reply = "I have thought so myself, on the bad days. But I have seen one cleansed sapling put out a true leaf, and I cannot unsee it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     north = {
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "And beyond all of that?", next = "north_beyond" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     north_beyond = {
@@ -143,7 +143,7 @@ P:NPC {
         { id = "north_beyond_default", text = "There is Talonbranch Glade, where the Alliance keeps a post, and Bloodvenom Post for the Horde. At the very end of the road is Timbermaw Hold, the last of the furbolgs who kept their minds, and I honour them for it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     heard = {
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it's worth fighting for.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     safe = {
@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring it to you first.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w_first = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Why count the travellers?", next = "watch_count" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     watch_count = {
@@ -300,7 +300,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever gone looking for them?", next = "watch_looking" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     watch_looking = {
@@ -308,7 +308,7 @@ P:NPC {
         { id = "watch_looking_default", text = "I go, when the count has stood a week. Twice I have found them alive. The other times I have brought back what there was, so that the Circle might say the words over it." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     eyes = {
@@ -317,7 +317,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you do if you saw it?", next = "eyes_seen" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     eyes_seen = {
@@ -325,7 +325,7 @@ P:NPC {
         { id = "eyes_seen_default", text = "I would take them to Greta Mosshoof and the moonwell, and I would hope. And I would keep an arrow on the string while I hoped, because I have a sister inside that wall." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ivy = {
@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "It takes both kinds.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     waste = {
@@ -345,7 +345,7 @@ P:NPC {
       choices = {
         { text = "They're wrong. Without the garden there's nothing to fight for.", next = "BACK", reply = "So I tell myself at each change of the watch. It is good to hear it in another's voice.", fx = { align = { order = 1 } } },
         { text = "They're right. Take the fight to the source.", next = "BACK", reply = "Perhaps I shall, one day. But on that day I shall first need to know who is standing at this gate.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     fear = {
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "A stick. I'll cut one before I go.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     aid = {
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "Then travellers will have to do.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     w_bow = {
@@ -452,7 +452,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you stop it?", next = "felwood_stop" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     felwood_stop = {
@@ -461,7 +461,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you remember the four?", next = "felwood_four" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     felwood_four = {
@@ -469,7 +469,7 @@ P:NPC {
         { id = "felwood_four_default", text = "By name, each of them. A hunter's bear was the last, and he sat with her until the end and would not let me do it for him. I have thought better of hunters ever since." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     glade = {
@@ -478,7 +478,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a small post for such a dangerous wood.", next = "glade_small" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     glade_small = {
@@ -486,7 +486,7 @@ P:NPC {
         { id = "glade_small_default", text = "It is, and it was never meant to be more than that. We are here so that those who fight in Felwood have somewhere to mend, and their beasts as well." },
       },
       choices = {
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     kinder = {
@@ -497,7 +497,7 @@ P:NPC {
       choices = {
         { text = "Try to heal first. Every life deserves the chance.", next = "BACK", reply = "That is my rule. It costs me my sleep, and I would not change it.", fx = { align = { light = 1 } } },
         { text = "A quick end spares it suffering. Don't prolong it.", next = "BACK", reply = "I understand why you say so. I shall still give each of them the week.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     taming = {
@@ -506,7 +506,7 @@ P:NPC {
       },
       choices = {
         { text = "Winterspring, then.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     wild = {
@@ -515,7 +515,7 @@ P:NPC {
       },
       choices = {
         { text = "Then some of them still remember.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hnt_water = {

@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "w5_foot_l", text = "A few. The wind riders are fast, but they cannot land in every hollow, and an old chieftain in the hills does not trust a message that fell out of the sky. When word must be carried to the Winterhoof camps or the Bloodhoof elders, they still ask for a runner." } },
       choices = {
         { text = "Will the running die out, do you think?", next = "w5_foot2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     w5_foot2 = {
@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Keep the old paths alive. The Horde may need them.", next = "BACK", reply = "Yes. One day the sky will be closed to us, and someone will need to know the way on foot.", fx = { align = { honor = 1 } } },
         { text = "The wind riders are better. Let the running go.", next = "BACK", reply = "Perhaps you are right. But I will run the paths until my knees refuse me, all the same.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     ran = {
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened then?", next = "x_run2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     x_run2 = {
@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still run?", next = "x_run3" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     x_run3 = {
@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "Safety matters more than wandering.", next = "BACK", reply = "So I believe, though my legs disagree.", fx = { align = { order = 1 } } },
         { text = "A people who stop moving grow soft.", next = "BACK", reply = "Perhaps. I run every morning so I do not.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     x_dr = {

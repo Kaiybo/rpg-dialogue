@@ -105,14 +105,14 @@ P:NPC {
       choices = {
         { text = "Does it help, standing in the wind?", next = "w5_wake2" },
         { text = "My grandmother walked the rises at night too.", next = "BACK", when = { race = "Tauren" }, reply = "Then perhaps it is in our blood, this walking. I find that a comfort, strangely." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     w5_wake2 = {
       lines = { { id = "w5_wake2_l", text = "It reminds me which world I am in. In the dream, the Barrens are green and wrong and whispering. Out on the rise, Mulgore is only Mulgore, golden and quiet, with the kodo lowing far below. I hold on to that until the sun comes up, and then I go back to my studies." } },
       choices = {
         { text = "Hold on to the wind, then. It's real.", next = "BACK", reply = "I will. Thank you. It helps to hear someone else say it." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     fang = {
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "t_default", text = "They began to dream his nightmare instead of their own. Now they call themselves the Druids of the Fang, and they twist the caverns' beasts into serpents and raptors that obey them, and they think it's healing." } },
       choices = {
         { text = "Perhaps they can still be saved.", next = "saved" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     saved = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "Then end the four, and spare the rest if we can.", next = "BACK", reply = "Then we think alike, and I'm glad of it. Cut the nightmare out at its root, and maybe the ones it only brushed will wake and find their way home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They chose this. End them all.", next = "BACK", reply = "You sound like the dreams sound at their worst, and I don't like hearing it in daylight. Kill the four, yes, but leave me some hope for the rest.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     dreams = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Acting without listening gets people killed.", next = "BACK", reply = "Hamuul would like you, and he'd tell me to listen to you, too. I suppose I'm hearing it twice now, so the Earth Mother must mean it.", fx = { align = { order = 1 } } },
         { text = "Sometimes listening is just waiting too long.", next = "BACK", reply = "Yes! That's what I keep telling him, though he only smiles and pours more tea. The Barrens are dying while we sit and listen to the wind.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     druid = {

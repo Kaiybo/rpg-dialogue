@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Tell your family the truth, Tommy Joe. It's the brave way.", next = "BACK", reply = "Brave, maybe, but Ma would have me mucking the pigs till I'm forty. I'll tell them one day, honest I will, when I've worked up the nerve.", fx = { align = { honor = 1 } } },
         { text = "Keep it secret. Love's worth a little sneaking.", next = "BACK", reply = "Oh, thank you, I knew you'd understand! I'm getting rather good at sneaking, if I say so myself, though the herons keep giving me away.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "Tell your family, Tommy Joe. Hiding only feeds the feud.", next = "BACK", reply = "You sound like the river, only it's never said that to me. I'll think on it, I promise, but not today.", fx = { align = { order = 1 } } },
         { text = "Love needs nobody's blessing. Keep meeting her by the river.", next = "BACK", reply = "That's what I keep telling myself, and it's lovely to hear somebody else say it. I'll see her at dusk, same as always.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "Then fight for her, Tommy Joe. She's worth it.", next = "BACK", reply = "She is, every bit, and I'd fight the whole valley if it came to it. I'd just rather it didn't.", fx = { align = { honor = 1 } } },
         { text = "Mend your fences and leave her be.", next = "BACK", reply = "Leave her be? I couldn't, not if you paid me. You've clearly never met Maybell.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "I'll not help you hide from your family.", next = "BACK", reply = "That's fair, and I'll not ask you to. I'll just keep slipping along the bank as I always have.", fx = { align = { order = 1 } } },
         { text = "Keep low and use the reeds. They'll never see you.", next = "BACK", reply = "The reeds, of course! Why didn't I think of that? You've done this before, haven't you?", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xlock = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Gramma's stories are worth heeding. I'll be careful.", next = "BACK", reply = "Good, because I'd hate for Gramma to be right and you to be the proof. She'd never let me hear the end of it.", fx = { align = { light = 1 } } },
         { text = "Gramma's stories are for children. Bargains make power.", next = "BACK", reply = "Don't let Gramma hear you say that, or she'll have a new story by supper, and you'll be in it.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
@@ -98,7 +98,7 @@ P:NPC {
       choices = {
         { text = "Waiting is wise. Do it properly, not rashly.", next = "BACK", reply = "That's what I keep telling myself, and it's good to hear a paladin say it too. I'll keep saving.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Love shouldn't wait on coin. Tell them now.", next = "BACK", reply = "Now? Oh, I'd love to, but Ma would skin me and Pa Maclure would finish the job. Give me a little longer.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hello = {
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise woman.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -200,7 +200,7 @@ P:NPC {
       lines = {
         { id = "fd_default", text = "Ask me when I'm holding the deed. Then ask Maybell, and do whatever she says." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     farm_who = {
       lines = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "The pig?", next = "farm_pig" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     farm_pig = {
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll talk to your Ma.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -234,7 +234,7 @@ P:NPC {
       lines = {
         { id = "rm_default", text = "Not this far down, though folk say they're thick round Crystal Lake and up east. I keep an eye on the water all the same." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
+      choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
     },
 
     priest = {
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "It should.", next = "BACK", fx = { affinity = 1, opinion = { maybell_tommy = "romantic" } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     rogue = {

@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "What did it cost you?", next = "w9_voice2" },
         { text = "A voice in a storm could be anything.", next = "w9_voice2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Faith is worth whatever it costs.", next = "BACK", fx = { align = { light = 1 } }, reply = "You understand, then. Few do, and fewer still say so." },
         { text = "You traded one master for another.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps. But this master was a prince before your world had names." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -86,19 +86,19 @@ P:NPC {
       lines = { { id = "th_default", text = "A prince of the air, who faced Titan and god alike in the age before history. Ragnaros the Firelord defeated him and tore his essence in two, and the halves were bound and given to the Firelord's servants as trophies, deep in the burning mountain." } },
       choices = {
         { text = "Why did Ragnaros fight him?", next = "thunderaan_war" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     thunderaan_war = {
       lines = { { id = "tw_default", text = "Fire and air have always fought, mortal; each feeds on the other and each would rule it. The Firelord won that battle, and the sky has been poorer ever since, whatever the earth-bound may say." } },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
     camp = {
       lines = { { id = "ca_default", text = "Waiting, among the ruins, as you see. The others here served the Hammer and its dark master, and they are gone now, scattered or dead, and I do not mourn them. I came for the wind, not for their doomsaying, and the wind kept me when they were swept away." } },
       choices = {
         { text = "You were one of the Twilight's Hammer?", next = "camp_hammer" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     camp_hammer = {
@@ -112,7 +112,7 @@ P:NPC {
     },
     camp_judge = {
       lines = { { id = "cj_default", text = "Because you will help me or you will not, and a lie would not change your mind. The Windseeker does not need my honesty, but you do, mortal, so I give it freely." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
     },
 
     need = {
@@ -123,19 +123,19 @@ P:NPC {
       },
       choices = {
         { text = "That's a lot to ask of me.", next = "need_much" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     need_much = {
       lines = { { id = "nm_default", text = "It is everything, mortal, and it should be. A prince of the air is not freed for the price of a few herbs, and the one who frees him will carry his blessing in a blade the world has never seen." } },
-      choices = { { text = "Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
 
     why = {
       lines = { { id = "wh_default", text = "Because a world with one elemental lord in chains and another sitting on a burning throne is not a world in balance. Free the Windseeker, and the Firelord loses his trophy, and perhaps the sky remembers who opened the door." } },
       choices = {
         { text = "And if Thunderaan turns on us?", next = "why_turn" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_turn = {
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Do they? Then they remember him, as I hoped. The spirits of air are scattered and frightened, shaman, because their prince is in chains, and when he is free you will hear them sing as they have not sung in ten thousand years." } },
       choices = {
         { text = "I'll listen for it.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
   },

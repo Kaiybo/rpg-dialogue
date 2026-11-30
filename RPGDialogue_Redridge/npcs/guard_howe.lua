@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds more like revenge than duty.", next = "why_revenge" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_revenge = {
@@ -138,25 +138,25 @@ P:NPC {
     champions = {
       lines = { { id = "c_default", text = "Cut off the head and the body flounders. Orcs follow strength, and a unit without its champion argues among itself instead of raiding our farms." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     forgood = {
       lines = { { id = "f_default", text = "Not by Lakeshire alone, and not with the soldiers Stormwind has sent us, which is too few. But every one we kill is one less at the walls." },
       },
       choices = {
         { text = "Then Stormwind should send more.", next = "forgood_crown" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     forgood_crown = {
       lines = { { id = "fc_default", text = "Write to the House of Nobles and see how far it gets you. Marshal Marris has, three times, and we've had nothing back but promises." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     veteran = {
       lines = { { id = "v_default", text = "They do, and that's the only comfort I've found in this. You'll know, then, that they don't stop coming until someone stops them." },
       },
-      choices = { { text = "Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     e3_farmstead = {
       lines = {

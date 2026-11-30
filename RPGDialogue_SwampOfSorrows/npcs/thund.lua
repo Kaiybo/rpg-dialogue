@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Rest easy, Thund.", next = "BACK" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
@@ -67,13 +67,13 @@ P:NPC {
       lines = {
         { id = "opht_default", text = "That's what I tell myself on the good nights, and it's a comfort to hear it from living lips. Thank you, friend; it makes the waiting lighter." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     op_horde_distrust = {
       lines = {
         { id = "ophd_default", text = "Perhaps. But a debt isn't unfair just because it's heavy, and the orcs bled for us against the centaur too. I'd rather we were all of us better at paying, that's all." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -107,7 +107,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have been angry, waiting.", next = "death_wait" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     death_wait = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "Holding the line was right. Orders are orders.", next = "BACK", reply = "They were, and I held, and I'd hold again. Thank you for saying it, friend; it eases the waiting.", fx = { align = { order = 1 } } },
         { text = "You should have fallen back. Orders aren't worth dying for.", next = "BACK", reply = "Perhaps, but my captain stood, and I would not leave him to stand alone. The Earth Mother understands that, I think.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "It ought to go back to your family.", next = "relic_family" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     relic_family = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "I'll carry it with honor.", next = "BACK", reply = "Then it goes in good hands, and the Splithooves walk with you a little longer. Walk with the Earth Mother.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's a useful thing. That's all that matters.", next = "BACK", reply = "It is a good blade, and it will serve you well, whatever you think of the hands that held it before.", fx = { align = { honor = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you help him find peace?", next = "captain_peace" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     captain_peace = {
@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll finish it for all of you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "Has the Horde been good for the tauren, do you think?", next = "op_horde" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "Then stay, and be at peace in staying.", next = "BACK", reply = "At peace, yes, I think I am, more than I was. Thank you, and may the eternal sun shine upon you.", fx = { align = { light = 1 } } },
         { text = "Your duty ended with your death. Go to her.", next = "BACK", reply = "Ended? Perhaps, but loyalty does not die so easily as flesh. I will go to her when my captain is ready.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
   },

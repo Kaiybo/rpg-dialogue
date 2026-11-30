@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "What does he look for, at the mountain?", next = "w9_day2" },
         { text = "That sounds lonely.", next = "w9_day2" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "w9_day2_d", text = "What he's lost, I think, and what he means to take back, though he's never told me plainly. A squire doesn't need to be told, only to be there when his master decides, and I will be there, whatever it costs." } },
       choices = {
         { text = "Loyalty like that is rare.", next = "BACK", reply = "It is the only thing I have that's worth anything to him." },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "Never once? That's a great deal of trust to put in anyone.", next = "service_trust" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     service_trust = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Loyalty like that is rare.", next = "BACK", reply = "It is, and it's the only thing I have to give him. Go and do his errand, and you'll understand.", fx = { align = { order = 1 } } },
         { text = "Blind loyalty's just slavery with a nicer name, squire.", next = "BACK", reply = "Call it what you like, and I'll call it service. Slaves don't choose their masters, and I chose mine.", fx = { align = { order = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
@@ -105,14 +105,14 @@ P:NPC {
       },
       choices = {
         { text = "Nothing in any forge burns like that.", next = "torch_source" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     torch_source = {
       lines = {
         { id = "ts_default", text = "No forge made it. It came from the same place my master's strength comes from, and that's all I'll say. Some fires are older than forges, and some families are older than kingdoms, and my master belongs to one." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
     father = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "So the grieving son was a story he told me.", next = "father_lie", when = { questDone = TODO_QUEST("Squire Maltrake") } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     father_lie = {
@@ -133,7 +133,7 @@ P:NPC {
       choices = {
         { text = "The Dark Iron had it coming. I don't regret it.", next = "BACK", reply = "Good! That's the spirit he hoped to find in you. Look at the smoke and tell me the gorge isn't better for it.", fx = { align = { honor = -1 } } },
         { text = "You used me, the pair of you. That's harm enough.", next = "BACK", reply = "Used, is it? Then so was every soldier who ever followed an order, and I don't hear them complaining.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
 
@@ -143,14 +143,14 @@ P:NPC {
       },
       choices = {
         { text = "And what does your master gain?", next = "towers_gain" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     towers_gain = {
       lines = {
         { id = "tg_default", text = "Satisfaction, mostly, and a weaker enemy at the foot of the mountain. My master has old quarrels with the Dark Iron, and he settles them in his own way and his own time." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 
     truth = {
@@ -159,14 +159,14 @@ P:NPC {
       },
       choices = {
         { text = "His kind? Then you know what he is.", next = "truth_know" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     truth_know = {
       lines = {
         { id = "tk_default", text = "I know, and I've always known, and I'm proud of it. Thank him, take your reward from his hoard, and don't come looking for him again, for he doesn't like to be found." },
       },
-      choices = { { text = "Something else.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
     xpaladin = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "I'll find out what he is, with or without you.", next = "BACK", reply = "Then you'll find nothing but my master's goodwill, and you'll waste your time doing it. Go carefully, holy one.", fx = { align = { light = 1 } } },
         { text = "If his work hurts the Dark Iron, I'll ask no more.", next = "BACK", reply = "Now that's wisdom, and rarer than you'd think in a paladin. The Dark Iron are hurt, and that's what matters.", fx = { align = { light = -1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
   },

@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have some idea what it is.", next = "child_think" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     child_think = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the forest itself is sick.", next = "child_forest" },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     child_forest = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Then the Horde must be driven out of the forest.", next = "BACK", reply = "Perhaps, and the Sentinels are trying, Elune knows. But the forest can't wait for the war to end before it heals.", fx = { align = { light = -1 } } },
         { text = "Then we heal what we can, where we can.", next = "BACK", reply = "That's all I ask of anyone, friend, and it's more than most give. Thank you.", fx = { align = { light = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does no one go there?", next = "haunt_why" },
-        { text = "Something else.", next = "BACK" },
+        { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     haunt_why = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "That must be hard.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
+        { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     forsaken = {
@@ -170,7 +170,7 @@ P:NPC {
       choices = {
         { text = "Let me drive them out before they settle in.", next = "BACK", reply = "Thank you, and be careful, for they don't fight like the living. Astranaar will want to know what you find.", fx = { align = { honor = -1 } } },
         { text = "Find out what they want before anyone strikes.", next = "BACK", reply = "That's wise, and the Sentinels will be grateful for it. Knowing what they want might save a great deal of blood.", fx = { align = { honor = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     herbs = {
@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "Sweet and wrong. I'll remember.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
-        { text = "Something else.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     heal_o = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll try, at least.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else.", next = "BACK" },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     w_teach = {
