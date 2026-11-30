@@ -114,7 +114,7 @@ P:NPC {
     },
     braves = {
       lines = { { id = "b_default", text = "Into the forests of Ashenvale beside the Warsong, and north into the snows of Alterac, where the Frostwolves hold their valley. It is my task to see that they are sent where their strength is needed, and not merely where an officer wishes to be seen winning.", fx = { learn = { "alterac" } } } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     odd = {
       lines = {
@@ -256,7 +256,7 @@ P:NPC {
     },
     w2wolf2 = {
       lines = { { id = "w2w2_default", text = "Fight for the clan until the kennel masters know your face and Drek'Thar speaks your name with something other than suspicion. That is a long road, {class}, and I have seen strong warriors fall off it in their first season. Most who start it are buried in the valley long before they reach the end." } },
-      choices = { { text = "Then I'll start walking it. Something else.", next = "BACK" }, { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Then I'll start walking it. Something else.", next = "BACK" }, { text = "I have another matter to ask about.", next = "BACK" } },
     },
     hello = {
       lines = {
@@ -294,7 +294,7 @@ P:NPC {
       },
       choices = {
         { text = "A blind general seems a risk.", next = "blind" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     blind = {

@@ -353,7 +353,7 @@ P:NPC {
     },
     william_string = {
       lines = { { id = "ws_default", text = "He would say that! The strings are extra because they're mine, and he won't give away a thing that isn't his. That's the most generous thing about him." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
     },
     haggle = {
       lines = { { id = "hg_default", text = "Not one copper, and not for that face, either. Go and ask Christopher; he'll give you a discount and then complain to me about it all evening." } },

@@ -283,7 +283,7 @@ P:NPC {
       lines = {
         { id = "wt_default", text = "Still here. That's the answer every morning, and it's a good one, so write it down, the way Barnil does." },
       },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     why_killing = {
       lines = {
@@ -389,7 +389,7 @@ P:NPC {
     },
     rifle_hold = {
       lines = { { id = "rh_default", text = "No, but you may admire it from there, or a little bit closer, but no further than the rug. Barnil'll have to clean it again just from you looking." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_druid = {
       big = true,

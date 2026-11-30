@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- About 300 more clipped replies ("Another matter.", "Another question.", "Fair.") are whole sentences.
 - About 5,200 clipped "Something else, <name>." replies now read as whole sentences.
 - Aurius in Stratholme thinks about life after the Baron.
 - Varimathras speaks of his dreadlord brothers, Detheroc and Balnazzar.

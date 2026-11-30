@@ -114,7 +114,7 @@ P:NPC {
     },
     listen = {
       lines = { { id = "l_default", text = "More often than they admit, and never in front of one another. The First Sergeant listens best, because she is the one who must fit armor to whoever comes back, and she can count as well as I can." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     heat = {
       lines = {
@@ -291,7 +291,7 @@ P:NPC {
     },
     fronts = {
       lines = { { id = "f_default", text = "In the Alterac snow with the Frostwolves, mon, and in the trees of Ashenvale where the Warsong cut their lumber. Advisor Willington reads me the numbers from both every morning, and he never once made them sound cheerful.", fx = { learn = { "alterac" } } } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     troll = {
       lines = {
@@ -596,7 +596,7 @@ P:NPC {
     },
     wars = {
       lines = { { id = "w_default", text = "The Warsong hold their camps in Ashenvale and the elves hate them for every tree, and that is all I am allowed to say. Korf says I talk too much already, and Korf says about four words a day.", fx = { learn = { "warsong" } } } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     trouble = {
       lines = { { id = "t_default", text = "A goblin once tried to sell the Stone Guard a better axe than the ones he keeps. Zarg only looked at him, and the goblin remembered somewhere else he had to be." } },
@@ -744,7 +744,7 @@ P:NPC {
     },
     riggle = {
       lines = { { id = "r_default", text = "Riggle Bassbait, the finest judge of a fish in the Steamwheedle Cartel, and a goblin after my own heart. He stands on the Booty Bay docks and shouts the start, and after that it's every angler for themselves.", fx = { learn = { "steamwheedle" } } } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     losers = {
       lines = { { id = "l_default", text = "They go home with a bag of fish and a story, which is still better than most days, right? And the odd rare catch is worth bringing in even after the big prize is gone, so nobody's time is a total write-off." } },
@@ -885,7 +885,7 @@ P:NPC {
     },
     told = {
       lines = { { id = "t_default", text = "I have, and the goblin thanked me kindly and asked whether I would like my complaint wrapped. There is no quarrelling with such people, so I speak instead to those who pass, one at a time, as the grass grows." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     season = {
       lines = {
@@ -1028,7 +1028,7 @@ P:NPC {
     },
     from = {
       lines = { { id = "f_default", text = "From the far south of the desert, behind a great wall the night elves raised long ago and do not like to speak of. I have asked my elder brothers of the Circle what sleeps behind it, and they answer me with silence." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     elsewhere = {
       lines = { { id = "e_default", text = "Then you have seen more than most, for they have dug into Tanaris, Feralas and the Thousand Needles as well. One hive is a wound, friend, and many hives so far apart are a sickness, which is why the Circle no longer waits." } },
@@ -1046,7 +1046,7 @@ P:NPC {
     },
     peace = {
       lines = { { id = "p_default", text = "It is not, and I will not pretend otherwise in a city whose kin cut timber in Ashenvale. There are elves in the Circle who will not share a fire with me, and still we stand the same watch." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     orcs = {
       lines = { { id = "o_default", text = "Because the orcs have strength to spare and a warchief who listens to shaman, and because the silithid will not stop at the desert's edge. I would sooner ask for help early than beg for it late." } },

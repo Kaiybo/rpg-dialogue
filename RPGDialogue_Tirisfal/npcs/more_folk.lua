@@ -589,7 +589,7 @@ P:NPC {
       },
       choices = {
         { text = "The Crusade would cut me down as fast as you.", next = "BACK", reply = "Faster, I'd guess, since they've had more practice on things like you. Walk on, then, friend." },
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let's turn to something else.", next = "BACK" },
       },
     },
     hello = {

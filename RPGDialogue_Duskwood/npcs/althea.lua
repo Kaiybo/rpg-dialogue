@@ -353,7 +353,7 @@ P:NPC {
     },
     live = {
       lines = { { id = "l_default", text = "Badly, and together, and with more lamp oil than the council ever budgeted for." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1 } } },
     },
     woods_dead = {
       lines = {

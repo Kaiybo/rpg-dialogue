@@ -237,7 +237,7 @@ P:NPC {
         { id = "mc_default", text = "Then I'll be the first to cheer, and I'll still keep my sword on. A cure doesn't bring back the men he sent into the trees." },
       },
       choices = {
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "Fair enough. I have another question.", next = "BACK" },
         { text = "Mercy first, if there's any chance.", next = "BACK",
           fx = { align = { light = 2 }, trait = { kind = 1 }, opinion = { kurzen = "mercy" } } },
         { text = "A cure won't matter. He has to answer for them.", next = "BACK",

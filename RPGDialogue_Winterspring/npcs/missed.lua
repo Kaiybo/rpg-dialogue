@@ -428,12 +428,12 @@ P:NPC {
       lines = { { id = "w_default", text = "Which cats range where, which mothers have cubs, and who is taking pelts that are not theirs to take. The goblins' trappers know that we count, and most of them have learned to hunt bear instead." } },
       choices = {
         { text = "And those who haven't learned?", next = "poachers" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     poachers = {
       lines = { { id = "p_default", text = "The sabers usually teach them before I must. A frostsaber remembers a scent for years, and I have never yet had to bury a poacher that the cats did not find first." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "May I ask you something else?", next = "BACK" } },
     },
     ride = {
       lines = { { id = "r_default", text = "That is not mine to grant. Go to Rivern Frostwind at Frostsaber Rock, north of here, and expect to labour a long while for the sabers before one of them will carry you." } },
@@ -441,7 +441,7 @@ P:NPC {
     },
     umbranse = {
       lines = { { id = "u_default", text = "Umbranse, who says he speaks with the dead. He keeps to his house and I keep to my fire, and the sabers give his door a wide berth, which tells me there is something to his claim." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "May I ask you something else?", next = "BACK" } },
     },
     yfar = {
       lines = {
@@ -449,7 +449,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you argue about?", next = "yargue" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     yargue = {
@@ -466,7 +466,7 @@ P:NPC {
         { id = "yylost_d", text = "One, a young female called Ashmane, who heard the wild pack calling and followed them over the ridge. I did not stop her. I watch for her still, and twice I have seen tracks that might be hers." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     ygob = {
@@ -474,7 +474,7 @@ P:NPC {
         { id = "yygob_d", text = "They sell us rope and feed and pay in coin for every pelt the poachers bring, which I hate. Yet without Everlook the Trainers would have no supply road at all. Elune keeps strange company for us." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     yhome = {
@@ -483,7 +483,7 @@ P:NPC {
         { id = "yyhome_d", text = "I left Darnassus before the tree was finished, and I have not been back. The snow suits me better than the new city. Here the stars are close enough to touch." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
   },

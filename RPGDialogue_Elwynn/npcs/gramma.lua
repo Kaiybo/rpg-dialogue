@@ -226,7 +226,7 @@ P:NPC {
       lines = {
         { id = "mc_default", text = "Never mind the Maclures. Their Maybell's sweet, and that's all of them I need to know." },
       },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "Fair enough, then.", next = "BACK" } },
     },
 
     feud = {

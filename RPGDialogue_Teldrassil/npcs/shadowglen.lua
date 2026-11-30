@@ -1425,7 +1425,7 @@ P:NPC {
     },
     steps = {
       lines = { { id = "s_default", text = "Inside the tree, everyone asks me about spiders. Out here hardly anyone does, and one at a time suits me far better." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     cave = {
       lines = { { id = "c_default", text = "Webwood spiders, their nest, and deep at the back one big enough that the Sentinels name it: Githyiss the Vile. Don't go that far unless you mean to." } },

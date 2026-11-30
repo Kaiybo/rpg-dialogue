@@ -1363,7 +1363,7 @@ P:NPC {
       },
       choices = {
         { text = "Why go so far for granite?", next = "stone_far" },
-        { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     stone_far = {

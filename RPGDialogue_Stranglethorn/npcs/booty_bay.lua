@@ -2151,14 +2151,14 @@ P:NPC {
     },
     broke = {
       lines = { { id = "bk_default", text = "With that purse? Come back when it weighs more than your mouth does." } },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "That seems fair to me.", next = "BACK" } },
     },
 
     owe = {
       lines = { { id = "o_default", text = "Cards, boats, ale, but mostly bad ideas, and bad ideas are always bought on credit." } },
       choices = {
         { text = "And if someone simply can't pay?", next = "owe_cant" },
-        { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     owe_cant = {
@@ -3418,7 +3418,7 @@ P:NPC {
         { id = "nv_default", text = "Stormwind's navy has lovely ships and very slow letters. By the time they decided to help, we'd have sunk the Bloodsail ourselves, twice over, and sent Stormwind the bill." },
       },
       choices = {
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let me ask you something else.", next = "BACK" },
         { text = "Don't underestimate Stormwind.", next = "BACK", reply = "I don't, friend, I just don't wait for them. Stormwind's ships are lovely, and very late.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Booty Bay's better off without Stormwind's navy.", next = "BACK", reply = "My thinking exactly, friend. The Baron's guns are faster than any king's letters.", fx = { align = { order = -1 } } },
       },
@@ -4064,7 +4064,7 @@ P:NPC {
     },
     port_made = {
       lines = { { id = "pm_default", text = "All the best things are! To made-up things! And to you, who'll never get a drop for saying so." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     toast = {
       lines = {

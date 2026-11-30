@@ -120,38 +120,38 @@ P:NPC {
       lines = { { id = "c_default", text = "The walls are a sort of resin over packed sand, you see, and they're wonderfully strong against digging and no good at all against a shock from inside. So one places a charge at a junction, retires briskly, and lets the weight of the dune do the remaining ninety percent of the work." } },
       choices = {
         { text = "And who places the charge?", next = "places" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     places = {
       lines = { { id = "p_default", text = "Ah, well, that is the unresolved part of the design. I've proposed a clockwork carrier, and the Captain has proposed whichever soldier annoyed him most recently, and so far his method has been cheaper." } },
       choices = {
         { text = "Has the clockwork carrier been tried?", next = "carrier" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     carrier = {
       lines = { { id = "ca_default", text = "Once, and it performed flawlessly until it met a slope, at which point it came back. I'd rather not go into the particulars, except to say that we moved the camp twenty yards afterwards and the prototype is filed under data." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     need = {
       lines = { { id = "n_default", text = "Powder, and a great deal of it, in the dense sort that doesn't spoil in the heat. The Captain signs the field duty papers and Janela counts everything else, but anything that goes bang comes to me, and I am always short." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     silithid = {
       lines = { { id = "s_default", text = "As a problem they're fascinating, and as neighbours they're appalling. They build without tools and breed without pause, and every one of them behaves as though something else were doing its thinking, which I find the most worrying part." } },
       choices = {
         { text = "What is doing their thinking?", next = "thinking" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     thinking = {
       lines = { { id = "t_default", text = "The druids at Cenarion Hold say the Qiraji, behind that great wall in the south, and that the hives are only their kennels. I haven't the data to confirm it, but I've noticed the druids stop smiling when they say it." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarves = {
       lines = { { id = "d_default", text = "Admirably, on the whole. They think I'm fussy and I think they're approximate, but a dwarf will carry a keg of powder a mile through sand without one complaint, provided there's another sort of keg at the end of it." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
   },
   topics = {
@@ -410,16 +410,16 @@ P:NPC {
       lines = { { id = "d_default", text = "The others are nests, whereas this one is a barracks. The silithid here are larger and drilled like soldiers, and they do not forage, because something else is seeing that they are fed." } },
       choices = {
         { text = "What feeds them?", next = "feeds" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     feeds = {
       lines = { { id = "f_default", text = "I have seen shapes in the deepest chamber that walk upright and are obeyed, and I did not go nearer to learn more. I shall tell the Commander that the Qiraji have overseers in this hive, and I expect him to like it as little as I do." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     way = {
       lines = { { id = "w_default", text = "The south-western mouth, where you most likely entered, and keep to the main passage. The round side caves are brood chambers, and anything that wanders into one of those is treated as food." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     duty = {
       lines = { { id = "du_default", text = "I am a ranger of the forest, and I am standing in a hole full of insects under a desert. I do it because the Circle asked and because it matters, but I shall not pretend to you that I enjoy the smell." } },
@@ -431,13 +431,13 @@ P:NPC {
         { id = "y_before_ne", when = { race = "NightElf" }, text = "Ashenvale, by the Falfarren, as you might guess from my accent. I kept the Warsong from the groves. Here I know every tunnel by its smell. Not a skill I wanted." },
         { id = "y_before_orc", when = { race = "Orc" }, text = "You would not like the answer. Ashenvale, keeping your Warsong cousins from the groves. Here we share one enemy, so let us leave that between the trees." },
       },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     y_attack = {
       lines = { { id = "y_attack_d", text = "The Circle wants to watch and wait. The Brigade and the Legion want to burn the hives now, before whatever is breeding here wakes. I have seen inside, and I am no longer sure which side is wiser." } },
       choices = {
         { text = "Burn them now, while we can.", next = "y_burn" },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     y_burn = {
@@ -449,7 +449,7 @@ P:NPC {
     },
     y_wait = {
       lines = { { id = "y_wait_d", text = "A sister in Astranaar who thinks I am still in Ashenvale. I write her letters about trees, and I have not told her where I really am. Let her worry about the Warsong instead." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },
   topics = {

@@ -4824,7 +4824,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Here's one for ye: an old Bronzebeard smith once fell asleep beside the Midsummer bonfire, and woke with his beard singed clean off. He swore the fire was jealous of it, and he never lit another without a bucket of water beside him." } },
       choices = {
         { text = "A dwarf's beard is worth guarding.", next = "BACK", when = { race = "Dwarf" }, reply = "Spoken like a true {g:son|daughter} of Khaz Modan. Keep it away from the sparks tonight." },
-        { text = "Ha. Something else.", next = "BACK" },
+        { text = "Ha! Now, something else I wanted to ask.", next = "BACK" },
       },
     },
     xf_dwarf = {

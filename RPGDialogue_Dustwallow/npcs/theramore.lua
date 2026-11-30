@@ -340,7 +340,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Some wouldn't, and some of ours wouldn't either. That's exactly why the rest of us have to try." } },
       choices = {
         { text = "Somebody must want it broken.", next = "peace_breakers", fx = { trait = { curious = 1 } } },
-        { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
+        { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
       },
     },
     peace_breakers = {
@@ -1607,7 +1607,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Maybe, and then I'll say so, and I'll hang whoever did it whatever colour he wears. But I'll have proof first; that's the difference between a guard and a mob." } },
       choices = {
         { text = "What do you make of the Horde yourself?", next = "op_horde" },
-        { text = "Fair.", next = "BACK", reply = "Good. Proof first, then justice.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's fair.", next = "BACK", reply = "Good. Proof first, then justice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Proof takes too long, so hang the likely ones.", next = "BACK", reply = "That's how a mob thinks, and I'll not run my city like one. Proof, or nothing.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },

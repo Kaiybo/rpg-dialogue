@@ -337,7 +337,7 @@ P:NPC {
       },
       choices = {
         { text = "Why leave it behind?", next = "w2_drum2" },
-        { text = "Ha. Something else.", next = "BACK" },
+        { text = "Ha. Let's talk about something else.", next = "BACK" },
       },
     },
     w2_drum2 = {
@@ -345,7 +345,7 @@ P:NPC {
         { id = "w2_drum2_l", text = "'Cause it beat for de Vilebranch too long, an' it learn their rhythm. A drum remember what it play, mon. Dis one only know de sea an' de Revantusk, an' dat be how I want it." },
       },
       choices = {
-        { text = "Ha. Something else.", next = "BACK" },
+        { text = "Ha! Let me ask you about something else.", next = "BACK" },
       },
     },
     hello = {
@@ -372,7 +372,7 @@ P:NPC {
     },
     say = {
       lines = { { id = "s_default", text = "Dat da loa be watchin', da sea be calm, and da Revantusk don't forget nothin'. And sometimes it just say dinner be ready." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK" } },
     },
     vilebranch = {
       lines = { { id = "v_default", text = "Dey be our cousins once, and now dey sacrifice to dark loa in Jintha'Alor. Da Revantusk left dem, and dey ain't forgiven us." } },

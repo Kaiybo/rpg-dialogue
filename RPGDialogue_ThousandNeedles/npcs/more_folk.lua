@@ -69,7 +69,7 @@ P:NPC {
     boar_odd = {
       lines = { { id = "boar_odd_d", text = "No stranger than a moon or a stag, and Agamaggan bled for this world when the Legion first came. I did not come to judge the quilboar's faith, only to learn it, though I confess I did not expect to find it so twisted." } },
       choices = {
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let me ask you something else.", next = "BACK" },
         { text = "I meant no insult to their spirit.", next = "BACK", reply = "I know. Few strangers mean it, and most still manage it." },
       },
     },

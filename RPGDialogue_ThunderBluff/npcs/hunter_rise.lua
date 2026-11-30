@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "broken_learn_d", text = "Where I was lazy, usually. A rivet set crooked, or a rim beaten thin to save iron, and every one of them is a lesson I already knew and forgot. I keep the worst of them on a hook by the door, so the apprentices see them every morning." } },
       choices = {
         { text = "A wall of mistakes. That takes humility.", next = "BACK", reply = "Or a long memory. I'm told they're the same thing." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     myshield = {

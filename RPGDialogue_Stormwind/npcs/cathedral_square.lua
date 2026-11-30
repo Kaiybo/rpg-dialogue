@@ -1027,7 +1027,7 @@ P:NPC {
     },
     strict = {
       lines = { { id = "st_default", text = "Brother Joshua, about running, and High Priestess Laurena, about everything else, though she's nice after. The Archbishop isn't strict at all, he just looks sad when you do something wrong, which is worse." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     priest = {
       lines = { { id = "p_default", text = "I hope so, more than anything! Only I'm worried I won't be good enough at the healing part, because I faint when I see blood, a bit. Did you ever faint?" } },

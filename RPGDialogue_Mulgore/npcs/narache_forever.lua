@@ -808,7 +808,7 @@ P:NPC {
       lines = { { id = "spear_care_d", text = "Oil for the haft and a whetstone for the point, every evening, and a new binding when the wind wears the old one through. The care is part of the watch, and a brave with a dull spear is only standing about." } },
       choices = {
         { text = "Then I'll keep my own weapon sharp.", next = "BACK", reply = "Good. The Bristleback won't wait for you to sharpen it." },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     wolves = {

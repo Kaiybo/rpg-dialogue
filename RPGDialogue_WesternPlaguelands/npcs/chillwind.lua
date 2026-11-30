@@ -2162,7 +2162,7 @@ P:NPC {
       choices = {
         { text = "Rules are rules. I'll sign the ledger.", next = "BACK", reply = "Thank you! The pastry fund thanks you too.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules are made to be slipped, Bibilfaz.", next = "BACK", reply = "Not my rules, and not my gryphons. You'd be stuck on the ground with a very cross bird.", fx = { align = { order = -1 } } },
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let's turn to something else.", next = "BACK" },
       },
     },
     xmage = {

@@ -258,7 +258,7 @@ P:NPC {
       lines = {
         { id = "rw_default", text = "We came here to supply Stonard, not to make war on every tribe in the jungle, and I warned them. They kept on ambushing my caravans, so now I warn them with axes." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK", fx = { affinity = 1 } } },
     },
     road_stonard = {
       lines = {
@@ -722,7 +722,7 @@ P:NPC {
       lines = {
         { id = "yc_default", text = "It be an old way, older than Nimboya and older than Orgrimmar, and I don't argue it with strangers. What matter now be bringing him home, not how he come to be gone." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
+      choices = { { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
     },
     yenniku_trust = {
       lines = {

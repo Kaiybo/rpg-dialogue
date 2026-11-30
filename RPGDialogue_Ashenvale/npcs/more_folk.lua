@@ -128,7 +128,7 @@ P:NPC {
 
     manual = {
       lines = { { id = "ma_default", text = "I tried, once, at the top of the hill, and it went one way and I went the other. The goblin in Ratchet said the third chapter's very important, and after that I believed him." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
 
     overseer = {

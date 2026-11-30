@@ -304,7 +304,7 @@ P:NPC {
     },
     curly = {
       lines = { { id = "c_default", text = "Hard? I'm keeping him alive, and if that's hard, so be it." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That's fair.", next = "BACK", fx = { affinity = 1 } } },
     },
     farmhand = {
       lines = { { id = "f_default", text = "Then you know how long a day is out here. Grab a saw if you get bored; I pay in stew." } },
@@ -669,7 +669,7 @@ P:NPC {
         { text = "Crates you don't open? That sounds like trouble.", next = "cargo_crates" },
         { text = "Every war needs somebody moving the goods.", next = "BACK", reply = "Now there's a sensible head on your shoulders! Somebody's got to feed a war, and it may as well be someone who smiles while he does it.", fx = { align = { order = -1 } } },
         { text = "Smuggling while the Brotherhood bleeds is a coward's trade.", next = "BACK", reply = "Coward's trade, is it? I'll have you know I've been shot at by better folk than you, and I'm still here, which is more than most heroes can say.", fx = { align = { order = 1 } } },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     cargo_crates = {

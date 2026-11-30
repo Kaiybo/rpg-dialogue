@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "Who tests you?", next = "why_self" },
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     why_self = {

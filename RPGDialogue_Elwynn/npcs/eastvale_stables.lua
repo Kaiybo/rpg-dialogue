@@ -170,7 +170,7 @@ P:NPC {
     },
     only = {
       lines = { { id = "o_default", text = "Because good horses in the wrong hands are a cavalry charge waiting to happen. I'm not saying you're the wrong hands, only that you'll need to prove you're the right ones." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That's fair.", next = "BACK", fx = { affinity = 1 } } },
     },
     names = {
       lines = { { id = "n_default", text = "Every one, and then I give them to you and you rename them something silly. It's all right, because they don't listen to names anyway; they listen to hands." } },

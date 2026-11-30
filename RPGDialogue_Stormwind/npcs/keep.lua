@@ -487,7 +487,7 @@ P:NPC {
       lines = { { id = "mf_default", text = "Oh, I don't find it myself, heavens no. I hire brave people, like you, and they go to frightful places, and they come back with lovely things. It's a wonderful arrangement for everyone except the ogres." } },
       choices = {
         { text = "And the people who lose them?", next = "museum_whose" },
-        { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
+        { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
     museum_whose = {

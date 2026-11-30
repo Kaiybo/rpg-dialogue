@@ -254,7 +254,7 @@ P:NPC {
     },
     wheat = {
       lines = { { id = "wh_default", text = "Everyone eats wheat. Remember that next time you're hungry in the city." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
     dignity = {
       big = true,

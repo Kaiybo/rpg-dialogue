@@ -205,7 +205,7 @@ P:NPC {
     si7_know = {
       lines = { { id = "sn_default", text = "Yes, or no; pick whichever answer lets you sleep, because I'll be awake either way." } },
       choices = {
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "Fair enough. I have another question.", next = "BACK" },
         { text = "You can trust me with the rest of it, Shaw.", tag = "Persuade", next = "si7_truth",
           check = { pass = { any = { { disposition = { min = 70 } }, { deed = "dungeon:The Deadmines" }, { questDone = TODO_QUEST("Brotherhood's End") } } } },
           fail = { next = "si7_shut", fx = { affinity = -1 } } },

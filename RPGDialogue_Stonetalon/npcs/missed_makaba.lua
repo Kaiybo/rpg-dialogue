@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "p_default", text = "East along the road toward the Barrens, where they have raised their own tents and their own totems. Grundig Darkcloud commands it, and it was his voice I heard giving the orders while my village burned.", fx = { learn = { "grimtotem" } } } },
       choices = {
         { text = "What sort of chief is Grundig?", next = "grundig" },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     grundig = {

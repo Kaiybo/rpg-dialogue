@@ -859,7 +859,7 @@ P:NPC {
       lines = {
         { id = "ro_default", text = "Nice try, but you of all people should know better than to ask that. Let's just say we probably drank in the same cellar once or twice, and leave it at that." },
       },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } } },
+      choices = { { text = "That's fair.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } } },
     },
     job_rest = {
       lines = {

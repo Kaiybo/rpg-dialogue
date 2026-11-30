@@ -498,7 +498,7 @@ P:NPC {
       lines = { { id = "workshop_trad_d", text = "Perhaps, but tradition is how our people remember what they have forgotten the reasons for. I keep the cedar on the left and the feathers on the right, and nobody has died of it yet." } },
       choices = {
         { text = "That's a good enough reason.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     windfury = {
@@ -806,7 +806,7 @@ P:NPC {
       lines = { { id = "buyers_una_d", text = "She is, and she's right to be. She can tell a hide that was taken badly from across the tent, and she sends those back to me with a look that would curdle milk." } },
       choices = {
         { text = "Then you take care with every hide.", next = "BACK", reply = "I do now. Una taught me that, the hard way." },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     mate = {

@@ -879,7 +879,7 @@ P:NPC {
     },
     buyers_humans = {
       lines = { { id = "bh_default", text = "Humans buy swords tae hang on walls. I sell them those. Then I sell the real ones tae their guards." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     home = {
       lines = { { id = "ho_default", text = "Ironforge has a hundred good smiths. Stormwind has me an' Furen. A city that rebuilt itself from rubble needs good steel more than one that never fell." } },

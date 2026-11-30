@@ -3241,7 +3241,7 @@ P:NPC {
     talk = {
       lines = { { id = "t_default", text = "The craftsmen grumble that the Temple gets all the moonlight. The Sentinels grumble about Ashenvale. The druids don't grumble; they lecture." } },
       choices = {
-        { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } },
         { text = "Just resting, then.", next = "END" },
       },
     },

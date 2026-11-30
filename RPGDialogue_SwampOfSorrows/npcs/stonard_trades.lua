@@ -177,7 +177,7 @@ P:NPC {
     },
     xhunter = {
       lines = { { id = "xh_default", text = "Then you've been lucky or careful, and in this swamp the difference doesn't matter until the day it does. Bring it to me when you're passing and I'll look at its feet, and we'll see how long your luck holds." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
   },
 
