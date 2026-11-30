@@ -223,6 +223,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away; I'm up until the watch changes anyway." },
       },
       choices = {
+        { text = "Where did those harvest golems come from?", next = "gy_golems" },
         { text = "Your fields are sick, Stoutmantle. The soil itself is starving.", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Westfall looks like it's been left to rot.", next = "westfall" },
         { text = "Why doesn't Stormwind help?", next = "stormwind" },
@@ -251,6 +252,54 @@ P:NPC {
       },
     },
 
+    gy_golems = {
+      lines = {
+        { id = "gyg_default", narr = "He looks out over the dead fields, where a rusted figure creaks along a furrow in the distance.", text = "Goblin work, bought with Defias coin. They were made to bring in a harvest without farmhands. Now the Brotherhood sets them loose to guard the fields they stole, and they cut down anyone who walks a row without leave." },
+      },
+      choices = {
+        { text = "Can they be stopped?", next = "gy_go_stop" },
+        { text = "Why would goblins sell to the Defias?", next = "gy_go_goblins" },
+        { text = "Smash every one. Machines have no place on a farm.", next = "gy_go_smash", fx = { align = { order = 1 } } },
+        { text = "Take them back and put them to honest work.", next = "gy_go_reclaim", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gy_go_stop = {
+      lines = {
+        { id = "gygs_default", text = "With a hammer and a good arm, aye. They're strong but stupid, and the Defias don't maintain them well. Bring me their gears and springs and I'll see they don't get rebuilt. The militia's paying for every one." },
+      },
+      choices = {
+        { text = "I'll bring you what I can.", next = "BACK", reply = "Good. Every golem down is one less row the Brotherhood can claim.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gy_go_goblins = {
+      lines = {
+        { id = "gygg_default", text = "Goblins would sell a shovel to the man digging their own grave, if the coin was good. The Venture Company doesn't ask what a golem is for. It asks how many you want and whether you'll pay in gold or in gems." },
+      },
+      choices = {
+        { text = "That sounds like goblins.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gy_go_smash = {
+      lines = {
+        { id = "gygsm_default", narr = "He nods grimly.", text = "My grandfather farmed this land with an ox and a plough, and nobody starved. These clanking things put honest men out of work before they ever turned on us. I'll not weep for a single one." },
+      },
+      choices = {
+        { text = "Then let's smash them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gy_go_reclaim = {
+      lines = {
+        { id = "gygr_default", text = "There's a thought. A golem that brings in the harvest for widows instead of guarding it for thieves. If you can find a tinker who'll unbreak what the Defias did to them, I'll find the fields." },
+      },
+      choices = {
+        { text = "I'll keep an eye out.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     westfall = {
       lines = {
         { id = "w_default", key = true,
