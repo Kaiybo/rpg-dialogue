@@ -7,6 +7,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.
 - The ~35,000 bare "Something else." replies now read as whole sentences, in eight variations.
 - King Magni has a new conversation about what the Explorers' League found in Uldaman.
+- Cairne Bloodhoof talks about why the tauren built Thunder Bluff on the mesas.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
