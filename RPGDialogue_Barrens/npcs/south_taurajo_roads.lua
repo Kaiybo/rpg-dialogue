@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and I'm glad. Not many come out this way twice; the Bristleback make sure of that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your eyes on the treeline and don't distract me; I've lost enough friends out here already." },
     { id = "g_hi", text = "Keep your eyes on the treeline if you're standing here, the Bristleback like to try their luck at dusk." },
     { id = "g_draught", when = { questActive = TODO_QUEST("Dogran's Captivity") }, text = "You've got the draught? Then go, and quickly, before his wounds take him first." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") }, metBefore = true }, text = "You're back. Any word from the north, from the huts? No, I can see there isn't, or you'd have said it first." },
@@ -161,6 +163,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I didn't think anyone would, and I'll not forget that you did, not if I live to see Orgrimmar again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Who's there? Oh, it's you. Well, say what you want; I've little strength left for talking, and less patience." },
     { id = "g_hi", text = "Who's there? If you're a quilboar, you're a quiet one, and if you're not, you'd better be quick." },
     { id = "g_drink", when = { questActive = TODO_QUEST("Dogran's Captivity") }, text = "Logmar sent you? Then give it here, whatever it is, and I'll drink it, even if it's quilboar swill." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to this stinking hut. Either you're braver than me or you've less sense, and I'm glad of it both ways." },
@@ -306,6 +310,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk my road again, {class}, and I'm glad of the company for once. The hills have been too quiet without a friend on them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to my road. Say your piece and walk on, because I've had my fill of talk that leads nowhere." },
     { id = "g_hi", text = "In solitude I walk these roads, {class}, and I'm not used to company. Speak, if you have something to say." },
     { id = "g_reclaim", when = { questActive = TODO_QUEST("Gann's Reclamation") }, text = "The excavators still dig, and the foremen still shout. Have you brought me the prospector's journal?" },
   },

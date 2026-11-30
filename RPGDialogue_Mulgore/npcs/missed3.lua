@@ -18,6 +18,8 @@ P:NPC {
     third = "{name} met Vorn Skyseer, who welcomes newcomers to Bloodhoof Village.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds bring you back to Bloodhoof, {class}, and they sing a little sweeter for it. Welcome home, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The winds bring you back again. They say little good of you today, so speak your business, and I'll listen as well as I can." },
     { id = "g_default", text = "Welcome to Bloodhoof Village, {class}. The winds said that someone was coming along the road, and I am glad that it was you." },
     { id = "g_back", when = { metBefore = true }, text = "The winds bring you back to us, and they bring you a little changed, I think." },
     { id = "g_dawn", when = { timeOfDay = "dawn" }, text = "You come with An'she's first light, which is the best omen a traveller can carry." },

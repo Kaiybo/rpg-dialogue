@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Ivy Leafrunner of the Emerald Circle at the Emerald Sanctuary in Felwood.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back out of the wood, and safely, too. Good; I worry less with you walking north, and I'm glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Breathe while you can, but I'd ask you to keep your business short; I've seedlings to tend." },
     { id = "g_default", text = "Welcome to the Sanctuary. Breathe while you can, for the air is cleaner here than anywhere north of us." },
     { id = "g_2", when = { metBefore = true }, text = "You have come back out of the wood. Good, for I worry over everyone who walks north from here." },
     { id = "g_3", when = { questActive = TODO_QUEST("To Winterspring!") }, text = "The road to Winterspring runs through Timbermaw Hold. Go carefully, and give Wynd Nightchaser my greeting when you reach Starfall." },

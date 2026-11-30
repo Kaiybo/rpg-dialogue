@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've kept clear of satyrs, I hear. Good; the Council speaks well of you, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt a moment. You again, and the Council still has an eye on you, so mind where you walk in Dolanaar." },
     { id = "g_hello", text = "Halt a moment, {class}. The Council of the Forest has an eye on everyone who passes through Dolanaar." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I trust you've kept clear of satyrs since we last spoke." },
     { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") },
@@ -208,6 +210,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the glade, and you came bearing harpy belts, I hope! My Sentinels speak of you as one of our own now." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Keep low and watch the branches, and don't expect me to watch them for you this time." },
     { id = "g_hello", text = "Keep low and watch the branches. The harpies like to drop on you from above." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the glade. Did you bring harpy belts, or only bruises?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Enchanted Glade") },
@@ -445,6 +449,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, child of the Moon! The kettle's on and I'm glad of the company, so sit and tell me how your hands are faring." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Elune's blessing on you, as on all. Say what you need, though; I've wounded to tend, and little time for idle talk." },
     { id = "g_hello", text = "Elune's blessing on you. Come in, come in, the moon's not up yet but the kettle is." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back, child of the Moon. How are your hands, steady?" },
     { id = "g_shaya", when = { questDone = TODO_QUEST("Garments of the Moon") },
@@ -606,6 +612,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, good; you're the only one who'll listen when I talk about Syurna, and I've three new things to tell you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to laugh at me about Syurna, I'd rather you laughed somewhere else." },
     { id = "g_hello", text = "Ah, a visitor. Forgive me, I was thinking about Syurna, which I'm told I do too often." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been to Darnassus? Did you see Syurna?" },
     { id = "g_rose", when = { questDone = TODO_QUEST("The Apple Falls") },
@@ -918,6 +926,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, wonderful, sit down and tell me everything you've seen, and I'll find you a book to match it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Please don't touch the stacks, and if you're borrowing, I'll want it back exactly as you found it." },
     { id = "g_hello", text = "Oh, hello! Careful with that stack, it's in order, though I admit it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been somewhere interesting? Tell me everything." },
     { id = "g_book", when = { questDone = TODO_QUEST("Return to Troyas") },

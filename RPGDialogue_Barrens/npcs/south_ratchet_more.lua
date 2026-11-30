@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isn't my favourite drinking companion! Pull up a crate, friend, I've a new cask that's been waiting for someone who knows good ale." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Ale's there if you want it and the price is chalked on the barrel, so drink up or move along." },
     { id = "g_hi", text = "Pull up a crate, friend, they're all as good as chairs in Ratchet. Thirsty?" },
     { id = "g_keg", when = { questActive = TODO_QUEST("Chen's Empty Keg") }, text = "Well, I'll be, is that a keg with a placard on the end? Bring it here, bring it here." },
   },
@@ -154,6 +156,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, hey, it's you, pal! The best friend a crane operator ever had, I say, the very best, so what can I do ya for today?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, and you're standing right where I drop crates, pal. I say, right where I drop 'em, so move along, please." },
     { id = "g_hi", text = "Whoa, whoa, mind the crates, pal, they're stacked very carefully, I say, very carefully indeed, now. What can I do ya for?" },
     { id = "g_port", when = { questActive = TODO_QUEST("Trouble at the Docks") }, text = "Did ya get the port back from Mad Magglish? Tell me ya got it, because Gazlowe's been askin' about his shipment twice this morning." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's you again, I say, it's you! Nothin's fallen since ya left, which is a personal record, so don't jinx it." },
@@ -303,6 +307,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it ain't my favourite investment! Step right up, pal, you're one of the few thieves who ever came back to collect." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Keep your hands off the apparatus, pal, and your eyes off my merchandise while you're at it." },
     { id = "g_hi", text = "Step right up, step right up, but not too close to the apparatus, pal, it bites the unpaid." },
     { id = "g_zando", when = { questActive = TODO_QUEST("Wrenix of Ratchet") }, text = "Zando'zan sent another one down from Orgrimmar, huh? His last five went to feed the sharks, pal, so let's see if you can buck the trend." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, hey, look who's still breathin'! That puts ya ahead of most folks I do business with, pal." },

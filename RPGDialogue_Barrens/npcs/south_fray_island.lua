@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on Fray Island, then. Good; the grate missed you, and I'll admit I did too. Step up when you're ready, warrior." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. The grate's there if you want it, but I'll be watching how you fight, and I'll not be watching kindly." },
     { id = "g_island", text = "Fray Island. If you came for the view, the boat leaves when the tide turns." },
     { id = "g_affray", when = { questActive = TODO_QUEST("The Affray") }, text = "The grate's waiting, and so are the challengers. Step on when you're ready, and not before." },
     { id = "g_won", when = { questDone = TODO_QUEST("The Affray") }, text = "You walked off my grate on your own feet. Most don't, so I remember the ones who do." },
@@ -212,6 +214,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite fighter! The crowd loves ya, pal, and I love what the crowd spends, so step right up and keep 'em happy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Fights are on the left, bets are on the right, and the odds on you just got worse, pal, so don't complain." },
     { id = "g_hi", text = "Step right up, pal, fighters to the left and gamblers to the right, and everybody pays Twiggy!" },
     { id = "g_affray", when = { questActive = TODO_QUEST("The Affray") }, text = "There's our fighter! The crowd's warm, the odds are long, so get out there and lose slowly, pal, because slow losses sell drinks." },
     { id = "g_won", when = { questDone = TODO_QUEST("The Affray") }, text = "The one who beat Big Will! You cost me a fortune, pal, and I've never been prouder of a customer." },

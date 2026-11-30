@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and I confess I am pleased. Come closer; the Council values those who understand its work." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My servants grow curious about you, and so do I, so speak quickly and spare me your pleasantries." },
     { id = "g_default", text = "A visitor in the Council's colours, how refreshing and how very unlikely. Speak, before my servants grow curious." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of the little warlocks who learned our art without our leave. Come closer, warlock; you smell of Xoroth already, or you wish you did." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Lord Banehollow") }, text = "You'll be Gorzeeki's errand-runner, I presume, and that goblin sends me the most polite murderers in Azeroth." },

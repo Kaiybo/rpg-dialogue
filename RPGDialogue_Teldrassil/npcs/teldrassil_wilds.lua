@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back! My sprouts are finally growing straighter, and I think some of that is your doing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Step carefully around my sprouts, please, because I'd rather not replant them a third time." },
     { id = "g_lake", text = "Ishnu-alah, traveller. Step carefully, for my sprouts are planted closer to the path than they should be." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The lake has been quiet, and my sprouts less so." },
   },
@@ -248,6 +250,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I'm standing straighter every day, friend, and I still think of you each time I take a step." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, but I'm tired, and the venom still aches, so please say what you need." },
     { id = "g_road", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") } }, text = "Forgive me for not rising, friend. The venom has made my legs into water." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I'm standing now, mostly, and I have you to thank for it." },
   },
@@ -439,6 +443,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, my friend! Come closer to the fire; the stew is nearly done, and it always tastes better with good company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The food is for sale as always, so take what you want, but I'll not keep you long at my fire." },
     { id = "g_cook", text = "Ishnu-alah, and welcome! Come closer to the fire, for nothing tastes as good as food made where you can smell it under the open sky." },
   },
 

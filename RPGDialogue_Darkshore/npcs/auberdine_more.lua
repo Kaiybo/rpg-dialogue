@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've helped my bears more than anyone, friend, and I'm glad to see you back. Come and see how they're mending." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay well back from the cages, as I told you before; my bears have troubles enough without yours." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My bears are sick with something foul, and you walk in smelling of foulness. Stay back from the cages, because I'll not risk it." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've helped more than you've harmed around Auberdine, I'll give you that. I still keep you away from the cages." },
     { id = "g_bears", text = "Mind the cage, friend; it is empty now, but I hope it will not stay that way for long." },
@@ -340,6 +342,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome! Every crate you've carried for us arrived whole, and I count you as the best courier we've had." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. If you're carrying supplies, put them down gently, and if you're not, please stand out of the way." },
     { id = "g_stores", text = "Ishnu-alah. If you're here about supplies, speak quickly, and if you're carrying any, put them down gently." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and welcome. Everything you've carried for us has arrived whole, and the couriers before you lost a crate a week to the murlocs." },
   },

@@ -577,6 +577,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and the Light has kept you, I see. Welcome back to Everlook, friend; come warm yourself by the fire." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "May the Light keep you warm, as it keeps all. Say what you need, though; there's work, and I've no time to waste." },
     { id = "g_hello", text = "Good day to you, and may the Light keep you warm. Winterspring could use the help." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the Light has kept you, I see. Welcome back to Everlook, and come warm yourself by the fire." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since we first met, and I can see the Light's work in it, or at least a long stretch of hard road. The Dawn always has need of hands as steady as yours have become." },

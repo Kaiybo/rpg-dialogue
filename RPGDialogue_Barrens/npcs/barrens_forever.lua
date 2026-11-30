@@ -22,6 +22,8 @@ P:NPC {
     third = "{name} met Gur'ak, a grim veteran of the Crossroads who wants Chol'aruk the Ravener dead.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still breathing. Good. The Crossroads needs fighters who come back, not ones who end up in a pig's larder." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you're not here to kill something, you're in the way, and I've no use for that today." },
     { id = "g_default", text = "Another one off the road. Can you fight, or are you just passing through?" },
     { id = "g_active", when = { questActive = QGA }, text = "Chol'aruk's still breathing, I can smell it from here. Go and fix that." },
     { id = "g_ready", when = { questReady = QGA }, text = "Is that his head in your pack? Bring it here, and let me look at him." },
@@ -381,6 +383,8 @@ P:NPC {
     third = "{name} met Sulhasa, a tauren treed by beasts on the southern edge of the Barrens.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Seeing you down there makes this old tree feel a lot less lonely. Have you been keeping the beasts busy?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, I'm still up here, and you're still down there, and I don't see that you've done much about it." },
     { id = "g_default", text = "Hey! Up here!" },
     { id = "g_active", when = { questActive = QSU }, text = "I can still see them down there, friend. Keep at it, and I'll keep my hooves off the ground." },
     { id = "g_done", when = { questDone = QSU }, text = "I'm still up here out of habit, friend, but it's quieter now, and that's your doing." },

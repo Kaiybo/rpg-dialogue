@@ -542,6 +542,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune be with you, {class}, and welcome back. The Temple is warmer for your return, and so am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Elune hears all who pray, and I'll listen as well, but please, keep your words short and your voice low." },
     { id = "g_elune", text = "Elune be with you, {class}. Come in out of the wind." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. I hoped you would; the Temple likes familiar faces." },
   },
@@ -1184,6 +1186,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, I'm so glad; I've been reading about Lady Sathrah, and I've been dying to tell somebody who'd listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm trying to study, so please keep your voice down; the garden is supposed to be quiet." },
     { id = "g_garden", text = "Oh, hello! Isn't the garden lovely tonight? I come here to study where it's quiet." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! I was hoping you'd come by; I've been thinking about what you said." },
     { id = "g_novice", when = { origin = "nightelf_priestess" }, text = "Oh, it's you! We sat the same lessons, do you remember, and you were the only novice who admitted you couldn't hear Elune at all yet. I've been so glad of that ever since, because I couldn't either." },

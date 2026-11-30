@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, little one, and my roots are glad of you. Walk with me again, and I will follow wherever you lead." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, little one. I am slow to speak and slower to trust, so say what you need, and do not hurry me." },
     { id = "g_default", text = "You called with the flute, little one, and I have come. Speak, and do not be afraid of me." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ancient Spirit") }, text = "Walk on, and I will follow. My roots are not as quick as they were." },
     { id = "g_away", when = { away = 14 }, text = "Seasons pass quickly for me, and you have been away only {away}. Still, I noticed." },

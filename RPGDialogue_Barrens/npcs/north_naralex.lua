@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and in one piece. Good. Every time you come back up from those caverns, I breathe a little easier." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep your voice down and your business short; the caverns are listening, and so am I." },
     { id = "g_default", text = "Quietly, please. The caverns breathe, and sometimes what's below hears us up here." },
     { id = "g_erad", when = { questActive = TODO_QUEST("Deviate Eradication") }, text = "Have you been down? Every ravager and viper you kill is one less thing the nightmare can send up into the Barrens." },
   },
@@ -170,6 +172,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and I'm actually glad, which is a rare thing in this cave. Come see what the last batch of hides has taught me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the hides and keep to the side of the wall; I'm busy, and I don't have time for a long talk." },
     { id = "g_default", text = "Mind the hides drying by the wall, {class}. They stink, but they're the most useful things in this cave." },
     { id = "g_hides", when = { questActive = TODO_QUEST("Deviate Hides") }, text = "Any hides yet? I'd take them torn, scorched or bloody, as long as they came off something deviate." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good, I've a new hide to show you, and nobody else here will look at it without flinching." },
@@ -325,6 +329,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, little one, the wind told me you were near, and I am glad it did. Walk with me a while; the hill is quiet today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The wind brought you back to this hill. Say what you must, and step softly, for the ground here has had trouble enough." },
     { id = "g_default", text = "Walk softly, little one. The ground here remembers when it was green." },
     { id = "g_shard", when = { questActive = TODO_QUEST("The Glowing Shard") }, text = "You carry something from below, I can feel it. Show me, please." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the hill. The grass bent toward the path before you came, and I thought it might be you." },
@@ -486,6 +492,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back into the dark again, friend. Elune bless you for it; I am a little less afraid with you beside me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I would be gladder of it if I knew your heart better, but the caverns leave me little choice in my company." },
     { id = "g_default", text = "You made it this far, stranger. Then perhaps, Elune willing, you can make it further, with me." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back into the dark for him. I had not let myself count on it." },
     { id = "g_druid", when = { class = "DRUID" }, text = "You carry the Dream's touch, I can feel it even here. Then you understand what has been done to this place, and what it will take to undo it." },

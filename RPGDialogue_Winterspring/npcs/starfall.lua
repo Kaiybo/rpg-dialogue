@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back to Starfall. Come in out of the wind; I'm always glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. You've returned to Starfall, and you may stay as all travellers may, but I'd ask you to be brief." },
     { id = "g_default", text = "Ishnu-alah, and welcome to Starfall Village. Come in out of the wind, and tell me what brings you." },
     { id = "g_ivy", when = { questActive = TODO_QUEST("To Winterspring!") }, text = "A friend of Ivy Leafrunner's, all the way from Felwood? Then you're doubly welcome." },
     { id = "g_crystal", when = { questActive = TODO_QUEST("The Crystal of Zin-Malor") }, text = "Keep the crystal wrapped, and don't look into it too long. Darnassus is where it belongs." },
@@ -231,6 +233,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Aye, it's yerself, an' a welcome sight ye are! Come, {g:lad|lass}, an' tell me what ye've seen o' my old camp." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, it's yerself again. Say what ye need, {g:lad|lass}, for I've wildkin to dodge an' little time for talk." },
     { id = "g_default", text = "Aye, what can I do for ye, {g:lad|lass}?" },
     { id = "g_wildkin", when = { questActive = TODO_QUEST("Enraged Wildkin") }, text = "Any sign o' my camp, {g:lad|lass}? Or what's left of it?" },
     { id = "g_pick", when = { questActive = TODO_QUEST("Troubled Spirits of Kel'Theril") }, text = "Mind my pick, now. It's the only one I've got left after those feathered lunatics." },

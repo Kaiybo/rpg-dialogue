@@ -14,6 +14,8 @@ P:NPC {
     third = "{name} met Krolg, an uncorrupted furbolg of the Foulweald who lives alone south of Mystral Lake.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Krolg's fire, friend. Sit, and be welcome; the one who helps the Foulweald is always welcome here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Krolg will listen, because Krolg listens to all, but Krolg does not yet trust your smell." },
     { id = "g_default", text = "You wear the shape of my people, but you smell of the elf town. Krolg will listen, because the one who sent you has a good smell too." },
     { id = "g_rod", when = { questActive = TODO_QUEST("Raene's Cleansing") }, text = "The rod of Dartol brought you here in a furbolg's skin. Sit by Krolg's fire, and we will speak of what must be done." },
     { id = "g_done", when = { questDone = TODO_QUEST("Raene's Cleansing") }, text = "You come back, friend of Krolg. The woods are a little quieter for what you did, and Krolg sleeps a little better." },
@@ -148,6 +150,8 @@ P:NPC {
     third = "{name} found the dryad Anilia dying at Xavian, where the satyr Geltharis had taken the Branch of Cenarius from her.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend, and here of all places. Come close; I am stronger now, and it is a joy to see a kind face." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I cannot speak loudly, and I'd rather not speak long, so please, tell me what you need." },
     { id = "g_default", text = "Oh, a friendly face, here of all places. Come close, please, for I cannot speak loudly any more." },
     { id = "g_illiyana", when = { questActive = TODO_QUEST("Vile Satyr! Dryads in Danger!") }, text = "Illiyana sent you? Dear Illiyana, I knew she would not forget me. Come close, for there is little time." },
     { id = "g_branch", when = { questActive = TODO_QUEST("The Branch of Cenarius") }, text = "Do not stay with me, kind one. Find Geltharis and take back the Branch, for that is all I ask." },

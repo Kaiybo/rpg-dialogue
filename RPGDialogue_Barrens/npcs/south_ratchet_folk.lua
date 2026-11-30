@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and in one piece, which is better than most of my students manage. Come up and close the door; we have much to discuss." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Close the door and keep your hands off the books; I have nothing more to teach those who won't listen." },
     { id = "g_door", text = "Close the door behind you, please, because the draught carries the smell down the tower stairs and the goblins complain." },
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "Any pages yet? Every one you bring back is a page somebody tore out on purpose, so read none of them on the way home." },
     { id = "g_binding", when = { questActive = TODO_QUEST("The Binding") }, text = "You've come for the binding, and you look rested, which is good. I was not rested the first time, and I still have the marks." },

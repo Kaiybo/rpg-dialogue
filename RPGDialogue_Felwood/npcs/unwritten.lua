@@ -173,6 +173,8 @@ P:NPC {
     third = "{name} honoured Elder Nightwind in Felwood at the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, traveller, and even this poisoned wood seems a little gentler for it. Be welcome, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The forest weeps around us, as always, and I would ask you not to add to its sorrows." },
     { id = "g_default", text = "Be welcome, traveller, though this is no glad place to meet. The forest weeps around us." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Another year turned and another festival come. Even in this poisoned wood, the ancestors find their way to those who remember them." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to this blighted wood. That takes courage, or foolishness." },
@@ -306,6 +308,8 @@ P:NPC {
     third = "{name} freed Arko'narin from Shadow Hold, and she has not forgotten it.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My hands have finally stopped shaking, friend, so let me thank you properly this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm out and I'm grateful, but Rakaiah's still down there, so don't waste my time standing about." },
     { id = "g_default", text = "Out. We're actually out. I'll thank you properly when my hands stop shaking." },
     { id = "g_q", when = { questActive = TODO_QUEST("Retribution of the Light") }, text = "Rakaiah's still down there, and so is Trey. Don't come back up without both of them settled." },
     { id = "g_done", when = { questDone = TODO_QUEST("Retribution of the Light") }, text = "Rakaiah's dead, and Trey's no longer alone in the dark. I owe you more than I can carry." },
@@ -444,6 +448,8 @@ P:NPC {
     third = "{name} found the remains of Trey Lightforge in Shadow Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Trey's body lies where you left it, his hand still curled around the empty air, and the cave is quiet as you return." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The cave is cold and still, and Trey's body lies where it fell, untouched since you last came here." },
     { id = "g_default", text = "The body lies where it fell, one hand still curled as if around a hilt that is no longer there." },
     { id = "g_q", when = { questActive = TODO_QUEST("Retribution of the Light") }, text = "This must be Trey. Arko'narin's friend lies quiet, and someone has taken his weapon." },
   },

@@ -685,6 +685,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite employee returns! Step right up, partner, because I've got another profitable opportunity and the fee's barely worth mentioning." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, partner, business is business, but you'll be payin' the full administrative fee this time, no discounts." },
     { id = "g_default", text = "Psst! Over here, partner, before the elves see you, because I've got a business opportunity with your name on it and only a small administrative fee attached!" },
     { id = "g_back", when = { metBefore = true }, text = "My favourite employee! Back for more profitable danger? Mostly profitable for me, but you get to keep your limbs, usually." },
   },
@@ -937,6 +939,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, {name}, and I'm glad. Most people who see this cove don't return, but you've a stout heart, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I've too many drowned sailors on my mind to talk for long, so please, say what you need." },
     { id = "g_default", text = "Ahoy, {name}. Not a pretty sight, is it?" },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Most people who see this cove don't." },
     { id = "g_held", when = { questDone = TODO_QUEST("A Crew Under Fire") }, text = "There's the one who held the barricade with us! The crew still talks about you." },
@@ -1132,6 +1136,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my helipad, an' a fine sight ye are! She's runnin' sweet today, so tell me where ye're off to next." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's yerself again. Say what ye need, an' quick; the engine doesn't like idlin', an' neither do I." },
     { id = "g_default", text = "Been waitin' on ye! Hop to it; the engine doesn't like idlin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back on my helipad, eh? Finest bit of flat rock in Azshara." },
   },

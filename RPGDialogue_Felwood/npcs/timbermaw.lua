@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Grazle sees you, friend of the Timbermaw. Come in, and be welcome; Grazle's spear stays down for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stop there. Grazle remembers you, and Grazle's spear remembers you too, so speak quickly or go back." },
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Friendly" } }, text = "Grazle hears you have helped the Timbermaw. Then you may walk past without Grazle's spear in your way." },
     { id = "g_default", text = "Stop there, stranger. The Timbermaw do not let just anyone walk into our hold." },
@@ -253,6 +255,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the Deadwood still fear your step. Good; Nafien is glad to see you again, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Nafien still watches you, as before, so say what you need and let Nafien return to the hunt." },
 
     { id = "g_rep1", when = { rep = { faction = "Timbermaw Hold", min = "Friendly" } }, text = "The furbolgs no longer reach for their clubs when you pass. You have done well with them, better than most of us." },
     { id = "g_default", text = "You smell of the Deadwood camps, all wet fur and rot. Good, then you have been doing useful work." },
@@ -468,6 +472,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The mortal returns, and Niby the Almighty is pleased! Kneel if you like, or don't, because you are a favoured mortal now." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the mortal returns, and Niby is not pleased. Kneel at once, mortal, and beg forgiveness for whatever it was you did." },
     { id = "g_default", text = "Kneel, mortal, kneel before Niby the Almighty! Or don't, actually, your knees look tired." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, the mortal returns to bask in Niby's presence, which is very sensible of you." },
   },

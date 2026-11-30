@@ -822,6 +822,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend of the Circle, and I am glad of it. I do not believe in chance, but I'm pleased whenever it brings you back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Be at ease here, as all are, but speak plainly, because the Keeper's house has much to tend." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "Ah, the Circle's friend. I set your name aside on my list of those who may have the better herbs without haggling." },
     { id = "g_house", text = "Be at ease here. I keep the Keeper's house in order, and the Keeper's visitors. Speak, please." },
@@ -1220,6 +1222,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return, and I find I'm glad of it, which is rare; I usually find returning visitors tiresome. Balance be with you, friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Balance be with you. If you've come for the trials, speak, and if not, the village is lovely and some distance from here." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Revered" } }, text = "Word of your deeds reaches even my quiet corner of the glade. The Circle reveres you, and I see why." },
     { id = "g_trial", text = "Balance be with you. If you've come for the trials, you've come to the right elf. If not, the village is lovely this time of year." },
@@ -2049,6 +2053,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The great bear's eyes soften as you approach. You return, little one, it rumbles, and the mountain is glad of your strength." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The great bear watches you without moving. You return, little one, and I have not yet seen whether you can wait." },
     { id = "g_calm", text = "The great bear looks at you, calm and unhurried. Its voice, when it comes, is in your chest more than your ears." },
   },
 
@@ -2343,6 +2349,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The great cat's tail flicks once, and its purr rolls through the grass. Little claw, you return, it says, and the hunt is gladder for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The great cat's ears flatten slightly. Little claw, you return, it says, and it does not yet know whether to welcome you." },
     { id = "g_default", text = "A great nightsaber lies in the long grass, and only its tail moves. When it speaks, the voice is close behind your ear, though the cat has not stirred." },
     { id = "g_druid", when = { class = "DRUID" }, text = "The great cat's ears turn toward you. Little claw, it purrs, you came at last, and I have been waiting so very patiently." },
     { id = "g_back", when = { metBefore = true }, text = "The cat is in a different place than you left it, and you did not see it move. It looks pleased about that." },

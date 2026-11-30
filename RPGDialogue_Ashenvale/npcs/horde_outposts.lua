@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, an' da water be calmer for it. Come, stand by me an' listen; da spirits be glad of you too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Da water be uneasy around you today, mon, so say what you need an' let it settle." },
     { id = "g_hello", text = "Da water be uneasy today, mon. Come, stand by me and listen to it a while." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Da spirits remember you, and so do I." },
     { id = "g_mastok", when = { questDone = TODO_QUEST("Je'neu of the Earthen Ring") },
@@ -194,6 +196,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, mon, an' still got all your fingers! Da naga be gettin' fewer, an' I think you be part of de reason." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. If you come to fight, fight, an' if you come to stand around, go stand somewhere else." },
     { id = "g_hello", text = "You come to fight, or come to stand around? Plenty of both here, mon." },
     { id = "g_back", when = { metBefore = true }, text = "Back, and still got all your fingers. Da naga be slipping." },
     { id = "g_done", when = { questDone = TODO_QUEST("Naga at the Zoram Strand") },
@@ -340,6 +344,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, mon, and da loa smile on it. Sit wit' me a while, an' we talk of dem dat went ahead." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. Da dead don't like loud feet, an' I don't much like yours, so say what you want quiet." },
     { id = "g_hello", text = "You walk soft for a stranger. Dat be good, mon, da dead don't like loud feet." },
     { id = "g_back", when = { metBefore = true }, text = "You come back. Da loa must like you, or dey would have kept you." },
     { id = "g_done", when = { questDone = TODO_QUEST("Troll Charm") },
@@ -518,6 +524,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! Good, you're back, and I've been thinking about that hydra again. Come, let's talk about how she'll die." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, and Vorsha's still breathing. Say what you need, because I've a hydra to think about." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vorsha the Lasher") },
@@ -658,6 +666,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'd wager you've brought me something useful. Good; you're one of the few out here who earns their keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no saw blade and no rope, then you've no reason to be standing here talking to me." },
     { id = "g_hello", text = "If you're not carrying a saw blade, you'd better be carrying a good reason to talk to me." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Tell me you found my rope." },
     { id = "g_done", when = { questDone = TODO_QUEST("Warsong Supplies") },

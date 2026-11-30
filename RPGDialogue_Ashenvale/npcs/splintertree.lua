@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, friend, and the forest is still beautiful. Sit with me a while, and we'll look at it together." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. The forest is still beautiful, but I find I'd rather look at it alone today." },
     { id = "g_forest", text = "Look at this forest, really look at it. The Earth Mother made nothing more beautiful, and whatever happens tomorrow, it was beautiful today." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see; the Hunt hasn't eaten you yet, and that is good." },
     { id = "g_axes_resolved", when = { thread = { id = "ashenvale_axes", state = "resolved" } }, text = "Kuray'bin says you went to Orgrimmar and learned that the Warchief himself reads Mastok's wagon counts. I'm glad someone does, though I wish someone in Orgrimmar would also count the trees." },
@@ -254,6 +256,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and that's a relief. You're one of the few who doesn't waste my time, so say what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What is it? I'm counting wagons, grunt, and you're not one of them, so speak fast or speak elsewhere." },
     { id = "g_gruff", text = "What is it? I'm counting wagons, so speak fast or speak elsewhere, grunt." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Fine; you're one of the few who doesn't waste my time." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were you? I counted every wagon that came through while you were away, and I'll tell you now that most of them arrived in pieces." },
@@ -436,6 +440,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Easy, cousin, an' welcome back. You be one of de few out here I'd trust to watch my back in dese woods." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Easy, mon. Eyes open an' back to de wall, an' I be keepin' my eyes on you too, while you be here." },
     { id = "g_wary", text = "Easy, mon. Eyes open and back to the wall, that be how we live in these woods." },
     { id = "g_sailed", when = { origin = "troll_sailed_with_thrall" }, text = "Easy, cousin, I know you from da boats. We both swore for the Horde on dat beach when Sen'jin did, and now look where da debt bring us, into an elf forest with our backs to a tree." },
     { id = "g_echo", when = { origin = "troll_echo_isles" }, text = "Easy, mon, you got da sea in your voice still. Every time da wind come up off da river here I think of da Echo Isles, and then an elf arrow remind me where I be." },

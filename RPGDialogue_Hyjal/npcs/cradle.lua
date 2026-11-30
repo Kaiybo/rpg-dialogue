@@ -418,6 +418,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the Cradle, little one, and the wind was right for once. I am glad of your shadow beside mine." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, little one. The wind said you would come, and it said it in a cold voice; speak, and we will see why." },
     { id = "g_default", text = "Little one. You have walked a long way to stand in my shadow." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the Cradle. The wind told me you would, though the wind is often wrong." },
   },

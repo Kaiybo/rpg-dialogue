@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, back in Shadowglen! The cubs have grown since you left, and I've been longing to show you how big they are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the saplings and mind the cubs, please, and try not to disturb the balance of the glade this time." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Shadowglen! How marvellous, and how strange; do mind the saplings, they've never seen anyone so quick." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "ilthalaine_human_soft" }, priority = 10,
@@ -340,6 +342,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The roots are quiet when you come now, and I've stopped worrying about it. Welcome back, friend; Aldrassil seems to like you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on the ramp, please, and speak from there; the roots are uneasy when you come too near." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I won't have a demon-caller at Aldrassil's roots. Say your piece from the ramp, please, and come no closer." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The roots stay still when you come now, or nearly. I don't understand it, and I'm not sure I like it, but I'll hear you." },
     { id = "g_tree", text = "Peace, young one. Aldrassil is listening, as it always is. Speak kindly near it." },
@@ -995,6 +999,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the glade feels a little more like home with you in it. Iverron sends his thanks, as always." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've Iverron to worry about, so please be brief; I've no time for anyone else's troubles." },
     { id = "g_home", text = "All isn't well in the glade, I know, but coming back here always feels like coming home, the way the moonlight always finds its way back to the same leaves." },
   },
 
@@ -1208,6 +1214,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello again! Come and sit on the steps with me; Aldrassil doesn't mind, and I've missed the company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm only sitting, as you see, and I'd rather sit alone today, if it's all the same to you." },
     { id = "g_steps", text = "Oh, hello. I was only sitting, for the steps are good for sitting, and Aldrassil doesn't mind being leaned on." },
   },
 
