@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad of it, mortal! Come, the winds whisper of great things, and you are part of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The winds brought you here again, though I cannot fathom why, so speak and be quick about it." },
     { id = "g_default", text = "Another wanderer in the Crystal Vale. The wind brought you, mortal, whether you know it or not." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Thunderaan the Windseeker") }, metBefore = true }, text = "You return. Have you brought me the bindings, or only your questions again?" },
     { id = "g_vessel", when = { questActive = TODO_QUEST("Examine the Vessel") }, text = "The vessel of his rebirth! Bring it to me, mortal, and let me look upon it." },

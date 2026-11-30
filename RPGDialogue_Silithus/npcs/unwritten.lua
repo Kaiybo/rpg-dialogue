@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Chief Expeditionary Requisitioner Enkles of the Ironforge Brigade.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again! I've filled in a form to note your return, and I've marked it as most welcome." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm authorized to be polite to you, and I'll do so, but only within the regulations." },
     { id = "g_default", text = "Chief Expeditionary Requisitioner Enkles, at your service! That's the full title, and yes, I had to fill in a form to get it." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're with the other lot! I'm not authorized to trade with you, but I'm authorized to be polite, so: good day." },
   },
@@ -137,6 +139,8 @@ P:NPC {
     third = "{name} met Apothecary Quinard of the Orgrimmar Legion.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you're still useful. That's two qualities I value, so I'll grant you a moment." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring me silithyst or bring me nothing, because I have no time for idle chatter." },
     { id = "g_default", text = "You're alive and you're Horde, so you'll do. Bring me silithyst, and the Legion will make it worth your while." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. You're standing very close to a great many orcs, and I wouldn't count on them being as patient as I am." },
   },
@@ -1796,6 +1800,8 @@ P:NPC {
     third = "{name} honored Elder Bladesing, a night elf ancestor who keeps vigil at Cenarion Hold.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come to me again under the festival moon, and I am pleased. An elder does not forget a faithful friend." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I honour all who come to me in festival, but I do not forget an unkindness either." },
     { id = "g_default", text = "Well met, traveler. The sand is restless, but an elder does not flinch at sand." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come! You crossed the desert to honor an elder, and I am pleased." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Bladesing the Elder") }, text = "You have honored me already. Go, and keep your blade sharp in this land." },
@@ -1949,6 +1955,8 @@ P:NPC {
     third = "{name} met Senior Sergeant Kai'jin, who gathers supplies for the Horde's war against Ahn'Qiraj.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back, mon! De Horde needs strong hands like yours, and I be glad to see dem." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. I be busy with de war effort, so you make it quick or you go find somebody else." },
     { id = "g_default", text = "Ya come to help the Horde, mon? Good. There be plenty of work." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. Go find your own sergeant; dis one be busy." },
   },

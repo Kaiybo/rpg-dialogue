@@ -875,6 +875,7 @@ function Conv.ShowNode(nodeId, reply, replyNarr)
   s.node = nodeId
   s.nodeDef = node
   s.viewTopic = nil
+  s.replyPage = nil
   s.visited = s.visited or {}
   local returning = s.visited[nodeId]
   s.visited[nodeId] = true
@@ -977,7 +978,10 @@ end
 C.TTSEvents(ns.On)
 
 -- Choices for a node: errands (first node only), the node's own, and (when insanity is
--- strong) an intrusive extra. At most Engine.MAX_CHOICES.
+-- strong) an intrusive extra. At most Engine.MAX_CHOICES: when the node's replies don't fit,
+-- they come a page at a time (s.replyPage) with a "more" row before the exits, which shows
+-- the next page (the last wraps to the first). Paging is not a choice: nothing is said,
+-- visited, counted or shifted, and the NPC's line stays as it is.
 function Conv.BuildChoices(node, isStart)
   local s = Conv.session
   local ctx, env = s.ctx, s.env
@@ -1003,9 +1007,14 @@ function Conv.BuildChoices(node, isStart)
   end
   local stances = s.mem and s.mem.stances
   local opts = { visited = s.visited, explored = explored, hubs = hubs, rotating = rotating, stance = stances and stances[s.node] }
-  for _, e in ipairs(Engine.Choices(node, ctx, env, opts)) do
-    if #entries < Engine.MAX_CHOICES then entries[#entries + 1] = e end
+  opts.max, opts.page = math.max(2, Engine.MAX_CHOICES - #entries), s.replyPage
+  local page, pages = Engine.Choices(node, ctx, env, opts)
+  local more = pages > 1 and { choice = { text = L.MORE_REPLIES }, more = pages, isStart = isStart } or nil
+  for _, e in ipairs(page) do
+    if more and e.exit then entries[#entries + 1] = more; more = nil end
+    entries[#entries + 1] = e
   end
+  if more then entries[#entries + 1] = more end
   local intrusive = ns.Insanity and ns.Insanity.IntrusiveChoice(env.seed + #entries)
   if intrusive and #entries < Engine.MAX_CHOICES then
     entries[#entries + 1] = { choice = { text = intrusive }, intrusive = true }
@@ -1080,6 +1089,12 @@ function Conv.Choose(index)
   end
   if entry.intrusive then
     View(s).ShowAnswer(L.INSANITY_RESPONSE)
+    return
+  end
+  if entry.more then
+    -- The next page of this node's replies; the same node, nothing said or counted.
+    s.replyPage = (s.replyPage or 1) % entry.more + 1
+    View(s).SetChoices(Conv.BuildChoices(s.nodeDef, entry.isStart))
     return
   end
   if entry.view then Conv.SayView(entry.view, entry.topic); return end

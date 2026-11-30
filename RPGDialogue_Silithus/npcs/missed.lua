@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Arcanist Nozzlespring, who handles explosives for the Ironforge Brigade outside Hive'Zora.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and with the correct number of limbs! Splendid, because I've a new tunnel plotted and I'd value your help." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please step around the crates and not over them, and please be quick about it." },
     { id = "g_default", text = "Oh, splendid, a new arrival! Please step around the crates and not over them, since about forty percent of what's in this camp is explosive and I've rather lost track of which forty." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Ironforge Brigade Needs Explosives!") }, text = "Is that my powder? Do say it's my powder, because I've a tunnel plotted out to the inch and nothing whatever to put in it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and with the correct number of limbs, which in this desert I count as a successful outing." },

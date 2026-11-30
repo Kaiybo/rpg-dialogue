@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Cork Gizelton of the Gizelton caravan on the road through Desolace.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to have you walking with us again, friend! The kodos even seem to step lighter when you're along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, are you? Walk if you're walking, but keep your hands off the cargo and your eyes on the hills." },
     { id = "g_main", text = "Keep walking alongside, friend, because the kodos don't stop for conversation and neither do I." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Good, I can use another pair of eyes on these hills." },
   },
@@ -170,6 +172,8 @@ P:NPC {
     third = "{name} met Rigger Gizelton at the rear of the Gizelton caravan in Desolace.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, now, there's a face I'm glad to see! The ledger always balances better when you're riding with us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've your name in the ledger, friend, and not all of the notes beside it are kind ones." },
     { id = "g_main", text = "Mind the wheel, friend. That one's been squeaking since Thunder Axe and I'm not fixing it on the road." },
     { id = "g_back", when = { metBefore = true }, text = "Back with the caravan, are you? Good, I'll take any company that helps me watch our tail." },
   },
@@ -356,6 +360,8 @@ P:NPC {
     third = "{name} met the goblin Smeed Scrabblescrew at his camp near the Kodo Graveyard in Desolace.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, hey, there's my top kodo wrangler! Buddy, my profit margins ain't looked this good since before I came to Desolace." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, buddy, I pay for kodos, not chit-chat, so either you're here to work or you're blockin' my view." },
     { id = "g_main", text = "Hey, hey, buddy! A fresh face, and you look like someone who can handle a kodo, so come here, come here, because I've got a business opportunity and the paperwork's already drawn up." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite contractor's back! Got time for a little roundup work, buddy? The rates haven't changed, which in Desolace is practically a gift." },
   },
@@ -543,6 +549,8 @@ P:NPC {
     third = "{name} met Dalinda Malem, a captive of the Burning Blade at Thunder Axe Fortress in Desolace.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back for me again! I don't think I'll ever be able to thank you properly, but I mean to keep trying." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Please, speak quietly and quickly; I've learned not to trust anyone in this place for long." },
     { id = "g_main", text = "Thank the Light, a friendly face! Please, keep your voice down; they walk past this door every hour." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I wasn't sure anyone would, not in this place." },
   },
@@ -696,6 +704,8 @@ P:NPC {
     third = "{name} met Vahlarriel Demonslayer, a night elf demon hunter of the Burning Blade's trail, at Nijel's Point.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. Every time you walk through that gate I have one fewer reason to worry about the Burning Blade." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've hunted cultists for longer than you've lived, and I've learned to watch those who come back too often." },
     { id = "g_pj_lock", when = { prejudiced = true }, text = "A warlock, at Nijel's Point. I have spent years following the Burning Blade across this waste, and each of them began as somebody who promised the demon was only a tool." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "I've watched how you use your demon, and I've watched how the Burning Blade use theirs, and they aren't the same. I didn't want to see it, but I'm not so stubborn that I can't." },
     { id = "g_main", text = "Ishnu-alah. You walked in from the hills, so you've seen what Desolace has become." },

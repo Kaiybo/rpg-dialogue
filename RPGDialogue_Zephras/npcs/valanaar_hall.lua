@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I heard you on the path and knew your step at once. Come in, friend; it's good to have you back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I heard you coming. Say what you want quickly, because the beasts don't wait and neither do I." },
     { id = "g_default", text = "I heard you before I saw you. Come in." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter's tread. Good; I've work for you." },
     { id = "g_taming", tags = { "news" }, when = { questActive = TODO_QUEST("Taming the Beast") }, text = "Well? Did it come to your hand, or did it run?" },
@@ -234,6 +236,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a warrior I'm glad to see! Feet apart and chin down, and come tell me what you've learned out there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand properly when you walk into my hall, and say what you want." },
     { id = "g_default", text = "Feet apart, chin down. That's how you walk into my hall." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "There's a warrior. Come to learn something, or come to show off?" },
     { id = "g_bulwark", tags = { "news" }, when = { questActive = TODO_QUEST("The Skybreaker Bulwark") }, text = "You know what I asked of you. Don't make me ask twice." },
@@ -420,6 +424,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, good! Come, I've been waiting for someone with steady hands, and yours are the steadiest I know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Please keep your hands off the construct; I've only just set it right again." },
     { id = "g_default", text = "<Riaani doesn't look up from the open panel of the wind construct.>" },
     { id = "g_again", when = { metBefore = true }, text = "Oh, it's you. Hold this, would you? No, the other end." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order. Please keep your hands off the construct." },
@@ -607,6 +613,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it. Sit, if you like; I'm still not getting up, but I'll talk all you want." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in no shape for company, so say what you need and let a wounded man rest." },
     { id = "g_default", text = "<Alvarion winces as he turns his head toward you, bandages showing under his shirt.>" },
     { id = "g_again", when = { metBefore = true }, text = "You again, and no, I'm not getting up." },
     { id = "g_news", tags = { "news" }, when = { questActive = TODO_QUEST("Deliver the News") }, text = "You've come from the orchard? From Aamelia? Tell me, quickly." },

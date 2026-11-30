@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again! You're always welcome on this island, and I mean that more than I usually mean anything." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business, and keep it short; the naga don't wait for pleasantries." },
     { id = "o_tyr_admire", when = { gossip = { topic = "tyrande", stance = "admire" } }, text = "The General says you spoke well of the High Priestess. That will earn you some patience from me, and I have very little to spare." },
     { id = "g_default", text = "State your business. The naga don't stop for pleasantries, so neither do I, and my boots have been full of seawater since dawn." },
     { id = "g_scales", when = { questActive = TODO_QUEST("Against the Hatecrest") }, text = "Bring me ten Hatecrest scales, in good condition. You know where the naga are." },
@@ -305,6 +307,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah! You've come back, and I've so much to tell you. Mind the books and come in, please." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I'm rather busy with my work, I'm afraid, so I hope you'll forgive me if I don't stop for long." },
     { id = "o_horde_war", when = { gossip = { topic = "horde", stance = "war" } }, text = "My husband says you'd drive the Horde out of Feralas. Please don't say so in front of him again, because he's already fighting one war and sleeping too little for it." },
     { id = "g_default", text = "Ishnu-alah! Yes, may I help you? Forgive the books; they multiply when I'm not looking, like moonmoths." },
     { id = "g_relic", when = { questDone = TODO_QUEST("Delivering the Relic") }, text = "Still working on that relic of yours, I'm afraid. It's being very stubborn, much like the man who sent it." },

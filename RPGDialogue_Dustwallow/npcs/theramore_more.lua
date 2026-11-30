@@ -222,6 +222,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite supplier, back again! Come and smell the pot, because it's the best batch I've made all season." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the pot, and mind your elbows, because I've a stew to finish and no room for clumsiness." },
     { id = "g_pot", text = "Mind the pot, it's hot and it's precious. That's a week of tortoise hunting simmering in there." },
     { id = "g_back", when = { metBefore = true }, text = "There's my favorite supplier, or one of them, anyway, since the list is short!" },
   },
@@ -461,6 +463,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and in one piece, which I always find the most pleasant way to see a patient. Come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Wash your hands, keep your voice down, and don't get in the way of the wounded." },
     { id = "g_tent", text = "Wash your hands if you're coming in, and keep your voice level. Wounded men listen to tone before they listen to words." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again, and I hope you've washed your hands." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I spent the Second War stitching up men the Horde's warlocks had burned to the bone. Forgive me if my hands aren't steady around you." },

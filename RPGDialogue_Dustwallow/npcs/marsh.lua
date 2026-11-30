@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Tabetha, a reclusive mage living in the southern marshes of Dustwallow.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, you've found your way back! Wipe your boots and sit, and I'll put the kettle back on for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Wipe your boots and mind the kettle, and please don't touch anything that's bubbling." },
     { id = "g_journey", when = { questActive = TODO_QUEST("Journey to the Marsh") }, text = "Hush, please, I'm halfway through something delicate, so stand on the mat and don't breathe on the kettle for a moment." },
     { id = "g_main", text = "Come in, come in, and wipe your boots, though in this marsh I suppose there's little point, and mind the frog in the kettle, he's a guest." },
     { id = "g_back", when = { metBefore = true }, text = "You found your way back through the mire! Most people don't bother twice, so you'd better come in and have some tea." },
@@ -331,6 +333,8 @@ P:NPC {
     third = "{name} met \"Swamp Eye\" Jarl at his house in the Dustwallow marsh.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and I'm glad of it! Come in, come in, and I'll tell you who's been sneakin' through my swamp lately." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've got my eye on you, same as I've got it on everybody who comes pokin' round my swamp." },
     { id = "g_main", text = "Hold there! Who're you and what d'you want in my swamp?" },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Fine, come on in, I suppose." },
   },
@@ -530,6 +534,8 @@ P:NPC {
     third = "{name} met Ogron, a peaceful ogre in the Dustwallow marsh.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back! Ogron so happy, so very happy, and Ogron not even scared you will hit him." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You come back. Ogron not sure you like Ogron, so Ogron will stand over here, and you talk." },
     { id = "g_main", text = "Ogron say hello, and you not run away, so that good, very good!" },
     { id = "g_back", when = { metBefore = true }, text = "You come back, and that make Ogron happy, very happy!" },
   },
@@ -718,6 +724,8 @@ P:NPC {
     third = "{name} met Private Hendel at Sentry Point in Dustwallow Marsh.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. It's a lonely watch out here, and a friendly face makes it a good deal shorter." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pass on through if you must, but I'll be watching you all the way down the road." },
     { id = "g_main", text = "Halt, traveler. State your business at Sentry Point." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Fine, pass on through, but keep your nose clean." },
   },
@@ -889,6 +897,8 @@ P:NPC {
     third = "{name} met Overlord Mok'Morokk, the ogre leader of Brackenwall Village in Dustwallow Marsh.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Mok'Morokk! Good, good, you are a good small boss, and Mok'Morokk tells everybody so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mok'Morokk is very busy being overlord, so you talk quick and you don't point." },
     { id = "g_pj_orc", when = { prejudiced = true }, text = "Another orc come to tell Mok'Morokk what to do. Orcs always little bosses, always pointing, and they think ogres not see them laugh behind their hands, but Mok'Morokk see everything." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "You! You the orc who never laugh at Mok'Morokk. Mok'Morokk tell the Stonemaul you a good small boss, and they say Mok'Morokk must be sick, but Mok'Morokk say it anyway." },
     { id = "o_drag_fear", when = { opinion = { black_dragonflight = "fear" } }, text = "Tharg say you think the dragons too strong to fight. Mok'Morokk agree! See, you smart, not like that old ogre." },
@@ -1120,6 +1130,8 @@ P:NPC {
     third = "{name} met Draz'Zilb, the ogre mage advisor at Brackenwall Village.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, friend, and Brackenwall is better for it. Come, we may speak freely while the overlord sleeps." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Speak softly and briefly, stranger, for I have my own work and the overlord has ears." },
     { id = "g_main", text = "Well met, stranger, but speak softly, for the overlord does not like competition." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have returned. Brackenwall still has need of capable hands." },
   },

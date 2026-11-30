@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you have proven yourself useful, mortal. That is more than I can say for most who come here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Do not waste my time, mortal, for the Spire's lords will not wait for either of us." },
     { id = "g_default", text = "You walk these halls as if you belong here, mortal. You do not, and neither do I, so let us be useful to each other." },
     { id = "g_seal", when = { questActive = TODO_QUEST("Seal of Ascension") }, text = "Have you the gemstones of the Spire's lords? Each one brings the seal closer, and the seal brings you to the throne of a dragon." },
   },
@@ -193,6 +195,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My rescuer, back again! I've washed my hair six times since, and I'm still finding Beast in it, but I'm ever so glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm grateful, truly, but I've had a very trying time and I'd rather not be crowded." },
     { id = "g_default", text = "Air! Glorious, smoky, dragon-tainted air! You've no idea how good this mountain smells after the inside of that thing." },
     { id = "g_back", when = { metBefore = true }, text = "My rescuer again! I'm still picking bits of Beast out of my hair, but I'm ever so grateful." },
   },

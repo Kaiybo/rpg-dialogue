@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, my old friend! Have you come to walk me out? I always enjoy our little strolls, you know." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hello again. Are you the new shift? No? Well, I'm busy, so do mind the green puddles." },
     { id = "g_default", text = "Oh, hello! Are you the new shift? Nobody's been by in ages, and the coffee pot's gone all green." },
     { id = "g_mess", when = { questActive = TODO_QUEST("A Fine Mess") }, text = "Scooty sent you? Splendid! I've been meaning to go up and see him, only the stairs keep moving around." },
   },
@@ -158,6 +160,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and thank goodness! I know exactly how many people I trust with the workshop, and you're one of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Quick, if you're going to help, then help, and if not, please stay out of the way." },
     { id = "g_default", text = "Oh, thank goodness, people who aren't troggs! Quick, I need help, and I need it now." },
   },
 
@@ -432,7 +436,10 @@ P:NPC {
 P:NPC {
   key = "dg_holdout_medic", id = 6392, name = "Holdout Medic", role = "soldier", tier = "service",
   temper = { "frazzled", "kind" }, values = { "duty" },
-  greetings = { { id = "g_default", text = "Are you hurt? Irradiated? Both? Hold still and let me have a look at you." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and not a scratch on you! That's the best news I've had all shift, and I mean that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hold still and let me check you, and then please let me get back to my patients." },
+    { id = "g_default", text = "Are you hurt? Irradiated? Both? Hold still and let me have a look at you." } },
   start = "hello",
   nodes = {
     x6_stubborn = {
@@ -581,7 +588,10 @@ P:NPC {
 P:NPC {
   key = "dg_holdout_technician", id = 6407, name = "Holdout Technician", role = "soldier", tier = "service",
   temper = { "busy", "precise" }, values = { "craft", "duty" },
-  greetings = { { id = "g_default", text = "Careful where you step, that cable carries enough current to curl your eyebrows permanently." } },
+  greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and very welcome! You stepped over the cable last time, which puts you in the top two percent of visitors." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful where you step, and please don't touch anything with a cable coming out of it." },
+    { id = "g_default", text = "Careful where you step, that cable carries enough current to curl your eyebrows permanently." } },
   start = "hello",
   nodes = {
     x6_cables = {

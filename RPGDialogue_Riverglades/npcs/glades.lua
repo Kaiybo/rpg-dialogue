@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Is that you again? Good, I know your voice now, and I'm glad to hear it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Who's there? Oh, it's you. Speak up, and be quick about it." },
     { id = "g_default", text = "Who's there? Speak up; my eyes aren't what they were an hour ago." },
   },
 
@@ -182,6 +184,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite helper's back, chum! The future's lookin' bright, and it looks even brighter with you in it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The future's still takin' investors, chum, but I ain't takin' chatter today." },
     { id = "g_default", text = "Hey, chum! You look like somebody who appreciates the future, and the future's takin' investors right now." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite investor's back! Well, my favourite helper, chum, since you haven't actually invested yet, but the door's open." },
   },
@@ -358,6 +362,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite contender, kid! Still pretty, still breathin', and still worth a small fortune to me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, kid. The crowd ain't askin' for you, so unless you're here to fight, step aside." },
     { id = "g_default", text = "Step right up, step right up, kid! Let me get a look at you, front and side, because the crowd's gonna want both." },
     { id = "g_back", when = { metBefore = true }, text = "There's my contender! Still breathin', still pretty, still worth money, and that's all I ask, kid." },
   },

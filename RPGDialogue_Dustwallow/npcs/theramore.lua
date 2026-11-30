@@ -890,6 +890,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and just in time! Lady Proudmoore will be glad to hear it, and so am I, frankly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm very busy, so please be quick, and please don't touch anything on the bench." },
     { id = "g_tower", text = "Quickly, please. There's too much to do and not enough day to do it in." },
   },
 
@@ -1232,6 +1234,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. I don't say that to many people who come off the boat, so take it as a compliment." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm still looking twice at you, and I'll keep doing it until I've a reason not to." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Off the Menethil boat, are you? Then you'll forgive me if I look twice. The last few humans who came over from the east were Kul Tiran, and some of them still think the Admiral was right." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "vimes_hu_soft" }, priority = 10,
@@ -1638,6 +1642,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, are you? I've filed you under friends of the Guard, and I don't file just anybody there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have a file on you, and I'm afraid it isn't the complimentary one, so state your business." },
     { id = "o_horde_tol", when = { gossip = { topic = "horde", stance = "tolerate" } }, text = "Captain Vimes noted that you'd judge the Horde by the peace they've kept. I've added it to your file, which I'd remind you is not a punishment." },
     { id = "g_records", text = "Name, unit, business? Sorry, that's habit; I keep the Guard's records, and everyone's a form to me." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, are you? I'd file you as returned if there were a form for it, and I'm half tempted to write one." },

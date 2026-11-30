@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back to da witch doctor! Da jars be happy, mon, and so be I, so come in and sit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you again. Mind da jars, mon, and don't touch nothin', because some of dem bite." },
     { id = "g_default", text = "Ah, you come to see da witch doctor. Mind da jars, mon, some of dem are still awake, and one of dem owe me money." },
     { id = "g_vessel", when = { questActive = TODO_QUEST("Testing the Vessel") }, text = "Shrink dem before da spirit run off, mon, or you be catchin' nothin' but a grudge." },
     { id = "g_done", when = { questDone = TODO_QUEST("Weapons of Spirit") }, text = "How dat weapon sit in your hand, mon? It remember every beast you caught for it." },

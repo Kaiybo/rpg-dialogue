@@ -232,6 +232,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I find I am glad of it. You waste less of my time than most, mortal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Do not stand gawking, mortal, for the qiraji do not wait for idle talk." },
     { id = "g_default", text = "Do not stand gawking, mortal. Every moment you waste is one the qiraji use." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good. I prefer allies who keep returning to ones who must be mourned." },
   },
@@ -404,6 +406,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend of the Brood. You are always welcome here, and I am glad to see you safe." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Brood keeps its word to all its allies, but I confess my warmth is reserved for the steadier ones." },
     { id = "g_default", text = "Welcome, friend of the Brood. Rest a moment. The temple will still be here, I promise you that." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. The Brood remembers its friends, and you are becoming one." },
   },

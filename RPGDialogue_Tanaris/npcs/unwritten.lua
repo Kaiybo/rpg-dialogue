@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Anachronos, heir of Nozdormu, at the Caverns of Time.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, champion, and the sands are glad of it. Few mortals walk so steadily through the hours given them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the caverns. Time judges all things in the end, mortal, and I have not yet finished judging you." },
     { id = "g_default", text = "Ah, you have arrived. You are neither early nor late, which is more than most mortals manage." },
     { id = "g_brood", when = { reputation = { faction = "Brood of Nozdormu", min = "friendly" } }, text = "Champion. The sands have spoken of you, and for once they spoke kindly." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome. Your people measure time in gears and springs. Mine measure it in what must not be changed." },
@@ -154,6 +156,8 @@ P:NPC {
     third = "{name} met Andi Lynn, a gnome in Gadgetzan with a grudge against the Dunemaul ogres.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I crossed another line off my tally this morning, and I'd bet a silver you had something to do with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here to work, the Dunemaul are still out there, and if you're not, I'm busy." },
     { id = "g_default", text = "You look like someone who can swing something heavy, and I have just the place for you to swing it. Have you heard of the Dunemaul?" },
     { id = "g_done", when = { questDone = TODO_QUEST("The Dunemaul Compound") }, text = "You took the fight to the Dunemaul, and the road's been quieter for it. I crossed three lines off my tally!" },
     { id = "yg_0", when = { race = "Dwarf" }, text = "A dwarf! Good, you've got the shoulders for ogre work. Gnomes have the brains, dwarves have the shoulders." },
@@ -414,6 +418,8 @@ P:NPC {
     third = "{name} met Meridith the Mermaiden, a lovesick naga off the coast of Tanaris.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you've come back! Did you bring a message from him? Sit by the water, and I'll sing you the newest song." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I was singing, and you interrupted, and I don't think I want to finish it now." },
     { id = "g_default", text = "Oh! A visitor from the land. Did he send you? Please say he sent you." },
     { id = "g_song", when = { questDone = TODO_QUEST("Love Song for Narain") }, text = "Did he like the song? Don't tell me if he didn't. I'll sing another one anyway." },
     { id = "yg_0", when = { race = "NightElf" }, text = "An elf! My mother used to tell stories of elves. She said we were cousins, once, before the sea. I like that idea." },
@@ -976,6 +982,8 @@ P:NPC {
     third = "{name} paid respects to Elder Ragetotem in Tanaris during the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk across the sand to me once more, and I am glad. The ancestors smile on those who return, child." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. The ancestors are patient, and so am I, but I remember your last visit all the same." },
     { id = "g_default", text = "Welcome, traveller. The sand is hot and the ancestors are near, so we will both bear it together." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ragetotem the Elder") }, text = "You honoured me already. The desert remembers footprints a short while, but the ancestors remember longer." },
     { id = "yg_0", when = { race = "Troll" }, text = "Darkspear. Your people came to Kalimdor with nothing, as mine once wandered with nothing. Sit with me a moment." },
@@ -1150,6 +1158,8 @@ P:NPC {
     third = "{name} met Prospector Gunstan of the Explorers' League in the Valley of the Watchers.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, I'll be, ye've come back! Come in out o' the sun, {g:lad|lass}, an' let me tell ye what I found in the sand." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The gates are still shut an' I'm still busy, so tell me what ye want an' let me get back tae work." },
     { id = "g_default", text = "Well, I'll be! A visitor, out here in the Valley of the Watchers! Come in out o' the sun, {g:lad|lass}." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I'm still here, and the gates are still shut, if ye were wonderin'." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Easy now, I'm just a dwarf with a pick an' a notebook. Nothin' here worth fightin' over." },
@@ -1318,6 +1328,8 @@ P:NPC {
     third = "{name} met Rumsen Fizzlebrack, who sells forgiveness on the Cartel's behalf outside Gadgetzan.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer's back, pal! Whatever ya need, Rumsen's got it, and for you I'll even round the fees down." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya still owe the Cartel a favour or two, pal, and the interest on that's been climbin'." },
     { id = "g_default", text = "Hey there, pal! Somebody upset the bruisers, did they? Don't worry, Rumsen fixes everything, for a reasonable fee." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite repeat customer! Still owe the Cartel a favour or two? Let's talk." },
     { id = "yg_0", when = { race = "Goblin" }, text = "A fellow goblin! You know how the Cartel works, pal. Let's skip the speech and get to the discount." },

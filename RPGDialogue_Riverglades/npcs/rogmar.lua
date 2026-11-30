@@ -482,6 +482,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece, so I was right about you. Sit, if you like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand still a moment. I want to see if you've changed since you last annoyed me." },
     { id = "g_default", text = "Stand still a moment, so I can see what you are." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, so I estimated you correctly." },
   },
@@ -692,6 +694,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, {g:boss-mon|boss-lady}, ya back! Come sit with ol' Tan'jani, mon, and tell me all ya been up to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you again. Ol' Tan'jani be busy, mon, so you make it quick and keep ya hands where I see dem." },
     { id = "g_default", text = "'Ey, {g:boss-mon|boss-lady}, ya come to see ol' Tan'jani?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Ya still got all ya fingers, I see." },
   },
@@ -891,6 +895,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the fire's still hot. Come stand by it; I don't offer that to many." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've iron on the fire and no patience to spare, so out with it." },
     { id = "g_default", text = "Mind the sparks. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. The fire's still hot, so talk." },
   },

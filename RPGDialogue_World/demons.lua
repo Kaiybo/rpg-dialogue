@@ -548,6 +548,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to play! Oh, you're my favourite chaser, you know, because you never give up." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again! You're very boring and very slow, and I've no wish to play with you today." },
     { id = "g_default", text = "Oh, look at you, all puffed up and ready for a fight! If it's the key you want, you'll have to run for it, and I'm much faster than you." },
     { id = "g_quest", when = { questActive = { TODO_QUEST("Pusillin and the Elder Azj'Tordin"), TODO_QUEST("Pusillin The Thief") } },
       text = "Somebody sent you after the book, didn't they? Of course they did; everybody wants Pusillin's book, and nobody ever catches Pusillin." },
@@ -683,6 +685,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite jar-opener returns! Do come in, friend, and we'll get to work like old colleagues." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Do pay attention this time, would you? Duty here is complicated enough without distraction." },
     { id = "g_default", text = "Ah, fresh air, or what passes for it down here. Thank you for opening the jar, friend; it gets terribly stuffy inside." },
     { id = "g_scholo", when = { zone = "Scholomance" }, text = "Ah, a laboratory, and a dreadful one at that, all bones and bad smells. Let's get to work, shall we, before the necromancers notice us." },
     { id = "g_dm", when = { zone = "Dire Maul" }, text = "Freedom, however brief, is always sweet. Now, duty calls, and duty here is rather complicated, so do pay attention." },

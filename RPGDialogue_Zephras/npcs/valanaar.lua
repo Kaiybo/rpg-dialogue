@@ -21,6 +21,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. That's very kind of you, and the stool by the fire is yours, if you want it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds be with you. Forgive me, but I'm not in the mood for company today." },
     { id = "g_default", text = "Winds be with you. Forgive me; I wasn't expecting anyone to stop." },
     { id = "g_again", when = { metBefore = true }, text = "You came back. That's kind of you. The stool by the fire's still warm, if you want it." },
   },
@@ -228,6 +230,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, my friend! Sit, sit, you're the only one here who believes me about the forest, and my mug agrees." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hullo, it's you. You don't believe me about the forest, do you? Nobody does." },
     { id = "g_hic", text = "<He sways, peering at you.> Oh, hullo. Are you real? You look real." },
     { id = "g_again", when = { metBefore = true }, text = "You again! The only one in this inn who listens to me, aside from my mug." },
   },
@@ -570,6 +574,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds have blown you back to me! Come in, come in, I've a new crab recipe and I'm dying to share it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you're here to cook, wash your hands, and if you're not, I'm rather busy." },
     { id = "g_default", text = "The winds have blown you my way! Are you hungry, or here to learn?" },
     { id = "g_cook", when = { profession = { "Cooking" } }, text = "A fellow cook! I can smell the smoke on you, and I mean that as praise." },
   },

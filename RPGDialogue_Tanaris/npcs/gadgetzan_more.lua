@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite investor's back! Come in, friend, I've got a new spectral reveal machine that's practically begging for customers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're buying capacitors, friend, I've got paying customers to see to." },
     { id = "g_default", text = "Greetings, friend! Can I interest you in some ectoplasmic capacitors, or perhaps a nice omni-directional spectral assimilator?" },
     { id = "g_back", when = { metBefore = true }, text = "My favorite investor's back! Well, my favorite errand-runner, but in this town that's practically the same thing, pal." },
     { id = "g_ecto", when = { questActive = TODO_QUEST("Hunting for Ectoplasm") }, text = "Scorched ectoplasm from Silithus, frozen from Winterspring and stable from the Plaguelands, and don't forget to set the distiller down first, chum!" },
@@ -183,6 +185,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still with all your fingers! Good, pal, because you're one of the few customers I'd hate to lose." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Touch nothing, pal, and I mean nothing, because I've had enough trouble out of you already." },
     { id = "g_default", text = "Welcome to the Gizmorium, pal. Touch nothing that's ticking, and if it's not ticking, still don't touch it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Still got all your fingers? Good, keep it that way, it's bad for business when customers lose 'em in my shop." },
     { id = "g_booster", when = { questActive = TODO_QUEST("Safety First") }, text = "That's Razzeric the racer's booster in your bag, isn't it? Hand it over carefully, pal, like it's an egg made of fire." },
@@ -356,6 +360,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, you're back, and I'd bet ya brought thorium! Come on, come on, let's make somethin' worth the trouble." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ya ain't got thorium, I ain't got time, so either show me the bars or move along." },
     { id = "g_default", text = "Aright, what d'ya want? If it ain't thorium, I ain't buyin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back fer more punishment, eh? I got plans, ya got bars, let's not waste each other's day." },
     { id = "g_away", when = { away = 30 }, text = "Gone {away}, and ya didn't bring me a single bar in all that time. Hmph." },
@@ -1436,6 +1442,8 @@ P:NPC {
     third = "{name} met Yorba Screwspigot at Steamwheedle Port, who seeks word of her brother Ribbly.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you again, pal! At least one person in this family's life turns out reliable, and I'm glad it's you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. If you're not here about Ribbly or money, pal, then I've got no time to waste on ya." },
     { id = "g_default", text = "You're not here about Ribbly, are ya? If he owes you money too, pal, get in line, and the line starts in Booty Bay." },
     { id = "g_2", when = { metBefore = true }, text = "You again! Any news? No? Then you're about as much use as my brother, though you smell better." },
     { id = "g_3", when = { questActive = TODO_QUEST("Yuka Screwspigot") }, text = "Why are ya still standing in Tanaris? My sister's at Flame Crest in the Burning Steppes, pal, and she ain't getting any more patient." },

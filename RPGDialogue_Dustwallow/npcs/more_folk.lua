@@ -18,6 +18,8 @@ P:NPC {
     third = "{name} met \"Stinky\" Ignatz, a nervous leaf-gatherer surrounded by raptors north of North Point Tower.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My rescuer, you came back! I still count all ten fingers every morning, and I think of you each time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you're back. I'm sorry, I'm still jumpy, and you're not doing much to settle my nerves, I'm afraid." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Stinky's Escape") } }, text = "Oh, thank goodness, something that doesn't want to eat me! Stay close, would you? The raptors keep circling." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I don't suppose you'd stand between me and the reeds again? They've got teeth in them, those reeds." },
     { id = "g_active", when = { questActive = TODO_QUEST("Stinky's Escape") }, text = "Ready when you are, and the sooner the better. Just don't let me out of your sight, and shout if anything moves." },
@@ -189,6 +191,8 @@ P:NPC {
     third = "{name} met Balos Jacken, the deserter lieutenant holed up at Lost Point.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm not even sorry to see you. Don't tell Vimes, mind; he'll think I've gone soft." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've cooperated, haven't I? So whatever Vimes wants now, he can come and ask me himself." },
     { id = "g_default", text = "Put that away, will you? I said we'd cooperate, and I meant it, more or less." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Vimes must have run out of errands for the rest of his lackeys." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Deserters") }, text = "Did Vimes send you? Couldn't do his dirty work himself, could he?" },
@@ -370,6 +374,8 @@ P:NPC {
     third = "{name} met Privateer Groy, an impatient reed dealer on the Theramore docks.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. You're the only one round here who brings me what I ask without a fuss." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've a client waiting and no patience to spare, so either you've brought me something or you're in my light." },
     { id = "g_default", text = "What? I've got better things to do than talk to the likes of you, so make it worth my while." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Unless you've got a bundle under your arm, I'm busy." },
     { id = "g_active", when = { questActive = TODO_QUEST("Akiris by the Bundle") }, text = "Bloads sent ya, did he? Well, whaddaya got for me?" },
@@ -1037,6 +1043,8 @@ P:NPC {
     third = "{name} met Guard Byron of Theramore, who worries over the innkeeper they call Smiling Jim.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, friend! It's good to see someone who remembers poor Jim, and remembers the rest of us too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Afternoon. Mind the planks, they're slick, and mind your manners, because I've had a long watch." },
     { id = "g_default", text = "Afternoon. Mind how you go on the planks, they're slick after the rain, and it's always after the rain." },
     { id = "g_2", when = { metBefore = true }, text = "Hello again. Still dry inside your boots, I hope? There's nothing else in Theramore that is." },
     { id = "g_3", when = { questActive = TODO_QUEST("They Call Him Smiling Jim") }, text = "Have you spoken to Clerk Lendry yet? He keeps the records, and he'll know more about poor Jim than I do." },
@@ -2628,6 +2636,8 @@ P:NPC {
     third = "{name} met Sully \"The Pickle\" McLeary, an SI:7 dwarf in Dustwallow Marsh on some business at Alcaz Prison he won't explain.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, friend! I'm still no' here, mind, but I'm glad tae see ye all the same." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you again. I've a job tae do an' you're standin' in the middle o' it, so be quick an' be quiet." },
     { id = "g_default", text = "Keep yer voice down, would ye? I'm no' here, officially, an' I'd like tae keep it that way." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again. Still no' here, mind, but I'll make an exception." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Keep walkin', and keep yer hands where I can see them, for I've a rifle an' nae patience." },
@@ -2789,6 +2799,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite repeat customer, back again! Pal, the outpost's practically a city with you on the books." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stakes and don't step on the future waterworks, pal, because I'm in no mood today." },
     { id = "g_default", text = "A customer, out here! Come in, pal, come in, and mind the stake with the red rag, because that's the future warehouse." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, friend? Good, good, repeat business is the backbone of any outpost, even one that's mostly tents." },
     { id = "g_goreclaw", when = { questActive = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "Is that raptor dead yet? No? Then go and make it dead, pal, because every day it lives costs me another engineer's worth of worry." },
@@ -2953,6 +2965,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back and still in one piece, pal! That's the best news I've had all week, and it didn't cost me a bandage." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Unless you're bleedin' or bringin' supplies, pal, I've got patients waiting." },
     { id = "g_default", text = "Unless you're bleeding, pal, give me a second, and if you are bleeding, give me two, because I'm out of the good bandages." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, still in one piece! That's the best news I've had all day, and it didn't cost me a single stitch." },
     { id = "g_active", when = { questActive = TODO_QUEST("Catch a Dragon by the Tail") }, text = "Any wyrmtail yet? I've got a fella here with a bite the size of my hat, so hurry it up, friend." },

@@ -1084,6 +1084,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds carry your name kindly around the Hold, {class}, and I am glad to hear it. Come, sit with me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The winds have told me of you, and I am not sure I like what they say, so speak plainly." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "The winds carry your name around the Hold now, and they carry it kindly. Come and sit by me." },
     { id = "g_default", text = "Welcome to Cenarion Hold, {class}. If you've come to lend a hand, I have several needing lent, and the Earth Mother knows I can't spare a single one." },
@@ -1376,6 +1378,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You climbed all these stairs again, and I'm glad of it. The guard salutes you, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a watch to keep and stairs that tire my knees, so say what you need." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Revered" } }, text = "The guard salutes you when you pass, have you noticed? The Hold does not forget who has bled for it." },
     { id = "g_default", text = "You climbed all these stairs to talk to me? Then talk, and I'll listen, as my people have listened through ten thousand years of night." },
@@ -1643,6 +1647,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, dear! Your usual corner's free, and I've kept the bed away from the wind aired just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. There's a bed if you need one, though I'm afraid it's not the one away from the wind." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Honored" } }, text = "A friend of the Hold always gets the bed away from the wind. I have kept it aired for you." },
     { id = "o_fan_distrust", when = { gossip = { topic = "fandral", stance = "distrust" } }, text = "The Commander mentioned you've no great love for the Arch Druid. Hush now, the sand has ears in a place like this, and some of them are Darnassian." },
@@ -1921,6 +1927,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, pal! Noggle's sleepin' like a baby, so you're still my favourite customer by a mile." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Noggle's still breathin', no thanks to you, pal, so what are ya after this time?" },
     { id = "g_default", text = "Beetix Ficklespragg, at your service, pal, and if you've got a strong stomach, I've got work that pays. It's mostly venom sacs, so don't wear your good gloves, because I don't cover laundry." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's you, pal! Noggle's still breathing, so you're still my favourite customer." },
     { id = "g_saved", when = { questDone = TODO_QUEST("Noggle's Last Hope") }, text = "Look at him, sleeping like a baby, pal. A baby who owes me a fortune in antidotes, but still." },

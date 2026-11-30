@@ -1253,6 +1253,8 @@ P:NPC {
     third = "{name} faced Emberstrife, the black drake of the Wyrmbog.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to my den, mortal, and you still have not bored me. Few of your kind can claim as much, so speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come crawling back to my den. My patience is short and my appetite is not, mortal, so choose your words well." },
     { id = "g_default", text = "Another small thing walks into my den on two legs. Speak quickly, mortal, while I am still curious." },
     { id = "g_disguise", when = { questActive = TODO_QUEST("Emberstrife") }, text = "You smell of dragonspawn, and badly. Do you think you are the first to wear a borrowed shape before me?" },
   },

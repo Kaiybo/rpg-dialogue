@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite pterrordax hunter! Come look at the flyer, pal, it's almost ready to crash spectacularly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, pal, don't touch the flyer, don't touch my tools, and definitely don't touch my nerves." },
     { id = "g_hu_human", when = { race = "Human" }, priority = 5,
       text = "Whoa, whoa, a human! Don't touch the flyer, pal, don't even look at it too hard, because the last human who touched it called it quaint." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "shizzle_human_soft" }, priority = 10,

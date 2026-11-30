@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Hol'anyee Marshal, co-leader of the Marshal Expedition at Marshal's Refuge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You made it back, and in one piece! Come sit by the fire, and let me look you over before you head out again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand still a moment and let me check you for wounds, and then you can tell me what you want." },
     { id = "g_main", text = "Hold up there. Let me see if you're injured before you come any closer." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back, and in one piece. My brother's tent can't say the same, since a stegodon sat on it last night." },
   },
@@ -193,6 +195,8 @@ P:NPC {
     third = "{name} met Torwa Pathfinder, a tauren hunter in Un'Goro Crater.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, hunter. The trails have missed you, and so have I, and Lar'korwi has not stopped circling." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The Earth Mother walks here, and so do great beasts, and I am still deciding which you are." },
     { id = "g_main", text = "The Earth Mother walks here, stranger, and so do great beasts. Tread carefully." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back, hunter. The trails have missed you." },
   },
@@ -455,6 +459,8 @@ P:NPC {
     third = "{name} met Muigin, a botanist at Marshal's Refuge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! The sprouts have grown so much, and I think they remember you, so come and see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Please mind the sprouts and keep your feet on the path, if you would." },
     { id = "g_main", text = "Oh! Mind the sprouts, please, they're very delicate." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! The sprouts are growing nicely, thank you for asking." },
   },
@@ -626,6 +632,8 @@ P:NPC {
     third = "{name} met Ringo, a lost member of the Marshal Expedition in Un'Goro Crater.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my old rescuer, buddy! I'd buy ya a drink if I had any coin left after all that canteen money." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look, buddy, I'm grateful and all, but I'm tired, and you ain't makin' this any easier." },
     { id = "g_main", text = "Oh, thank the Cartel, a person! I thought I'd never see another face, buddy, let alone one that might have a canteen." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, buddy! I wasn't sure you would, and I'd have bet against it, which shows what I know." },
   },

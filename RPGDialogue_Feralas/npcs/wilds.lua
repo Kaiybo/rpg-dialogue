@@ -10,6 +10,8 @@ P:NPC {
     third = "{name} met Gregan Brewspewer, a dwarven brewer camped in the wilds of Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {g:lad|lass}! Come in, come in, an' let me tell ye about the batch I've got brewin', for it's a beauty." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the mash, an' mind yer manners, for I've no time for folk who don't appreciate a good brew." },
     { id = "g_main", text = "Well met, well met! Sit a moment, if ye can stand the smell of the mash." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, {g:lad|lass}? Ye've a nose for a good brew, I'll give ye that." },
   },
@@ -197,6 +199,8 @@ P:NPC {
     third = "{name} met Zorbin Fandazzle, a goblin on the Forgotten Coast of Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite adventurer's back, boss! Come on, come on, I've got jobs, I've got coin, and I've got nothin' but time for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, boss. Look, if you're here for work, we'll talk numbers, but I'm watchin' my wallet." },
     { id = "g_main", text = "Customer! Or contractor! I'm not picky, boss, come on over and let's talk numbers." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite adventurer's back! Got another job, boss, if you've got the nerve and I've got the coin." },
   },
@@ -371,6 +375,8 @@ P:NPC {
     third = "{name} met Kindal Moonweaver, a night elf protector of the wild creatures of Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune guide you, friend! You've come back to us, and the forest is gladder for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The forest listens, and so do I, so mind your words around these trees." },
     { id = "g_main", text = "Hush, friend. The forest listens, as it has since the days of the Ancients, and so do the Grimtotem." },
     { id = "g_back", when = { metBefore = true }, text = "Elune guide you. You've returned, and I'm glad of it." },
   },
@@ -566,6 +572,8 @@ P:NPC {
     third = "{name} met Angelas Moonbreeze at Feathermoon Stronghold in Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Feathermoon, friend. Elune has kept you well, and I am glad to see it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to Feathermoon. The Sentinels are watching, and I am watching too, so say what you came to say." },
     { id = "g_main", text = "Ishnu-alah, traveller. Feathermoon welcomes those who come in peace." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back to Feathermoon. Elune has kept you, I see." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The satyrs of Eldre'Thalas began exactly where you stand now. Do not expect courtesy from me." },
@@ -773,6 +781,8 @@ P:NPC {
     third = "{name} met Hadoken Swiftstrider, a tauren hunter at Camp Mojache in Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, friend, and the fire burns brighter for it. Come, sit close, and let the rain pass us by." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are back. My trust is earned by blades, not by words, and you have not earned much of it yet." },
     { id = "g_main", text = "The Earth Mother walks with you, stranger. Come, sit near the fire; the rain will not reach you here." },
     { id = "g_back", when = { metBefore = true }, text = "You are back. The winds told me you would be." },
   },
