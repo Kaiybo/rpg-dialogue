@@ -216,6 +216,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I'm listening, and the marsh isn't." },
       },
       choices = {
+        { text = "What do you make of Mok'Morokk?", next = "kr_mok" },
         { text = "Do the Grimtotem shame the Earth Mother, Krog?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why do you care about a human inn?", next = "why" },
         { text = "I know little enough about this burning.", next = "inn" },
@@ -239,6 +240,54 @@ P:NPC {
         { text = "Would Theramore's humans trust a Forsaken paladin, Krog?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "You'd keep the spies quiet, Krog? They were spying on us.", next = "dd_spies", when = { questDone = TODO_QUEST("Theramore Spies") } },
         { text = "Blame it on the humans and save us the trouble.", next = "END", reply = "Then the war will save us the trouble of living, too. Get out of my camp until you're ready to do the job properly.", fx = { affinity = -1, align = { honor = -1 } } },
+      },
+    },
+    kr_mok = {
+      lines = {
+        { id = "krm_default", narr = "Krog glances toward the ogre's hut and lowers his voice.", text = "He was chief of the Stonemaul until the black dragon drove them out of their own land. Now he sits in our village, eats our grain, and tells my grunts he could rule this swamp better than the Warchief. I have heard it. So has he, that I have heard it." },
+      },
+      choices = {
+        { text = "Why let him stay?", next = "kr_mok_stay" },
+        { text = "Is he dangerous?", next = "kr_mok_danger" },
+        { text = "A chief who lost his clan has no claim. Send him off.", next = "kr_mok_off", fx = { align = { honor = -1 } } },
+        { text = "He lost everything. Give him a chance to earn respect.", next = "kr_mok_chance", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    kr_mok_stay = {
+      lines = {
+        { id = "krms_default", text = "Because the Stonemaul who survived follow him, and the Horde needs every axe in this marsh with Theramore across the water. An ogre at your back is better than an ogre in the reeds. Most days." },
+      },
+      choices = {
+        { text = "Most days?", next = "BACK", reply = "On the other days I sleep with my axe. Go on, now.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    kr_mok_danger = {
+      lines = {
+        { id = "krmd_default", text = "Only to himself, and to anyone fool enough to lend him coin. He is proud and he is bitter, but he is not stupid. He knows the Horde is the only roof he has left." },
+      },
+      choices = {
+        { text = "Pride and bitterness make a poor mix.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    kr_mok_off = {
+      lines = {
+        { id = "krmo_default", narr = "He shakes his head slowly.", text = "Thrall was a slave with no clan at all when the Frostwolves took him in. I will not turn away a chief who lost his. That is not the Horde I serve, whatever the old Horde would have done." },
+      },
+      choices = {
+        { text = "Fair point, Krog.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kr_mok_chance = {
+      lines = {
+        { id = "krmc_default", text = "That is what I am giving him. Every day he does not stir up trouble is a day he earns a little more. If he ever leads the Stonemaul against the black dragon's brood, I will drink to him myself." },
+      },
+      choices = {
+        { text = "I'd like to see that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dd_spies = {

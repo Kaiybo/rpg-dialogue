@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Krog speaks of Mok'Morokk and the exiled Stonemaul ogres.
 - Andorgos speaks of what the dragons will do after Ahn'Qiraj.
 - Takata Steelblade explains why the Horde holds Ghost Walker Post.
 - Young King Anduin talks about his mother.
