@@ -203,6 +203,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. The Galak won't wait for us to finish talking, and the canyon has eyes of its own." },
       },
       choices = {
+        { text = "What is all that noise out on the salt flats?", next = "lh_flats" },
         { text = "You've seen braves fail Dorn's test, Longhorn?", next = "dd_faith", when = { questDone = TODO_QUEST("Test of Faith") } },
         { text = "Can the canyon floor recover from the Galak?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You built this post very high.", next = "high" },
@@ -223,6 +224,54 @@ P:NPC {
         { text = "Would a paladin be useful against the Galak, Cliffwatcher?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Amnennar the Coldbringer is destroyed, Cliffwatcher. The Downs are broken.", next = "xcl_rfd", when = { cleared = "Razorfen Downs", faction = "Horde" } },
         { text = "Earth Mother watch over you.", next = "END", fx = { affinity = 1 } },
+      },
+    },
+    lh_flats = {
+      lines = {
+        { id = "lhf_default", narr = "He sighs heavily, and his ears flick back as a distant explosion echoes off the mesas.", text = "The Mirage Raceway. Goblins and gnomes, racing their smoking carts across the Shimmering Flats from dawn to dusk, and blowing themselves up roughly every third lap. The noise frightens the kodo for miles, and my scouts cannot hear a centaur coming over it." },
+      },
+      choices = {
+        { text = "Why do you let them stay?", next = "lh_fl_stay" },
+        { text = "Have you ever watched a race?", next = "lh_fl_watch" },
+        { text = "They disturb the land. Drive them off.", next = "lh_fl_drive", fx = { align = { order = 1 } } },
+        { text = "Let them have their fun. The flats are empty anyway.", next = "lh_fl_fun", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    lh_fl_stay = {
+      lines = {
+        { id = "lhfs_default", text = "Because the flats were a dead lake long before they came, and nothing lives there but salt and heat. And because their mechanics will mend a broken lift for half the price of anyone in Orgrimmar. The Earth Mother forgive me, I am a practical bull." },
+      },
+      choices = {
+        { text = "Practical is good.", next = "BACK", reply = "Practical is necessary, up here. Good is a luxury.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    lh_fl_watch = {
+      lines = {
+        { id = "lhfw_default", text = "Once, from the cliff edge. A gnome in a cart shaped like a teapot beat a goblin in a cart shaped like a bigger teapot, and then both of them caught fire. I laughed so hard I nearly fell off the mesa. Do not tell my scouts." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lh_fl_drive = {
+      lines = {
+        { id = "lhfd_default", text = "Some of the elders say the same. But the flats are not ours to guard, and driving the goblins out would only bring the Venture Company in their place. Better a racetrack than a mine." },
+      },
+      choices = {
+        { text = "That's a fair point.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lh_fl_fun = {
+      lines = {
+        { id = "lhffu_default", narr = "He chuckles, deep in his chest.", text = "Spoken like someone who does not have to sleep up here. But you are right. A land that has lost its water may as well have some laughter. Even the loud, smoking kind." },
+      },
+      choices = {
+        { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     high = {
