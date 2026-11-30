@@ -300,7 +300,7 @@ P:NPC {
       },
       choices = {
         { text = "We strike once and it stays struck.", next = "BACK", reply = "So I have seen, on the gates of Orgrimmar. I concede the gates." },
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let's turn to something else.", next = "BACK" },
       },
     },
     hello = {

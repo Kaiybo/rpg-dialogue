@@ -262,18 +262,18 @@ P:NPC {
     },
     den = {
       lines = { { id = "d_default", text = "A hollow in the living rock where the druids of the Talon have gathered since before your grandsires' grandsires. Keeper Albagorm speaks for us there, and he has more patience with the young races than I have yet learned." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     cutting = {
       lines = { { id = "c_default", text = "The goblins of the Venture Company, who have stripped the Windshear Crag to bare stone and now look hungrily northward. They fell a tree that stood five hundred years to make a plank that will rot in ten." } },
       choices = {
         { text = "What will the keepers do about it?", next = "do_" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     do_ = {
       lines = { { id = "do_default", text = "What we are able, which is less than I would wish. We are few, and so we ask those who climb to this peak to carry our answer down to the Crag, and many have gone willingly." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     trust = {
       lines = { { id = "t_default", text = "I trust what a traveller does, and I have not yet seen what you will do. Many who came smiling to this mountain went away with its timber, and so I have learned to watch hands and pay little heed to faces." } },
@@ -284,7 +284,7 @@ P:NPC {
         { id = "yyleave_d", text = "Not in a hundred years. My father, Cenarius, gave this gate to my keeping, and I will keep it until the mountain falls or I do. The druids bring me news, and the wind brings me the rest." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     ybefore = {
@@ -292,7 +292,7 @@ P:NPC {
         { id = "yybefore_d", text = "Green to the peaks, with waterfalls in every valley and eagles above. The Charred Vale was a forest of red pines. Now it is ash, and the eagles fly higher, and they do not come down." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     ywar = {
@@ -310,7 +310,7 @@ P:NPC {
         { id = "yydruid_d", text = "Then you are welcome at the gate, and you may pass when the council allows. Tell them the Gatekeeper sends his greetings, and that the Venture camps have moved another league north." },
       },
       choices = {
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
   },

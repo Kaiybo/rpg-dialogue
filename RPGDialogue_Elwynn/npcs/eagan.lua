@@ -238,7 +238,7 @@ P:NPC {
     },
     druid = {
       lines = { { id = "d_default", text = "Depends on the coat. Don't look at me like that; you asked." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { trait = { witty = 1 }, affinity = 1 } } },
     },
   },
 

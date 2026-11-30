@@ -530,7 +530,7 @@ P:NPC {
     },
     darkspear = {
       lines = { { id = "d_default", text = "The Crossroads be a Horde town, not an orc town, mon. Tauren cook the food, orcs bark the orders, and trolls do the clever parts." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK" } },
     },
     xorcs = {
       lines = {

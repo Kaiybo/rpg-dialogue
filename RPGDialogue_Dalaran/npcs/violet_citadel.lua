@@ -762,7 +762,7 @@ P:NPC {
       lines = {
         { id = "xm2_default", text = "If I could tell you, I'd have heard it, wouldn't I? That was your first lesson, and it was cheaper than most." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     xhorde = {
       big = true,

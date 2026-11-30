@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "ancestors_answer_d", text = "In their way, yes. The fire burns brighter on some nights than others, and on those nights I feel them standing close behind me, and I know they have heard." } },
       choices = {
         { text = "Then they're listening tonight.", next = "BACK", reply = "Perhaps. The fire is bright, and you are here, which is a good sign." },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     heart = {

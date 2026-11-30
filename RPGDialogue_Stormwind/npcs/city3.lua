@@ -438,7 +438,7 @@ P:NPC {
     },
     friends_practice = {
       lines = { { id = "fp_default", text = "Tae you, maybe, but they'd call it practice. They call everythin' practice, losin' especially." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
     oldtown = {
       lines = { { id = "ot_default", text = "Oldest part o' the city. The orcs didnae burn it, so nobody rebuilt it, so nobody cleans it, but the best ale's here, an' the worst smell too." } },

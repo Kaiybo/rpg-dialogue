@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "That's how warlocks always start.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fair enough. I have another question.", next = "BACK", fx = { affinity = 1 } },
       },
     },
 

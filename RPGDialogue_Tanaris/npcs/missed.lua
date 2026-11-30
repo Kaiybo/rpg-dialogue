@@ -95,14 +95,14 @@ P:NPC {
       lines = { { id = "s_default", text = "The blade was meant to be more than it is, and what would finish it was put in the ground for safekeeping by someone who did not trust the living with it. I watched it buried, as I watch everything here, and nobody thought to hide it from a ghost." } },
       choices = {
         { text = "Where was it buried?", next = "where" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     where = {
       lines = { { id = "w_default", text = "In the graveyard at Gadgetzan there is one stone that does not sit like the rest, and nobody lies beneath it. Go to that gravestone, and look under it for what the sword is wanting." } },
       choices = {
         { text = "Why tell me, after keeping it so long?", next = "whytell" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     whytell = {
@@ -111,15 +111,15 @@ P:NPC {
     },
     seen = {
       lines = { { id = "se_default", text = "I do not know that I chose it. I think that when one has been dead as long as I have, one grows thin to living eyes, as an old path grows over, and only those who walk on the same side can still make it out." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     died = {
       lines = { { id = "d_default", text = "Thirst, and a wrong turning, and the pride that would not let me admit to either until it was too late. There was no town here then to walk towards, only the dunes and the trolls of Zul'Farrak, who gave no water to strangers." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     town = {
       lines = { { id = "t_default", text = "It is loud, and it sells water at a price that would have saved my life and emptied my purse. I do not grudge the goblins their walls, for I would have given a great deal to see a lamp on this horizon on my last night." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
   },
   topics = {

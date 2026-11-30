@@ -1388,7 +1388,7 @@ P:NPC {
       lines = {
         { id = "s2b_default", text = "Queen Azshara and her Highborne opened the way for the Burning Legion, and the Sisterhood and the druids drove them back. That's the short version, which is the only one I can say without yawning." },
       },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "queen_azshara" } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "queen_azshara" } } } },
     },
     training = {
       lines = {

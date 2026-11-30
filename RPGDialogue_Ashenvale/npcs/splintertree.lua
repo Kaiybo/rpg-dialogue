@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does it all go?", next = "lumber2" },
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     lumber2 = {

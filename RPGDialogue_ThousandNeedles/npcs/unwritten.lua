@@ -703,7 +703,7 @@ P:NPC {
       lines = { { id = "fwind_listen_d", text = "He listens the way the young listen to the old, which is to say politely and then as he pleases. I do not mind it, for he keeps the post well, and a leader who obeyed every wind would never stand still long enough to lead." } },
       choices = {
         { text = "Wise of you not to mind.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     fwind_climb = {

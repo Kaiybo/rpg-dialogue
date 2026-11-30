@@ -45,7 +45,7 @@ P:NPC {
         { id = "w3_pay_1", text = "He'll pay in motivation, I expect, and I'll be the one motivated. Still, I'd like to see him read it, because half the entries are signed \"Deathguard Dillinger\" and Dillinger can't write." },
       },
       choices = {
-        { text = "Ha. Something else.", next = "BACK" },
+        { text = "Ha! Let me ask you about something else.", next = "BACK" },
       },
     },
     prices = {

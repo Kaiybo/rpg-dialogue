@@ -191,7 +191,7 @@ P:NPC {
       lines = {
         { id = "l_default", text = "Ask Gryan. He's paying for that one, and you're not." },
       },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "Fair enough, then.", next = "BACK" } },
     },
     network = {
       big = true,

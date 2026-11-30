@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Tar from the internment camp at Durnholde, where the humans had me caulking their barges for nine years. It never washed off, so now I call it a badge." } },
       choices = {
         { text = "Do you hate the humans for it?", next = "hate" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     hate = {

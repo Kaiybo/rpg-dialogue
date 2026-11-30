@@ -422,7 +422,7 @@ P:NPC {
     },
     wiley = {
       lines = { { id = "wi_default", text = "I saved his neck once, and he's never forgiven me for it. Some men can't bear to owe a debt, even a kind one." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     watchers_truth = {
       lines = {
@@ -563,7 +563,7 @@ P:NPC {
     },
     noble_defend = {
       lines = { { id = "nd_default", text = "Some of my farmers still send the city a tithe. I'll believe in the ones who remember us when something comes back down that road." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "That's fair. Let's turn to something else.", next = "BACK" } },
     },
 
     solomon = {

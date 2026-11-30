@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "fail_harder_d", text = "Because the shaman now knows what failure feels like, and the fear of it sits in the heart like a stone. The elements test the heart before they test the hands, and a frightened heart is the hardest thing in the world to calm." } },
       choices = {
         { text = "Then I'll calm my heart first.", next = "BACK", reply = "That is the whole of the lesson, said in a breath." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     nowood = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "howlong_ungoro_d", text = "Because it grows things that won't grow anywhere else, Private, and the druids want to know why. They've got theories, and I've got dirt under my nails, and between us we're almost making progress." } },
       choices = {
         { text = "Almost is something.", next = "BACK", reply = "Almost is all I ever get. I'm used to it." },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     complain = {

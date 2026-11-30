@@ -375,7 +375,7 @@ P:NPC {
     },
     bazaar_more = {
       lines = { { id = "bm_default", text = "Know it? I've told them tae their faces, twice, an' once in writin'. They sent me a very polite letter about honest competition, so I used it tae light the forge." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     tram = {
       lines = { { id = "t_default", text = "The Deeprun Tram, right through the rock an' under the water, from here tae Ironforge in the time it takes tae eat a sandwich. The gnomes built it, an' I've ridden it a hundred times, an' I still hold on tight in the middle bit." } },

@@ -115,7 +115,7 @@ P:NPC {
         { id = "f_hunter", when = { class = "HUNTER" }, text = "Hunters forget food for their beasts, and then they wonder why the wolf looks at them sideways. Feed {pet} before you feed yourself, and you will both come home." },
         { id = "f_default", text = "They forget something to light a fire with. They remember the axe and the armor and three kinds of jerky, and then they sit in the dark in the Barrens and eat it cold." },
       },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     neighbours = {
       lines = { { id = "n_default", text = "Magenius sells his reagents under my roof, and the casters who come for him buy bread from me, so we get on. Borstan smokes meat down the way, and on a still day the whole Drag smells of his firepit, which is good for my trade in water." } },
@@ -290,7 +290,7 @@ P:NPC {
         { id = "m_mage", when = { class = "MAGE" }, text = "You would know better than I how the old orcs look at you. I say that a rune is a tool and the Horde needs every tool it has, and that our warlocks failed us because of what they bargained with, which is not your art." },
         { id = "m_default", text = "Some of the elders say all such magic led us to the demons, and they will not walk past my pots. I think the fault lay in what was bargained for, and a troll mage with a pouch of my runes has bargained with nobody." },
       },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     buys = {
       lines = { { id = "b_default", text = "The shaman, by weight, because every one of them carries an ankh against the worst day of their life. The mages buy little and often, and they always need it at once, as if a portal were a thing one decided on suddenly." } },
@@ -427,7 +427,7 @@ P:NPC {
     },
     night = {
       lines = { { id = "n_default", text = "A smith does not pull the blade early because the customer is impatient, and I will not either. Zamja up the street says I cook like an orc, and I tell her that is the kindest thing a troll has ever said to me." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     smoke = {
       lines = { { id = "s_default", text = "It does, and I have never paid a copper for a crier because of it. Asoran says it makes his customers thirsty, and the leatherworkers say it covers the smell of their vats, so the whole street comes out ahead." } },
@@ -557,7 +557,7 @@ P:NPC {
     },
     hurt = {
       lines = { { id = "hu_default", text = "Not since I began selling the leaded vials for anything that fumes. A young troll lost his eyebrows last season and was proud of it for a week, which tells you what sort of orcs and trolls take up this craft." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     warbelt = {
       lines = { { id = "wb_default", text = "A healing potion, warrior, and a second one behind it, because the first always goes sooner than you planned. Rage will carry you into a fight, but it will not stitch you closed once you are out of it." } },
@@ -701,7 +701,7 @@ P:NPC {
     },
     father = {
       lines = { { id = "f_default", text = "He said nothing for a month. Then I put a rune on his hammer and it has not chipped since, so now he tells the whole Valley of Honor that his son is an enchanter, as if it had been his idea." } },
-      choices = { { text = "Another matter.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK", fx = { affinity = 1 } } },
     },
     godan = {
       lines = { { id = "g_default2", text = "He is patient with my questions and has no patience at all with a crooked rune. He makes me draw each one a hundred times in sand before I am allowed near a weapon, and I am on my fourth rune now." } },
@@ -829,7 +829,7 @@ P:NPC {
     },
     self = {
       lines = { { id = "s_default", text = "I can draw a rune that holds, and I prefer to count. Somebody in an enchanter's shop has to know what things cost, and it is never the enchanter." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     jhag = {
       lines = { { id = "j_default", text = "He talks too much and he wastes vellum, and his runes are straighter every week. Do not tell him I said the last part, because he is hard enough to quiet as it is." } },

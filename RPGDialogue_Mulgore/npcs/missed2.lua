@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "strange_help_d", text = "He has, and I told him what I tell everyone, that I would watch. I have seen two young trolls pass through in the last moon, and I told him both times, though by then they had already gone on toward Thunder Bluff." } },
       choices = {
         { text = "That's kind of you.", next = "BACK", reply = "It costs me nothing but attention, and attention is all I have to give from this seat." },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     kauth = {
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "kauth_leave_d", text = "To walk the village at dawn, and to go up the lift to Thunder Bluff when the elders call the tribes together, though my knees argue with me about it. Otherwise I am here, and the village comes to me, which saves my knees a great deal." } },
       choices = {
         { text = "The village comes to you. I like that.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     orcs_through = {

@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "px_default", text = "Paxton's my usual buyer, and a decent man, but I've walls to raise. If Northshire wants Rethban ore this month, Northshire can dig it." } },
       choices = {
         { text = "Where would I dig?", next = "rethban" },
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let me ask you something else.", next = "BACK" },
       },
     },
     rethban = {

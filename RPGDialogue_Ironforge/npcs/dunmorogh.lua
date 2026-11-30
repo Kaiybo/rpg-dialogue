@@ -915,7 +915,7 @@ P:NPC {
         { id = "ha_default", text = "I was sensible enough to stay out. There's a difference, an' it's mostly whether ye come back, so go in yerself, if ye doubt me." },
       },
       choices = {
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "That's fair.", next = "BACK", fx = { affinity = 1 } },
         { text = "I will.", next = "BACK", fx = { trait = { brave = 1 } } },
       },
     },

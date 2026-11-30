@@ -2615,7 +2615,7 @@ P:NPC {
     drinks = {
       lines = { { id = "d_default", text = "Behind a bar, a man can watch the whole room and nobody wonders why. A man in a corner, people wonder. I don't like being wondered about." } },
       choices = {
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1 } },
         { text = "So who are you watching for?", next = "room" },
       },
     },

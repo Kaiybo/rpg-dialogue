@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "grow_wind_d", text = "It is, but a fair one. It tells you plainly what can survive and what can't, and the things that survive up here are stronger than anything that grows in the sheltered valleys below." } },
       choices = {
         { text = "Strength through hardship.", next = "BACK", reply = "That's the Earth Mother's way. She's never been gentle, only fair." },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     soil = {

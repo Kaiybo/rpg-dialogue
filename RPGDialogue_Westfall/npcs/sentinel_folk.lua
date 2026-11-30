@@ -402,7 +402,7 @@ P:NPC {
     },
     forms = {
       lines = { { id = "fo_default", text = "Three copies: one goes to the city, one comes back stamped, and the third keeps the stove going, which is the only one that's ever helped." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     message = {
       lines = { { id = "me_default", text = "By gryphon. There's a man in Old Town, Osric Strang, who keeps an armor shop and sends us what he can spare, and while the wagons never reach him, the gryphons do." } },
@@ -643,7 +643,7 @@ P:NPC {
     },
     lost = {
       lines = { { id = "lo_default", text = "Never a rider, but I lost a crate of Lewis's arrows over the Dagger Hills once. Somewhere out there a Defias is very well stocked." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     message = {
       lines = { { id = "ms_default", text = "Then you want Osric Strang, in Old Town. His shop's called Limited Immunity. Pay the bird's fare and I'll have you there before Lewis finishes fretting." } },
@@ -654,7 +654,7 @@ P:NPC {
     },
     dwarf = {
       lines = { { id = "dw_default", text = "Sturdier, maybe, but mine fly through sea wind and dust every day and come home grumbling. That's all the sturdy I need." } },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That's fair. Let's turn to something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     shaman = {
       lines = { { id = "shaman_l", text = "Aye, the birds felt it too; they've been snapping at each other since dawn. If you can tell when the wind turns, you're welcome to stand by the roost and warn me before it does." } },

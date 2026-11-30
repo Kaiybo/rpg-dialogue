@@ -149,7 +149,7 @@ P:NPC {
     },
     die = {
       lines = { { id = "d_default", text = "It is, but so is staying home, here, and at least we pick the ground." } },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "That's fair.", next = "BACK" } },
     },
     hunt_who = {
       lines = {
@@ -1207,7 +1207,7 @@ P:NPC {
     },
     worry = {
       lines = { { id = "w_default", text = "It's not meant to be reassuring, it's meant to be delicious, and that's a different job entirely." } },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "That seems fair to me.", next = "BACK" } },
     },
     secret_adjacent = {
       lines = {
@@ -1462,7 +1462,7 @@ P:NPC {
     },
     troubles = {
       lines = { { id = "t_default", text = "So does everyone, but ours have teeth and theirs have committees, so I'll save my tears for our own." } },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "That's fair.", next = "BACK" } },
     },
     stormwind_who = {
       lines = {

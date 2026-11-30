@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "tactics_patience_d", text = "Good, for patience is the whole of it, in harpies and in everything else. A warrior who strikes at every shadow will tire before the real enemy comes, and the real enemy always comes last." } },
       choices = {
         { text = "I'll remember that beyond Mulgore.", next = "BACK", reply = "Do. My brother says I repeat it too often, but it has never once been wrong." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pet_harpy = {

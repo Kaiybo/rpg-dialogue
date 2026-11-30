@@ -88,7 +88,7 @@ P:NPC {
       lines = { { id = "raiders_voljin_d", text = "He be generous with everything but his trust, mon. A warrior who fights for the Darkspear gets a place at the fire, but a warrior who betrays dem gets a place in Bwonsamdi's arms, and Vol'jin don't forget either kind." } },
       choices = {
         { text = "Fair enough.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     wind = {

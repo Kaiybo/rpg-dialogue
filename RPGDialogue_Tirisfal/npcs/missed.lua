@@ -138,12 +138,12 @@ P:NPC {
       lines = { { id = "c_default", text = "Some wake with their wits and walk up to Mordo like sensible corpses, and some wake with nothing behind the eyes at all. The second sort wander off toward the fields, and Shadow Priest Sarvis sends the first sort to put them down." } },
       choices = {
         { text = "That's hard work to give the newly risen.", next = "hard" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     hard = {
       lines = { { id = "hd_default", text = "It's the kindest lesson Deathknell teaches, because it shows them what they nearly were. Nobody who has cut down a mindless neighbour ever asks me again why we serve the Dark Lady." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     hills = {
       lines = { { id = "hl_default", text = "Scarlet zealots, mostly, who have decided that we're the plague and they're the cure. They hold a camp over the rise, and Executor Arren keeps a list of the ones he'd like removed from it." } },
@@ -151,7 +151,7 @@ P:NPC {
     },
     quiet = {
       lines = { { id = "q_default", text = "It is, and I've come to prefer it that way. I was a noisy man when I was alive, by all accounts, and it did me very little good in the end." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
   },
   topics = {

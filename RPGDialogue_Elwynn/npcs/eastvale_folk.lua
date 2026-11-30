@@ -439,7 +439,7 @@ P:NPC {
       lines = {
         { id = "wr_default", text = "Folk say there's murlocs up the streams to the east. I don't know what murlocs do in water, and I don't want to drink it to find out." },
       },
-      choices = { { text = "Fair.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
     },
 
     billy = {

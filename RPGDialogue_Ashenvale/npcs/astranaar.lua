@@ -360,7 +360,7 @@ P:NPC {
     all = {
       lines = { { id = "a_default", text = "Because they were our friends, and because something made them like this. I would rather kill whatever that is." } },
       choices = {
-        { text = "Fair.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

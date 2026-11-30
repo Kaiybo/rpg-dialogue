@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "His word matters that much?", next = "why_word" },
-        { text = "Fair.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 }, learn = { "grimtotem" } } },
+        { text = "That's fair.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 }, learn = { "grimtotem" } } },
       },
     },
     why_word = {

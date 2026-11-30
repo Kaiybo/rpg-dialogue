@@ -990,7 +990,7 @@ P:NPC {
       lines = { { id = "mine_take_d", text = "Iron and copper, and they cut down every tree near their camp for timber to brace their tunnels. I have counted the stumps from the ridge, and every one of them was older than the village." } },
       choices = {
         { text = "That's a heavy price for ore.", next = "BACK", reply = "It is, and the goblins will never pay it. The land will, and so will we." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     scout = {
@@ -1117,7 +1117,7 @@ P:NPC {
       lines = { { id = "young_more_d", text = "It is the only one I have, child, and I give it to everyone who asks. Ruul Eagletalon gives them the harpies and the elders give them the stories, but somebody has to tell them the truth about fear." } },
       choices = {
         { text = "Then I'm glad it's you.", next = "BACK", reply = "So am I, most days. Go well, and stay afraid enough to stay alive." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     busy = {
@@ -1804,7 +1804,7 @@ P:NPC {
       lines = { { id = "young_fear_d", text = "That fear is the plains teaching them to listen, and that the plains are a good teacher if you heed them. Then I walk beside them for a while without talking, which helps more than anything I could say." } },
       choices = {
         { text = "Silence is a good comfort.", next = "BACK", reply = "It is the only kind I am good at giving, so I am glad it works." },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     road = {
@@ -1819,7 +1819,7 @@ P:NPC {
       lines = { { id = "road_barrens_d", text = "Out through the gate and down into the Barrens, to the Crossroads and beyond. It is a hot, dry country, and the centaur ride there too, so the young ones who go that way should carry water and keep their spears close." } },
       choices = {
         { text = "I'll be careful.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     tracks = {

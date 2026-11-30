@@ -1157,7 +1157,7 @@ P:NPC {
     },
     rivals2 = {
       lines = { { id = "r2_default", text = "Honorable enough. He has never lied to me, and I have never cut his throat while he slept. In these lands, that is nearly friendship." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {

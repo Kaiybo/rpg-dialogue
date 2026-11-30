@@ -410,7 +410,7 @@ P:NPC {
     },
     sprinkle_friend = {
       lines = { { id = "sf_default", text = "Is it hot in here? It's hot in here, isn't it, so next question, and quickly, please." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     business = {
       lines = { { id = "b_default", text = "The Cartel takes a cut, the Water Company charges for every cup, and I'm about to sell the cure for both. Business is wonderful, friend, or it will be any day now, by my mother's ledger." } },
@@ -902,7 +902,7 @@ P:NPC {
     secret = {
       lines = { { id = "s_default", text = "If I told you, it wouldn't be a secret, would it? It would just be an ingredient. Nobody gets excited about an ingredient." } },
       choices = {
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1 } },
         { text = "Not even a hint?", next = "secret_hint" },
       },
     },

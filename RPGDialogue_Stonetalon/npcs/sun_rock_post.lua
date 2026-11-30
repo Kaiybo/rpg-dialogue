@@ -152,7 +152,7 @@ P:NPC {
     },
     students3 = {
       lines = { { id = "sd3_default", text = "Some, perhaps, and I have watched the rest. I will teach you enchanting, if you climb for it, and I will watch your hands while I do. Do not take it as an insult, because it is the same care I give the stones." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "That's fair. Let me ask you something else.", next = "BACK" } },
     },
   },
 

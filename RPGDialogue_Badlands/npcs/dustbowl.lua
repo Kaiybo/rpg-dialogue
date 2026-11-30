@@ -593,7 +593,7 @@ P:NPC {
       lines = {
         { id = "ac_default", text = "Great things? From whom, I wonder, since the only people who've heard of us are Lucien and Servo. That's very kind of you, but you needn't flatter a gnome to get a straight answer." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
     k_mage = {
       lines = {

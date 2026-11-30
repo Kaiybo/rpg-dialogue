@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "priests_urkyo_d", text = "Strict, ya, but fair, and he laugh more than you think. He say the loa got a sense of humour, and a priest who can't take a joke from the spirits won't last long in the old ways." } },
       choices = {
         { text = "Then I'd like to meet him.", next = "BACK", reply = "Go to the Valley of Spirits in Orgrimmar, mon. He be glad of anyone who wants to learn." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hiding = {

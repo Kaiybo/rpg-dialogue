@@ -3478,7 +3478,7 @@ P:NPC {
     },
     moon = {
       lines = { { id = "mo_default", text = "Bom'bay says a great many things. Some herbs hold deir oil better when de sun be off dem, dat be all, and dere be no mystery in it. But I let de boy think it be voodoo, because it keeps him from trampin' through my patch at night." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK" } },
     },
     healer = {
       lines = { { id = "he_default", text = "Peacebloom and silverleaf, always, even when you think you be past dem. Your power will fail you some day when you be tired, and a poultice won't, and de one you be tendin' won't care which it was." } },

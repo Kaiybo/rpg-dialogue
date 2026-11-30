@@ -442,7 +442,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Reasons don't man walls. Come back when you've buried someone, and tell me about reasons." } },
       choices = {
         { text = "I've buried people, Magistrate.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Fair. Something else.", next = "BACK", fx = { affinity = -1 } },
+        { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { affinity = -1 } },
       },
     },
     letters = {
