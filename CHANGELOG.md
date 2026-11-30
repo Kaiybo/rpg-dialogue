@@ -12,6 +12,7 @@ All notable changes to RPG Dialogue. The core and each content pack get their ow
 - Vol'jin speaks of his father Sen'jin and the vision that led the Darkspear to Thrall.
 - Highlord Bolvar talks about the boy king Anduin and what he tells him of his father.
 - Sylvanas speaks, coldly, of her sisters Alleria and Vereesa.
+- Jaina Proudmoore remembers her apprenticeship under Archmage Antonidas.
 - Groum Stonebeard's greeting no longer contradicts itself about his father.
 - Gretta Finespindle no longer has silent Balthus nicknaming her.
 - Small consistency fixes; Duke Foehammer moved to Silithus.
