@@ -200,6 +200,7 @@ P:NPC {
           text = "The Alliance has begun to write your name in its lists of the dead, {rank}. Let them, because a name they fear is worth a regiment to me." },
       },
       choices = {
+        { text = "Did you have family, before, my lady?", next = "sy_sisters" },
         { text = "Someone close to me has stood before you, my Lady.", next = "xalt_sylvanas", when = { alt = true } },
         { text = "Do the spirits trouble you, my lady?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What do you want from the tauren, my lady?", next = "druid_q", when = { class = "DRUID" } },
@@ -226,6 +227,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "You have more to say. Say it." },
         { id = "h_again2", text = "Go on. I'll tell you when I've heard enough." },
+      },
+    },
+    sy_sisters = {
+      lines = {
+        { id = "sys_default", narr = "For a long moment she says nothing at all, and the torchlight seems to dim around her.", text = "Two sisters. Alleria, the eldest, went through the Dark Portal with the Alliance and never came back. Vereesa, the youngest, lives in Dalaran with her human husband. Neither of them has seen what I have become, and I mean to keep it so." },
+      },
+      choices = {
+        { text = "Do you miss them?", next = "sy_si_miss" },
+        { text = "Would Vereesa not want to know?", next = "sy_si_know" },
+        { text = "Family is a weakness. You're right to cut it away.", next = "sy_si_cut", fx = { align = { light = -1 } } },
+        { text = "You should go to her. She would still love you.", next = "sy_si_go", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sy_si_miss = {
+      lines = {
+        { id = "sysm_default", text = "Miss them? The dead do not miss. We remember, and remembering is worse. I remember Alleria teaching me to string a bow, and Vereesa hiding in the orchard while we searched for her. It is like recalling a song someone else once sang." },
+      },
+      choices = {
+        { text = "I'm sorry, my lady.", next = "BACK", reply = "Keep your pity. It is of no more use to me than a beating heart.", fx = { affinity = -1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sy_si_know = {
+      lines = {
+        { id = "sysk_default", text = "Want to know that the sister she mourned walks these sewers with a crown on her head and a hunger she cannot name? No. Let Vereesa keep the Sylvanas she buried. That one deserved to be remembered." },
+      },
+      choices = {
+        { text = "That's a kindness, of a sort.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sy_si_cut = {
+      lines = {
+        { id = "sysc_default", narr = "Her lips curl, though whether in approval or contempt is hard to say.", text = "Spoken like someone who has never had anything taken. I did not cut it away. Arthas did that for me. I have merely stopped bleeding." },
+      },
+      choices = {
+        { text = "Then let it make you strong.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sy_si_go = {
+      lines = {
+        { id = "sysg_default", text = "Love. How quaint, and how very living of you. The Kirin Tor would put me to the torch the moment I crossed their gates, and Vereesa would watch. Do not speak to me of love again." },
+      },
+      choices = {
+        { text = "As you wish, my lady.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     paladin = {
