@@ -643,7 +643,7 @@ P:NPC {
     },
     na_q_her = {
       lines = {
-        { id = "naqh_default", text = "Alive. That is all you need to know, and more than I usually say. She serves the Dark Lady's purpose now, and so do I, and the rest is buried at Marris Stead with my family." },
+        { id = "naqh_default", text = "She was alive, and so was I, and that is more than I usually say. Now she is the Dark Lady, and I serve her still. The rest is buried at Marris Stead with my family." },
       },
       choices = {
         { text = "I'll ask no more about it.", next = "BACK", fx = { affinity = 1 } },
