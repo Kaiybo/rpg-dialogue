@@ -60,6 +60,7 @@ P:NPC {
         { id = "h_again3", text = "Ask away; the ink's in no hurry." },
       },
       choices = {
+        { text = "Do you have a favorite book, Master Gilroy?", next = "gi_fav" },
         { text = "Why call yourself a librarian if you sell everything?", next = "librarian" },
         { text = "How does a scroll actually work?", next = "scrolls" },
         { text = "Where did you learn your trade?", next = "dalaran" },
@@ -71,6 +72,54 @@ P:NPC {
       },
     },
 
+    gi_fav = {
+      lines = {
+        { id = "gif_default", narr = "His face lights up, and he forgets the scroll he was rolling.", text = "Oh, you mustn't ask a librarian that unless you have an afternoon to spare. But if I must choose, it is an old traveler's account of Lordaeron's northern roads, written before the wars. Every inn, every bridge, every kind of bread. Half those places are gone now." },
+      },
+      choices = {
+        { text = "Why that book, of all of them?", next = "gi_fav_why" },
+        { text = "Could I read it?", next = "gi_fav_read" },
+        { text = "Some books are too precious to lend to just anyone.", next = "gi_fav_guard", fx = { align = { order = 1 } } },
+        { text = "A book nobody reads might as well be ash.", next = "gi_fav_share", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gi_fav_why = {
+      lines = {
+        { id = "gifw_default", text = "Because it is a record of ordinary things, and ordinary things are the first to vanish when a kingdom falls. Kings get their histories written. Nobody writes down what the baker in Andorhal put in his rye." },
+      },
+      choices = {
+        { text = "Now somebody remembers.", next = "BACK", reply = "Yes. I suppose that is why I keep it on the top shelf, where the damp can't get it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gi_fav_read = {
+      lines = {
+        { id = "gifr_default", text = "Here, at this table, with clean hands, and only if you promise not to lick your fingers to turn the pages. I have seen grown paladins do it. I will never recover." },
+      },
+      choices = {
+        { text = "I promise, Master Gilroy.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gi_fav_guard = {
+      lines = {
+        { id = "gifg_default", text = "I am glad someone understands. The Royal Library lends to anyone with a seal, and I have seen what comes back. Coffee rings. Pressed flowers. Once, a slice of ham used as a bookmark." },
+      },
+      choices = {
+        { text = "That's a crime against scholarship.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gi_fav_share = {
+      lines = {
+        { id = "gifs_default", narr = "He opens his mouth to argue, then closes it again.", text = "That is exactly what my old master in Dalaran used to say, and I hated it then as much as I do now. You may be right, which is very annoying of you." },
+      },
+      choices = {
+        { text = "Then lend it to someone, now and then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     librarian = {
       lines = {
         { id = "l_default", text = "Because a library is a place where knowledge waits for someone to need it. Mine just waits a shorter time, and then it's used, and then it's gone, and I make another." },

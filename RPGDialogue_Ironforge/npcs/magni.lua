@@ -238,6 +238,7 @@ P:NPC {
         { text = "What do the ruins of Thaurissan mean to you, Your Majesty?", next = "dd_mg_thaur", when = { questDone = TODO_QUEST("The Smoldering Ruins of Thaurissan") } },
         { text = "Do dwarves and druids really have anything in common, Your Majesty?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What troubles Ironforge?", next = "troubles" },
+        { text = "What has the Explorers' League found in Uldaman?", next = "uld_finds" },
         { text = "Tell me about your family.", next = "family" },
         { text = "Why did a king take up digging for the past?", next = "league" },
         { text = "You gave the gnomes part of your city.", next = "gnomes" },
@@ -263,6 +264,72 @@ P:NPC {
       },
     },
 
+    uld_finds = {
+      lines = {
+        { id = "uf_default", narr = "He leans back on the High Seat, and for once the scowl lifts from his brow.", text = "Tablets, carvings an' great stone keepers that walk when ye wake them, all buried deep under the Badlands. Magellas's lads swear the carvings show dwarves bein' shaped out o' the living rock by hands far older than ours." },
+        { id = "uf_dwarf", when = { race = "Dwarf" }, narr = "He leans back on the High Seat, and for once the scowl lifts from his brow.", text = "Tablets, carvings an' stone keepers that wake an' walk, lad, all buried under the Badlands. The League swears the carvings show our own forefathers bein' shaped from the rock itself. Think on that next time ye curse a stubborn seam." },
+      },
+      choices = {
+        { text = "Do you believe them?", next = "uld_believe" },
+        { text = "Who made the keepers?", next = "uld_makers" },
+        { text = "Some things are better left buried.", next = "uld_buried", fx = { align = { order = 1 } } },
+        { text = "Dig deeper. The truth is worth any risk.", next = "uld_deeper", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    uld_believe = {
+      lines = {
+        { id = "ub_default", text = "I believe the stone doesnae lie, even when scholars do. My father taught me we came from the mountain, an' I took it for a pretty sayin'. Now I've a library full o' rubbings tellin' me he may have meant it plain." },
+      },
+      choices = {
+        { text = "Does that trouble you?", next = "uld_trouble" },
+        { text = "I'd like to hear about something else.", next = "BACK" },
+      },
+    },
+    uld_trouble = {
+      lines = {
+        { id = "ut_default", text = "Trouble me? It keeps me up past the last bell, aye. If we were made for a purpose, then somebody had a reason, an' I'd dearly like tae know what it was before I'm laid in the Hall o' Explorers wi' the rest o' the old bones." },
+      },
+      choices = {
+        { text = "Then I hope the League finds your answer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    uld_makers = {
+      lines = {
+        { id = "um_default", text = "The League calls them the Titans, an' that's as much as anybody knows for certain. Whoever they were, they built tae last, for their keepers are still guardin' those halls after more years than the Bronzebeard line has kept a ledger." },
+      },
+      choices = {
+        { text = "And the troggs in Uldaman?", next = "uld_troggs" },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    uld_troggs = {
+      lines = {
+        { id = "utr_default", text = "Vermin, crawlin' up out o' the same deep places. The League thinks they're some failed work o' the same makers, an' if that's so, then I thank the stone every day it got us right an' left them as they are." },
+      },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    uld_buried = {
+      lines = {
+        { id = "ubu_default", text = "Ye sound like my senators, an' they're no' always wrong. The Dark Iron dug too greedy once, an' look what came up tae meet them. Still, a king who's afraid o' his own history is a poor sort o' king." },
+      },
+      choices = {
+        { text = "Then go carefully, Your Majesty.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    uld_deeper = {
+      lines = {
+        { id = "ude_default", narr = "He grins and slaps the arm of the throne.", text = "Ha! That's a Bronzebeard answer, that is. Go an' tell High Explorer Magellas at the Hall o' Explorers that the king says ye're tae be shown the rubbings, an' see if ye dinnae start dreamin' o' stone yerself." },
+      },
+      choices = {
+        { text = "I'll do that, my king.", next = "BACK", fx = { affinity = 2 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     troubles = {
       lines = {
         { id = "t_default", text = "The Dark Iron, festerin' in the mountain, an' troll raids in Dun Morogh. An' on top o' that, the Alliance is askin' for more axes than I've got hands tae swing." },

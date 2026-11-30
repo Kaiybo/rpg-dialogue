@@ -2,6 +2,39 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.119.0 (2026-11-30): Something Else to Say
+- Long reply lists now page: past six replies, "There's something else I wanted to ask." shows the rest.
+- Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.
+- The ~35,000 bare "Something else." replies now read as whole sentences, in eight variations.
+- King Magni has a new conversation about what the Explorers' League found in Uldaman.
+- Cairne Bloodhoof talks about why the tauren built Thunder Bluff on the mesas.
+- Tyrande Whisperwind speaks of Shandris Feathermoon, the orphan she raised.
+- Vol'jin speaks of his father Sen'jin and the vision that led the Darkspear to Thrall.
+- Highlord Bolvar talks about the boy king Anduin and what he tells him of his father.
+- Sylvanas speaks, coldly, of her sisters Alleria and Vereesa.
+- Jaina Proudmoore remembers her apprenticeship under Archmage Antonidas.
+- Muln Earthfury explains the Earthen Ring.
+- Nathanos Blightcaller tells how a human became a ranger lord of Quel'Thalas.
+- Naralex explains why he went down into the Wailing Caverns.
+- Celebras the Redeemed wonders what he will do once free of Maraudon.
+- Kaga Mistrunner tells where her family name comes from.
+- Galthuk tells the story of the old axe on his wall.
+- Adair Gilroy talks about his favorite book.
+- High Priest Thel'danis speaks of the pilgrims who still visit Uther's Tomb.
+- Lord Victor Nefarius sneers at the Dark Iron dwarves beneath Blackrock Spire.
+- Marrosis speaks of tending the dead of Hyjal.
+- Azuregos speaks of Malygos and his grieving flight.
+- Itharius grieves for the four green dragons gone wrong in the Dream.
+- Eitrigg remembers marching under Orgrim Doomhammer.
+- Senator Barin Redstone grumbles about the cost of Stonewrought Dam.
+- Tavernkeep Smitts explains why he keeps the Scarlet Raven open.
+- Chief Hawkwind reflects on his long years leading Camp Narache.
+- Osric Strang remembers the rebuilding of Stormwind and the stonemasons who became the Defias.
+- Groum Stonebeard's greeting no longer contradicts itself about his father.
+- Gretta Finespindle no longer has silent Balthus nicknaming her.
+- Small consistency fixes; Duke Foehammer moved to Silithus.
+- No new files: /reload is enough.
+
 ## 0.118.0 (2026-11-30): Promises Kept
 No new files; a /reload is enough.
 - **Deeper still.** The 911 NPCs who still had the least to say each get two new conversation branches.

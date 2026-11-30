@@ -159,6 +159,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away, since nobody's leaving before dawn anyway." },
       },
       choices = {
+        { text = "Why do you stay in Darkshire, with all its dangers?", next = "sm_stay" },
         { text = "A drink, please.", next = "BUSINESS" },
         { text = "What does this town want to forget?", next = "murders" },
         { text = "Heard anything?", next = "rumors" },
@@ -181,6 +182,54 @@ P:NPC {
       },
     },
 
+    sm_stay = {
+      lines = {
+        { id = "sms_default", narr = "He sets down the mug he was polishing and looks out the window at the dark trees.", text = "Folk have asked me that every year since the forest turned. Truth is, the Raven's the only warm light some of these people see between dusk and dawn. If I bolt the door and run for Goldshire, who keeps the fire going for the Night Watch?" },
+      },
+      choices = {
+        { text = "Have you ever thought about leaving?", next = "sm_st_leave" },
+        { text = "What keeps the town together?", next = "sm_st_town" },
+        { text = "Someone has to hold the line. Good on you.", next = "sm_st_hold", fx = { align = { order = 1 } } },
+        { text = "No tavern's worth dying for. You should go.", next = "sm_st_go", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sm_st_leave = {
+      lines = {
+        { id = "smsl_default", text = "Once. The winter the worgen came right up to the bridge. I had the cart packed and the barrels loaded. Then the Watch came in half frozen, and I unloaded the barrels and poured them each a mug on the house. Never packed the cart again." },
+      },
+      choices = {
+        { text = "That's a fine thing you did.", next = "BACK", reply = "Fine or foolish. Either way, the ale was getting warm.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sm_st_town = {
+      lines = {
+        { id = "smst_default", text = "Stubbornness, mostly, and Commander Althea's lamps on every corner. Darkshire's folk are too proud to let a forest chase them off. Mind you, the mayor's no help. He's been afraid of his own shadow since before it was fashionable." },
+      },
+      choices = {
+        { text = "Stubbornness counts for a lot.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sm_st_hold = {
+      lines = {
+        { id = "smsh_default", text = "Aye, and that's how I see it too, though I hold it with a tap and a rag instead of a sword. Have a mug on me, friend. Folk who understand are rarer than good cheese around here." },
+      },
+      choices = {
+        { text = "I'll take that mug.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sm_st_go = {
+      lines = {
+        { id = "smsg_default", narr = "He chuckles, but there's no humor in it.", text = "You sound like my sister in Stormwind. She writes every month and says the same thing. And every month I write back that the Raven's still open. I suppose that's my answer to you, too." },
+      },
+      choices = {
+        { text = "Then stay safe, Smitts.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     murders = {
       big = true,
       lines = {
