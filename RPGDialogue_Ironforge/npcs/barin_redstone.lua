@@ -66,6 +66,7 @@ P:NPC {
         { id = "h_again_gnome", when = { race = "Gnome" }, text = "Anythin' else? Be quick about it, for the Senate doesnae wait on anybody, tall or short." },
       },
       choices = {
+        { text = "What does the Senate make of Stonewrought Dam?", next = "br_dam" },
         { text = "Senir Whitebeard sent me with his report.", next = "reports", when = { questActive = Q } },
         { text = "What's your quarrel with the Dark Iron?", next = "darkiron" },
         { text = "You don't think much of the gnomes.", next = "gnomes", when = { ["not"] = { race = "Gnome" } } },
@@ -81,6 +82,54 @@ P:NPC {
       },
     },
 
+    br_dam = {
+      lines = {
+        { id = "brd_default", narr = "He drums his thick fingers on the ledger before him.", text = "The dam holds back the whole of Loch Modan, and every winter the engineers come begging for more stone and more coin to keep it so. The King signs whatever they put in front of him. I read it first, which is apparently a crime in this city." },
+      },
+      choices = {
+        { text = "Is the dam in danger?", next = "br_dam_danger" },
+        { text = "Who pays for it?", next = "br_dam_pay" },
+        { text = "Every coin should be accounted for, even for the dam.", next = "br_dam_ledger", fx = { align = { order = 1 } } },
+        { text = "If the dam fails, your ledgers won't matter.", next = "br_dam_spend", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    br_dam_danger = {
+      lines = {
+        { id = "brdd_default", text = "Not yet, if the engineers are honest, which I doubt. But the troggs have been seen near the spillway, and the Dark Iron would love nothing better than to drown Thelsamar. So the dam gets its stone, and I get a headache." },
+      },
+      choices = {
+        { text = "Then the coin is well spent.", next = "BACK", reply = "Hmph. Perhaps. I'll still count it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    br_dam_pay = {
+      lines = {
+        { id = "brdp_default", text = "Every miner and smith in Khaz Modan, through the forge tithe. Not the King's purse, mind, and certainly not the gnomes, who still owe us for half a city. The farmers in the Loch don't pay a copper, and they're the ones it keeps dry." },
+      },
+      choices = {
+        { text = "That hardly seems fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    br_dam_ledger = {
+      lines = {
+        { id = "brdl_default", narr = "For once he almost smiles.", text = "At last, someone with sense in their head. You'd make a fine clerk, though I'd not wish that life on anyone. Come back if the Senate ever needs another honest pair of eyes." },
+      },
+      choices = {
+        { text = "I might take you up on that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    br_dam_spend = {
+      lines = {
+        { id = "brds_default", text = "Spoken like someone who has never had to find the coin. When the dam fails, it will be because some fool spent its stone on a statue of himself. I've seen the plans. They had his beard in gold." },
+      },
+      choices = {
+        { text = "Whose beard?", next = "BACK", reply = "I'll not say it aloud in the High Seat, and you'll not ask again.", fx = { affinity = -1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     reports = {
       lines = {
         { id = "r_default", text = "Good. Ye see, there's a right way an' a wrong way tae ask this mountain for help, an' Grelin Whitebeard chose the wrong one. He wrote straight tae the King, an' the King signed it wi'oot a word tae the Senate, an' now every clerk in the city thinks he can do the same." },
