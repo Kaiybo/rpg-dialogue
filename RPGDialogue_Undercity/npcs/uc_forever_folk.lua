@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and the canal's in a good mood today. It gave me a ring this morning, and I think it was for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the edge, the canal's in a foul temper today, and so am I." },
     { id = "g_default", text = "Mind the edge, the water's thicker than it looks, and it doesn't give back what it takes, not to anyone but me." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. I found a spoon this morning, a good silver one, so the canal's in a generous mood." },
   },
@@ -178,6 +180,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come and watch me seal these, if you like; you're better company than the carters, and they're not bad company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand clear of the staves and speak while I work, because I've casks to seal and no time to stop." },
     { id = "g_default", text = "Stand clear of the staves, if you please, they're green and they spring when you least want them to." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've three casks to seal before the carts go up to Brill, so talk while I work." },
   },
@@ -321,6 +325,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Walk with me, friend; the ring goes faster when you're beside me, and I've lost count of how many times I've said so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Walk if you want to talk, but I'll not slow down for you, and I'd prefer you didn't keep up." },
     { id = "g_default", text = "Walk with me if you want to talk, because I don't stop, not for long." },
     { id = "g_back", when = { metBefore = true }, text = "You again. That's twice round the ring for me since I last saw you, or two hundred times, I lose count." },
   },
@@ -616,6 +622,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Thank goodness, someone I actually want to talk to. Rakkamar's been brooding, and I've a new joke saved for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Yes, it's still Faith, and no, I'm not in the mood for any jests today." },
     { id = "g_default", text = "Yes, it's Faith, and yes, I've heard every jest about it, so if you've a new one I'd like to hear it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh good, someone else to talk to. Rakkamar's been brooding at the wall for an hour and I've run out of ways to annoy him." },
   },
@@ -767,6 +775,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I find I do not mind your company, which is more than I can say for anyone else in this hall. Speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak, then, and make it brief. My patience is no better than my memory, and both are poor." },
     { id = "g_default", text = "If Faith sent you over to ask me my old name, the answer is the same as it was yesterday." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Speak, then, and make it worth the interruption." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "You have the smell of the circle on you. Stand here a moment, then, since you may actually have something to say." },
@@ -924,6 +934,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Walk with me; I've a delivery to make, but I always like the company when it's yours." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a delivery to make, and I'd rather make it alone, so be brief if you must speak." },
     { id = "g_default", text = "Excuse me, I've a delivery for the Royal Quarter, so walk with me if you need something." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I'm on the same errand as last time, and the time before, so talk while I walk." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "You've an apothecary's stains on your fingers. Then you'll know better than to ask what I'm carrying." },
@@ -1075,6 +1087,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good evening, and welcome back. One does so appreciate a guest who returns with manners intact, and yours always are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good evening. Do mind the boots, if you would, and do try not to touch anything that has been polished." },
     { id = "g_default", text = "Good evening. Do mind the boots by the wall, if you would, as they've only just been blacked." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've returned, and in the same state as before, I see. One does what one can." },
     { id = "g_noble", when = { origin = "human_minor_noble" }, text = "Good evening, and forgive the liberty, but one knows a household upbringing when one sees it. It is a pleasure to be spoken to correctly." },
@@ -1229,6 +1243,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. I don't mind you, actually, which is unusual. You've never once doubted my greatness, and I've noticed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't step in the chalk, and don't think I've forgotten your face, because it's on the list." },
     { id = "g_default", text = "Don't step in the chalk. If you scuff that circle I'll have to draw it again, and I'll remember your face while I do it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The imps have been fed, the circles drawn, and I'm still not a master, in case you were wondering." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Oh, wonderful, another one who's already been given a demon. Mind the chalk, and try not to look so pleased with yourself." },
@@ -1382,6 +1398,8 @@ P:NPC {
     third = "{name} met Captain Truman in the Ruins of Lordaeron, who still waits at his post for Grand Marshal Garithos.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, soldier, and standing straight! Any word from the Grand Marshal? I knew I could count on you to bring it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Any word of the Grand Marshal? No? Then stop wasting my time, because there is still a war to be won." },
     { id = "g_default", text = "What do you want? Can't you see there is a war to be won?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Any word of the Grand Marshal, or have you only come to waste my time?" },
     { id = "g_human", when = { race = "Human" }, text = "A soldier of Lordaeron, or near enough! Stand straight, {g:man|woman}, the Grand Marshal could return at any moment." },

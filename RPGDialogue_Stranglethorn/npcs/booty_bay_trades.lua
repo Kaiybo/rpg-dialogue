@@ -1247,6 +1247,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, back again! Come and look, I've built a new prototype, and it hasn't exploded once, which proves I was framed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the workbench, and don't touch anything, because I've been blamed for enough explosions that weren't my fault." },
     { id = "g_bench", text = "Oglethorpe Obnoticus, master of gnomish engineering and the only sane engineer in this entire cove. Mind the wires, please, because they're live, and so, thank goodness, am I." },
     { id = "g_back", when = { metBefore = true }, text = "My friend, back again! Nothing has exploded since your last visit, which by my count is eleven days and a record for this boardwalk." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've built and lost three prototypes in the meantime. Come and admire the pieces." },

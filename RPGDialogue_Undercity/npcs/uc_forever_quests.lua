@@ -179,6 +179,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer's back! Sit down, sit down, pal, I've been savin' a fresh blade and some fresh gossip just for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. Look, pal, if you're not buyin' a trim, you're blockin' the chair, and the chair's how I pay rent." },
     { id = "g_default", text = "Step right up, pal, step right up! Haircuts, shaves, trims and a little light conversation, all priced to move." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, a repeat customer! That's what I like to see, buddy, loyalty, and loyalty's worth a discount I'm not gonna give you." },
     { id = "g_letter", when = { questActive = TODO_QUEST("Leonid's Letter") }, text = "What's that you've got? Leonid sent you? Well, sparks and sprockets, I haven't seen that crusty old soldier since the war was raining down on our heads." },
@@ -325,6 +327,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend! My wife would thank you herself if she could, and I thank you on her behalf, truly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. I'll move along if you'd like, I don't want any trouble, I'm only asking for my wife." },
     { id = "g_default", text = "Spare a copper, friend? Not for me, I've no use for it, but for my wife, if you'd be so kind." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Folk don't, mostly, once they've given a copper and gone." },
     { id = "g_paladin", when = { class = "PALADIN", ["not"] = { questDone = 94434 } }, text = "Oh, Light, a paladin. I'll move along, I'll move along, there's no need for any trouble." },
@@ -482,6 +486,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Dark Lady's eyes rest easier on you than on most. That speaks well of you, {class}, and I am glad to see it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand straight in the Royal Quarter, {class}, because the Dark Lady is watching, and I am watching too." },
     { id = "g_default", text = "Stand straight in the Royal Quarter, {class}. The Dark Lady's eyes are on all of us here, and on my kind most of all." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good; the work above us isn't done, and won't be for some time." },
     { id = "g_active", when = { questActive = TODO_QUEST("Light's Justice") }, text = "Have you taken those limbs from the Scourge in the ruins above? Our kin need replacement parts." },
@@ -659,6 +665,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! De islands still need you, and Rugbul be glad to see a fighter who come back from dem with a grin." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. De islands need fighters, mon, not talkers, so go and fight or go and talk somewhere else." },
     { id = "g_default", text = "Well, well, you be ready to fight for the Horde on the Darkspear Islands, mon?" },
     { id = "g_low", when = { maxLevel = 29 }, text = "I be sorry, {class}, but you not be experienced enough yet to go to the Darkspear Islands. Come back when you got more scars, mon." },
     { id = "g_back", when = { metBefore = true }, text = "You back! The islands still need you, and the Theramore boys still be landing on our beaches." },

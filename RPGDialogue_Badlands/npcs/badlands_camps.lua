@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found me again, and you were looking this time, I'd wager. Sit, then, and mind the anvil, but stay as long as you like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found me again. Don't touch the anvil, and don't stay longer than you have to; I've no use for you today." },
     { id = "g_camp", text = "Well, you found me. Good for you. Were you looking, or are you lost?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Sit, then, but don't touch the anvil." },
   },
@@ -236,6 +238,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer, back again! The grill's hot, the buzzard's fresh, and for you, pal, the wings come at a friendly price." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, pal. Buy somethin' or step aside, because the grunts are hungry and you're standin' in front of my grill." },
     { id = "g_cook", text = "Hey, hey, you hungry, pal? No? Give it a minute, because one whiff of this grill and you'll be reachin' for your purse." },
   },
 

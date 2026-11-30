@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and still in one piece. I'm almost pleased, and pleasure is a rare thing in my lessons. Come in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the chalk, because some of those lines are holding something in, and I'd like them to keep holding it." },
     { id = "g_default", text = "Mind the chalk on the floor. Some of those lines are holding something in, and I prefer that they go on holding it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, which puts you ahead of a few of my students." },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "So Ageron managed to find you. Let's waste no time on pleasantries, since there is a great deal you still have to learn and I have no intention of teaching it twice." },

@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I knew you would; you've got a kind face, and I'll never forget what you did for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. I don't suppose you've come to help with the strongbox, so what is it you want?" },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Galen's Escape") } }, text = "Oh, thank the Light, a face that isn't scaly! Please, friend, get me out of this cage before they come back!" },
     { id = "g_back", when = { metBefore = true }, text = "You came back! I knew you would, I said to myself, that one's got a kind face." },
   },
@@ -261,6 +263,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and you have kept that fire leashed. I set my grudge down for you, and I am glad to see you again." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You carry Gul'dan's stink still. Speak, if you must, and I will listen with my axe in my hand." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The warlocks of the old Horde sold my people's blood for power, and I watched them do it. Even dead, I will not pretend you are welcome." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You carry the stink of Gul'dan's council. Speak, if you must, and I will listen with my axe in my hand." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have served the Horde and kept that fire leashed. My grudge is older than you are, but I will set it down while we talk." },

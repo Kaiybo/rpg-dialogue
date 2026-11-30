@@ -539,6 +539,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've done this camp only good, and the sick sleep easier for it. Come closer, friend; the Light seems to be working through you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll ask you again to stay clear of the sick tents. Say what you need, and then go, please." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Light teaches mercy, but it does not teach me to bless what you carry. Stay clear of the sick tents, please." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I've sat with men whose minds were eaten by something dark, and I'll not have another darkness near them. Say what you need, and I'll answer." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "I've prayed for you more nights than I'll admit, and you've done this camp only good. Perhaps the Light is working on you after all." },
@@ -877,6 +879,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. Good; keep your voice down, but I'm glad of you, since you're one of the few I trust in this part of the jungle." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down. This jungle has ears, and I'd rather they heard nothing from you today." },
     { id = "g_careful", text = "Keep your voice down. This part of the jungle has ears, and some of them belong to Kurzen." },
   },
 

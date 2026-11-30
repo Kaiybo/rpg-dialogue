@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in; I've a report that's only half grim, and I'd like to tell it to someone who'll appreciate the difference." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm in the middle of a report, and none of it is pleasant, so keep yours short." },
     { id = "g_default", text = "Come in, but quietly. I'm in the middle of a report, and none of it is pleasant." },
     { id = "g_active", when = { questActive = TODO_QUEST("Bring the End") }, text = "Razorfen Downs, {class}, and the Coldbringer's skull. I'll not rest easy until I see it on this table." },
     { id = "g_done", when = { questDone = TODO_QUEST("Bring the End") }, text = "The one who ended the Coldbringer. My reports have grown a little shorter since, and I thank you for it." },
@@ -2575,6 +2577,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, {class}! It's good to see a face with breath behind it and honor in it. Come, stand by me a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak quickly. I stand a long watch here, and I don't spend it on those I don't trust." },
     { id = "g_default", text = "Speak, {class}, and keep it short. I stand a long watch in this room, and I don't spend it on idle talk." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {class}. It's good to hear a voice in here that has breath behind it." },
     { id = "g_books", when = { questActive = TODO_QUEST("The Power to Destroy...") }, text = "The books from Ragefire, do you have them? Hand them to me, and to nobody else in this city." },
@@ -2760,6 +2764,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My avenger returns! Come closer, dear, you're the only one I don't mind standing near me any longer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't stand so close; I've had quite enough taken from me already, and I trust you as little as the rest." },
     { id = "g_default", text = "Don't stand so close, I've had quite enough taken from me already." },
     { id = "g_active", when = { questActive = TODO_QUEST("To Steal From Thieves") }, text = "Well? Have you been to Arathi? I want all three heads, and I want hers most of all." },
     { id = "g_done", when = { questDone = TODO_QUEST("To Steal From Thieves") }, text = "My figure of vengeance returns. I slept the better for it, or I would have, if I slept." },
@@ -2938,6 +2944,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Set down what you carry where the light is good, and tell me everything. I've been waiting for someone sensible." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm busy, and my notes are not for sharing, so say what you want and be on your way." },
     { id = "g_default", text = "One moment. There, the line is finished. Now, what do you want of me?" },
     { id = "g_tablet", when = { questActive = TODO_QUEST("Rin'ji's Secret") }, text = "Well, now, what is this you're carrying? Set it down where the light is better." },
     { id = "g_lines", when = { questActive = TODO_QUEST("Lines of Communication") }, text = "Keeping the Highvale elves isolated is the key. Have you found the lodge?" },

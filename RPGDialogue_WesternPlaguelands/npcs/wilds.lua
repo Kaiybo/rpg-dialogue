@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I remember you now, I remember everything, and it's so much warmer with you here, isn't it?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're someone else, aren't you? Not John. It's so cold, and you're making it colder, so please, just go." },
     { id = "g_john", when = { ["not"] = { questDone = TODO_QUEST("Two Halves Become One") } }, text = "John, is that you? Oh, no, you're someone else, aren't you, but have you seen him anywhere?" },
     { id = "g_cold", when = { ["not"] = { questDone = TODO_QUEST("Two Halves Become One") } }, text = "It's so cold in the house, and I'm sure I lit the fire, didn't I, so why is it still so cold?" },
     { id = "g_free", when = { questDone = TODO_QUEST("Two Halves Become One") }, text = "You came back, and I remember you now, I remember everything. It's so much quieter, remembering." },
@@ -255,6 +257,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, little one. I'm glad you came; the Earth Mother gave me a little more time, and I hoped to spend some of it with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. My voice is weak and my legs are worse, and I've little time to spend on talk, so speak quickly." },
     { id = "g_dying", text = "Come closer, little one, for my voice doesn't carry the way it did, and neither do my legs." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and I'm still here, though not for long, so let's not waste the time the Earth Mother has left me." },
     { id = "g_dead", when = { any = { { questActive = TODO_QUEST("Glyphed Oaken Branch") }, { questDone = TODO_QUEST("Glyphed Oaken Branch") } } },
@@ -497,6 +501,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to me! I'm so glad, friend; your kindness has been the only warm thing in these long, cold days." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. I'm sorry, I've no strength for talk today, and I'd rather sit with my thoughts of Pamela." },
     { id = "g_pamela", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") } }, text = "Have you come from the east, from Darrowshire? Please, have you seen a little girl on the road?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Auntie Marlene") }, metBefore = true }, text = "Oh, you came back to me! Did you find... no, I'll let you speak first, as I promised myself I would." },
     { id = "g_found", when = { questDone = TODO_QUEST("Auntie Marlene") }, text = "You came back to me. I've been sitting with what you told me about Pamela, and it's easier to bear with a little company." },
@@ -684,6 +690,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the camp again, and I'm still bleeding, but I'm glad to see you. Sit, friend, and tell me some good news." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found the camp again. I'm getting sloppy, clearly, and I'm not in the mood for visitors, so be quick." },
     { id = "g_hurt", text = "Ow, sorry, hello there. Don't mind me, I'm just bleeding quietly over here." },
     { id = "g_back", when = { metBefore = true }, text = "You found the camp again, so either you're good or I'm getting sloppy, and let's say you're good." },
   },
@@ -908,6 +916,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and Lucien and I are glad of it, truly. Do sit, if you can find a place among the weeds." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Forgive me, but we have little to offer and less patience, so speak your business plainly." },
     { id = "g_formal", text = "Good day to you, and do forgive the state of the grounds, for we are no longer able to keep them." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and Lucien will be glad of it, though he won't say so, having been trained not to." },
   },

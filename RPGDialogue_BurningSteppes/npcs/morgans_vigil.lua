@@ -1155,6 +1155,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Soldier! Back on the ridge, and Winky's been singing your praises all morning, so I'll allow it this once. Welcome back!" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Soldier. Back on the ridge, are we? Winky's been telling me things about ye, an' I'm inclined to believe him today." },
     { id = "g_default", text = "Stand at attention when ye approach, soldier! Winky, look sharp, we've got company, and by my beard it's a sturdy one." },
     { id = "g_back", when = { metBefore = true }, text = "Soldier! Back on the ridge and reporting, are we? Aye, good, because Winky's been telling lies about ye again." },
     { id = "g_away", when = { away = 14 }, text = "Soldier! You've been absent without leave for {away}, and Winky noticed first, so I'll let it slide this once if you fall in smartly." },
@@ -1420,6 +1422,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and barely singed, maybe one percent at most! Oh, I'm so glad, because I've been measuring and I've something to show you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! You startled me again. Please, be quick, because about eighty percent of everything up here is dangerous, and you're in the other twenty." },
     { id = "g_default", text = "Oh! Oh, you startled me. By my count about eighty percent of everything up here is on fire and the rest is about to be, so I've become rather jumpy." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and you're not even singed! Well, not very singed, perhaps two or three percent at the cuffs." },
   },
@@ -1626,6 +1630,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and my favourite customer! Bring me something shiny and I'll make you a price that's almost fair." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch the crates, and don't touch anything older than Stormwind, which is most of it." },
     { id = "g_default", text = "Hello, and do watch the crates; some of them are older than Stormwind." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Bring me something shiny and we'll be friends for life." },
   },

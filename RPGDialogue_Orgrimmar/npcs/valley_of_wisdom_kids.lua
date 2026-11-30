@@ -24,6 +24,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Do you want to play? You can be the Horde this time, because you've been really good, and nobody's ever good." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Don't step on the Barrens, all right? I'm busy, and you didn't play properly last time anyway." },
     { id = "g_default", text = "Shh! Don't step there, that's the Barrens! All right, you can talk, but stand on that side." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again! Did you come to play? You can be the Alliance, nobody ever wants to be the Alliance." },
     { id = "g_food", when = { questActive = TODO_QUEST("Favorite Food") }, text = "What's that smell? Is that Borstan's? Is that for one of us?" },
@@ -530,6 +532,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! You can be on my side this time, because I'm the night elves again and they need all the help they can get." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't step on the forest, and don't tell me who's winning, because I already know it isn't me." },
     { id = "br_g_default", text = "Careful, that pebble's a night elf, and she's hiding, so you're not supposed to see her." },
     { id = "br_g_back", when = { metBefore = true }, text = "You came back! Good, because I still say the war chief's rock is too tall, and nobody else will agree with me." },
     { id = "br_g_rocks", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Are you getting rocks for Thra? Get some low ones, please, because the tall ones fall over when Migi leans on them." },
@@ -705,6 +709,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good, because Brog's cheating again and I need somebody grown up to tell him so, and you're the only one who listens." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm busy running the game, so if you're not going to help, please stand somewhere that isn't the Barrens." },
     { id = "th_g_default", text = "Hey, you! I saw you smile at our game, so you've got time, I can tell." },
     { id = "th_g_back", when = { metBefore = true }, text = "You're back! I had another idea while you were gone, and it's a good one, honest." },
     { id = "th_g_active", when = { questActive = TODO_QUEST("Rocks to Rests") }, text = "Did you find the smooth ones out the front of the Hold? Flat on one side is best, if you can." },

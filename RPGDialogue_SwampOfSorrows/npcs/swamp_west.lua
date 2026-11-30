@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, you came back! I'd half thought I'd dreamed you, and I'm glad I didn't, because you're the best company I've had." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hold there! Oh, it's you. I'd rather it had been a frog, frankly, but come into the firelight if you must." },
     { id = "g_default", text = "Hold there! Oh, thank the Light, you're no Lost One. Come into the firelight where I can see you, friend." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, {name}. I'd half convinced myself I'd dreamed you, out here with only the frogs for company." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Slowly, now. At night every shape in these reeds looks like a Lost One, and I've a crossbow and very little sleep." },
@@ -274,6 +276,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, you come back to the Harborage. My people are glad, and I am glad, so sit by the crystals with us." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. There is little here, and I am not sure there is much of it for you today. Speak your business." },
     { id = "g_default", text = "Be welcome at the Harborage, stranger. There is little here, but what there is, we share with those who come in peace." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, and I'm glad of it. Few who leave the Harborage ever return, and fewer still return unhurt." },
     { id = "g_crystals", when = { questDone = TODO_QUEST("Draenethyst Crystals") }, text = "{name}. The crystals sit with us again, and my people sleep more easily. Come, sit." },

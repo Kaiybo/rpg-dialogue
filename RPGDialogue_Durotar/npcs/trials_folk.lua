@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de earth remember your feet, young one, and it be glad to feel dem again. Come, stand with old Canaga." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. De earth be grumblin' under you today, young one, and I be listenin' to it." },
     { id = "g_default", text = "Stand still a moment, young one. The earth be tellin' me how heavy you walk." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you come back. The ground remember your feet, even if I forget your name." },
     { id = "g_call", when = { questActive = TODO_QUEST("Call of Earth") }, text = "The felstalkers be north, near the Burning Blade's cave. Two hooves, young shaman, and then we speak of your future." },

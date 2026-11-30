@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and right on time! Stand by the fire, there's a plate here for you, and I won't even make you peel anything first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either you're here to work or you're in the way, so pick one and be quick about it." },
     { id = "g_default", text = "If you're here to eat, you're early, and if you're here to help, you're late. Either way, stand out of the smoke." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good, I've got another job, and you've got legs." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Break a Few Eggs") }, text = "Eggs! Taillasher eggs, from the Echo Isles! Breakfast doesn't wait for you to finish admiring the view." },
@@ -175,6 +177,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the road, and looking stronger for it! Sit, friend, and tell me what you saw, because I trust your eyes." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Tell me what you need from the road, and then let me get back to my maps." },
     { id = "g_default", text = "Hmm, you look pretty strong. Stay a moment, I may have a road for you." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the road, or not on it yet? Either way, sit, and tell me what you saw." },
     { id = "g_letter", when = { questActive = TODO_QUEST("Conscript of the Horde") }, text = "Kargal's waiting on that letter. Take the western road over the bridge, and you'll find his outpost on the far side." },

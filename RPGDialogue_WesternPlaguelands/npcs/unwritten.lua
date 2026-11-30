@@ -610,6 +610,8 @@ P:NPC {
     third = "{name} met Deathguard Bartholomew, who guards Brill in Tirisfal Glades.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in Brill, are you? Good. The town's not improved, but it's better with you in it, and I'll say so plainly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in Brill. If you are lost, I can point the way, and I'd gladly point it away from me." },
     { id = "g_default", text = "Welcome to Brill, such as it is. If you are lost, I can point the way, and if you are Scarlet, I can point my blade." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Brill, are you? The town hasn't improved, but it hasn't burned either, so we count that a good week." },
   },
@@ -771,6 +773,8 @@ P:NPC {
     third = "{name} met Deathguard Morris, who guards Brill in Tirisfal Glades.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and you're still able-bodied. Good. Brill could use more like you, and I'm glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to work, Brill could use you. If not, you're in the way of those who are." },
     { id = "g_default", text = "Another traveller in Brill. If you're able-bodied, and that's no small thing around here, the town could use you." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. That's two more times than most people manage." },
   },
@@ -1071,6 +1075,8 @@ P:NPC {
     third = "{name} paid respects to Elder Meadowrun in the Western Plaguelands during the Lunar Festival.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walked through the plague again to stand with me, and the ancestors smile on you, friend. Be welcome." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. The land weeps, and I find I have little to say to you that it has not already said." },
     { id = "g_default", text = "Even here, where the land weeps, the ancestors come at the turning of the year. Welcome, traveller." },
     { id = "g_done", when = { questDone = TODO_QUEST("Meadowrun the Elder") }, text = "You honoured me already, and walked through the plague to do it. The ancestors saw." },
   },
@@ -1236,6 +1242,8 @@ P:NPC {
     third = "{name} paid respects to Elder Moonstrike of the Lunar Festival, at the gates of Scholomance.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to an old spirit's vigil, and the dark of this place recedes a little. Ishnu-alah, friend; I am glad of you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will keep the festival's courtesy, traveller, though I sense little honour in you today." },
     { id = "g_default", text = "Ishnu-alah, traveller. Few come to this place with honour in their hearts, so I am glad of you." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come again, and you have found me even here. The ancestors are pleased." },
     { id = "g_back", when = { metBefore = true }, text = "You return to an old spirit's vigil. Sit a while; the dark here does not touch us." },

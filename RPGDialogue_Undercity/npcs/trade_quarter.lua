@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Fine, fine, I'll admit you're the only one who never asks who I was. Want a roach? I'll pick you a lively one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Want a roach or not? I'm not in the mood for chatter, and I'm certainly not in the mood for questions." },
     { id = "g_default", text = "What? You want a roach or not? I haven't got all night, and neither have they." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Did the last roach die? They don't, usually; they're tougher than you." },
     { id = "g_blues", when = { questActive = TODO_QUEST("The Jeremiah Blues") }, text = "Who sent you? Bauhaus? That census-counting busybody needs to keep my old name out of his mouth." },

@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've stopped moping about what you lost. Good. That makes you better company than most of the freshly risen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Still sulking about your old life? I've no sympathy to spare, so say what you want and be off." },
     { id = "g_fresh", text = "Freshly risen, are you? It shows, so come here and I'll tell you what you're missing." },
   },
 
@@ -202,6 +204,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, welcome back! I'm always glad to see a face that's been in the world a little while and still smiles." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You again. I'm busy with the new ones, friend, so please, be quick about whatever you need." },
     { id = "g_novice", text = "Oh, a new one! Welcome back to the world, friend, such as it is, and mind your jaw on the stairs, because the fresh ones keep losing theirs." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "Oh, you were a priest before, weren't you? You still fold your hands like one. I'd love to hear someday whether the Light feels different to you now, because nobody here will tell me." },
   },
@@ -384,6 +388,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isn't my favourite deadman! Fancy another wager? I'll admit you're the best sport I've found on this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, deadman. I've no wager for you today, so walk on before I decide I'd rather have a fight." },
     { id = "g_fight", when = { ["not"] = { questDone = TODO_QUEST("A Rogue's Deal") } }, text = "Well, look at this, a walking corpse with its chin up. Fancy a little wager, deadman?" },
     { id = "g_after", when = { questDone = TODO_QUEST("A Rogue's Deal") }, text = "Oh, it's you again, deadman. Don't gloat, because I've been beaten before, just not often, and never by a corpse." },
   },
@@ -573,6 +579,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Good, good, a reliable pair of hands at last. The Society should promote you, and me with you, I think." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'm busy, and I don't need any more trouble than I've already got, so please be quick about it." },
     { id = "g_holland", text = "Oh, good, a pair of hands! The Society always needs more hands, especially ones that don't shake or drop off in the doom weed." },
   },
 

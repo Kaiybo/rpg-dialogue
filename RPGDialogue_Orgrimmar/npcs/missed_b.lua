@@ -577,6 +577,8 @@ P:NPC {
     third = "{name} met Whuut, the apprentice alchemist at Yelmak's shop in the Drag.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I can talk and stir and listen at the same time now, so come and tell me everything, but don't breathe near the green flask." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Mind the bench and don't touch the flasks, because Yelmak will blame me if anything happens, and something always does." },
     { id = "g_default", text = "Mind the bench, {class}, and do not breathe too deeply over the green flask. I am Whuut, and I will be with you as soon as this stops smoking." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Good, because I can talk and stir at the same time now, and last time I could not." },
   },

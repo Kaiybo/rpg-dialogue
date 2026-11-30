@@ -13,6 +13,8 @@ P:NPC {
     third = "{name} met a minor manifestation of water on the Silverpine coast, freed from the corruption that fouled it.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The water knows you, mortal, and rises gladly at your coming. You have cleansed it before, and it does not forget." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The water remembers you, mortal, and it draws back from your feet. Speak your business, and do not foul the tide." },
     { id = "g_default", text = "You stand at the edge of the tide, mortal. The water remembers who comes to it, and it remembers whether they come with clean hands." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "A child of the elements walks to the shore. The water has been waiting for you, shaman, longer than you know." },
   },

@@ -13,6 +13,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still very much yourself. Good. Not everyone I dig up stays that way, so I'm always glad of the ones who do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I buried you once, and I'd prefer not to do it again, so be on your way when you're done." },
     { id = "g_grave", text = "Ah, you're up. Sit a moment if you need to; the first few minutes are the strangest." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and still yourself. That's a fine sign; not everyone I dig up stays that way." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember it, don't you, the time under the Lich King's hand? I can see it in how you look at your own fingers. Sit with it as long as you need, because the graves here don't hurry anyone." },
@@ -567,6 +569,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've done well by Deathknell. The Scarlet Crusade will remember your name, and that's no small thing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report, if you've something to report. If not, there's work to do, and I've no time for idle hands." },
     { id = "g_post", text = "You there, can you hold a weapon? Then Deathknell needs every pair of hands that still works." },
     { id = "g_back", when = { metBefore = true }, text = "Report." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember what the Scourge made you do; most of the fresh ones do, for a while. Put it to use against the Scarlets, because they certainly remember you." },
@@ -773,6 +777,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. I'm glad; it reminds me the Light still has friends in this church, even if they're few." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The church is open to all, but I'll not pretend I've any warmth to spare for you today." },
     { id = "g_church", text = "Come in. The church still remembers what it was for, even if the town has forgotten." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "You came. I wondered whether you would, because many don't." },
   },

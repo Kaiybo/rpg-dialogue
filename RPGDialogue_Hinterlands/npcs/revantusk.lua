@@ -499,6 +499,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and Markhor be glad. De wilds be thinner for your work, mon, and so be my grief." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. De beasts be skittish, and so be Markhor, so step easy and say your piece." },
     { id = "g_default", text = "Step easy near the stables, stranger. The beasts be skittish since the raid, and so be I." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the wilds don't thin themselves, and Markhor only got two hands." },
   },
@@ -740,6 +742,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, dead one, and de spirits be quiet when you come now. I think Bwonsamdi made his peace with you, and so have I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay on dat side of de table, dead one. De spirits be hissin' again, and I be listenin' to dem." },
     { id = "g_prej1", when = { prejudiced = true }, text = "Stay on that side of the table, dead one. The spirits don't like it when somethin' that should be with Bwonsamdi comes shoppin' for reagents." },
     { id = "g_prej2", when = { prejudiced = true }, text = "The loa gave you a door and you walked back out of it, mon. I'll sell to you, but I'll be burnin' sage after." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You again, dead one. The spirits have stopped hissin' when you come up the platform, so maybe Bwonsamdi has made his peace with you. I'll make mine." },
@@ -1037,6 +1041,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, mon, you come back to de water! Sit by Katoom; de fish be bitin' better when you be here, I swear it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Sit if you like, but quiet, because de fish be shy today, and so be Katoom." },
     { id = "g_default", text = "Ah, mon, sit a while. The water be calm, and the fish be thinkin' about bitin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back by the water, mon? Good. Everybody comes back to the water in the end." },
   },
@@ -1243,6 +1249,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Little one come back! Lard so happy, and Lard saved you the best fish and the warmest bed, and nobody touch them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Little one again. Lard not angry, but Lard not happy either, so you be good while Lard is watchin'." },
     { id = "g_default", text = "Hello, little one! Lard has beds, and Lard has fish, and nobody makes trouble while Lard is watchin'." },
     { id = "g_home", when = { homeInn = { "Revantusk Village" } }, text = "Little one come home! Lard keep bed warm for you, and nobody sit on it, because Lard tell them no." },
     { id = "g_away", when = { away = 14 }, text = "Little one come back after {away} away! Lard keep your bed the whole time, and Lard tell everybody to stay off it." },
@@ -1463,6 +1471,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at my anvil, friend! Come, let's see what the Hinterlands did to your gear, and I'll fix it with pleasure." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring your broken gear if you must, but don't expect me to pull up a stump for you today." },
     { id = "g_default", text = "Broken blade? Cracked shield? Bring it to the anvil, friend, and pull up a stump while I work." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the anvil! Let's see what the Hinterlands did to your gear this time." },
   },
@@ -1654,6 +1664,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you be, mon! I been savin' de good fish for you, and my plans for de dwarves be ready when you be." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. You hungry or you lookin' for trouble? Because today, I not be sellin' either." },
     { id = "o_wildhammer_war", tags = { "news" }, when = { gossip = { topic = "wildhammer", stance = "war" } },
       text = "The Primal says you told her to hit Aerie Peak, mon! Finally, somebody with sense, and Otho don't say that often, so enjoy it." },
     { id = "o_wildhammer_parley", tags = { "news" }, when = { gossip = { topic = "wildhammer", stance = "parley" } },

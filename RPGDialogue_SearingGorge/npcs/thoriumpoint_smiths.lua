@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've kept yer kit in fair order! Bring it here, friend, an' I'll give it the care it deserves." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand clear o' the anvil. I own every blow I strike, an' I'm no' inclined tae strike any for you today." },
     { id = "g_default", text = "Stand clear o' the anvil, unless ye've somethin' that needs hittin'. Most folk who come up this cliff do." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' I can hear yer buckles rattlin' from here, so ye've been usin' that kit hard. Good, for that's what it's for." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'd wager ye've no' oiled a thing since. Let's have a look at the damage, then." },
@@ -217,6 +219,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I've counted ye in gladly this time. Ye're one o' the few at the Point I dinnae mind countin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the carts. I've counted ye in, an' I'll count ye out again, an' I'll be glad when I've done the second." },
     { id = "g_default", text = "Mind the carts. If ye're no' pushin' one, ye're in the way of one, an' that's the whole of the law at this end o' the Point." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I've counted ye in, so ye'd best be here for a reason." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'd noticed, for I notice everyone who comes an' goes. Habit, ye understand, an' no' a pleasant one." },

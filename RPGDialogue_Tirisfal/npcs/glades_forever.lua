@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've stood beside me against the cult and kept your power pointed the right way. I'm glad to see you, though I'll still watch you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where I can see them. I've buried too many to those who made bargains in the dark." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I hunt people who make bargains in the dark, and I'd wager you've made a few yourself. Keep your hands where I can see them." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Deathguard may welcome warlocks, but the Argent Dawn has buried too many of its own to cultists who started out just like you. Speak, and quietly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought the cult beside me and never once turned your power on the wrong side. I'll watch you still, but I've stopped counting your spells." },
@@ -220,6 +222,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and harder than ever. Good. I've something to show you, and I'd trust it to very few others on this road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business and be done with it. I don't like being told I'm wrong, and you've done it before." },
     { id = "g_default", text = "There is no escape, even in death. State your business." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good; I've been pulling on that thread, and I may need a willing blade." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened since I first saw you on this road. Good, because what's coming will need hard people." },
@@ -591,6 +595,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend. Billmuth says I talk about you more than I ought, and I suppose he's right." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your head down, because the Scarlets are over the rise, and I've no time to keep watch for you as well." },
     { id = "g_default", text = "Keep your head down. The Scarlets' camp is just over the rise." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'm still here, and I'm still breathing, in a manner of speaking." },
   },

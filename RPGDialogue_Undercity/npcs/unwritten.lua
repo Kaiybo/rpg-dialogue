@@ -14,6 +14,8 @@ P:NPC {
     third = "{name} met Darkcaller Yanka, who calls the Forsaken to the burning of the Wickerman at Hallow's End.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return for Hallow's End! You remember the day we broke the Lich King's chains, {class}, and I honour you for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep well away from the Wickerman, and from me, until you show you understand what this festival means." },
     { id = "g_default", text = "Hallow's End is upon us, {class}. Tonight the Forsaken remember the day we threw off the Lich King's chains, and the Wickerman burns for it." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing from the south, at our festival? Keep well away from the Wickerman, or the guardians will make kindling of you." },
   },
@@ -136,6 +138,8 @@ P:NPC {
     third = "{name} met Harbinger Balthazad, the Undercity's herald, who calls the Forsaken to arms.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return! The Dark Lady has need of faithful blades, {class}, and I am pleased to see that yours is still among them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hear me, {class}, and then go. The Dark Lady has need of many things, but your company is not one of them today." },
     { id = "g_default", text = "Hear me, {class}! The Dark Lady has need of every blade, and I have need of a moment of your time." },
   },
   start = "hello",
@@ -914,6 +918,8 @@ P:NPC {
     third = "{name} met Senior Sergeant Grimsford, who collects supplies in the Undercity for the Horde's war effort.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and with full pockets, I hope! Your name's in my ledger more than most, {class}, and I like seeing it there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've supplies, set them down; if you haven't, step aside for someone who has." },
     { id = "g_default", text = "You there, {class}! The Horde is gathering for war in the south, and the war needs more than swords. Have you any supplies to spare?" },
   },
   start = "hello",

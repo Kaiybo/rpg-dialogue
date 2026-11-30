@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, youngster! Pull up a crate, then; the snappers are biting, and I've been saving the good spot for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your shadow off the water and your voice down, youngster, because the fish don't like you either." },
     { id = "g_default", text = "Mind the line, youngster, and keep your shadow off the water; you'll scare the snappers." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Pull up a crate, then, and hush while I've got a nibble." },
   },

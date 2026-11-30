@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The spirits spoke your name to me on the wind this morning, {class}, and I am glad they did not lie. Sit with an old seer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The spirits have little to say of you lately, and I find I have about as much. Speak your business." },
     { id = "g_hold", text = "Be welcome, {class}. Stand a while; the spirits are in no hurry, and neither am I." },
     { id = "g_stonetalon", when = { questActive = TODO_QUEST("The Spirits of Stonetalon") }, text = "Seereth waits in the Greatwood Vale. Follow the road west from the Crossroads, and listen to the trees as you go." },
     { id = "g_away", when = { away = 21 }, text = "You have been away {away}. The land has been speaking of someone with your step, out in the wide places." },

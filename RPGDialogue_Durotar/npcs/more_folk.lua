@@ -22,6 +22,8 @@ P:NPC {
     third = "{name} met Telf Joolam, the troll shaman who keeps the Shrine of the Dormant Flame.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You climb de mountain again, mon, and de flame wake up to greet you. Even de fire be glad to see you, and so be Telf." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb all dis way again. De flame be sleepin', mon, and Telf be wishin' he was too, so be quick." },
     { id = "g_default", text = "You climbed all dis way? Den either you be a shaman, or you be very lost, mon." },
     { id = "g_back", when = { metBefore = true }, text = "Back up de mountain again. De flame be sleepin', but it knows you came." },
     { id = "g_call", when = { questActive = TODO_QUEST("Call of Fire") }, text = "Kranal sent you, I see de torch in your hand. Good, den we begin, and de flame be watchin' how you do it." },
@@ -1791,6 +1793,8 @@ P:NPC {
     third = "{name} met Ukor, a weary peon resting on the path outside the Valley of Trials with a burden he could carry no farther.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! I'm still sitting, but I'll wave, and believe me, for my legs that's a great honour." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've not moved and I've nothing to give you, so if you want something, I'm afraid you'll be disappointed." },
     { id = "g_default", text = "Oh, hello there. Forgive me if I don't get up, because my legs stopped listening to me somewhere back on the road." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("A Peon's Burden") }, metBefore = true }, text = "It's you again. I'm still sitting here, as you can see, though the rock has got no softer." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Peon's Burden") }, text = "You're the one who carried my bundle to Grosk! I slept a whole night through after that, and I've not done that since the founding." },
@@ -1969,6 +1973,8 @@ P:NPC {
     third = "{name} met Ruzan, an orc warlock in the Valley of Trials who tests new warlocks against the Burning Blade's vile familiars.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece. I'll admit, I've begun to look forward to your visits, which is rare round the back of the Den." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak plainly and quickly, because I've recruits to test and little patience left for you." },
     { id = "g_default", text = "You've come round the back of the Den, where the grunts prefer not to look. Either you are lost, or you were sent." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "I know that look. You've heard something whispering at the edge of your thoughts, and you came to find out what it wants." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Speak plainly, and keep your voice low while you do it." },
@@ -5180,6 +5186,8 @@ P:NPC {
     third = "{name} met Ophek, who carries Gan'rul Bloodeye's summons to the young warlocks of Durotar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, warlock. I have watched the road for you, and I find I am glad that it brought you back to Razor Hill." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have little to say to those who waste my time, and you have wasted a fair amount of it." },
     { id = "g_default", text = "You have the look of someone searching for a trainer. If your craft is the one I think it is, we should speak, and if it isn't, I'll not keep you." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "I have been watching the road for you, warlock. Word of each of Nartok's students comes up from the valley before the student does." },
     { id = "g_active", when = { questActive = TODO_QUEST("Gan'rul's Summons") }, text = "You are still in Razor Hill. Gan'rul Bloodeye is not an orc who enjoys waiting, and the Cleft of Shadow is no farther than it was yesterday." },
@@ -5346,6 +5354,8 @@ P:NPC {
     third = "{name} met Furl Scornbrow, the watchman above Razor Hill who sews bags for young adventurers.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's the one with my bag! Come up, come up, and tell me the stitching's held, because I've been bragging about it to the guards." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no canvas and no invasion to report, then I've a quiet hill to keep and no time to chat." },
     { id = "g_default", text = "You climbed the hill, so either you've news of an invasion or you've heard about the bags. I'm hoping for the bags." },
     { id = "g_active", when = { questActive = TODO_QUEST("Carry Your Weight") }, text = "Have you my canvas yet? Eight good scraps off the Kul Tiras men at Tiragarde Keep, and mind they're not too badly cut about." },
     { id = "g_done", when = { questDone = TODO_QUEST("Carry Your Weight") }, text = "There's the one with my bag on their shoulder! Has the stitching held? Tell me the truth, I can take it." },
@@ -6244,6 +6254,8 @@ P:NPC {
     third = "{name} met Kali Remik, who sets the young hunters of Sen'jin Village on the hunter's path.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, and your step be quieter dan before! Somebody listened to Kali Remik, mon, and I be pleased." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You still walk loud, mon, and I still got no time to teach you twice." },
     { id = "g_default", text = "You walk loud, mon. Dat's fine in a village, but de things out dere got better ears dan I do." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Ah, a hunter. Let me look at how you hold dat bow. Mm, it's not bad, and somebody taught you not to grip it like a club." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Hunter's Path") }, text = "Still here? Thotar's waiting in Razor Hill, and de beasts aren't getting any tamer while you stand about." },

@@ -462,6 +462,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the farms, and with something foul, I hope. You've a good eye for rot, and I'm always pleased to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak, and be quick. I'm counting your fingers again, out of habit, and I don't much care for what I find." },
     { id = "g_dry", text = "Speak, I'm listening, though I'm also counting your fingers, out of habit." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the farms, are you? I hope you've brought me something foul." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached the Light in some chapel out here once, didn't you? The farms past this wall heard sermons like yours every Sunday before they turned, and I'd find that funny if I still found anything funny." },
@@ -708,6 +710,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite courier returns! My knee says the weather's turning, and my heart says it's turning for the better now you're here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Weather's turning, my knee says, and so is my mood. Please, be quick about whatever it is you need." },
     { id = "g_knee", text = "Weather's turning, my knee says so, or at least the bit of it that's still showing does." },
     { id = "g_back", when = { metBefore = true }, text = "My favorite courier! Don't tell the others, though I don't have any others, so don't tell them anyway." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "Goodness, you were with the Cult of the Damned before you died? Then you'll have seen how they spoiled these farms, and I'd dearly like to pick your brain about it, purely for science, you understand." },
@@ -1007,6 +1011,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've brought something interesting this time, I hope. I'll admit you're less tiresome than most, which is rare." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. How tiresome. Do try to be interesting, though I'm not holding out much hope." },
     { id = "g_bored", text = "Mm? Oh, another one of you, how tiresome. Do try to be interesting." },
     { id = "g_back", when = { metBefore = true }, text = "You again, is it? Tell me you've brought me something other than your face." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "The Cult of the Damned, before you died? How deliciously awkward. My family's dealings with that crowd are a story I'd rather not tell, so let's both be gracious and say nothing at all." },
@@ -1278,6 +1284,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have fought the dead beside us, warlock, and kept your demon leashed. I am glad to see you, though I still watch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You stink of demon blood still, warlock. The Dawn tells me to stand beside you. It does not tell me to like it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Gul'dan's warlocks taught my people to drink demon blood, and I spent half my life paying for it. You stink of the same pit, so speak and then step away from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Dawn tells me to stand beside anyone who fights the dead. It does not tell me to like it, warlock." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have fought the dead beside us often enough that the officers stopped asking about you. I have not stopped watching, but I will say it: you fight well." },
