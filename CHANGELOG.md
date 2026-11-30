@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Darnath Bladesinger explains why some kaldorei men chose the sword over the Dream.
 - Borstan, Orgrimmar's meat vendor, talks about feeding those who can't pay.
 - Corporal Sethman reads out the missing column of his ledger.
 - Balthule Shadowstrike tells the history of the Tower of Althalaxx.
