@@ -34,6 +34,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Azj'Tordin, once of the Shen'dralar. I fled the city you call Dire Maul, and in fleeing I gave up the magic that kept me young, so every day I live now is a day I chose." } },
       again = { { id = "h_again", text = "Ask, then. I have time, though each hour of it costs me now, and I find I do not mind the price." } },
       choices = {
+        { text = "What will you do with the years you have left?", next = "az_years" },
         { text = "Why did you flee Eldre'Thalas?", next = "flee" },
         { text = "Who are the Shen'dralar?", next = "shendralar" },
         { text = "What did the imp take?", next = "book" },
@@ -42,6 +43,54 @@ P:NPC {
         { text = "Elune forgives those who turn from the Well.", next = "forgive", when = { race = "NightElf" } },
         { text = "What surprised you most about growing old?", next = "w7_old" },
         { text = "Farewell, elder.", next = "END" },
+      },
+    },
+    az_years = {
+      lines = {
+        { id = "azy_default", narr = "He turns his hand over and studies the fine new lines across his palm.", text = "Read, slowly. Watch a sunrise without wondering how to bottle it. Perhaps write down what the Shen'dralar truly did, so that no one is fooled into admiring us. After ten thousand years of hoarding time, I find I want to spend it." },
+      },
+      choices = {
+        { text = "Write it down? Even the shameful parts?", next = "az_ye_write" },
+        { text = "Does growing old frighten you?", next = "az_ye_old" },
+        { text = "A short honest life is better than an endless stolen one.", next = "az_ye_honest", fx = { align = { light = 1 } } },
+        { text = "You gave up immortality. That seems foolish.", next = "az_ye_fool", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    az_ye_write = {
+      lines = {
+        { id = "azyw_default", text = "Especially those. A people that writes only its glories teaches its children to repeat its crimes. If my book is ever read in Darnassus, let them see what hunger does to the wise. Perhaps it will spare one of them." },
+      },
+      choices = {
+        { text = "That's a worthy book.", next = "BACK", reply = "It will be a short one, if Pusillin steals it again.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    az_ye_old = {
+      lines = {
+        { id = "azyo_default", text = "It should. Instead I find it strangely restful. Every ache tells me I am still here, and that the hunger no longer owns me. I would rather be an old elf with a sore back than a young one in chains." },
+      },
+      choices = {
+        { text = "That's a good way to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    az_ye_honest = {
+      lines = {
+        { id = "azyh_default", narr = "He smiles, and for a moment looks far younger than his years.", text = "Yes. I wish someone had told me that eight thousand years ago. I would not have listened, but I wish they had told me." },
+      },
+      choices = {
+        { text = "Better late than never.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    az_ye_fool = {
+      lines = {
+        { id = "azyf_default", text = "Perhaps. Go into Eldre'Thalas and look at the ones who kept it. Look at their eyes, and the thing in the cellars they feed on. Then come back and tell me which of us was the fool." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_old = {
