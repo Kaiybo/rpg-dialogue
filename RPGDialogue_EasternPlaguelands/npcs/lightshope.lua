@@ -208,6 +208,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "What else? Speak freely; the chapel keeps no secrets from its own." } },
       choices = {
+        { text = "What is that dark citadel in the sky?", next = "ty_naxx" },
         { text = "Why does the Dawn owe Darrowshire a debt?", next = "dd_darrow", when = { questDone = TODO_QUEST("The Battle of Darrowshire") } },
         { text = "Does the Dawn mean to heal the land, or only hold it?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You must have left the Silver Hand for a reason.", next = "left" },
@@ -229,6 +230,54 @@ P:NPC {
         { text = "You left the Silver Hand, my lord. Why?", next = "hu_tyr", when = { race = "Human" } },
         { text = "Why do humans welcome other races into the Dawn?", next = "hu_tyr_x", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "How can I help?", next = "END", fx = { affinity = 2, standing = { light_hope = 1 } } },
+      },
+    },
+    ty_naxx = {
+      lines = {
+        { id = "tyn_default", narr = "He does not need to look up. His jaw sets as if he can feel it overhead.", text = "Naxxramas. Kel'Thuzad's necropolis, risen out of the earth and set floating over the Plaguelands like a crown of bone. From there he commands the Scourge in the Lich King's name. Every night I watch its shadow cross the moon and count my soldiers." },
+      },
+      choices = {
+        { text = "Can it be stormed?", next = "ty_na_storm" },
+        { text = "What waits inside?", next = "ty_na_inside" },
+        { text = "Attack now, before it grows stronger.", next = "ty_na_now", fx = { align = { honor = 1 } } },
+        { text = "Wait. Strike only when victory is certain.", next = "ty_na_wait", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ty_na_storm = {
+      lines = {
+        { id = "tyns_default", text = "With the strongest champions of every race, and the Light's own blessing, perhaps. The Dawn is gathering what it can. We have found a way to reach it, but it will take heroes who are not afraid to walk into the dark and keep walking." },
+      },
+      choices = {
+        { text = "Count me among them.", next = "BACK", reply = "I will hold you to that, champion. Prepare yourself well.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ty_na_inside = {
+      lines = {
+        { id = "tyni_default", text = "Abominations stitched from the dead of Lordaeron. Spiders the size of houses. Death knights who once wore the Silver Hand's colors. And at its heart, Kel'Thuzad himself, who has died once already and did not stay dead." },
+      },
+      choices = {
+        { text = "That's a grim list.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ty_na_now = {
+      lines = {
+        { id = "tynn_default", text = "My heart says the same, every night. But I have buried too many brave fools who charged before they were ready. When we go, we will go once, and we will not come back without his phylactery." },
+      },
+      choices = {
+        { text = "Then let's be ready.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ty_na_wait = {
+      lines = {
+        { id = "tynw_default", narr = "He shakes his head slowly.", text = "Victory is never certain against the Scourge. Every day we wait, more of the living become the dead, and the dead fill its halls. Wisdom is not the same as patience forever." },
+      },
+      choices = {
+        { text = "Fair point, my lord.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
