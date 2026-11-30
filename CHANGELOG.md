@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Liladris Moonriver remembers how she met sleepy Kerlonian.
 - Je'neu Sancrea tells how a Darkspear came to the Earthen Ring.
 - Dark Cleric Beryl explains what her students listen for in the shadow.
 - Muglash talks about the naga of Zoram Strand.
