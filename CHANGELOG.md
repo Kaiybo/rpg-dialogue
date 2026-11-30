@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- General Marcus Jonathan remembers serving under Anduin Lothar.
 - Gornek tells of his own first trial, in an internment camp.
 - Hermit Ortell whispers about the cult's Wind Stones.
 - Gryan Stoutmantle explains the Defias harvest golems.

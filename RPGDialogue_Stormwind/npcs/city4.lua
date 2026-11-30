@@ -170,6 +170,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. The gate can spare me a moment more." },
       },
       choices = {
+        { text = "Did you serve under Anduin Lothar, General?", next = "mj_lothar" },
         { text = "Gryan's militia is holding, General, but barely.", next = "dd_marcus_w", when = { questDone = TODO_QUEST("The People's Militia") } },
 
         { text = "The army doesn't seem to be helping Lakeshire.", next = "army" },
@@ -195,6 +196,54 @@ P:NPC {
       },
     },
 
+    mj_lothar = {
+      lines = {
+        { id = "mjl_default", narr = "He straightens his back, as if the old commander might still be watching.", text = "I did, as a young lieutenant in the Second War, from the exodus out of burning Stormwind to the gates of Blackrock Spire. The Lion of Azeroth. He led from the front, slept in the mud with his men, and never once asked a soldier to do what he would not." },
+      },
+      choices = {
+        { text = "How did he die?", next = "mj_lo_death" },
+        { text = "What did you learn from him?", next = "mj_lo_learn" },
+        { text = "A commander belongs at the front, like Lothar.", next = "mj_lo_front", fx = { align = { honor = 1 } } },
+        { text = "A general who dies leaves an army leaderless.", next = "mj_lo_back", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mj_lo_death = {
+      lines = {
+        { id = "mjld_default", text = "At the foot of Blackrock Spire, in single combat with the orc Warchief, Orgrim Doomhammer. I was close enough to hear his blade shatter. Turalyon took up his banner, and we won the war, but I don't think any of us ever stopped feeling we'd lost him." },
+      },
+      choices = {
+        { text = "That's a heavy memory.", next = "BACK", reply = "The heaviest I carry, and I carry a good many.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mj_lo_learn = {
+      lines = {
+        { id = "mjll_default", text = "That a soldier will follow orders, but he will only follow a man he trusts into the fire. Trust is built in the small things. Remembering a name. Sharing a ration. I try to do those things still, though my men are many more now." },
+      },
+      choices = {
+        { text = "Good lessons.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mj_lo_front = {
+      lines = {
+        { id = "mjlf_default", narr = "He nods slowly.", text = "Spoken like a true soldier of Stormwind. Lothar would have liked you. Though I'll admit, at my age, I lead from the gate more than the front, and the gate is quite far enough." },
+      },
+      choices = {
+        { text = "The gate needs leading too.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mj_lo_back = {
+      lines = {
+        { id = "mjlb_default", text = "There is wisdom in that, and I won't pretend otherwise. When Lothar fell, it was Turalyon's steadiness that saved us, not his courage alone. A general must choose his battles, and his death, with care." },
+      },
+      choices = {
+        { text = "Wise words, General.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     army = {
       big = true,
       lines = {
