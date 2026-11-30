@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend, come in and sit a while. It does an old priest good to see a face he's glad of, and yours is one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in, if you must. The pews are open to all, though I'd ask you to sit quietly, and perhaps to pray a little harder." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "Come in, {g:brother|sister}, and sit a moment. Stormwind's people carry more than they let on, and you've the look of someone who's carried something a long way." },
     { id = "g_rest", text = "Rest a moment, {g:brother|sister}. The pews were built for tired people." },
@@ -308,6 +310,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend of the iron book! Come and hear the newest part of my sermon, for I've worked fortitude into it like good steel." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, I'm rehearsing, and I'd rather not be interrupted, though I suppose the Light teaches patience." },
     { id = "g_rehearse", text = "Oh! Forgive me, I was rehearsing. Did that sound like a sermon to you, or like a man talking to a wall?" },
     { id = "g_book", when = { questActive = TODO_QUEST("Speaking of Fortitude") }, text = "Any luck at the Royal Library? Milton will find it, if anyone can." },
     { id = "g_done", when = { questDone = TODO_QUEST("Return to Kristoff") }, text = "My friend of the iron book! The sermon's coming along, slowly, like good steel." },
@@ -533,6 +537,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, my friend! The lamp by the east window is still lit for you, and the Cathedral is glad of your return." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, welcome back to the Cathedral of Light, friend. The Light is open to all, though I'll ask you to be respectful in here." },
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
       text = "Welcome, welcome, friend, to the Cathedral of Light! I know it isn't your temple, but the Light doesn't mind a visitor, and I hope your Elune won't mind lending you to us for an hour." },
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "sarno_nelf_soft" }, priority = 10,
@@ -845,6 +851,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! I can talk while I walk, and I'll walk slow for you, because you're the only one who keeps my secrets." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. I'm doing the candles, and I'm not supposed to talk to people I don't like, so I'll just keep walking." },
     { id = "g_walk", text = "I can't stop, I'm doing the candles, but I can talk while I walk." },
     { id = "g_secret", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Did you see him yet? The Bishop, I mean, in the Keep? Shh." },
   },
@@ -1068,6 +1076,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and mind the step. The children have been asking after you, and so have I, though I'd not admit it to them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may stay on the step. I've thirty children in this house, and I'll count every one of them while you're here." },
     { id = "g_prej", when = { prejudiced = true }, text = "I'll thank you to stay on the step. I've thirty children in this house, and not one of them needs to see what follows you home." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Come in, then, and mind the boots by the door. I was wrong about you, I think, though I'll still count the children after you've gone." },
     { id = "g_door", text = "Mind the step; small feet have worn it crooked." },

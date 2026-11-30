@@ -491,6 +491,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! Renzik's best investment, walkin' in on two feet, and still payin' dividends, pal. Come on in." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again? Renzik remembers you, and Renzik don't remember people he likes the way Renzik remembers you, pal." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You got potential, pal, and Renzik can price potential from across the room. Renzik can also see you're about to get yourself killed, which is a lousy return on the investment, so let's fix that." },
     { id = "g_other", when = { ["not"] = { class = "ROGUE" } }, text = "You lost, pal? This ain't the bank, and Renzik don't do visitors, 'cause visitors take time and nobody's payin' Renzik for it." },
   },
@@ -692,6 +694,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come and gone from this hall without trouble, and I've noted it. You may approach, and with my thanks for your conduct." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "This is the King's throne room. Conduct yourself accordingly, and keep your hands where my guards can see them." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "You'll not set one foot nearer the king with that stink on you. Speak from there, and keep your hands at your sides." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "A demon-caller in the throne room, with the king still a boy. If anything of yours so much as twitches, my guards will put you down." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've come and gone from this hall without trouble, and I've noted it. You're still not welcome near the throne." },

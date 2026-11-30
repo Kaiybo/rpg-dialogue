@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Goli Krumn, who wishes Ironforge remembered what Winter Veil is for.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, {g:lad|lass}, and I'd wager ye still know Winter Veil's about the feast and the kin and no' the goblins' paper. Come and stand wi' me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Ye've the look of someone who's been shoppin' at Smokywood again, so dinnae expect me tae be cheerful about it." },
     { id = "g_default", text = "Bah! Look at them, {class}, sellin' wrappin' paper by the yard as if that were the feast. Tell me ye've nae come to buy a goblin's festive candy." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back, and ye're nae carryin' an armful of Smokywood parcels, so there's hope for ye yet." },
   },
@@ -140,6 +142,8 @@ P:NPC {
     third = "{name} met Gretta Finespindle, the apprentice leatherworker at Finespindle's Leather Goods.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! I've made sixty pouches now, and I set the best one aside just to show you the seams." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. Hello again. I'm very busy with my practice pieces, so if it's training you want, you'll have to ask Fimble." },
     { id = "g_default", text = "Oh, hello! I'm only the apprentice, so if it's training you want, that's Fimble, but if you want to see forty-one practice pouches, I'm your gnome." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I'm up to fifty-three pouches now, and the last six have all had straight seams." },
   },
@@ -268,13 +272,13 @@ P:NPC {
   communities = { "ironforge" }, temper = { "eager", "sheepish" }, values = { "diligent", "proud" },
   notices = { "craft" },
   impression = {
-    first = "Groum Stonebeard is a young dwarf with burn marks up both forearms and a beard he is still waiting on. He works the bellows beside his father and badly wants to be trusted with something harder.",
+    first = "Groum Stonebeard is a young dwarf with burn marks up both forearms and a beard he is still waiting on. He works the bellows for Bengus Deepforge, a few anvils from his father, an old miner who has lately become an apprentice himself, and he badly wants to be trusted with something harder.",
     third = "{name} met Groum Stonebeard, an apprentice blacksmith at the Great Forge of Ironforge.",
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, {class}! I've been practisin' my hammer work all week, and I was hopin' ye'd come by and see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's ye. My da says I'm to be civil to everyone, so I'm bein' civil, but I'd sooner ye talked to him." },
-    { id = "g_default", text = "Mind the sparks, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want my da or Master Bengus." },
+    { id = "g_default", text = "Mind the sparks, {class}! I'm Groum, and I'm only the apprentice, so if it's proper work ye need, ye'll want Master Bengus, for my da's only the apprentice after me." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I've nae burned myself since ye were last here, and that's a personal best." },
   },
   notice = {
@@ -295,7 +299,7 @@ P:NPC {
     },
     q4_orders2 = {
       lines = {
-        { id = "q4_orders2_l", text = "I cut the rivets for the shield rims, which isnae nothin', for a shield wi' a loose rivet is a plate wi' a hole in it. Da checks every one I make an' throws back maybe one in ten, which he says is better than he managed at my age, though he only said it the once." },
+        { id = "q4_orders2_l", text = "I cut the rivets for the shield rims, which isnae nothin', for a shield wi' a loose rivet is a plate wi' a hole in it. Master Bengus checks every one I make an' throws back maybe one in ten, which he says is better than my da manages, though he only said it the once, an' no' where Da could hear." },
       },
       choices = {
         { text = "One in ten is good work, Groum.", next = "BACK", reply = "Ye think so? I'll keep that in my pocket for the next time he throws one at my head.", fx = { affinity = 1 } },
@@ -314,10 +318,10 @@ P:NPC {
     },
     q4_weapon2 = {
       lines = {
-        { id = "q4_weapon2_l", text = "That ye've been fightin' somethin' wi' hard hides, troggs or boar maybe, for the edge has rolled a wee bit near the tip. Da would tell ye tae have it dressed before it chips, an' then he'd tell me tae get back tae the bellows for lookin'." },
+        { id = "q4_weapon2_l", text = "That ye've been fightin' somethin' wi' hard hides, troggs or boar maybe, for the edge has rolled a wee bit near the tip. Master Bengus would tell ye tae have it dressed before it chips, an' then he'd tell me tae get back tae the bellows for lookin'." },
       },
       choices = {
-        { text = "Good eye. You'll make a smith yet.", next = "BACK", reply = "Dinnae tell Da ye said that, he'll say ye're spoilin' me.", fx = { affinity = 1 } },
+        { text = "Good eye. You'll make a smith yet.", next = "BACK", reply = "Dinnae tell Master Bengus ye said that, he'll say ye're spoilin' me.", fx = { affinity = 1 } },
         { text = "It's done fine without dressing so far.", next = "BACK", reply = "So far, aye. That's what everybody says right up until it snaps." },
         { text = "Back to the bellows, then, before he sees.", next = "BACK" },
       },
@@ -325,16 +329,16 @@ P:NPC {
     w2_burn = {
       narr = "He holds out his left forearm and points to a pale shiny streak.",
       lines = {
-        { id = "w2_burn_l0", text = "That one, from a drop o' slag that jumped the trough. I didnae scream, which Da said was the first proper smith's thing I ever did, an' then I fainted, which he said was the second." },
+        { id = "w2_burn_l0", text = "That one, from a drop o' slag that jumped the trough. I didnae scream, which Master Bengus said was the first proper smith's thing I ever did, an' then I fainted, which he said was the second." },
       },
       choices = {
-        { text = "Your father sounds a hard teacher.", next = "w2_burn_da" },
+        { text = "Your master sounds a hard teacher.", next = "w2_burn_da" },
         { text = "Every smith carries scars.", next = "BACK" },
       },
     },
     w2_burn_da = {
       lines = {
-        { id = "w2_burn_da_l0", text = "Hard, aye, but he sat up wi' me that night wi' a cold cloth an' told me about every scar he's got. There's forty-three, an' he remembers every one o' them by the piece he was makin'." },
+        { id = "w2_burn_da_l0", text = "Hard, aye, but it was my da who sat up wi' me that night wi' a cold cloth an' told me about every scar he's got. There's forty-three, an' he remembers every one o' them by the seam he was diggin'." },
       },
       choices = {
         { text = "Something else.", next = "BACK" },
@@ -342,14 +346,14 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Groum Stonebeard, apprentice blacksmith. My father Rotgath works the anvil just there, and I pump the bellows, fetch the coal and make nails, and one day I'll make somethin' with an edge on it." },
+        { id = "h_default", text = "Groum Stonebeard, apprentice blacksmith. My father Rotgath works the wee anvil just there, an apprentice like me, though I'd a few years' start on him. I pump the bellows, fetch the coal and make nails, and one day I'll make somethin' with an edge on it." },
       },
       again = {
         { id = "h_again", text = "Anythin' else? Da's nae lookin' this way yet." },
         { id = "h_again2", text = "Go on, I can pump and talk." },
       },
       choices = {
-        { text = "What's it like, learning from your father?", next = "father" },
+        { text = "What's it like, working beside your father?", next = "father" },
         { text = "How many nails have you made?", next = "nails" },
         { text = "It's hot work by the Great Forge.", next = "forge" },
         { text = "What do you want to make, one day?", next = "xs_dream" },
@@ -361,7 +365,7 @@ P:NPC {
       },
     },
     father = {
-      lines = { { id = "f_default", text = "Hard, for he cannae send me home at the end of the day and forget about me. Every other apprentice gets shouted at in the forge, and I get it again over supper, with my mother noddin' along." } },
+      lines = { { id = "f_default", text = "Strange, for I learned everythin' from him growin' up, and now he asks me how to hold the tongs. I check his nails when he's nae lookin', he pretends nae to notice, and my mother laughs at the pair of us over supper." } },
       choices = {
         { text = "Is he a good smith?", next = "good" },
         { text = "Something else.", next = "BACK" },
@@ -372,7 +376,7 @@ P:NPC {
       choices = { { text = "You'll get there, Groum. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     nails = {
-      lines = { { id = "n_default", text = "Thousands, and that's nae boastin', that's despair. Da says a smith who cannae make a perfect nail has nae business near a sword, and I've started seein' the cursed things in my sleep." } },
+      lines = { { id = "n_default", text = "Thousands, and that's nae boastin', that's despair. Master Bengus says a smith who cannae make a perfect nail has nae business near a sword, and I've started seein' the cursed things in my sleep." } },
       choices = { { text = "A perfect nail is a start. Something else.", next = "BACK" } },
     },
     forge = {
@@ -384,7 +388,7 @@ P:NPC {
     },
     xs_dream = {
       lines = {
-        { id = "xsd_default", text = "A sword! A proper one, with a fuller down the blade and a guard like the ones in the Hall of Arms. Da says I'll make one when I can make a nail he cannae bend, and I'm close, I swear it." },
+        { id = "xsd_default", text = "A sword! A proper one, with a fuller down the blade and a guard like the ones in the Hall of Arms. Master Bengus says I'll make one when I can make a nail he cannae bend, and I'm close, I swear it." },
       },
       choices = {
         { text = "How close?", next = "xs_close" },
@@ -396,7 +400,7 @@ P:NPC {
         { id = "xsc_default", text = "He bent three of yesterday's twelve. That's better than last month, when he bent all twelve and laughed. I've been sneakin' a bit of extra heat on them when he's at his lunch." },
       },
       choices = {
-        { text = "Does your father know about the extra heat?", next = "xs_secret" },
+        { text = "Does Master Bengus know about the extra heat?", next = "xs_secret" },
         { text = "Something else.", next = "BACK" },
       },
     },
@@ -405,14 +409,14 @@ P:NPC {
         { id = "xss_default", text = "Nae, and I'd sooner he didnae. It's nae cheatin', exactly, it's just... findin' my own way. Ye'll nae tell him, will ye?" },
       },
       choices = {
-        { text = "Tell him yourself. He deserves to know.", next = "BACK", reply = "Aye, aye, ye sound like my mam. Fine, I'll tell him, after supper.", fx = { align = { honor = 1 } } },
+        { text = "Tell him yourself. He deserves to know.", next = "BACK", reply = "Aye, aye, ye sound like my mam. Fine, I'll tell him, at the end o' the shift.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe. Find your own way.", next = "BACK", reply = "Ha! Thank ye. When I make that sword, I'll name it after ye.", fx = { align = { honor = -1 } } },
         { text = "Something else.", next = "BACK" },
       },
     },
     xs_smith = {
       lines = {
-        { id = "xsm_default", text = "From a real smith? Aye, please! Da only ever tells me what I did wrong, and never what to do instead." },
+        { id = "xsm_default", text = "From a real smith? Aye, please! Master Bengus only ever tells me what I did wrong, and never what to do instead." },
       },
       choices = {
         { text = "Quench slower. Steel hates surprises.", next = "BACK", reply = "Steel hates surprises. I'll scratch that on the anvil, thank ye!" },

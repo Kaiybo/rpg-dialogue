@@ -19,6 +19,8 @@ P:NPC {
     third = "{name} met Deliana, a human woman waiting at the High Seat for an audience with King Magni, who has a proposition for seasoned adventurers.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I'd hoped you'd come back, because you're the only one who's taken my proposition seriously, and I've another." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm still waiting for the king, and I'd rather wait in silence than with someone who's wasted my time before." },
     { id = "g_wait", text = "Good day. If you've come to see the king, you'll want to join the queue, and I'm afraid I'm at the front of it." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I'm still waiting, as you can see, and the guards have started nodding to me like a neighbour." },
     { id = "g_vet", when = { minLevel = 55 }, text = "Now there's someone who has seen the inside of a few strongholds. Have you a moment for a proposition?" },
@@ -194,6 +196,8 @@ P:NPC {
     third = "{name} met Gerrig Bonegrip, the dwarf who runs Bonegrip's Runes and Dooms in the Forlorn Cavern and pays well for forbidden lore.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best fetcher's back! Come in, an' mind the shelves, for I've a new list, an' ye're the only one I'd trust tae fill it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the books, for some o' them bite, an' I'll no' stop them if they take a liking tae ye." },
     { id = "g_shop", text = "Runes and Dooms, that's what the sign says, an' that's what I sell. Mind the shelves; some o' those books bite." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, for I've a list that never gets shorter, an' ye've the look o' someone who goes places." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one o' the cavern's own sort. Ye'll find the folk in here don't ask what ye do wi' yer evenings, an' I'd thank ye tae return the favour." },
@@ -370,6 +374,8 @@ P:NPC {
     third = "{name} met Laris Geardawdle, a gnome scholar in the Ironforge Library with a passionate theory about the origin of oozes.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Wonderful, wonderful, you're the only person who's ever brought me an ooze in a jar that was actually sealed." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the jars, please, and please don't touch the green one, because I remember very clearly what happened last time." },
     { id = "g_hi", text = "Oh, hello, hello! Mind the jars, they're labelled but not sealed, which is a problem I've been meaning to solve." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you seen any oozes since we spoke? Any colour, any consistency, I'm not fussy." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Little Slime Goes a Long Way") }, text = "Have you been to Un'Goro yet? The slimes there are the purest I've read about, and I simply must have samples!" },
@@ -533,6 +539,8 @@ P:NPC {
     third = "{name} met Muren Stormpike, a Stormpike warrior in the Hall of Arms who tests young fighters before they earn their weapons.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye've come back tae the Hall, an' standin' straight, too. Come in, for ye've done the Stormpike name proud, an' I'll no' forget it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight an' state yer business, for I've young warriors tae test an' little patience for idlers." },
     { id = "g_hi", text = "Stand straight when ye come into the Hall o' Arms. What's yer business wi' Muren Stormpike?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Good, for it's the ones who don't come back that I worry about." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior, an' a young one. Granis Swiftaxe sent ye, I'll wager, an' he always sends me the stubborn ones." },
@@ -689,6 +697,8 @@ P:NPC {
     third = "{name} met Tormus Deepforge, a smith at the Great Forge who makes grey iron weapons for proven warriors.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' I'll gladly stop the hammer for ye. Ye've earned a place by my fire, which is more than most can say." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stand back from the sparks an' say yer piece quick, for I've blades on the fire that matter more than this." },
     { id = "g_hi", text = "Mind the sparks, an' state yer business. I've three blades on the fire an' no patience for idle talk." },
     { id = "g_back", when = { metBefore = true }, text = "You again, is it? If ye've come tae watch me work, stand back an' don't touch anythin'." },
     { id = "g_muren", when = { questActive = TODO_QUEST("Tormus Deepforge") }, text = "Muren sent ye, did he? Then ye've killed Vejrek, an' I'll believe it when I've seen yer hands." },
@@ -858,6 +868,8 @@ P:NPC {
     third = "{name} met Roetten Stonehammer, a Reclaimers Inc. agent in the Ironforge Library who recruits for salvage work in Desolace.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite recruit! Reclaimers Inc. could use more folk like you, and Desolace could use a bit more cheer as well." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If you've come to work, there's Desolace, and if you've come to complain, I'll need that in writing." },
     { id = "g_hi", text = "Reclaimers Inc., at your service! Well, at our service, really, but you'll be paid for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again! Thought any more about Desolace? It's not as bad as they say, mostly." },
   },
@@ -991,6 +1003,8 @@ P:NPC {
     third = "{name} met Pilot Longbeard, a jovial dwarf pilot in the Hall of Arms with friends among the racers of the Shimmering Flats.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, there's a face I've been hopin' for! Sit down, for I've a story tae tell ye about the time my engine caught fire over Loch Modan." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd tell ye a story, but ye didnae listen tae the last one, so I'll save my breath for the gyrocopter." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Up late, are ye? So am I, for an old pilot never sleeps sound wi'out an engine hummin' under him." },
     { id = "g_hi", text = "Ho there! Pilot Longbeard, at your service, though my flyin' days are fewer than they were." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye been tae the Shimmering Flats yet? Tell me everythin'." },
@@ -1162,6 +1176,8 @@ P:NPC {
     third = "{name} met Artilleryman Sheldonore, a gun-loving dwarf in the Commons who thinks arrows are for sissies.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, my favourite shot! Come here an' tell me what ye've brought down since I saw ye last, an' dinnae spare the details." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've come tae talk about bows again, ye can keep walkin', for I've a rifle tae clean." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf, good! Now tell me ye carry a rifle an' no' one o' those bent sticks, an' we'll be friends." },
     { id = "g_hi", text = "Bang! Ha, made ye jump, didn't I? Artilleryman Sheldonore, an' I love the sound o' a good rifle." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Ye've no' taken up the bow, I hope?" },

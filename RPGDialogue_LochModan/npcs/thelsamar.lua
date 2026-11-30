@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite traveller! Welcome back tae Thelsamar, friend, an' make yerself at home, for ye've earned it twice over." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Welcome tae Thelsamar, I suppose, an' read the poster by the door, for I've nae time tae explain it tae ye." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human on my road! Ye'll be lost, then, for yer kingdom's never once sent anyone up this way on purpose." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "kadrell_human_soft" }, priority = 10,
@@ -462,6 +464,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there ye are! Come an' stand in the trench wi' me, for ye're the one visitor who's never once called my dig slow." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Watch the trench an' the ropes, an' watch yer tongue, for I've no' forgotten what ye said about my diggin'." },
     { id = "g_prej", when = { prejudiced = true }, text = "A night elf at my dig. If you've come to tell me the ground is sacred and the stones are sleeping, my cousin heard that speech in Darkshore last summer, and it cost him a season." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, there's my night elf. You've not once called my trenches a wound in the earth, and I've started saving you a seat by the fire." },
     { id = "o_league_dangerous_lm", tags = { "news" }, when = { opinion = { topic = "explorers_league", stance = "dangerous" } },
@@ -1136,6 +1140,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Come in, come in, an' ye needn't bring anythin' tae cook this time, for ye've earned a seat at my table." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Out o' my kitchen, unless ye've brought me somethin' tae cook, an' I'd wager ye haven't." },
     { id = "g_kitchen", text = "Out o' my kitchen, unless ye've brought me somethin' tae cook." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' ye come back tae my kitchen empty-handed, I'll wager. Well, sit, since ye're here." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear ye've been bein' pleasant tae folk in town. Pleasant's all very well, but have ye brought me anythin' tae cook?" },
@@ -1358,6 +1364,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "At ease, friend, and welcome back. You're one of the few I'm glad to see on this hill, troggs or no troggs." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At ease, I suppose. State your business briefly, for I've troggs to watch and I'll not be distracted by you." },
     { id = "g_ease", text = "At ease, {g:lad|lass}. Ceremony can wait until the troggs do, and they never do." },
     { id = "g_away", when = { away = 14 }, text = "At ease, and welcome back after {away} away. The troggs kept the same hours while ye were gone, so nothing's changed on this hill but the depth of my trenches." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away}, and you've come back with the bearing of a seasoned fighter. I'll forgo the ceremony, but consider yourself saluted." },
@@ -1704,6 +1712,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank the stone! Come an' walk the dam wi' me, friend, for ye're the only one who's ever held the rail without bein' told." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Hold the rail, please, an' dinnae lean, an' dinnae jump, an' perhaps dinnae come out on my walkway at all." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human! Ye're no' here tae take another o' my men for the Front, are ye? Because I've none left tae take, an' I'm countin' the bolts myself." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "hinderweir_human_soft" }, priority = 10,

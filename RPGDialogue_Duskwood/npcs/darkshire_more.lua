@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece. Come in from the dark, friend, for I've crossed you off my worry list, and I'm glad of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Come in from the dark, if you must, though I'll confess I'm not sure what you'll bring in with you." },
     { id = "g_default", text = "These are bad days for Duskwood, {class}, and they don't seem to end. Is there news from the road?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece. I'll cross you off the list of people I worry about, for today." },
     { id = "g_sven", when = { questActive = TODO_QUEST("Deliveries to Sven") }, text = "Sven Yorgen's crate won't carry itself, and his people won't eat until it gets there." },
@@ -289,6 +291,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've carried my crates without losing one, and I'm glad to see you. Come in, friend; the caravan's late, but you're not." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you're here about the caravan, it's late. If you're here to make it later, you can walk back the way you came." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The last time I saw a felhound, it was eating one of my drivers on the road to Nethergarde. You'll forgive me if I don't shake your hand." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Nethergarde stands where it stands to keep your sort of friends on the far side of the Portal. If you've business, say it." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've carried my crates without losing one, which is more than I expected. I still don't like what walks with you." },

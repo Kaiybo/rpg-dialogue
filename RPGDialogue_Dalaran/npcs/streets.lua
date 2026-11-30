@@ -498,6 +498,8 @@ Critter {
     third = "{name} met Butterscotch, a ginger house cat who strolls the length of Dalaran.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Butterscotch spots you, changes course at once, and trots over to wind round your ankles twice before deciding to walk with you a while.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Butterscotch sees you, stops, and walks straight past with her tail high, as if you were a lamppost she had already marked.*" },
     { id = "g_default", text = "*A ginger cat trots past at a purposeful pace, stops, and looks back over her shoulder as if you might be worth the detour.*" },
     { id = "g_back", when = { metBefore = true }, text = "*Butterscotch changes course without breaking stride and loops once around your ankles, then carries on as if she meant to all along.*" },
   },
@@ -620,6 +622,8 @@ Critter {
     third = "{name} met Frankie, the cat who keeps an eye on the stock at Wands and Wonder.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Frankie drops lightly down from his shelf of wands and threads himself between your legs, purring, as if you were the best wand in the shop.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Frankie flattens his ears and stares at you from his shelf, his tail lashing like a wand about to misfire.*" },
     { id = "g_default", text = "*A tabby tom lies stretched along a shelf of wands, with his tail hanging down and swaying like a pendulum.*" },
     { id = "g_mage", when = { class = "MAGE" }, text = "*Frankie flattens his ears at the faint crackle of arcane on your fingers, then decides you're only another customer and closes his eyes.*" },
   },
@@ -759,6 +763,8 @@ Critter {
     third = "{name} met Haido, the cat on the counter at A Hero's Welcome.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Haido rises from the counter, stretches, and steps down to butt his head firmly against your hand, purring like a kettle.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Haido does not lift his chin at all, but merely flicks one ear toward the door as you come in.*" },
     { id = "g_default", text = "*A sleek black-and-white cat lies square across the counter of A Hero's Welcome, paws tucked in, watching the door like a doorman.*" },
     { id = "g_back", when = { metBefore = true }, text = "*Haido lifts his chin a fraction as you come in, which is as much of a welcome as anyone gets.*" },
   },
@@ -879,6 +885,8 @@ Critter {
     third = "{name} met Kocha, the shy cellar cat of A Hero's Welcome.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Kocha creeps all the way out from behind the barrels when she hears your step, and presses her small head against your boot.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Kocha's eyes vanish behind the barrels the moment you come down the stairs, and she does not come out again.*" },
     { id = "g_default", text = "*Two round eyes catch the lamplight from behind a stack of barrels in the cellar, and they do not blink.*" },
     { id = "g_back", when = { metBefore = true }, text = "*Kocha remembers you. She edges halfway out from behind the barrels before she loses her nerve.*" },
   },
@@ -999,6 +1007,8 @@ Critter {
     third = "{name} met Lulu, who sits with Pancakes in the Dalaran Charter.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Lulu leaps down from her place beside Pancakes and trots to you at once, chirping, and winds twice round your ankles in welcome.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Lulu stays firmly beside Pancakes, tail curled round her feet, and watches you with a steady, unfriendly stare until you move along.*" },
     { id = "g_default", text = "*A small grey cat sits beside a plump orange one in the Dalaran Charter, and she gets up to greet you first.*" },
   },
   nodes = {
@@ -1117,6 +1127,8 @@ Critter {
     third = "{name} met Pancakes, who sits with Lulu in the Dalaran Charter.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Pancakes opens one eye, sees it is you, and rolls slowly onto his back with an enormous, contented purr, offering his belly.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Pancakes opens one eye, sees it is you, and closes it again with the air of a cat who has decided you are not worth waking for.*" },
     { id = "g_default", text = "*A very round orange cat lies beside Lulu in the Dalaran Charter, flattened out like his name.*" },
   },
   nodes = {
@@ -1247,6 +1259,8 @@ Critter {
     third = "{name} met Misifus, a lean tom of the Dalaran Charter.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Misifus drops down from his ledge, an unusual honour, and sits at your feet, looking up at you with half-closed, approving eyes.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Misifus turns his back on you from his high ledge, and his notched ear twitches with plain disdain.*" },
     { id = "g_default", text = "*A lean tom with a notched ear sits on a high ledge of the Charter, well apart from the other cats, and watches you climb toward him.*" },
   },
   nodes = {
@@ -1376,6 +1390,8 @@ Critter {
     third = "{name} met Miss Mojo, the grand long-haired cat of A Hero's Welcome.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Miss Mojo descends from her chair by the hearth, a rare honour, and graciously allows you to stroke her long white fur.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Miss Mojo regards you from her chair by the hearth with a long, imperious stare, and then pointedly looks away.*" },
     { id = "g_default", text = "*A long-haired white cat occupies the best chair by the hearth in A Hero's Welcome, and nobody has dared ask her to move.*" },
   },
   nodes = {
@@ -1496,6 +1512,8 @@ Critter {
     third = "{name} met Munchies, the cat who chases a prairie dog outside the Violet Citadel.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Munchies abandons the prairie dog entirely and bounds over to you, tail high, and pounces on the toe of your boot instead.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Munchies spots you, flattens his ears, and bolts off after the prairie dog in the opposite direction as fast as he can go.*" },
     { id = "g_default", text = "*A gangly young cat tears past your boots after a prairie dog, skids on the flagstones, and goes sprawling.*" },
     { id = "g_back", when = { metBefore = true }, text = "*Munchies is mid-pounce again, and the prairie dog is, once again, somewhere else.*" },
   },
@@ -1616,6 +1634,8 @@ Critter {
     third = "{name} met Princess Nana, who rules the upstairs bedroom of A Hero's Welcome.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Princess Nana lifts her head from the good pillow and, with great condescension, shifts over to make room for you on the bed.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Princess Nana spreads herself a little wider across the good pillow, as if to make quite certain there is no room for you.*" },
     { id = "g_default", text = "*A fluffy calico lies in the exact centre of the bed upstairs, on the good pillow, as if the room were let in her name.*" },
   },
   nodes = {
@@ -1735,6 +1755,8 @@ Critter {
     third = "{name} met Solus, the cat of the Agronomical Apothecary.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Solus pads out of his patch of sunlight and rubs his cheek against your herb pouch, then against your hand, purring softly.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Solus sniffs once at your herb pouch, sneezes pointedly, and turns over in the sunlight to face the other way.*" },
     { id = "g_default", text = "*A golden cat dozes in a patch of sunlight between the pots of the Agronomical Apothecary, smelling of crushed mint.*" },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "*Solus lifts his head and sniffs at your herb pouch with a connoisseur's interest.*" },
   },
@@ -1855,6 +1877,8 @@ Critter {
     third = "{name} met Syrah, the cat upstairs at One More Glass.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Syrah stretches along the upstairs rail and comes to meet you at the top of the stairs, purring like a glass being gently rung.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Syrah sneezes as you come up the stairs and gives you a long, unimpressed look before turning her back.*" },
     { id = "g_default", text = "*A cat the colour of dark wine lies along the upstairs rail of One More Glass, listening to the clink of glasses below.*" },
     { id = "g_drunk", when = { drunk = true }, text = "*Syrah sniffs the air as you come up the stairs, sneezes, and gives you the long look of a cat who has seen many customers in your state.*" },
   },
@@ -1976,6 +2000,8 @@ Critter {
     third = "{name} met Tailypo, the sleeping cat in the yard behind A Hero's Welcome.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Tailypo, for once, opens one eye as you come into the yard, and the great tail gives a single lazy thump of welcome.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Tailypo sleeps on, wrapped in his enormous tail, and if he notices you at all, he gives no sign of caring.*" },
     { id = "g_default", text = "*In the yard behind A Hero's Welcome, a cat lies asleep in a heap, wrapped twice round in the largest tail you have ever seen on a cat.*" },
   },
   nodes = {
@@ -2096,6 +2122,8 @@ Critter {
     third = "{name} met Milo, the corgi of the Dalaran Exchange.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "*Milo hurls himself across the Exchange the moment he sees you, yipping, and spins in delighted circles at your feet.*" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*Milo spots you, gives one short, uncertain bark, and then trots off the other way with his stubby tail held low.*" },
     { id = "g_default", text = "*A corgi comes bounding across the Exchange on stubby legs, ears up, his whole back half wagging along with his tail.*" },
     { id = "g_back", when = { metBefore = true }, text = "*Milo spots you from across the Exchange and yips, then runs at you so fast his back legs try to overtake his front ones.*" },
   },

@@ -745,6 +745,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned! Sit, sit, and don't mind the papers, for you're the one visitor I'd gladly put down my quill for." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit, then, and don't mind the papers. I'll get to you when I can, which may be some time, given the Syndicate." },
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Ah, a Stormwind subject, and I can tell because you've the look of someone waiting for a form. Sit; I've plenty." },
     { id = "g_office", text = "Sit, sit, and don't mind the papers. The Syndicate keep me in reading." },
@@ -1146,6 +1148,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Pull up a chair, any of them, because I'm glad of the company, and the murlocs aren't much for conversation." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pull up a chair, then, though not that one, that's mine. In fact, they're all mine, so perhaps you'd better stand." },
     { id = "g_inn", text = "Pull up a chair... no, not that one, that's mine. They're all mine, actually, I've been here so long." },
   },
 
@@ -1499,6 +1503,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, me favourite drinkin' companion, hic! Come an' sit by the casks, {g:lad|lass}, for there's always a mug here for ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful o' the casks, hic. They're older than ye an' better behaved, an' I'll no' be pourin' for ye today." },
     { id = "g_cellar", text = "Careful o' the casks, {g:lad|lass}, hic! They're older than you an' better behaved." },
   },
 
@@ -1750,6 +1756,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome! Sit, sit, for I've found a book I think you'll love, and I've been waiting for someone worth showing it to." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit, if you must. I'll get to the books eventually, though I'll confess I'm in less of a hurry to share them with you." },
     { id = "g_books", text = "If you've come about the books, sit. If you've come about anything else, sit anyway; I'll get to the books." },
     { id = "g_xrefugee", when = { origin = "human_lordaeron_refugee" }, text = "You were born up north, weren't you? I can hear Lordaeron in your vowels, even after all those years in Stormwind, and I've books on the old kingdom you might want before you go looking for it." },
   },

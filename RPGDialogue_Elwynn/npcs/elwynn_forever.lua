@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's my rescuer! Every time you come by, I feel a little braver about the road, and the Master's been in a better mood too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm still jumping at every rustle, and frankly, you're not doing much to calm my nerves, so please be quick." },
     { id = "g_default", text = "Oh! Oh, you're not a gnoll, thank goodness. Sorry, I'm still jumping at every rustle in the bushes." },
     { id = "g_back", when = { metBefore = true }, text = "Hello again! I'm still here, as you can see, and not yet turned into anything with feathers." },
     { id = "g_active", when = { questActive = TODO_QUEST("Stolen Enchanting Supplies") }, text = "Did you find the supplies? Please say you found at least some of them, because the Master counts everything twice." },
@@ -206,6 +208,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite hunter's back! Come in, and let's see how well you've been drawing that bow since you left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to learn, learn, and if you're here to waste my time, you know where the door is." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Greetings, hunter. Come to learn, or come to show me what you've already learned?" },
     { id = "g_other", when = { ["not"] = { class = "HUNTER" } }, text = "Sorry, you don't look like you could fully draw a longbow, nor load a musket. I teach real hunters." },
     { id = "g_tame", when = { class = "HUNTER", questActive = TODO_QUEST("Taming the Beast") }, text = "Well? Did the beast take the rod, or did it take a piece of you?" },
@@ -652,6 +656,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still no kobolds on your heels. Come in and look at this vein I've found, for you're the only one who'd appreciate it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Blast these kobolds, and blast you too, for you're about as useful as they are, getting in the way of my work." },
     { id = "g_default", text = "Blast these kobolds. I can't get any work done with them running back and forth, getting in my way." },
     { id = "g_back", when = { metBefore = true }, text = "You again, and still no kobolds on your heels, which makes you better company than most." },
     { id = "g_miner", when = { profession = "Mining" }, text = "There's a miner, I can see it in your knuckles. Come to learn something new?" },
@@ -1216,6 +1222,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, an' I'm right glad. Come in, an' tell me how many kobolds ye've chased off since I saw ye last." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wot kin I do fer ye? Speak up, an' be quick, for I've had a kobold yellin' in me ear all mornin', an' ye're no' much better." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Wot kin I do fer ye? Speak up, {g:lad|lass}, I've had a kobold yellin' in me ear all mornin'." },
     { id = "g_other", when = { ["not"] = { class = "HUNTER" } }, text = "Wot kin I do fer ye? I'm no use to ye unless ye've a bow on yer back, mind." },
     { id = "g_letter", when = { questActive = TODO_QUEST("A Scribbled Letter") }, text = "Got a letter fer me, have ye? Hand it over, an' let's see if I can read the scrawl." },
@@ -1418,6 +1426,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Oh, thank goodness, for you're the only good news I've had in weeks, and you always are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm still working out how to tell the camp about the tools, so if you could leave me to it, I'd be grateful." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Downstream") } }, text = "Oh, hello. Don't mind me, I'm only standing here working out how to tell the camp I've lost their tools." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Please tell me you've come with good news, I've had none all week." },
     { id = "g_active", when = { questActive = TODO_QUEST("Downstream") }, text = "Did you find the supplies? I've been watching the river all day, in case anything else floats past." },

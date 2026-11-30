@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, an' I'm so glad. Ye've a kind way about ye, an' Sully would have liked ye, I think. Sit a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm waitin' for news, an' I'd thank ye no' tae stand in the door if ye've none tae give me." },
     { id = "g_news", text = "Ye look as though ye've come a long way. What news d'ye bring from the roads?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Sully Balloo's Letter") }, text = "Oh, it's you. No, stay, please; I'd rather see a kind face than an empty doorway." },
     { id = "g_memorial", when = { questDone = TODO_QUEST("A King's Tribute") }, text = "Good day tae ye. I went an' sat by Sully's stone this mornin', an' it helped, a little." },

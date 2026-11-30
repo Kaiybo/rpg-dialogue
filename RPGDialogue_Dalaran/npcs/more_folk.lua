@@ -17,6 +17,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a hero o' the Stormpike, back again! Come in, friend, for ye've recovered more treasures for me than my whole crew." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Any word from the valley? No? Then I'll thank ye tae stop leanin' on my shovels an' get back tae it." },
     { id = "g_default", text = "Ye've the look o' someone who could reach Frostwolf Keep. Good, I've need o' that." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Any word from the valley, or are the orcs still sittin' on my dig?" },
     { id = "g_battle", when = { questActive = TODO_QUEST("The Battle of Alterac") }, text = "Go on, then, an' bloody that orc general's nose. My shovels are waitin'." },
@@ -209,6 +211,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more orders, an' welcome! Ye've done the Stormpike proud, soldier, an' I've the best jobs saved for ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've three jobs an' nae enough hands, but I'm no' sure yers are the ones I'd pick." },
     { id = "g_default", text = "Ye've come tae fight? Good. I've three jobs an' nae enough hands." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more orders, soldier? The line's moved twice since ye left." },
     { id = "g_mine", when = { questActive = TODO_QUEST("Capture a Mine") }, text = "Ye've no' captured the mine yet! Find one we dinnae hold an' put down its leader." },
@@ -384,6 +388,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Frostwolves are glad of it! You have fought like one of our own, and I have work for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. There is fighting enough, and I will give you some, but I will be watching how you do it." },
     { id = "g_default", text = "You came to fight for the Frostwolves? Good. There is plenty of fighting." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The Stormpike have not run out of towers, so neither have I run out of work." },
     { id = "g_mine", when = { questActive = TODO_QUEST("Capture a Mine") }, text = "You have not yet captured a mine! Find one we do not hold, and defeat its leader." },
@@ -924,6 +930,8 @@ P:NPC {
     third = "{name} met a Wonderform Operator and his Winter Wondervolt during the Feast of Winter Veil.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Step right up, pal, your hair's still standing up from the last one, and it looks great, it really does." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Step right up for a zap, I guess, but don't go blaming Smokywood if your eyebrows end up somewhere else this time." },
     { id = "g_default", text = "Step right up to the Winter Wondervolt! One zap and you're a Little Helper, courtesy of Smokywood Pastures." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another zap? Your hair's still standing up from the last one, pal." },
   },

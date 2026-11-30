@@ -16,6 +16,8 @@ P:NPC {
     third = "{name} met Courier Hammerfall, who carries calls to arms around Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a good soul! Walk wi' me, {class}, for I've letters that need someone o' yer quality, an' I'm right glad tae see ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've letters for seasoned folk, an' I'm no' sure ye've seasoned much since last time. Walk if ye must." },
     { id = "g_default", text = "Walk with me if ye'd talk, {class}, for I've the whole city to cover before the bells. I carry word from the Alliance's far posts, and all of it is urgent." },
     { id = "g_back", when = { metBefore = true }, text = "Ye again! Good, for the letters have nae got any lighter since we spoke." },
   },
@@ -311,6 +313,8 @@ P:NPC {
     third = "{name} met Dinita Stonemantle, the Vault Administrator of Ironforge.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back. Yer accounts are as tidy as I've seen, {class}, an' I'll see ye myself, for ye've earned a proper hearin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. The bankers will see tae ye, an' if ye've a complaint, I'll hear it, but I'll be checkin' yer note twice." },
     { id = "g_default", text = "The bankers will see to yer box, {class}. If ye've come to me, ye'll have a note, a seal or a complaint, so let's hear which." },
     { id = "g_back", when = { metBefore = true }, text = "Ye again. I trust everythin' was in order last time, for it always is." },
   },

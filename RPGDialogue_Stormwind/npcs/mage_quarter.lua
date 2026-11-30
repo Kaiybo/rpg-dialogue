@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, friend, and welcome back. You've treated your studies with respect, and I'm glad to see you've not been burnt by them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Be wary of magic, for it burns the untrained, and I'm not yet convinced you've had all the training you need." },
     { id = "g_wary", text = "Well met, traveler. Be wary of magic; it burns the untrained." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Greetings, mage. Shall we see what you've learned?" },
     { id = "g_xylem", when = { questActive = TODO_QUEST("Magecraft") }, text = "Azshara is far, but Xylem is worth the journey. Mind his servant." },
@@ -982,6 +984,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite errand-runner, back again. Do come down, and mind the hollow stairs, for I'd hate to lose such reliable help." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Do mind the stairs, and do mind your tongue, for the Lamb remembers those who disappoint it." },
     { id = "g_cellar", text = "Welcome to our little establishment, and do mind the stairs, because the last few are worn hollow." },
     { id = "g_brew", when = { questActive = TODO_QUEST("A Noble Brew") }, text = "Have you found my ingredients? Wishock grows louder by the day, and the House of Nobles has started listening." },
     { id = "g_lock_back", when = { metBefore = true, class = "WARLOCK" }, text = "Back again, and nobody followed you down, I trust. I always like to ask." },

@@ -1558,6 +1558,8 @@ P:NPC {
     third = "{name} met Theridran, a night elf druid who teaches in Stormwind's Park.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the wild has marked you well since you were last here. Sit with me, and tell me of your path." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I see the wild in you still, but I see your haste as well, and that is a thing I would ask you to slow." },
     { id = "g_default", text = "Ishnu-alah. You have the look of one who is going somewhere, and I should like to know where." },
     { id = "g_2", when = { metBefore = true }, text = "You have come back, and you are changed a little. The wild does that, between visits." },
     { id = "g_3", when = { class = "DRUID" }, text = "Greetings, young druid. Let me look at you, for I can usually tell how far along the path one has come." },
@@ -2634,6 +2636,8 @@ P:NPC {
     third = "{name} met Caretaker Folsom, the old servant of the murdered Flintridge family, by Stormwind's canals.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm glad. You've a kind way with an old servant, and I don't have many visitors who bother." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. I'll speak with you, if you like, though I've little enough to say and little reason now to say it." },
     { id = "g_default", text = "Good day to you. Forgive me if I'm slow to answer. I've little cause to talk these days, and I'm out of the habit." },
     { id = "g_2", when = { metBefore = true }, text = "You've come back. Not many do, to an old servant with no house." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Legend of Stalvan") }, text = "You've a look I know. You've come about the Flintridges, haven't you? I wondered if anyone ever would." },
@@ -2797,6 +2801,8 @@ P:NPC {
     third = "{name} met Tyrion, a gnome working on a clockwork device in the gardens of Stormwind Keep.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and good. Stand behind the hedge, if you please, but stay close, for you're the only one I'd trust near the spybot." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh! It's you. Stand well back, keep quiet, and please don't step on the roses, because I've pruned them twice since your last visit." },
     { id = "g_default", text = "Shh! Not so loud. I'm a gardener, as far as anyone here knows, and gardeners don't get visitors." },
     { id = "g_2", when = { metBefore = true }, text = "You again. Stand behind the hedge this time, will you? You're taller than the roses." },
     { id = "g_3", when = { questActive = TODO_QUEST("Infiltrating the Castle") }, text = "Trias sent you? It's about time, because I've been pruning the same bush for three days, and it's nearly gone." },

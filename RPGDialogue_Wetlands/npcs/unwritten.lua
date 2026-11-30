@@ -13,6 +13,8 @@ P:NPC {
     third = "{name} met Einar Stonegrip, a dwarf hunter who camps at the Wetlands crossroads and won't go into Menethil.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' a welcome sight! Sit by the frames a while, friend, for ye're the only one who ever brings my bundles in whole." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If ye're headed tae Menethil, I've a bundle, an' if ye're no', ye can keep walkin' down the road." },
     { id = "g_default", text = "Hail, traveller. Ye headed to Menethil, by any chance?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I've another bundle needs deliverin'." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Daily Delivery") }, text = "Take that bundle to James Halloran in Menethil, an' don't let him short ye." },

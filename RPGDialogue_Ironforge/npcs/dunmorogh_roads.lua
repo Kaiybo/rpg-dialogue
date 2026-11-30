@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The rams have been lookin' for ye, an' so have I, if I'm honest. Come in, an' mind nothin' but the dung." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep tae the path an' away from my herd, for I've counted them twice today an' I'll no' count them a third time." },
     { id = "g_ranch", text = "Mind the gate, and mind the dung while ye're at it. This is a workin' ranch, no' a sightseein' one." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The rams remember ye, an' they dinnae bother remembering most travellers." },
   },
@@ -221,6 +223,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hullo, hullo! It's my favourite face in all the snow, an' ye're no' even wearin' fur. Come an' sit, the fire's almost warm." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd offer ye a seat, but the bear took my food, an' frankly ye've no' done much tae win the fire either." },
     { id = "g_snow", text = "Hullo there! Ye're the first face I've seen all week that wasnae covered in fur." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again! Come warm yer hands by the fire, such as it is." },
   },
@@ -441,6 +445,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I was just telling the engine about you, and it rattled in a way I'm choosing to take as fond." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. Please keep your hands in your pockets this time, because I've only just finished tightening everything you leaned on." },
     { id = "g_depot", text = "Oh, hello! Don't touch anything shiny, it's either hot or about to be." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Wonderful, I've thought of three more things I need." },
   },

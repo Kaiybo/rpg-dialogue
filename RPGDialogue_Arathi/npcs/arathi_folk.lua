@@ -28,6 +28,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome back. Stand at the map with me, soldier, for you've helped win back more of Arathi than most of my men." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say your business quickly, for I've farms to win back and little patience left for those who waste my time." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know a warlock when one walks into my camp. You'll find no welcome here from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I fought the Horde when its warlocks burned the Arathi farms in the Second War. Say your business quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for the League without bringing your arts to my table, and I've noticed. Stand at the map, then, but I'll keep an eye on you." },
@@ -197,6 +199,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned. Good. The Dark Lady keeps a list of those who serve her well, and your name sits near the top of it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Either the Basin spat you out or you've come for more, and I care very little which." },
     { id = "g_default", text = "Another of the living come to fight for the dead. Good, the Defilers take all sorts." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Either the Basin spat you out, or you've come for more." },
     { id = "g_honored", when = { reputation = { faction = "The Defilers", min = "honored" } }, text = "One of ours, and a useful one. The Dark Lady keeps a list of those who serve her well, and your name is on it." },
@@ -353,6 +357,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Doctor {name}, welcome back to Horde Trauma! Wash your hands and come in, for you're the one colleague I'm always glad to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Are you bleeding, or are you simply in the way? Either way, keep your hands off my instruments." },
     { id = "g_default", text = "Greetings, {name}. I am Doctor Gregory Victor, head trauma surgeon of Horde Trauma. Are you bleeding, or are you here to learn?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and walking upright. Excellent, that's one fewer patient cluttering up my tent." },
     { id = "g_doctor", when = { questDone = Q_TRIAGE }, text = "Doctor {name}, welcome back to Horde Trauma. Wash your hands before you touch anything." },

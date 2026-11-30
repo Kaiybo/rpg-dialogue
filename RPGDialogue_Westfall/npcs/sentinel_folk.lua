@@ -239,6 +239,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome back. I'd show you the good stock, if we had any, but you'll get first pick of whatever comes up the hill." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The stores are open and half empty, and I'll not ask how you broke the last lot of gear I sold you." },
     { id = "g_stores", text = "The stores are open, as they always are, and half empty, as they always are. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "More business? Good, buy something; it'll make my ledger feel useful." },
   },
@@ -458,6 +460,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! The birds have been preening since they heard your boots on the hill, and I'll admit I'm not far behind them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The birds are fed and cross, and so am I, so tell me where you're bound and let's be done with it." },
     { id = "g_fly", text = "Need a ride? The birds are fed and cross, which is the best time to fly, since they'll get you there quicker just to be rid of you." },
     { id = "g_back", when = { metBefore = true }, text = "Landed well, did you? Good, because the birds talk about the bad ones." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4, ["not"] = { npcFlag = "thor_flirt_no" } }, cooldown = "2d",
@@ -686,6 +690,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "I saw you coming up the north track and I'll admit I was glad of it. Come on up; the view's better with company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I saw you an hour ago, and I've been watching you the whole way. Say what you want, and then get off my hill." },
     { id = "g_tower", text = "Up here you can see every road into the hill, which means I see you coming long before you say hello." },
     { id = "g_back", when = { metBefore = true }, text = "I saw you on the north track an hour ago. You walk like you're looking for a fight, which suits me fine." },
   },
