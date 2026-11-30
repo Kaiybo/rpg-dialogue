@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met the Centaur Pariah, an exile who dreams of uniting the centaur tribes.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and I am glad of it. Few of my own kind will even look at me, let alone come back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My own tribes have already cast me out, outsider, so your cold looks are hardly a new wound." },
     { id = "g_hi", text = "You do not run from me. Good; then perhaps you will listen, which is more than my own people would do." },
     { id = "g_back", when = { metBefore = true }, text = "You again, outsider. Have you thought on what I told you?" },
     { id = "g_active", when = { questActive = TODO_QUEST("The Pariah's Instructions") }, text = "What did you decide? Will you set foot on holy ground to help me forge one great centaur tribe?" },
@@ -167,6 +169,8 @@ P:NPC {
     third = "{name} met Willow, a Forsaken researcher at Kormek's Hut who wants relics from Maraudon.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Darling, you've come back to me, and how delightful that is. I was just thinking how very useful you've been." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Stand there if you must, but do keep your curious little hands off my notes, won't you?" },
     { id = "g_hi", text = "A visitor, out here? How lovely. Do come in; mind the bones." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! I knew you'd be back. They always come back." },
     { id = "g_active", when = { questActive = TODO_QUEST("Twisted Evils") }, text = "Don't ask questions. You have my request; bring me the carvings." },
@@ -1417,6 +1421,8 @@ P:NPC {
     third = "{name} met Azore Aldamort, an Argent Dawn mage studying from a tower at Ethel Rethor.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned. Close the door behind you and sit, for I have had no sensible conversation since you left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It is you. Close the door, if only for the naga's sake, and tell me plainly what you want." },
     { id = "g_hi", text = "A visitor, and one who came by the stair and not the window. That alone sets you above my usual callers." },
     { id = "g_back", when = { metBefore = true }, text = "You have returned. Come in, and close the door; the naga have learned to listen at it." },
     { id = "g_sceptre", when = { questActive = TODO_QUEST("Sceptre of Light") }, text = "The Sceptre of Light is held by the Burning Blade's seer in Thunder Axe Fortress. Do not attempt to use it yourself; simply bring it to me." },
@@ -1605,6 +1611,8 @@ P:NPC {
     third = "{name} met Hornizz Brimbuzzle, a goblin harvesting ghost-o-plasm beside the Kodo Graveyard.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best ghost-wrangler's back in business! Pal, the ghost-o-plasm market's never looked better, and you're half the reason." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya still owe me for a magnet, by my reckonin', so let's keep this short and profitable, huh?" },
     { id = "g_hi", text = "Hey, hey, a customer! Or an employee, I ain't fussy. Ya ever hear of ghost-o-plasm, friend? No? Then this is your lucky day." },
     { id = "g_back", when = { metBefore = true }, text = "There ya are! Listen, listen, the market's still hot, so tell me ya brought product." },
     { id = "g_ghost", when = { questActive = TODO_QUEST("Ghost-o-plasm Round Up") }, text = "Set the magnet down in the Valley of Bones, pal, stand back, and collect what drips off the ghosts. Simple as a ledger." },
@@ -1782,6 +1790,8 @@ P:NPC {
     third = "{name} met Bibbly F'utzbuckle, a goblin bone-buyer at Kormek's Hut.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My bone {g:guy|gal}'s back! Pal, ya got no idea how good business has been since you started bringin' me the good stuff." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ya got bones, I pay for bones, and if ya don't, I got a dead lady here who's better company." },
     { id = "g_hi", text = "Bones! Ya got bones, pal? Well, ya look like somebody who could get bones, so come in, come in, and mind the dead lady, she's workin'." },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's my bone {g:guy|gal}! Tell me ya got some, pal, my feet are itchin'." },
     { id = "g_bones", when = { questActive = TODO_QUEST("Bone Collector") }, text = "Kodo Graveyard, friend, big bones lyin' right there in the dust. Just grab 'em and run, and I do mean run." },

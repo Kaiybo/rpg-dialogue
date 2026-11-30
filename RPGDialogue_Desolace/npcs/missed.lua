@@ -20,6 +20,8 @@ P:NPC {
     third = "{name} found Melizza Brimbuzzle, a goblin caged by the Maraudine centaur in the Valley of Spears.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite rescuer! I still owe ya, pal, and I don't say that to just anybody, because debts are expensive." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, I already said thanks once, and in my family that's about all the gratitude we budget for." },
     { id = "g_default", text = "Psst, over here, and keep your voice down! You've got two legs and you're not trying to eat me, so you're hired." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Get Me Out of Here!") }, metBefore = true }, text = "You came back! Good, because I'd nearly finished chewing through this bar and I'd hate to waste the teeth." },
   },
@@ -152,6 +154,8 @@ P:NPC {
     third = "{name} met Selendra, a dryad of the Cenarion Circle on Sar'theris Strand.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the strand, and my sisters are singing of it! Come, sit among the reeds with me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the strand. I do not forget unkindness easily, traveller, so speak your business and go gently." },
     { id = "g_default", text = "Oh! A traveller, and one with kind eyes, I hope. Come closer, for I will not harm you, and I have need of someone brave." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the strand! My sisters said you would, and I am glad they were right." },
     { id = "g_cleared", when = { cleared = "Maraudon" }, text = "I felt it when she fell, like a stone lifted from the earth. Come, tell me everything, for I have waited a very long while to hear it." },

@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite helper's back! Come in out of the sun, pal, and tell me you've found more ornaments for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. Did you bring my helmet back, buddy? No? Then I'm countin' the rest of my stock." },
     { id = "g_default", text = "I know, I know, I'm out here in the middle of nowhere, pal! Come in out of the sun, if you can find any shade, and shake your boots out first; the scorpids like boots, and boots cost money." },
     { id = "g_orn", when = { questActive = TODO_QUEST("Gahz'ridian") }, text = "Keep the detector helmet on and keep walking! The ornaments are everywhere, once you know how to look." },
     { id = "g_orn_done", when = { questDone = TODO_QUEST("Gahz'ridian") }, text = "My favourite helper! You did give the helmet back, didn't you, buddy? I keep counting and coming up one short, and that helmet's worth more than my zeppelin, these days." },

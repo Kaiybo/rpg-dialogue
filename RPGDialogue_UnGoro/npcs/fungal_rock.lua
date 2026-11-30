@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back! My memory had kept you in a safe place, and now you are here again. I am very happy." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello. My memory says I should be careful with you. I am sorry, but that is what it says." },
     { id = "g_default", text = "Hello. I am A-Me 01, and I am a good companion. Are you a friend of Karna's?" },
     { id = "g_dead", when = { questActive = TODO_QUEST("Chasing A-Me 01") }, text = "Power is very low. I am sorry that I cannot stand up to greet you properly." },
     { id = "g_home", when = { questDone = TODO_QUEST("Chasing A-Me 01") }, text = "You are the one who walked me home. My memory keeps you in a safe place, next to Karna." },

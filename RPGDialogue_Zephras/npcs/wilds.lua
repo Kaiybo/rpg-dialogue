@@ -22,6 +22,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The great ursera spirit rumbles warmly as you approach. You return, child of the winds, and I am glad." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. The bear's shape is earned by patience, child of the winds, and I am still watching yours." },
     { id = "g_default", text = "The great ursera spirit turns its head toward you, slow as a cloud crossing the sun." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Child of the winds, you've come to learn my shape. Sit." },
     { id = "g_bear", when = { form = "bear" }, text = "You wear my shape. Let me see how it sits on you." },
@@ -403,6 +405,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, and welcome back to the fire! Pull up a log, friend; it's warmer when there's someone to share it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The fire's warm enough, I suppose, though I'd rather sit at it alone today." },
     { id = "g_default", text = "Well met! Pull up a log; the fire's warm." },
     { id = "g_camping", when = { camping = true }, text = "You've got your own fire going, I see. Now you're an adventurer." },
     { id = "g_outdoors", tags = { "news" }, when = { questActive = TODO_QUEST("The Great Outdoors") }, text = "Sit near the fire and soak it in. Give it a few minutes; you'll feel it." },
@@ -579,6 +583,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, and welcome back! The galestriders perk up whenever you come round, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the young ones and keep your voice down; you've upset them before." },
     { id = "g_default", text = "Gale's greetings, and welcome to Fairweather Stables! Mind the young ones, they nip." },
     { id = "g_again", when = { metBefore = true }, text = "Back again, {name}! The galestriders remember you, I'm sure of it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Learning to Ride") }, text = "Ready for your lesson? Sit tall, and don't grip with your knees." },

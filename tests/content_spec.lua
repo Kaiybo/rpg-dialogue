@@ -768,7 +768,10 @@ describe("Content packs", function()
       local ctx = ns.Context.New({ unit = "player", spoof = { race = "Human", class = class, level = 55 } })
       local env = ns.Engine.NewEnv(maxwell, ctx, {})
       local texts = {}
-      for _, e in ipairs(ns.Engine.Choices(maxwell.nodes.hello, ctx, env)) do texts[#texts + 1] = e.choice.text end
+      local _, pages = ns.Engine.Choices(maxwell.nodes.hello, ctx, env)
+      for pg = 1, pages do   -- every page of replies (paging, not dropping)
+        for _, e in ipairs((ns.Engine.Choices(maxwell.nodes.hello, ctx, env, { page = pg }))) do texts[#texts + 1] = e.choice.text end
+      end
       return table.concat(texts, "|")
     end
     ok(replies("PRIEST"):find("need a healer", 1, true), "a priest is offered the healer reply")

@@ -18,6 +18,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Theramore needs people it can trust, and you've proven you're one of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a garrison to run, so I'll thank you to state your business and be on your way." },
     { id = "g_hello", text = "State your business. I've a garrison to run and a marsh full of trouble to keep out of it." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You're still looking into Hendel, I take it. I'd like to know what you find, all of it." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Missing Diplomat") }, text = "I've read the report about Hendel three times now. It reads worse every time." },
@@ -202,6 +204,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, you're back! Come here, I've got three new gadgets and nobody to show them to but the guards." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in the middle of something delicate, so please don't touch anything that sparks." },
     { id = "g_hello", text = "Hello, hello! You're not an engineer, are you? Please say you're an engineer." },
     { id = "g_shield", when = { questActive = TODO_QUEST("The Black Shield") }, text = "Is that the shield? Bring it here, bring it here, I've been dying for something interesting." },
   },

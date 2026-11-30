@@ -512,6 +512,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I find I'm glad of it. You're one of the few I don't count among the smiles and knives." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've counted your smiles, and I've not yet counted the knife behind them, but I will." },
     { id = "o_orcs_redeem", when = { opinion = { orcs = "redeemable" } }, text = "Word from the island is that you speak up for the orcs to their Lady. Hmph. I'll believe the Alliance means it when their soldiers stop sharpening blades at Sentry Point." },
     { id = "g_watch", text = "The Alliance smiles from its island. I keep count of the smiles, and of the knives behind them, as any orc who remembers the internment camps should." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I counted the Alliance patrols while you were away, as I always do. There were more of them than before, which I'm sure is a coincidence." },

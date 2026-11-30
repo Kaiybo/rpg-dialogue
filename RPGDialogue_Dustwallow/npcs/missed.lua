@@ -1482,6 +1482,8 @@ P:NPC {
     third = "{name} met Clerk Lendry, who keeps Theramore's records in Foothold Citadel.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, and very welcome. I've kept your ledger in order, so we can begin wherever you like." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes, {class}? I have your last visit noted, so please state your business plainly this time." },
     { id = "g_default", text = "Yes, {class}? State your business plainly, if you would, and I'll find the right ledger for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. I've your last visit noted, so we needn't begin from the beginning." },
     { id = "g_hyal", when = { questActive = TODO_QUEST("James Hyal") }, text = "You've a look of someone carrying a question from across the sea. Sit down, and tell me who's asking." },

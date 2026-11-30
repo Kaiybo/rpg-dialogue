@@ -1336,6 +1336,8 @@ P:NPC {
     third = "{name} met Troyas Moonbreeze, a scholar of Feathermoon Stronghold who seeks the Morrow Stone.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and even Jewel lifted her head for you. Sit, friend, and tell me what you have learned." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the cat and the maps, and tell me what you need; I have a great deal of reading to do." },
     { id = "g_default", text = "Ishnu-alah. Mind the cat, please; Jewel has chosen my best map to sleep on, and I have not the heart to move her." },
     { id = "g_2", when = { metBefore = true }, text = "You return, and Jewel has not stirred since you left. I envy her the certainty of her purpose." },
     { id = "g_3", when = { questActive = TODO_QUEST("In Search of Knowledge") }, text = "Has Daryn Lightwind parted with the book? He guards the Temple's shelves as a dragon guards gold." },
@@ -1527,6 +1529,8 @@ P:NPC {
     third = "{name} met Scholar Runethorn of Feathermoon Stronghold, who hunts the trail of Telmius Dreamseeker.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and I have saved you a chair and a dozen questions. Sit, sit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am rather busy, so if this is not about Eldre'Thalas, I would ask you to be brief." },
     { id = "g_default", text = "Yes? If you have come about the ruins in the east, sit down. If not, I am rather busy." },
     { id = "g_2", when = { metBefore = true }, text = "You again. Good, for I have thought of three more things to ask you." },
     { id = "g_3", when = { questActive = TODO_QUEST("Elven Legends") }, text = "Have you been inside Eldre'Thalas yet? Tell me you have at least seen the gates." },
@@ -1722,6 +1726,8 @@ P:NPC {
     third = "{name} met the mountain giant Rockbiter, guardian of Shay Leafrunner, in northern Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Small friend comes back! Rockbiter is happy, and Rockbiter will not step on you, not ever." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Rockbiter knows you, small one. Rockbiter is not sure he likes you, but Rockbiter will listen." },
     { id = "g_default", text = "Small one comes to Rockbiter. Rockbiter will not step on you, so do not be afraid." },
     { id = "g_2", when = { metBefore = true }, text = "Rockbiter knows your face. It is hard for Rockbiter to tell small ones apart, but he remembers you." },
     { id = "g_3", when = { questActive = TODO_QUEST("Wandering Shay") }, text = "Have you found Shay? Rockbiter has looked, but Rockbiter is too big to look under things." },

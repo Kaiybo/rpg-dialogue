@@ -20,6 +20,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, {name}, and welcome back! You're a regular face in Thendal now, and a very welcome one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Gale's greetings, I suppose; I've a lot of young ones to see to, so please be brief." },
     { id = "g_default", text = "Hello there, {class}! Gale's greetings, and welcome to Thendal Village." },
     { id = "g_again", when = { metBefore = true }, text = "Back again! You're getting to be a regular face in the village, {name}." },
     { id = "g_active", tags = { "news" }, when = { questActive = TODO_QUEST("Coming of Age") }, text = "Rorian's waiting at the greatfather tree, just west of here. Go on, don't keep him!" },
@@ -277,6 +279,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds guide you, friend, and welcome back. Sit with me; the spirits grow a little louder when you're near." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds guide you. The spirits are quiet today, and I am not much inclined to talk either." },
     { id = "g_default", text = "Winds guide you. Sit a moment, if you can spare it." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "Winds guide you, initiate. Shall we see how far you've come?" },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order, and still you come to a Windshaper. Winds guide you all the same." },

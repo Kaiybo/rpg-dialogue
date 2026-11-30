@@ -1087,6 +1087,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, and back again! Good, because yours is one of the few names I'm glad to keep remembering." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep low, keep quiet, and tell me what you need." },
     { id = "g_default", text = "Keep low; they've archers on the ridge." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, good. I'm running out of room to remember names." },
   },
@@ -1315,6 +1317,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm glad of it. The sick speak well of you, and I pray for you each evening." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. I've no time for idle talk while they're sleeping, so say what you need." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Half the men in these beds are here because of what your kind summons. Don't come any nearer to them than you are." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll pray for you, because I pray for everyone. I'll not let you sit with my sick." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fetched water and carried bandages without asking for thanks, and I've noticed. I still won't let you near the worst of them, but you may stay." },
@@ -1524,6 +1528,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Aedamas is wagging his tail, and I'll admit I'm almost as glad as he is." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the cradle and your voice, and don't go thinking the dog speaks for me." },
     { id = "g_default", text = "Mind the cradle, please, and mind your voice; elven ears hear everything." },
     { id = "g_dog", text = "My dog Aedamas likes you. Don't be flattered; he likes everyone." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Luna the cat's sitting on the cradle again; don't take it personally." },
@@ -2192,6 +2198,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again. Good to see you; pull up a stool while I work." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Set it down if it's broken, and don't stand over me while I work." },
     { id = "g_default", text = "Embers are hot, so don't touch." },
     { id = "g_busy", text = "I'm busy, but talk while I work." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and I'd guess something's broken." },

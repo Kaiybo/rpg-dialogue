@@ -14,6 +14,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece! Come in, come in, because the crater's been kinder since you started visiting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've an expedition to keep alive, so if you've news, tell me, and if not, I'm rather busy." },
     { id = "o_ug_danger", when = { gossip = { topic = "ungoro", stance = "dangerous" } }, text = "Spark tells me you agreed Un'Goro's a death trap with nice flowers. Don't encourage him, please, because he already thinks I'm mad for staying." },
     { id = "g_refuge", text = "Welcome, welcome! You made it up the rim in one piece, which puts you ahead of most of my expedition." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece! The crater must like you, and it doesn't like many." },
@@ -304,6 +306,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! I remember you, and I'm so very glad of it, because I don't remember many people at all." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello, traveller. I think I remember you, and I think I'd rather not, if I'm honest." },
     { id = "o_gn_reclaim", when = { gossip = { topic = "gnomeregan", stance = "reclaim" } }, text = "Karna says you want to take back some place called Gnomeregan! It sounds familiar somehow, and I'd like to help, if you'll let me bring my sword." },
     { id = "g_hello", text = "Hello, traveler! I'm sure I know something important, only I can't remember what. Have we met?" },
     { id = "g_back", when = { metBefore = true }, text = "You! I remember you, and that's a good sign, isn't it? I'm remembering things!" },
@@ -520,6 +524,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, come in, and listen to the crystals, because they've been humming a new tune since you left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the crystals and keep your hands to yourself, because some of them don't hum kindly." },
     { id = "g_cave", text = "Welcome to my cave! Mind the crystals, because some of them hum. The humming is fine; it's when they stop humming that you should worry." },
   },
 
@@ -713,6 +719,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hi, hello, you're back! I was so worried about you, friend, and now I'm not, so that's one less worry." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hi, it's you. Sorry, I'm just very busy worryin' about everybody else, so please make it quick." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") } }, text = "Oh, hi, hello, welcome to the Refuge, friend! Did you come up from the south, and did you see a goblin on the way, skinny and loud, name of Ringo, owes me three canteens?" },
     { id = "g_after", when = { questDone = TODO_QUEST("A Little Help From My Friends") }, text = "Oh, hi, hello, friend! Ringo's home, did you hear? He's drinking me out of canteens, but I don't even mind, mostly." },
     { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("A Little Help From My Friends") }, away = 14 }, text = "You're back, after {away}, and I was worried about you too, friend, because I worry about everybody who goes down there, it's practically my second job. Did you see Ringo while you were out, by any chance?" },

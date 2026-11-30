@@ -16,6 +16,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Darling, you've come back to me, and how lovely! Precious has missed you terribly, and so, I confess, have I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again, darling. Precious doesn't care for you, I'm afraid, and he's such a good judge of character." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4 }, text = "Well, aren't you a pleasant surprise in all this steam? Come closer, darling; Precious only bites the people I don't like." },
     { id = "g_flirt_warm", when = { flirt = true, npcFlagBefore = "flirt_warm" }, text = "My gallant one, back again! I told Precious you'd come, and now he owes me a lizard." },
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Oh, it's my sensible friend. Don't worry, darling, I shan't flutter at you today, though it does take a great deal of effort." },

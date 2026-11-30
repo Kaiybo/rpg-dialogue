@@ -17,6 +17,8 @@ P:NPC {
     third = "{name} met Rifleman Torrig, the dwarf who sends Alliance recruits from Cenarion Hold to the Ironforge Brigade's camp.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, an' still in one piece! Ye've the makin's o' a proper soldier, an' I'm glad tae see ye back." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still hangin' about? The marshal's camp hasnae moved, an' I'm in no mood tae chat." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") } }, text = "Are ye Marshal Bluewall's new recruits? Of course ye are, so what are ye waiting for?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to Marshal Bluewall") }, metBefore = true }, text = "Still here? The marshal's camp hasn't moved, and it won't come to you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to Marshal Bluewall") }, text = "Go on, then, down past the hives to the camp, and don't dry out on the way." },
@@ -163,6 +165,8 @@ P:NPC {
     third = "{name} met Scout Bloodfist, the orc who sends Horde recruits from Cenarion Hold to the Orgrimmar Legion's camp.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and Kirika will be glad. Lok'tar, warrior; you carry well and you fight better." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You are still here. The general does not wait, grunt, and neither do I." },
     { id = "g_default", text = "You are here for the Legion? Good. General Kirika needs blades and backs, and you look like you have both." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Report to General Kirika") }, metBefore = true }, text = "You are still at the Hold. The general does not wait, grunt." },
     { id = "g_active", when = { questActive = TODO_QUEST("Report to General Kirika") }, text = "South to the Legion's camp by Hive'Regal. Do not stop to look at the bugs; they will look back." },
@@ -302,6 +306,8 @@ P:NPC {
     third = "{name} met Ralo'shan the Eternal Watcher, the night elf bound to Staghelm Point.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to this place, friend, and an old watcher finds he is glad of your company. Sit, if you would." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have watched this place for nearly a thousand years, and I am watching you too." },
     { id = "g_default", text = "It was here, nearly a thousand years past, that the Qiraji began their march. I remember it, and I am still here." },
     { id = "g_back", when = { metBefore = true }, text = "You return to this place. Few do, unless they are bound to it, as I am." },
   },
@@ -655,6 +661,8 @@ P:NPC {
     third = "{name} met Shadow Priestess Shai, the troll priestess of the Orgrimmar Legion's camp in Silithus.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, ya come back, mon, and ya shadow be smilin' too! Sit with Shai a while, de dead won't mind it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De dead be restless when you near, and so be Shai, so say what ya need." },
     { id = "g_default", text = "Step soft, mon. De dead be thick in dis sand, and dey don't like bein' walked on." },
     { id = "g_2", when = { metBefore = true }, text = "Ya come back, and ya shadow came back with ya. Dat be more dan some can say out here." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Orgrimmar Legion Needs Mojo!") }, text = "Ya brought de mojo? Good, good. De Legion be runnin' dry, and I can't be mendin' warriors with sand." },

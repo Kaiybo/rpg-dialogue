@@ -15,6 +15,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The earth trembles with welcome when you return, friend of the Gelkis. Come, the spirits wish to hear you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The earth remembers you, outsider, and it has not yet decided whether to welcome you. Neither have I." },
     { id = "g_hostile", when = { reputation = { faction = "Gelkis Clan Centaur", max = "neutral" } }, text = "You stand on Gelkis earth, outsider, and the earth does not know you. You are not welcome." },
     { id = "g_friend", when = { reputation = { faction = "Gelkis Clan Centaur", min = "friendly" } }, text = "The earth tells me you have returned, friend of the Gelkis. Come, and speak." },
     { id = "g_jehn", when = { questActive = TODO_QUEST("Khan Jehn") }, text = "Khan Jehn still breathes in Magram Village. The earth is waiting for his blood." },

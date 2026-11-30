@@ -15,6 +15,8 @@ P:NPC {
     third = "{name} met Azj'Tordin, a Shen'dralar exile at the Lariss Pavilion in Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and an old scholar finds he has been waiting for you. Sit, and let us talk of books." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I have little left to lose and less patience for those who come only to stare. What is it?" },
     { id = "g_default", text = "A visitor, and not one of the prince's hunters, by the look of you. Sit, if you can bear the company of an old elf who is only now learning to be old." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Pusillin and the Elder Azj'Tordin") }, text = "Have you caught the imp? Pusillin has my book, and without it I am a scholar with nothing left to read." },
     { id = "g_done", when = { questDone = TODO_QUEST("Pusillin and the Elder Azj'Tordin") }, text = "My book is home, thanks to you. I read a page each morning now, and I count the days in a way I never had to before." },
@@ -435,6 +437,8 @@ P:NPC {
     third = "{name} met Kristy Grant, a human hide trader at Thalanaar.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I always know business is going to be good when you walk through Thalanaar's gate." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Clean pelts or nothing, if you please, because I'm not running a charity here." },
     { id = "g_default", text = "Afternoon! If you've come up from the Needles, you've probably met the Pesterhides. I'm interested in the hyenas, not the bites." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Pristine Pesterhide Pelts") }, text = "Any luck with the pelts? Clean ones, mind, not the ragged sort with half the fur gone." },
   },
@@ -724,6 +728,8 @@ P:NPC {
     third = "{name} met Shay Leafrunner, a wandering night elf child in northern Feralas.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Let's play a new game, and this time I'll hide somewhere even Rockbiter can't find me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm not running anywhere today, and you can't make me, so there." },
     { id = "g_default", text = "Oh! Did Rockbiter send you? He always sends someone, and I always run, so we should start." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Wandering Shay") }, text = "You found me! All right, I'll come back, but only if you let me pick flowers on the way." },
   },
@@ -1425,6 +1431,8 @@ P:NPC {
     third = "{name} honored Elder Grimtotem, a tauren ancestor who stands at Lariss Pavilion.",
   },
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return beneath the festival moon, and you honour me by coming. Walk with the Earth Mother, child." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. I am an elder, and I will be honoured as the festival demands, but I remember you." },
     { id = "g_default", text = "The Earth Mother sees you, traveler. You have walked a long way through these forests." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival brings me back once more. Come, honor an elder, and I will honor you in turn." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Grimtotem the Elder") }, text = "You have already honored me. Go now, and walk well." },

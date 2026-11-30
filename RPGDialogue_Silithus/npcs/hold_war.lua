@@ -19,6 +19,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece, which my lists always enjoy. You're near the top of them now, I'm afraid." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a great many lists to keep and little time for anyone who isn't on them, so be brief." },
     { id = "g_default", text = "Another pair of hands for the war. Good, I've a list of places to put them." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece, which is more than my lists usually manage to say." },
     { id = "g_duty", when = { questActive = TODO_QUEST("Field Duty") }, text = "Your papers won't sign themselves. Report to the camp, do the work, and bring them back to me." },
@@ -191,6 +193,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer, back and still breathing! Come in, friend, and I'll even let you touch the vials on the right." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands away from the vials, friend, and away from my pockets, if you please." },
     { id = "g_default", text = "Hullo there. Don't touch the vials on the left, and I mean that kindly." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of ours, or near enough. I can always tell by the way you look at my pockets." },
     { id = "g_back", when = { metBefore = true }, text = "You again! Still breathing, which is how I like my customers." },

@@ -397,6 +397,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm so glad! Winds' tidings, friend; you always seem to bring good news with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Forgive me, I'm very busy with my pages, so please be quick if you can." },
     { id = "g_default", text = "Oh! Forgive me, I was miles away. Winds' tidings." },
     { id = "g_active", tags = { "news" }, when = { questActive = TODO_QUEST("The Missing Scholar") }, text = "Any word? Anything at all? Even a page would help." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Missing Scholar") }, text = "Ah, it's you. Thank you again, for everything you found." },
@@ -582,6 +584,8 @@ P:NPC {
   },
 
   greetings = {
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. You may interrupt me, for once; I find I'm rather glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? This tincture won't stir itself, and you've interrupted me before, so be brief." },
     { id = "g_default", text = "Yes? Make it worth stopping for; this tincture won't stir itself." },
     { id = "g_alch", when = { profession = { "Alchemy" } }, text = "Ah, an alchemist. You may interrupt me; you'll know why it matters." },
     { id = "g_visitors", tags = { "news" }, when = { questActive = TODO_QUEST("Unwelcome Visitors") }, text = "Have you dealt with them yet? I can't work with them about." },
