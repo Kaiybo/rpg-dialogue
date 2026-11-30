@@ -91,6 +91,7 @@ P:NPC {
         { id = "h_again2", text = "Speak freely, because the Terrace isn't going anywhere, and neither am I." },
       },
       choices = {
+        { text = "Don't most kaldorei men become druids instead of warriors?", next = "da_druid" },
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
         { text = "What is a warrior's honor?", next = "honor" },
         { text = "Why send students to a Horde ghost?", next = "ghost" },
@@ -106,6 +107,54 @@ P:NPC {
       },
     },
 
+    da_druid = {
+      lines = {
+        { id = "dad_default", narr = "He sheathes his blade with a quiet snap and gives you a wry look.", text = "Most, yes. For ten thousand years our men slept in the Dream while our women held the forests with glaive and bow. When the druids woke, many of us found we had no taste for sleeping, and some of us found we liked the weight of a sword better than a claw." },
+      },
+      choices = {
+        { text = "Did the druids object?", next = "da_dr_object" },
+        { text = "What do the Sentinels think of you?", next = "da_dr_sentinels" },
+        { text = "The old ways kept your people safe. Honor them.", next = "da_dr_old", fx = { align = { order = 1 } } },
+        { text = "Good. Everyone should choose their own path.", next = "da_dr_choose", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    da_dr_object = {
+      lines = {
+        { id = "dado_default", text = "The Archdruid sighs whenever I pass him on the stair, which I have decided to take as approval. My father was a druid, and he has still not entirely forgiven me. But he came to watch me spar, once, and he did not leave early." },
+      },
+      choices = {
+        { text = "That's something.", next = "BACK", reply = "For a kaldorei father, it's practically a parade.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    da_dr_sentinels = {
+      lines = {
+        { id = "dads_default", text = "They tolerate us, and tease us, and steal our best students for the bow. Fyrenna says my footwork is the only thing about me worth keeping. From a Sentinel, that is high praise." },
+      },
+      choices = {
+        { text = "Sounds like a good rivalry.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    da_dr_old = {
+      lines = {
+        { id = "dadol_default", text = "They did, for a long time. But the old ways also let the Horde walk into Ashenvale while our men were asleep. I honor them. I simply think a people needs more than one way to fight." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    da_dr_choose = {
+      lines = {
+        { id = "dadc_default", narr = "He grins and offers you a practice blade, hilt first.", text = "Then choose this, for an hour. Let me show you what the back foot is for. If you hate it, you can go and sleep in a grove with my father." },
+      },
+      choices = {
+        { text = "I'll give it an hour.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     honor = {
       lines = { { id = "ho_default", text = "It's what you do when the fight's already lost and nobody's watching. Anyone can be brave in front of an army; a warrior is the one who's brave alone, and keeps faith with the dead." } },
       choices = {
