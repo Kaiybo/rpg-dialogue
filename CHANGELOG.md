@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Wing Commander Guse explains how he feeds his wind riders.
 - No new files: /reload is enough.
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
