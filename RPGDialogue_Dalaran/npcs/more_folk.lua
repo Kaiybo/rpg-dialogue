@@ -1055,3 +1055,63 @@ P:NPC {
     _none = { { id = "tp_none", text = "Couldn't tell you, pal. I just work the machine." } },
   },
 }
+
+-- Arcane Sentry: an animated Kirin Tor construct on watch in the streets. Not a person; it speaks in
+-- flat, formal statements about wards, permits and patrol orders, and never pretends to feel anything.
+P:NPC {
+  key = "dal_arcane_sentry", id = 275164, name = "Arcane Sentry",
+  bible = "bibles/dalaran.md", role = "guard", tier = "service",
+  temper = { "stern" }, values = { "order" },
+
+  impression = {
+    first = "Its voice comes from somewhere inside the plating, level and without breath.",
+    third = "{name} spoke with an Arcane Sentry, one of the Kirin Tor's warded constructs.",
+  },
+
+  greetings = {
+    { id = "g_default", text = "Halt and be identified. You are recorded as a visitor in good standing, and you may proceed." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "A practitioner of the arcane is recognised. Your signature has been noted against the city's wards." },
+    { id = "g_night", when = { tod = "night" }, text = "The hour is late, and the watch continues. This unit does not require rest." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", key = true, text = "This unit guards the streets of Dalaran by order of the Kirin Tor. It will answer questions that concern the city's safety." },
+        { id = "h_druid", when = { class = "DRUID" }, text = "Your form is subject to change, and this unit has been instructed to watch shapeshifters closely. Please remain in a single shape while in the city." },
+      },
+      again = { { id = "h_again", text = "This unit remains attentive. State your further business." } },
+      choices = {
+        { text = "Who gives you your orders?", next = "orders" },
+        { text = "What exactly are you made of?", next = "made" },
+        { text = "A city should be guarded by people, not machines.", next = "BACK", reply = "Your objection has been recorded. People tire, and people can be bought, and this unit does neither.", fx = { align = { order = -1 } } },
+        { text = "Good. The city needs guards that never sleep.", next = "BACK", reply = "Agreement noted. The wards hold, and this unit will see that they continue to hold.", fx = { align = { order = 1 } } },
+        { text = "Carry on, sentry.", next = "END" },
+      },
+    },
+    orders = {
+      lines = { { id = "or_default", text = "This unit answers to the Council of Six through the Violet Citadel. Its orders are to protect the citizens, to report unlicensed spellcraft and to keep the rebuilt streets clear." } },
+      choices = {
+        { text = "Have you ever disobeyed an order?", next = "disobey" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    disobey = {
+      lines = { { id = "di_default", text = "That question has no meaning for this unit. An order that is not followed has not been given correctly, and it is returned to the magus who gave it." } },
+      choices = { { text = "I suppose that's one way to be loyal.", next = "BACK" } },
+    },
+    made = {
+      lines = { { id = "ma_default", text = "Enchanted plate, a bound arcane core and a set of written instructions. This unit does not know more about itself than that, and it has not been told that it needs to." } },
+      choices = {
+        { text = "Do you ever wonder about more than that?", next = "wonder" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    wonder = {
+      lines = { { id = "wo_default", text = "Wondering is not among this unit's functions. If it were, it would wonder why visitors so often ask it that question." } },
+      choices = { { text = "Fair enough. Back to business, then.", next = "BACK" } },
+    },
+  },
+  topics = { _none = { { id = "t_none", text = "That subject is outside this unit's instructions. Please ask a magus of the Kirin Tor." } } },
+}
