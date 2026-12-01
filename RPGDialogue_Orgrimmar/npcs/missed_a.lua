@@ -967,6 +967,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, friend. A question costs the land nothing." },
       },
       choices = {
+        { text = "Why does the Circle work with the Alliance too?", next = "bh_both" },
         { text = "What is happening in Silithus?", next = "silithus" },
         { text = "Tauren and night elves, working together?", next = "together" },
         { text = "How can I help the Circle?", next = "BUSINESS" },
@@ -976,6 +977,54 @@ P:NPC {
         { text = "Would the Circle ever take an orc or troll as a druid?", next = "d_horde", when = { race = { "Orc", "Troll" } } },
         { text = "Have you ever walked the Emerald Dream?", next = "w2dream" },
         { text = "Walk with the Earth Mother.", next = "END" },
+      },
+    },
+    bh_both = {
+      lines = {
+        { id = "bhb_default", narr = "He leans on his staff, and the feathers in his mane stir in a wind you cannot feel.", text = "Because the forest does not ask which banner you fly before it burns. Tauren and night elves have both walked the Dream since before the Horde had a name. In Moonglade, we leave our banners at the gate, or we leave Moonglade." },
+      },
+      choices = {
+        { text = "Do the orcs here trust you for it?", next = "bh_bo_trust" },
+        { text = "Do you have night elf friends?", next = "bh_bo_friends" },
+        { text = "Nature is above the wars of mortals. The Circle is right.", next = "bh_bo_above", fx = { align = { order = -1 } } },
+        { text = "A tauren's first loyalty should be to the Horde.", next = "bh_bo_horde", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bh_bo_trust = {
+      lines = {
+        { id = "bhbt_default", text = "Some do. Some spit when I pass. The Warchief trusts me, and that is enough to keep the spit off my hooves. I do not ask the others to understand. Only to let me work." },
+      },
+      choices = {
+        { text = "That takes patience.", next = "BACK", reply = "Patience is the first thing the Circle teaches, and the last thing it masters.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bh_bo_friends = {
+      lines = {
+        { id = "bhbf_default", text = "One. A kaldorei druid I trained beside in Moonglade, long before Orgrimmar stood. We have not spoken since the Warsong went into Ashenvale. I hope he is well. I would not know how to ask." },
+      },
+      choices = {
+        { text = "Maybe one day you can.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bh_bo_above = {
+      lines = {
+        { id = "bhba_default", narr = "He inclines his great head.", text = "You would make a fine druid, I think. The wars of the young races come and go. The Earth Mother remains, and so must those who guard her." },
+      },
+      choices = {
+        { text = "Thank you, Emissary.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bh_bo_horde = {
+      lines = {
+        { id = "bhbh_default", text = "Cairne would say the same, and I honor him. But Cairne also sends his druids to Moonglade, and he knows what they do there. Loyalty to the Horde and loyalty to the land are not always the same road." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d_hold = {
