@@ -364,6 +364,7 @@ P:NPC {
         { id = "h_again2", text = "Anything more? The targets ain't goin' anywhere." },
       },
       choices = {
+        { text = "How did a sand troll end up with the Faire?", next = "ri_how" },
         { text = "Why do you buy engineering parts?", next = "parts" },
         { text = "Why must I keep smiling?", next = "smile" },
         { text = "How did a troll join the Faire?", next = "faire" },
@@ -373,6 +374,54 @@ P:NPC {
         { text = "A Darkspear in the Faire? Where's home?", next = "xhome", when = { race = "Troll" } },
         { text = "Who's the best shot you've ever seen at your gallery?", next = "w7_shot" },
         { text = "Maybe later.", next = "END" },
+      },
+    },
+    ri_how = {
+      lines = {
+        { id = "rih_default", narr = "He spins a little brass target on its post and grins.", text = "Ran away, mon. My tribe in Zul'Farrak, dey wanted me to be a priest and talk to de old gods all day. I wanted to make things go bang. Silas found me in Gadgetzan sellin' fireworks with no eyebrows left, and gave me a job." },
+      },
+      choices = {
+        { text = "Do you miss your tribe?", next = "ri_ho_miss" },
+        { text = "What's Silas like to work for?", next = "ri_ho_silas" },
+        { text = "A troll should honor his tribe's ways.", next = "ri_ho_tribe", fx = { align = { order = 1 } } },
+        { text = "Good for you. Life's too short for someone else's gods.", next = "ri_ho_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ri_ho_miss = {
+      lines = {
+        { id = "rihm_default", text = "De sand, sometimes. De sunsets over de dunes. Not de priests, and not de sacrifices. De Faire be my tribe now, mon. Gnomes, goblins, tauren, all of us travelin' together. Strange tribe, but a happy one." },
+      },
+      choices = {
+        { text = "That sounds like a good tribe.", next = "BACK", reply = "De best, mon. Now, you gonna shoot or what?", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ri_ho_silas = {
+      lines = {
+        { id = "rihs_default", text = "Generous, mysterious, and he always knows when somebody be frownin'. Nobody know where he come from, mon, and nobody ask twice. He pay on time, and he never made me talk to a single god." },
+      },
+      choices = {
+        { text = "Sounds like a good boss.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ri_ho_tribe = {
+      lines = {
+        { id = "riht_default", narr = "He laughs, but there is a little edge to it.", text = "You never met my tribe, mon. Some ways be worth honorin', and some ways be worth runnin' from as fast as your feet carry you. I chose de fireworks. I still got all my fingers, mostly." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ri_ho_free = {
+      lines = {
+        { id = "rihf_default", text = "Ha! Dat be de Faire spirit, mon! Here, have a free shot on de house. Aim for de middle, and pretend it be somebody's old priest." },
+      },
+      choices = {
+        { text = "Don't mind if I do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_shot = {
