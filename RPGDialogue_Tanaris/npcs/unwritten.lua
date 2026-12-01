@@ -208,6 +208,7 @@ P:NPC {
       lines = { { id = "h_default", text = "The Dunemaul ogres hold a compound south of here, and they raid every caravan that passes close enough to smell. I've lost cargo, friends and nearly my eyebrows to them." } },
       again = { { id = "h_again", text = "Anything else? My tally's waiting." } },
       choices = {
+        { text = "Why not go home and help retake Gnomeregan?", next = "al_home" },
         { text = "What do you want done?", next = "job" },
         { text = "Show me your tally.", next = "tally" },
         { text = "Why not leave it to the Bruisers?", next = "bruisers" },
@@ -218,6 +219,54 @@ P:NPC {
         { text = "What will you do with whoever sold you out?", next = "y_traitor" },
         { text = "I'm a warrior. Ogres don't scare me.", next = "BACK", when = { class = "WARRIOR" }, reply = "Good! They scare me plenty, so between us we've got the right amount of fear." },
         { text = "Good luck with the ogres.", next = "END" },
+      },
+    },
+    al_home = {
+      lines = {
+        { id = "alh_default", narr = "She fiddles with a gear in her pocket, turning it over and over.", text = "Because Gnomeregan is full of radiation and troggs and our own people, poisoned and mad. Mekkatorque has an army of engineers for that. Out here, there's only me, and the Dunemaul took my cousin. One fight at a time." },
+      },
+      choices = {
+        { text = "Do you think he's still alive?", next = "al_ho_alive" },
+        { text = "Will you go back, someday?", next = "al_ho_back" },
+        { text = "Then make the Dunemaul pay, every one.", next = "al_ho_pay", fx = { align = { honor = -1 } } },
+        { text = "Find your cousin first. Vengeance can wait.", next = "al_ho_find", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    al_ho_alive = {
+      lines = {
+        { id = "alha_default", text = "Ogres keep prisoners to work their camps, so maybe. I tell myself he's out there tinkering with their tools and making them break at the worst possible moment. That's what I'd do." },
+      },
+      choices = {
+        { text = "That sounds like a gnome.", next = "BACK", reply = "It sounds like my cousin. He once rewired a goblin's shredder to dance.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    al_ho_back = {
+      lines = {
+        { id = "alhb_default", text = "When the High Tinker calls for every gnome to march, I'll march. Until then, a sandy town full of goblins is home. They're rude, but at least nothing here glows in the dark." },
+      },
+      choices = {
+        { text = "That's a fair trade.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    al_ho_pay = {
+      lines = {
+        { id = "alhp_default", narr = "Her eyes harden behind her goggles.", text = "That's what I keep a tally for. Every line is one less ogre on the road. When it's long enough, maybe it'll feel like enough. It hasn't yet." },
+      },
+      choices = {
+        { text = "Maybe it never will.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    al_ho_find = {
+      lines = {
+        { id = "alhf_default", text = "You're right, and I know it. If you see a gnome in their compound, a skinny one with a bent nose, bring him back to me before you count a single ogre. Please." },
+      },
+      choices = {
+        { text = "I'll look for him.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     job = {

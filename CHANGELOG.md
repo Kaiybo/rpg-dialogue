@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Andi Lynn explains why she fights the Dunemaul instead of going home.
 - Anilia, rescued from the satyrs, wonders whether they can be redeemed.
 - Apothecary Falthis wonders what the night elves buried at Bathran's Haunt.
 - Astor Hadren insists, unconvincingly, that he never reads the post.
