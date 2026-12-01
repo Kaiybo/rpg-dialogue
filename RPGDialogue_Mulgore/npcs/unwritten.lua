@@ -1283,10 +1283,10 @@ P:NPC {
     },
     ss_stones = {
       lines = {
-        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and a great cold that came long before the goblins built their town." },
+        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and winters so long the furbolgs still sing about them." },
       },
       choices = {
-        { text = "What great cold?", next = "ss_st_cold" },
+        { text = "Tell me of those winters.", next = "ss_st_cold" },
         { text = "Do you still carve, as a spirit?", next = "ss_st_carve" },
         { text = "Some memories are best left in the stone.", next = "ss_st_leave", fx = { align = { order = 1 } } },
         { text = "Every memory should be told, even the hard ones.", next = "ss_st_tell", fx = { align = { order = -1 } } },
@@ -1295,10 +1295,10 @@ P:NPC {
     },
     ss_st_cold = {
       lines = {
-        { id = "ssc_default", text = "Older than the tauren, older than my grandmother's songs. The stone does not tell me names, only feelings. Cold, and quiet, and a great waiting. I do not know what it waited for. I hope it is still waiting." },
+        { id = "ssc_default", text = "Winters when the snow buried the trees to their crowns and the frostsabers came down to the furbolg dens to sleep beside them for warmth. The stone remembers that kindness more than the cold." },
       },
       choices = {
-        { text = "So do I.", next = "BACK", reply = "Then we are agreed. Some doors should stay shut.", fx = { affinity = 1 } },
+        { text = "That's a gentle memory.", next = "BACK", reply = "Then you understand stone better than most.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
