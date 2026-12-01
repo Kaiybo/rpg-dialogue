@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Deathguard Terrence tells of the Scarlet spy who taught him not to trust strangers.
 - Dawnwatcher Selgorm explains why the Argent Dawn watches Darnassus.
 - Deathguard Simmer reveals what the apothecaries do with stolen pumpkins.
 - Daryn Lightwind shows the oldest record in her keeping.
