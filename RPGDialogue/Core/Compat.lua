@@ -831,8 +831,12 @@ end
 ---------------------------------------------------------------------------
 -- Place and state
 ---------------------------------------------------------------------------
+-- Client zone names that our content knows by a shorter name (Forever reports "City of Dalaran").
+local ZONE_ALIAS = { ["City of Dalaran"] = "Dalaran" }
+
 function C.Zone()
   local zone = clean(call("GetRealZoneText")) or ""
+  zone = ZONE_ALIAS[zone] or zone
   local sub = clean(call("GetSubZoneText")) or ""
   local mapID = clean(call("C_Map.GetBestMapForUnit", "player"))
   return zone, sub, mapID
