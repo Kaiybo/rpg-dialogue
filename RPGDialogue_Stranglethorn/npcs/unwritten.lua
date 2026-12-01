@@ -1321,6 +1321,7 @@ P:NPC {
         { id = "h_again2", text = "Speak on, young one. Spirits have patience in plenty." },
       },
       choices = {
+        { text = "Why keep your vigil at the gates of Zul'Gurub?", next = "sg_gates" },
         { text = "Why does your spirit stand here, of all places?", next = "place" },
         { text = "Tell me about the Lunar Festival.", next = "festival" },
         { text = "You must have seen the trolls at their height.", next = "trolls" },
@@ -1329,6 +1330,54 @@ P:NPC {
         { text = "Do other elders keep vigil near here?", next = "d6_elders" },
         { text = "What do you remember of this jungle before the trolls?", next = "w8_old" },
         { text = "I go in peace, Elder.", next = "END" },
+      },
+    },
+    sg_gates = {
+      lines = {
+        { id = "sgg_default", narr = "The spirit gazes up at the great vine-choked walls of the troll city.", text = "Because something terrible stirs behind them, traveller. The Gurubashi priests call it Hakkar, and they mean to drag it into the world. An elder cannot fight, but an elder can watch, and remember, and warn those who pass. That is what I do." },
+      },
+      choices = {
+        { text = "What is Hakkar?", next = "sg_ga_hakkar" },
+        { text = "Are you not afraid?", next = "sg_ga_afraid" },
+        { text = "The Gurubashi should be wiped out before they finish.", next = "sg_ga_wipe", fx = { align = { light = -1 } } },
+        { text = "Stop Hakkar, but spare the trolls who never wanted him.", next = "sg_ga_spare", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sg_ga_hakkar = {
+      lines = {
+        { id = "sgh_default", text = "A blood god, the Soulflayer. Long ago, the trolls themselves cast him out, so terrible was his hunger. Now some fool of a high priest wants him back. The Zandalar have come to stop it, and I pray they are enough." },
+      },
+      choices = {
+        { text = "So do I.", next = "BACK", reply = "Then go to Yojamba Isle and lend them your sword. The night is short.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sg_ga_afraid = {
+      lines = {
+        { id = "sgaf_default", text = "I am already dead, traveller. What I fear is not for myself but for the living who walk these jungles, and do not know what waits above them. Fear is only love that has nowhere to go." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sg_ga_wipe = {
+      lines = {
+        { id = "sgw_default", narr = "He shakes his head slowly.", text = "Many would agree. But not every Gurubashi follows the priests. Some fled the city when the blood-rites began, and hide in the jungle still. Cut down the whole tribe, and you kill the very ones who resisted." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sg_ga_spare = {
+      lines = {
+        { id = "sgs_default", text = "Yes. That is the harder path, and the truer one. The Zandalar understand it too. They are trolls themselves, and they do not want their own blood spilled for a god none of them chose." },
+      },
+      choices = {
+        { text = "Then I'll take the harder path.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     place = {

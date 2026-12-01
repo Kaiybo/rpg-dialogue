@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Elder Starglade keeps vigil at the gates of Zul'Gurub.
 - Elder Skyseer explains what the stars do and don't tell.
 - Elder Moonwarden explains why a night elf spirit rests at the Crossroads.
 - Elder Runetotem compares druids and orc shamans.
