@@ -1,5 +1,8 @@
 # RPG Dialogue: Dungeons changelog
 
+## 1.11.0 (2026-12-01): Small Lives, Long Roads
+- New branches for quest NPCs.
+
 ## 1.10.0 (2026-11-30): Old Names, New Tales
 - Back replies that named the speaker are whole sentences now.
 - New branches for major NPCs.

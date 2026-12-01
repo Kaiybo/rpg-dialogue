@@ -645,6 +645,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then. My patience wears thinner than these bars." },
       },
       choices = {
+        { text = "What did the Dark Iron want from you?", next = "go_want" },
         { text = "Why does Thrall care about the Dark Irons?", next = "thrall" },
         { text = "You share a mountain with Rend Blackhand.", next = "rend" },
         { text = "How did the Dark Irons take you?", next = "captured" },
@@ -655,6 +656,54 @@ P:NPC {
         { text = "What do you make of the Stormwind marshal?", next = "x6_windsor" },
         { text = "How did you come to serve Thrall?", next = "x6_thrall" },
         { text = "Be patient, commander.", next = "END" },
+      },
+    },
+    go_want = {
+      lines = {
+        { id = "gow_default", narr = "He grips the bars until his knuckles pale, and his voice drops to a growl.", text = "The Warchief's plans. Where the Horde is weak, where Orgrimmar's walls are thin. They asked with words for a week, then with fire. I gave them nothing but my name and a great deal of spit." },
+      },
+      choices = {
+        { text = "How did you hold out?", next = "go_wa_hold" },
+        { text = "Do they still question you?", next = "go_wa_still" },
+        { text = "You should have given them lies. Lies cost nothing.", next = "go_wa_lie", fx = { align = { honor = -1 } } },
+        { text = "Silence under torture is a warrior's greatest honor.", next = "go_wa_silence", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    go_wa_hold = {
+      lines = {
+        { id = "gowh_default", text = "I counted. The stones in the ceiling, the drips from the wall, the guards' steps. Two thousand and eleven stones. When the fire came, I counted them again. An orc who is counting is not an orc who is talking." },
+      },
+      choices = {
+        { text = "That's remarkable strength.", next = "BACK", reply = "It is stubbornness, and the Frostwolves taught it to me. Now get me out of here.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    go_wa_still = {
+      lines = {
+        { id = "gows_default", text = "Not for a month. I think they have forgotten me, which is its own kind of torment. A prisoner nobody asks about is a prisoner nobody will free. Then Thrall's word came through, and you came with it." },
+      },
+      choices = {
+        { text = "You weren't forgotten.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    go_wa_lie = {
+      lines = {
+        { id = "gowl_default", narr = "He snorts.", text = "Lies cost nothing until the Dark Iron march on the place you lied about, find it empty, and come back angrier. No. Silence costs me alone. A lie costs whoever they find instead." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    go_wa_silence = {
+      lines = {
+        { id = "gows2_default", text = "Honor, glory, I do not know. It was only what had to be done. But I thank you for the words. Tell them to Thrall when you see him, and tell him Gor'shak counted every stone." },
+      },
+      choices = {
+        { text = "I'll tell him.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     thrall = {
