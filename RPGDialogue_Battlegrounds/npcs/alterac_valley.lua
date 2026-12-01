@@ -1843,6 +1843,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then, and make it brief." },
       },
       choices = {
+        { text = "Why target common soldiers instead of their officers?", next = "vi_common" },
         { text = "What's your plan, Wing Commander?", next = "plan" },
         { text = "Why soldiers' medals?", next = "medals" },
         { text = "The Wildhammer and the Stormpike fight together?", next = "wildhammer" },
@@ -1853,6 +1854,54 @@ P:NPC {
       },
     },
 
+    vi_common = {
+      lines = {
+        { id = "vic_default", narr = "He unrolls a stained map and taps a row of tiny marks along the Frostwolf lines.", text = "Because officers can be replaced by the next grunt who shouts loudest. The common soldier carries the supplies, digs the trenches, and stands the watch. Kill enough of them, and the officers are left giving orders to empty snow." },
+      },
+      choices = {
+        { text = "That's cold reasoning.", next = "vi_co_cold" },
+        { text = "Do you ever wonder who they were?", next = "vi_co_who" },
+        { text = "Efficient. War is won by numbers.", next = "vi_co_numbers", fx = { align = { honor = -1 } } },
+        { text = "There's no glory in striking the weakest.", next = "vi_co_glory", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    vi_co_cold = {
+      lines = {
+        { id = "vicc_default", text = "Cold is the only kind of reasoning that survives up here. Ichman flies on fury, Mulverick flies for glory. I fly by the numbers, and my riders come home more often than theirs." },
+      },
+      choices = {
+        { text = "That counts for something.", next = "BACK", reply = "It counts for everything, to the riders' families.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    vi_co_who = {
+      lines = {
+        { id = "vicw_default", text = "Once. I found a medal with a name scratched on the back, in orcish, by someone who wasn't good with a knife. A mother's work, I think. I put it in my pocket and didn't count it. I still have it." },
+      },
+      choices = {
+        { text = "That's human of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    vi_co_numbers = {
+      lines = {
+        { id = "vicn_default", narr = "He nods without looking up from the map.", text = "Exactly. Sentiment never broke a siege. Bring me the medals, and my riders will make the numbers speak for us." },
+      },
+      choices = {
+        { text = "I'll bring them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    vi_co_glory = {
+      lines = {
+        { id = "vicg_default", text = "Glory is for songs, and songs are for the dead. I'd rather be alive and unsung. But you're not wrong, and I've lost sleep over it. Just not enough to change the plan." },
+      },
+      choices = {
+        { text = "That's honest, at least.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     plan = {
       lines = {
         { id = "pl_default", text = "Strike where they're weakest, when they're busy elsewhere, and be gone before the archers turn. It's simple, and it works because they never expect it." },
