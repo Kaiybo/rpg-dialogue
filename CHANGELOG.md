@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Elder Darkhorn shares her thoughts on Orgrimmar's walls.
 - Deathmaster Dwire explains why the Forsaken fight for Arathi Basin.
 - Deathguard Terrence tells of the Scarlet spy who taught him not to trust strangers.
 - Dawnwatcher Selgorm explains why the Argent Dawn watches Darnassus.

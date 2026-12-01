@@ -4109,6 +4109,7 @@ P:NPC {
         { id = "h_again2", text = "Speak. The Warchief's guards will not mind an old ghost's chatter." },
       },
       choices = {
+        { text = "What does a tauren elder think of this orc city?", next = "dk_city" },
         { text = "Why stand beside Grommash Hold?", next = "hold" },
         { text = "What is the Lunar Festival for?", next = "festival" },
         { text = "What were the plains like in your day?", next = "plains" },
@@ -4117,6 +4118,54 @@ P:NPC {
         { text = "Who did you lead through those winters?", next = "ed_young" },
         { text = "Do you know the other elders who return?", next = "w2elders" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    dk_city = {
+      lines = {
+        { id = "dkc_default", narr = "The spirit looks up at the red stone walls, and her translucent ears twitch at the clang of the forges.", text = "It is loud, child, and hot, and there is no grass in it at all. But I watched the orcs build it from nothing, with their own hands, after years in human cages. A people who build walls like these have learned what it is to have nothing to hide behind." },
+      },
+      choices = {
+        { text = "Do you miss the plains?", next = "dk_ci_plains" },
+        { text = "Why stand here, then, and not in Mulgore?", next = "dk_ci_why" },
+        { text = "Strong walls make a people safe. The orcs chose well.", next = "dk_ci_walls", fx = { align = { order = 1 } } },
+        { text = "Walls make a people forget the open sky.", next = "dk_ci_sky", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    dk_ci_plains = {
+      lines = {
+        { id = "dkcp_default", text = "Every moment. But a spirit goes where the living need her, and the orc children here have never heard the old stories. Someone must tell them that the earth is a mother, not only a quarry." },
+      },
+      choices = {
+        { text = "Do they listen?", next = "BACK", reply = "The small ones do. The grown ones pretend not to, and listen anyway.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dk_ci_why = {
+      lines = {
+        { id = "dkcw_default", text = "Because our peoples swore friendship when the orcs came to Kalimdor. Friendship is not kept by staying home. An old elder standing in an orc city is a small promise, kept every year." },
+      },
+      choices = {
+        { text = "That's a beautiful promise.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dk_ci_walls = {
+      lines = {
+        { id = "dkcwa_default", narr = "She nods slowly.", text = "Safe, yes. They earned that. Only I hope their children will someday be safe enough to leave the gates open." },
+      },
+      choices = {
+        { text = "So do I.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dk_ci_sky = {
+      lines = {
+        { id = "dkcs_default", text = "You have the heart of a plainswalker, child. But do not judge them too harshly. A people who were caged for a generation will build walls first and open the sky later. Give them time." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     hold = {
