@@ -1516,6 +1516,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away. The harbour will not mind us talking." },
       },
       choices = {
+        { text = "How did a tauren elder end up on a goblin roof?", next = "wh_roof" },
         { text = "Why a goblin rooftop, Elder?", next = "roof" },
         { text = "What does the Lunar Festival mean to the tauren?", next = "festival" },
         { text = "You lived through the centaur wars, then?", next = "wander" },
@@ -1524,6 +1525,54 @@ P:NPC {
         { text = "What do you see in the harbour tonight?", next = "d6_harb" },
         { text = "Do the goblins below know you're up here?", next = "w8_gob" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    wh_roof = {
+      lines = {
+        { id = "whr_default", narr = "The old spirit laughs, a rumble like distant thunder, and pats the shingles beneath him.", text = "I sailed, little one! In life I wanted to see the sea, so I took passage on a goblin ship from Ratchet. I saw the sea. I also saw the bottom of it, after a storm. The ancestors let me rest where I came ashore, which was this roof." },
+      },
+      choices = {
+        { text = "Do you regret the voyage?", next = "wh_ro_regret" },
+        { text = "What do you think of the goblins?", next = "wh_ro_goblins" },
+        { text = "A tauren belongs on the plains. The sea was a mistake.", next = "wh_ro_plains", fx = { align = { order = 1 } } },
+        { text = "Wandering is worth the risk. You saw the sea!", next = "wh_ro_sea", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    wh_ro_regret = {
+      lines = {
+        { id = "whrr_default", text = "Not for a moment. I saw whales, little one, bigger than kodo, singing to each other under the moon. A tauren who dies on the plains sees grass. I saw whales. I would drown again for that." },
+      },
+      choices = {
+        { text = "That's a wonderful way to see it.", next = "BACK", reply = "It is the only way an old spirit can see it, and still smile.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    wh_ro_goblins = {
+      lines = {
+        { id = "whrg_default", text = "Loud, greedy, and surprisingly respectful of the dead. The goblin who owns this roof leaves me a mug of grog every festival. He says it's good business to keep the ghosts happy. I say it's kindness wearing a merchant's coat." },
+      },
+      choices = {
+        { text = "That's a generous reading.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    wh_ro_plains = {
+      lines = {
+        { id = "whrp_default", narr = "He chuckles.", text = "My mother said exactly that, at the docks in Ratchet. She was right about the drowning. She was wrong about the mistake. Some mistakes are worth every wave." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    wh_ro_sea = {
+      lines = {
+        { id = "whrs_default", text = "Yes! You understand. Go and see something nobody in your village has seen, little one. Then come back and tell an old ghost about it on festival night." },
+      },
+      choices = {
+        { text = "I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     roof = {
