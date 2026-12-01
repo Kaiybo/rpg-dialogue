@@ -1274,6 +1274,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, I'm half deaf from the bleatin'." },
       },
       choices = {
+        { text = "How do you tame a wild Alterac ram?", next = "du_tame" },
         { text = "Why are the stables empty?", next = "stables" },
         { text = "What are the Ram Riders?", next = "riders" },
         { text = "Are you kin to the General?", next = "kin" },
@@ -1285,6 +1286,54 @@ P:NPC {
       },
     },
 
+    du_tame = {
+      lines = {
+        { id = "dut_default", narr = "He rubs a bruise on his forearm and laughs.", text = "Carefully, an' with a lot o' bruises. A wild ram's got a head like an anvil an' a temper to match. Ye can break 'em with rope an' hunger, the old way, or ye can sit in the snow with 'em till they decide ye're harmless. Takes days, that." },
+      },
+      choices = {
+        { text = "Which way do you do it?", next = "du_ta_which" },
+        { text = "Does a tamed ram stay loyal?", next = "du_ta_loyal" },
+        { text = "Break them. A war mount must obey.", next = "du_ta_break", fx = { align = { order = 1 } } },
+        { text = "Earn their trust. A willing ram fights harder.", next = "du_ta_trust", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    du_ta_which = {
+      lines = {
+        { id = "dutw_default", text = "The snow way, mostly. Me da broke 'em with rope, an' half his rams threw riders at the worst moment. Mine might be slower tae train, but they've never once dropped a dwarf in front o' a Frostwolf." },
+      },
+      choices = {
+        { text = "That's worth the bruises.", next = "BACK", reply = "Every one o' them, aye. Now go fetch me a ram!", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    du_ta_loyal = {
+      lines = {
+        { id = "dutl_default", text = "To the death, if ye've earned it. I've seen a ram stand over a fallen rider an' butt every orc that came near till help arrived. Ye don't get that from a beast ye've starved into line." },
+      },
+      choices = {
+        { text = "That's remarkable.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    du_ta_break = {
+      lines = {
+        { id = "dutb_default", narr = "He shakes his head slowly.", text = "Spoken like me da. It works, aye, mostly. But a ram that obeys out o' fear will run the first time somethin' scarier comes along, an' there's plenty scarier than me in this valley." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    du_ta_trust = {
+      lines = {
+        { id = "dutt_default", text = "Now ye're talkin' like a proper ram-rider! Come, I'll show ye how tae sit in the snow without freezin' yer backside off. It's a skill, believe it or not." },
+      },
+      choices = {
+        { text = "Show me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     stables = {
       lines = {
         { id = "st_default", text = "The Frostwolves killed half my mounts in the last push, an' the rest got loose in the snow. There's wild Alterac rams in the hills that'll do, if ye can tame one without losin' a hand." },
