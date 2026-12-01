@@ -1269,6 +1269,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Stonespire, and I raised the standing stones my people still gather around. I am honoured each Lunar Festival, and this year it has carried me to the snows of Everlook, far from my stones." } },
       again = { { id = "h_again", text = "Speak, child. I have all the patience of rock." } },
       choices = {
+        { text = "What do the stones remember, Elder?", next = "ss_stones" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -1278,6 +1279,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "How did you raise the standing stones?", next = "w7_raise" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ss_stones = {
+      lines = {
+        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and a great cold that came long before the goblins built their town." },
+      },
+      choices = {
+        { text = "What great cold?", next = "ss_st_cold" },
+        { text = "Do you still carve, as a spirit?", next = "ss_st_carve" },
+        { text = "Some memories are best left in the stone.", next = "ss_st_leave", fx = { align = { order = 1 } } },
+        { text = "Every memory should be told, even the hard ones.", next = "ss_st_tell", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ss_st_cold = {
+      lines = {
+        { id = "ssc_default", text = "Older than the tauren, older than my grandmother's songs. The stone does not tell me names, only feelings. Cold, and quiet, and a great waiting. I do not know what it waited for. I hope it is still waiting." },
+      },
+      choices = {
+        { text = "So do I.", next = "BACK", reply = "Then we are agreed. Some doors should stay shut.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ss_st_carve = {
+      lines = {
+        { id = "ssca_default", text = "Not with my hands. With my patience. On festival nights I sit by one stone and think of the shape inside it, and by next year, the frost has carved a little of that shape for me. The Earth Mother is a fine apprentice." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ss_st_leave = {
+      lines = {
+        { id = "ssl_default", narr = "He nods slowly.", text = "Yes. A carver learns which marks to keep and which to smooth away. Not every memory is a gift to the young." },
+      },
+      choices = {
+        { text = "Wise words.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ss_st_tell = {
+      lines = {
+        { id = "sst_default", text = "Perhaps you are right. The hard memories are the ones that teach. But choose your listener carefully, young one. A story told too soon is a stone dropped on a sleeping calf." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_raise = {
