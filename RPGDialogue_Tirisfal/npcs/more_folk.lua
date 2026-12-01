@@ -607,6 +607,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, walk with me a bit. I don't stop." },
       },
       choices = {
+        { text = "Why don't you trust strangers?", next = "te_trust" },
         { text = "Why don't you trust the Argent Dawn?", next = "dawn" },
         { text = "What cultists?", next = "cult" },
         { text = "This road must see a lot of traffic.", next = "road" },
@@ -615,6 +616,54 @@ P:NPC {
         { text = "You don't stop, but you must sleep somewhere.", next = "d2_post" },
         { text = "The living get stared at on this road.", next = "d2_living", when = { race = { "Orc", "Troll", "Tauren" } } },
         { text = "Safe walking, Deathguard.", next = "END" },
+      },
+    },
+    te_trust = {
+      lines = {
+        { id = "tet_default", narr = "He leans on his halberd and watches the road behind you as he talks.", text = "Because the last stranger I trusted wore a Forsaken face and a Scarlet heart. Walked into Brill, smiled, asked for directions to the apothecary. Three of my squad didn't wake up the next night. Turns out a corpse can lie as well as a living man." },
+      },
+      choices = {
+        { text = "How did you catch him?", next = "te_tr_caught" },
+        { text = "Do you trust anyone now?", next = "te_tr_anyone" },
+        { text = "Trust has to be earned. You're right to be careful.", next = "te_tr_earned", fx = { align = { honor = 1 } } },
+        { text = "Trust nobody, and nobody can betray you.", next = "te_tr_nobody", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    te_tr_caught = {
+      lines = {
+        { id = "tetc_default", text = "He prayed. Quietly, in the old tongue of the Light, when he thought nobody was listening. No Forsaken I know prays like that anymore. I heard it, and the next night he was on the gallows." },
+      },
+      choices = {
+        { text = "Good ears.", next = "BACK", reply = "Dead ears, but they work. Keep to the road, friend.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    te_tr_anyone = {
+      lines = {
+        { id = "teta_default", text = "My halberd. My boots. The Dark Lady, mostly. And a few faces I've walked this road with for a year or more. You're not one of them. Yet." },
+      },
+      choices = {
+        { text = "Maybe someday.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    te_tr_earned = {
+      lines = {
+        { id = "tete_default", narr = "He nods once, slowly.", text = "Earned, aye. Walk this road a few more times, help a few more of ours, and maybe you'll have earned a bit of mine. Maybe." },
+      },
+      choices = {
+        { text = "I'll keep at it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    te_tr_nobody = {
+      lines = {
+        { id = "tetn_default", text = "That's what I told myself, after. But a guard who trusts nobody can't hold a line, because a line is made of people trusting each other not to run. So I trust a little. Very little." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     dawn = {
