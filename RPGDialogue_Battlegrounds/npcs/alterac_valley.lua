@@ -1453,6 +1453,7 @@ P:NPC {
         { id = "h_again2", text = "What else, soldier? Quick, while my boots are on the ground an' the bird's no' restless." },
       },
       choices = {
+        { text = "Why do you want the Frostwolf commanders' medals?", next = "ic_medals" },
         { text = "How did you end up a prisoner?", next = "prisoner" },
         { text = "Why commanders' medals?", next = "medals" },
         { text = "What's it like, flying a gryphon?", next = "flying" },
@@ -1463,6 +1464,54 @@ P:NPC {
       },
     },
 
+    ic_medals = {
+      lines = {
+        { id = "icm_default", narr = "He turns one of the brass medals over in his thick fingers, frowning at the wolf's head stamped into it.", text = "Proof, for the General, that their officers are fallin'. Every medal I hang in the roost is one less orc givin' orders down there. An' my riders fly harder when they can see how many we've taken." },
+      },
+      choices = {
+        { text = "What do the Frostwolves think of it?", next = "ic_me_think" },
+        { text = "Do you keep them all?", next = "ic_me_keep" },
+        { text = "Trophies win wars. Take every one.", next = "ic_me_take", fx = { align = { honor = -1 } } },
+        { text = "A fallen enemy's honors should go home with him.", next = "ic_me_home", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ic_me_think = {
+      lines = {
+        { id = "icmt_default", text = "They hate it, an' I don't blame 'em. A Frostwolf grunt told me once, through the bars o' my cell, that a medal is a promise to the dead. I didnae understand him then. I'm no' sure I do now." },
+      },
+      choices = {
+        { text = "That's worth thinking about.", next = "BACK", reply = "Aye. I think about it more than I'd like.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ic_me_keep = {
+      lines = {
+        { id = "icmk_default", text = "Most go to the General. A few I keep in a box under my cot. I couldnae tell ye why. Somethin' about throwin' 'em on a pile felt wrong, even for an orc's." },
+      },
+      choices = {
+        { text = "That's a decent instinct.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ic_me_take = {
+      lines = {
+        { id = "icmta_default", narr = "He grins and slaps the medal into your palm.", text = "That's the spirit! Bring me more, an' my riders will darken the sky over Frostwolf Keep." },
+      },
+      choices = {
+        { text = "I'll bring them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ic_me_home = {
+      lines = {
+        { id = "icmh_default", text = "Ye sound like that grunt in the cell. Maybe when the valley's quiet, I'll send the box back to Drek'Thar. Not before. A war's a war, an' I'll not lose it for a kindness." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     prisoner = {
       lines = {
         { id = "pr_default", text = "Shot out o' the sky over the Frostwolf towers, an' dragged intae a cell before I could get up. My gryphon flew home, the coward, an' I'll have words wi' him." },

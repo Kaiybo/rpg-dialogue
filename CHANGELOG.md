@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Wing Commander Ichman wrestles with taking the Frostwolf medals.
 - Sergeant Durgen Stormpike explains how to tame a wild Alterac ram.
 - Wing Commander Guse explains how he feeds his wind riders.
 - No new files: /reload is enough.
