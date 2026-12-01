@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Elder Skychaser explains why a tauren spirit rests in Westfall.
 - Elder Dreamseer talks about whether dreams can be trusted.
 - Elder Bloodhoof remembers the plains before Thunder Bluff.
 - Elder Grimtotem explains why the ancestors belong to every tribe.
