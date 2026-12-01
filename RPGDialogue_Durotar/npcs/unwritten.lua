@@ -698,6 +698,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, young one. An elder's ears are the last thing to grow old." },
       },
       choices = {
+        { text = "What does a druid elder make of the orc shamans here?", next = "rt_shaman" },
         { text = "What is the Lunar Festival, to the tauren?", next = "festival" },
         { text = "Why stand here, among the orcs of Razor Hill?", next = "here" },
         { text = "I've come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Runetotem the Elder") } },
@@ -706,6 +707,54 @@ P:NPC {
         { text = "Do other elders stand elsewhere for the festival?", next = "er_elders" },
         { text = "What do you remember of the festivals of your youth?", next = "w2youth" },
         { text = "Walk with the Earth Mother, elder.", next = "END" },
+      },
+    },
+    rt_shaman = {
+      lines = {
+        { id = "rts_default", narr = "She smiles, and the dry Durotar wind stirs the beads in her mane.", text = "We speak to the same world in different voices, child. A druid listens to the green and the beasts. An orc shaman calls to the fire, the earth, the wind and the water. They shout a little more than we do. The world answers them all the same." },
+      },
+      choices = {
+        { text = "Do druids and shamans ever disagree?", next = "rt_sh_disagree" },
+        { text = "Were you a druid in life?", next = "rt_sh_life" },
+        { text = "The old tauren ways should guide the Horde.", next = "rt_sh_old", fx = { align = { order = 1 } } },
+        { text = "Every people's way has its place. Let them learn from each other.", next = "rt_sh_learn", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    rt_sh_disagree = {
+      lines = {
+        { id = "rtsd_default", text = "Often, and loudly, around every fire. A shaman thinks a druid too slow. A druid thinks a shaman too quick to command what ought to be asked. They are both right, which is why they keep arguing." },
+      },
+      choices = {
+        { text = "That sounds healthy, really.", next = "BACK", reply = "It is. A people that never argues has stopped thinking.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rt_sh_life = {
+      lines = {
+        { id = "rtsl_default", text = "A druid of the old way, before the Circle woke the kaldorei and taught us more. I walked as a stag in the dawn mist over Mulgore. I miss it more than I miss my body, if I am honest." },
+      },
+      choices = {
+        { text = "That must have been beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    rt_sh_old = {
+      lines = {
+        { id = "rtso_default", narr = "She inclines her head.", text = "The old ways are deep, and the Horde would do well to drink from them. But do not mistake deep for only. A river is old, and still it carves new paths every spring." },
+      },
+      choices = {
+        { text = "Wise words.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    rt_sh_learn = {
+      lines = {
+        { id = "rtsle_default", text = "Yes, child. The Horde is many peoples, and each brought something the others lacked. The tauren brought patience. The orcs brought fire. Between them, the land is better tended than either could manage alone." },
+      },
+      choices = {
+        { text = "That's a hopeful thought.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     festival = {

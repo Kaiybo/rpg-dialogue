@@ -66,6 +66,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, ask, but I'll nae stop walkin'." },
       },
       choices = {
+        { text = "Do you ever carry bad news?", next = "ch_bad" },
         { text = "What word from the Plaguelands?", next = "plague" },
         { text = "What's happening in Kalimdor?", next = "kalimdor" },
         { text = "It sounds as though the Alliance is losing.", next = "losing" },
@@ -74,6 +75,54 @@ P:NPC {
         { text = "Send me to the Hinterlands, among the Wildhammer.", next = "hf_dwarf", when = { race = "Dwarf" } },
         { text = "Do you ever read the letters you carry?", next = "w2_read" },
         { text = "I'll let you get on.", next = "END" },
+      },
+    },
+    ch_bad = {
+      lines = {
+        { id = "chb_default", narr = "He slows his stride for the first time, and his hand rests on the satchel at his hip.", text = "Every week. Black-sealed letters from Theramore, from the Hinterlands, from Lakeshire. I know 'em by the seal before I ever reach the door. An' I knock anyway, an' I hand it over, an' I stay until they've read it." },
+      },
+      choices = {
+        { text = "Why stay?", next = "ch_ba_stay" },
+        { text = "Does it ever get easier?", next = "ch_ba_easier" },
+        { text = "Hand it over and say it plain. Folk deserve the truth.", next = "ch_ba_plain", fx = { align = { honor = 1 } } },
+        { text = "Soften it if you can. Grief needs gentleness.", next = "ch_ba_soft", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ch_ba_stay = {
+      lines = {
+        { id = "chbs_default", text = "Because a letter cannae hold anybody's hand. My own da's letter came from Grim Batol, an' the courier left it on the step an' walked on. I swore I'd never be that courier." },
+      },
+      choices = {
+        { text = "That's a good oath.", next = "BACK", reply = "Aye. The hardest one I keep, an' the one I'm proudest of.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ch_ba_easier = {
+      lines = {
+        { id = "chbe_default", text = "No. It gets familiar, which is different. I know where to stand, an' when to say nothin', an' how long to wait before I offer a drink. It never gets easier. I hope it never does." },
+      },
+      choices = {
+        { text = "That's wise.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ch_ba_plain = {
+      lines = {
+        { id = "chbp_default", narr = "He nods heavily.", text = "Aye. Dwarves dinnae want sugar on a stone. Hand it over, look 'em in the eye, an' let 'em weep or rage as they need. That's respect." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ch_ba_soft = {
+      lines = {
+        { id = "chbso_default", text = "Ye're kind, an' I've tried it. But a soft word before a black seal only makes 'em hope for a moment, an' then the seal breaks the hope as well as the heart. Better one blow than two." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     plague = {

@@ -64,6 +64,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, ask. Talkin' be better dan listenin' to de drums." },
       },
       choices = {
+        { text = "What lies between the Revantusk and the Vilebranch?", next = "tt_vile" },
         { text = "What do the Vilebranch want with you?", next = "vile" },
         { text = "Tell me about the Revantusk.", next = "tribe" },
         { text = "You fought in the old Horde?", next = "war" },
@@ -76,6 +77,54 @@ P:NPC {
       },
     },
 
+    tt_vile = {
+      lines = {
+        { id = "ttv_default", narr = "The old troll's tusks clack as he grinds his teeth.", text = "Blood, mon. Old blood and new. Dey be Amani like us once, all of us forest trolls together. Den de Vilebranch went to de loa of death and hunger, and de Revantusk said no. We been killin' each other since before my grandfather's grandfather." },
+      },
+      choices = {
+        { text = "Could the tribes ever make peace?", next = "tt_vi_peace" },
+        { text = "Why did the Revantusk refuse?", next = "tt_vi_refuse" },
+        { text = "Pay them back for every Revantusk they killed.", next = "tt_vi_pay", fx = { align = { honor = -1 } } },
+        { text = "End the feud. Your children deserve better than old blood.", next = "tt_vi_end", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tt_vi_peace = {
+      lines = {
+        { id = "ttvp_default", text = "With de Vilebranch? Dey eat de hearts of deir captives, mon. Peace with dat be like peace with a fever. No. But peace with de Horde, now, dat be somethin' new for us, and I like it better den I thought." },
+      },
+      choices = {
+        { text = "The Horde is glad to have you.", next = "BACK", reply = "Good. We be few, but we fight like many.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tt_vi_refuse = {
+      lines = {
+        { id = "ttvr_default", text = "Because my people remember de sea, mon. De Revantusk live by de water, fish by de water, die by de water. De loa of de sea be old and patient. De Vilebranch loa only want blood, and nothin' that only wants blood ever stops wanting." },
+      },
+      choices = {
+        { text = "That's wise.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    tt_vi_pay = {
+      lines = {
+        { id = "ttvpa_default", narr = "He nods grimly.", text = "Every Revantusk say dat. My mate say it loudest, since de cage. Go to Jintha'Alor if you want to pay dem back, mon. Bring me a Vilebranch tusk, and I tell my grandchildren your name." },
+      },
+      choices = {
+        { text = "I'll go.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tt_vi_end = {
+      lines = {
+        { id = "ttve_default", text = "You talk like a young one, mon, and maybe young ones be right. I won't see it end. But if my grandchildren see it, I'll laugh in de spirit world loud enough for de whole forest to hear." },
+      },
+      choices = {
+        { text = "I hope you get to laugh.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     vile = {
       lines = { { id = "vi_default", text = "Blood, mon, for de dark gods dey pray to on dis hill. An old chieftain's blood be worth more to dem dan a young warrior's, or so deir priestess believe." } },
       choices = {

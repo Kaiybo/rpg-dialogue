@@ -1274,6 +1274,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, I'm half deaf from the bleatin'." },
       },
       choices = {
+        { text = "How do you tame a wild Alterac ram?", next = "du_tame" },
         { text = "Why are the stables empty?", next = "stables" },
         { text = "What are the Ram Riders?", next = "riders" },
         { text = "Are you kin to the General?", next = "kin" },
@@ -1285,6 +1286,54 @@ P:NPC {
       },
     },
 
+    du_tame = {
+      lines = {
+        { id = "dut_default", narr = "He rubs a bruise on his forearm and laughs.", text = "Carefully, an' with a lot o' bruises. A wild ram's got a head like an anvil an' a temper to match. Ye can break 'em with rope an' hunger, the old way, or ye can sit in the snow with 'em till they decide ye're harmless. Takes days, that." },
+      },
+      choices = {
+        { text = "Which way do you do it?", next = "du_ta_which" },
+        { text = "Does a tamed ram stay loyal?", next = "du_ta_loyal" },
+        { text = "Break them. A war mount must obey.", next = "du_ta_break", fx = { align = { order = 1 } } },
+        { text = "Earn their trust. A willing ram fights harder.", next = "du_ta_trust", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    du_ta_which = {
+      lines = {
+        { id = "dutw_default", text = "The snow way, mostly. Me da broke 'em with rope, an' half his rams threw riders at the worst moment. Mine might be slower tae train, but they've never once dropped a dwarf in front o' a Frostwolf." },
+      },
+      choices = {
+        { text = "That's worth the bruises.", next = "BACK", reply = "Every one o' them, aye. Now go fetch me a ram!", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    du_ta_loyal = {
+      lines = {
+        { id = "dutl_default", text = "To the death, if ye've earned it. I've seen a ram stand over a fallen rider an' butt every orc that came near till help arrived. Ye don't get that from a beast ye've starved into line." },
+      },
+      choices = {
+        { text = "That's remarkable.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    du_ta_break = {
+      lines = {
+        { id = "dutb_default", narr = "He shakes his head slowly.", text = "Spoken like me da. It works, aye, mostly. But a ram that obeys out o' fear will run the first time somethin' scarier comes along, an' there's plenty scarier than me in this valley." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    du_ta_trust = {
+      lines = {
+        { id = "dutt_default", text = "Now ye're talkin' like a proper ram-rider! Come, I'll show ye how tae sit in the snow without freezin' yer backside off. It's a skill, believe it or not." },
+      },
+      choices = {
+        { text = "Show me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     stables = {
       lines = {
         { id = "st_default", text = "The Frostwolves killed half my mounts in the last push, an' the rest got loose in the snow. There's wild Alterac rams in the hills that'll do, if ye can tame one without losin' a hand." },
@@ -1404,6 +1453,7 @@ P:NPC {
         { id = "h_again2", text = "What else, soldier? Quick, while my boots are on the ground an' the bird's no' restless." },
       },
       choices = {
+        { text = "Why do you want the Frostwolf commanders' medals?", next = "ic_medals" },
         { text = "How did you end up a prisoner?", next = "prisoner" },
         { text = "Why commanders' medals?", next = "medals" },
         { text = "What's it like, flying a gryphon?", next = "flying" },
@@ -1414,6 +1464,54 @@ P:NPC {
       },
     },
 
+    ic_medals = {
+      lines = {
+        { id = "icm_default", narr = "He turns one of the brass medals over in his thick fingers, frowning at the wolf's head stamped into it.", text = "Proof, for the General, that their officers are fallin'. Every medal I hang in the roost is one less orc givin' orders down there. An' my riders fly harder when they can see how many we've taken." },
+      },
+      choices = {
+        { text = "What do the Frostwolves think of it?", next = "ic_me_think" },
+        { text = "Do you keep them all?", next = "ic_me_keep" },
+        { text = "Trophies win wars. Take every one.", next = "ic_me_take", fx = { align = { honor = -1 } } },
+        { text = "A fallen enemy's honors should go home with him.", next = "ic_me_home", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ic_me_think = {
+      lines = {
+        { id = "icmt_default", text = "They hate it, an' I don't blame 'em. A Frostwolf grunt told me once, through the bars o' my cell, that a medal is a promise to the dead. I didnae understand him then. I'm no' sure I do now." },
+      },
+      choices = {
+        { text = "That's worth thinking about.", next = "BACK", reply = "Aye. I think about it more than I'd like.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ic_me_keep = {
+      lines = {
+        { id = "icmk_default", text = "Most go to the General. A few I keep in a box under my cot. I couldnae tell ye why. Somethin' about throwin' 'em on a pile felt wrong, even for an orc's." },
+      },
+      choices = {
+        { text = "That's a decent instinct.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ic_me_take = {
+      lines = {
+        { id = "icmta_default", narr = "He grins and slaps the medal into your palm.", text = "That's the spirit! Bring me more, an' my riders will darken the sky over Frostwolf Keep." },
+      },
+      choices = {
+        { text = "I'll bring them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ic_me_home = {
+      lines = {
+        { id = "icmh_default", text = "Ye sound like that grunt in the cell. Maybe when the valley's quiet, I'll send the box back to Drek'Thar. Not before. A war's a war, an' I'll not lose it for a kindness." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     prisoner = {
       lines = {
         { id = "pr_default", text = "Shot out o' the sky over the Frostwolf towers, an' dragged intae a cell before I could get up. My gryphon flew home, the coward, an' I'll have words wi' him." },
@@ -1745,6 +1843,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then, and make it brief." },
       },
       choices = {
+        { text = "Why target common soldiers instead of their officers?", next = "vi_common" },
         { text = "What's your plan, Wing Commander?", next = "plan" },
         { text = "Why soldiers' medals?", next = "medals" },
         { text = "The Wildhammer and the Stormpike fight together?", next = "wildhammer" },
@@ -1755,6 +1854,54 @@ P:NPC {
       },
     },
 
+    vi_common = {
+      lines = {
+        { id = "vic_default", narr = "He unrolls a stained map and taps a row of tiny marks along the Frostwolf lines.", text = "Because officers can be replaced by the next grunt who shouts loudest. The common soldier carries the supplies, digs the trenches, and stands the watch. Kill enough of them, and the officers are left giving orders to empty snow." },
+      },
+      choices = {
+        { text = "That's cold reasoning.", next = "vi_co_cold" },
+        { text = "Do you ever wonder who they were?", next = "vi_co_who" },
+        { text = "Efficient. War is won by numbers.", next = "vi_co_numbers", fx = { align = { honor = -1 } } },
+        { text = "There's no glory in striking the weakest.", next = "vi_co_glory", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    vi_co_cold = {
+      lines = {
+        { id = "vicc_default", text = "Cold is the only kind of reasoning that survives up here. Ichman flies on fury, Mulverick flies for glory. I fly by the numbers, and my riders come home more often than theirs." },
+      },
+      choices = {
+        { text = "That counts for something.", next = "BACK", reply = "It counts for everything, to the riders' families.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    vi_co_who = {
+      lines = {
+        { id = "vicw_default", text = "Once. I found a medal with a name scratched on the back, in orcish, by someone who wasn't good with a knife. A mother's work, I think. I put it in my pocket and didn't count it. I still have it." },
+      },
+      choices = {
+        { text = "That's human of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    vi_co_numbers = {
+      lines = {
+        { id = "vicn_default", narr = "He nods without looking up from the map.", text = "Exactly. Sentiment never broke a siege. Bring me the medals, and my riders will make the numbers speak for us." },
+      },
+      choices = {
+        { text = "I'll bring them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    vi_co_glory = {
+      lines = {
+        { id = "vicg_default", text = "Glory is for songs, and songs are for the dead. I'd rather be alive and unsung. But you're not wrong, and I've lost sleep over it. Just not enough to change the plan." },
+      },
+      choices = {
+        { text = "That's honest, at least.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     plan = {
       lines = {
         { id = "pl_default", text = "Strike where they're weakest, when they're busy elsewhere, and be gone before the archers turn. It's simple, and it works because they never expect it." },
@@ -3001,6 +3148,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, and then go to the field. I have spent enough of my life sitting still." },
       },
       choices = {
+        { text = "Why feed your wind riders the flesh of dead dwarves?", next = "gu_flesh" },
         { text = "How were you captured?", next = "captured" },
         { text = "Why soldiers' flesh?", next = "flesh" },
         { text = "What are the war riders?", next = "riders" },
@@ -3011,6 +3159,54 @@ P:NPC {
       },
     },
 
+    gu_flesh = {
+      lines = {
+        { id = "guf_default", narr = "He scratches the neck of a wyvern tethered nearby, and it chuffs at him.", text = "Because a war rider fed on its enemy's flesh flies harder at that enemy. It is an old way, older than the Horde. And because there is little else to feed them, up here in the snow. The dwarves would do no different, if their gryphons ate orc." },
+      },
+      choices = {
+        { text = "Do the gryphons eat orc?", next = "gu_fl_gryphon" },
+        { text = "How did you come to lead the riders?", next = "gu_fl_lead" },
+        { text = "War is war. Use what the battlefield gives you.", next = "gu_fl_war", fx = { align = { honor = -1 } } },
+        { text = "There should be some honor even for the enemy's dead.", next = "gu_fl_honor", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gu_fl_gryphon = {
+      lines = {
+        { id = "gufg_default", text = "I have never asked, and I do not want to know. Some things a soldier is better off not learning. The dwarves have their Wing Commanders and I have mine, and we meet in the air." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK", reply = "Now, bring me what I asked for, and my riders will remind them we are here.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gu_fl_lead = {
+      lines = {
+        { id = "gufl_default", text = "I was a rider in Durotar, carrying messages over the canyons. When the Frostwolves called for help, Thrall sent wings. I was the only one fool enough to volunteer for a cold valley full of dwarves. Then they caught me, and here we are." },
+      },
+      choices = {
+        { text = "At least you're free now.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gu_fl_war = {
+      lines = {
+        { id = "gufw_default", narr = "He grins, showing his tusks.", text = "Spoken like a grunt of the old Horde. Drek'Thar would scold you for it, but my riders would cheer. Bring me the flesh, and we'll see who cheers louder." },
+      },
+      choices = {
+        { text = "I'll bring it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gu_fl_honor = {
+      lines = {
+        { id = "gufh_default", text = "Honor? I spent a month in their cell listening to them sing about cutting off orc ears. I'll give their dead to my wyverns and sleep soundly. But I'll not desecrate them beyond that, if it eases you." },
+      },
+      choices = {
+        { text = "It does, a little.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     captured = {
       lines = {
         { id = "ca_default", text = "Shot down over Stonehearth by dwarven guns, and dragged into their bunker. The dwarves fed me bread and called it mercy." },

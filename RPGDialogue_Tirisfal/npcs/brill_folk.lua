@@ -65,6 +65,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. Loyalty never minds a question, so long as it's the right one." },
       },
       choices = {
+        { text = "The Scarlets were your own people once. Do you hate them?", next = "bu_scarlet" },
         { text = "What work do you have for me?", next = "quest" },
         { text = "Who is Lord Varimathras?", next = "varim" },
         { text = "Why does the Crusade hate the Forsaken so much?", next = "crusade" },
@@ -77,6 +78,54 @@ P:NPC {
     },
 
     -- Proof of Demise
+    bu_scarlet = {
+      lines = {
+        { id = "bus_default", narr = "His jaw creaks as he grinds his teeth.", text = "My cousin wears their tabard. I saw him in the fields last month, burning a Forsaken farmer who had been his neighbour in life. He didn't know me. Or he did, and called me a monster anyway. Either way, I hate him for it." },
+      },
+      choices = {
+        { text = "What would you do if you met him again?", next = "bu_sc_cousin" },
+        { text = "Why do the Scarlets hate you so?", next = "bu_sc_why" },
+        { text = "They'd show you no mercy. Show them none.", next = "bu_sc_none", fx = { align = { light = -1 } } },
+        { text = "Some of them are only afraid. Spare those you can.", next = "bu_sc_spare", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bu_sc_cousin = {
+      lines = {
+        { id = "busc_default", text = "I've imagined it a hundred times. Sometimes I take his ring. Sometimes I tell him his mother's name and watch his face. I don't know which I'll choose until I'm standing there." },
+      },
+      choices = {
+        { text = "I hope you choose well.", next = "BACK", reply = "So do I. Now, bring me rings, and maybe one day I'll find his among them.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bu_sc_why = {
+      lines = {
+        { id = "busw_default", text = "Because we are what they fear they'll become. Every Forsaken is someone's brother, someone's wife. It's easier to burn a monster than to look at your own grandmother and see what the plague made of her." },
+      },
+      choices = {
+        { text = "That's a hard truth.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bu_sc_none = {
+      lines = {
+        { id = "busn_default", narr = "He nods sharply.", text = "That's the Dark Lady's way, and it keeps Brill standing. Bring me their rings. Every one is a Scarlet who won't light another pyre." },
+      },
+      choices = {
+        { text = "I'll bring them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bu_sc_spare = {
+      lines = {
+        { id = "busp_default", text = "Spoken like the living. Maybe you're right, about some. The young recruits shake when they see us. But they shake and they still light the torch, and I've buried too many of ours to be generous." },
+      },
+      choices = {
+        { text = "I understand.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     quest = {
       lines = {
         { id = "q_default", text = "Executor Zygand has the fields and I have the proof. Bring me ten Scarlet Insignia Rings from the Crusaders who camp across Tirisfal, and your name will go down to the Undercity with them as one who serves the Dark Lady properly." },

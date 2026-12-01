@@ -193,6 +193,7 @@ P:NPC {
         { id = "h_again2", text = "Speak. The demons have long ears in these woods." },
       },
       choices = {
+        { text = "Why rest in a forest so poisoned?", next = "nw_poison" },
         { text = "What happened to this forest?", next = "forest" },
         { text = "Why return to a place so ruined?", next = "why" },
         { text = "Is there any hope for Felwood?", next = "hope" },
@@ -201,6 +202,54 @@ P:NPC {
         { text = "Why do the elders gather each new year?", next = "festival" },
         { text = "Who did you love, here?", next = "w_love" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    nw_poison = {
+      lines = {
+        { id = "nwp_default", narr = "The spirit lays a pale hand on the twisted bark of a nearby tree.", text = "Because it was not always poisoned, traveller. This was Felwood before it had that name, green and deep and full of furbolg song. The demons fouled it in the war at Hyjal. If the elders abandon a land when it sickens, who will remember what it was meant to be?" },
+      },
+      choices = {
+        { text = "Can it be healed?", next = "nw_po_heal" },
+        { text = "What happened to the furbolgs?", next = "nw_po_furbolg" },
+        { text = "Burn the corruption out, even if the forest burns with it.", next = "nw_po_burn", fx = { align = { light = -1 } } },
+        { text = "Heal it slowly, tree by tree. It's worth the patience.", next = "nw_po_slow", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    nw_po_heal = {
+      lines = {
+        { id = "nwph_default", text = "The Cenarion Circle believes so. They have planted cleansing seeds near Emerald Sanctuary, and some of them grew. Slowly. A forest takes a thousand years to grow and an afternoon to poison. Healing it will take longer than either of us has." },
+      },
+      choices = {
+        { text = "Then we start now.", next = "BACK", reply = "Yes. That is the only answer that has ever saved a forest.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    nw_po_furbolg = {
+      lines = {
+        { id = "nwpf_default", text = "Most went mad, drinking the poisoned water. The Timbermaw in the north held out, in their tunnels, and they remember who their friends are. Be kind to them, if they let you near. They have lost more than anyone." },
+      },
+      choices = {
+        { text = "I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    nw_po_burn = {
+      lines = {
+        { id = "nwpb_default", narr = "The spirit's face grows sorrowful.", text = "Many have said so. But fire does not choose between the sick tree and the healthy one. Burn Felwood, and you are left with ash, which is only a quieter kind of poison." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    nw_po_slow = {
+      lines = {
+        { id = "nwps_default", text = "Yes. That is the old way, and the right one. Plant a seed, guard it, wait. The forest will not thank you, but its children will walk under trees you never lived to see." },
+      },
+      choices = {
+        { text = "That's enough thanks for me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     forest = {

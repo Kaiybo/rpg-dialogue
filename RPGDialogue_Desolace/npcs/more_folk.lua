@@ -1819,6 +1819,7 @@ P:NPC {
         { id = "h_again3", text = "Yeah, pal? Talk, talk, I'm still movin' but the ears are open for business." },
       },
       choices = {
+        { text = "Isn't it disrespectful, taking bones from the Kodo Graveyard?", next = "bi_respect" },
         { text = "Who buys kodo bones?", next = "buyer" },
         { text = "Why are you dancing?", next = "dance" },
         { text = "How do you get on with Willow?", next = "willow" },
@@ -1827,6 +1828,54 @@ P:NPC {
         { text = "I could get in and out without waking anything.", next = "sneak", when = { class = "ROGUE" } },
         { text = "How do you get the bones all the way to Booty Bay?", next = "w7_ship" },
         { text = "Keep dancing, Bibbly.", next = "END" },
+      },
+    },
+    bi_respect = {
+      lines = {
+        { id = "bir_default", narr = "He coughs, glances at the ghostly lady in the corner, and lowers his voice.", text = "Disrespectful? Pal, those kodo walked all the way out here to lie down and die. They're done with the bones. I'm just, uh, givin' 'em a second career. Fertilizer, carvin', the odd good-luck charm. Very respectful, all of it." },
+      },
+      choices = {
+        { text = "Why do the kodo come here to die?", next = "bi_re_why" },
+        { text = "And the ghost in the corner?", next = "bi_re_ghost" },
+        { text = "The dead don't need bones. Sell away.", next = "bi_re_sell", fx = { align = { honor = -1 } } },
+        { text = "Some places should be left in peace, profit or not.", next = "bi_re_peace", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bi_re_why = {
+      lines = {
+        { id = "birw_default", text = "Nobody knows, pal. The tauren say the Earth Mother calls 'em home. The centaur say it's cursed. I say it's the biggest free supply of bone this side of the Barrens, and I'm not one to argue with a gift." },
+      },
+      choices = {
+        { text = "Spoken like a goblin.", next = "BACK", reply = "Thank ya kindly! Now, bones?", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bi_re_ghost = {
+      lines = {
+        { id = "birg_default", text = "Ah. Her. She came with the hut. She sweeps, she moans a little, she never asks for wages. Best employee I ever had. I try not to think about how she got here." },
+      },
+      choices = {
+        { text = "That's probably wise.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bi_re_sell = {
+      lines = {
+        { id = "birs_default", narr = "He brightens immediately.", text = "Now that's a business mind! Bring me ten bones and I'll throw in a charm for free. Ward off ghosts. Probably. Mostly." },
+      },
+      choices = {
+        { text = "Deal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bi_re_peace = {
+      lines = {
+        { id = "birp_default", text = "Ya sound like the tauren who came by last month. Big fella, very polite, very large axe. I gave him back a whole skull and a discount. Maybe I'll stick to the edges of the graveyard. For now." },
+      },
+      choices = {
+        { text = "That's a start.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_ship = {

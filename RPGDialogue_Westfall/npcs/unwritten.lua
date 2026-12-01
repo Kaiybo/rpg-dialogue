@@ -697,6 +697,7 @@ P:NPC {
         { id = "h_again2", text = "What else stirs in your heart?" },
       },
       choices = {
+        { text = "Why does a tauren elder rest in human lands?", next = "sk_human" },
         { text = "A tauren spirit in human lands is strange.", next = "strange" },
         { text = "What do you see from up here?", next = "fields" },
         { text = "Tell me of the Lunar Festival.", next = "festival" },
@@ -705,6 +706,54 @@ P:NPC {
         { text = "What do you make of the harvest golems below?", next = "d6_golems" },
         { text = "Do you miss Mulgore, Elder?", next = "e3_mulgore" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    sk_human = {
+      lines = {
+        { id = "skh_default", narr = "The spirit looks out from the tower over the brown, broken farmland below.", text = "Because the Earth Mother does not stop at the borders the living draw. Once, long before any human ploughed it, this was green grass and wild herds, and my people walked it. The land remembers. So do I." },
+      },
+      choices = {
+        { text = "What do you think of the humans here?", next = "sk_hu_humans" },
+        { text = "The fields look sick now.", next = "sk_hu_sick" },
+        { text = "All lands belong to the Earth Mother. Borders are nothing.", next = "sk_hu_mother", fx = { align = { order = -1 } } },
+        { text = "This is human land now. The past has moved on.", next = "sk_hu_human", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sk_hu_humans = {
+      lines = {
+        { id = "skhh_default", text = "They work hard, and they argue hard, and they bury their dead with care. I like them better than they would like me, I think. A farmer left bread at the foot of this tower last winter. He did not know who it was for, but I did." },
+      },
+      choices = {
+        { text = "That's a kind thing.", next = "BACK", reply = "It was. The Earth Mother notices small kindnesses most of all.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sk_hu_sick = {
+      lines = {
+        { id = "skhs_default", text = "Yes. Bandits steal the harvests, and the fields go untended, and the soil forgets how to grow. Land, like people, needs to be loved to stay well. Westfall has not been loved for a long time." },
+      },
+      choices = {
+        { text = "Maybe it will be again.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sk_hu_mother = {
+      lines = {
+        { id = "skhm_default", narr = "She smiles, and the wind around the tower softens.", text = "You understand, little one. The humans would not agree, and I will not argue with them. But the grass grows the same on both sides of every fence." },
+      },
+      choices = {
+        { text = "That's a lovely thought.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sk_hu_human = {
+      lines = {
+        { id = "skhhu_default", text = "It is, and they have earned it with their sweat. I do not claim it. I only visit, once a year, to remember. Even a guest may love the house she stays in." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     strange = {

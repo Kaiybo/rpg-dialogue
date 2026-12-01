@@ -4657,6 +4657,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, and I will answer if the forest knows." },
       },
       choices = {
+        { text = "What is it like, to be a wisp?", next = "wi_like" },
         { text = "What are you, exactly?", next = "what" },
         { text = "What do the trees tell you?", next = "trees" },
         { text = "Who is the Tyrant of the Dream?", next = "eranikus" },
@@ -4666,6 +4667,54 @@ P:NPC {
         { text = "Should the wisps warn us?", next = "y_stance" },
         { text = "What do the wisps do when a kaldorei dies?", next = "w_death" },
         { text = "Farewell, little spirit.", next = "END" },
+      },
+    },
+    wi_like = {
+      lines = {
+        { id = "wil_default", narr = "The little light drifts closer and pulses softly, like a slow heartbeat.", text = "Quiet, walking one. No hunger, no cold, no hurry. I feel the roots drinking and the leaves turning toward the moon. I am a small thing now, but I am part of every tree in this glade. That is not a bad way to be." },
+      },
+      choices = {
+        { text = "Do you ever wish to rest completely?", next = "wi_li_rest" },
+        { text = "Are there many wisps here?", next = "wi_li_many" },
+        { text = "Stay and guard the forest. It needs you.", next = "wi_li_stay", fx = { align = { light = -1 } } },
+        { text = "When you're ready, let yourself rest. You've earned it.", next = "wi_li_go", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    wi_li_rest = {
+      lines = {
+        { id = "wilr_default", text = "Some days. When the wind is warm and the moon is full, I think I could let go, and the light would spread into the roots and be still. But then a walking one like you comes along and asks me questions, and I want to answer." },
+      },
+      choices = {
+        { text = "Then I'm glad I asked.", next = "BACK", reply = "So am I. Ask me another, before the moon moves.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    wi_li_many = {
+      lines = {
+        { id = "wilm_default", text = "More than you see. Most of us drift low, near the roots, where the living rarely look. We tend the saplings and sing to the seedlings at night. The druids say the forest grows faster where we gather. I like to think that is true." },
+      },
+      choices = {
+        { text = "That's a lovely thought.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    wi_li_stay = {
+      lines = {
+        { id = "wils_default", narr = "The light flickers, brighter for a moment.", text = "Yes. The forest is young, and Teldrassil is not yet strong. While it needs us, we will stay. A wisp's work is never finished, only passed to the next light." },
+      },
+      choices = {
+        { text = "Thank you for staying.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    wi_li_go = {
+      lines = {
+        { id = "wilg_default", text = "You are kind, walking one. Not yet. But when I go, I will go into the oldest tree in this glade, so that something of me remains. Come and lean against it, someday, and listen." },
+      },
+      choices = {
+        { text = "I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     what = {
