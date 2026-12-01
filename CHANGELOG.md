@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Prospector Stonehewer argues the Stormpike claim to Alterac Valley.
 - Sentinel Kyra Starsong explains the Sentinel's oath.
 - Taskmaster Fizzule admits what deep cover costs him.
 - Shay Leafrunner shares her dream of becoming a flower druid.

@@ -843,6 +843,7 @@ P:NPC {
         { id = "h_again2", text = "Aye, go on." },
       },
       choices = {
+        { text = "The Frostwolves were in this valley first, weren't they?", next = "st_first" },
         { text = "Tell me about the mines.", next = "mines" },
         { text = "What's in those supply crates?", next = "crates" },
         { text = "You seem more interested in ore than war.", next = "ore" },
@@ -853,6 +854,54 @@ P:NPC {
       },
     },
 
+    st_first = {
+      lines = {
+        { id = "stf_default", narr = "He tugs at his beard and squints toward the snowy south end of the valley.", text = "Aye, an' before them the trolls, an' before them the giants, an' before all of 'em the rock itself. Nobody's first in a mountain, friend. The Stormpike came for what's under it, an' we'll not leave it lyin' for orcs who don't even mine." },
+      },
+      choices = {
+        { text = "So it's all about the ore?", next = "st_fi_ore" },
+        { text = "Have you ever met a Frostwolf?", next = "st_fi_met" },
+        { text = "Whoever works the land has the better claim.", next = "st_fi_work", fx = { align = { honor = -1 } } },
+        { text = "They were here first. That should count for something.", next = "st_fi_count", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    st_fi_ore = {
+      lines = {
+        { id = "stfo_default", text = "The ore, an' the relics, an' the old dwarven halls the General's been dreamin' of. But mostly the ore. Ironforge eats iron like a bear eats honey, an' this valley's got more veins than a dwarf's nose." },
+      },
+      choices = {
+        { text = "Ha. Fair enough.", next = "BACK", reply = "Now, there's crates o' it waitin'. Lend a hand?", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    st_fi_met = {
+      lines = {
+        { id = "stfm_default", text = "Once, on a bad winter night. An old orc with a white wolf came across one o' my miners half dead in the snow, an' carried him to our gate, an' left without a word. I think about that more than I'd like." },
+      },
+      choices = {
+        { text = "That's not what I expected.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    st_fi_work = {
+      lines = {
+        { id = "stfw_default", narr = "He grins and slaps you on the shoulder.", text = "Now that's a miner's answer! Ye should come work the seams with us. Pay's poor, but the stew's hot an' the company's loud." },
+      },
+      choices = {
+        { text = "I'll think about it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    st_fi_count = {
+      lines = {
+        { id = "stfc_default", text = "Maybe it does. I'm a prospector, no' a judge. But I'll tell ye, the General doesnae ask my opinion on such things, an' I've learned not to give it unless the ale's flowin'." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     mines = {
       lines = {
         { id = "mi_default", text = "Irondeep, up near us, where the troggs crawl out o' the deep, an' Coldtooth, down by the Frostwolves, full o' kobolds. Whoever holds a mine gets its supplies, an' supplies win wars as surely as axes." },
