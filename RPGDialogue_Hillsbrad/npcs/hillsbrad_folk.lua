@@ -1068,3 +1068,109 @@ P:NPC {
     _none = { { id = "tp_none", text = "No idea, love. Try Loremaster Dibbs, he knows the dull things." } },
   },
 }
+
+-- Hillsbrad Fields (the village itself): Magistrate Burnside runs the town and knows the Forsaken at Tarren Mill
+-- want him dead; Clerk Horrace Whitesteed keeps the town's ledgers and a journal he takes too seriously.
+
+P:NPC {
+  key = "hb_burnside", id = 2335, name = "Magistrate Burnside",
+  bible = "bibles/hillsbrad_folk.md", role = "official", tier = "quest",
+  communities = { "hillsbrad" }, temper = { "stern", "proud" }, values = { "order", "duty" },
+  notices = { "race" },
+
+  impression = {
+    first = "He stands like a man who expects to be attacked and has decided not to look worried about it.",
+    third = "{name} met Magistrate Burnside, who governs Hillsbrad with the Forsaken a short ride away.",
+  },
+
+  greetings = {
+    { id = "g_default", text = "Good evening. Hillsbrad keeps its doors open to honest travellers, so long as they keep their weapons sheathed in my town." },
+    { id = "g_day", when = { tod = "day" }, text = "Good day to you. If you've business with the town, you'll find me here, and if you've news from Tarren Mill, I'll want it first." },
+    { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from friendly ground. Say what you came to say, and then I'd ask you to be on your way." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", key = true, text = "Rutherford Burnside, magistrate of Hillsbrad. We grow barley and apples, we pay our dues to Southshore, and we keep a watch on the hills every night of the year." },
+        { id = "h_nightelf", when = { race = "NightElf" }, text = "A kaldorei in Hillsbrad is a rare sight. Your people know something of guarding a homeland, I think, so you'll understand why my guards look twice at every stranger." },
+      },
+      again = { { id = "h_again", text = "Was there something more? The town doesn't run itself, I'm afraid." } },
+      choices = {
+        { text = "Why does the watch never sleep here?", next = "tarren" },
+        { text = "How did Hillsbrad fare in the war?", next = "war" },
+        { text = "A town this close to the Forsaken should arm every farmer.", next = "BACK", reply = "I've thought of it, and I may yet come to it. But a farmer with a pike is a farmer who isn't bringing in the harvest, and we'd starve before they ever reached us.", fx = { align = { order = 1 } } },
+        { text = "Fear of Tarren Mill will rot this town before the Forsaken do.", next = "BACK", reply = "Perhaps it will. But I've buried enough neighbours to know that fear has kept a good many of the rest alive.", fx = { align = { order = -1 } } },
+        { text = "Good evening, Magistrate.", next = "END" },
+      },
+    },
+    tarren = {
+      lines = { { id = "ta_default", text = "Because Tarren Mill is just up the road, and the things that live there now were once our neighbours. Their Deathguards watch us as closely as we watch them, and I don't doubt they've a list of names with mine near the top." } },
+      choices = {
+        { text = "They want you dead?", next = "target" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    target = {
+      lines = { { id = "tg_default", text = "Kill the magistrate and the town loses its head, or so their thinking goes. I sleep with a sword by the bed and two guards at the door, and I've made very sure that Hillsbrad would go on without me." } },
+      choices = {
+        { text = "That's a grim way to live, Magistrate.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I'll keep my eyes open on the road.", next = "BACK", fx = { affinity = 1 } },
+      },
+    },
+    war = {
+      lines = { { id = "wa_default", text = "The plague took more of us than the orcs ever did. Families went to bed sick and rose again as something else, and the ones who came back from Tarren Mill still knew our names. I'll not talk long about it, if you'll forgive me." } },
+      choices = {
+        { text = "I'm sorry. I won't press you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "t_none", text = "I can't help you there. Ask in Southshore, where they hear more of the world than we do." } } },
+}
+
+P:NPC {
+  key = "hb_whitesteed", id = 2448, name = "Clerk Horrace Whitesteed",
+  bible = "bibles/hillsbrad_folk.md", role = "official", tier = "quest",
+  communities = { "hillsbrad" }, temper = { "fussy", "chatty" }, values = { "order" },
+
+  impression = {
+    first = "Ink on his fingers and a quill behind one ear. He looks up from his ledger as though you were a sum that didn't add up.",
+    third = "{name} met Horrace Whitesteed, the town clerk of Hillsbrad.",
+  },
+
+  greetings = {
+    { id = "g_default", text = "Yes, yes, one moment. There, that's the barley tithe settled. Now, what can the town clerk do for you?" },
+    { id = "g_night", when = { tod = "night" }, text = "Working late, I'm afraid. The ledgers don't care what hour it is, and neither does the magistrate." },
+  },
+
+  start = "hello",
+  nodes = {
+    hello = {
+      lines = {
+        { id = "h_default", key = true, text = "Horrace Whitesteed, clerk to the magistrate. Every bushel, every deed and every death in Hillsbrad goes through this desk, and I write all of it down." },
+      },
+      again = { { id = "h_again", text = "Anything else? I've three more columns to tally before I can sleep." } },
+      choices = {
+        { text = "Every death? That must be a long list.", next = "deaths" },
+        { text = "Do you keep anything besides the ledgers?", next = "journal" },
+        { text = "Records matter. Without them a town forgets itself.", next = "BACK", reply = "Exactly so! You'd be amazed how many folk think I'm only counting apples. I'm keeping Hillsbrad's memory, that's what.", fx = { align = { order = 1 } } },
+        { text = "A town under threat needs swords more than clerks.", next = "BACK", reply = "Then it's lucky we've both, isn't it? Someone has to write down who paid for the swords.", fx = { align = { order = -1 } } },
+        { text = "I'll leave you to your sums.", next = "END" },
+      },
+    },
+    deaths = {
+      lines = { { id = "de_default", text = "Longer than I'd like, and longer since the plague came through. I write the names in a separate book now. It seemed wrong to put them beside the apple counts." } },
+      choices = { { text = "That's a kind thing to do, Horrace.", next = "BACK", fx = { affinity = 1 } } },
+    },
+    journal = {
+      lines = { { id = "jo_default", text = "A journal, yes, though it's nobody's business but mine. If anything ever happens to this town, someone should know what it was really like here, and not just what the tithe came to." } },
+      choices = {
+        { text = "I hope no one ever has to read it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+  },
+  topics = { _none = { { id = "t_none", text = "If it isn't in the ledger, I'm afraid I can't tell you about it." } } },
+}
