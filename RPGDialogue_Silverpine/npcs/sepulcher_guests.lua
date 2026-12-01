@@ -265,6 +265,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. I always have time for a friend, or something like a friend." },
       },
       choices = {
+        { text = "Do you ever read the letters you carry?", next = "as_read" },
         { text = "What sort of letters do you carry?", next = "letters" },
         { text = "Is the road to Brill dangerous?", next = "road" },
         { text = "Who do you work for, exactly?", next = "employer" },
@@ -274,6 +275,54 @@ P:NPC {
       },
     },
 
+    as_read = {
+      lines = {
+        { id = "asr_default", narr = "He presses a hand to his chest, the picture of wounded innocence.", text = "Read them? My dear friend, a messenger who reads the post is a messenger who doesn't stay a messenger for long. I carry, I deliver, I forget. Mostly I forget. Occasionally I remember a recipe." },
+      },
+      choices = {
+        { text = "Only recipes?", next = "as_re_recipe" },
+        { text = "Who writes to the Sepulcher, anyway?", next = "as_re_who" },
+        { text = "A letter is private. Reading it is theft.", next = "as_re_private", fx = { align = { honor = 1 } } },
+        { text = "Knowledge is power. I'd read every one.", next = "as_re_power", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    as_re_recipe = {
+      lines = {
+        { id = "asrr_default", text = "And the occasional bit of gossip, if it falls out of an envelope by itself. Envelopes are very careless things, you know. They're always falling open near candles." },
+      },
+      choices = {
+        { text = "How careless of them.", next = "BACK", reply = "Isn't it? Dreadful. I've written to the guild about it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    as_re_who = {
+      lines = {
+        { id = "asrw_default", text = "Deathstalkers writing to Undercity, apothecaries ordering spiders by the crate, and a surprising number of Forsaken writing to the families who think they're dead. Those I always deliver gently." },
+      },
+      choices = {
+        { text = "That's surprisingly kind.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    as_re_private = {
+      lines = {
+        { id = "asrp_default", narr = "His smile tightens, just slightly.", text = "Quite right. Quite, quite right. A very honest view, and I'm sure it serves you well. Now, if you'll excuse me, I've a satchel to keep very firmly shut." },
+      },
+      choices = {
+        { text = "Of course you do.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    as_re_power = {
+      lines = {
+        { id = "asrpo_default", text = "Ha! A kindred spirit. Not that I'd know anything about it, of course. But if you ever find yourself in Brill with a letter you'd like to read without the bother of opening it, come and find me." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     letters = {
       lines = { { id = "l_default", text = "Official ones, mostly, sealed and dull. Requisitions for the High Executor, reports for Magistrate Sevren in Brill, and the odd private note from a Deathguard to someone he used to love, which I find very touching and never open." } },
       choices = {
