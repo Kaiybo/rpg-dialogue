@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Cenarion Emissary Blackhoof explains why the Circle stands apart from the war.
 - Commander Gor'shak tells how he held out against Dark Iron questioning.
 - Wing Commander Vipore explains why he targets common soldiers.
 - Bibbly F'utzbuckle defends his bone trade at the Kodo Graveyard.
