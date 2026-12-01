@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.120.0 (2026-11-30): Old Names, New Tales
+- Senior Sergeant Taiga explains why the tauren join the war in Silithus.
 - Rinling tells how a Zul'Farrak sand troll ran away to join the Darkmoon Faire.
 - Prospector Stonehewer argues the Stormpike claim to Alterac Valley.
 - Sentinel Kyra Starsong explains the Sentinel's oath.
