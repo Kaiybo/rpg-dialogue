@@ -1545,6 +1545,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Grimtotem, an elder of the tauren. I lived long before my clan turned to hatred, and I mourn what they have become." } },
       again = { { id = "h_again", text = "Speak, young one. The dead have patience, but they also have very good hearing." } },
       choices = {
+        { text = "Why is a Grimtotem honored, when the living tribe hates Thunder Bluff?", next = "gt_why" },
         { text = "How long ago did you walk among the living?", next = "ygri_long" },
         { text = "I'm Grimtotem by blood. Can I change my clan?", next = "ygri_blood", when = { race = "Tauren" } },
         { text = "What happened to the Grimtotem?", next = "clan" },
@@ -1553,6 +1554,54 @@ P:NPC {
         { text = "Do you blame the clan, Elder?", next = "blame", when = { race = "Tauren" } },
         { text = "What was your clan like before Magatha?", next = "w7_before" },
         { text = "Farewell.", next = "END" },
+      },
+    },
+    gt_why = {
+      lines = {
+        { id = "gtw_default", narr = "The old spirit is quiet for a long moment, and his gaze drifts east, toward Thousand Needles.", text = "Because I died before Magatha was born. In my day, the Grimtotem hunted beside the Bloodhoof and sang the same songs. The ancestors do not belong to one tribe's quarrel. We belong to all the shu'halo, even the ones who forget it." },
+      },
+      choices = {
+        { text = "What do you think of Magatha?", next = "gt_wh_magatha" },
+        { text = "Do the living Grimtotem honor you?", next = "gt_wh_living" },
+        { text = "A tribe that turns on its kin deserves no honor.", next = "gt_wh_none", fx = { align = { honor = 1 } } },
+        { text = "Old grudges should die with the old. Honor all the elders.", next = "gt_wh_all", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gt_wh_magatha = {
+      lines = {
+        { id = "gtwm_default", text = "She is clever, and proud, and she wants the land for her tribe alone. I understand the want. I do not understand forgetting that the land was never ours to own. Tell her that, if you ever dare." },
+      },
+      choices = {
+        { text = "I might not dare.", next = "BACK", reply = "Wise. She has a temper my grandchildren could not match.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gt_wh_living = {
+      lines = {
+        { id = "gtwl_default", text = "Some do, in secret, on the new moon. They leave small offerings at the edge of the festival grounds and do not stay. I think a few of them remember what the tribe used to be." },
+      },
+      choices = {
+        { text = "That's something hopeful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gt_wh_none = {
+      lines = {
+        { id = "gtwn_default", narr = "He bows his head, not in agreement, but in grief.", text = "You may be right about the living. But do not punish the dead for what their grandchildren chose. I sang beside Cairne's grandfather once. That song still counts." },
+      },
+      choices = {
+        { text = "Fair enough, Elder.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gt_wh_all = {
+      lines = {
+        { id = "gtwa_default", text = "Yes. That is what the festival is for. On this one night, there are no tribes, only the shu'halo and their ancestors. If only that night could last a little longer." },
+      },
+      choices = {
+        { text = "Maybe one day it will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_before = {
