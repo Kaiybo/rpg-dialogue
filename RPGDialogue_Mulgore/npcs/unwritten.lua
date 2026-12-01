@@ -1080,6 +1080,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Skyseer, and I watched the sky over Mulgore for all of my long life. I read the weather for the hunters and the seasons for the planters, and now I come back each year to see if the stars have kept their places." } },
       again = { { id = "h_again", text = "Ask, {class}. The stars will wait for us." } },
       choices = {
+        { text = "What do you read in the stars, Elder?", next = "sy_stars" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -1089,6 +1090,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "Which star did you love most?", next = "w7_star" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    sy_stars = {
+      lines = {
+        { id = "sys_default", narr = "He tilts his great head back, and his clouded eyes fix on the darkening sky.", text = "The same things every seer reads, {class}. When to move the herds, when the rains will come, when a calf will be born strong. The stars are not prophecy. They are a calendar, written by the Earth Mother in a very large hand." },
+      },
+      choices = {
+        { text = "So the stars don't tell the future?", next = "sy_st_future" },
+        { text = "Which star is your favorite?", next = "sy_st_fav" },
+        { text = "The heavens are a sign. Read them and obey.", next = "sy_st_obey", fx = { align = { order = 1 } } },
+        { text = "The stars only show what is. Our choices are our own.", next = "sy_st_choice", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sy_st_future = {
+      lines = {
+        { id = "syst_default", text = "Only the near future, and only the weather. Anyone who tells you the stars foretell kings and wars is selling you something, usually a charm. I never sold a charm in my life, and I died poor, which is how you know I was honest." },
+      },
+      choices = {
+        { text = "Ha! A fair test.", next = "BACK", reply = "The only one that never fails.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sy_st_fav = {
+      lines = {
+        { id = "syfv_default", text = "That one, low in the east. The calf-star, my mother called it, because it rises when the spring calves are born. I watched for it every year of my life. Now I watch for it every year of my death, too." },
+      },
+      choices = {
+        { text = "That's a lovely thing to watch for.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sy_st_obey = {
+      lines = {
+        { id = "syso_default", narr = "He chuckles softly.", text = "Obey? The stars give no orders, {class}. They only tell the time. But a hunter who ignores the time is a hungry hunter, so perhaps that is the same thing." },
+      },
+      choices = {
+        { text = "Perhaps it is.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sy_st_choice = {
+      lines = {
+        { id = "sysc_default", text = "Yes. The sky tells you the season. What you do in it is yours alone. That is what my mother taught me, and it is the only teaching I ever needed." },
+      },
+      choices = {
+        { text = "Good teaching.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_star = {
