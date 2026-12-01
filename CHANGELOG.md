@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Jarven Thunderbrew answers Rejold's boast about the winter vote.
 - A Forest Wisp in Teldrassil describes what it is to be a wisp.
 - Furmund tells the older story beneath Winter Veil.
 - Gan'rul Bloodeye explains why an orc still teaches the fel.
