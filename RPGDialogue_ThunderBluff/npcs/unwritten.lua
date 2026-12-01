@@ -899,6 +899,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "More questions, brave? Quickly, then." }, { id = "h_again", text = "What else, soldier? Time is short." } },
       choices = {
+        { text = "Why should the tauren fight a war so far from Mulgore?", next = "ta_why" },
         { text = "What war in the south?", next = "war" },
         { text = "What does the war effort need?", next = "supplies" },
         { text = "I'm too green for any war.", next = "green", when = { maxLevel = 30 } },
@@ -907,6 +908,54 @@ P:NPC {
         { text = "I'm a warrior. Put me to work.", next = "x_wa", when = { class = "WARRIOR" } },
         { text = "How does Thunder Bluff compare to the other cities' collections?", next = "w5_compare" },
         { text = "Not today, sergeant.", next = "END" },
+      },
+    },
+    ta_why = {
+      lines = {
+        { id = "taw_default", narr = "She plants her spear butt in the earth and meets your eyes.", text = "Because the thing beneath Silithus will not stay in Silithus. The insects of Ahn'Qiraj are already pouring through the desert. If we wait until they reach Mulgore, there will be no Mulgore left to defend. Cairne knows it. So do I." },
+      },
+      choices = {
+        { text = "What did you see in Silithus?", next = "ta_wh_seen" },
+        { text = "Are the other tribes giving?", next = "ta_wh_tribes" },
+        { text = "The Horde fights as one. Mulgore must do its part.", next = "ta_wh_one", fx = { align = { honor = 1 } } },
+        { text = "Let the others bleed. Guard Mulgore first.", next = "ta_wh_home", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ta_wh_seen = {
+      lines = {
+        { id = "taws_default", text = "Hives the size of mesas. Bugs that walked like warriors and spoke like priests. Sand that moved when there was no wind. I came back with my spear and half my company, and I have not slept well since." },
+      },
+      choices = {
+        { text = "I'm sorry.", next = "BACK", reply = "Don't be sorry. Bring copper bars and herbs. That's how you help.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ta_wh_tribes = {
+      lines = {
+        { id = "tawt_default", text = "The Bloodhoof give freely. The Runetotem send healers. The Grimtotem send nothing, which surprises no one. Every wagon of linen from Thunder Bluff is a wagon Orgrimmar doesn't have to scrape together." },
+      },
+      choices = {
+        { text = "Then I'll add to the wagons.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ta_wh_one = {
+      lines = {
+        { id = "tawo_default", narr = "She nods once, firmly.", text = "Spoken like a brave of the Horde. Go to Orgrimmar and see the war effort quartermasters. Tell them Taiga sent you, and that Thunder Bluff will not be shamed." },
+      },
+      choices = {
+        { text = "I'll go.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ta_wh_home = {
+      lines = {
+        { id = "tawh_default", text = "That's what the Grimtotem say, and look how well loved they are. If the silithid reach the Barrens, Mulgore falls next. Guarding home means fighting far from it, sometimes." },
+      },
+      choices = {
+        { text = "Fair point, Sergeant.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_compare = {
