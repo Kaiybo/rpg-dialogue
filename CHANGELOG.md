@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Felix Whindlebolt remembers what he left behind in Gnomeregan.
 - Elder Torntusk explains the old blood between the Revantusk and the Vilebranch.
 - Elder Starglade keeps vigil at the gates of Zul'Gurub.
 - Elder Skyseer explains what the stars do and don't tell.

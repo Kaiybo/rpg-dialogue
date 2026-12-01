@@ -256,6 +256,7 @@ P:NPC {
         { id = "h_again2", text = "Oh, ask anything, it takes my mind off the trolls." },
       },
       choices = {
+        { text = "What did you leave behind in Gnomeregan?", next = "fx_gnome" },
         { text = "What happened in Gnomeregan?", next = "gnomeregan" },
         { text = "What's so special about a bucket of bolts?", next = "bolts" },
         { text = "How did the trolls get your things?", next = "trolls" },
@@ -265,6 +266,54 @@ P:NPC {
         { text = "Coldridge must feel very strange after home.", next = "d0_cold" },
         { text = "Have you made any friends since you came here?", next = "w2_friends" },
         { text = "Take care of yourself, Felix.", next = "END" },
+      },
+    },
+    fx_gnome = {
+      lines = {
+        { id = "fxg_default", narr = "He stops fidgeting for the first time, and his hands go still in his lap.", text = "My workshop. Forty years of notes on self-winding clocks, a kettle that whistled in three keys, and a little brass bird that sang when you came home. I ran with the clothes I wore and a single spanner. I still have the spanner." },
+      },
+      choices = {
+        { text = "Will you go back for them someday?", next = "fx_gn_back" },
+        { text = "What happened to the bird?", next = "fx_gn_bird" },
+        { text = "Gnomeregan must be retaken, every workshop of it.", next = "fx_gn_retake", fx = { align = { order = 1 } } },
+        { text = "Build new things. The old ones are gone.", next = "fx_gn_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fx_gn_back = {
+      lines = {
+        { id = "fxgb_default", text = "When the High Tinker says the radiation's cleared. Or before, if I'm brave, which I'm usually not. Mostly I lie awake drawing the workshop from memory so I don't forget where the shelves went." },
+      },
+      choices = {
+        { text = "Keep drawing. You'll need it.", next = "BACK", reply = "Oh, I will! I've drawn it forty times. The shelves keep moving, but that's memory for you.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fx_gn_bird = {
+      lines = {
+        { id = "fxgbi_default", text = "Still in there, I suppose, singing for nobody. Or the troggs have it. I hope it's singing for the troggs, actually. Even troggs deserve a song when they come home." },
+      },
+      choices = {
+        { text = "That's a generous thought.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fx_gn_retake = {
+      lines = {
+        { id = "fxgr_default", narr = "He straightens, and for a moment looks almost fierce.", text = "Yes! Every last bolt of it! I'll be at the front, with my spanner. Well. Near the front. Somewhere behind the front, holding the spanner very bravely." },
+      },
+      choices = {
+        { text = "That's all anyone could ask.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fx_gn_new = {
+      lines = {
+        { id = "fxgn_default", text = "I've tried! I built a clock last month. It ran backwards. I think it misses home too. But you're right, I suppose. A gnome who only rebuilds the past never invents anything." },
+      },
+      choices = {
+        { text = "A backwards clock is still an invention.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d0_work = {
