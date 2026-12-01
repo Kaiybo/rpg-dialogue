@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Furmund tells the older story beneath Winter Veil.
 - Gan'rul Bloodeye explains why an orc still teaches the fel.
 - General Kirika explains why the Horde races the dwarves for silithyst.
 - Finkle Einhorn explains how he ended up inside the Beast.

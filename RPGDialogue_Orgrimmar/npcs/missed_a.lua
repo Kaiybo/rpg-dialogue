@@ -858,6 +858,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, and take your time. The stalls will still be shouting when we finish." },
       },
       choices = {
+        { text = "Why do orcs keep a festival the goblins sell?", next = "fu_goblin" },
         { text = "What troubles you about the stalls?", next = "stalls" },
         { text = "What is the season truly about?", next = "season" },
         { text = "Tell me what you'd have me do.", next = "BUSINESS" },
@@ -867,6 +868,54 @@ P:NPC {
         { text = "The snow on the stalls isn't real, is it?", next = "fm_snow" },
         { text = "What gift would you give, if not a goblin's?", next = "w2gift" },
         { text = "Good Winter Veil, Furmund.", next = "END" },
+      },
+    },
+    fu_goblin = {
+      lines = {
+        { id = "fug_default", narr = "He glances at the bright stalls of Smokywood Pastures across the valley and sighs.", text = "The goblins sell it, yes, with ribbons and sweets and a fat man in a red coat. But under the ribbons is something older. A long night, a fire kept burning, and a promise that the cold ends. Every people has that story. The goblins only found a way to put a price on it." },
+      },
+      choices = {
+        { text = "What did the orcs call it, before?", next = "fu_go_before" },
+        { text = "Does the price spoil it?", next = "fu_go_price" },
+        { text = "Keep the old meaning. Ignore the ribbons.", next = "fu_go_old", fx = { align = { order = 1 } } },
+        { text = "Let it change. A festival is what people make of it.", next = "fu_go_change", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fu_go_before = {
+      lines = {
+        { id = "fugb_default", text = "In the Frostwolf valleys, they lit a great fire on the longest night and told the names of everyone who had died that year. Then they ate until they could not move, because the living should be fed. I like that better than the red coat." },
+      },
+      choices = {
+        { text = "That's a fine tradition.", next = "BACK", reply = "It is. Light a fire tonight, friend, and say one name.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fu_go_price = {
+      lines = {
+        { id = "fugp_default", text = "Only if you let it. A child in the Drag with a goblin sweet in his hand is happy, and happiness is never cheap, whatever the coin. I only wish they'd stop selling the fruitcake." },
+      },
+      choices = {
+        { text = "The fruitcake is indefensible.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fu_go_old = {
+      lines = {
+        { id = "fugo_default", narr = "He nods, pleased.", text = "Good. Wear the ribbons if you like, but remember the fire beneath them. That is the reason for the season, as the goblins say, though I doubt they know what it means." },
+      },
+      choices = {
+        { text = "I'll remember.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fu_go_change = {
+      lines = {
+        { id = "fugc_default", text = "Perhaps you're right. My grandfather would have hated the red coat. My grandchildren love it. Every festival is a river, I suppose. The water changes. The river stays." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     stalls = {
