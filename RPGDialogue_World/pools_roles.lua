@@ -346,6 +346,7 @@ P:Pool {
         { id = "l_tr_bank1", when = { npcRace = "Troll" }, text = "What you leave with me stays with me, mon. Even a witch doctor couldn't hex it out of dat vault." },
         { id = "l_tr_bank2", when = { npcRace = "Troll" }, text = "My grandfather buried his treasure in the sand, and the tide took it. A vault be better, ya, because the tide never come for it." },
         { id = "l_poor", when = { money = { max = 100 } }, text = "We keep anything, friend, even very little." },
+        { id = "l_dalaran", when = { zone = "Dalaran" }, text = "The Kirin Tor ward these vaults themselves, so a thief would have to outwit half the Violet Citadel. Nobody's managed it yet, though the rebuilding has us counting twice." },
         { id = "l_dwarf", when = { race = "Dwarf" }, text = "Your people built the great Vault of Ironforge, so I expect you'll judge ours harshly. It locks and it keeps, and I'd ask you to judge it on that." },
         { id = "l_gnome", when = { race = "Gnome" }, text = "I've never once had a gnome dispute a ledger, because they've always counted it twice before they reach the counter. That makes you my favourite sort of customer." },
         { id = "l_scourge", when = { race = "Scourge" }, text = "Your account's under the name you carry now, I hope, and not the one you had before. A few of your people have come asking after the old Lordaeron vaults, and I'm afraid those went with the city." },
