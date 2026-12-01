@@ -702,6 +702,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Bloodhoof, and I hunted these plains when Bloodhoof Village was a ring of tents and a cookfire. Each year at the Lunar Festival the living remember us, and so we come back to be remembered." } },
       again = { { id = "h_again", text = "Ask what you will, young one. The night is long, and I am in no hurry." } },
       choices = {
+        { text = "What were the plains like in your day?", next = "eb_day" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -711,6 +712,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "What was the best hunt of your life?", next = "w7_hunt" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    eb_day = {
+      lines = {
+        { id = "ebd_default", narr = "The old spirit closes his eyes, and for a moment you can almost hear thunder rolling over the grass.", text = "Wider, young one. No mesas full of lodges, no lifts, no goblin wagons. Only the herds, the wind, and the centaur on every horizon. We never slept in the same place twice. I was old before I ever saw a wall." },
+      },
+      choices = {
+        { text = "Was it a better life?", next = "eb_da_better" },
+        { text = "What do you think of Thunder Bluff?", next = "eb_da_bluff" },
+        { text = "The old wandering ways were truer. Something's been lost.", next = "eb_da_lost", fx = { align = { order = -1 } } },
+        { text = "A people needs a home. Settling was wise.", next = "eb_da_home", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    eb_da_better = {
+      lines = {
+        { id = "ebdb_default", text = "Freer. Not better. We buried a calf every winter that a wall would have saved. Freedom is a fine song, young one, until you are the one digging the grave." },
+      },
+      choices = {
+        { text = "That's a hard truth.", next = "BACK", reply = "The plains teach hard truths. Now come, sit by the fire.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    eb_da_bluff = {
+      lines = {
+        { id = "ebdbl_default", text = "It is a marvel, and I would never have believed it. My grandchildren's grandchildren sleep safe above the clouds. I visit the lifts on festival nights and ride them up and down, just to feel the wind. Do not tell Cairne." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    eb_da_lost = {
+      lines = {
+        { id = "ebdl_default", narr = "He chuckles, deep and slow.", text = "Spoken like a young bull who has never been cold. Something was lost, yes. But something was found, too. The trick is remembering the old songs while living in the new lodges." },
+      },
+      choices = {
+        { text = "That's a good trick.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    eb_da_home = {
+      lines = {
+        { id = "ebdh_default", text = "Yes. Cairne saw it, and I am proud he did. A people that never stops running never has time to grow. Now our children have time to learn, and to sing, and to grow old. That is worth a wall or two." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_hunt = {
