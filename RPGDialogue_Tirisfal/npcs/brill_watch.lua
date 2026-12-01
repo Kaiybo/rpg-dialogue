@@ -51,6 +51,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. I'm only watching the hedges." },
       },
       choices = {
+        { text = "What do the apothecaries want with pumpkins?", next = "si_pumpkin" },
         { text = "Why do the apothecaries want pumpkins?", next = "why" },
         { text = "Tell me about the Solliden Farmstead.", next = "solliden" },
         { text = "How do I get past the Crusade's patrols?", next = "patrols", when = { questActive = TODO_QUEST("Fields of Grief") } },
@@ -61,6 +62,54 @@ P:NPC {
       },
     },
 
+    si_pumpkin = {
+      lines = {
+        { id = "sip_default", narr = "He glances toward the Apothecarium tower in Brill and lowers his voice.", text = "Don't ask, corpse. Johaan says he's testing how the plague spreads through crops. If it takes in pumpkins, it'll take in Scarlet grain. Feed the Crusade their own harvest, and they'll be joining us faster than they'd like." },
+      },
+      choices = {
+        { text = "That's horrifying.", next = "si_pu_horror" },
+        { text = "Does it work?", next = "si_pu_work" },
+        { text = "The Crusade burns our people. Let them eat their harvest.", next = "si_pu_eat", fx = { align = { light = -1 } } },
+        { text = "Poisoning food is a coward's war, even against the Scarlets.", next = "si_pu_coward", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    si_pu_horror = {
+      lines = {
+        { id = "siph_default", text = "Aye, it is. I used to grow pumpkins myself, before. Big orange ones for the harvest festival in Brill. Now I steal them for poison. You don't get to choose what the plague makes of you." },
+      },
+      choices = {
+        { text = "I'm sorry.", next = "BACK", reply = "Don't be. Just bring me more pumpkins, and don't eat any.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    si_pu_work = {
+      lines = {
+        { id = "sipw_default", text = "Not yet. The pumpkins rot strange, but they don't spread it. Johaan says he needs more, and more, and more. I suspect he just likes having pumpkins." },
+      },
+      choices = {
+        { text = "That's a possibility.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    si_pu_eat = {
+      lines = {
+        { id = "sipe_default", narr = "He grins, and a tooth wobbles loose.", text = "That's the Dark Lady's spirit. The Crusade burned my farm with my wife inside. I'll not weep if they choke on a pumpkin." },
+      },
+      choices = {
+        { text = "Then let's get pumpkins.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    si_pu_coward = {
+      lines = {
+        { id = "sipc_default", text = "Maybe it is. But the Scarlets have walls, and swords, and more men than we do. Cowards' wars are the only wars the outnumbered ever win. Ask the Forsaken who held the Bulwark with poison when steel ran out." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     why = {
       lines = { { id = "w_default", text = "I'm told they grew in earth the plague soaked through, and that makes them interesting to Apothecary Johaan. I don't ask what interesting means, because he'd tell me, and then I'd know." } },
       choices = {

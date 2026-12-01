@@ -702,6 +702,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Bloodhoof, and I hunted these plains when Bloodhoof Village was a ring of tents and a cookfire. Each year at the Lunar Festival the living remember us, and so we come back to be remembered." } },
       again = { { id = "h_again", text = "Ask what you will, young one. The night is long, and I am in no hurry." } },
       choices = {
+        { text = "What were the plains like in your day?", next = "eb_day" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -711,6 +712,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "What was the best hunt of your life?", next = "w7_hunt" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    eb_day = {
+      lines = {
+        { id = "ebd_default", narr = "The old spirit closes his eyes, and for a moment you can almost hear thunder rolling over the grass.", text = "Wider, young one. No mesas full of lodges, no lifts, no goblin wagons. Only the herds, the wind, and the centaur on every horizon. We never slept in the same place twice. I was old before I ever saw a wall." },
+      },
+      choices = {
+        { text = "Was it a better life?", next = "eb_da_better" },
+        { text = "What do you think of Thunder Bluff?", next = "eb_da_bluff" },
+        { text = "The old wandering ways were truer. Something's been lost.", next = "eb_da_lost", fx = { align = { order = -1 } } },
+        { text = "A people needs a home. Settling was wise.", next = "eb_da_home", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    eb_da_better = {
+      lines = {
+        { id = "ebdb_default", text = "Freer. Not better. We buried a calf every winter that a wall would have saved. Freedom is a fine song, young one, until you are the one digging the grave." },
+      },
+      choices = {
+        { text = "That's a hard truth.", next = "BACK", reply = "The plains teach hard truths. Now come, sit by the fire.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    eb_da_bluff = {
+      lines = {
+        { id = "ebdbl_default", text = "It is a marvel, and I would never have believed it. My grandchildren's grandchildren sleep safe above the clouds. I visit the lifts on festival nights and ride them up and down, just to feel the wind. Do not tell Cairne." },
+      },
+      choices = {
+        { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    eb_da_lost = {
+      lines = {
+        { id = "ebdl_default", narr = "He chuckles, deep and slow.", text = "Spoken like a young bull who has never been cold. Something was lost, yes. But something was found, too. The trick is remembering the old songs while living in the new lodges." },
+      },
+      choices = {
+        { text = "That's a good trick.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    eb_da_home = {
+      lines = {
+        { id = "ebdh_default", text = "Yes. Cairne saw it, and I am proud he did. A people that never stops running never has time to grow. Now our children have time to learn, and to sing, and to grow old. That is worth a wall or two." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_hunt = {
@@ -842,6 +891,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Dreamseer, and in life I read the dreams of my people for the signs the Earth Mother gave them. Now, for a few nights in the new year, I am the one who visits their sleep." } },
       again = { { id = "h_again", text = "Speak, dreamer. I am listening, even when my eyes are closed." } },
       choices = {
+        { text = "Can dreams be trusted, Elder?", next = "ds_trust" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -851,6 +901,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "Do you dream, even now?", next = "w7_dream" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ds_trust = {
+      lines = {
+        { id = "dst_default", narr = "The spirit smiles, and the sand at his hooves stirs in a breeze that isn't there.", text = "Dreams never lie, young one. But they rarely tell the truth plainly, either. A dream of fire may mean a war, or a hearth, or only that you slept too near the coals. The dream is honest. The dreamer is the one who gets it wrong." },
+      },
+      choices = {
+        { text = "What did you dream of me?", next = "ds_tr_me" },
+        { text = "How do you know which meaning is true?", next = "ds_tr_how" },
+        { text = "Dreams are the Earth Mother's voice. Heed them.", next = "ds_tr_heed", fx = { align = { order = 1 } } },
+        { text = "Dreams are just dreams. Trust what you can see.", next = "ds_tr_see", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_me = {
+      lines = {
+        { id = "dstm_default", text = "A road through tall grass, and you walking it alone, and then not alone. I do not know who joined you. Perhaps you will tell me, next festival." },
+      },
+      choices = {
+        { text = "I'll come back and tell you.", next = "BACK", reply = "Good. An old spirit likes to know how his dreams end.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_how = {
+      lines = {
+        { id = "dsth_default", text = "You wait. The true meaning reveals itself in time, usually just after it would have been useful. That is the great joke of dreaming. The Earth Mother has a fine sense of humor." },
+      },
+      choices = {
+        { text = "That's frustrating.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ds_tr_heed = {
+      lines = {
+        { id = "dsthe_default", narr = "He nods, pleased.", text = "Then you will find the world speaks to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
+      },
+      choices = {
+        { text = "I'll try that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ds_tr_see = {
+      lines = {
+        { id = "dsts_default", text = "Ha! A practical one. That is no bad thing. But one night you will dream something you cannot explain, and it will come true, and you will remember an old spirit in the desert who told you so." },
+      },
+      choices = {
+        { text = "We'll see.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_dream = {
@@ -982,6 +1080,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Skyseer, and I watched the sky over Mulgore for all of my long life. I read the weather for the hunters and the seasons for the planters, and now I come back each year to see if the stars have kept their places." } },
       again = { { id = "h_again", text = "Ask, {class}. The stars will wait for us." } },
       choices = {
+        { text = "What do you read in the stars, Elder?", next = "sy_stars" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -991,6 +1090,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "Which star did you love most?", next = "w7_star" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    sy_stars = {
+      lines = {
+        { id = "sys_default", narr = "He tilts his great head back, and his clouded eyes fix on the darkening sky.", text = "The same things every seer reads, {class}. When to move the herds, when the rains will come, when a calf will be born strong. The stars are not prophecy. They are a calendar, written by the Earth Mother in a very large hand." },
+      },
+      choices = {
+        { text = "So the stars don't tell the future?", next = "sy_st_future" },
+        { text = "Which star is your favorite?", next = "sy_st_fav" },
+        { text = "The heavens are a sign. Read them and obey.", next = "sy_st_obey", fx = { align = { order = 1 } } },
+        { text = "The stars only show what is. Our choices are our own.", next = "sy_st_choice", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sy_st_future = {
+      lines = {
+        { id = "syst_default", text = "Only the near future, and only the weather. Anyone who tells you the stars foretell kings and wars is selling you something, usually a charm. I never sold a charm in my life, and I died poor, which is how you know I was honest." },
+      },
+      choices = {
+        { text = "Ha! A fair test.", next = "BACK", reply = "The only one that never fails.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sy_st_fav = {
+      lines = {
+        { id = "syfv_default", text = "That one, low in the east. The calf-star, my mother called it, because it rises when the spring calves are born. I watched for it every year of my life. Now I watch for it every year of my death, too." },
+      },
+      choices = {
+        { text = "That's a lovely thing to watch for.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sy_st_obey = {
+      lines = {
+        { id = "syso_default", narr = "He chuckles softly.", text = "Obey? The stars give no orders, {class}. They only tell the time. But a hunter who ignores the time is a hungry hunter, so perhaps that is the same thing." },
+      },
+      choices = {
+        { text = "Perhaps it is.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sy_st_choice = {
+      lines = {
+        { id = "sysc_default", text = "Yes. The sky tells you the season. What you do in it is yours alone. That is what my mother taught me, and it is the only teaching I ever needed." },
+      },
+      choices = {
+        { text = "Good teaching.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_star = {
@@ -1122,6 +1269,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Stonespire, and I raised the standing stones my people still gather around. I am honoured each Lunar Festival, and this year it has carried me to the snows of Everlook, far from my stones." } },
       again = { { id = "h_again", text = "Speak, child. I have all the patience of rock." } },
       choices = {
+        { text = "What do the stones remember, Elder?", next = "ss_stones" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -1131,6 +1279,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "How did you raise the standing stones?", next = "w7_raise" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ss_stones = {
+      lines = {
+        { id = "sss_default", narr = "He presses a broad, translucent palm against a frost-rimed boulder.", text = "Every hoof that ever crossed them, young one. I carved stone in life, totems for the villages, and I learned to feel the old marks in the rock. These peaks remember the furbolgs singing, the night elves passing, and winters so long the furbolgs still sing about them." },
+      },
+      choices = {
+        { text = "Tell me of those winters.", next = "ss_st_cold" },
+        { text = "Do you still carve, as a spirit?", next = "ss_st_carve" },
+        { text = "Some memories are best left in the stone.", next = "ss_st_leave", fx = { align = { order = 1 } } },
+        { text = "Every memory should be told, even the hard ones.", next = "ss_st_tell", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ss_st_cold = {
+      lines = {
+        { id = "ssc_default", text = "Winters when the snow buried the trees to their crowns and the frostsabers came down to the furbolg dens to sleep beside them for warmth. The stone remembers that kindness more than the cold." },
+      },
+      choices = {
+        { text = "That's a gentle memory.", next = "BACK", reply = "Then you understand stone better than most.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ss_st_carve = {
+      lines = {
+        { id = "ssca_default", text = "Not with my hands. With my patience. On festival nights I sit by one stone and think of the shape inside it, and by next year, the frost has carved a little of that shape for me. The Earth Mother is a fine apprentice." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ss_st_leave = {
+      lines = {
+        { id = "ssl_default", narr = "He nods slowly.", text = "Yes. A carver learns which marks to keep and which to smooth away. Not every memory is a gift to the young." },
+      },
+      choices = {
+        { text = "Wise words.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ss_st_tell = {
+      lines = {
+        { id = "sst_default", text = "Perhaps you are right. The hard memories are the ones that teach. But choose your listener carefully, young one. A story told too soon is a stone dropped on a sleeping calf." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_raise = {

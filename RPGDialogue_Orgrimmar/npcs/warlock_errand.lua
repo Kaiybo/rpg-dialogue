@@ -57,6 +57,7 @@ P:NPC {
         { id = "h_again3", text = "Ask, my star pupil. I've told the others to wait, and they're very bad at it." },
       },
       choices = {
+        { text = "After what the fel did to the orcs, why teach it?", next = "gr_fel" },
         { text = "What will you teach me to bind next?", next = "lessons", when = { class = "WARLOCK" } },
         { text = "Tell me about the dreadsteed.", next = "dread", when = { class = "WARLOCK", minLevel = 60 } },
         { text = "The elders call us Gul'dan's heirs.", next = "heirs", when = { race = "Orc", class = "WARLOCK" } },
@@ -66,6 +67,54 @@ P:NPC {
         { text = "What will you tell Zankaja about Dogran?", next = "zankaja", when = { questDone = TODO_QUEST("Love's Gift") } },
         { text = "Where do I find Strahad Farsan?", next = "strahad", when = { class = "WARLOCK", minLevel = 28 } },
         { text = "I'll leave you to your circle.", next = "END" },
+      },
+    },
+    gr_fel = {
+      lines = {
+        { id = "grf_default", narr = "He traces a slow circle in the air, and a faint green light follows his finger before fading.", text = "Because it didn't go away when we stopped using it, friend. The Burning Blade still drink it in the canyons. The Legion still whispers. Better an orc who knows its tricks than an orc who's helpless before it. I teach chains, not worship." },
+      },
+      choices = {
+        { text = "What's the difference?", next = "gr_fe_diff" },
+        { text = "Does the Warchief approve?", next = "gr_fe_thrall" },
+        { text = "Use every weapon. Even this one.", next = "gr_fe_use", fx = { align = { light = -1 } } },
+        { text = "Some power should be left alone, whatever the reason.", next = "gr_fe_alone", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gr_fe_diff = {
+      lines = {
+        { id = "grfd_default", text = "A worshipper asks the demon what it wants. A warlock tells the demon what it'll do. The old Horde forgot the difference, and it cost us everything. I never let a student forget it. Not once." },
+      },
+      choices = {
+        { text = "That's an important distinction.", next = "BACK", reply = "It's the only one that matters, down here in the Cleft.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gr_fe_thrall = {
+      lines = {
+        { id = "grft_default", text = "He tolerates us, and watches us. That's fair. I'd watch me too. If he ever asks me to burn every grimoire in this Cleft, I'll light the fire myself. Until then, I'll make sure the Horde isn't caught unready." },
+      },
+      choices = {
+        { text = "That's surprisingly loyal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gr_fe_use = {
+      lines = {
+        { id = "grfu_default", narr = "His smile is thin and knowing.", text = "Careful, friend. That's exactly how it started last time. Every weapon, they said, and then the weapon started using them. Use it, yes. But never stop asking who is holding whom." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gr_fe_alone = {
+      lines = {
+        { id = "grfa_default", text = "I'd love to agree with you. But the fel doesn't leave us alone, so we can't leave it alone either. The shamans heal what it breaks. I make sure it breaks less." },
+      },
+      choices = {
+        { text = "That's a fair answer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     lessons = {

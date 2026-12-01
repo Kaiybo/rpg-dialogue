@@ -274,6 +274,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away, I'm in a generous mood today." },
       },
       choices = {
+        { text = "What were you doing in Blackrock Spire, anyway?", next = "fk_why" },
         { text = "How long were you in there?", next = "inside" },
         { text = "Why hunt the Beast at all?", next = "why" },
         { text = "You smell absolutely dreadful.", next = "smell" },
@@ -284,6 +285,54 @@ P:NPC {
         { text = "What else did you find in the Beast's stomach?", next = "x6_stomach" },
         { text = "What will you tell people back home?", next = "x6_tale" },
         { text = "Glad you're alive. Farewell.", next = "END" },
+      },
+    },
+    fk_why = {
+      lines = {
+        { id = "fkw_default", narr = "He brushes something unpleasant off his sleeve and sighs dramatically.", text = "Research! Rumour said the Beast had the toughest hide in all of Azeroth. A skinner hears that and simply has to see for himself. I saw. Very closely. From the inside. I'd like it noted that the rumour was entirely correct." },
+      },
+      choices = {
+        { text = "Was it worth it?", next = "fk_wh_worth" },
+        { text = "How long were you in there?", next = "fk_wh_long" },
+        { text = "Some things are better studied from a distance.", next = "fk_wh_distance", fx = { align = { order = 1 } } },
+        { text = "Ha! Curiosity is worth a little danger.", next = "fk_wh_curious", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fk_wh_worth = {
+      lines = {
+        { id = "fkww_default", text = "Ask me after I've had a bath. A real one, with soap. But yes, probably. I've learned more about that hide from the inside than any skinner ever will from the outside. I'll teach you, if you've the stomach for it. Pun very much intended." },
+      },
+      choices = {
+        { text = "I'll take that lesson.", next = "BACK", reply = "Splendid! Bring a strong knife and a weaker sense of smell.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fk_wh_long = {
+      lines = {
+        { id = "fkwl_default", text = "I counted by meals. The Beast had eleven while I was in there, and I was very nearly the twelfth. I kept myself sane by cataloguing everything I found. Three helmets, a saddle, and one very surprised dwarf, who sadly did not last." },
+      },
+      choices = {
+        { text = "That's grim, Finkle.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fk_wh_distance = {
+      lines = {
+        { id = "fkwd_default", narr = "He nods emphatically.", text = "Words of wisdom! I shall have them carved above my workbench. Possibly on a plaque made from the Beast's own hide. Too soon? Too soon." },
+      },
+      choices = {
+        { text = "Maybe a little.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fk_wh_curious = {
+      lines = {
+        { id = "fkwc_default", text = "That's what I always say! Well, said. Before. I'm reconsidering a few of my sayings. But not that one, not really. A gnome who stops being curious is just a short person." },
+      },
+      choices = {
+        { text = "Wise words.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     inside = {

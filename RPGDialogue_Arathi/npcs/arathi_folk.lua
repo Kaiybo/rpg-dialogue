@@ -268,6 +268,7 @@ P:NPC {
         { id = "h_again", text = "What else? The dead are patient, but I am not." },
       },
       choices = {
+        { text = "Why do the Forsaken want the Basin so badly?", next = "dw_basin" },
         { text = "Why does Undercity want the Basin?", next = "why" },
         { text = "Tell me about the League of Arathor.", next = "league" },
         { text = "What were you, before?", next = "before" },
@@ -279,6 +280,54 @@ P:NPC {
       },
     },
 
+    dw_basin = {
+      lines = {
+        { id = "dwb_default", narr = "He stares down the valley toward the distant farms, his voice flat and cold.", text = "Because many of us farmed it, before. These were human lands, and we were human. The League of Arathor calls us monsters for walking back onto our own fields. I call it coming home with a sharper scythe." },
+      },
+      choices = {
+        { text = "Did you farm here yourself?", next = "dw_ba_farm" },
+        { text = "What will you do with it, if you win?", next = "dw_ba_win" },
+        { text = "Take back what was yours. The living lost their claim.", next = "dw_ba_take", fx = { align = { order = 1 } } },
+        { text = "The past is gone. Fighting over it changes nothing.", next = "dw_ba_past", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    dw_ba_farm = {
+      lines = {
+        { id = "dwbf_default", text = "The mill, as it happens. My family ground grain there for four generations. Now a League sergeant sleeps in my father's bed. I intend to wake him." },
+      },
+      choices = {
+        { text = "I'll help you wake him.", next = "BACK", reply = "Good. Then sign with the Defilers and bring me banners.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dw_ba_win = {
+      lines = {
+        { id = "dwbw_default", text = "Grind grain again, perhaps. The dead don't need bread, but the Horde does, and the Dark Lady has promised the mills to those who take them. It is a strange thing, to want so ordinary a reward." },
+      },
+      choices = {
+        { text = "Ordinary things matter.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dw_ba_take = {
+      lines = {
+        { id = "dwbt_default", narr = "Something like satisfaction crosses his gaunt face.", text = "Yes. The plague took our lives. The League won't take our lands as well. Every flag we plant there is a gravestone turned right side up." },
+      },
+      choices = {
+        { text = "Then let's plant flags.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dw_ba_past = {
+      lines = {
+        { id = "dwbp_default", text = "Easy words for someone whose past still breathes. The dead have nothing but the past, friend. Take it from us and what remains? A corpse with nowhere to stand." },
+      },
+      choices = {
+        { text = "I hadn't thought of it that way.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     why = {
       lines = { { id = "wh_default", text = "Ore from the mine, timber from the mill and iron from the smithy, enough to arm Undercity for a generation. And because every acre the living hold is an acre that will one day send soldiers against us." } },
       choices = {

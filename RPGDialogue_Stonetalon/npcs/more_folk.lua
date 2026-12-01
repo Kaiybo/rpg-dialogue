@@ -43,6 +43,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. Life is full of questions, and you will never answer them all." },
       },
       choices = {
+        { text = "Why should a warrior bother with lore?", next = "br_lore" },
         { text = "What is the Test of Lore?", next = "test" },
         { text = "Where is Dor'danil?", next = "dordanil" },
         { text = "You blame everyone for the world's pain.", next = "blame" },
@@ -52,6 +53,54 @@ P:NPC {
         { text = "Our people were hunted here once. I know the stories.", next = "tauren", when = { race = "Tauren" } },
         { text = "What test do you set yourself, out here?", next = "w5_self" },
         { text = "Earth Mother guide you, Braug.", next = "END" },
+      },
+    },
+    br_lore = {
+      lines = {
+        { id = "brl_default", narr = "He stirs the coals of his fire and watches the sparks drift up the canyon.", text = "Because a warrior who knows only the blade knows only half the fight. The other half is knowing why you fight, and who fought before you, and what they lost. A tauren who forgets the Long Walk will one day walk it again." },
+      },
+      choices = {
+        { text = "What is the most important lesson of the past?", next = "br_lo_lesson" },
+        { text = "Do young warriors listen?", next = "br_lo_listen" },
+        { text = "A warrior's knowledge should be traditions, passed down unchanged.", next = "br_lo_tradition", fx = { align = { order = 1 } } },
+        { text = "Learn from the past, then make your own way.", next = "br_lo_own", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    br_lo_lesson = {
+      lines = {
+        { id = "brll_default", text = "That every people thinks its war is the last one. The night elves thought it, the trolls thought it, the orcs thought it. Every one of them was wrong. A wise warrior fights the war in front of him and prepares for the one after." },
+      },
+      choices = {
+        { text = "That's a sobering thought.", next = "BACK", reply = "Sobriety is underrated in a warrior. Sit, and I will tell you of the next test.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    br_lo_listen = {
+      lines = {
+        { id = "brlli_default", text = "Some do. Most fidget and stare at their axes. I tell them a story about a great warrior who could not remember the name of his own grandfather, and so his grandsons forgot his. Then they listen a little better." },
+      },
+      choices = {
+        { text = "That's a clever trick.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    br_lo_tradition = {
+      lines = {
+        { id = "brlt_default", narr = "He nods slowly, pleased.", text = "Yes. The words of the elders have been tested by a hundred generations. A warrior who changes them thinks himself wiser than all those lives. Few are." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    br_lo_own = {
+      lines = {
+        { id = "brlo_default", text = "A young answer, but not a foolish one. The elders did not have orcs and humans and Forsaken to contend with. Perhaps the old words need new endings. Only be sure you have read the beginnings first." },
+      },
+      choices = {
+        { text = "I'll start with the beginnings.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_self = {

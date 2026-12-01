@@ -2104,6 +2104,7 @@ P:NPC {
         { id = "h_again2", text = "The moon is patient, and so am I. Speak." },
       },
       choices = {
+        { text = "Why does a kaldorei elder rest in a Horde town?", next = "mw_horde" },
         { text = "Why do you watch the moon?", next = "moon" },
         { text = "What does an elder do at the festival?", next = "duty" },
         { text = "You seem very at peace out here.", next = "peace" },
@@ -2114,6 +2115,54 @@ P:NPC {
         { text = "What did your grandmother sing?", next = "ysong" },
         { text = "What did you think of the Barrens, when you first saw them?", next = "w5_first" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    mw_horde = {
+      lines = {
+        { id = "mwh_default", narr = "The old spirit glances at the orc guards by the gate, who pointedly do not look back.", text = "Because I died on this road long before there was a Crossroads, or a Horde to build it. The ancestors rest where they fell, friend, not where the living draw their lines. The orcs grumble at me once a year. I grumble back." },
+      },
+      choices = {
+        { text = "Do the orcs leave you in peace?", next = "mw_ho_peace" },
+        { text = "How did you die here?", next = "mw_ho_died" },
+        { text = "On festival night, there should be no Horde or Alliance at all.", next = "mw_ho_none", fx = { align = { honor = 1 } } },
+        { text = "A night elf spirit in a Horde town is asking for trouble.", next = "mw_ho_trouble", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mw_ho_peace = {
+      lines = {
+        { id = "mwhp_default", text = "Mostly. An old orc shaman left me a cup of water last year, without a word. I do not think he knew why he did it. I think the ancestors of every people recognize each other, even when the living do not." },
+      },
+      choices = {
+        { text = "That's a touching gesture.", next = "BACK", reply = "It was. I have not forgotten it, and I will not.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mw_ho_died = {
+      lines = {
+        { id = "mwhd_default", text = "Carrying water to a sentinel outpost, in a dry year, when centaur rode out of the dust. It was a small death, as deaths go. I had hoped for something grander. But the moon was full that night, and I have always thought that was Elune keeping me company." },
+      },
+      choices = {
+        { text = "A gentle way to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mw_ho_none = {
+      lines = {
+        { id = "mwhn_default", narr = "He smiles, and the moonlight seems to gather around him.", text = "Yes. For one night, there are only the living and the dead, and the dead have no banners. You understand the festival better than most who come here." },
+      },
+      choices = {
+        { text = "Thank you, Elder.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mw_ho_trouble = {
+      lines = {
+        { id = "mwht_default", text = "Perhaps. But I am dead, friend, and the dead are hard to frighten. If an orc wishes to argue with a ghost, he is welcome to try. I have all the time in the world." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_first = {
@@ -2235,6 +2284,7 @@ P:NPC {
         { id = "h_again2", text = "What else, little one? The wind and I have time." },
       },
       choices = {
+        { text = "What does the wind tell you, Grandmother?", next = "wt_wind" },
         { text = "What do the winds tell you?", next = "winds" },
         { text = "Why does the festival matter to you?", next = "matters" },
         { text = "You seem amused by all this.", next = "amused" },
@@ -2245,6 +2295,54 @@ P:NPC {
         { text = "Shall we honour the ancestors together?", next = "ytauren", when = { race = "Tauren" } },
         { text = "Why stand here by the Ratchet road, Elder?", next = "w5_road" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    wt_wind = {
+      lines = {
+        { id = "wtw_default", narr = "She closes her eyes and tilts her head toward the sea breeze, as if listening to a friend.", text = "Everything, if you are patient. The wind passes over every village and battlefield and grave in Kalimdor, little one. It carries smoke from the Barrens, salt from the sea, and once a year, the songs from Moonglade. An old spirit only has to listen." },
+      },
+      choices = {
+        { text = "What does it say tonight?", next = "wt_wi_tonight" },
+        { text = "Did you listen to it in life too?", next = "wt_wi_life" },
+        { text = "The spirits speak through the wind. Heed them.", next = "wt_wi_heed", fx = { align = { light = 1 } } },
+        { text = "Wind is only wind. Trust your own eyes.", next = "wt_wi_eyes", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    wt_wi_tonight = {
+      lines = {
+        { id = "wtwt_default", text = "That someone in Ratchet is cooking fish badly, that a storm is building past the Merchant Coast, and that you are going to walk a long road soon. The wind is very good at fish and storms. The rest, I add myself." },
+      },
+      choices = {
+        { text = "Ha! That's honest.", next = "BACK", reply = "An old grandmother has earned a little embroidery.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    wt_wi_life = {
+      lines = {
+        { id = "wtwl_default", text = "Every day of it. I was a weather-watcher for my village. I told the hunters when to ride and the families when to take down the tents. I was wrong only twice. Once about rain, and once about a husband." },
+      },
+      choices = {
+        { text = "Only twice? Impressive.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    wt_wi_heed = {
+      lines = {
+        { id = "wtwh_default", narr = "She smiles, warm and crinkled.", text = "Yes, little one. The ancestors are everywhere, but they speak softly. The wind is the loudest voice they have." },
+      },
+      choices = {
+        { text = "I'll listen more closely.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    wt_wi_eyes = {
+      lines = {
+        { id = "wtwe_default", text = "Eyes are good, little one. Use them. But eyes see only what is in front of you, and the wind knows what is coming from behind. A wise traveller uses both." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_road = {

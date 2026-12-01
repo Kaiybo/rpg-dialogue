@@ -2,6 +2,52 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Jarven Thunderbrew answers Rejold's boast about the winter vote.
+- A Forest Wisp in Teldrassil describes what it is to be a wisp.
+- Furmund tells the older story beneath Winter Veil.
+- Gan'rul Bloodeye explains why an orc still teaches the fel.
+- General Kirika explains why the Horde races the dwarves for silithyst.
+- Finkle Einhorn explains how he ended up inside the Beast.
+- Elder Stonespire tells what the stones of Winterspring remember.
+- Elder Windtotem tells what the wind carries to her.
+- Elder Winterhoof tells how a tauren spirit came to rest on a Booty Bay roof.
+- Felix Whindlebolt remembers what he left behind in Gnomeregan.
+- Elder Torntusk explains the old blood between the Revantusk and the Vilebranch.
+- Elder Starglade keeps vigil at the gates of Zul'Gurub.
+- Elder Skyseer explains what the stars do and don't tell.
+- Elder Moonwarden explains why a night elf spirit rests at the Crossroads.
+- Elder Runetotem compares druids and orc shamans.
+- Elder Nightwind tells why an elder rests in poisoned Felwood.
+- Elder Skychaser explains why a tauren spirit rests in Westfall.
+- Elder Dreamseer talks about whether dreams can be trusted.
+- Elder Bloodhoof remembers the plains before Thunder Bluff.
+- Elder Grimtotem explains why the ancestors belong to every tribe.
+- Elder Darkhorn shares her thoughts on Orgrimmar's walls.
+- Deathmaster Dwire explains why the Forsaken fight for Arathi Basin.
+- Deathguard Terrence tells of the Scarlet spy who taught him not to trust strangers.
+- Dawnwatcher Selgorm explains why the Argent Dawn watches Darnassus.
+- Deathguard Simmer reveals what the apothecaries do with stolen pumpkins.
+- Daryn Lightwind shows the oldest record in her keeping.
+- Deathguard Burgess speaks of the cousin who joined the Scarlet Crusade.
+- Courier Hammerfall talks about carrying black-sealed letters.
+- Requisitioner Enkles defends his forms.
+- Braug Dimspirit explains why a warrior must learn lore.
+- Cenarion Emissary Blackhoof explains why the Circle stands apart from the war.
+- Commander Gor'shak tells how he held out against Dark Iron questioning.
+- Wing Commander Vipore explains why he targets common soldiers.
+- Bibbly F'utzbuckle defends his bone trade at the Kodo Graveyard.
+- Apothecary Quinard studies the silithid's perfect obedience.
+- Andi Lynn explains why she fights the Dunemaul instead of going home.
+- Anilia, rescued from the satyrs, wonders whether they can be redeemed.
+- Apothecary Falthis wonders what the night elves buried at Bathran's Haunt.
+- Astor Hadren insists, unconvincingly, that he never reads the post.
+- Andrew Brownell explains why the Forsaken fear the Coldbringer.
+- Wing Commander Ichman wrestles with taking the Frostwolf medals.
+- Sergeant Durgen Stormpike explains how to tame a wild Alterac ram.
+- Wing Commander Guse explains how he feeds his wind riders.
+- No new files: /reload is enough.
+
 ## 0.120.0 (2026-11-30): Old Names, New Tales
 - Mupsi Shacklefridd mends Horde and Alliance alike in Ratchet.
 - Senior Sergeant Taiga explains why the tauren join the war in Silithus.

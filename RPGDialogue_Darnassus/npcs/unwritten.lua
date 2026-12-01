@@ -882,6 +882,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, friend. Vigilance starts with questions." },
       },
       choices = {
+        { text = "Why does the Argent Dawn watch Darnassus, so far from the plague?", next = "se_why" },
         { text = "What darkness has crept into Kalimdor?", next = "bfd" },
         { text = "What is the Argent Dawn?", next = "dawn" },
         { text = "A human in Darnassus must stand out.", next = "human" },
@@ -892,6 +893,54 @@ P:NPC {
         { text = "What's the hardest thing about Darnassus?", next = "yhardest" },
         { text = "How do the priestesses treat you?", next = "w_priest" },
         { text = "Farewell, Dawnwatcher.", next = "END" },
+      },
+    },
+    se_why = {
+      lines = {
+        { id = "sew_default", narr = "She folds her hands and looks out over the moonlit canals.", text = "Because the plague came to Andorhal in grain sacks, on a quiet afternoon, and nobody was watching. A city that thinks itself safe is the easiest city to kill. Darnassus is very sure it is safe. That frightens me more than anything in the Plaguelands." },
+      },
+      choices = {
+        { text = "Do the night elves listen to you?", next = "se_wh_listen" },
+        { text = "What happened to you in Andorhal?", next = "se_wh_andorhal" },
+        { text = "Vigilance everywhere, always. You're right to watch.", next = "se_wh_watch", fx = { align = { order = 1 } } },
+        { text = "People can't live in fear forever. Let them have their peace.", next = "se_wh_peace", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    se_wh_listen = {
+      lines = {
+        { id = "sewl_default", text = "Politely. They nod, they thank me, and they go back to their moonwells. I don't blame them. Ten thousand years of peace on a tree would make anyone feel safe. I only hope they never learn otherwise the way I did." },
+      },
+      choices = {
+        { text = "So do I.", next = "BACK", reply = "Then we're two who are watching. That's a start.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    se_wh_andorhal = {
+      lines = {
+        { id = "sewa_default", text = "I was a baker's daughter. The grain came from the north, the same as every year. My father baked it. By the end of the week, half the street was sick, and by the end of the month, they were walking again. I left. I've been watching ever since." },
+      },
+      choices = {
+        { text = "I'm so sorry.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    se_wh_watch = {
+      lines = {
+        { id = "seww_default", narr = "She smiles, tired but grateful.", text = "Thank you. Not many say that to me here. If you ever see sacks of northern grain unloaded at Rut'theran, come and find me, quickly." },
+      },
+      choices = {
+        { text = "I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    se_wh_peace = {
+      lines = {
+        { id = "sewp_default", text = "You sound like the priestesses. And maybe you're right. Somebody has to live without fear, or what are we fighting for? I'll do the worrying, then, so they don't have to." },
+      },
+      choices = {
+        { text = "That's a kind burden to carry.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     bfd = {

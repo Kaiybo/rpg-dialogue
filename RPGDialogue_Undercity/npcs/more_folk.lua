@@ -96,6 +96,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. The report can wait a moment." },
       },
       choices = {
+        { text = "Why should Undercity care about a lich in the Barrens?", next = "ab_lich" },
         { text = "What's happening in Razorfen Downs?", next = "downs" },
         { text = "Who is Amnennar the Coldbringer?", next = "amnennar" },
         { text = "Who reports to you out there?", next = "agents" },
@@ -104,6 +105,54 @@ P:NPC {
         { text = "You don't seem to expect good news ever.", next = "d2_bad" },
         { text = "Do you still hear him, Brownell, in the quiet?", next = "d2_voice", when = { race = "Scourge" } },
         { text = "I'll leave you to your report.", next = "END" },
+      },
+    },
+    ab_lich = {
+      lines = {
+        { id = "abl_default", narr = "He sets down his quill and rubs the bridge of a nose that has seen better days.", text = "Because the Coldbringer is not some lone madman. He is the Lich King's hand reaching into Kalimdor. If he turns the quilboar into a Scourge army, the Barrens fall, and then Orgrimmar, and then there is no Horde left to shelter us." },
+      },
+      choices = {
+        { text = "How do you know he serves the Lich King?", next = "ab_li_know" },
+        { text = "What happens to the quilboar he raises?", next = "ab_li_quil" },
+        { text = "Every servant of the Lich King must be destroyed.", next = "ab_li_destroy", fx = { align = { light = 1 } } },
+        { text = "If he could be broken, his dead might serve the Dark Lady.", next = "ab_li_use", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ab_li_know = {
+      lines = {
+        { id = "abk_default", text = "I was Scourge once, as we all were. I remember the voice in the cold. When my agents described the Coldbringer's frost and the way his dead move, I knew. It is the same chill. It never leaves you." },
+      },
+      choices = {
+        { text = "That must be hard to remember.", next = "BACK", reply = "Hard to forget, rather. Now bring me his skull, and I will sleep a little.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ab_li_quil = {
+      lines = {
+        { id = "abq_default", text = "They become what we were. Mindless, hungry, chained to a voice. The quilboar are brutes, but no creature deserves that. I would sooner see them dead and buried than raised." },
+      },
+      choices = {
+        { text = "That's a mercy, in its way.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ab_li_destroy = {
+      lines = {
+        { id = "abd_default", narr = "He nods once, sharply.", text = "On that, the living and the Forsaken agree. Go to Razorfen Downs and end him. My reports will be shorter for it, and I will not complain." },
+      },
+      choices = {
+        { text = "I'll see it done.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ab_li_use = {
+      lines = {
+        { id = "abu_default", text = "You sound like some in the Apothecarium. Perhaps the Dark Lady would approve. But I remember the chains, and I will not wish them on anything, not even a quilboar. Bring me his skull, not his army." },
+      },
+      choices = {
+        { text = "Understood.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     downs = {

@@ -887,6 +887,7 @@ P:NPC {
         { id = "h_again2", text = "Ask it, and be concise." },
       },
       choices = {
+        { text = "What did the night elves bury here?", next = "fa_buried" },
         { text = "What is special about the plants here?", next = "plants" },
         { text = "What does the Society want with them?", next = "society" },
         { text = "The elves will not thank you for this.", next = "elves" },
@@ -896,6 +897,54 @@ P:NPC {
         { text = "How did you come to be an apothecary?", next = "trade" },
         { text = "Do you ever enjoy this work?", next = "w_enjoy" },
         { text = "I will leave you to your samples.", next = "END" },
+      },
+    },
+    fa_buried = {
+      lines = {
+        { id = "fab_default", narr = "He lifts a vial of cloudy green fluid to the light and squints at it.", text = "I do not know its name, and the kaldorei will not tell me, naturally. Something from the old war, I suspect, when their mages played with powers that should have stayed in the Well. Whatever it is, it seeps. The roots drink it, and the roots grow strange." },
+      },
+      choices = {
+        { text = "Strange how?", next = "fa_bu_strange" },
+        { text = "What does the Society want with it?", next = "fa_bu_want" },
+        { text = "Study it. Whatever is buried should be understood.", next = "fa_bu_study", fx = { align = { light = -1 } } },
+        { text = "Some things are buried for good reason. Leave it.", next = "fa_bu_leave", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fa_bu_strange = {
+      lines = {
+        { id = "fabs_default", text = "Leaves that turn toward you when you speak. Bark warm to the touch at midnight. A mushroom that, I swear upon the Dark Lady, hummed. My assistant fainted. I took notes." },
+      },
+      choices = {
+        { text = "Of course you did.", next = "BACK", reply = "Somebody had to. The assistant certainly wasn't going to.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fa_bu_want = {
+      lines = {
+        { id = "fabw_default", text = "Understanding, officially. A tincture that could make the dead stronger, or the living weaker, unofficially. The Society does not tell a field apothecary everything, and I do not ask. Asking is how apothecaries go missing." },
+      },
+      choices = {
+        { text = "That's ominous.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fa_bu_study = {
+      lines = {
+        { id = "fabst_default", narr = "His jaw creaks into something like a smile.", text = "Finally, a mind that does not flinch. Bring me roots from the deep hollow, and we shall see what the night elves were so very afraid of." },
+      },
+      choices = {
+        { text = "I'll see what I can find.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fa_bu_leave = {
+      lines = {
+        { id = "fabl_default", text = "Spoken like the living. You think fear is wisdom. Sometimes it is, I grant you. But the Scourge did not leave Lordaeron alone because we were afraid of it, and neither will whatever sleeps here." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     plants = {

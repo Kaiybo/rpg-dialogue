@@ -31,6 +31,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I requisition supplies for the Brigade and reward those who bring silithyst back to our camp. Silithyst is the glowing dust from the geysers, and every pinch keeps the Brigade fighting." } },
       again = { { id = "h_again", text = "Anything else? I've four forms in triplicate waiting." } },
       choices = {
+        { text = "Do all these forms actually help the war?", next = "en_forms" },
         { text = "What does silithyst do?", next = "silithyst" },
         { text = "How do I bring it back?", next = "how" },
         { text = "What do you offer in return?", next = "offer" },
@@ -43,6 +44,54 @@ P:NPC {
       },
     },
 
+    en_forms = {
+      lines = {
+        { id = "enf_default", narr = "He clutches a sheaf of paper to his chest as if you'd threatened it.", text = "Help? Friend, every arrow, every bandage, every barrel of water in this camp has a form. When the silithid come over that ridge, the Brigade will know exactly how many arrows it has, down to the last one. That is how you win wars." },
+      },
+      choices = {
+        { text = "Has a form ever saved anyone?", next = "en_fo_saved" },
+        { text = "Who reads them all?", next = "en_fo_reads" },
+        { text = "Order wins wars. Keep your forms.", next = "en_fo_order", fx = { align = { order = 1 } } },
+        { text = "Sometimes you have to act without the paperwork.", next = "en_fo_act", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    en_fo_saved = {
+      lines = {
+        { id = "enfs_default", text = "Last week. Form 12-B noted that the water barrels were running low a full day before anyone noticed. One more day in this sun without water, and we'd have lost half the camp. Nobody thanked Form 12-B. I thanked it personally." },
+      },
+      choices = {
+        { text = "Form 12-B is a hero.", next = "BACK", reply = "Thank you! I'll note your gratitude on Form 12-B-2.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    en_fo_reads = {
+      lines = {
+        { id = "enfr_default", text = "Me, mostly. The commander reads the summaries, the summaries of the summaries, and on very good days, the cover sheet. That's why I make the cover sheets so very clear." },
+      },
+      choices = {
+        { text = "That sounds exhausting.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    en_fo_order = {
+      lines = {
+        { id = "enfo_default", narr = "His eyes shine behind his goggles.", text = "At last, someone who understands! Here, take this. It's a commendation form. You'll have to fill it in yourself, but it's the thought that counts." },
+      },
+      choices = {
+        { text = "I'm honored.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    en_fo_act = {
+      lines = {
+        { id = "enfa_default", text = "Without the paperwork? You might as well fight without a sword! Although, I suppose, if the silithid are actually on the ridge, I may permit a brief delay in filing. A very brief one." },
+      },
+      choices = {
+        { text = "That's generous of you.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w9_title = {
       lines = { { id = "w9_title_d", text = "It is, and I'm very proud of that, thank you for noticing! I started as Junior Requisitioner, was promoted to Requisitioner, then Senior, then Expeditionary, then Chief, and each time the Brigade gave me a longer title instead of a raise." } },
       choices = {
@@ -154,6 +203,7 @@ P:NPC {
       lines = { { id = "h_default", text = "The Society sent me to study silithyst, and the Legion pays me to keep its stores while I do. A sensible arrangement, until someone tramples my samples." } },
       again = { { id = "h_again", text = "Yes? I'm in the middle of something that may well explode." } },
       choices = {
+        { text = "What do you make of the silithid themselves?", next = "qu_silithid" },
         { text = "What do you study it for?", next = "study" },
         { text = "How do I bring you silithyst?", next = "how" },
         { text = "What do you offer?", next = "offer" },
@@ -167,6 +217,54 @@ P:NPC {
       },
     },
 
+    qu_silithid = {
+      lines = {
+        { id = "qus_default", narr = "He taps a jar on his bench. Something inside it twitches.", text = "Remarkable creatures. Every one of them answers a single will, without hesitation, without hunger of its own. I have spent my unlife fighting free of one master's voice, and here is an entire race that never once wished to be free." },
+      },
+      choices = {
+        { text = "That sounds like the Scourge.", next = "qu_si_scourge" },
+        { text = "What's in the jar?", next = "qu_si_jar" },
+        { text = "Study them. Know the enemy inside and out.", next = "qu_si_study", fx = { align = { light = -1 } } },
+        { text = "Burn the hives. Some things shouldn't be understood.", next = "qu_si_burn", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    qu_si_scourge = {
+      lines = {
+        { id = "qusc_default", text = "Yes. That is what keeps me awake, insofar as I sleep. The Scourge was made this way by a lich. The silithid were born this way, by something far older. I would very much like to know what." },
+      },
+      choices = {
+        { text = "Careful what you wish to know.", next = "BACK", reply = "Spoken like the living. The dead have little left to be careful with.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    qu_si_jar = {
+      lines = {
+        { id = "qusj_default", text = "A drone, very young. It has tried to escape forty-one times. Each time, it does exactly the same thing. No learning. No despair. Merely obedience. I find it oddly restful to watch." },
+      },
+      choices = {
+        { text = "That's unsettling.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    qu_si_study = {
+      lines = {
+        { id = "quss_default", narr = "He nods approvingly.", text = "Precisely. The Legion's warriors want to kill them. The Society wants to understand them. Only one of those approaches ever ends a war for good." },
+      },
+      choices = {
+        { text = "Then keep studying.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    qu_si_burn = {
+      lines = {
+        { id = "qusb_default", text = "The orcs say the same. And perhaps they're right, and I am a fool to stare into the hive. But a thing you do not understand will surprise you, and in my experience, surprises are rarely pleasant." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w9_trust = {
       lines = {
         { id = "w9_trust_d", text = "They trust me to keep the stores and distrust everything else about me, which is a sensible division. The grunts make warding signs when they think I'm not looking, and the shamans say I smell of the grave, which is accurate, if unkind." },
