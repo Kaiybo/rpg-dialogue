@@ -154,6 +154,7 @@ P:NPC {
       lines = { { id = "h_default", text = "The Society sent me to study silithyst, and the Legion pays me to keep its stores while I do. A sensible arrangement, until someone tramples my samples." } },
       again = { { id = "h_again", text = "Yes? I'm in the middle of something that may well explode." } },
       choices = {
+        { text = "What do you make of the silithid themselves?", next = "qu_silithid" },
         { text = "What do you study it for?", next = "study" },
         { text = "How do I bring you silithyst?", next = "how" },
         { text = "What do you offer?", next = "offer" },
@@ -167,6 +168,54 @@ P:NPC {
       },
     },
 
+    qu_silithid = {
+      lines = {
+        { id = "qus_default", narr = "He taps a jar on his bench. Something inside it twitches.", text = "Remarkable creatures. Every one of them answers a single will, without hesitation, without hunger of its own. I have spent my unlife fighting free of one master's voice, and here is an entire race that never once wished to be free." },
+      },
+      choices = {
+        { text = "That sounds like the Scourge.", next = "qu_si_scourge" },
+        { text = "What's in the jar?", next = "qu_si_jar" },
+        { text = "Study them. Know the enemy inside and out.", next = "qu_si_study", fx = { align = { light = -1 } } },
+        { text = "Burn the hives. Some things shouldn't be understood.", next = "qu_si_burn", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    qu_si_scourge = {
+      lines = {
+        { id = "qusc_default", text = "Yes. That is what keeps me awake, insofar as I sleep. The Scourge was made this way by a lich. The silithid were born this way, by something far older. I would very much like to know what." },
+      },
+      choices = {
+        { text = "Careful what you wish to know.", next = "BACK", reply = "Spoken like the living. The dead have little left to be careful with.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    qu_si_jar = {
+      lines = {
+        { id = "qusj_default", text = "A drone, very young. It has tried to escape forty-one times. Each time, it does exactly the same thing. No learning. No despair. Merely obedience. I find it oddly restful to watch." },
+      },
+      choices = {
+        { text = "That's unsettling.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    qu_si_study = {
+      lines = {
+        { id = "quss_default", narr = "He nods approvingly.", text = "Precisely. The Legion's warriors want to kill them. The Society wants to understand them. Only one of those approaches ever ends a war for good." },
+      },
+      choices = {
+        { text = "Then keep studying.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    qu_si_burn = {
+      lines = {
+        { id = "qusb_default", text = "The orcs say the same. And perhaps they're right, and I am a fool to stare into the hive. But a thing you do not understand will surprise you, and in my experience, surprises are rarely pleasant." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w9_trust = {
       lines = {
         { id = "w9_trust_d", text = "They trust me to keep the stores and distrust everything else about me, which is a sensible division. The grunts make warding signs when they think I'm not looking, and the shamans say I smell of the grave, which is accurate, if unkind." },
