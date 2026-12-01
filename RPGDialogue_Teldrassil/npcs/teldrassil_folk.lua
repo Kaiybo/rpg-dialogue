@@ -1044,6 +1044,7 @@ P:NPC {
         { id = "h_again2", text = "Ask! I love a question." },
       },
       choices = {
+        { text = "What's the oldest record you keep?", next = "dy_oldest" },
         { text = "Why turtles, of all things?", next = "turtles" },
         { text = "Why don't you travel yourself?", next = "travel" },
         { text = "What's in Feralas: A History?", next = "feralas" },
@@ -1057,6 +1058,54 @@ P:NPC {
       },
     },
 
+    dy_oldest = {
+      lines = {
+        { id = "dyo_default", narr = "Her eyes light up, and she glances toward a locked chest beneath the shelves.", text = "A leaf. Pressed, dried, and older than the Sundering. A druid wrote the name of every tree in a grove on it, in letters so small I need a lens to read them. The grove is under the sea now. The leaf is all that remembers it." },
+      },
+      choices = {
+        { text = "May I see it?", next = "dy_ol_see" },
+        { text = "Why keep it locked away?", next = "dy_ol_lock" },
+        { text = "Something that old should be guarded, not handled.", next = "dy_ol_guard", fx = { align = { order = 1 } } },
+        { text = "What good is a record nobody reads?", next = "dy_ol_share", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    dy_ol_see = {
+      lines = {
+        { id = "dyos_default", text = "Only if you hold your breath, and promise not to sneeze, and keep your hands behind your back. There. You see? Every tree had a name. Imagine loving a forest that much." },
+      },
+      choices = {
+        { text = "It's beautiful.", next = "BACK", reply = "It is, isn't it? I take it out on bad days, just to look.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dy_ol_lock = {
+      lines = {
+        { id = "dyol_default", text = "Because a leaf ten thousand years old will crumble if you look at it too hard. Some knowledge lives only as long as you're careful with it." },
+      },
+      choices = {
+        { text = "That makes sense.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dy_ol_guard = {
+      lines = {
+        { id = "dyog_default", narr = "She nods with feeling.", text = "Thank you! You've no idea how many adventurers want to borrow it. Borrow it! As though it were a cookbook." },
+      },
+      choices = {
+        { text = "The nerve of them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dy_ol_share = {
+      lines = {
+        { id = "dyosh_default", text = "That is the question that keeps every lore keeper awake. I've copied every name onto fresh paper, so anyone may read them. The leaf itself stays here. Copies can be shared. The original can only be lost once." },
+      },
+      choices = {
+        { text = "That's a good compromise.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     turtles = {
       lines = { { id = "tu_default", text = "Because they're old, and they remember things, in their way, longer than most of the people on this shore. A snapjaw as big as Gammerita has seen the beach change shape a dozen times, and I'd love to know what she thinks of it." } },
       choices = {
