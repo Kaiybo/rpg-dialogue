@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Deathguard Simmer reveals what the apothecaries do with stolen pumpkins.
 - Daryn Lightwind shows the oldest record in her keeping.
 - Deathguard Burgess speaks of the cousin who joined the Scarlet Crusade.
 - Courier Hammerfall talks about carrying black-sealed letters.
