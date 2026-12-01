@@ -51,19 +51,19 @@ P:NPC {
     },
     op_alliance_1 = {
       lines = { { id = "op_alliance_r1", text = "I suppose that's so, and Bernice's husband would have said the same, because he went proud. I only wish the Alliance had sent him home again." } },
-      choices = { { text = "Something else, Gramma.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Gramma.", next = "BACK" } },
     },
     op_alliance_2 = {
       lines = { { id = "op_alliance_r2", text = "That's what I say to the kettle when nobody's listening, dear. Say it in Goldshire, though, and the Marshal will give you that look of his." } },
-      choices = { { text = "Something else, Gramma.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Gramma?", next = "BACK" } },
     },
     op_alliance_3 = {
       lines = { { id = "op_alliance_r3", text = "No, and nobody should have to, least of all Bernice. Go and buy one of her loaves, dear; it's the only answer I've ever found." } },
-      choices = { { text = "Something else, Gramma.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Gramma.", next = "BACK" } },
     },
     op_alliance_4 = {
       lines = { { id = "op_alliance_r4", text = "No, you didn't, and I'll say that for your folk at any table. Stubborn as a Stonefield, the lot of you, and I mean it kindly." } },
-      choices = { { text = "Something else, Gramma.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Gramma.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Then let the young ones find their own way.", next = "BACK", reply = "That's what I mean to do, dear, and you're the first to agree with me. Have a slice of pie.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Feuds need settling properly, by the elders.", next = "BACK", reply = "The elders started it, dear, and the elders have had forty years to settle it. I'd sooner trust the children.", fx = { align = { order = 1 } } },
-        { text = "Something else, Gramma.", next = "BACK" },
+        { text = "Can we turn to something else, Gramma?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "The old ways deserve respect, Gramma. Elders should decide.", next = "BACK", reply = "Respect, aye, but not obedience, dear, and there's a world of difference. The elders here have earned very little.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the young ones break the old rules, then.", next = "BACK", reply = "That's my hope, and I've a scheme or two in the oven to help them along, besides the pie.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gramma.", next = "BACK" },
+        { text = "Let me ask you about something else, Gramma.", next = "BACK" },
       },
     },
     hello = {
@@ -226,7 +226,7 @@ P:NPC {
       lines = {
         { id = "mc_default", text = "Never mind the Maclures. Their Maybell's sweet, and that's all of them I need to know." },
       },
-      choices = { { text = "Fair.", next = "BACK" } },
+      choices = { { text = "Fair enough, then.", next = "BACK" } },
     },
 
     feud = {

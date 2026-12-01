@@ -421,7 +421,7 @@ P:NPC {
         { text = "Does it help?", next = "w8_ask2" },
         { text = "A small gift for a sick spirit.", next = "w8_ask2" },
         { text = "I pour water for the spirits too.", next = "w8_ask2", when = { class = "SHAMAN" } },
-        { text = "Something else, shaman.", next = "BACK" },
+        { text = "Let me take this another way, shaman.", next = "BACK" },
       },
     },
     w8_ask2 = {
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you report it to the Commander?", next = "exp_tow2" },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "I have another question for you, scout.", next = "BACK" },
       },
     },
     exp_tow2 = {

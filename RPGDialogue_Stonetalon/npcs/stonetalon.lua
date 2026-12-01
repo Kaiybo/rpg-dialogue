@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Then we drive them out of Stonetalon entirely.", next = "BACK", reply = "That's my aim, and the Warchief's, if he could spare me the grunts. Keep killing them, and maybe the next shipment won't come.", fx = { align = { light = -1 } } },
         { text = "They'd stop if someone made peace worth their coin.", next = "BACK", reply = "You may be right, but I'll not be the one to pay the Venture Company to stop murdering trees. That's a deal I'd sooner make with an axe.", fx = { align = { light = 1 } } },
-        { text = "Something else, Maggran.", next = "BACK" },
+        { text = "Let me take this another way, Maggran.", next = "BACK" },
       },
     },
     xfpala = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll guard Sun Rock's herds from the wyverns.", next = "BACK", reply = "Then the herders will bless your name, and so will I. A kodo calf is worth more to Sun Rock than a dozen harpy feathers.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt the harpies. The herds can guard themselves.", next = "BACK", reply = "The herds can't guard themselves against wings, but the harpies need killing too. Go, then, and I'll find someone else to watch the calves.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Maggran.", next = "BACK" },
+        { text = "I have another question for you, Maggran.", next = "BACK" },
       },
     },
     xrogue = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "The wind here is restless. Something hurts it.", next = "shaman_mg2" },
-        { text = "Something else, Maggran.", next = "BACK" },
+        { text = "Let's speak of something else, Maggran.", next = "BACK" },
       },
     },
     shaman_mg2 = {
@@ -541,7 +541,7 @@ P:NPC {
       choices = {
         { text = "I'll guard your rows. Let the vale have its peace.", next = "BACK", reply = "Thank you. The harpies have dug up two rows this month just to spite me.", fx = { align = { honor = 1 } } },
         { text = "Planting won't stop goblins. I'd rather break their machines.", next = "BACK", reply = "Then break them, and I'll plant twice as fast behind you. The goblins can't cut what they can't reach.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tammra.", next = "BACK" },
+        { text = "I had something else on my mind, Tammra.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -553,7 +553,7 @@ P:NPC {
       choices = {
         { text = "I'll take only the old and the sick.", next = "BACK", reply = "Thank you. I saw a doe in the vale last week, the first in years, and I'd like to see her again.", fx = { align = { honor = 1 } } },
         { text = "I'll take what I find. The land will manage.", next = "BACK", reply = "It will, slowly, but slower with every greedy hunt. Take what you need, and leave the young to grow.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tammra.", next = "BACK" },
+        { text = "Let me ask you about something else, Tammra.", next = "BACK" },
       },
     },
     xrogue = {
@@ -670,7 +670,7 @@ P:NPC {
     },
     d_cycle2 = {
       lines = { { id = "dr_tw2_default", text = "It is. Fire's part of the cycle too, but what burned the Charred Vale wasn't the land's own fire, and the ash has been sour ever since. I can't call anything back with a word the way you can, so I do it with seeds and patience and an awful lot of water." } },
-      choices = { { text = "Something else, Tammra.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Tammra?", next = "BACK" } },
     },
     ne_tammra = {
       lines = {
@@ -679,7 +679,7 @@ P:NPC {
       choices = {
         { text = "Why do they shoot at tauren who mean no harm?", next = "ne_tammra_why" },
         { text = "You'd plant beside them, if they let you?", next = "ne_tammra_plant" },
-        { text = "Something else, Tammra.", next = "BACK" },
+        { text = "Let me take this another way, Tammra.", next = "BACK" },
       },
     },
     ne_tammra_why = {
@@ -693,7 +693,7 @@ P:NPC {
         { text = "Fear is no excuse. An arrow deserves an arrow back.", next = "BACK",
           reply = "And then the ridge burns again, and I'm back to counting shoots in the ash. Please, not up here; this mountain has had enough of everyone's anger.",
           fx = { affinity = -1, align = { light = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Tammra.", next = "BACK" },
+        { text = "Let me ask you about something else, Tammra.", next = "BACK" },
       },
     },
     ne_tammra_plant = {
@@ -702,7 +702,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like a yes, Tammra, said quietly.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tammra.", next = "BACK" },
+        { text = "Let me take this another way, Tammra.", next = "BACK" },
       },
     },
     land = {
@@ -877,7 +877,7 @@ P:NPC {
       choices = {
         { text = "I'll guard you, but I want to know what you're doing.", next = "BACK", reply = "You'll know what you need to know, and not one word more. Guard me well, and I'll make it worth your while.", fx = { align = { order = 1 } } },
         { text = "I'll guard you. Your business is your own.", next = "BACK", reply = "Now that's the kind of help I like. Stand between me and the claws, and keep your eyes on the trees.", fx = { align = { order = -1 } } },
-        { text = "Something else, Braelyn.", next = "BACK" },
+        { text = "I'd like to talk about something else, Braelyn.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -889,7 +889,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you what I find, but I won't murder for you.", next = "BACK", reply = "Murder is such an ugly word, and I've never asked anyone to do it. Bring me what you find, and I'll handle the rest.", fx = { align = { honor = 1 } } },
         { text = "Point me at them. A druid in fur is fair game.", next = "BACK", reply = "Good, you understand. Point your bow at the bear, and keep it there.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Braelyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Braelyn.", next = "BACK" },
       },
     },
     forsaken_b = {
@@ -1155,7 +1155,7 @@ P:NPC {
       choices = {
         { text = "I'll guard your cave, Jin'Zil. Fair is fair.", next = "BACK", reply = "Fair be fair, mon. Jin'Zil cook you somethin' special when you done, maybe with fewer eyes in it.", fx = { align = { honor = 1 } } },
         { text = "I'll guard it, but I'm not eating your cooking.", next = "BACK", reply = "Ha! Smart, mon, very smart, and Jin'Zil won't be offended. Most who eat his cooking don't say much after.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jin'Zil.", next = "BACK" },
+        { text = "Let me take this another way, Jin'Zil.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1167,7 +1167,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt for you, but only what we need.", next = "BACK", reply = "Dat be fine, mon, Jin'Zil only need what he need anyway. Bring da venom and da feathers first.", fx = { align = { honor = 1 } } },
         { text = "I'll bring you anything. Fill every cage.", next = "BACK", reply = "Now dat be my kind of hunter, mon! Jin'Zil got cages to spare, and Darsok gonna be so jealous.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jin'Zil.", next = "BACK" },
+        { text = "Let me ask you about something else, Jin'Zil.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1421,7 +1421,7 @@ P:NPC {
       choices = {
         { text = "They do. Maggran should root out whoever's talking.", next = "BACK", reply = "That's what he's doing, and he's not gentle about it. I'll keep my ears open at the bar, because people talk when they drink.", fx = { align = { order = 1 } } },
         { text = "Maybe it was only bad luck. Don't turn on your own.", next = "BACK", reply = "I hope you're right, because suspicion on a small rock like this spreads faster than fire. I'll tell Maggran you said so.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jayka.", next = "BACK" },
+        { text = "I had something else on my mind, Jayka.", next = "BACK" },
       },
     },
     xfpala = {
@@ -1448,7 +1448,7 @@ P:NPC {
       choices = {
         { text = "I'll fight so fewer have to come in bleeding.", next = "BACK", reply = "Then you're the kind of guest I'm gladdest to see. Come back whole, because I'm tired of scrubbing blood off my blankets.", fx = { align = { honor = 1 } } },
         { text = "Fighting's the job. I'll rest when it's done.", next = "BACK", reply = "Then rest here when it is, and I'll have the fire warm. Fighting is a long job on this mountain.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jayka.", next = "BACK" },
+        { text = "Can we turn to something else, Jayka?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1460,7 +1460,7 @@ P:NPC {
       choices = {
         { text = "I'll thin them out for the travellers' sake.", next = "BACK", reply = "Then the first drink is on the travellers, and I'll tell them who to thank. They'll be glad to stop running from shadows.", fx = { align = { honor = 1 } } },
         { text = "Travellers can hire their own guards.", next = "BACK", reply = "They can, if they have the coin, but most of them don't. I'll find someone else to ask, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jayka.", next = "BACK" },
+        { text = "I had something else on my mind, Jayka.", next = "BACK" },
       },
     },
     hello = {
@@ -1646,7 +1646,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my blade sheathed among your trees.", next = "BACK", reply = "Then you are welcome under every bough, little one. The dryads will come out to look at you, once they trust you.", fx = { align = { honor = 1 } } },
         { text = "My blade goes where I go, Keeper.", next = "BACK", reply = "Then the trees will watch you closely, little one, as I will. Walk carefully among them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Keeper.", next = "BACK" },
+        { text = "I'd like to talk about something else, Keeper.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1658,7 +1658,7 @@ P:NPC {
       choices = {
         { text = "I'll take what I need and thank what I take.", next = "BACK", reply = "Then the forest welcomes you, little one, and so do I. The stags on the high slopes are thin this year, so spare the does.", fx = { align = { honor = 1 } } },
         { text = "The forest is crowded. I'll hunt as I see fit.", next = "BACK", reply = "Then the forest will remember, little one, and it remembers longer than you'll live. Hunt gently, I beg you.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Keeper.", next = "BACK" },
+        { text = "Let's speak of something else, Keeper.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1971,7 +1971,7 @@ P:NPC {
       choices = {
         { text = "I'll walk the travellers down. Nobody should go alone.", next = "BACK", reply = "Thank you. I'll sleep easier knowing they're not alone on that path; it's narrower than it looks.", fx = { align = { honor = 1 } } },
         { text = "Travellers should know the risks before they climb.", next = "BACK", reply = "They should, but most don't, and I've lost guests to it. Walk them down, if you can bear it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Faralia.", next = "BACK" },
+        { text = "Let's speak of something else, Faralia.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1983,7 +1983,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the cats off the path for your guests.", next = "BACK", reply = "Thank you. A cat took a guest's pack right off the step last week, bread and all.", fx = { align = { honor = 1 } } },
         { text = "The cats were here first. I'll let them be.", next = "BACK", reply = "They were, and I won't argue it. I'll warn the guests to keep to the lanterns.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Faralia.", next = "BACK" },
+        { text = "I have another question for you, Faralia.", next = "BACK" },
       },
     },
     xrogue = {

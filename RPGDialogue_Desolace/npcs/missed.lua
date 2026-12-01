@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "What will you do when he is free?", next = "w7_sisters2" },
         { text = "The naga could overwhelm you in a night.", next = "w7_sisters3" },
-        { text = "Something else, Selendra.", next = "BACK" },
+        { text = "I had something else on my mind, Selendra.", next = "BACK" },
       },
     },
     w7_sisters2 = {

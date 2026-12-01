@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "I'll find them, Thomas, and bring you the truth.", next = "BACK", reply = "The truth's all I'm asking, however hard it is. Go north along the water, and come back and tell me what you find.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll look, but I'll do it my own way.", next = "BACK", reply = "Your way's your business, so long as you look. I've no time to be particular about who does the searching.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Can we turn to something else, Thomas?", next = "BACK" },
       },
     },
     xdruid = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "Keep asking. Prayers for the lost are never wasted.", next = "BACK", reply = "I'll keep at it, then, as long as I've breath for it. Thank you, because it's good to hear that from somebody who knows prayers better than I do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You did your duty, Thomas. Don't carry their fate as well.", next = "BACK", reply = "I gave the order, so their fate's mine to carry whether I like it or not. Kind of you to try and lift it, though.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Let me take this another way, Thomas.", next = "BACK" },
       },
     },
     xapala = {
@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "I'll find your men and bring them home.", next = "BACK", reply = "That's all I'm asking, and more than the Army's offered. Go north along the river, and may the Light walk with you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your men are likely gone. I'll look after the living.", next = "BACK", reply = "Maybe they are, but I'll not stop hoping on your say-so. If you won't look, then go and look after your living, and I'll keep looking for my dead.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Let's speak of something else, Thomas.", next = "BACK" },
       },
     },
     hu_men = {
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "You can't carry that alone, Thomas.", next = "hu_men2" },
-        { text = "Something else, guard.", next = "BACK" },
+        { text = "Can we turn to something else, guard?", next = "BACK" },
       },
     },
     hu_men2 = {

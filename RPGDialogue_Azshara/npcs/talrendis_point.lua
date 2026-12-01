@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my promises here, as you've kept yours.", next = "BACK", reply = "Then you will find them gentler than you expect, in time. They already ask after you when you are gone.", fx = { align = { honor = 1 } } },
         { text = "Promises to the elves? I'll do as I please, so long as nobody sees.", next = "BACK", reply = "Someone always sees, friend, and the Sentinels see more than most. I would not test them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Loh'atu.", next = "BACK" },
+        { text = "I'd like to talk about something else, Loh'atu.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend it, even if I only slow it.", next = "BACK", reply = "Then you will be doing the Earth Mother's work, and she will remember it. Slowing it is more than most do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to burn out the satyrs first. Tending can wait.", next = "BACK", reply = "The satyrs keep the wound open, I know, and the tending must wait for them. Burn carefully, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, Loh'atu.", next = "BACK" },
+        { text = "Let me take this another way, Loh'atu.", next = "BACK" },
       },
     },
     hello = {
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "And the Sentinels accept that?", next = "guest_sentinels" },
         { text = "A promise like that is worth keeping.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else, Loh'atu.", next = "BACK" },
+        { text = "Let me ask you about something else, Loh'atu.", next = "BACK" },
       },
     },
     guest_sentinels = {
@@ -586,7 +586,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go with others and come back. Discipline keeps warriors alive.", next = "BACK", reply = "Then you will come back to my roost, and I will be glad of it. Threes are the Sentinels' way.", fx = { align = { order = 1 } } },
         { text = "I fight alone. Fewer people to slow me down.", next = "BACK", reply = "Then you will not come back, and I will mourn you with the rest. I hope you prove me wrong.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jarrodenus.", next = "BACK" },
+        { text = "I have another question for you, Jarrodenus.", next = "BACK" },
       },
     },
     xhuntcl = {

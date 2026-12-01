@@ -52,7 +52,7 @@ P:NPC {
         { id = "opn_elements_r_default", text = "Den you be like me. De wind don't mind; it never answer neither." },
       },
       choices = {
-        { text = "Something else, Bath'rah.", next = "BACK" },
+        { text = "Let me take this another way, Bath'rah.", next = "BACK" },
       },
     },
     opn_elements_r_respect = {
@@ -60,7 +60,7 @@ P:NPC {
         { id = "opn_elements_r_respect", text = "Yes, dat be de way, and I know it, and still I sit here with de wind lord's heart in my mind. Maybe one day I walk away from this place. Not today." },
       },
       choices = {
-        { text = "Something else, Bath'rah.", next = "BACK" },
+        { text = "I had something else on my mind, Bath'rah.", next = "BACK" },
       },
     },
     opn_elements_r_power = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "opn_elements_r_power", text = "Careful, young one. Dat be how it start, every time, wit' a good reason and a bit of binding." },
       },
       choices = {
-        { text = "Something else, Bath'rah.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bath'rah.", next = "BACK" },
       },
     },
     opn_elements_r_dangerous = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "opn_elements_r_dangerous", text = "Sleepin' be de best thing for him, maybe. But a sleepin' storm be still a storm, and somebody got to watch it." },
       },
       choices = {
-        { text = "Something else, Bath'rah.", next = "BACK" },
+        { text = "Can we turn to something else, Bath'rah?", next = "BACK" },
       },
     },
     hello = {
@@ -158,7 +158,7 @@ P:NPC {
         { id = "wl_warm", when = { disposition = { min = 65 } },
           text = "Some nights, yes. I left my people for de wind long ago, and de wind be a fine teacher but a poor friend." },
       },
-      choices = { { text = "Something else, Bath'rah.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Bath'rah.", next = "BACK" } },
     },
 
     spirits = {

@@ -197,7 +197,7 @@ P:NPC {
       lines = {
         { id = "dd_dodds_w2a", text = "Ha, I'll tell them, and they'll do it, and then they'll complain about Hann's prices all night. That's the best sign I know that a man in Duskwood is still alive." },
       },
-      choices = { { text = "Something else, Dodds.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Dodds.", next = "BACK" } },
     },
 
     hello = {

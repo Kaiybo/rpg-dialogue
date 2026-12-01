@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "What else does it notice?", next = "w2read2" },
         { text = "That sounds like guesswork.", next = "w2read2" },
-        { text = "Something else, Canaga.", next = "BACK" },
+        { text = "I have another question for you, Canaga.", next = "BACK" },
       },
     },
     w2read2 = {

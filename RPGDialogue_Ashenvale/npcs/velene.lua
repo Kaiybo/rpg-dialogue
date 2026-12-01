@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Theramore fought beside you at Hyjal.", next = "hu_view2" },
         { text = "You sound like you've thought about this a long time.", next = "hu_view2" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
     },
     hu_view2 = {

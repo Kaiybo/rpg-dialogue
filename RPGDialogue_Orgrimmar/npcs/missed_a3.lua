@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "The centaur raid the caravans that often?", next = "w2stock2" },
         { text = "Bake it yourself, then.", next = "w2stock2" },
-        { text = "Something else, Asoran.", next = "BACK" },
+        { text = "Can we turn to something else, Asoran?", next = "BACK" },
       },
     },
     w2stock2 = {
@@ -115,7 +115,7 @@ P:NPC {
         { id = "f_hunter", when = { class = "HUNTER" }, text = "Hunters forget food for their beasts, and then they wonder why the wolf looks at them sideways. Feed {pet} before you feed yourself, and you will both come home." },
         { id = "f_default", text = "They forget something to light a fire with. They remember the axe and the armor and three kinds of jerky, and then they sit in the dark in the Barrens and eat it cold." },
       },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     neighbours = {
       lines = { { id = "n_default", text = "Magenius sells his reagents under my roof, and the casters who come for him buy bread from me, so we get on. Borstan smokes meat down the way, and on a still day the whole Drag smells of his firepit, which is good for my trade in water." } },
@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "mg_asoran2_l", text = "We do, without ever having agreed to it. A shaman comes to me for an ankh, and Asoran sells him bread on the way out, and a hungry grunt buys bread and sees my flash powder and wonders what it does, which is how half my sales begin." } },
       choices = {
         { text = "And what does flash powder do?", next = "mg_asoran3" },
-        { text = "Something else, Magenius.", next = "BACK" },
+        { text = "Let's speak of something else, Magenius.", next = "BACK" },
       },
     },
     mg_asoran3 = {
@@ -290,7 +290,7 @@ P:NPC {
         { id = "m_mage", when = { class = "MAGE" }, text = "You would know better than I how the old orcs look at you. I say that a rune is a tool and the Horde needs every tool it has, and that our warlocks failed us because of what they bargained with, which is not your art." },
         { id = "m_default", text = "Some of the elders say all such magic led us to the demons, and they will not walk past my pots. I think the fault lay in what was bargained for, and a troll mage with a pouch of my runes has bargained with nobody." },
       },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     buys = {
       lines = { { id = "b_default", text = "The shaman, by weight, because every one of them carries an ankh against the worst day of their life. The mages buy little and often, and they always need it at once, as if a portal were a thing one decided on suddenly." } },
@@ -350,7 +350,7 @@ P:NPC {
       lines = { { id = "bs_hunt2_l", text = "Some mornings, when the smoke is thick and the Drag is loud. But a pit is a good place to grow old, and the meat tastes better when I am not the one who had to drag it home across a mile of red rock." } },
       choices = {
         { text = "That's honest of you.", next = "BACK" },
-        { text = "Something else, Borstan.", next = "BACK" },
+        { text = "I had something else on my mind, Borstan.", next = "BACK" },
       },
     },
     bs_grunts = {
@@ -386,6 +386,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away, I have ears to spare and hands that do not." },
       },
       choices = {
+        { text = "Do you ever feed those who can't pay?", next = "bo_feed" },
         { text = "Let me see what's on the fire.", next = "BUSINESS" },
         { text = "About Thatog's boy and his lunch.", next = "migi", when = { any = { { questActive = TODO_QUEST("Meal Appeal") }, { questActive = TODO_QUEST("Favorite Food") }, { questDone = TODO_QUEST("Favorite Food") } } } },
         { text = "What's your best cut?", next = "best" },
@@ -394,6 +395,54 @@ P:NPC {
         { text = "Do you hunt your own boars?", next = "bs_hunt" },
         { text = "What do the grunts on the wall eat?", next = "bs_grunts" },
         { text = "Keep the fire hot, Borstan.", next = "END" },
+      },
+    },
+    bo_feed = {
+      lines = {
+        { id = "bof_default", narr = "He turns a skewer over the coals and doesn't look up right away.", text = "Every night, after the market closes. The scraps and the ends go to the young ones in the Drag and the old grunts who can't work. I ate camp gruel for nine years, {class}. Nobody in Orgrimmar goes hungry while I have a fire lit." },
+      },
+      choices = {
+        { text = "What was the camp food like?", next = "bo_fe_camp" },
+        { text = "Doesn't it cost you?", next = "bo_fe_cost" },
+        { text = "Good. The strong should feed the weak.", next = "bo_fe_good", fx = { align = { light = 1 } } },
+        { text = "Charity makes people soft. Let them earn it.", next = "bo_fe_earn", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bo_fe_camp = {
+      lines = {
+        { id = "bofc_default", text = "Grey. Grey porridge, grey bread, grey water. The humans fed us enough to keep us breathing and not a mouthful more. The first time I tasted roast kodo after the Warchief freed us, I wept like a whelp. I'm not ashamed of it." },
+      },
+      choices = {
+        { text = "Nor should you be.", next = "BACK", reply = "No. Now, you'll have a skewer, and you'll not argue.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bo_fe_cost = {
+      lines = {
+        { id = "bofco_default", text = "Some silver a week, and the grumbling of my wife, who keeps the purse. But the hunters bring me more meat than I can sell, and meat that rots helps nobody. Call it good business, if it makes you feel better." },
+      },
+      choices = {
+        { text = "I'll call it what it is: kindness.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bo_fe_good = {
+      lines = {
+        { id = "bofg_default", narr = "He grins, tusks gleaming in the firelight.", text = "Ha! That's the Horde I fought to build. Come by after dark some night and help me hand it out. The young ones like a new face." },
+      },
+      choices = {
+        { text = "I might do that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bo_fe_earn = {
+      lines = {
+        { id = "bofe_default", text = "Earn it? With what, the strength they don't have from not eating? A whelp can't hunt on an empty belly. Feed them first, then tell them to work. That's the order of things." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     migi = {
@@ -427,7 +476,7 @@ P:NPC {
     },
     night = {
       lines = { { id = "n_default", text = "A smith does not pull the blade early because the customer is impatient, and I will not either. Zamja up the street says I cook like an orc, and I tell her that is the kindest thing a troll has ever said to me." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     smoke = {
       lines = { { id = "s_default", text = "It does, and I have never paid a copper for a crier because of it. Asoran says it makes his customers thirsty, and the leatherworkers say it covers the smell of their vats, so the whole street comes out ahead." } },
@@ -471,7 +520,7 @@ P:NPC {
       choices = {
         { text = "How many survive the journey?", next = "w2vial2" },
         { text = "You could blow the glass yourself.", next = "w2vial2" },
-        { text = "Something else, Kor'geld.", next = "BACK" },
+        { text = "Let me ask you about something else, Kor'geld.", next = "BACK" },
       },
     },
     w2vial2 = {
@@ -493,7 +542,7 @@ P:NPC {
       lines = { { id = "kg_shelves2_l", text = "With a ladder that Yelmak borrows and never brings back, so most days I climb the shelves like a troll up a palm tree. My father would be ashamed, but my father never sold a vial in his life." } },
       choices = {
         { text = "Then ask Yelmak for the ladder back.", next = "BACK" },
-        { text = "Something else, Kor'geld.", next = "BACK" },
+        { text = "Can we turn to something else, Kor'geld?", next = "BACK" },
       },
     },
     kg_cust = {
@@ -557,7 +606,7 @@ P:NPC {
     },
     hurt = {
       lines = { { id = "hu_default", text = "Not since I began selling the leaded vials for anything that fumes. A young troll lost his eyebrows last season and was proud of it for a week, which tells you what sort of orcs and trolls take up this craft." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     warbelt = {
       lines = { { id = "wb_default", text = "A healing potion, warrior, and a second one behind it, because the first always goes sooner than you planned. Rage will carry you into a fight, but it will not stitch you closed once you are out of it." } },
@@ -608,7 +657,7 @@ P:NPC {
       choices = {
         { text = "Do your hands still shake?", next = "w2dream2" },
         { text = "Godan's right to make you wait.", next = "w2dream2" },
-        { text = "Something else, Jhag.", next = "BACK" },
+        { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
     w2dream2 = {
@@ -630,7 +679,7 @@ P:NPC {
       lines = { { id = "jh_kithas2_l", text = "Fewer than I did, which Godan says is a sign I'm learning. When I began I burned through a copper rod a day, and now it takes a week, and Kithas has started asking if I'm feeling well." } },
       choices = {
         { text = "That's progress you can measure.", next = "BACK" },
-        { text = "Something else, Jhag.", next = "BACK" },
+        { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
     jh_first = {
@@ -701,7 +750,7 @@ P:NPC {
     },
     father = {
       lines = { { id = "f_default", text = "He said nothing for a month. Then I put a rune on his hammer and it has not chipped since, so now he tells the whole Valley of Honor that his son is an enchanter, as if it had been his idea." } },
-      choices = { { text = "Another matter.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK", fx = { affinity = 1 } } },
     },
     godan = {
       lines = { { id = "g_default2", text = "He is patient with my questions and has no patience at all with a crooked rune. He makes me draw each one a hundred times in sand before I am allowed near a weapon, and I am on my fourth rune now." } },
@@ -786,7 +835,7 @@ P:NPC {
       choices = {
         { text = "Do you still check it for tricks?", next = "w2scale2" },
         { text = "So that's why you weigh things twice.", next = "w2scale2" },
-        { text = "Something else, Kithas.", next = "BACK" },
+        { text = "Let's speak of something else, Kithas.", next = "BACK" },
       },
     },
     w2scale2 = {
@@ -829,7 +878,7 @@ P:NPC {
     },
     self = {
       lines = { { id = "s_default", text = "I can draw a rune that holds, and I prefer to count. Somebody in an enchanter's shop has to know what things cost, and it is never the enchanter." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "Let me turn to another matter.", next = "BACK" } },
     },
     jhag = {
       lines = { { id = "j_default", text = "He talks too much and he wastes vellum, and his runes are straighter every week. Do not tell him I said the last part, because he is hard enough to quiet as it is." } },

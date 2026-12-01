@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "d2_default", text = "Good, and you answered without stopping to think, which is how I know you believe it. Fire and earth announce themselves, {class}, but water wins by being needed, and that's a quieter sort of power than most orcs are taught to respect." } },
       choices = {
         { text = "Is that why so few orcs follow it?", next = "dry3" },
-        { text = "Something else, Brine.", next = "BACK" },
+        { text = "Let's speak of something else, Brine.", next = "BACK" },
       },
     },
     dry3 = {
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "il2_default", text = "Both of us, which is why the spirits send the young ones from her shore to my hill and back again. The sea shows you how much water there is, and the dust shows you what it's worth, and you need to know both before the totem means anything." } },
       choices = {
         { text = "I'm a shaman. I'll carry both lessons, Brine.", next = "BACK", reply = "Then carry them carefully, {class}, and don't spill either one.", when = { class = "SHAMAN" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
   },
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "Then you're as guilty as they are.", next = "BACK", reply = "Perhaps I am, and I've seen the reckoning for it more than once, though I'll not tell you how it goes. I find I can live with it, which may be the worst thing about me.", fx = { align = { light = 1 } } },
         { text = "Better a careful warlock than a reckless one.", next = "BACK", reply = "That's my whole defence, and I'm relieved to hear it from someone with the Light on them. I'll sleep a little easier tonight.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, seer.", next = "BACK" },
+        { text = "I have another question for you, seer.", next = "BACK" },
       },
     },
     horde = {
@@ -459,7 +459,7 @@ P:NPC {
     },
     traps = {
       lines = { { id = "t_default", text = "Hares and prairie fowl, and now and then a young strider that should have known better. I can't walk the line with this leg, so whatever's been caught is sitting there for the hyenas unless somebody fetches it in." } },
-      choices = { { text = "Something else, Vrang.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Vrang.", next = "BACK" } },
     },
     tanner = {
       lines = { { id = "ta_default", text = "They go to a tanner I trade with, who cures them and sends me finished leather for my armor work. He's a hermit, and he lives alone on top of the ridge behind my camp, looking out over the Dry Hills." } },
@@ -931,7 +931,7 @@ P:NPC {
     },
     plans = {
       lines = { { id = "p_default", text = "Straight to Sputtervalve in Ratchet, who's with the Tinkers' Union and pays cash on delivery. The Union's wanted a look inside a Venture Company shredder for years, and I'm about to become their favorite person, at very reasonable rates.", fx = { learn = { "steamwheedle" } } } },
-      choices = { { text = "Something else, Wizzlecrank.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Wizzlecrank.", next = "BACK" } },
     },
     built = {
       lines = { { id = "b_default", text = "Company shop, lowest bidder, and you could tell. I rebuilt the pressure valves myself on my own time, which the company called unauthorized modification, and which I called not blowing up." } },

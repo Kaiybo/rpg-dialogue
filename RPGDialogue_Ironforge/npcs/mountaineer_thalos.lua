@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "What happened to that footman?", next = "hu_view2" },
         { text = "Most dwarves I've met aren't so generous.", next = "hu_view2" },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Let's speak of something else, Mountaineer.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "And now you guard the pass the recruits fear.", next = "dw_recruit_now" },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "Let me ask you about something else, Mountaineer.", next = "BACK" },
       },
     },
     dw_recruit_now = {
@@ -208,7 +208,7 @@ P:NPC {
       choices = {
         { text = "I'd be proud to stand that watch.", next = "BACK", reply = "Then ye're halfway tae a mountaineer already. Come back when ye've a scar worth showin', an' I'll put in a word wi' the captain.", fx = { align = { order = 1 } } },
         { text = "I'd rather go where the maps end than guard a gate.", next = "BACK", reply = "Plenty do, an' the League's always glad o' them. Just remember who kept the gate open behind ye when ye come home.", fx = { align = { order = -1 } } },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "I have another question for you, Mountaineer.", next = "BACK" },
       },
     },
   },

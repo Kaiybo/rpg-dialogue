@@ -174,11 +174,11 @@ P:NPC {
     },
     found_kind = {
       lines = { { id = "fk_default", text = "You're a kind liar, and I'll take it gladly. I'll go back down with the next caravan, golems or no golems, because somebody has to keep his notes dry." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     found_true = {
       lines = { { id = "ft_default", text = "Of course he did, the old goat. Well, I'll bring him his brushes and a stern word, and he'll listen to neither, and we'll get on with it." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, then?", next = "BACK" } },
     },
   },
 }
@@ -294,7 +294,7 @@ P:NPC {
     },
     argos_miss = {
       lines = { { id = "am_default", text = "We've lived apart for longer than your grandparents were alive, so I suppose I've had time to get used to it. But his letters smell of chimney smoke and human cooking now, and I find I read them twice." } },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { trait = { kind = 1 } } } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
 
     change = {
@@ -545,7 +545,7 @@ P:NPC {
       lines = { { id = "kcu_d", text = "No, they never did, they only changed their faces. Balthule watches the Dark Strand at the Tower of Althalaxx on the road north, and every time he reports, there are more of them, mortals who want what the Highborne wanted and think they are cleverer than the Highborne were." } },
       choices = {
         { text = "Then they'll end the way the Highborne did.", next = "BACK", reply = "Yes, but they will take a forest with them if we let them. Talk to Balthule.", fx = { learn = { "highborne" } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
     w_hear = {
@@ -564,7 +564,7 @@ P:NPC {
       },
       choices = {
         { text = "Hope is better than a crossed-out name.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let's speak of something else, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -704,7 +704,7 @@ P:NPC {
       },
       choices = {
         { text = "A lamp is a small kindness.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Thamarian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Thamarian.", next = "BACK" },
       },
     },
   },

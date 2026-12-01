@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Your da would be proud of this camp, all the same.", next = "BACK", reply = "Proud? He'd say the forge is crooked, and he'd be right. But it's kind of you to say, kin.", fx = { affinity = 1 } },
-        { text = "Something else, Sigrun.", next = "BACK" },
+        { text = "Let me take this another way, Sigrun.", next = "BACK" },
       },
     },
     hello = {

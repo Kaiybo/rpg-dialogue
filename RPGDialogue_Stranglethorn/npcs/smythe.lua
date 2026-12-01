@@ -130,7 +130,7 @@ P:NPC {
       choices = {
         { text = "Has anyone ever tried to buy your testimony?", next = "work_bribe" },
         { text = "What sort of things do you witness?", next = "work_kinds" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     work_kinds = {
@@ -330,7 +330,7 @@ P:NPC {
       choices = {
         { text = "I take from those who can spare it, never from neighbors.", next = "BACK", reply = "I'll take your word on it, since my word's my trade. Just know that half the landing counts itself your neighbor, so mind whose pocket you call spare.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A purse on a landing is anybody's, neighbor or not.", next = "BACK", reply = "Then I'll keep my purse in my boot while you're here, friend. And if you ever need a witness, I'd rather it wasn't over a theft from me.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Markel.", next = "BACK" },
+        { text = "Let me ask you about something else, Markel.", next = "BACK" },
       },
     },
     xwar = {

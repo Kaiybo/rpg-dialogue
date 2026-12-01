@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "Some old power should stay buried, Ironboot.", next = "BACK", reply = "I've thought the same on a bad night, but a dwarf who leaves a door shut forever never learns why it was locked in the first place.", fx = { align = { order = 1 } } },
         { text = "Dig it all up. Knowledge belongs to the finders.", next = "BACK", reply = "That's the League's own motto near enough, and I'll drink to it, though I'd like tae be the finder who comes home with all his fingers.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xapriest = {
@@ -646,7 +646,7 @@ P:NPC {
       choices = {
         { text = "Every merchant has his price. Yours is only higher.", next = "BACK", reply = "Higher's a nice word for it, pal, and Jabbey'll take it as a compliment, but the shadows still stay outside the stall.", fx = { align = { honor = -1 } } },
         { text = "A man with a line is worth respecting.", next = "BACK", reply = "Jabbey thanks you, friend, and Jabbey's line comes with a price tag like everything else here, but it's one he won't sell.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else, Jabbey.", next = "BACK" },
+        { text = "Can we turn to something else, Jabbey?", next = "BACK" },
       },
     },
     xapriest = {
@@ -818,7 +818,7 @@ P:NPC {
       choices = {
         { text = "Then your squeamishness costs you good customers.", next = "BACK", reply = "Good customers, dearie, are the ones whose cloth doesn't hum, and I'll lose a few sales before I lose a night's sleep.", fx = { align = { light = -1 } } },
         { text = "Sensible. Fel taints whatever it touches, even me.", next = "BACK", reply = "Thank you, sweetie, someone understands, and I'll be keeping a pair of tongs by that shelf from now on.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, please.", next = "BACK" },
+        { text = "I'd like to talk about something else, please.", next = "BACK" },
       },
     },
     xapriest = {

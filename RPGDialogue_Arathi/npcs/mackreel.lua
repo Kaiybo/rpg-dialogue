@@ -123,7 +123,7 @@ P:NPC {
       lines = {
         { id = "sw_default", text = "No' a one, which tells ye somethin' about how sharp my watch was. If ye see Rhag Garmason on the Wetlands side, tell him I'm alive, an' leave the rest out." },
       },
-      choices = { { text = "Something else, Foggy.", next = "BACK", fx = { learn = { "thandol_span" } } } },
+      choices = { { text = "Let's speak of something else, Foggy.", next = "BACK", fx = { learn = { "thandol_span" } } } },
     },
 
     moonshine = {

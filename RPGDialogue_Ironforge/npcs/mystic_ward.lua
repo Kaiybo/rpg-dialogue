@@ -60,7 +60,7 @@ P:NPC {
         { id = "opn_light_r_default", text = "Wise of ye. The priests have been arguin' it for a thousand years an' havenae finished yet." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Let's speak of something else, Father.", next = "BACK" },
       },
     },
     opn_light_r_faith = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "opn_light_r_faith", text = "That's my lean too, though I'll warn ye it makes for a crowded Hall. Come an' help wi' the soup some evenin', an' ye'll see who it shines on." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Let me take this another way, Father.", next = "BACK" },
       },
     },
     opn_light_r_tool = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "opn_light_r_tool", text = "A hammer's a power like any other, too, but a hammer doesnae watch what ye do wi' it. Use the Light well, aye, but don't forget it's lookin' back at ye." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Let me take this another way, Father.", next = "BACK" },
       },
     },
     opn_light_r_doubt = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "opn_light_r_doubt", text = "So have I, {g:lad|lass}, so have I. Doubt's no' the opposite o' faith; it's only faith wi' its eyes open, an' I'd rather that than the other kind." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "I'd like to talk about something else, Father.", next = "BACK" },
       },
     },
     opn_light_r_devotion = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "opn_light_r_devotion", text = "Aye, an' keep feelin' it on the days ye've broken one, for those are the days it matters. Brandur Ironhammer, our paladin trainer, would like ye; he says the same thing louder." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "Let me take this another way, Father.", next = "BACK" },
       },
     },
     opn_light_r_stranger = {
@@ -100,7 +100,7 @@ P:NPC {
         { id = "opn_light_r_stranger", text = "So it was, an' I'll no' quarrel wi' the stone. The Light never claimed tae be the oldest thing under the mountain, only the kindest." },
       },
       choices = {
-        { text = "Something else, Father.", next = "BACK" },
+        { text = "I have another question for you, Father.", next = "BACK" },
       },
     },
     xpt_rohan = {
@@ -257,7 +257,7 @@ P:NPC {
       },
       choices = {
         { text = "The dwarves gave us a home. I wanted to understand why.", next = "BACK", fx = { affinity = 2, standing = { ironforge = 1 } } },
-        { text = "Something else, High Priest.", next = "BACK" },
+        { text = "I'd like to talk about something else, High Priest.", next = "BACK" },
       },
     },
 
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "Lessons that belong to dwarves?", next = "came_ward" },
-        { text = "Something else, High Priest.", next = "BACK" },
+        { text = "Let me take this another way, High Priest.", next = "BACK" },
       },
     },
     came_ward = {
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, High Priest.", next = "BACK" },
+        { text = "Can we turn to something else, High Priest?", next = "BACK" },
       },
     },
     lesson_judge = {
@@ -760,7 +760,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stay humble. The Light is never mine to own.", next = "BACK", reply = "Ye've learned it quicker than most, then. I watched the best paladins in Lordaeron forget it.", fx = { align = { light = 1 } } },
         { text = "A paladin's victories are earned. Some pride is deserved.", next = "BACK", reply = "Earned, aye, but no' owned, an' that's the difference, so mind ye dinnae let the pride grow bigger than the victory.", fx = { align = { light = -1 } } },
-        { text = "Something else, Theodrus.", next = "BACK" },
+        { text = "Let's speak of something else, Theodrus.", next = "BACK" },
       },
     },
     dd_td_deaths = {
@@ -770,7 +770,7 @@ P:NPC {
       choices = {
         { text = "Then I'll find that work and do it well.", next = "BACK", reply = "Good. An' when ye find it, come an' tell me, for I'm curious what the Light wanted.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Or I'm just too stubborn to stay dead.", next = "BACK", reply = "Stubbornness is a dwarf's gift, an' maybe the Light borrows it now an' then. Off wi' ye.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
-        { text = "Something else, Theodrus.", next = "BACK" },
+        { text = "Let me ask you about something else, Theodrus.", next = "BACK" },
       },
     },
     hello = {
@@ -967,7 +967,7 @@ P:NPC {
       choices = {
         { text = "Then I'll remember it. Even a paladin needs help sometimes.", next = "BACK", reply = "That's the wisest thing a paladin's ever said tae me, an' I'll be here whenever ye need tae set somethin' down.", fx = { align = { light = 1 } } },
         { text = "A paladin carries their own burdens. That's part of the oath.", next = "BACK", reply = "It is. But even the oath was never meant tae be carried alone, so mind ye remember my door.", fx = { align = { light = -1 } } },
-        { text = "Something else, Toldren.", next = "BACK" },
+        { text = "Let's speak of something else, Toldren.", next = "BACK" },
       },
     },
     xmage = {
@@ -978,7 +978,7 @@ P:NPC {
       choices = {
         { text = "You're kind, Toldren. I'll rest.", next = "BACK", reply = "I'll hold ye tae that. I've seen too many bright young mages waste away before they've half finished their work.", fx = { align = { light = 1 } } },
         { text = "Rest can wait. The work can't.", next = "BACK", reply = "It can, love, for ye'll do it better rested, an' I'd rather no' be carryin' ye in here on a stretcher next week.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1170,7 +1170,7 @@ P:NPC {
       choices = {
         { text = "Keep them, Braenna. Someone might come asking one day.", next = "BACK", reply = "I will. I've kept them for years already, an' I'll keep them as long as I'm sittin' at this desk.", fx = { align = { light = 1 } } },
         { text = "Burn them. Hope that can't be answered only hurts.", next = "BACK", reply = "Maybe it does, an' I've thought about it, but I couldnae bring myself tae do it, for someone loved every one o' those men.", fx = { align = { light = -1 } } },
-        { text = "Something else, Braenna.", next = "BACK" },
+        { text = "I'd like to talk about something else, Braenna.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1363,7 +1363,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help her. Every patient deserves care, even the noisy ones.", next = "BACK", reply = "Bless ye, for she's been at it all mornin', an' my husband's the noisiest patient in the Hall, I'll warrant.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If he won't lie still, let him heal slowly. He'll learn.", next = "BACK", reply = "Ha, maybe he will, but I doubt it, for he's been noisy since the day I married him, an' I'd no' have him any other way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tiza.", next = "BACK" },
+        { text = "Can we turn to something else, Tiza?", next = "BACK" },
       },
     },
     xmage = {
@@ -1640,7 +1640,7 @@ P:NPC {
       choices = {
         { text = "I'll still fight them fairly, because that's what makes us different.", next = "BACK", reply = "Aye, it does. Bring a few friends, though, for honest an' alone is what got me these stitches.", fx = { align = { honor = 1 } } },
         { text = "Then I'll fight them their way. Honour can wait.", next = "BACK", reply = "Ha, I'll no' tell Tiza ye said that, but I'll admit I lay here last night wishin' I'd thought o' it before they did.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Muiredon.", next = "BACK" },
+        { text = "I'd like to talk about something else, Muiredon.", next = "BACK" },
       },
     },
     xlock = {
@@ -1845,7 +1845,7 @@ P:NPC {
       lines = { { id = "bki_default", text = "Jade's the easy part, because any good vein will give you some, but the bramble is the fun part! Her instructions will have you set totem sticks somewhere the storms come down and wait for lightning to find them, and I'd stand a good long way back, because lightning doesn't always know which stick you meant." } },
       choices = {
         { text = "I'll stand well back, then.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Bink.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bink.", next = "BACK" },
       },
     },
     bk_gnomer = {
@@ -1854,14 +1854,14 @@ P:NPC {
       choices = {
         { text = "I'll be ready when the High Tinker calls for us.", next = "BACK", reply = "So will I, with a bucket of sand and every student I've ever taught. We'll go home properly, together.", fx = { align = { order = 1 } } },
         { text = "Sums won't take it back. We should go now.", next = "BACK", reply = "That's what the young ones always say, and they're the very ones I'd most like to keep alive for the actual day.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bink.", next = "BACK" },
+        { text = "I have another question for you, Bink.", next = "BACK" },
       },
     },
     bk_dwarf = {
       lines = { { id = "bkd_default", text = "Odd? Wonderful, more like! The priests keep asking you to come back to their side of the Hall, I expect, and you keep politely ignoring them, which is exactly the right amount of stubbornness for a mage, and dwarves cast very steadily, I've noticed, as if they're laying bricks." } },
       choices = {
         { text = "Brick by brick, Bink.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Bink.", next = "BACK" },
+        { text = "Can we turn to something else, Bink?", next = "BACK" },
       },
     },
     xdsham = {
@@ -1918,7 +1918,7 @@ P:NPC {
       choices = {
         { text = "Theodrus has a point. Magic without restraint can be dangerous.", next = "BACK", reply = "He does, I suppose, and I'll admit some of my students need restraining, though usually it's from Theodrus's robes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Magic is a tool. Theodrus should leave your students alone.", next = "BACK", reply = "Ha, I'll tell him you said so, but very quietly, because he's been very cross since the last robe incident.", fx = { align = { light = -1 } } },
-        { text = "Something else, Bink.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bink.", next = "BACK" },
       },
     },
     xapala = {
@@ -1927,7 +1927,7 @@ P:NPC {
       choices = {
         { text = "They're very different, Bink. The Light isn't a tool to be squinted at.", next = "BACK", reply = "Oh, I know, and I'd never say so to a paladin's face, but it was very pretty when it went into that hammer.", fx = { align = { order = 1 } } },
         { text = "Maybe they're not so different. Power is power, whoever holds it.", next = "BACK", reply = "That's what I've always thought, but please don't tell the paladin whose hammer I hit, because he's still not speaking to me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bink.", next = "BACK" },
+        { text = "Let's speak of something else, Bink.", next = "BACK" },
       },
     },
     hello = {
@@ -2152,21 +2152,21 @@ P:NPC {
         { text = "Open a portal wherever you like. Precision is for clerks.", next = "BACK", reply = "Precision is for anyone who wishes to arrive with all their limbs, which I gather excludes you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll hold the far end first, always.", next = "BACK", reply = "Good, that's the whole of portal safety in a sentence, and it took me eleven years to write it down.", fx = { align = { order = 1 } } },
         { text = "The people stepping through matter more than the far end.", next = "BACK", reply = "They matter enormously, which is why you must ignore them entirely while you cast. Make peace with that, or stop casting portals.", fx = { align = { order = -1 } } },
-        { text = "Something else, Milstaff.", next = "BACK" },
+        { text = "Let me ask you about something else, Milstaff.", next = "BACK" },
       },
     },
     mi_know = {
       lines = { { id = "mik_default", text = "Intimately, to within a hand's width, which is why we're taught only the capitals: they're charted, anchored and measured by people who were very careful. You can't open a portal to somewhere you've merely visited, however fond you were of the tavern." } },
       choices = {
         { text = "Who measured the capitals?", next = "BACK", reply = "Dalaran's masters, long ago, and then I measured them again myself, because I didn't trust Dalaran's masters." },
-        { text = "Something else, Milstaff.", next = "BACK" },
+        { text = "Let me ask you about something else, Milstaff.", next = "BACK" },
       },
     },
     mi_dwarf = {
       lines = { { id = "mid_default", text = "Because the dwarves who came to the Hall wanted to study rock, not air, and the gnomes had just lost a city and wanted very badly to be able to leave one quickly. I'd be delighted to teach the first dwarf portals, provided you stop tapping the anchoring stones with your knuckles to see if they're sound." } },
       choices = {
         { text = "They are sound. I checked.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Milstaff.", next = "BACK" },
+        { text = "I'd like to talk about something else, Milstaff.", next = "BACK" },
       },
     },
     xdsham = {
@@ -2234,7 +2234,7 @@ P:NPC {
       choices = {
         { text = "Prayer needs humility more than focus. That's the difference.", next = "BACK", reply = "You may have a point. Then again, open a portal badly just once and you'll learn humility very quickly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then prayer and portals are both just disciplines. Neither is holier.", next = "BACK", reply = "I'd agree, though I'll not say so too loudly near the Hall of Mysteries, for the priests have very sharp ears.", fx = { align = { light = -1 } } },
-        { text = "Something else, Milstaff.", next = "BACK" },
+        { text = "I have another question for you, Milstaff.", next = "BACK" },
       },
     },
     xapala = {

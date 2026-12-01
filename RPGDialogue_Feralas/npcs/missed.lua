@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "Did you find Elsa?", next = "w7_tide2" },
         { text = "It's just a bottle.", next = "w7_tide3" },
-        { text = "Something else, Bethan.", next = "BACK" },
+        { text = "Let's speak of something else, Bethan.", next = "BACK" },
       },
     },
     w7_tide2 = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Does it really work?", next = "w7_lure2" },
         { text = "A buckle makes a strange lure.", next = "w7_lure3" },
-        { text = "Something else, Savanne.", next = "BACK" },
+        { text = "Let's speak of something else, Savanne.", next = "BACK" },
       },
     },
     w7_lure2 = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "Why do the blues fade?", next = "w7_dye2" },
         { text = "Dye them green, then.", next = "w7_dye3" },
-        { text = "Something else, Dulciea.", next = "BACK" },
+        { text = "Can we turn to something else, Dulciea?", next = "BACK" },
       },
     },
     w7_dye2 = {
@@ -596,7 +596,7 @@ P:NPC {
       choices = {
         { text = "Has a patrol ever gone without?", next = "w7_never2" },
         { text = "That's a short list.", next = "w7_never3" },
-        { text = "Something else, Faralorn.", next = "BACK" },
+        { text = "Can we turn to something else, Faralorn?", next = "BACK" },
       },
     },
     w7_never2 = {
@@ -770,7 +770,7 @@ P:NPC {
       choices = {
         { text = "Do you lose many vials?", next = "w7_pack2" },
         { text = "Seems excessive.", next = "w7_pack3" },
-        { text = "Something else, Logannas.", next = "BACK" },
+        { text = "I'd like to talk about something else, Logannas.", next = "BACK" },
       },
     },
     w7_pack2 = {
@@ -947,7 +947,7 @@ P:NPC {
       choices = {
         { text = "Why that night?", next = "w7_fav2" },
         { text = "A tart seems a small thing for the fallen.", next = "w7_fav3" },
-        { text = "Something else, Mardrack.", next = "BACK" },
+        { text = "I had something else on my mind, Mardrack.", next = "BACK" },
       },
     },
     w7_fav2 = {
@@ -1122,7 +1122,7 @@ P:NPC {
       choices = {
         { text = "Do any reach him?", next = "w7_quiet2" },
         { text = "Why not just climb up and tell him?", next = "w7_quiet3" },
-        { text = "Something else, Marli.", next = "BACK" },
+        { text = "Let's speak of something else, Marli.", next = "BACK" },
       },
     },
     w7_quiet2 = {
@@ -1296,7 +1296,7 @@ P:NPC {
       choices = {
         { text = "A boot?", next = "w7_food2" },
         { text = "You should keep more stores.", next = "w7_food3" },
-        { text = "Something else, Kalin.", next = "BACK" },
+        { text = "Let's speak of something else, Kalin.", next = "BACK" },
       },
     },
     w7_food2 = {

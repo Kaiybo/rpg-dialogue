@@ -53,19 +53,19 @@ P:NPC {
     },
     op_orcs_r1 = {
       lines = { { id = "opor_r1", text = "Then I lost my lands for something true, and that's a comfort to an old man by a cold river. Eitrigg would have liked you, I think." } },
-      choices = { { text = "Something else, Tirion.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Tirion.", next = "BACK" } },
     },
     op_orcs_r2 = {
       lines = { { id = "opor_r2", text = "Nor should you, and I don't ask you to. I only ask that you judge the one in front of you, and not his father's crimes." } },
-      choices = { { text = "Something else, Tirion.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Tirion.", next = "BACK" } },
     },
     op_orcs_r3 = {
       lines = { { id = "opor_r3", text = "I believe you, and I'm glad to hear it from an orc's own mouth. Tell your Warchief there's an old paladin in the Plaguelands who wishes him well." } },
-      choices = { { text = "Something else, Tirion.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Tirion.", next = "BACK" } },
     },
     op_orcs_r4 = {
       lines = { { id = "opor_r4", text = "So was I, once, and it took a single orc's honour to teach me. Go slowly with it, and don't let anyone tell you the lesson's a betrayal." } },
-      choices = { { text = "Something else, Tirion.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Tirion.", next = "BACK" } },
     },
     xpt_pala = {
       big = true,
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "The Light and the spirits both guard this world, Tirion.", next = "BACK", reply = "I've come to believe that, though it took an orc to teach me. Walk well, shaman.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith is only a weapon, Tirion. Use whichever one cuts.", next = "BACK", reply = "A weapon cuts both ways, friend, and faith used that way cuts the one holding it soonest. I'd be more careful with it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tirion.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tirion.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "The land will heal one day, and I'll hunt clean woods again.", next = "BACK", reply = "I hope you do, and I hope I'm still here to see it. My son and I hunted these woods once, before everything; bring me a stag's tale when they're clean again.", fx = { align = { light = 1 } } },
         { text = "These woods are lost, Tirion. Better to burn them and move on.", next = "BACK", reply = "Burned, perhaps, but not forgotten. I've seen fireweed come up through the ash at Darrowshire, and nobody planted it there.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tirion.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tirion.", next = "BACK" },
       },
     },
     druid_q = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "You chose rightly, Tirion. Honour knows no colours.", next = "BACK", reply = "Thank you. Better men than you have told me otherwise, some of them under oath, and I still believe you're right.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your own people came first. You should have remembered that.", next = "BACK", reply = "My own people came to kill a man who saved my life. I remembered them very well, friend.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tirion.", next = "BACK" },
+        { text = "Let's speak of something else, Tirion.", next = "BACK" },
       },
     },
     hello = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "I'll use it only against the dead. You have my word.", next = "BACK", reply = "Thank you. That's all I'd ask of any soul who walks this road.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My power isn't for your approval, old man.", next = "BACK", reply = "It isn't, and I'd not want it to be. I only hope you aim it well.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tirion.", next = "BACK" },
+        { text = "Let me take this another way, Tirion.", next = "BACK" },
       },
     },
     story = {
@@ -486,7 +486,7 @@ P:NPC {
         { text = "Old hatreds sharpen a ranger. Keep yours.", next = "BACK", reply = "I mean to. I fought the Amani on the borders of Quel'Thalas for most of my life, and dying did nothing to soften that.", fx = { align = { order = -1 } } },
         { text = "I'll be slow too, then. Watch me work.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Did the Banshee Queen fight the Amani as well?", next = "prej_why" },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me ask you about something else, Blightcaller.", next = "BACK" },
       },
     },
     prej_why = {
@@ -494,13 +494,13 @@ P:NPC {
       choices = {
         { text = "She changed. You could follow her in that too.", next = "BACK", reply = "Perhaps I shall, in time. She has been right before when I was certain she was wrong, and she has never once let me forget it.", fx = { align = { light = 1 } } },
         { text = "Some things shouldn't change, even for her.", next = "BACK", reply = "Some things, yes. But I've followed her this far, and I suspect I'll follow her further.", fx = { align = { light = -1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me ask you about something else, Blightcaller.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Then work, and I will watch. That is more than I have offered any troll before you." } },
       choices = {
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me take this another way, Blightcaller.", next = "BACK" },
       },
     },
     op_sylvanas = {
@@ -517,15 +517,15 @@ P:NPC {
     },
     op_sylvanas_r1 = {
       lines = { { id = "opsy_r1", text = "Then you've better sense than most of the living. Serve her well, and you'll find she remembers it longer than any king." } },
-      choices = { { text = "Something else, Blightcaller.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Blightcaller.", next = "BACK" } },
     },
     op_sylvanas_r2 = {
       lines = { { id = "opsy_r2", text = "Everyone knows it, do they? Then everyone can bring their complaints to Marris Stead, and I'll be waiting for them with my bow strung." } },
-      choices = { { text = "Something else, Blightcaller.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Blightcaller.", next = "BACK" } },
     },
     op_sylvanas_r3 = {
       lines = { { id = "opsy_r3", text = "Good. Hold on to that when the living look at you sideways, because she freed every one of us, and they never will." } },
-      choices = { { text = "Something else, Blightcaller.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Blightcaller.", next = "BACK" } },
     },
     xfpala = {
       big = true,
@@ -542,7 +542,7 @@ P:NPC {
       choices = {
         { text = "Then I'll press forward and give them no rest.", next = "BACK", reply = "Good. The Scourge never rests, so neither shall we; rest is for those who have already won.", fx = { align = { order = -1 } } },
         { text = "Without orders an army's only a mob. I'll wait for the plan.", next = "BACK", reply = "Then you'll wait until the Scourge has eaten the plan and the army both. Suit yourself.", fx = { align = { order = 1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me take this another way, Blightcaller.", next = "BACK" },
       },
     },
     druid_q = {
@@ -559,7 +559,7 @@ P:NPC {
       choices = {
         { text = "I'll stand at the line, Blightcaller, where I'm needed.", next = "BACK", reply = "Good. Then you're worth more than your mouth, which is rare among the living.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll stand where I please. Healers don't take orders.", next = "BACK", reply = "Then stand there, and I'll find another healer who will stand where I say. There are always more healers.", fx = { align = { order = -1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Can we turn to something else, Blightcaller?", next = "BACK" },
       },
     },
     xhsham = {
@@ -568,7 +568,7 @@ P:NPC {
       choices = {
         { text = "The land needs healing, Blightcaller, as much as it needs vengeance.", next = "BACK", reply = "Heal it if you can, shaman. I'll be busy with the other.", fx = { align = { light = 1 } } },
         { text = "Vengeance first. The trees can wait a hundred years.", next = "BACK", reply = "Exactly so. I'm glad someone in this Horde understands it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me ask you about something else, Blightcaller.", next = "BACK" },
       },
     },
     hello = {
@@ -674,7 +674,7 @@ P:NPC {
       choices = {
         { text = "Zealots get no fair fight from me.", next = "BACK", reply = "Good. They have never given us one, and I see no reason to start the courtesy now.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll face them openly. Even zealots get that.", next = "BACK", reply = "Brave, and foolish. They won't extend you the same courtesy, and I will not come to collect your body.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "Let me take this another way, Blightcaller.", next = "BACK" },
       },
     },
     xmage = {
@@ -695,7 +695,7 @@ P:NPC {
       choices = {
         { text = "My demons serve me. That will never change.", next = "BACK", reply = "Good, if it's true. I'll be watching for the morning it isn't, and I'll have an arrow ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Chains break. I'll be waiting with a knife when they do.", next = "BACK", reply = "A wise answer, and a rarer one than you'd think. Keep a blade near, and sleep facing the door.", fx = { align = { order = -1 } } },
-        { text = "Something else, Blightcaller.", next = "BACK" },
+        { text = "I'd like to talk about something else, Blightcaller.", next = "BACK" },
       },
     },
     home = {

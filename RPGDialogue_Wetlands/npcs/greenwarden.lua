@@ -77,7 +77,7 @@ P:NPC {
         { id = "opn_marsh_r_default", text = "Then speak for yourself, in time. There is no hurry, for me." },
       },
       choices = {
-        { text = "Something else, Greenwarden.", next = "BACK" },
+        { text = "Let's speak of something else, Greenwarden.", next = "BACK" },
       },
     },
     opn_marsh_r_tame = {
@@ -85,7 +85,7 @@ P:NPC {
         { id = "opn_marsh_r_tame", text = "Then you are honest, at least, and honesty is rarer than barley. The marsh will outlast your farms, small one, as it has outlasted every road before them." },
       },
       choices = {
-        { text = "Something else, Greenwarden.", next = "BACK" },
+        { text = "Let's speak of something else, Greenwarden.", next = "BACK" },
       },
     },
     opn_marsh_r_protect = {
@@ -93,7 +93,7 @@ P:NPC {
         { id = "opn_marsh_r_protect", text = "Here first, and here last. I will remember that you said it, and the reeds will remember too, for they are slower to forget than I am." },
       },
       choices = {
-        { text = "Something else, Greenwarden.", next = "BACK" },
+        { text = "Let me take this another way, Greenwarden.", next = "BACK" },
       },
     },
     opn_marsh_r_balance = {
@@ -101,7 +101,7 @@ P:NPC {
         { id = "opn_marsh_r_balance", text = "That is the oldest bargain there is, and the one your kind forgets first. Remember it when your hunger grows, which it will." },
       },
       choices = {
-        { text = "Something else, Greenwarden.", next = "BACK" },
+        { text = "I'd like to talk about something else, Greenwarden.", next = "BACK" },
       },
     },
     hello = {
@@ -151,7 +151,7 @@ P:NPC {
       lines = {
         { id = "wo_default", text = "Older than the harbour, and older than the dwarven road through the mountains. I remember when the marsh ran unbroken from the sea to the hills, before any of you came with axes." },
       },
-      choices = { { text = "Something else, Rethiel.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Rethiel?", next = "BACK" } },
     },
 
     wounds = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Should the marsh be tamed, for farms and roads?", next = "opn_marsh" },
-        { text = "Something else, Rethiel.", next = "BACK" },
+        { text = "I have another question for you, Rethiel.", next = "BACK" },
       },
     },
 

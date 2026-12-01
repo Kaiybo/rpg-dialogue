@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Did Stormwind help when Gnomeregan fell?", next = "hu_view2" },
         { text = "Surely not every human treats you like a child.", next = "hu_view2" },
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "Let's speak of something else, Tinkmaster.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -121,7 +121,7 @@ P:NPC {
         { id = "opn_goblins_r_default", text = "Well, you'll meet one soon enough, and when you do, count your fingers after the handshake." },
       },
       choices = {
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I had something else on my mind, Tinkmaster.", next = "BACK" },
       },
     },
     opn_goblins_r_distrust = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "opn_goblins_r_distrust", text = "Exactly so! I've said the same to the council for years, and now I can say a well-travelled adventurer agrees with me, which sounds much better in the minutes." },
       },
       choices = {
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "Let's speak of something else, Tinkmaster.", next = "BACK" },
       },
     },
     opn_goblins_r_admire = {
@@ -137,7 +137,7 @@ P:NPC {
         { id = "opn_goblins_r_admire", text = "Permission is what keeps the roof on, my friend! Well, I suppose a goblin's roof comes off rather often, and they seem to like it that way, but I'll not have that talk in my workshop." },
       },
       choices = {
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I had something else on my mind, Tinkmaster.", next = "BACK" },
       },
     },
     opn_goblins_r_useful = {
@@ -145,7 +145,7 @@ P:NPC {
         { id = "opn_goblins_r_useful", text = "Twice? I read them three times and then have a dwarf read them aloud, and I still find a clause about my eyebrows. But yes, I suppose they have their uses." },
       },
       choices = {
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I have another question for you, Tinkmaster.", next = "BACK" },
       },
     },
     opn_goblins_r_contempt = {
@@ -153,7 +153,7 @@ P:NPC {
         { id = "opn_goblins_r_contempt", text = "Ha! That's the spirit, and that's the pledge, and I'll hear no more about Booty Bay's clever little rockets in this room." },
       },
       choices = {
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I have another question for you, Tinkmaster.", next = "BACK" },
       },
     },
     xdsham = {
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "If he can be saved, he should be. That's justice.", next = "BACK", reply = "Oh, I'm so glad you think so, and I'll put it in my petition to the Assembly, with your name at the bottom if you don't mind.", fx = { align = { light = 1 } } },
         { text = "A dangerous machine is a dangerous machine. Shut it down.", next = "BACK", reply = "The Assembly would agree with you, and they're probably right, but I'd still like to try the repair once before anyone pulls the lever.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tinkmaster.", next = "BACK" },
       },
     },
     xrogue = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "Your secrets are safe with me, Tinkmaster.", next = "BACK", reply = "Thank you, I knew I could trust you, and I'll sleep much better tonight, unless I start worrying about something else, which I will.", fx = { align = { honor = 1 } } },
         { text = "Then lock them up better, Tinkmaster.", next = "BACK", reply = "Better? I've already got four locks, two traps and a very suspicious mechanical parrot, but I'll consider a fifth lock on your advice.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xcl_gnome = {
@@ -439,7 +439,7 @@ P:NPC {
         { text = "They've never built anything worth a toolbox.", next = "BACK",
           reply = "Oh, now, that's not fair, either, because they grew a tree the size of a mountain and put a city in it, and I'd give my good spanner to know how. They simply won't tell anyone.",
           fx = { align = { order = -1 }, opinion = { night_elves = "backward" } } },
-        { text = "Something else, Tinkmaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tinkmaster.", next = "BACK" },
       },
     },
     ne_balance = {
@@ -630,7 +630,7 @@ P:NPC {
       choices = {
         { text = "Then I'll lead the team. The engineers will come home.", next = "BACK", reply = "Oh, would you? That's wonderful, and I'll tell the engineers, and they'll follow you very closely, perhaps a little too closely.", fx = { align = { honor = 1 } } },
         { text = "Engineers should learn to fight. A paladin can't babysit everyone.", next = "BACK", reply = "They should, and some of them are trying, but most of them still hold their swords like soldering irons, so I'd rather not risk it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Castpipe.", next = "BACK" },
+        { text = "I had something else on my mind, Castpipe.", next = "BACK" },
       },
     },
     hello = {
@@ -836,7 +836,7 @@ P:NPC {
       choices = {
         { text = "Do human smiths ever learn from you?", next = "hu_view2" },
         { text = "Maybe they just don't trust gadgets.", next = "hu_view2" },
-        { text = "Something else, Klockmort.", next = "BACK" },
+        { text = "I had something else on my mind, Klockmort.", next = "BACK" },
       },
     },
     hu_view2 = {

@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "I'll root them out of the cellars, face to face.", next = "BACK", reply = "Then go, and may Elune guide your blade in the dark. Mind the stairs in the cellars; they were old even when I was alive.", fx = { align = { honor = 1 } } },
         { text = "I'll pick them off from the pillars as they dig.", next = "BACK", reply = "Wise, hunter, for they fight poorly at a distance. Pick them off, and leave the pillars standing.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xmage = {
@@ -160,7 +160,7 @@ P:NPC {
         { id = "city_default", text = "It was, and the Queen herself had a hand in it. She sent her favoured servants to these twin towns by the lake, Bashal'Aran and Ameth'Aran, and I walked between them as freely as you walk now. Now it is broken stones and old moonlight, and I am all that is left of it." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     seal = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "What happened to the titan carving?", next = "hu_view2" },
         { text = "That sounds more like bad luck than bad people.", next = "hu_view2" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me take this another way, Prospector.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -414,7 +414,7 @@ P:NPC {
       choices = {
         { text = "Your finds are safe. I respect the League's work.", next = "BACK", reply = "Thank ye, {g:lad|lass}, and the League thanks ye too. Just keep it away from my fossils.", fx = { align = { order = 1 } } },
         { text = "If it eats your bones, you'll dig up more.", next = "BACK", reply = "That's no' funny, and I'll thank ye tae keep it on a short leash. Some o' these bones are irreplaceable.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -525,7 +525,7 @@ P:NPC {
         { text = "History belongs to everyone, not just whoever's lived longest.", next = "BACK",
           reply = "That's what I keep tellin' them, an' they keep givin' me that long, slow look. Still, it's grand tae hear it said by somebody who isnae me.",
           fx = { align = { order = -1 }, opinion = { night_elves = "secretive" } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Can we turn to something else, Prospector?", next = "BACK" },
       },
     },
     ne_why = {
@@ -671,7 +671,7 @@ P:NPC {
       choices = {
         { text = "I'll seek a cure for them, not a quick death.", next = "BACK", reply = "The grove will remember that, hunter, and so shall I. Tharnariun by the shore has been searching for one; go and lend him your eyes.", fx = { align = { light = 1 } } },
         { text = "A quick death is the only mercy left them.", next = "BACK", reply = "It may be so, and that is the sorrow of this season. If it must be done, then be swift and gentle about it.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -765,7 +765,7 @@ P:NPC {
         { text = "Whose sword was it?", next = "glaive_kronn" },
         { text = "What is the cult digging for?", next = "glaive_cult" },
         { text = "What would you have done about them?", next = "glaive2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     glaive_kronn = {
@@ -777,7 +777,7 @@ P:NPC {
       choices = {
         { text = "How did one giant kill it?", next = "glaive_kronn2" },
         { text = "What is the cult digging for?", next = "glaive_cult" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     glaive_kronn2 = {
@@ -796,7 +796,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you have done about them?", next = "glaive2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     glaive2 = {
@@ -813,7 +813,7 @@ P:NPC {
         { id = "grove_default", text = "Old friends, who sleep more than they speak, as I will someday. We remember the forest as it was before the Sundering, and we keep that memory so the young trees have something to grow toward." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     time = {
@@ -1101,7 +1101,7 @@ P:NPC {
       choices = {
         { text = "My companion and I will keep watch over you.", next = "BACK", reply = "Thank you, and your companion too, for beasts seem to sense when I drift off. I will feel much safer for both of you.", fx = { align = { honor = 1 } } },
         { text = "Sleep on the road and you take your chances.", next = "BACK", reply = "I do take my chances, and I have lost a few of them already. Company is a great deal better than luck.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1151,7 +1151,7 @@ P:NPC {
       choices = {
         { text = "Of course. Your rest matters more than its comfort.", next = "BACK", reply = "That is very kind of you, and kinder than I expected. The Dream will be gentler without that shadow in it.", fx = { align = { light = 1 } } },
         { text = "It goes where I go. You'll have to dream around it.", next = "BACK", reply = "Then I will try, but the shadow follows me down into it every time. Please, at least walk a little ahead.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1192,7 +1192,7 @@ P:NPC {
       choices = {
         { text = "The long sleep was noble. I'd take it on.", next = "BACK", reply = "Then tie a bell to your ankle first, as Liladris once tied one to mine. It helped, a little.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
         { text = "Druids should wake and stay woken.", next = "BACK", reply = "Spoken like Liladris, and she's usually right, which is very annoying to someone as drowsy as I am.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
-        { text = "Something else, Kerlonian.", next = "BACK" },
+        { text = "Let me ask you about something else, Kerlonian.", next = "BACK" },
       },
     },
     sleep = {

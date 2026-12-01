@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "The locks, Olivia. I'll keep my box quiet.", next = "BACK", reply = "Thank you. The locks thank you too, I'm sure.", fx = { align = { order = 1 } } },
         { text = "Mine stays warm. That's all you need to know.", next = "BACK", reply = "That's quite enough, thank you. I'll not ask.", fx = { align = { order = -1 } } },
-        { text = "Something else, Olivia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Olivia.", next = "BACK" },
       },
     },
     xdruid = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "Then I'll treat those boxes with respect, Newton.", next = "BACK", reply = "Thank you. They're the last of Dalaran in this city, some of them.", fx = { align = { light = 1 } } },
         { text = "Dalaran's gone. Those things should be studied, not mourned.", next = "BACK", reply = "Perhaps, but not by me. The owners might come back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Newton.", next = "BACK" },
+        { text = "I have another question for you, Newton.", next = "BACK" },
       },
     },
     xdruid = {
@@ -418,7 +418,7 @@ P:NPC {
       choices = {
         { text = "I'll leave your counter as it is, John.", next = "BACK", reply = "Thank you! It's very well polished, I'll have you know.", fx = { align = { order = 1 } } },
         { text = "Sand would be an improvement, John.", next = "BACK", reply = "Ha! You're probably right. I'll ask the next mage to sweep it.", fx = { align = { order = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "I'd like to talk about something else, John.", next = "BACK" },
       },
     },
     xdruid = {
@@ -603,7 +603,7 @@ P:NPC {
       choices = {
         { text = "Fair dealing it is, Chilton. My goods are clean.", next = "BACK", reply = "Splendid! Clean goods sell fastest, my friend.", fx = { align = { honor = 1 } } },
         { text = "Your list is long, Chilton, but never complete.", next = "BACK", reply = "It's never complete, but it's very thorough. Try me.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Chilton.", next = "BACK" },
+        { text = "I'd like to talk about something else, Chilton.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1114,7 +1114,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep paying on time, Jaxon.", next = "BACK", reply = "Thank you, love. Chilton will be relieved.", fx = { align = { honor = 1 } } },
         { text = "Perhaps I'll argue the fee this time.", next = "BACK", reply = "Argue away, love, but the fee's the fee. Chilton will faint.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jaxon.", next = "BACK" },
+        { text = "I had something else on my mind, Jaxon.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1294,7 +1294,7 @@ P:NPC {
       choices = {
         { text = "Ink and law, then. I'll sign it properly.", next = "BACK", reply = "Splendid. Ink and law will serve you well.", fx = { align = { order = 1 } } },
         { text = "An enchanted charter would keep out traitors, Aldwin.", next = "BACK", reply = "Perhaps, but the crown doesn't recognise enchanted ink. Ink and law it is.", fx = { align = { order = -1 } } },
-        { text = "Something else, Aldwin.", next = "BACK" },
+        { text = "Let me take this another way, Aldwin.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1658,7 +1658,7 @@ P:NPC {
       choices = {
         { text = "It'll wait by the door, Marda.", next = "BACK", reply = "Thank you. Gunther's hammer is still a little bent.", fx = { align = { order = 1 } } },
         { text = "Let Gunther throw. My companion dodges better than customers.", next = "BACK", reply = "Ha! Maybe so, but I'll be the one writing the apologies again. Door, please.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marda.", next = "BACK" },
+        { text = "Let me ask you about something else, Marda.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1844,7 +1844,7 @@ P:NPC {
       choices = {
         { text = "Crystal, then, and for honest purposes.", next = "BACK", reply = "Crystal it is, and I'll not ask. Honest purposes sound lovely.", fx = { align = { honor = 1 } } },
         { text = "I'll take the crystal, and the purpose is mine.", next = "BACK", reply = "Then the crystal's yours, and the purpose too. I'll not ask.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Keldric.", next = "BACK" },
+        { text = "Let me ask you about something else, Keldric.", next = "BACK" },
       },
     },
     xdruid = {

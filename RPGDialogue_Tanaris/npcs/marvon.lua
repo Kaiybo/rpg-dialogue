@@ -104,7 +104,7 @@ P:NPC {
       choices = {
         { text = "Knowledge first. The money will follow.", next = "BACK", reply = "Spoken like somebody who's never had to pay a zeppelin mechanic, friend, but I like the optimism, and I'll put it on my tab.", fx = { align = { order = 1 } } },
         { text = "Sell it now, while it's still a mystery.", next = "BACK", reply = "Ooh, you've got the instinct, pal, because a mystery fetches more than an answer ever does, right up until somebody else figures it out first.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marvon.", next = "BACK" },
+        { text = "Can we turn to something else, Marvon?", next = "BACK" },
       },
     },
     temple = {

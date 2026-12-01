@@ -87,7 +87,7 @@ P:NPC {
     },
     lesson_two = {
       lines = { { id = "l2_default", text = "Never take everything. A man who's lost his whole purse calls the watch, but a man who's lost three coins thinks he miscounted, and a rogue who understands that eats every night." } },
-      choices = { { text = "Something else, Miles.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Miles.", next = "BACK" } },
     },
     bess = {
       lines = { { id = "be_default", text = "Bess Gale, the best pair of hands in Merchants' Row, and the only partner who never once shorted me on a split. She could lift a ring off a dancing man and put it back before the song ended, just to prove she could." } },

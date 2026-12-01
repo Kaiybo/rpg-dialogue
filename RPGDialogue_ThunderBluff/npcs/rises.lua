@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Frightening the dead?", next = "ne_zamah_dead" },
         { text = "Why would the Society want moonwell water?", next = "ne_zamah_why" },
-        { text = "Something else, Zamah.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zamah.", next = "BACK" },
       },
     },
     ne_zamah_dead = {
@@ -232,7 +232,7 @@ P:NPC {
         { text = "Then the elves are no better than the Scarlet Crusade.", next = "BACK",
           reply = "Kinder words than I'd have chosen, but yes, a torch is a torch whether a zealot lights it or a moon priestess. The Society keeps a list of such people, and the kaldorei are on it, somewhere below the Crusade and above the gnolls.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { night_elves = "hate" } } },
-        { text = "Something else, Zamah.", next = "BACK" },
+        { text = "Can we turn to something else, Zamah?", next = "BACK" },
       },
     },
     ne_zamah_why = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Hamuul would never let you near a moonwell.", next = "BACK",
           reply = "Hamuul would never let me near his teapot, my dear, so I don't take it personally. One day the Circle will want something from the Society, and on that day I'll name my price in water." },
-        { text = "Something else, Zamah.", next = "BACK" },
+        { text = "Let me take this another way, Zamah.", next = "BACK" },
       },
     },
     dd_fang = {
@@ -252,7 +252,7 @@ P:NPC {
       choices = {
         { text = "Some things are better left dead, Zamah.", next = "BACK", reply = "Spoken like someone with a pulse. I'll note it in my journal, under opinions of the living, which is a very long page.", fx = { align = { light = 1 } } },
         { text = "Next time I'll bring you what's left of them.", next = "BACK", reply = "How refreshingly practical of you. A jar of cavern water and a scrap of robe would do, and please don't tell the druids on Elder Rise.", fx = { align = { light = -1 } } },
-        { text = "Something else, Zamah.", next = "BACK" },
+        { text = "Let me ask you about something else, Zamah.", next = "BACK" },
       },
     },
     why = {

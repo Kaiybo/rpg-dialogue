@@ -70,6 +70,7 @@ P:NPC {
         { id = "h_again3", text = "Anything more? Do say, before I forget what I was doing, which happens more than I'd like." },
       },
       choices = {
+        { text = "Does the library keep anything on Medivh?", next = "mz_medivh" },
         { text = "Tell me about the library.", next = "library" },
         { text = "What's this about Khadgar's essays?", next = "essays" },
         { text = "Who is Dellis?", next = "dellis" },
@@ -86,6 +87,54 @@ P:NPC {
     },
 
     -- The library
+    mz_medivh = {
+      lines = {
+        { id = "mzm_default", narr = "He glances toward the locked case behind his desk before he answers, which is answer enough.", text = "A little. Letters to King Llane, a few household ledgers from Karazhan, and a book of star charts no one has been able to read. The Magus was the greatest mind this kingdom ever produced, and he opened the door for the Horde. We keep it all, and we keep it locked." },
+      },
+      choices = {
+        { text = "Why keep it at all?", next = "mz_me_why" },
+        { text = "What's in the letters?", next = "mz_me_letters" },
+        { text = "Some knowledge should be burned, not studied.", next = "mz_me_burn", fx = { align = { order = 1 } } },
+        { text = "Lock nothing away. Scholars should judge for themselves.", next = "mz_me_open", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mz_me_why = {
+      lines = {
+        { id = "mzmw_default", text = "Because a kingdom that forgets how it nearly died will find a way to do it again. And because young Khadgar was his apprentice, and he would never forgive me if I let a page of it go to the fire." },
+      },
+      choices = {
+        { text = "That's a good reason.", next = "BACK", reply = "One of the few I have. Mind you, the case stays locked.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mz_me_letters = {
+      lines = {
+        { id = "mzml_default", text = "Ordinary things, mostly, which is what makes them so terrible to read. Advice on the harvest. Jokes about the court. And then, in the last of them, a hand that does not look quite like his own. I read those once and have not opened them since." },
+      },
+      choices = {
+        { text = "I understand.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mz_me_burn = {
+      lines = {
+        { id = "mzmb_default", text = "There are days I agree with you. But a burned book cannot warn anyone. I would rather keep the poison and label it clearly than pretend it was never brewed." },
+      },
+      choices = {
+        { text = "Fair. Label it well, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mz_me_open = {
+      lines = {
+        { id = "mzmo_default", narr = "He takes off his spectacles and polishes them slowly.", text = "That is what the Magus believed, too, about his own studies. Judge for yourself, he said. I think we have all seen how that ended. The case stays locked." },
+      },
+      choices = {
+        { text = "Point taken.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     library = {
       lines = {
         { id = "l_default", text = "The Academy's collection, or what the Second War and three fires left of it, which fills four rooms and ought to fill twelve. Histories, treatises, a good many letters from Dalaran, and some volumes I'm not permitted to tell you about, which I've now told you about." },

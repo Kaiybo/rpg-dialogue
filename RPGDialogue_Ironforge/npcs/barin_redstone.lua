@@ -343,7 +343,7 @@ P:NPC {
         { id = "dwoo_default", text = "Now there's a dwarf talkin' sense, an' I wish ye'd say it in the Senate where the King's men could hear it. I'll no' close the gates on anybody, mind, but I'd see every bar o' Ironforge silver weighed twice before it goes out them." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let's speak of something else, Senator.", next = "BACK" },
       },
     },
     dw_owed_ledger = {
@@ -351,7 +351,7 @@ P:NPC {
         { id = "dwol_default", text = "Every ally keeps a ledger, {g:lad|lass}; the honest ones just admit it. But I'll grant ye this much: when the Horde was at our gates, it was human banners came up the road, an' I've no' forgotten that either, whatever the King thinks o' me." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "I have another question for you, Senator.", next = "BACK" },
       },
     },
     dw_owed_who = {
@@ -359,7 +359,7 @@ P:NPC {
         { id = "dwow_default", text = "The Dark Iron owe us the most an' will pay the least, an' the Wildhammer owe us an apology they'll never make. Stormwind I'll forgive, for they're payin' in their own blood now, wi' a boy on the throne an' bandits in Westfall." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK", fx = { learn = { "dark_iron" } } },
+        { text = "I had something else on my mind, Senator.", next = "BACK", fx = { learn = { "dark_iron" } } },
       },
     },
     hu_allies = {
@@ -369,7 +369,7 @@ P:NPC {
       choices = {
         { text = "Stormwind will answer if Ironforge calls. I'll see to it.", next = "BACK", reply = "Big words for one human, but I've known big words tae turn out true. I'll remember ye said them, an' so will the minutes o' the Senate.", fx = { align = { honor = 1 } } },
         { text = "Stormwind has its own troubles. Ironforge can manage.", next = "BACK", reply = "Aye, it can, an' it will, an' it'll remember who said so. That's no' a threat, mind, only a senator's memory.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let's speak of something else, Senator.", next = "BACK" },
       },
     },
   },

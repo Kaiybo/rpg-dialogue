@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "lo2_default", text = "That's the usual answer, and it's the wrong lesson to take from it. Every demon is testing you all the time, and the day you stop noticing is the day the test ends, one way or the other." } },
       choices = {
         { text = "Then set me the next test.", next = "felhunter" },
-        { text = "Something else, Strahad.", next = "BACK" },
+        { text = "I have another question for you, Strahad.", next = "BACK" },
       },
     },
     felhunter = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Chasing pirates. They owed me, and they paid.", next = "BACK", reply = "Ha! Then the swim was worth it, I suppose. Have a seat, and the next round costs you full price as usual.", fx = { align = { light = -1 } } },
         { text = "Careless. I'll respect the water next time.", next = "BACK", reply = "Smart talk, and rare in this town. The sea doesn't care how tough you are, so be smart and live to pay your tab.", fx = { align = { light = 1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wiley.", next = "BACK" },
       },
     },
     xalt_wiley = {
@@ -262,7 +262,7 @@ P:NPC {
       choices = {
         { text = "Ratchet's peace is worth keeping. Good for you, Wiley.", next = "BACK", reply = "That's the idea, pal, and it pays better than you'd think. Peace is just a room with a sticky window that both sides can rent.", fx = { align = { order = 1 } } },
         { text = "That's not peace. That's goblins too greedy to pick a side.", next = "BACK", reply = "Greedy's a strong word, friend, I'd call it well-diversified. Besides, the day we pick a side is the day half my rooms go empty.", fx = { align = { order = -1 } } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Let's speak of something else, Wiley.", next = "BACK" },
       },
     },
     hello = {
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "Sailors, mostly, and caravan drivers in from the Crossroads, and now and then a Theramore captain who sits by one door and an orc who sits by the other. I keep 'em fed and I keep 'em apart, and the tips are terrible from both sides." } },
       choices = {
         { text = "That sounds like a crowd that comes to blows.", next = "guests2" },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Let me take this another way, Wiley.", next = "BACK" },
       },
     },
     guests2 = {
@@ -321,13 +321,13 @@ P:NPC {
     },
     boat = {
       lines = { { id = "bo_default", text = "Safe enough, chum, as long as the Southsea aren't feeling ambitious, and the crew drinks here, so I'd hear about it first. The passage is free, but the seasickness is all yours, and Mebok sells a tonic for that, more or less." } },
-      choices = { { text = "Something else, Wiley.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Wiley.", next = "BACK" } },
     },
     stew = {
       lines = { { id = "st_default", text = "Fish, mostly, from Kilxx on the dock, and whatever plainstrider the caravans haul down from the Crossroads, and a few things I don't name because naming 'em hurts sales. It's hot, it's filling, and nobody's died of it since the spring, pal." } },
       choices = {
         { text = "What happened in the spring?", next = "stew_spring" },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "Can we turn to something else, Wiley?", next = "BACK" },
       },
     },
     stew_spring = {
@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Because their silver's as round as yours, pal, and because Theramore's just across the water and the Horde and Jaina's people aren't at each other's throats right now. If that changes, I'll move the sailors to the cellar, but until then everybody drinks." } },
       choices = {
         { text = "Fair enough. Peace is good for business.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Wiley.", next = "BACK" },
+        { text = "I had something else on my mind, Wiley.", next = "BACK" },
       },
     },
   },
@@ -453,7 +453,7 @@ P:NPC {
     },
     vault2 = {
       lines = { { id = "va2_default", text = "Then somebody very sorry gets a visit from people who don't work at the bank, and the gold comes back with interest, and nobody tries it twice. I've worked this desk eleven years and I've seen it happen exactly once." } },
-      choices = { { text = "Something else, Fuzruckle.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Fuzruckle.", next = "BACK" } },
     },
     both = {
       big = true,
@@ -600,7 +600,7 @@ P:NPC {
       choices = {
         { text = "Selling a dead man's armor is little better than grave robbing.", next = "BACK", reply = "Grave robbing's a free business, pal, and I pay full rate for every piece. The widows get coin for the burial, the fighters get armor that fits, and the dead don't file complaints.", fx = { align = { honor = 1 } } },
         { text = "Dead men don't need mail. Good salvage.", next = "BACK", reply = "That's how I see it, friend, though I don't say it near the families. Good mail's good mail, and it'd be a waste to sink it twice.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Grazlix.", next = "BACK" },
+        { text = "Let me take this another way, Grazlix.", next = "BACK" },
       },
     },
     sells = {
@@ -623,7 +623,7 @@ P:NPC {
     },
     spear_scar = {
       lines = { { id = "sc_default", text = "Because a customer came back from Razorfen with one still stuck in his shoulder, and he asked for a refund, pal, and I pulled it out with pliers instead. He paid me for the surgery, and I gave him a discount on the pauldron, so we both went home happy." } },
-      choices = { { text = "Something else, Grazlix.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Grazlix.", next = "BACK" } },
     },
     booty = {
       lines = { { id = "bo_default", fx = { learn = { "booty_bay" } }, text = "Booty Bay, pal, down in Stranglethorn, where the Bloodsail pirates and the Baron's men fight over the harbor and an armorer never runs out of customers. I hammered dents for six years under Baron Revilgaz's flag, and every one of 'em was in somebody I'd met." } },
@@ -733,7 +733,7 @@ P:NPC {
       choices = {
         { text = "Take his coin and then sell him out? That's crooked.", next = "BACK", reply = "Crooked? Pal, that's two separate transactions, each one honest on its own terms. He got good rope, the bruisers got a pirate, and I got paid twice, so everybody's happy.", fx = { align = { honor = 1 } } },
         { text = "Smart. You got his coin and the bruisers got him.", next = "BACK", reply = "Now you're thinkin' like a merchant, pal. I'd hire you for the counter, except you'd want a cut, and I've seen how fast you are with numbers.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Jazzik.", next = "BACK" },
+        { text = "I have another question for you, Jazzik.", next = "BACK" },
       },
     },
     forget = {
@@ -863,7 +863,7 @@ P:NPC {
     },
     deep = {
       lines = { { id = "de_default", text = "Far enough that the Ratchet lamps look like candles and the Southsea lookouts can see you plain, so I stay where I can swim home. A smart fisherman knows his limit, pal, and mine's exactly one cousin's boat." } },
-      choices = { { text = "Something else, Kilxx.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Kilxx.", next = "BACK" } },
     },
     pirates = {
       big = true,
@@ -909,7 +909,7 @@ P:NPC {
     },
     southsea_camps = {
       lines = { { id = "sc_default", text = "Just south past the point, where the wrecks wash up, chum, and they live in the wrecks and drink whatever floats ashore. Bring friends if you go, and don't eat anything they're cooking, because I've seen what they catch." } },
-      choices = { { text = "Something else, Kilxx.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Kilxx.", next = "BACK" } },
     },
     teach = {
       lines = { { id = "te_default", text = "Sure thing, pal: fish the morning tide off the end of the pier, where the fresh water from the oasis streams comes out, and keep your line short when you see a shadow bigger than the fish. Out here the shadow's always a croc, and the croc's always hungry." } },
@@ -1015,7 +1015,7 @@ P:NPC {
       choices = {
         { text = "Maybe it should be your business. That's tauren land.", next = "BACK", reply = "Tauren land, sure, and the tauren can file a complaint with the Bael'dun, not with me. I just keep the powder dry, sweetheart, and the conscience on a different shelf.", fx = { align = { honor = 1 } } },
         { text = "You sell, they dig. Nobody's fault.", next = "BACK", reply = "Exactly, sweetheart, it's a long chain and I'm just one link at the friendly end. Nobody gets blamed for selling the shovel, so why should I get blamed for the boom?", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Liv.", next = "BACK" },
+        { text = "I have another question for you, Liv.", next = "BACK" },
       },
     },
     gnome = {
@@ -1056,7 +1056,7 @@ P:NPC {
     },
     workshop_sell = {
       lines = { { id = "ws_default", text = "I sell in the day and build at night, sweetheart, out back where the bruisers can't hear. One of these days I'll have something worth patenting, and then this shop gets a sign with my name on it in letters a foot high." } },
-      choices = { { text = "Something else, Liv.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Liv.", next = "BACK" } },
     },
     powder = {
       lines = { { id = "po_default", text = "Coarse for mining and fine for your gadgets, sweetheart, and the fine stuff's ground in Booty Bay by somebody who still has all ten fingers, which tells you the quality. Keep it dry, keep it out of the sun, and keep it away from that gnome you're probably working with." } },

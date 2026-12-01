@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "I'll thin the wolves along the road.", next = "BACK", reply = "Good, and I'll write it down. The kodos will be grateful, and so will I.", fx = { align = { order = 1 } } },
         { text = "The wolves were here first. Your wagons can manage.", next = "BACK", reply = "Maybe they were, but the wagons are here now. I'll find someone else.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xhcast = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does it all go?", next = "lumber2" },
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     lumber2 = {

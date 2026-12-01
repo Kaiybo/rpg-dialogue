@@ -109,7 +109,7 @@ P:NPC {
       choices = {
         { text = "I'll have a word. Cheating buyers is theft with a smile.", next = "BACK", reply = "Would you? Oh, that would be marvellous, and if he argues, ask him to light a match near his own flux, because I already know how that ends.", fx = { align = { order = 1 } } },
         { text = "Let the market punish him. Buyers should test their own parts.", next = "BACK", reply = "That's what the guards said, more or less, and in the meantime the market punishes my customers' eyebrows, which seems a very slow kind of justice.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gearcutter.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gearcutter.", next = "BACK" },
       },
     },
     xmage = {
@@ -310,7 +310,7 @@ P:NPC {
       choices = {
         { text = "A living charger is a companion. Nothing should replace that.", next = "BACK", reply = "That's a lovely way to see it, and I'll keep the living chargers well in mind, though I may put a little spring in the saddle for comfort.", fx = { align = { order = 1 } } },
         { text = "A machine that never tires would serve better. Build it.", next = "BACK", reply = "I will, I will, and you'll be the first to ride it, though I'd advise against taking it into battle until it stops hopping sideways.", fx = { align = { order = -1 } } },
-        { text = "Something else, Springspindle.", next = "BACK" },
+        { text = "I have another question for you, Springspindle.", next = "BACK" },
       },
     },
     xrogue = {
@@ -537,7 +537,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it by the door.", next = "BACK", reply = "Thank you, and I'll keep the cider well away from it, because the last little horror that wandered in here drank half a shelf and started singing.", fx = { align = { order = 1 } } },
         { text = "It'll touch what it likes. Fair warning.", next = "BACK", reply = "Fair warning taken, and I'll move the mixed drinks out of reach, because I'd rather lose a potion than explain to a customer what happened to their cider.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hello = {

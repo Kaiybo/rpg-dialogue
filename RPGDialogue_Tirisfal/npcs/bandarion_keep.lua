@@ -156,7 +156,7 @@ P:NPC {
       lines = {
         { id = "sn_default", text = "That's between me and the Dark Lady, {class}. Ask me something I can answer without sounding like a traitor or a fool." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
 
     tarnished = {
@@ -1724,7 +1724,7 @@ P:NPC {
       },
       choices = {
         { text = "The twig again.", next = "BACK", reply = "I'll never live it down. I'd say I'll never die of it either, but that's already happened." },
-        { text = "Something else, Billmuth.", next = "BACK" },
+        { text = "I had something else on my mind, Billmuth.", next = "BACK" },
       },
     },
     d2_pal = {

@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my flame well away from your fire, Grimbooze.", next = "BACK", reply = "A guest with some manners, now that's a fine sight, and my still and my fire both thank ye tonight!", fx = { align = { honor = 1 } } },
         { text = "Your loss. It would brew twice as fast.", next = "BACK", reply = "Twice as fast and twice as foul, and it'd make a ghoul howl, so I'll take my slow fire and leave yours to the owl.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grimbooze.", next = "BACK" },
+        { text = "I had something else on my mind, Grimbooze.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "I'll drink one cup and keep my head clear.", next = "BACK", reply = "A sensible sip from a sensible sort, and ye'll walk down the hill without falling short!", fx = { align = { order = 1 } } },
         { text = "Pour me a barrel, and a song to go with it.", next = "BACK", reply = "A barrel and song, now ye're speaking my tongue, though I'll warn ye the last one who tried it was young, and is likely still sleeping it off where he's flung!", fx = { align = { order = -1 } } },
-        { text = "Something else, Grimbooze.", next = "BACK" },
+        { text = "Let's speak of something else, Grimbooze.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Honest work deserves a blessing. May your still be blessed, Grimbooze.", next = "BACK", reply = "Ye've blessed it, and blessed it, and now it'll shine, though I'll taste it to check that it's still mostly mine!", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your still's no business of any god's. Brew on.", next = "BACK", reply = "Now there's a creed that a brewer can toast, for the barley's my god and the still is my host!", fx = { align = { light = -1 } } },
-        { text = "Something else, Grimbooze.", next = "BACK" },
+        { text = "Let me ask you about something else, Grimbooze.", next = "BACK" },
       },
     },
     xapala = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Then turn them away. Coin from thieves is stolen twice.", next = "BACK", reply = "Ye're right as the rain that we never get here, but turning a Defias away costs me dear, and I've only one beard and I'd like it to stay near.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Coin is coin, Grimbooze. Sell to anyone who pays.", next = "BACK", reply = "Coin's coin, ye say, and ye say it with cheer, but I'd still rather none of my coin smelled of fear!", fx = { align = { honor = -1 } } },
-        { text = "Something else, brewer.", next = "BACK" },
+        { text = "Let me ask you about something else, brewer.", next = "BACK" },
       },
     },
     xdruid = {
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave the sea to its own pace.", next = "BACK", reply = "That's a fisherman's answer, and a rare one from your sort. The tide will thank you, slow as it is.", fx = { align = { order = 1 } } },
         { text = "Waiting is for people without spells.", next = "BACK", reply = "Maybe so, but the fish don't care much for spells. They come when they come.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kriggon.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kriggon.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk the shore for you myself.", next = "BACK", reply = "You'd do that? Then I'll fish easier, at least for a while. The lighthouse could use the company too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fishermen chose the shore. They can guard it themselves.", next = "BACK", reply = "We did, and we do, mostly with oars. But it'd be nice to have a hand, now and again.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kriggon.", next = "BACK" },
+        { text = "Let's speak of something else, Kriggon.", next = "BACK" },
       },
     },
     xdruid = {

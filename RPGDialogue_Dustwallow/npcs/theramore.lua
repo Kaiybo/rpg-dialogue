@@ -60,7 +60,7 @@ P:NPC {
         { id = "op_orcs_r1", text = "I think so too, and it helps more than you'd guess to hear it from someone else. Theramore is built on that chance." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     op_orcs_r2 = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "op_orcs_r2", text = "My father believed that, and it cost him his life and nearly cost us Kalimdor. I hope you'll find it harder to believe as you travel further." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     op_orcs_r3 = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "op_orcs_r3", text = "That's all I ask of anyone, on either side of the line. It's slower than hating them all, but it's honest." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let's speak of something else, my lady.", next = "BACK" },
       },
     },
     op_orcs_r4 = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "op_orcs_r4", text = "Then help them keep it, please. Every orc who keeps faith at Brackenwall makes my arguments in Stormwind easier." },
       },
       choices = {
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me take this another way, my lady.", next = "BACK" },
       },
     },
     xpt_jaina = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "That's worth carrying, my lady.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
     hu_jai_x = {
@@ -214,7 +214,7 @@ P:NPC {
       choices = {
         { text = "Your people seem to have more wars than most.", next = "BACK",
           reply = "We do, and we start most of them ourselves, which is why I'm so stubborn about this peace. Somebody has to break the habit." },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me ask you about something else, my lady.", next = "BACK" },
       },
     },
     hello = {
@@ -340,7 +340,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Some wouldn't, and some of ours wouldn't either. That's exactly why the rest of us have to try." } },
       choices = {
         { text = "Somebody must want it broken.", next = "peace_breakers", fx = { trait = { curious = 1 } } },
-        { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
+        { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { affinity = 1, trait = { skeptical = 1 } } },
       },
     },
     peace_breakers = {
@@ -492,7 +492,7 @@ P:NPC {
       choices = {
         { text = "I can keep my sword sheathed when peace asks it.", next = "BACK", reply = "Then you're exactly what Captain Vimes needs. Speak to him, and tell him I sent you.", fx = { affinity = 2, align = { order = 1 }, standing = { theramore = 1 } } },
         { text = "If the Horde comes armed, I'll draw first.", next = "BACK", reply = "Then you'll start a war I spent years ending. I need soldiers who can wait, and I hope you'll learn to be one.", fx = { affinity = -2, align = { order = -1 } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
     x_warlock = {
@@ -579,7 +579,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why not send Durotar grain?", next = "jd_thrall3" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
     jd_thrall3 = {
@@ -599,7 +599,7 @@ P:NPC {
       choices = {
         { text = "Who slows it, then?", next = "jd_sw2" },
         { text = "Bolvar's a good man. That counts for something.", next = "BACK", fx = { affinity = 1, opinion = { bolvar = "trusted" } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     jd_sw2 = {
@@ -619,7 +619,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you win him over to the peace?", next = "jd_magni2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     jd_magni2 = {
@@ -638,7 +638,7 @@ P:NPC {
       },
       choices = {
         { text = "Darnassus keeps to itself these days.", next = "jd_tyrande2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me ask you about something else, my lady.", next = "BACK" },
       },
     },
     jd_tyrande2 = {
@@ -670,7 +670,7 @@ P:NPC {
       },
       choices = {
         { text = "A prophet? Who was he?", next = "lordaeron_prophet" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Let me take this another way, my lady.", next = "BACK" },
       },
     },
     jd_strat_true = {
@@ -719,7 +719,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find Captain Vimes, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
 
@@ -752,7 +752,7 @@ P:NPC {
       choices = {
         { text = "My masters say you left Dalaran too young.", next = "jd_mq2" },
         { text = "I learned more from their mistakes than their lectures.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "I had something else on my mind, my lady.", next = "BACK" },
       },
     },
     jd_mq2 = {
@@ -966,13 +966,13 @@ P:NPC {
     },
     tv_lady2 = {
       lines = { { id = "tvl2_default", text = "Stratholme, and Dalaran after Archimonde, and a prince she'd once been fond of leading the dead. A woman who has seen those doesn't think peace is naive, only expensive." } },
-      choices = { { text = "Something else, Archmage.", next = "BACK", fx = { learn = { "jaina" } } } },
+      choices = { { text = "Let me ask you about something else, Archmage.", next = "BACK", fx = { learn = { "jaina" } } } },
     },
     tv_tabetha = {
       lines = { { id = "tvt_default", text = "I trust her magic absolutely and her opinions not at all, which is exactly how she likes it. She sends the Lady's students home with wands and a great many rude remarks about Theramore's committees, and I've stopped forwarding the remarks." } },
       choices = {
         { text = "She called you a committee, didn't she?", next = "BACK", reply = "Twice, and once to my face, and I've forgiven her for the second." },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
     tv_portal = {
@@ -981,14 +981,14 @@ P:NPC {
       choices = {
         { text = "Then the anchor's hers to keep, and rightly so.", next = "BACK", reply = "Thank you. A city whose door only one person can open is a city that's hard to take by surprise.", fx = { align = { order = 1 } } },
         { text = "A city with one door is a city in danger.", next = "BACK", reply = "That's precisely what I tell the Lady whenever I ask, and she smiles at me, which I find very irritating.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
     },
     tv_human = {
       lines = { { id = "tvh_default", text = "Then you'll find us smaller and wetter and far less fond of ceremony than the Sanctum, and you'll be the better mage for it within a month. The last mage Stormwind sent us stopped wearing the hat in a week, and I count that as her education beginning." } },
       choices = {
         { text = "I'll leave the hat at home.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     op_kirin_tor = {
@@ -1088,7 +1088,7 @@ P:NPC {
       choices = {
         { text = "I'd never steal them. Some things matter more than gold.", next = "BACK", reply = "I'm glad to hear it, and I'll believe you, mostly. I'll still count them after you've gone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If they're that valuable, someone will try. Lock them tighter.", next = "BACK", reply = "They are, and I have, and I'll lock them tighter still now you've said it. Thank you, I think.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me take this another way, Archmage.", next = "BACK" },
       },
     },
     xlock = {
@@ -1109,7 +1109,7 @@ P:NPC {
       choices = {
         { text = "Without the Light, magic forgets mercy. We keep you honest.", next = "BACK", reply = "Perhaps you do, and I'd be the first to admit we need it. Mercy is not something the arcane remembers on its own.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. The arcane needs no blessing from me.", next = "BACK", reply = "It doesn't, but a little blessing never hurt. The Lady would like us all to get along, and so would I.", fx = { align = { light = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
     xapala = {
@@ -1249,7 +1249,7 @@ P:NPC {
       },
       choices = {
         { text = "Elune favors a patient gardener.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
   },
@@ -1387,7 +1387,7 @@ P:NPC {
       choices = {
         { text = "I'll follow the evidence wherever it leads, Captain.", next = "BACK", reply = "Good, then you're the one I need. Bring me what you find, and I'll do the rest.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sometimes you have to bend the rules to catch a liar.", next = "BACK", reply = "Sometimes, maybe, but not in my city and not on my watch. Find the liar the honest way, or don't find him at all.", fx = { align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },
     xmage = {
@@ -1460,7 +1460,7 @@ P:NPC {
         { text = "They wanted to be left alone. Let them have it.", next = "BACK",
           reply = "That's the Darnassus view too, near enough, so you'd get on with their envoys. I'd only point out that the Horde doesn't leave anyone alone for long.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "mixed" } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     vi_xnelf = {
@@ -1522,7 +1522,7 @@ P:NPC {
         { id = "huvif_default", text = "It might, when I've seen it with my own eyes. Until then you're a human off the boat, and I've learned to be careful with those." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },
     hello = {
@@ -1585,7 +1585,7 @@ P:NPC {
       choices = {
         { text = "Make an example of him. The others must see it.", next = "BACK", reply = "The Lady won't have it done in the square, and I think she's right, though I wanted it too. The Guard knows, believe me; they know.", fx = { align = { light = -1 } } },
         { text = "Pay your soldiers better and watch them closer.", next = "BACK", reply = "I've been telling the Lady's purser the same for a year. Perhaps with a traitor in the cells he'll finally listen.", fx = { align = { light = 1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },
     why = {
@@ -1607,7 +1607,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Maybe, and then I'll say so, and I'll hang whoever did it whatever colour he wears. But I'll have proof first; that's the difference between a guard and a mob." } },
       choices = {
         { text = "What do you make of the Horde yourself?", next = "op_horde" },
-        { text = "Fair.", next = "BACK", reply = "Good. Proof first, then justice.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's fair.", next = "BACK", reply = "Good. Proof first, then justice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Proof takes too long, so hang the likely ones.", next = "BACK", reply = "That's how a mob thinks, and I'll not run my city like one. Proof, or nothing.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
@@ -1745,7 +1745,7 @@ P:NPC {
       choices = {
         { text = "Good. Mages should answer to their own kind.", next = "BACK", reply = "That's the Lady's view too, and it suits me well enough. Less paperwork for me.", fx = { align = { order = -1 } } },
         { text = "Everyone should be on the record, mages included.", next = "BACK", reply = "I'd agree, and I've asked, but the Lady says no. I keep what I can, and leave the rest.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Adjutant.", next = "BACK" },
+        { text = "Let me take this another way, Adjutant.", next = "BACK" },
       },
     },
     xlock = {
@@ -1996,7 +1996,7 @@ P:NPC {
       choices = {
         { text = "A good innkeeper keeps her guests' secrets. I'd do the same.", next = "BACK", reply = "That's the secret to the trade, love. A closed mouth keeps the ale flowing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets are worth something. You could sell them.", next = "BACK", reply = "I could, and I'd lose every guest I have in a week. Besides, most of what I hear is who's sweet on whom, and nobody pays for that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Janene.", next = "BACK" },
+        { text = "Let me ask you about something else, Janene.", next = "BACK" },
       },
     },
     xmage = {
@@ -2077,7 +2077,7 @@ P:NPC {
       choices = {
         { text = "A traitor in the Guard. Theramore should be stricter.", next = "BACK", reply = "Captain Vimes would agree with you, and he's been checking every soldier's boots since. I hope it doesn't turn the barracks sour.", fx = { align = { order = 1 } } },
         { text = "One rotten guard doesn't make the rest suspects.", next = "BACK", reply = "That's kindly said, and I'll tell the lads who drink here. Most of them are as shaken by it as anyone.", fx = { align = { order = -1 } } },
-        { text = "Something else, Janene.", next = "BACK" },
+        { text = "I'd like to talk about something else, Janene.", next = "BACK" },
       },
     },
     talk = {

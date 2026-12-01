@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Why not take her out again?", next = "w7_boat2" },
         { text = "Sell her. She only keeps the wound open.", next = "w7_boat3" },
-        { text = "Something else, Drulzegar.", next = "BACK" },
+        { text = "I had something else on my mind, Drulzegar.", next = "BACK" },
       },
     },
     w7_boat2 = {
@@ -249,7 +249,7 @@ P:NPC {
       choices = {
         { text = "Burned it to ash and scattered it at sea.", next = "BACK", reply = "Ha, that's the troll way, and maybe the best. Fire and salt water, and nothing comes back from that.", fx = { align = { order = -1 } } },
         { text = "Done as Taiga says. The elders know best.", next = "BACK", reply = "Spoken with respect, and Taiga would like to hear it. He is wiser than all of us put together.", fx = { align = { order = 1 } } },
-        { text = "Something else, Sikewa.", next = "BACK" },
+        { text = "I have another question for you, Sikewa.", next = "BACK" },
       },
     },
     hello = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "Whose letter was it?", next = "w7_left2" },
         { text = "You should sell the lot to Tukk.", next = "w7_left3" },
-        { text = "Something else, Sikewa.", next = "BACK" },
+        { text = "Can we turn to something else, Sikewa?", next = "BACK" },
       },
     },
     w7_left2 = {
@@ -326,7 +326,7 @@ P:NPC {
       choices = {
         { text = "What do they say about Maraudon?", next = "travel_maraudon" },
         { text = "Nobody comes here for the scenery.", next = "BACK", reply = "Not twice, no. But they come back for the stew, and I'll take that." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     travel_maraudon = {
@@ -467,7 +467,7 @@ P:NPC {
       choices = {
         { text = "How do you know when one is coming?", next = "w7_storm2" },
         { text = "A rider who can't read the sky shouldn't fly.", next = "w7_storm3" },
-        { text = "Something else, Thalon.", next = "BACK" },
+        { text = "I have another question for you, Thalon.", next = "BACK" },
       },
     },
     w7_storm2 = {

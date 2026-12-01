@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Markus has the right idea.", next = "BACK", fx = { affinity = 1 } },
         { text = "What else grows on the farm?", next = "d6_market3" },
-        { text = "Something else, Clara.", next = "BACK" },
+        { text = "Let's speak of something else, Clara.", next = "BACK" },
       },
     },
     d6_westfall = {

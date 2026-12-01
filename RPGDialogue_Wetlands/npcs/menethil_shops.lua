@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "I'll respect your birds, Shellei. No tricks aboard.", next = "BACK", reply = "Then they'll carry you gladly, and I'll sleep easier. A gryphon that trusts its rider will bring you home through any storm off the bay.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your birds will have to get used to me.", next = "BACK", reply = "They'll get used to you about as fast as I would to a hot coal in my bed, which is to say never. Keep your company well away, or walk to Thelsamar.", fx = { align = { order = -1 } } },
-        { text = "Something else, Shellei.", next = "BACK" },
+        { text = "Let me take this another way, Shellei.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Then I'll see to the wounded before they fly.", next = "BACK", reply = "Bless you for that, for the lads come down from Algaz in a bad way. I've had one faint clean off a bird over Loch Modan, and we never found his boots.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The strong should fly first. The wounded slow them.", next = "BACK", reply = "A wounded rider is exactly who needs a bird most, since he can't walk the road. My gryphons slow for no one, but they carry everyone.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shellei.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shellei.", next = "BACK" },
       },
     },
     xapala = {
@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "If the birds are threatened, I'll set down and fight.", next = "BACK", reply = "Then you'd lose your bird and your fare both, though I'll grant the thought is a brave one. Leave the orcs to the garrison and trust the gryphon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then I'll fly high and leave the orcs alone.", next = "BACK", reply = "That's what the birds do on their own, and they're wiser than most riders. They know exactly how far a Dragonmaw spear can fly.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Shellei.", next = "BACK" },
+        { text = "I have another question for you, Shellei.", next = "BACK" },
       },
     },
     xdruid = {
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "Good advice. I'll keep my kit in order, Murndan.", next = "BACK", reply = "Good, for a fouled wand in a fight's no' a thing I'd wish on anyone. Keep it wrapped an' dry, an' it'll see ye home.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My fire dries anything I carry. Damp's no matter.", next = "BACK", reply = "Does it now? Then ye'll be the first in Menethil wi' dry socks, an' I'd like tae know yer secret. Keep that fire away from my powder, mind.", fx = { align = { order = -1 } } },
-        { text = "Something else, Murndan.", next = "BACK" },
+        { text = "Let me ask you about something else, Murndan.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go up and help Brother Glorin.", next = "BACK", reply = "Bless ye, for he's run off his feet, an' the lads need more than one priest. Tell him Murndan sent ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better guns would mean fewer holes, Murndan.", next = "BACK", reply = "Better guns, aye, an' better sense, an' maybe better luck. But a hole's a hole, an' even my best rifle cannae stitch one.", fx = { align = { light = -1 } } },
-        { text = "Something else, Murndan.", next = "BACK" },
+        { text = "I had something else on my mind, Murndan.", next = "BACK" },
       },
     },
     xapala = {
@@ -301,7 +301,7 @@ P:NPC {
       choices = {
         { text = "The Captain should order daily drill, then.", next = "BACK", reply = "He should, an' I've told him, but he's got more worries than rusty barrels. If ye've his ear, tell him again from me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Soldiers fight with what they have. Let them be.", next = "BACK", reply = "Aye, they do, an' they fight well wi' it. I just wish they'd clean what they've got afore it fails them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Murndan.", next = "BACK" },
+        { text = "Let me take this another way, Murndan.", next = "BACK" },
       },
     },
     xdruid = {
@@ -432,7 +432,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my work outside the walls, Neal.", next = "BACK", reply = "Thank you, truly, for the last fellow set the curtains alight. My insurance man won't come back to Menethil at all now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Where I work is my own business.", next = "BACK", reply = "It is, until it's my curtains on fire. Do as you like outside, but inside this shop I'll ask you to behave.", fx = { align = { order = -1 } } },
-        { text = "Something else, Neal.", next = "BACK" },
+        { text = "I have another question for you, Neal.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -483,7 +483,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help Glorin hand them out.", next = "BACK", reply = "He'd be glad of the help, and so would the wounded. Tell him I'll send another crate when the ship comes in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Linen's scarce. Sell it to the highest bidder, Neal.", next = "BACK", reply = "Highest bidder? With men bleeding at Algaz? I'll sell to the chapel at cost, and you can call me a poor merchant if you like.", fx = { align = { light = -1 } } },
-        { text = "Something else, Neal.", next = "BACK" },
+        { text = "I have another question for you, Neal.", next = "BACK" },
       },
     },
     xapala = {
@@ -492,7 +492,7 @@ P:NPC {
       choices = {
         { text = "I'll carry the next cart north myself.", next = "BACK", reply = "Would you? Then you'd be braver than any carter I know, and I'd see you got the best oxen I can find.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Send nothing north until the road is safe.", next = "BACK", reply = "That's what I've been doing, and the shelves are full while the dwarves go without. It's not right, but neither is losing another cart.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Neal.", next = "BACK" },
+        { text = "Let me ask you about something else, Neal.", next = "BACK" },
       },
     },
     xdruid = {
@@ -623,7 +623,7 @@ P:NPC {
       choices = {
         { text = "Then our business stays quiet, Samor.", next = "BACK", reply = "Quiet is my favourite kind of business, friend. Come up the stairs whenever you like, and leave your company at the bottom.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I don't share a trade with poisoners, Samor.", next = "BACK", reply = "Then you'll be lonely, for half your sort in Menethil buy my wares. Go on, then, and judge me from the bottom of the stairs.", fx = { align = { order = 1 } } },
-        { text = "Something else, Samor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Samor.", next = "BACK" },
       },
     },
     xmage = {
@@ -632,7 +632,7 @@ P:NPC {
       choices = {
         { text = "I'd learn your trade only to stop it.", next = "BACK", reply = "Then you'd learn it well, I'm sure, and still never stop it. Every lord in Lordaeron kept a taster, and every one of them had a reason.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fire or poison, a death is a death.", next = "BACK", reply = "My thoughts exactly, though most of your kind aren't honest enough to say it. You and I should talk more often.", fx = { align = { light = -1 } } },
-        { text = "Something else, Samor.", next = "BACK" },
+        { text = "I had something else on my mind, Samor.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -662,7 +662,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep an eye on who buys from you.", next = "BACK", reply = "Do, by all means, and you'll find a great many of them wear the garrison's colours. I've nothing to hide from the Light.", fx = { align = { light = 1 } } },
         { text = "A trader isn't to blame for his buyers.", next = "BACK", reply = "At last, someone who understands commerce. I sell, they buy, and what happens next is between them and the Light.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Samor.", next = "BACK" },
+        { text = "I have another question for you, Samor.", next = "BACK" },
       },
     },
     xapala = {
@@ -671,7 +671,7 @@ P:NPC {
       choices = {
         { text = "The law is the law. I'll tell Captain Stoutfist.", next = "BACK", reply = "Do, and I'll wave to you from the window when the scouts come up to buy again. The Captain knows exactly what I sell.", fx = { align = { order = 1 } } },
         { text = "Menethil needs its shadows. I'll keep quiet.", next = "BACK", reply = "You've a wiser head than most of your order, I'll say that. The harbour sleeps better than it knows because of what goes on up these stairs.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Samor.", next = "BACK" },
+        { text = "Let's speak of something else, Samor.", next = "BACK" },
       },
     },
     xdruid = {

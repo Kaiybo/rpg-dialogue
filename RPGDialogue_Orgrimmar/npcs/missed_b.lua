@@ -33,7 +33,7 @@ P:NPC {
       choices = {
         { text = "Do you sell them on?", next = "w2elf2" },
         { text = "Stripping the dead seems a poor trade.", next = "w2elf2" },
-        { text = "Something else, Morgum.", next = "BACK" },
+        { text = "I have another question for you, Morgum.", next = "BACK" },
       },
     },
     w2elf2 = {
@@ -199,7 +199,7 @@ P:NPC {
       choices = {
         { text = "Do you dye the cloth yourself?", next = "w2dye2" },
         { text = "I'd never have guessed robes came in so many colours.", next = "w2dye2" },
-        { text = "Something else, Ollanus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ollanus.", next = "BACK" },
       },
     },
     w2dye2 = {
@@ -354,7 +354,7 @@ P:NPC {
       choices = {
         { text = "So you charge more for what they made?", next = "w2maker2" },
         { text = "Your own edge? Show me.", next = "w2maker2" },
-        { text = "Something else, Urtharo.", next = "BACK" },
+        { text = "Let me take this another way, Urtharo.", next = "BACK" },
       },
     },
     w2maker2 = {
@@ -475,7 +475,7 @@ P:NPC {
       choices = {
         { text = "Where does all that salt come from?", next = "w2salt2" },
         { text = "It sounds like a great deal of salt.", next = "w2salt2" },
-        { text = "Something else, Tamar.", next = "BACK" },
+        { text = "I had something else on my mind, Tamar.", next = "BACK" },
       },
     },
     w2salt2 = {
@@ -631,7 +631,7 @@ P:NPC {
       choices = {
         { text = "Does Yelmak know about the rat?", next = "w2away2" },
         { text = "You should be more careful.", next = "w2away2" },
-        { text = "Something else, Whuut.", next = "BACK" },
+        { text = "Can we turn to something else, Whuut?", next = "BACK" },
       },
     },
     w2away2 = {
@@ -746,7 +746,7 @@ P:NPC {
       choices = {
         { text = "Why keep a plant that won't bloom?", next = "w2fav2" },
         { text = "One bud seems worth the wait.", next = "w2fav2" },
-        { text = "Something else, Zeal'aya.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zeal'aya.", next = "BACK" },
       },
     },
     w2fav2 = {
@@ -768,7 +768,7 @@ P:NPC {
       lines = { { id = "za_jandi2_l", text = "Nobody, because we both stop when de tea is ready. Jandi brews it from silverleaf and a little mageroyal, and it be de best thing in dis whole city, mon, though she won't sell it." } },
       choices = {
         { text = "Perhaps she'll share a cup one day.", next = "BACK" },
-        { text = "Something else, Zeal'aya.", next = "BACK" },
+        { text = "Let's speak of something else, Zeal'aya.", next = "BACK" },
       },
     },
     za_buy = {
@@ -883,7 +883,7 @@ P:NPC {
       choices = {
         { text = "And by Tamaro's tally?", next = "w2win2" },
         { text = "Four hundred wins seems a lot of shouting.", next = "w2win2" },
-        { text = "Something else, Sarlek.", next = "BACK" },
+        { text = "I had something else on my mind, Sarlek.", next = "BACK" },
       },
     },
     w2win2 = {
@@ -1055,7 +1055,7 @@ P:NPC {
       choices = {
         { text = "You let him cheat?", next = "w2game2" },
         { text = "Half an hour of quiet is worth a few losses.", next = "w2game2" },
-        { text = "Something else, Tamaro.", next = "BACK" },
+        { text = "I have another question for you, Tamaro.", next = "BACK" },
       },
     },
     w2game2 = {
@@ -1224,7 +1224,7 @@ P:NPC {
       choices = {
         { text = "Do you ever let yourself win?", next = "w2play2" },
         { text = "That sounds like hard work.", next = "w2play2" },
-        { text = "Something else, Tosamina.", next = "BACK" },
+        { text = "I had something else on my mind, Tosamina.", next = "BACK" },
       },
     },
     w2play2 = {

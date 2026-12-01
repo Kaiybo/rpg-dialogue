@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "A smith who wastes nothing.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Felder.", next = "BACK" },
+        { text = "Let me ask you about something else, Felder.", next = "BACK" },
       },
     },
     fs_breaks = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Angle it. I'll remember that.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     blackrock = {
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "Ash and smoke for every meal.", next = "BACK" },
-        { text = "Something else, Gruna.", next = "BACK" },
+        { text = "Let's speak of something else, Gruna.", next = "BACK" },
       },
     },
     gu_came = {
@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "More than orcs? That's worrying.", next = "BACK", fx = { learn = { "blackrock_spire" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     blackrock = {

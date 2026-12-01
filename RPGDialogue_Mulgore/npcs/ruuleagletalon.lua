@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "How did you survive?", next = "w7_scar2" },
         { text = "You should have watched the sky.", next = "w7_scar3" },
-        { text = "Something else, Ruul.", next = "BACK" },
+        { text = "Let's speak of something else, Ruul.", next = "BACK" },
       },
     },
     w7_scar2 = {
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "tactics_patience_d", text = "Good, for patience is the whole of it, in harpies and in everything else. A warrior who strikes at every shadow will tire before the real enemy comes, and the real enemy always comes last." } },
       choices = {
         { text = "I'll remember that beyond Mulgore.", next = "BACK", reply = "Do. My brother says I repeat it too often, but it has never once been wrong." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     pet_harpy = {
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "h2_default", text = "They nest on the cliffs where the mountains meet the plains, and they swoop on herders and travelers alike. They're quick, they come from above, and they fight in flocks, which is everything the world beyond Mulgore will throw at you." } },
       choices = {
         { text = "So they're practice.", next = "practice" },
-        { text = "Something else, Ruul.", next = "BACK" },
+        { text = "Let me take this another way, Ruul.", next = "BACK" },
       },
     },
     practice = {

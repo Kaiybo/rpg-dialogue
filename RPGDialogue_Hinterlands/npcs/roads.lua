@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "Then they had no right to cage you.", next = "BACK", reply = "Ya, dat be what Rin'ji keep sayin', mon! Finally somebody listen.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A spy in someone's woods earns a cage.", next = "BACK", reply = "A spy, mon? Rin'ji be just walkin', very quiet. But a cage be a cage, and Rin'ji still want out.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Can we turn to something else, Rin'ji?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -53,7 +53,7 @@ P:NPC {
       choices = {
         { text = "We leave when the guard changes. No brawling.", next = "BACK", reply = "Ya, quiet, mon, dat be Rin'ji's favourite plan. De elves never notice till de cage be empty.", fx = { align = { order = 1 } } },
         { text = "Forget the plan. We break out and fight our way clear.", next = "BACK", reply = "Ha! Dat be loud, mon, and loud get arrows. But Rin'ji run fast when he need to.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "I have another question for you, Rin'ji.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "The Light is mercy. I'll get you out, Rin'ji.", next = "BACK", reply = "De Light and de loa agree for once, mon. Rin'ji be very grateful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A caged troll is a troll who can't hurt anyone.", next = "BACK", reply = "Rin'ji can't hurt nobody anyway, mon, he only walk and look. But you got a cold heart, ya?", fx = { align = { light = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Let me take this another way, Rin'ji.", next = "BACK" },
       },
     },
     xrogue = {
@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Dusk, then. I'll get you out clean.", next = "BACK", reply = "Dusk, ya, and quiet as an owl, mon. Rin'ji be ready.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll get you out, but not by sneaking. I'll face them.", next = "BACK", reply = "Face dem? Ha, de elves will love dat, mon. Rin'ji will be runnin' while you be talkin'.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Let's speak of something else, Rin'ji.", next = "BACK" },
       },
     },
     xpriest = {
@@ -92,7 +92,7 @@ P:NPC {
       choices = {
         { text = "Someone answered. I'll get you out of there.", next = "BACK", reply = "Ya, somebody did, mon, and dat be de loa's joke workin' in Rin'ji's favour for once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Nobody sent me, Rin'ji. You're on your own.", next = "BACK", reply = "Ah, cold, mon, cold. Den maybe Rin'ji's secret stay in Rin'ji's head, ya?", fx = { align = { light = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Can we turn to something else, Rin'ji?", next = "BACK" },
       },
     },
     xhsham = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "The spirits will guard you home, Rin'ji.", next = "BACK", reply = "Ya, dat be all Rin'ji ask for, mon. De spirits and a fast pair of legs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the spirits. I'll just cut the elves down.", next = "BACK", reply = "Dat be one way, mon, but de elves got many arrows. Rin'ji hope your blade be faster.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Let's speak of something else, Rin'ji.", next = "BACK" },
       },
     },
     xmage = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I'll undo the ward carefully. No alarms, Rin'ji.", next = "BACK", reply = "Ya, careful be good, mon. Rin'ji don't want to hear dat ward sing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll just blast it open. Let them come.", next = "BACK", reply = "Den Rin'ji start runnin' early, mon, before de elves arrive. You have fun.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "I have another question for you, Rin'ji.", next = "BACK" },
       },
     },
     xlock = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help the right trolls. You're free, Rin'ji.", next = "BACK", reply = "Ya, de right trolls, mon, and Rin'ji be one of dem. De Vilebranch can rot.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "One troll's much like another. Your secret had better be good.", next = "BACK", reply = "Rin'ji's secret be very good, mon, and Rin'ji be very different from de Vilebranch. You see.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rin'ji.", next = "BACK" },
+        { text = "Let's speak of something else, Rin'ji.", next = "BACK" },
       },
     },
     hello = {

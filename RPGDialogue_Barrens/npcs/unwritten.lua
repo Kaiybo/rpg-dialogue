@@ -320,6 +320,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, but look busy while you do." },
       },
       choices = {
+        { text = "What's the hardest part of living a lie?", next = "fz_lie" },
         { text = "You're no Venture Company man.", next = "cover" },
         { text = "What does the Company do at this tower?", next = "tower" },
         { text = "A Dark Iron working for goblins?", next = "darkiron" },
@@ -328,6 +329,54 @@ P:NPC {
         { text = "What would happen if you were found out?", next = "yfound" },
         { text = "You must be a Shadowforge exile, then?", next = "yexile", when = { race = "Dwarf" } },
         { text = "I'll move along.", next = "END" },
+      },
+    },
+    fz_lie = {
+      lines = {
+        { id = "fzl_default", narr = "He cracks the whip at nothing, loud enough to carry, and speaks under the sound.", text = "The whip. I have to use it, or they'd know. Every crack lands on some poor fool who signed a Company contract because he was hungry. I tell myself the Horde will free them, when this is done. Most nights I believe it." },
+      },
+      choices = {
+        { text = "How long have you been undercover?", next = "fz_li_long" },
+        { text = "Do the miners know?", next = "fz_li_know" },
+        { text = "A lie in service of the Horde is no dishonor.", next = "fz_li_service", fx = { align = { honor = -1 } } },
+        { text = "Every lie costs something. Don't let it cost you yourself.", next = "fz_li_cost", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fz_li_long = {
+      lines = {
+        { id = "fzll_default", text = "Long enough that I answer to the Company name faster than my own. Long enough that the foreman trusts me with the keys. That's the danger, you see. The better the lie fits, the harder it is to take off." },
+      },
+      choices = {
+        { text = "Then let's finish this, and soon.", next = "BACK", reply = "Aye. Soon. Now look busy, the foreman's turning.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fz_li_know = {
+      lines = {
+        { id = "fzlk_default", text = "One does. An old orc with a bad leg who caught me slipping him extra water. He said nothing, and he winks at me when the foreman isn't looking. He's the reason I haven't quit." },
+      },
+      choices = {
+        { text = "Good to have a friend in there.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fz_li_service = {
+      lines = {
+        { id = "fzls_default", narr = "He nods, but his eyes stay on the miners.", text = "That's what Orgrimmar tells me, and I follow orders. Still, it's easy to say 'no dishonor' from the city. Harder to say it holding the whip." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fz_li_cost = {
+      lines = {
+        { id = "fzlc_default", text = "You sound like my grandmother. She'd have liked you. I'll remember that, the next time I catch myself enjoying the foreman's jokes." },
+      },
+      choices = {
+        { text = "Good.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cover = {
@@ -530,7 +579,7 @@ P:NPC {
     },
     darkspear = {
       lines = { { id = "d_default", text = "The Crossroads be a Horde town, not an orc town, mon. Tauren cook the food, orcs bark the orders, and trolls do the clever parts." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK" } },
     },
     xorcs = {
       lines = {
@@ -1454,6 +1503,7 @@ P:NPC {
         { id = "h_again2", text = "Something more, or are you just here for the company?" },
       },
       choices = {
+        { text = "Do you mend Horde and Alliance alike?", next = "mp_both" },
         { text = "Who comes to you for mending?", next = "patients" },
         { text = "Why not set up inside Ratchet?", next = "outside" },
         { text = "Do you ever mend people for free?", next = "free" },
@@ -1463,6 +1513,54 @@ P:NPC {
         { text = "A priest could heal them for free.", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Who was the worst patient you ever mended?", next = "w5_worst" },
         { text = "I'm fine, thanks.", next = "END" },
+      },
+    },
+    mp_both = {
+      lines = {
+        { id = "mpb_default", narr = "She snorts and threads a needle without looking at it.", text = "Kid, blood's red on both sides, and coin's gold on both sides. I've stitched an orc grunt and a human footman on the same cot, back to back, while they argued about whose fault the fight was. Neither of 'em left without paying." },
+      },
+      choices = {
+        { text = "Did they ever fight on your cot?", next = "mp_bo_fight" },
+        { text = "Doesn't anyone object?", next = "mp_bo_object" },
+        { text = "A healer owes her skill to anyone who's bleeding.", next = "mp_bo_anyone", fx = { align = { honor = 1 } } },
+        { text = "Smart. Neutrality is just good business.", next = "mp_bo_business", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mp_bo_fight = {
+      lines = {
+        { id = "mpbf_default", text = "Once. I put a stitch in each of 'em that'd come undone if they moved too fast, and told 'em so. Funny how quickly two grown warriors can learn to sit still." },
+      },
+      choices = {
+        { text = "That's devious.", next = "BACK", reply = "That's medicine, kid. Look it up.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mp_bo_object = {
+      lines = {
+        { id = "mpbo_default", text = "The Baron's bruisers made noises, once. Then one of 'em got a harpoon through the leg, and guess who sewed it shut. Nobody's objected since. Ratchet needs me more than it needs a quarrel." },
+      },
+      choices = {
+        { text = "Smart position to be in.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mp_bo_anyone = {
+      lines = {
+        { id = "mpba_default", narr = "She pauses, needle in the air, and gives you a long look.", text = "Huh. Don't go spreading that around, or everyone'll expect it for free. But aye. Somebody's got to keep the fools of this world alive long enough to grow sense." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mp_bo_business = {
+      lines = {
+        { id = "mpbb_default", text = "Now you're talking like a goblin! Business is the only side worth picking. Wars come and go, but someone always needs bandages." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_worst = {
@@ -1906,7 +2004,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Long ago, when the moon was new in the sky, a great beast called Omen was cast into the waters of Elune. Each year we remember that night, and the druids of Moonglade light the sky, and we remember our ancestors too.", fx = { learn = { "lunar_festival" } } } },
       choices = {
         { text = "Who was Omen?", next = "omen" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     omen = {

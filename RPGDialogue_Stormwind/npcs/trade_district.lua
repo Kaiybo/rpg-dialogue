@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for the bottle, Renato. Your sister's right.", next = "BACK", reply = "Ah, you're a good soul, and Suzetta will love you. I'll still give you a taste for free.", fx = { align = { honor = 1 } } },
         { text = "Then I'll take the free bottle, before she comes back.", next = "BACK", reply = "Quick, friend, before she turns round! Hide it under your robes.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Renato.", next = "BACK" },
+        { text = "Let me ask you about something else, Renato.", next = "BACK" },
       },
     },
     xdruid = {
@@ -553,7 +553,7 @@ P:NPC {
       choices = {
         { text = "Bread, rope and a cloak, then. Good advice, Thurman.", next = "BACK", reply = "You're welcome, friend. You'll thank me in the Badlands.", fx = { align = { order = 1 } } },
         { text = "I need none of it. What follows me carries everything.", next = "BACK", reply = "Whatever follows you carries your food? Well, I suppose that's one way to do it. Mind it doesn't eat it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thurman.", next = "BACK" },
+        { text = "Let me take this another way, Thurman.", next = "BACK" },
       },
     },
     xdruid = {
@@ -740,7 +740,7 @@ P:NPC {
       choices = {
         { text = "A dagger and a staff, then. Your word's worth having.", next = "BACK", reply = "My word's free. The dagger, I'm afraid, is not.", fx = { align = { honor = 1 } } },
         { text = "I'll carry what I please, Gunther.", next = "BACK", reply = "Then please do it somewhere I can't see. It hurts to watch.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gunther.", next = "BACK" },
+        { text = "I have another question for you, Gunther.", next = "BACK" },
       },
     },
     xdruid = {
@@ -930,7 +930,7 @@ P:NPC {
       choices = {
         { text = "Then cry the warnings, Goodman. The city needs them.", next = "BACK", reply = "I will, friend, every one. Nobody tips for them, but somebody has to cry them.", fx = { align = { order = 1 } } },
         { text = "Cry my name with the heroes, Goodman.", next = "BACK", reply = "With pleasure, friend, once you've done something worth crying. Go on, then!", fx = { align = { order = -1 } } },
-        { text = "Something else, Goodman.", next = "BACK" },
+        { text = "Can we turn to something else, Goodman?", next = "BACK" },
       },
     },
     xdruid = {
@@ -1188,7 +1188,7 @@ P:NPC {
       choices = {
         { text = "My companion stays behind, then. Your birds, your rules.", next = "BACK", reply = "Good. The birds'll thank ye, an' so will my ears.", fx = { align = { order = 1 } } },
         { text = "Your birds can learn to tolerate it.", next = "BACK", reply = "They won't, friend, an' neither will I. Send it back or walk.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dungar.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dungar.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1618,7 +1618,7 @@ P:NPC {
       choices = {
         { text = "Then sell to the guard first, Harlan, not to the Lamb.", next = "BACK", reply = "I do, when they ask. The Lamb gets what's left.", fx = { align = { order = 1 } } },
         { text = "Sell to whoever pays, Harlan. That's business.", next = "BACK", reply = "It is, but it doesn't make me sleep any better.", fx = { align = { order = -1 } } },
-        { text = "Something else, Harlan.", next = "BACK" },
+        { text = "I have another question for you, Harlan.", next = "BACK" },
       },
     },
     xdruid = {

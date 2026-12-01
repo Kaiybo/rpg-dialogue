@@ -149,7 +149,7 @@ P:NPC {
         { id = "ft_default", text = "Trolls who bargained with a blood god and sank for it, as far as I know and as far as I care. A warlock deals with demons who at least admit what they are, and I've always thought a god who demands that much blood is a demon with better manners." },
       },
       choices = {
-        { text = "Something else, Kartosh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kartosh.", next = "BACK" },
         { text = "I'll go and see for myself.", next = "END" },
       },
     },
@@ -270,7 +270,7 @@ P:NPC {
         { text = "Don't bother tracking it. Bait a trap and wait somewhere dry.", next = "BACK", reply = "Then the crocolisks will eat your bait, and after that they will come and eat you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Killing them is cleaner than taming them.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Grokor's right. A tamed beast is worth ten dead ones.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Ogromm.", next = "BACK" },
+        { text = "Can we turn to something else, Ogromm?", next = "BACK" },
       },
     },
     hello = {
@@ -700,7 +700,7 @@ P:NPC {
         { text = "That's real work for the Horde.", next = "w8_prd2" },
         { text = "Does it taste as bad as it sounds?", next = "w8_prd2" },
         { text = "I brew too. How do you stop the blindweed curdling?", next = "w8_prd2", when = { profession = "Alchemy" } },
-        { text = "Something else, Rogvar.", next = "BACK" },
+        { text = "Let me ask you about something else, Rogvar.", next = "BACK" },
       },
     },
     w8_prd2 = {
@@ -900,7 +900,7 @@ P:NPC {
       choices = {
         { text = "Do they trust you now?", next = "w8_came2" },
         { text = "That's a hard place to teach.", next = "w8_came2" },
-        { text = "Something else, Haromm.", next = "BACK" },
+        { text = "I'd like to talk about something else, Haromm.", next = "BACK" },
       },
     },
     w8_came2 = {
@@ -917,7 +917,7 @@ P:NPC {
       },
       choices = {
         { text = "How do your students cope?", next = "hrm_far2" },
-        { text = "Something else, Haromm.", next = "BACK" },
+        { text = "I have another question for you, Haromm.", next = "BACK" },
       },
     },
     hrm_far2 = {

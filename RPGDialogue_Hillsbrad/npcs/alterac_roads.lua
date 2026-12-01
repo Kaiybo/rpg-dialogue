@@ -47,7 +47,7 @@ P:NPC {
         { id = "opn_alterac_r_default", text = "Wise. Alterac has a long habit of punishing those who choose sides." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     opn_alterac_r_stromgarde_claim = {
@@ -55,7 +55,7 @@ P:NPC {
         { id = "opn_alterac_r_stromgarde", text = "An honest claim, and an expensive one. Stromgarde cannot hold its own keep at present, so it will be some time before it holds anyone else's." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     opn_alterac_r_dead = {
@@ -63,7 +63,7 @@ P:NPC {
         { id = "opn_alterac_r_dead", text = "The mountains are excellent keepers. They do not sell their secrets, and the Perenoldes sold theirs, their king and their neighbours inside a single war." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Let me take this another way, my lord.", next = "BACK" },
       },
     },
     opn_alterac_r_for_sale = {
@@ -71,7 +71,7 @@ P:NPC {
         { id = "opn_alterac_r_sale", text = "Spoken like one of mine. I'll pretend that was a jest, and keep a note that it wasn't." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I had something else on my mind, my lord.", next = "BACK" },
       },
     },
     opn_alterac_r_pity = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "opn_alterac_r_pity", text = "They do, and they will not get it. Still, it is pleasant to hear someone say it at Ravenholdt, where we seldom say anything pleasant." },
       },
       choices = {
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Can we turn to something else, my lord?", next = "BACK" },
       },
     },
     xpt_rogue = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "I'd rather face a man than knife him. That's my way.", next = "BACK", reply = "An honest preference, and I've buried several men who held it. Stand in the road if you must, and my people will see to the rest.", fx = { align = { honor = 1 } } },
         { text = "Loud or quiet, a win is a win. I'll do either.", next = "BACK", reply = "A practical answer, which is the only kind I trust. Ravenholdt has use for anyone who knows the difference and doesn't care.", fx = { align = { honor = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I had something else on my mind, my lord.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "My talents are my own. I'm no one's tool, my lord.", next = "BACK", reply = "Nobody said tool, friend, only acquaintance. Keep your talents; I only like to know where they are.", fx = { align = { order = -1 } } },
         { text = "The Kirin Tor and Ravenholdt both serve order. I'd bridge them.", next = "BACK", reply = "A charming idea, and I'm sure the Kirin Tor would be horrified by it. Bridge whatever you like, but don't expect me to cross first.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Let me take this another way, my lord.", next = "BACK" },
       },
     },
     xlock = {
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "And the second time?", next = "house_second" },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     house_second = {
@@ -324,7 +324,7 @@ P:NPC {
         { id = "opn_kirintor_r_default", text = "It will, eventually, at great length and in committee." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_rebuild = {
@@ -332,7 +332,7 @@ P:NPC {
         { id = "opn_kirintor_r_rebuild", text = "It does, though it rarely says so. I'll mention to the Council that one traveller at our walls had sense, and they'll ask your name and then forget it." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I have another question for you, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_arrogant = {
@@ -340,7 +340,7 @@ P:NPC {
         { id = "opn_kirintor_r_arrogant", text = "Kel'Thuzad was expelled long before he raised a single corpse, and we paid for him in our own blood. Arrogant we may be, but we were not the only ones who failed to see it." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_watched = {
@@ -348,7 +348,7 @@ P:NPC {
         { id = "opn_kirintor_r_watched", text = "The Kirin Tor watching itself has a mixed record, I'll grant you. Perhaps Archmage Modera would agree, though she would say it in a footnote." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
     },
     opn_kirintor_r_reform = {
@@ -356,7 +356,7 @@ P:NPC {
         { id = "opn_kirintor_r_reform", text = "Openly, you say? The old masters would faint at the word, and the masters in Stormwind would say they do it already. Perhaps you're right, but not this century." },
       },
       choices = {
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     xcl_sfk = {
@@ -380,7 +380,7 @@ P:NPC {
       choices = {
         { text = "Power should be studied and governed, as Dalaran does.", next = "BACK", reply = "Governed, yes, and I'd agree in a lecture hall. Out in the hills I've seen enough bindings break to wonder whether governing is quite the word.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements aren't yours to bind. Ask, or leave them be.", next = "BACK", reply = "You and the shaman sound alike, and I'm beginning to think you both have a point. I'll raise it at council, though I expect to be laughed at.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let's speak of something else, Archmage.", next = "BACK" },
       },
     },
     xdruid = {
@@ -389,7 +389,7 @@ P:NPC {
       choices = {
         { text = "Dalaran's safety matters more than a few pale trees.", next = "BACK", reply = "I'd like to believe that, and most of the council already does. It's only that I walk past those pale trees every morning.", fx = { align = { order = 1 } } },
         { text = "Then ease the ward. The forest shouldn't pay for your walls.", next = "BACK", reply = "You're not the first to ask, and I'll admit the request gets harder to refuse each spring. Let me see what the ward can spare.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "Dalaran should keep a standing guard now, under strict command.", next = "BACK", reply = "We are trying, slowly, and finding that mages make poor sergeants. I'll pass your advice along to whoever we finally put in charge of it.", fx = { align = { order = 1 } } },
         { text = "Trust no city's walls. Better to fight free in the hills.", next = "BACK", reply = "After Archimonde, I can hardly argue that walls are enough. Still, a mage in the hills is a mage the Syndicate can catch.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I have another question for you, Archmage.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -437,7 +437,7 @@ P:NPC {
       choices = {
         { text = "Dalaran's secrets should stay safe. I'd help you guard them.", next = "BACK", reply = "An offer I'll gladly accept, though I'd ask you to report what you find rather than take matters into your own hands. The wards are fussy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A locked vault is a challenge, Archmage, not a warning.", next = "BACK", reply = "Then I'll wish you luck and leave instructions to have you identified in the morning. The wards are not interested in your sense of sport.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "I'd like to talk about something else, Archmage.", next = "BACK" },
       },
     },
     xlock = {
@@ -496,7 +496,7 @@ P:NPC {
       choices = {
         { text = "I don't forgive it, but I understand it.", next = "BACK", reply = "That's more than I'd have offered in your place. Thank you, and keep your distance all the same.", fx = { align = { light = 1 } } },
         { text = "Then recite mine, when we meet in battle.", next = "BACK", reply = "If it comes to that, I will, and I'll say it properly. I hope it doesn't.", fx = { align = { light = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me take this another way, Archmage.", next = "BACK" },
       },
     },
     m_horde = {
@@ -508,7 +508,7 @@ P:NPC {
       choices = {
         { text = "We taught ourselves, and we're as good as yours.", next = "BACK", reply = "Some of you may be, and that frightens the council more than any army would.", fx = { align = { order = -1 } } },
         { text = "Teach us properly, and the Horde would honor it.", next = "BACK", reply = "Not this century, I'm afraid. But I'll write it down, because someone ought to.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me take this another way, Archmage.", next = "BACK" },
       },
     },
     m_lesson = {
@@ -517,7 +517,7 @@ P:NPC {
       choices = {
         { text = "Then I'll borrow little and pay promptly.", next = "BACK", reply = "You'd have made a fine student here. That's the whole of the first year, in one sentence.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Power taken is power owned. I'll risk the debt.", next = "BACK", reply = "Kel'Thuzad said something very like that at a council dinner, and we all laughed. We don't laugh now.", fx = { align = { order = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
     },
     m_portal = {
@@ -525,7 +525,7 @@ P:NPC {
         { id = "mp_default", text = "One day, perhaps, when the city stands whole and the council trusts its neighbours, which is two conditions too many for this decade. For now Dalaran's arrival mark is warded against every door but our own, and I'd advise you not to test it unless you'd enjoy arriving in Lordamere Lake." },
         { id = "mp_horde", when = { faction = "Horde" }, text = "Not while I keep this gate. Dalaran's arrival mark is warded against every door but our own, and against Horde doors most of all, so if you try it you'll arrive in Lordamere Lake, and I'll not send a boat." },
       },
-      choices = { { text = "Something else, Archmage.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Archmage.", next = "BACK" } },
     },
     dome = {
       lines = {
@@ -535,7 +535,7 @@ P:NPC {
         { text = "Should Dalaran be rebuilt at all?", next = "opn_kirintor" },
         { text = "Sealing yourselves away while the world burns seems wrong.", next = "BACK", reply = "Wrong, perhaps, but the alternative was a second sack of the city. I don't ask you to like it, only to understand why we chose it.", fx = { align = { order = -1 } } },
         { text = "Rebuilding first is wise. The world can wait a little.", next = "BACK", reply = "Thank you; it's rare to hear that from anyone outside these walls. The world will not wait long, I fear, but a little may be enough.", fx = { align = { order = 1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     enemies = {
@@ -610,7 +610,7 @@ P:NPC {
       choices = {
         { text = "Then we'll face them in the open and make them answer for it.", next = "BACK", reply = "Good. Let them see my face when they fall, and know whose hands were bound the last time.", fx = { align = { honor = 1 } } },
         { text = "Nets work. I'll turn their own tricks against them.", next = "BACK", reply = "Ha! Let them choke on their own ropes, then. I will laugh about it in Orgrimmar for years.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gol'dir.", next = "BACK" },
+        { text = "I have another question for you, Gol'dir.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -726,7 +726,7 @@ P:NPC {
       lines = {
         { id = "kr_default", text = "Krusk rode under my command from Durotar, and he does not leave his people to rot. If he still waits in Tarren Mill, then I still have somewhere to walk to." },
       },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { learn = "tarren_mill" } } },
+      choices = { { text = "I'd like to talk about something else, then.", next = "BACK", fx = { learn = "tarren_mill" } } },
     },
   },
 
@@ -799,7 +799,7 @@ P:NPC {
       choices = {
         { text = "Good. Brew what you like, so long as nothing goes to waste.", next = "BACK", reply = "Spoken like someone who's had to live off these hills. I'll take it as advice, though I've been doing it since before I died.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your brews poison more than they heal, alchemist.", next = "BACK", reply = "Some of them, certainly, and I'd not pretend otherwise. But my remedies close more wounds than they open, which is more than your claws can say.", fx = { align = { light = 1 } } },
-        { text = "Something else, alchemist.", next = "BACK" },
+        { text = "Let me ask you about something else, alchemist.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -808,7 +808,7 @@ P:NPC {
       choices = {
         { text = "Mend the wounded first. A victory means nothing if no one lives.", next = "BACK", reply = "That's the idea, and the dead are much easier to mend when they come back with all their parts. Take three and come home.", fx = { align = { light = 1 } } },
         { text = "Save the draughts and brew more poison for the humans instead.", next = "BACK", reply = "Lydon has poison enough for the whole of Hillsbrad, I promise you. Someone has to keep our own soldiers standing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hinott.", next = "BACK" },
+        { text = "Let me take this another way, Hinott.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -847,7 +847,7 @@ P:NPC {
       choices = {
         { text = "Poison the blades, not the wells. Spare the farmers.", next = "BACK", reply = "The blades it is, then, though Lydon won't like it. I'll put the stronger bottles back on the high shelf.", fx = { align = { light = 1 } } },
         { text = "Use it all. The living gave us no mercy.", next = "BACK", reply = "They didn't, and they'll get none from my shelf. Take it, and mind your fingers when you open it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Serge.", next = "BACK" },
+        { text = "Can we turn to something else, Serge?", next = "BACK" },
       },
     },
     xlock = {

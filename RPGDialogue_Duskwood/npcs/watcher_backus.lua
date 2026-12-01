@@ -85,7 +85,7 @@ P:NPC {
       lines = {
         { id = "dd_backus_s2a", text = "I won't say which I think is right, because I'd lose my post for it. But I'll say this: the people who help us out here aren't the ones in fine coats, and I've noticed." },
       },
-      choices = { { text = "Something else, Backus.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Backus.", next = "BACK" } },
     },
 
     hello = {

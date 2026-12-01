@@ -31,7 +31,7 @@ P:NPC {
   nodes = {
     da_rune = {
       lines = { { id = "dar_default", text = "A few, for the Master's own use, and I'm afraid he counts them every evening. If you're stuck out here without one, the reagent sellers in the Mage Quarter keep a good stock, and it's a pleasant walk through Elwynn if you don't mind the gnolls." } },
-      choices = { { text = "Something else, Dawn.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Dawn.", next = "BACK" } },
     },
     da_teach = {
       big = true,
@@ -41,7 +41,7 @@ P:NPC {
         { text = "Sell the cloudy vials to novices; they won't know the difference.", next = "BACK", reply = "They'd learn the difference rather violently. Not from my shelves, they won't.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A proper teacher would be patient with his students.", next = "BACK", reply = "He would, and he isn't, and I've made my peace with it. The gnomes haven't, quite.", fx = { align = { order = 1 } } },
         { text = "I'll provoke him into teaching me, then.", next = "BACK", reply = "Then bring a cushion for the stairs, because you'll be thrown down them at least once before it works.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dawn.", next = "BACK" },
+        { text = "Let me take this another way, Dawn.", next = "BACK" },
       },
     },
     xdsham = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Tell him the truth, Dawn. He ought to know.", next = "BACK", reply = "I know he ought to, and one day I'll find the nerve. Until then I'll just count the scrolls twice.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let him blame strangers. It keeps the peace.", next = "BACK", reply = "That's what I've been doing, and it seems to work, mostly. The apprentices owe me more than they know.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Dawn.", next = "BACK" },
+        { text = "Let me take this another way, Dawn.", next = "BACK" },
       },
     },
     xdruid = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "Faith and learning belong under the same roof, Dawn.", next = "BACK", reply = "They do, I think, though I'd not say it too loud in this tower. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer won't keep a tower standing. Wards will.", next = "BACK", reply = "Wards do the heavy work, but I think the prayers keep the gnomes from going mad. That's worth something too.", fx = { align = { light = -1 } } },
-        { text = "Something else, Dawn.", next = "BACK" },
+        { text = "Let me ask you about something else, Dawn.", next = "BACK" },
       },
     },
     xapala = {
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn the craft properly.", next = "BACK", reply = "Wonderful, because the world needs fewer glitter daggers. Come back with some dust and we'll start.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Glitter daggers sound like a fine business to me.", next = "BACK", reply = "It is, and that's exactly why I'll not teach you to make one. Learn the real thing first.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kitta.", next = "BACK" },
+        { text = "I have another question for you, Kitta.", next = "BACK" },
       },
     },
     xdruid = {
@@ -269,7 +269,7 @@ P:NPC {
       choices = {
         { text = "Then I'll train the arm first and enchant the blade after.", next = "BACK", reply = "That's the right order, and you'll be glad of it. Come back when your arm's ready.", fx = { align = { order = 1 } } },
         { text = "I'll take every glow I can buy, and let the arm catch up.", next = "BACK", reply = "Your arm will thank you less than your purse, I'm afraid. I'll sell you the dust all the same.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kitta.", next = "BACK" },
+        { text = "I had something else on my mind, Kitta.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Some things should only come from the heart, not the dust.", next = "BACK", reply = "That's lovely, and I think you're right, though I'll keep trying anyway. It's the not knowing that maddens me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then nobody understands blessings yet. Keep trying, Kitta.", next = "BACK", reply = "Thank you, and I will, if only because it annoys Theocritus. One day I'll crack it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kitta.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kitta.", next = "BACK" },
       },
     },
     xapala = {

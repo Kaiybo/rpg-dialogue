@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Cold ale for the whole room? That's a good use of magic.", next = "BACK", reply = "Ha, that's what the regulars said too, once they'd stopped shivering. I'd not mind if it happened again in summer.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "He should keep his spells to his own room.", next = "BACK", reply = "Farley says the same, and loudly, but I'll not be the one to tell a mage what to do. I just fetch the candles.", fx = { align = { order = 1 } } },
-        { text = "Something else, Dobbins.", next = "BACK" },
+        { text = "I have another question for you, Dobbins.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Darkness under an inn should be rooted out.", next = "BACK", reply = "I'd not stop you, though I'd not want to be the one who showed you the stairs. Farley would never forgive me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Folk can keep their own cellars. It's no crime.", next = "BACK", reply = "That's what Farley says, and I'd like to believe you both. I'll pour and keep my questions in my pocket, then.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dobbins.", next = "BACK" },
+        { text = "I have another question for you, Dobbins.", next = "BACK" },
       },
     },
     hello = {
@@ -277,7 +277,7 @@ P:NPC {
       choices = {
         { text = "You're a fair trader. I'll keep paying, Brog.", next = "BACK", reply = "Glad to hear it, because that's all I ask of anyone. What you do with the chalk is between you and the cellar.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If you don't care, I'll stop paying full price.", next = "BACK", reply = "Not caring isn't the same as being soft, friend. Full price, or the candles stay on the shelf.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brog.", next = "BACK" },
+        { text = "I have another question for you, Brog.", next = "BACK" },
       },
     },
     xdruid = {
@@ -334,7 +334,7 @@ P:NPC {
       choices = {
         { text = "That's a good deed, Hamfist, whatever you call it.", next = "BACK", reply = "I call it bad bookkeeping, and you'll not tell anyone, will you? It's nice to know somebody noticed.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You run a shop, not an almshouse. Charge for both.", next = "BACK", reply = "Spoken like my ledger, which also never shuts up. I'll keep doing it all the same, and you'll keep quiet about it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hamfist.", next = "BACK" },
+        { text = "Let me take this another way, Hamfist.", next = "BACK" },
       },
     },
     xapala = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "I'll leave a chill on it before I go.", next = "BACK", reply = "That's decent of you, and Farley will think it's his own good luck. I'll not tell him otherwise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've better uses for my spells than your larder.", next = "BACK", reply = "I'm sure you have, friend, and I'd not ask you to waste them. I'll keep salting, same as always.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Toddrick.", next = "BACK" },
+        { text = "Let me ask you about something else, Toddrick.", next = "BACK" },
       },
     },
     xdruid = {
@@ -517,7 +517,7 @@ P:NPC {
       choices = {
         { text = "Your back door does more good than many sermons.", next = "BACK", reply = "That's kind of you, and you'll keep it quiet from Farley, I hope, or he'll start counting the bones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Scraps should be sold. Charity won't keep your cleavers sharp.", next = "BACK", reply = "Maybe not, but my cleavers stay sharp enough, and those families stay fed. I'll sleep fine either way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Toddrick.", next = "BACK" },
+        { text = "Let me ask you about something else, Toddrick.", next = "BACK" },
       },
     },
     xapala = {
@@ -670,7 +670,7 @@ P:NPC {
       choices = {
         { text = "Discretion's good business. I'll keep coming back.", next = "BACK", reply = "Then you'll always find what you need at my wagon, with no questions. Crafters buy forever, and so do the quiet ones.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll mend my own gear in the open, with no secrets in it.", next = "BACK", reply = "That's admirable, and I'll sell you the brightest thread I've got. Honesty never hurt business.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Tharynn.", next = "BACK" },
+        { text = "Let me take this another way, Tharynn.", next = "BACK" },
       },
     },
     xdruid = {
@@ -739,7 +739,7 @@ P:NPC {
       choices = {
         { text = "Then I'll lend the Marshal my hammer, and you'll have your road.", next = "BACK", reply = "That's a big promise, and I'll believe it when I see the bandanas gone. Still, the Marshal could use the help.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Marshal can't help you. Carry a blade and handle it.", next = "BACK", reply = "I've thought about it, but I'd likely cut myself before I cut a Defias. I'll keep to the main road and hope.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bouden.", next = "BACK" },
+        { text = "Let me ask you about something else, Bouden.", next = "BACK" },
       },
     },
     hello = {
@@ -854,7 +854,7 @@ P:NPC {
       choices = {
         { text = "You did him a kindness. He should have minded what he kept.", next = "BACK", reply = "He should have, and I told him so, though the creature just grinned at me. I'll stick to customers without teeth.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Those things chew. You should have lined them three times.", next = "BACK", reply = "Three times, and it'd have chewed through all three, I'd wager. I'll leave that sort to someone else's needle.", fx = { align = { order = -1 } } },
-        { text = "Something else, Krighton.", next = "BACK" },
+        { text = "Let's speak of something else, Krighton.", next = "BACK" },
       },
     },
     xdruid = {
@@ -920,7 +920,7 @@ P:NPC {
       choices = {
         { text = "A shield should guard others before its bearer.", next = "BACK", reply = "That's it exactly, and I can see you'll scar your shields in the right places. Come back when you need one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A shield guards its bearer first. Anything else is foolish.", next = "BACK", reply = "Foolish or not, it's what makes a line hold. Hold yours for yourself, then, and watch who stands beside you.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Krighton.", next = "BACK" },
+        { text = "I had something else on my mind, Krighton.", next = "BACK" },
       },
     },
     hello = {
@@ -1037,7 +1037,7 @@ P:NPC {
       choices = {
         { text = "That's a kind way to run a shop, Corina.", next = "BACK", reply = "Kurran says I'm soft, and he's likely right, but a lost student deserves somewhere to start. You'll not tell him you agreed with me, will you?", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your brother's right. Stock what sells.", next = "BACK", reply = "Don't you start as well, because I hear enough of that over supper. The staves stay, and that's the end of it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Corina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Corina.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1055,7 +1055,7 @@ P:NPC {
       choices = {
         { text = "I'll choose the blade I can swing when I'm tired.", next = "BACK", reply = "That's the lesson most of Lyria's lot need a bruise to learn. Try a few, and pick the one that doesn't fight you.", fx = { align = { order = 1 } } },
         { text = "I'll take the heaviest you've got and grow into it.", next = "BACK", reply = "You'll grow into a sore shoulder first, I'd wager. Still, I'll sell it to you and keep a lighter one aside for next week.", fx = { align = { order = -1 } } },
-        { text = "Something else, Corina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Corina.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1097,7 +1097,7 @@ P:NPC {
       choices = {
         { text = "Your craft can serve good ends, Corina.", next = "BACK", reply = "I'd like to think so, though Kurran would roll his eyes to hear it. Thank you for saying it all the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Every blade you sell will draw blood. Own it.", next = "BACK", reply = "I do own it, every night, and it doesn't get lighter. Kurran would tell you I'm good at excuses, and maybe I am.", fx = { align = { light = -1 } } },
-        { text = "Something else, Corina.", next = "BACK" },
+        { text = "Let me take this another way, Corina.", next = "BACK" },
       },
     },
     xapala = {
@@ -1254,7 +1254,7 @@ P:NPC {
       choices = {
         { text = "Some things are best left in the cellar.", next = "BACK", reply = "That's my view exactly, and I'll keep my nose out and my thread in. Coats and boots and no questions.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You'd learn a lot down there, Kurran. Come and see.", next = "BACK", reply = "Thank you, but I'll keep to my stall, where things only bite if they're moths. I've no wish to learn what's down there.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kurran.", next = "BACK" },
+        { text = "I had something else on my mind, Kurran.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1311,7 +1311,7 @@ P:NPC {
       choices = {
         { text = "That's a kind thought, Kurran. It won't go unnoticed.", next = "BACK", reply = "It's nothing, really, only a few stitches more. Just keep it from Corina and we'll call it even.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charge for it. Kindness won't pay your rent.", next = "BACK", reply = "Corina would say the same, and you'd both be right, I suppose. I'll keep doing it anyway, because the knees always go first.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kurran.", next = "BACK" },
+        { text = "I had something else on my mind, Kurran.", next = "BACK" },
       },
     },
     xapala = {
@@ -1433,7 +1433,7 @@ P:NPC {
       choices = {
         { text = "I'll walk loud around your horses, Erma.", next = "BACK", reply = "Thank you, and they'll thank you too, in their way. A horse remembers a kind step.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sneaking is my trade. Your horses will cope.", next = "BACK", reply = "They'll cope by kicking you, friend, and I'll not stop them. Keep your quiet feet away from my stalls.", fx = { align = { order = -1 } } },
-        { text = "Something else, Erma.", next = "BACK" },
+        { text = "Let me take this another way, Erma.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1493,7 +1493,7 @@ P:NPC {
       choices = {
         { text = "Anything that grieves has a spirit worth honoring.", next = "BACK", reply = "That's what I'd call it too, and I'm glad to hear a priest say so. The mare would agree.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts feel, Erma, but souls belong to people alone.", next = "BACK", reply = "Then the Brothers and I will go on disagreeing, and you can join them. I've watched too many beasts grieve to believe it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Erma.", next = "BACK" },
+        { text = "Let's speak of something else, Erma.", next = "BACK" },
       },
     },
     xapala = {
@@ -1616,7 +1616,7 @@ P:NPC {
       choices = {
         { text = "Then teach me. I'll learn it properly.", next = "BACK", reply = "Good, that's what I like to hear. Sit down and I'll show you a proper wrap.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll rely on my spells. They've served well enough.", next = "BACK", reply = "Until they don't, and then you'll be counting on someone else's linen. I'll be here when you change your mind.", fx = { align = { order = -1 } } },
-        { text = "Something else, Michelle.", next = "BACK" },
+        { text = "I had something else on my mind, Michelle.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1676,7 +1676,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn it. Pride shouldn't cost anyone a life.", next = "BACK", reply = "That's what Brother Wilhelm said, and he's the best of you. Sit, and I'll start you on the basics.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The Light is enough for me. I'll trust in it.", next = "BACK", reply = "I hope it holds, I truly do. If it ever doesn't, you'll know where my chair is.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Michelle.", next = "BACK" },
+        { text = "Let's speak of something else, Michelle.", next = "BACK" },
       },
     },
     hello = {
@@ -1844,7 +1844,7 @@ P:NPC {
       choices = {
         { text = "The law should decide your fate, Crowe, not my hammer.", next = "BACK", reply = "The law has had years to decide, paladin, and Marshal Dughan has decided we're less trouble here than anywhere else. Take it up with him, if you like.", fx = { align = { order = 1 } } },
         { text = "I'll decide what's darkness here, not some magistrate.", next = "BACK", reply = "Then decide carefully, paladin. A man who appoints himself judge had better be right every time.", fx = { align = { order = -1 } } },
-        { text = "Something else, Crowe.", next = "BACK" },
+        { text = "Let me take this another way, Crowe.", next = "BACK" },
       },
     },
     hello = {
@@ -2116,7 +2116,7 @@ P:NPC {
       choices = {
         { text = "The Marshal should know about this cellar. The law can judge.", next = "BACK", reply = "Then go and tell him, paladin, and give Dughan my regards. He's known about this cellar longer than you've carried that hammer, and he'd rather we stayed where he can find us.", fx = { align = { order = 1 } } },
         { text = "What you bind is your business, so long as nobody's hurt.", next = "BACK", reply = "Then we understand each other, which I've never managed with a paladin before. My imp will spare your boots today.", fx = { align = { order = -1 } } },
-        { text = "Something else, Darkheart.", next = "BACK" },
+        { text = "I have another question for you, Darkheart.", next = "BACK" },
       },
     },
     hello = {
@@ -2294,7 +2294,7 @@ P:NPC {
       choices = {
         { text = "It might do me good. I'll try it.", next = "BACK", reply = "That's all it asks of anyone, and the lake won't care what's in your books. Come down at dawn and I'll lend you a pole.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My head's busy for good reason. I've no time for ponds.", next = "BACK", reply = "I'd guess it is, and I'll not pry into why. The pond will still be here when your head quiets down.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lee.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lee.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2351,7 +2351,7 @@ P:NPC {
       choices = {
         { text = "Patience like that is near enough to faith, Lee.", next = "BACK", reply = "I'll take that, and gladly, though I'd not tell the Brothers. Maybe the lake's been listening all along.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Waiting isn't faith, Lee. It's only waiting.", next = "BACK", reply = "You might be right, and I'll not argue with a priest. It's done me well enough, all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lee.", next = "BACK" },
+        { text = "I had something else on my mind, Lee.", next = "BACK" },
       },
     },
     xapala = {
@@ -2479,7 +2479,7 @@ P:NPC {
       choices = {
         { text = "I'll bring them whole. A pelt shouldn't be wasted.", next = "BACK", reply = "Thank you, and the tanners will thank you too. A whole pelt is worth twice a scorched one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I fight to win, Helene, not to save your pelts.", next = "BACK", reply = "Then win, and I'll take whatever's left. Only don't expect me to pay for ashes.", fx = { align = { order = -1 } } },
-        { text = "Something else, Helene.", next = "BACK" },
+        { text = "I'd like to talk about something else, Helene.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2539,7 +2539,7 @@ P:NPC {
       choices = {
         { text = "Using every part honors the creature. That's good, Helene.", next = "BACK", reply = "Thank you, and I'm glad the Light agrees. It's the only prayer I know how to make.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dead wolf is a dead wolf. Don't fuss over it.", next = "BACK", reply = "Then we'll not agree on that, priest, and I'll not pretend to. Bring me your wolves whole and I'll handle the rest.", fx = { align = { light = -1 } } },
-        { text = "Something else, Helene.", next = "BACK" },
+        { text = "Let's speak of something else, Helene.", next = "BACK" },
       },
     },
     xapala = {
@@ -2670,7 +2670,7 @@ P:NPC {
       choices = {
         { text = "You're right to mind, Adele. It's honest of you.", next = "BACK", reply = "It's kind of you to say, and it makes the minding easier. I'll sell you good boots, and gladly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Coin is coin. Don't trouble yourself over it.", next = "BACK", reply = "I try not to, but it nags at me some nights. Still, the boots are good, so buy them and go on.", fx = { align = { light = -1 } } },
-        { text = "Something else, Adele.", next = "BACK" },
+        { text = "Let me take this another way, Adele.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2727,7 +2727,7 @@ P:NPC {
       choices = {
         { text = "You should have waited for a proper healer, Adele.", next = "BACK", reply = "And let him bleed out while I waited? I did what I could, and he's alive to grumble about it.", fx = { align = { order = 1 } } },
         { text = "You did right. Need comes before anyone's rules.", next = "BACK", reply = "That's how I saw it, and I'd do it again. He's a fine walking advertisement for my thread.", fx = { align = { order = -1 } } },
-        { text = "Something else, Adele.", next = "BACK" },
+        { text = "Let me ask you about something else, Adele.", next = "BACK" },
       },
     },
     xapala = {

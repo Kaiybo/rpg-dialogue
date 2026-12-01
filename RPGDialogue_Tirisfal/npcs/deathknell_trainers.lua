@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "ih_default", text = "Bitterly, and it will tell you so every day. That's why you never let it see you hesitate, because an imp that smells doubt will start testing the edges of the binding, and the edges are where students lose fingers." } },
       choices = {
         { text = "I'll keep it in line.", next = "imp_line" },
-        { text = "Something else, Venya.", next = "BACK", fx = { learn = { "burning_legion" } } },
+        { text = "Let me ask you about something else, Venya.", next = "BACK", fx = { learn = { "burning_legion" } } },
       },
     },
     imp_line = {

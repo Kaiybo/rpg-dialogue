@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "d0fh_default", text = "The low meadows south o' the ranch, when the snow pulls back for a few weeks. It's the same ground the Frostmane like tae cross, so we cut wi' a rifle leanin' on the cart an' Ultham watchin' the ridge." } },
       choices = {
         { text = "Haymaking with a rifle to hand. Only in Dun Morogh.", next = "BACK" },
-        { text = "Something else, Veron.", next = "BACK" },
+        { text = "I have another question for you, Veron.", next = "BACK" },
       },
     },
     d0_yarlyn = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "d0ci_default", text = "Slowly, an' wi' the ram's head down, for it sees the footing better than ye do. Tognus Flintfire at the Kharanos forge puts studs in the shoes for winter, an' that's worth more than any lesson I can give ye." } },
       choices = {
         { text = "Studded shoes. I'll remember that.", next = "BACK" },
-        { text = "Something else, Ultham.", next = "BACK" },
+        { text = "Let's speak of something else, Ultham.", next = "BACK" },
       },
     },
     d0_mount = {
@@ -559,7 +559,7 @@ P:NPC {
       choices = {
         { text = "That's fair to the beasts. I'll let them go.", next = "BACK", reply = "Hrm, aye. They'll remember ye, after, an' they'll no' bother ye on the road.", fx = { align = { light = 1 } } },
         { text = "It's a waste of a good beast, if you ask me.", next = "BACK", reply = "Nobody did ask ye, an' the beast didnae ask tae be tamed either. Ye'll see it different by the third.", fx = { align = { light = -1 } } },
-        { text = "Something else, Grif.", next = "BACK" },
+        { text = "Can we turn to something else, Grif?", next = "BACK" },
       },
     },
     tame_fight = {
@@ -626,21 +626,21 @@ P:NPC {
       lines = { { id = "hh_default", text = "They don't, an' I didnae expect tae see one. I hear Stormwind's lettin' its folk take the bow an' the beast these days, an' the forest down there's gentle. Up here the beasts dinnae ken what a human is, so they'll judge ye on yer own." } },
       choices = {
         { text = "Then I'll give them a good first impression.", next = "BACK", reply = "Hrm, stand still an' dinnae shout, an' ye'll be ahead o' most dwarves.", fx = { affinity = 1 } },
-        { text = "Something else, Grif.", next = "BACK" },
+        { text = "Can we turn to something else, Grif?", next = "BACK" },
       },
     },
     ne_snow = {
       lines = { { id = "ns_default", text = "Aye, they would be. Yer folk hunt among the great trees, I'm told, an' ye walk soft enough tae make my wolves jealous. Up here the snow tells everythin' ye've done, so ye'll have tae learn tae walk where the wind's already been." } },
       choices = {
         { text = "I'll learn the snow, as I learned the forest.", next = "BACK", reply = "Hrm, I believe ye will. Ye've the patience for it, an' that's more than most.", fx = { affinity = 1 } },
-        { text = "Something else, Grif.", next = "BACK" },
+        { text = "Can we turn to something else, Grif?", next = "BACK" },
       },
     },
     sky = {
       lines = { { id = "sk_default", text = "Hrm, ye have, by the look o' ye. I dinnae ken yer island or yer beasts, an' I'll no' pretend tae, but the snow doesnae care where ye were born, an' neither does a boar." } },
       choices = {
         { text = "Then teach me as you'd teach a dwarf.", next = "BACK", reply = "I will, an' ye'll complain as much as one, I expect.", fx = { affinity = 1 } },
-        { text = "Something else, Grif.", next = "BACK" },
+        { text = "Can we turn to something else, Grif?", next = "BACK" },
       },
     },
     animals = {
@@ -775,7 +775,7 @@ P:NPC {
       lines = { { id = "d0td_default", text = "No' doubt, exactly, for he's seen it close wounds an' he admits it. He says the Light can mend a bone set crooked as well as one set straight, so a physician had best set it straight first, an' I've nae answer for that but tae agree." } },
       choices = {
         { text = "He sounds like a wise man.", next = "BACK" },
-        { text = "Something else, Maxan.", next = "BACK" },
+        { text = "I had something else on my mind, Maxan.", next = "BACK" },
       },
     },
     d0_after = {
@@ -922,7 +922,7 @@ P:NPC {
       lines = { { id = "d0wf_default", text = "Warm water, never hot, an' prayer, an' patience, an' a great deal o' Durnan Furcutter's wool. Then I tell the one about the trogg an' the snowman till the recruit stops greetin', for a laughin' patient heals faster." } },
       choices = {
         { text = "I'll carry spare wool on the road.", next = "BACK" },
-        { text = "Something else, Branstock.", next = "BACK" },
+        { text = "I had something else on my mind, Branstock.", next = "BACK" },
       },
     },
     d0_inn = {
@@ -1071,7 +1071,7 @@ P:NPC {
       lines = { { id = "d0rh_default", text = "Senator Mehr Stonehallow out at Gol'Bolar Quarry will take any hammer offered against the troggs. An' Rudra Amberstill will thank ye for any word o' the yeti that's been takin' her rams." } },
       choices = {
         { text = "I'll start at Gol'Bolar.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Azar.", next = "BACK" },
+        { text = "Let me take this another way, Azar.", next = "BACK" },
       },
     },
     d0_mtn = {
@@ -1190,7 +1190,7 @@ P:NPC {
         { text = "Polymorph anyone who annoys you. It's harmless, really.", next = "BACK", reply = "It's harmless until the Mystic Ward gets a complaint, and then it becomes my problem, and I hate paperwork.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll practise on troggs. They've earned it.", next = "BACK", reply = "They have, rather, though a trogg sheep is still very bad-tempered, so don't stand too close to it.", fx = { align = { light = -1 } } },
         { text = "I'll practise on something that won't be hurt by it.", next = "BACK", reply = "That's lovely of you, and the boars will thank you, in their way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Magis.", next = "BACK" },
+        { text = "I had something else on my mind, Magis.", next = "BACK" },
       },
     },
     mgs_size = {
@@ -1199,14 +1199,14 @@ P:NPC {
       choices = {
         { text = "Frost first, then. Dignity matters.", next = "BACK", reply = "It does, and so does not being eaten, and frost manages both at once!", fx = { align = { order = 1 } } },
         { text = "Fire first. I want them gone, not stuck.", next = "BACK", reply = "I understand, I truly do, and I'll teach you fire, out on the snow, with the bucket.", fx = { align = { order = -1 } } },
-        { text = "Something else, Magis.", next = "BACK" },
+        { text = "Can we turn to something else, Magis?", next = "BACK" },
       },
     },
     mgs_dwarf = {
       lines = { { id = "mgsd_default", text = "Laugh? They're far too frightened! A dwarf who can throw a frostbolt is the most alarming thing on this landing, and Azar's paladins keep sneaking over to watch you, and your people take to frost very naturally, which I put down to the climate." } },
       choices = {
         { text = "The cold's in our bones, Magis.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Magis.", next = "BACK" },
+        { text = "Let's speak of something else, Magis.", next = "BACK" },
       },
     },
     mgs_bink = {
@@ -1367,7 +1367,7 @@ P:NPC {
       lines = { { id = "d0hs_default", text = "He gets a fine supper an' a long chat wi' a friendly kitchen hand, an' a note goes tae Ironforge by the mornin' post. Hulfdan's folk decide the rest, an' I go back tae my turnips." } },
       choices = {
         { text = "Remind me never to ask questions at the bar.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Hogral.", next = "BACK" },
+        { text = "I have another question for you, Hogral.", next = "BACK" },
       },
     },
     d0_knives = {
@@ -1675,7 +1675,7 @@ P:NPC {
       lines = { { id = "d0at_default", text = "Grawn does, wi' a sack o' coal at Winter Veil, an' Gamili sends me the odd scarf. The customers never do, but a dwarf who's been sent tae the right door comes back tae mine for his thread, an' that's thanks enough." } },
       choices = {
         { text = "Goodwill is its own coin.", next = "BACK" },
-        { text = "Something else, Golorn.", next = "BACK" },
+        { text = "Let me ask you about something else, Golorn.", next = "BACK" },
       },
     },
     d0_scales = {
@@ -1818,7 +1818,7 @@ P:NPC {
       choices = {
         { text = "My people still remember that kindness.", next = "BACK", when = { race = "Gnome" }, fx = { affinity = 2 } },
         { text = "That was generously done.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Gamili.", next = "BACK" },
+        { text = "I had something else on my mind, Gamili.", next = "BACK" },
       },
     },
     d0_sew = {
@@ -1962,7 +1962,7 @@ P:NPC {
       lines = { { id = "d0fs_default", text = "Twenty years o' the same swing, an' one cold mornin' it simply stopped. Bengus Deepforge found me this post an' said a dwarf who kens the weight o' every hammer by heart should be the one handin' them out." } },
       choices = {
         { text = "Bengus chose well.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Thrawn.", next = "BACK" },
+        { text = "I had something else on my mind, Thrawn.", next = "BACK" },
       },
     },
     d0_golorn = {
@@ -2080,7 +2080,7 @@ P:NPC {
       lines = { { id = "hpy_default", text = "Learn tae watch beasts before ye ever think o' keepin' one. Sit outside the inn at dusk an' watch the wolves come down tae the bins, an' see which ones lead an' which ones wait, an' by the time Grif hands ye his rod ye'll ken more than most." } },
       choices = {
         { text = "I'll go and watch them tonight.", next = "BACK", reply = "Take a blanket, for they come late an' the cold doesnae.", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Peria.", next = "BACK" },
+        { text = "I had something else on my mind, Peria.", next = "BACK" },
       },
     },
     hp = {
@@ -2093,7 +2093,7 @@ P:NPC {
       choices = {
         { text = "My beast sulks when I've been away long.", next = "hp_sulk" },
         { text = "Can my beast learn new things?", next = "hp_learn" },
-        { text = "Something else, Peria.", next = "hello" },
+        { text = "Let me take this another way, Peria.", next = "hello" },
       },
     },
     hp_sulk = {
@@ -2284,7 +2284,7 @@ P:NPC {
     },
     dannie = {
       lines = { { id = "dannie_default", text = "Dannie Fizzwizzle, who trains the demons themselves once they are bound. She talks to them, which I discourage, and they obey her better than they obey me, which I have not been able to explain." } },
-      choices = { { text = "Perhaps they like being talked to.", next = "BACK", reply = "Nothing in the Nether likes anything, but I grant you they respond to it, and that bothers me." }, { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Perhaps they like being talked to.", next = "BACK", reply = "Nothing in the Nether likes anything, but I grant you they respond to it, and that bothers me." }, { text = "I have another question for you, then.", next = "BACK" } },
     },
     blame = {
       lines = { { id = "blame_default", text = "No. Alamar Grimm does, loudly, at Anvilmar, and it wins him nothing but a cold seat by the fire, whereas the dwarves gave us a hall in their capital and asked no rent. I don't mistake a neighbour for an army." } },
@@ -2414,7 +2414,7 @@ P:NPC {
     },
     teach = {
       lines = { { id = "teach_default", text = "You find out what it wants and what it can't stand. An imp wants to be listened to, so you ignore it until it obeys, and a voidwalker wants to be left alone, so you give it a task and then peace, and a succubus wants you to argue, so you never do." } },
-      choices = { { text = "And a felhunter?", next = "teach_fel" }, { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "And a felhunter?", next = "teach_fel" }, { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     teach_fel = {
       lines = { { id = "teach_fel_default", text = "A felhunter is hungry, always, for magic, the way a dog's hungry for scraps. You feed it on your enemy's spells and never, ever on your own, or it starts looking at you between meals, and I have that underlined twice." } },
@@ -2534,7 +2534,7 @@ P:NPC {
       lines = { { id = "d0bw_default", text = "'Listen.' That was all. The iron tells ye when it's ready, by the colour an' the ring, an' a smith too busy hammerin' tae hear it makes nails that bend, so I tell my students the same an' they look at me just as daft as I looked at him." } },
       choices = {
         { text = "I'll listen to the iron.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Tognus.", next = "BACK" },
+        { text = "Let me take this another way, Tognus.", next = "BACK" },
       },
     },
     d0_best = {
@@ -2673,7 +2673,7 @@ P:NPC {
       lines = { { id = "d0cw_default", text = "A wendigo haunch, once, when the stores ran out on the high patrol above the Grizzled Den. It tasted o' wet wool an' bad temper, an' the captain ate two bowls an' said it was grand, which is why he was captain." } },
       choices = {
         { text = "Remind me never to eat wendigo.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Gremlock.", next = "BACK" },
+        { text = "I had something else on my mind, Gremlock.", next = "BACK" },
       },
     },
     d0_ale = {
@@ -2816,7 +2816,7 @@ P:NPC {
       lines = { { id = "d0cf_default", text = "Pressure. Before the bandage, before the splint, before the prayer, ye press on the bleedin' wi' the heel o' yer hand an' ye dinnae let go, for most folk who die on a road die because somebody let go too soon." } },
       choices = {
         { text = "Pressure first. Understood.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Physician.", next = "BACK" },
+        { text = "I had something else on my mind, Physician.", next = "BACK" },
       },
     },
     d0_belm = {
@@ -2982,7 +2982,7 @@ P:NPC {
       lines = { { id = "dwarves_default", text = "They're polite, and they stand a step further back than they would from anyone else. Thran Khorman nods to me and Bromos Grummner doesn't, which I can't blame him for, since he's a paladin, and Durnan Furcutter mended my cloak for nothing and wouldn't hear a word about it." } },
       choices = {
         { text = "No dwarf has ever asked you to teach them?", next = "dwarves2" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     dwarves2 = {
@@ -3071,7 +3071,7 @@ P:NPC {
         { text = "Conjured water should be given freely to anyone who's thirsty.", next = "BACK", reply = "Exactly, and I give it freely myself, though I'll confess I sometimes ask for a copper afterwards.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell conjured water in the desert. Thirsty folk pay anything.", next = "BACK", reply = "They'd pay anything, until it vanished in their canteens, and then they'd come looking for you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Did you ever manage to conjure ale?", next = "BACK", reply = "Never once, and not for want of trying, so some magic is simply cruel." },
-        { text = "Something else, Marryk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marryk.", next = "BACK" },
       },
     },
     mk_armor = {
@@ -3080,7 +3080,7 @@ P:NPC {
       choices = {
         { text = "I'll wear it always, then. Caution first.", next = "BACK", reply = "Good, and you'll thank me the first time a wolf gets close and then gets very slow.", fx = { align = { order = 1 } } },
         { text = "I'd rather save the mana for frostbolts.", next = "BACK", reply = "That's a fair sum, and a wrong one, but a fair one, so try it my way for a week.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marryk.", next = "BACK" },
+        { text = "Let's speak of something else, Marryk.", next = "BACK" },
       },
     },
     mk_dwarf = {
@@ -3089,7 +3089,7 @@ P:NPC {
       choices = {
         { text = "I'll show them it's honest work, like mining.", next = "BACK", reply = "That's the spirit, and Thran Khorman will back you, because he's seen what a frostbolt does to a trogg.", fx = { align = { order = 1 } } },
         { text = "Let them rib me. I don't need their approval.", next = "BACK", reply = "No, you don't, and a dwarf who knows it is a dangerous thing. I'll drink to that, naturally.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marryk.", next = "BACK" },
+        { text = "Let me take this another way, Marryk.", next = "BACK" },
       },
     },
     mk_gnome = {
@@ -3099,7 +3099,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn well, for both of ours.", next = "BACK", reply = "That's exactly it, and thank you, truly. Now, frost, before I need another mug.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I'll learn enough to burn the troggs out myself.", next = "BACK", reply = "And you may, one day, and I'll raise a mug to it. Learn the frost first, though, because the dead would want us to live long enough to try.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marryk.", next = "BACK" },
+        { text = "Let me take this another way, Marryk.", next = "BACK" },
       },
     },
     hello = {
@@ -3273,7 +3273,7 @@ P:NPC {
       lines = { { id = "d0bt_default", text = "Half the new walls in Kharanos are Gol'Bolar grey, an' the watchtowers along the Loch Modan road besides. Dank swears there's a stair in Ironforge cut from this quarry, an' he'll show ye the chisel marks if ye let him." } },
       choices = {
         { text = "I'll look for the chisel marks.", next = "BACK" },
-        { text = "Something else, Kazan.", next = "BACK" },
+        { text = "Let's speak of something else, Kazan.", next = "BACK" },
       },
     },
     d0_quiet = {
@@ -3413,7 +3413,7 @@ P:NPC {
       lines = { { id = "d0qm_default", text = "Every mornin', when the crews used tae go down. But a pick feeds nobody an' a kettle feeds forty, an' now that the quarry's stopped, my kettle's the only work still gettin' done on this hill." } },
       choices = {
         { text = "Then it's the most important job up here.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Ghilm.", next = "BACK" },
+        { text = "Let's speak of something else, Ghilm.", next = "BACK" },
       },
     },
     d0_troggs = {
@@ -3552,7 +3552,7 @@ P:NPC {
       lines = { { id = "d0bg_default", text = "Patience. He'd stand at a face an' look at it for an hour before he set a wedge, while the young ones swung the minute they arrived. Now he does the same wi' a stew, an' it's a waste o' a fine quarryman." } },
       choices = {
         { text = "His stew isn't wasted on the crews.", next = "BACK" },
-        { text = "Something else, Dank.", next = "BACK" },
+        { text = "Let me ask you about something else, Dank.", next = "BACK" },
       },
     },
     d0_pick = {
@@ -3694,7 +3694,7 @@ P:NPC {
       lines = { { id = "d0lf_default", text = "One axe, the first month, which I'd tempered too hard. It chipped on a trogg's shoulder an' the lad nearly lost his hand, so I walked tae Kharanos that night tae ask Tognus Flintfire what I'd done wrong." } },
       choices = {
         { text = "What did Tognus tell you?", next = "BACK", reply = "That I'd done it wrong once, an' that was the cheapest lesson I'd ever get. He was right, too." },
-        { text = "Something else, Frast.", next = "BACK" },
+        { text = "Let me ask you about something else, Frast.", next = "BACK" },
       },
     },
     d0_hammer = {
@@ -3840,7 +3840,7 @@ P:NPC {
       lines = { { id = "d0dx_default", text = "Yes, and for the hunters, and for anybody Uncle Veron says is all right. A mountaineer came last week and said Da's axe saved him from a wendigo, and Da went red right up into his beard." } },
       choices = {
         { text = "Your Da sounds like a good smith.", next = "BACK" },
-        { text = "Something else, Yarlyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Yarlyn.", next = "BACK" },
       },
     },
     d0_know = {

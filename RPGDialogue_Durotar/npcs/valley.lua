@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "He can tell it however he likes. The scorpid's dead.", next = "BACK", reply = "Spoken like someone who'll get along well in the Horde. Pride's cheap to give and dear to lose.", fx = { align = { honor = 1 } } },
         { text = "I'll tell it my way when people ask me.", next = "BACK", reply = "That's your right, and I'd likely do the same. Just don't do it within earshot of Hana'zua.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kaltunk.", next = "BACK" },
+        { text = "Let's speak of something else, Kaltunk.", next = "BACK" },
       },
     },
     xfpala = {
@@ -281,7 +281,7 @@ P:NPC {
       choices = {
         { text = "It felt right. That's what the Den trained me for.", next = "BACK", reply = "Then the Den did its work, and so did you. Go on, and keep making me look good in front of Gar'Thok.", fx = { align = { order = 1 } } },
         { text = "Harder than boars, and not as clean as the Den taught.", next = "BACK", reply = "It's never clean, recruit, and anyone who tells you otherwise has never stood in a shield wall. You'll learn the rest the way we all did.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gornek.", next = "BACK" },
+        { text = "Can we turn to something else, Gornek?", next = "BACK" },
       },
     },
     xalt_gornek = {
@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "Hard work is the only honest way to earn a place.", next = "BACK", reply = "That's right, and you'll go far for knowing it. Do the work, and I'll remember you too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "There's always a quicker way, if you look for it.", next = "BACK", reply = "There usually is, and it usually bites you later. Do the work, recruit, or I'll find you more.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gornek.", next = "BACK" },
+        { text = "Let's speak of something else, Gornek.", next = "BACK" },
       },
     },
     xfpala = {
@@ -387,6 +387,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue. Every season I get a few who think the Den's for warriors only, and every season they prove me wrong somewhere in the scrub." },
       },
       choices = {
+        { text = "What was your own first trial, Gornek?", next = "go_own" },
         { text = "What do you make of humans, Gornek?", next = "hu_view" },
         { text = "I helped Gar'Thok at Tiragarde Keep, Gornek.", next = "dd_tiragarde", when = { questDone = TODO_QUEST("Vanquish the Betrayers") } },
         { text = "Someone close to me came through the Den, Gornek.", next = "xalt_gornek", when = { alt = true } },
@@ -406,6 +407,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else, recruit? Make it quick, because the boars aren't going to wait for you." },
         { id = "h_again2", text = "Speak. I'd rather hear it now than find out later you were too proud to ask." },
+      },
+    },
+    go_own = {
+      lines = {
+        { id = "goo_default", narr = "He grunts, and for a moment his stern face softens into something like a grin.", text = "There was no valley for me, pup. I was born in a human camp. My first trial was stealing bread from a guard's table without being whipped for it. I failed. I tried again the next night, and the night after that." },
+      },
+      choices = {
+        { text = "Did you ever succeed?", next = "go_ow_succeed" },
+        { text = "How did you get out of the camp?", next = "go_ow_out" },
+        { text = "The young here have it easy by comparison.", next = "go_ow_easy", fx = { align = { honor = -1 } } },
+        { text = "Then you know why these trials matter.", next = "go_ow_matter", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    go_ow_succeed = {
+      lines = {
+        { id = "goos_default", text = "On the ninth night. I split the bread with the three orcs in my pen, and none of us got more than a mouthful. It was the best meal I ever had. A Horde is that: nine tries and a shared crust." },
+      },
+      choices = {
+        { text = "That's a good lesson.", next = "BACK", reply = "Remember it when you've got a full belly and a friend who doesn't.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    go_ow_out = {
+      lines = {
+        { id = "gooo_default", text = "The Warchief came. Thrall and his Frostwolves broke the walls one night, and we ran out under the stars. I'd never seen so many. I stood there staring at the sky until a grunt kicked me to keep moving." },
+      },
+      choices = {
+        { text = "That's a night to remember.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    go_ow_easy = {
+      lines = {
+        { id = "gooe_default", narr = "His eyes narrow.", text = "Easy? Good. That's what we bled for. I want every pup in this valley to grow up thinking a scorpid is the worst thing in the world. Let them stay that soft as long as the world allows." },
+      },
+      choices = {
+        { text = "I didn't think of it that way.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    go_ow_matter = {
+      lines = {
+        { id = "goom_default", text = "Aye. The trial isn't about scorpids or boars. It's about getting up the ninth time. Anyone can fight. A true member of the Horde keeps fighting after he's lost." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warrior = {
@@ -631,7 +680,7 @@ P:NPC {
       choices = {
         { text = "What have you learned about them?", next = "w2watch2" },
         { text = "Sleeping in pieces sounds dreadful.", next = "w2watch2" },
-        { text = "Something else, Zureetha.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zureetha.", next = "BACK" },
       },
     },
     w2watch2 = {
@@ -953,7 +1002,7 @@ P:NPC {
       lines = { { id = "r2_default", text = "For everything, mon. Orgrimmar be still half built, Razor Hill wants a new palisade, and every watchtower from here to de Southfury started as a pile my peons were supposed to cut. De Horde be a young nation, and young nations eat wood." } },
       choices = {
         { text = "And if the wood doesn't come?", next = "rest3" },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "I'd like to talk about something else, Foreman.", next = "BACK" },
       },
     },
     rest3 = {
@@ -974,7 +1023,7 @@ P:NPC {
     },
     trees2 = {
       lines = { { id = "t2_default", text = "Because peons need trainin' same as warriors, and better dey learn to swing an axe here where de only thing dey can hurt be a dead tree. Kaltunk gets de recruits and I get de peons, and I think he got de easier job." } },
-      choices = { { text = "Something else, Foreman.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Foreman?", next = "BACK" } },
     },
     survey = {
       lines = {
@@ -1178,7 +1227,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "Grain husks the guards threw out, rats when we could catch them, and once a boot, which I don't recommend. There were orcs beside me who had stopped caring whether they ate at all, and getting a bowl into their hands was the whole of my day." } },
       choices = {
         { text = "The lethargy took their hunger too?", next = "cook3" },
-        { text = "Something else, Galgar.", next = "BACK" },
+        { text = "I have another question for you, Galgar.", next = "BACK" },
       },
     },
     cook3 = {
@@ -1199,7 +1248,7 @@ P:NPC {
     },
     pot2 = {
       lines = { { id = "po2_default", text = "Forty on a quiet day, and more when Kaltunk gets a fresh lot through. The recruits eat first because they're going out, the grunts second because they've been out, and the peons last, though Thazz'ril's lot would eat first, middle and last if I let them." } },
-      choices = { { text = "Something else, Galgar.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Galgar.", next = "BACK" } },
     },
     zlagk = {
       lines = { { id = "zl_default", text = "He does, and good cuts too. Zlagk butchers what the recruits bring in and I stew what he can't sell, so between us nothing in this valley dies for nothing. He scowls at my scorpid, but he's never once left any in his bowl." } },
@@ -1294,7 +1343,7 @@ P:NPC {
       choices = {
         { text = "That's ruthless.", next = "w2wreck2" },
         { text = "Fair, all things considered.", next = "w2wreck2" },
-        { text = "Something else, Kzan.", next = "BACK" },
+        { text = "Let me take this another way, Kzan.", next = "BACK" },
       },
     },
     w2wreck2 = {

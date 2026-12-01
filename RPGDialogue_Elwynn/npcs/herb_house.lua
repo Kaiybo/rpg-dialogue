@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Easing suffering is holy work, Mallory.", next = "BACK", reply = "I'd like to think so, though the Brothers wouldn't put it that way. Thank you for saying it, because I don't hear it often.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Death should come when it comes, not out of a bottle.", next = "BACK", reply = "It comes when it comes either way, and I've only ever made it gentler. You'll understand when you've sat with someone who wished it would hurry.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mallory.", next = "BACK" },
+        { text = "Can we turn to something else, Mallory?", next = "BACK" },
       },
     },
     xapala = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "You're right not to gather there, Pomeroy.", next = "BACK", reply = "I'm glad you agree, because I've no wish to be digging among the dead. The living grow plenty to keep me busy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grave herbs have their uses. You're missing out.", next = "BACK", reply = "Maybe I am, but I'll sleep better for it. Let that lot dig in Duskwood themselves if they need it that badly.", fx = { align = { light = -1 } } },
-        { text = "Something else, Pomeroy.", next = "BACK" },
+        { text = "Let me take this another way, Pomeroy.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -296,7 +296,7 @@ P:NPC {
       choices = {
         { text = "All healing serves the same good. Both are gifts.", next = "BACK", reply = "That's how I've always seen it, though the Brothers don't always agree. Bless you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Herbs are for those without true faith, Pomeroy.", next = "BACK", reply = "There's many a faithful man been glad of a poultice, I can tell you. I'll not argue with your faith, but I'll keep picking.", fx = { align = { light = -1 } } },
-        { text = "Something else, Pomeroy.", next = "BACK" },
+        { text = "I'd like to talk about something else, Pomeroy.", next = "BACK" },
       },
     },
     xapala = {

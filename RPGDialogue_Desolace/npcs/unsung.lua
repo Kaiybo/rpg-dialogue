@@ -282,7 +282,7 @@ P:NPC {
       choices = {
         { text = "Real bread, then. You're right about the company.", next = "BACK", reply = "Thank you, dear, and I'll save you a slice of the good loaf, the one with the crust.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Conjured food keeps me alive and costs nothing. I'll stick to it.", next = "BACK", reply = "Suit yourself, dear, but you'll miss out on the stories that come with the bread.", fx = { align = { light = -1 } } },
-        { text = "Something else, Janet.", next = "BACK" },
+        { text = "Can we turn to something else, Janet?", next = "BACK" },
       },
     },
     xlock = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "That's generous. I'll pay for my bread, Janet.", next = "BACK", reply = "You're a dear, and I'll take your coin gladly, but the windowsill loaf stays where it is.", fx = { align = { order = 1 } } },
         { text = "A hungry soldier takes what he needs. That's fair.", next = "BACK", reply = "That's how I see it too, dear, and that's why the loaf stays on the windowsill every night.", fx = { align = { order = -1 } } },
-        { text = "Something else, Janet.", next = "BACK" },
+        { text = "I had something else on my mind, Janet.", next = "BACK" },
       },
     },
     hello = {

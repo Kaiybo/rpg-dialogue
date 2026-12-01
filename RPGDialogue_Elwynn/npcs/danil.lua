@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "I'll share what I conjure with the recruits, Brother.", next = "BACK", reply = "That's a kind heart, and the recruits will be grateful, especially the ones who spent their bread money on a whetstone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What I conjure is mine, Brother. They can buy theirs.", next = "BACK", reply = "It's yours, true enough, and I'll not press you, though I may mention it to the Light at vespers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "I'll eat first and sharpen second, Brother.", next = "BACK", reply = "A wise recruit, and rarer than you'd think. Take a loaf and a whetstone both.", fx = { align = { order = 1 } } },
         { text = "A sharp blade wins more than a full belly.", next = "BACK", reply = "Not if you faint before the first kobold. Take a loaf, at least, for my sake.", fx = { align = { order = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let's speak of something else, Brother.", next = "BACK" },
       },
     },
     xrogue = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Give them the fresh ones, Brother. Charity is never wasted.", next = "BACK", reply = "I'd like to, and some days I do. The Brothers can scold me for it later.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charity empties wagons. Sell the fresh ones and stay open.", next = "BACK", reply = "You're right, and I know it, and I'll still give them a fresh loaf now and then. Wagons can be refilled.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Can we turn to something else, Brother?", next = "BACK" },
       },
     },
     xapala = {

@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "I'd sleep, if the forest asked it of me.", next = "BACK", reply = "Then you'll make a good druid, and perhaps a lonely one. The forest asks slowly, so you've time to be sure.", fx = { align = { order = 1 } } },
         { text = "I'd rather stay awake and be useful.", next = "BACK", reply = "The Sentinels would cheer you for that, and I'll not argue. Teldrassil needs waking druids just now.", fx = { align = { order = -1 } } },
-        { text = "Something else, Mardant.", next = "BACK" },
+        { text = "Let me ask you about something else, Mardant.", next = "BACK" },
       },
     },
     spirits = {
@@ -473,7 +473,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience beats cleverness.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Frahun.", next = "BACK" },
+        { text = "I had something else on my mind, Frahun.", next = "BACK" },
       },
     },
   },
@@ -832,7 +832,7 @@ P:NPC {
       choices = {
         { text = "Simple questions matter.", next = "BACK", fx = { align = { light = 1 } }, reply = "They do, and the Goddess hears them more gladly than the grand ones, I think." },
         { text = "The Temple needs you more.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps, but the Temple has many voices already. This glade has mine." },
-        { text = "Something else, Shanda.", next = "BACK" },
+        { text = "Let me ask you about something else, Shanda.", next = "BACK" },
       },
     },
   },

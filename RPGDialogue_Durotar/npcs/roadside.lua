@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "I'll bring it back to you, mother.", next = "BACK", reply = "Thank you, child, more than I can say. Bring it home, so he can find his way.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "The dead don't need trinkets. You should let him go.", next = "BACK", reply = "Let him go? I'll let him go when the spirits know his name. Until then, I keep looking.", fx = { affinity = -2, align = { light = -1 } } },
-        { text = "Something else, if you'll allow it.", next = "BACK" },
+        { text = "Can we turn to something else, if you'll allow it?", next = "BACK" },
       },
     },
     camps_op = {
@@ -468,7 +468,7 @@ P:NPC {
       choices = {
         { text = "Did he learn it?", next = "w2teacher2" },
         { text = "Water doesn't have an accent.", next = "w2teacher2" },
-        { text = "Something else, Swart.", next = "BACK" },
+        { text = "I had something else on my mind, Swart.", next = "BACK" },
       },
     },
     w2teacher2 = {

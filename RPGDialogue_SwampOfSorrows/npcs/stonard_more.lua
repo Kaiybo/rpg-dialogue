@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "I'll leave Tok'Kar's pot alone, for your sake.", next = "BACK", reply = "Thank you, for my sake and the soldiers' both. A fight over Tok'Kar's pot is the last thing I need.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A good cookpot is worth a few insults.", next = "BACK", reply = "A few insults and a black eye, more like. Tok'Kar sleeps lighter than you'd think.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Dar.", next = "BACK" },
+        { text = "Can we turn to something else, Dar?", next = "BACK" },
       },
     },
     xlock = {
@@ -280,7 +280,7 @@ P:NPC {
         { text = "How did she tear her ear?", next = "w8_fav2" },
         { text = "She sounds like a fine beast.", next = "w8_fav2" },
         { text = "I'm a hunter. Let me look at her cough.", next = "w8_fav2", when = { class = "HUNTER" } },
-        { text = "Something else, Breyk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Breyk.", next = "BACK" },
       },
     },
     w8_fav2 = {
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Find him and see him properly punished.", next = "BACK", reply = "Punished, aye, and I'd hold him down myself. Ruag never found him, but I'm still looking.", fx = { align = { order = 1 } } },
         { text = "The swamp already took its toll. Let it lie.", next = "BACK", reply = "Let it lie? The rider still won't fly that route. But aye, the swamp took its due.", fx = { align = { order = -1 } } },
-        { text = "Something else, Breyk.", next = "BACK" },
+        { text = "I had something else on my mind, Breyk.", next = "BACK" },
       },
     },
     xdruid = {
@@ -703,7 +703,7 @@ P:NPC {
       choices = {
         { text = "A fair fight is a fool's fight.", next = "BACK", reply = "A fool's fight, aye, and my recruits need to learn that. Come and teach them.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Your warriors should fight fair. That's their strength.", next = "BACK", reply = "Strength, aye, until a rogue gets behind them. Fair or not, they need to know.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Malosh.", next = "BACK" },
+        { text = "I had something else on my mind, Malosh.", next = "BACK" },
       },
     },
     xmage = {
@@ -734,7 +734,7 @@ P:NPC {
       choices = {
         { text = "Hate keeps the blade sharp. I'll keep it.", next = "BACK", fx = { align = { honor = -1 } } },
         { text = "Respect for a worthy enemy. I understand.", next = "BACK", fx = { align = { honor = 1 } } },
-        { text = "Something else, Malosh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Malosh.", next = "BACK" },
       },
     },
     hello = {

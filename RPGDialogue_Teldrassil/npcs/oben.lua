@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Courage can live beside fear.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Oben.", next = "BACK" },
+        { text = "I had something else on my mind, Oben.", next = "BACK" },
       },
     },
   },

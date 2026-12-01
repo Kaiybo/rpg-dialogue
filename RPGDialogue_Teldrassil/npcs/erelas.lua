@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take a flight when I can.", next = "BACK" },
-        { text = "Something else, Erelas.", next = "BACK" },
+        { text = "I have another question for you, Erelas.", next = "BACK" },
       },
     },
     hello = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "They want to surprise you.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Erelas.", next = "BACK" },
+        { text = "Can we turn to something else, Erelas?", next = "BACK" },
       },
     },
   },

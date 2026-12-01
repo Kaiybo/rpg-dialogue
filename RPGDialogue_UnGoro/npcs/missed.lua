@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "rf2_default", text = "Some of it. Dey want to know what de beasts eat and how de crystals glow. Dey don't want to ride nothin', so dey be no rivals of mine. If an Alliance gnome ever ask me how to tame a ravasaur, though, I suddenly forget everything, mon." } },
       choices = {
         { text = "I'm Darkspear. I'd ride a ravasaur into battle gladly.", next = "BACK", reply = "Den come back when ya got de venom in ya blood, cousin, and we see if she likes ya face.", when = { race = "Troll" } },
-        { text = "Something else, Mor'vek.", next = "BACK" },
+        { text = "I had something else on my mind, Mor'vek.", next = "BACK" },
       },
     },
   },

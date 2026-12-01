@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Camphor? Where do you find that in the Undercity?", next = "w3_camphor" },
         { text = "I've lost a bolt or two to mildew myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you have my sympathy, which I do not hand out freely. Mildew is the only thief I cannot have hanged." },
-        { text = "Something else, quartermaster.", next = "BACK" },
+        { text = "I'd like to talk about something else, quartermaster.", next = "BACK" },
       },
     },
     w3_camphor = {
@@ -128,7 +128,7 @@ P:NPC {
     },
     quarter = {
       lines = { { id = "q_default", text = "Because it is the driest corner of a city built in a sewer, and because the mages and warlocks next door are my most particular customers. They ruin a robe a week between them, and they are never the ones who come to replace it." } },
-      choices = { { text = "Something else, quartermaster.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, quartermaster.", next = "BACK" } },
     },
     rf_store = {
       lines = { { id = "rf_s_default", text = "In the royal stores by the river gate, where I kept the garrison's woollens and the court's silks on separate floors, as was proper. I knew every bolt by touch. When the prince came home, I was counting linen for his welcome banners." } },

@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk up it the same way, head high.", next = "BACK", reply = "Then ye're braver than me, an' maybe wiser than Windsor, though I doubt it. Come back an' tell me how far ye got.", fx = { align = { honor = 1 } } },
         { text = "Head high gets you killed. I'll go quietly and take them from behind.", next = "BACK", reply = "Ha, now there's a plan I'd have liked tae hear before I ran! Mind ye take 'em from behind an' keep goin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "Let me ask you about something else, John.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "The worgs aren't to blame. Rend's orcs made them cruel.", next = "BACK", reply = "Aye, ye're right, an' that's the saddest part. The beasts were never the trouble; it's the hands that feed 'em.", fx = { align = { light = 1 } } },
         { text = "A worg's a worg. I'll kill every one I see.", next = "BACK", reply = "That's the way, an' the worgs'd say the same o' you. Mind the big ones by the altar.", fx = { align = { light = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "I have another question for you, John.", next = "BACK" },
       },
     },
     xapala = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Gladly. Every dwarf deserves one cold drink.", next = "BACK", reply = "Bless yer frosty fingers, friend! The first cold ale in the Steppes, an' I'll drink it slow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It'll cost you a mug, John. Nothing's free.", next = "BACK", reply = "A mug? I'd give ye two if I had 'em, but I've only the one an' I'm usin' it. Ye drive a hard bargain.", fx = { align = { light = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "Can we turn to something else, John?", next = "BACK" },
       },
     },
     xlock = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Those spirits are bound and suffering, John.", next = "BACK", reply = "Are they? *hic* Then I'll pity 'em next time they set my beard alight. That's hard tae hear.", fx = { align = { honor = 1 } } },
         { text = "Fire's fire, John. Pour me one and let it burn.", next = "BACK", reply = "Ha! A shaman after my own heart! Pour it is, an' let it burn all the way down.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "I had something else on my mind, John.", next = "BACK" },
       },
     },
     xcl_brd = {
@@ -535,7 +535,7 @@ P:NPC {
       choices = {
         { text = "I'll fight for the relics, but they go to scholars, not buyers.", next = "BACK", reply = "Scholars? Pal, scholars pay in footnotes, and footnotes don't buy balconies. Bring the relics, and we'll talk about who gets them later.", fx = { align = { light = 1 } } },
         { text = "Treasure's treasure. I'll carry it out, and we split the gold.", next = "BACK", reply = "Now that's a partner with sense! Fifty-fifty, minus expenses, minus overhead, which comes to about seventy-thirty, my way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Maxwort.", next = "BACK" },
+        { text = "I had something else on my mind, Maxwort.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -547,7 +547,7 @@ P:NPC {
       choices = {
         { text = "My beast won't dig up the dead for coin, Maxwort.", next = "BACK", reply = "Fair enough, buddy, I'll not push your beast. But if it happens to sniff somethin' shiny, you know where I live.", fx = { align = { light = 1 } } },
         { text = "If it can find gold, it'll find gold. Show me the coin.", next = "BACK", reply = "Ha! Now you're talkin' my language, friend. The coin comes after the gold, which is how it always works.", fx = { align = { light = -1 } } },
-        { text = "Something else, Maxwort.", next = "BACK" },
+        { text = "Let me ask you about something else, Maxwort.", next = "BACK" },
       },
     },
     xapala = {
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "Robbing the Dark Irons is practically a public service.", next = "BACK", reply = "That's what I've been tellin' everyone! Public service with a profit margin, the best kind.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'm nobody's burglar, Maxwort, not even a goblin's.", next = "BACK", reply = "Burglar's a strong word, pal, I prefer relic recovery specialist. Suit yourself, though.", fx = { align = { order = 1 } } },
-        { text = "Something else, Maxwort.", next = "BACK" },
+        { text = "I'd like to talk about something else, Maxwort.", next = "BACK" },
       },
     },
     xdruid = {
@@ -749,7 +749,7 @@ P:NPC {
       choices = {
         { text = "I'll hold them off while you work. We stick to your plan.", next = "BACK", reply = "Oh, thank you, pal, the Incarcinatrix needs exactly ninety seconds, give or take a small explosion. Shield up!", fx = { align = { order = 1 } } },
         { text = "Holding back's for cowards. I'll charge the nest and clear it.", next = "BACK", reply = "Oh no, no, no, please don't charge the nest, their mothers will come! At least let me get behind a rock first.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tinkee.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tinkee.", next = "BACK" },
       },
     },
     xapala = {
@@ -776,7 +776,7 @@ P:NPC {
       choices = {
         { text = "Dragon eggs for a stranger? Be careful, Tinkee.", next = "BACK", reply = "I am being careful, very careful, pal, I've got three locks on the egg box. It's the patron part I'm less sure about.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Science first. What your patron wants is his own affair.", next = "BACK", reply = "That's how I see it, mostly, on the good days. On the bad days I count the eggs twice.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tinkee.", next = "BACK" },
+        { text = "I had something else on my mind, Tinkee.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1024,7 +1024,7 @@ P:NPC {
       choices = {
         { text = "Selling to the Dark Irons arms the enemy. That's wrong, Yuka.", next = "BACK", reply = "Wrong, pal? It's business, and business doesn't take sides. If I don't sell to them, someone else will.", fx = { align = { honor = 1 } } },
         { text = "Good business is good business. I'd do the same.", next = "BACK", reply = "Now there's a customer who understands the market! You and I will get along fine, pal.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Yuka.", next = "BACK" },
+        { text = "Let's speak of something else, Yuka.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1036,7 +1036,7 @@ P:NPC {
       choices = {
         { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "That's the spirit, and a customer like you keeps the carts runnin'. Shot's on the counter.", fx = { align = { honor = 1 } } },
         { text = "I'll loot my shot off the Dark Iron dead, thanks.", next = "BACK", reply = "Free shot off the dead, eh? Smart, and cheap, and I hate it, but I'll admit it's good business.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Yuka.", next = "BACK" },
+        { text = "Let's speak of something else, Yuka.", next = "BACK" },
       },
     },
     xapala = {
@@ -1063,7 +1063,7 @@ P:NPC {
       choices = {
         { text = "Debts get paid. Good for you, Yuka.", next = "BACK", reply = "They do, pal, every last copper, and that mage is learning it one month at a time. Interest compounds.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He blew up a crate. Call it a lesson and move on.", next = "BACK", reply = "A lesson, pal? It was a very expensive crate. The Screwspigots don't do free lessons.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Yuka.", next = "BACK" },
+        { text = "Let me take this another way, Yuka.", next = "BACK" },
       },
     },
     xlock = {
@@ -1250,7 +1250,7 @@ P:NPC {
       choices = {
         { text = "A fighting beast should be raised with care, not cruelty.", next = "BACK", reply = "That's exactly how I do it, friend, and Opus agrees, for once. Care first, then the training.", fx = { align = { light = 1 } } },
         { text = "Worgs are weapons. Train them hard and point them at the enemy.", next = "BACK", reply = "Weapons, buddy? Then they'll turn on you the first chance they get. Kindness keeps 'em loyal.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kibler.", next = "BACK" },
+        { text = "Let's speak of something else, Kibler.", next = "BACK" },
       },
     },
     xapala = {
@@ -1286,7 +1286,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pay for one, like a proper customer.", next = "BACK", reply = "Now that's a proper customer! I'll pick you the best of the litter.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Clever pup. I'd still have tried, Kibler.", next = "BACK", reply = "And you'd have lost a boot, buddy. Opus would have laughed for a week.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kibler.", next = "BACK" },
+        { text = "I have another question for you, Kibler.", next = "BACK" },
       },
     },
     xhsham = {
@@ -1781,7 +1781,7 @@ P:NPC {
       choices = {
         { text = "I'll never kneel the way Rend's casters do. Mark that.", next = "BACK", reply = "Good, and I'll take your word on it. The riders will too.", fx = { align = { light = 1 } } },
         { text = "Rend's casters have power worth learning from.", next = "BACK", reply = "They have power, and they've paid for it in their souls. Learn carefully, if you must.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vahgruk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vahgruk.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1827,7 +1827,7 @@ P:NPC {
       choices = {
         { text = "Good. Thal'trak deserves to know she's avenged.", next = "BACK", reply = "He does. Too many of us lost our families in the camps and never got them back.", fx = { align = { light = 1 } } },
         { text = "Let them tell it. Fear of the Horde serves us.", next = "BACK", reply = "It does, out here. The ogres will think twice about taking Horde scouts again.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vahgruk.", next = "BACK" },
+        { text = "I had something else on my mind, Vahgruk.", next = "BACK" },
       },
     },
     hello = {

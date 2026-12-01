@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Then I'll share it gladly, and nothing will crawl into your stew.", next = "BACK", reply = "That's all I ask of any guest, and you're welcome here. Sit, and tell me about your travels.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your friend has a point, Sam. You trust strangers too easily.", next = "BACK", reply = "Perhaps he does, but he's never shared his stew with me either. I'll take my chances with you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sam.", next = "BACK" },
+        { text = "Let me take this another way, Sam.", next = "BACK" },
       },
     },
     xdruid = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep watch tonight, so you can rest.", next = "BACK", reply = "You'd do that for a stranger? Then I'll make you the best cup of tea you've ever had.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man who can't defend himself shouldn't sleep on the road.", next = "BACK", reply = "Maybe not, but I like the road too much to give it up. I'll take my kettle and my chances.", fx = { align = { light = -1 } } },
-        { text = "Something else, Sam.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sam.", next = "BACK" },
       },
     },
     hello = {

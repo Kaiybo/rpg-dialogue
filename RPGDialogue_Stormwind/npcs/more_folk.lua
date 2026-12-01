@@ -55,7 +55,7 @@ P:NPC {
       choices = {
         { text = "Why Booty Bay, of all places?", next = "galvan_bay" },
         { text = "That's a heavy promise to carry.", next = "promise" },
-        { text = "Something else, Hank.", next = "BACK" },
+        { text = "Let me ask you about something else, Hank.", next = "BACK" },
       },
     },
     galvan_bay = {
@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "A promise kept that long deserves respect.", next = "BACK", reply = "Respect's fine, but I'd sooner have six good bracers. Still, I thank you for saying it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Twenty years is long enough. He's not coming back.", next = "BACK", reply = "Maybe not, but a promise doesn't end because the man who heard it left. That's rather the point of one.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Hank.", next = "BACK" },
+        { text = "I have another question for you, Hank.", next = "BACK" },
       },
     },
     order = {
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "pl_default", text = "Look at the joints first, never the shine, because that's where a blade finds you. A plate that moves with you is worth two that look grand on a stand in the Trade District." } },
       choices = {
         { text = "I'll check my joints tonight.", next = "BACK", reply = "Do, and oil them, and you'll live longer than half the knights in this city." },
-        { text = "Something else, Hank.", next = "BACK" },
+        { text = "Can we turn to something else, Hank?", next = "BACK" },
       },
     },
     e3_fail = {
@@ -216,7 +216,7 @@ P:NPC {
       choices = {
         { text = "The refugees should be counted and housed.", next = "refugees", fx = { align = { light = 1 } } },
         { text = "The city can't take everyone who knocks.", next = "refugees", fx = { align = { light = -1 } } },
-        { text = "Something else, Factor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Factor.", next = "BACK" },
       },
     },
     refugees = {
@@ -414,7 +414,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Because the things that happen to Shaw's people can't be explained to a priest in the Cathedral, and shouldn't be written in a healer's ledger. I ask no questions about where they've been, and they ask none about my methods." } },
       choices = {
         { text = "What are your methods?", next = "green" },
-        { text = "Something else, Doc.", next = "BACK" },
+        { text = "Let's speak of something else, Doc.", next = "BACK" },
       },
     },
     green = {
@@ -579,7 +579,7 @@ P:NPC {
     },
     short_defias = {
       lines = { { id = "sd_default", text = "The Defias, the drought, and the farmers who left. I don't pretend to understand who's to blame, but I know the sheep didn't leave on their own." } },
-      choices = { { text = "Something else, Clavicus.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Clavicus.", next = "BACK" } },
     },
     kinds = {
       lines = {
@@ -678,7 +678,7 @@ P:NPC {
     },
     an_list = {
       lines = { { id = "anl_default", text = "Students who did well, students who did badly, and a short column at the end for those we would like to find again. Morganth heads the last one, and I'd be very glad to strike him off it." } },
-      choices = { { text = "Something else, Sorcerer.", next = "BACK", fx = { learn = { "morganth" } } } },
+      choices = { { text = "Let's speak of something else, Sorcerer.", next = "BACK", fx = { learn = { "morganth" } } } },
     },
     an_sky = {
       big = true,
@@ -686,7 +686,7 @@ P:NPC {
       choices = {
         { text = "Your wards, your rules. I'll keep them.", next = "BACK", reply = "Thank you. Courtesy between orders is rarer than it should be, and I'll remember yours.", fx = { align = { order = 1 } } },
         { text = "My people kept older wards than these.", next = "BACK", reply = "I don't doubt it, and older wards have failed before. These ones are mine, and they haven't.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sorcerer.", next = "BACK" },
+        { text = "I had something else on my mind, Sorcerer.", next = "BACK" },
       },
     },
     hello = {
@@ -730,7 +730,7 @@ P:NPC {
     },
     watched = {
       lines = { { id = "w_default", text = "Yes, we should have, and that is the lesson every Sanctum learns too late. The dark arts don't announce themselves; they arrive as a question that seems harmless." } },
-      choices = { { text = "Something else, Sorcerer.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Sorcerer.", next = "BACK" } },
     },
     dalaran = {
       lines = { { id = "d_default", text = "Behind its walls and its shield, rebuilding, since Archimonde left it in ruin. The Kirin Tor are reclusive now and slow to trust, and they struggle to contain the wild arcane energies the destruction left behind.", fx = { learn = { "dalaran", "kirin_tor" } } } },
@@ -829,7 +829,7 @@ P:NPC {
       lines = { { id = "d6_milton2_a", text = "Only about whether a book belongs to the catalogue or to the shelf, which sounds like nothing and has lasted us four years. He thinks a book exists once it's written down, and I think it exists once it's put back, and the truth is somewhere in the reading room." } },
       choices = {
         { text = "I'll be careful to put books back, then.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Donyal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Donyal.", next = "BACK" },
       },
     },
     d6_readers = {
@@ -847,7 +847,7 @@ P:NPC {
       },
       choices = {
         { text = "Interesting reading for a court lady.", next = "BACK", fx = { learn = { "prestor" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
 
@@ -1024,7 +1024,7 @@ P:NPC {
     },
     dalaran = {
       lines = { { id = "da_default", text = "Ours is a candle to Dalaran's sun, or it was, before the city fell. Who knows what was lost in the burning, and that's why I can't bear to turn away even a single page.", fx = { learn = { "dalaran" } } } },
-      choices = { { text = "Something else, Garion.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Garion.", next = "BACK" } },
     },
     shelves = {
       lines = {
@@ -1083,7 +1083,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep an eye out for that seal.", next = "BACK" },
-        { text = "Something else, Garion.", next = "BACK" },
+        { text = "I have another question for you, Garion.", next = "BACK" },
       },
     },
   },

@@ -244,7 +244,7 @@ P:NPC {
         { id = "rag_default", text = "About the nobles, yes, and I'd say so to their faces at any supper they cared to invite me to. Where we parted was what came after, because I thought a man could be angry at the crown and still come home in the evening." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
 

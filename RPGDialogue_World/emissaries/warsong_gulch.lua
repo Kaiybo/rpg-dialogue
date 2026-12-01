@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "Why do the Warsong want that valley in particular?", next = "gulch_why" },
         { text = "Silverwing Hold must be well defended.", next = "gulch_hold" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
     gulch_why = {
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "mle_default", text = "There's little enough timber in the Barrens, and the orcs won't buy from the goblins at goblin prices when there's a forest a day's march north. So they come to Ashenvale, because it's near and it's rich and because they think the trees don't belong to anyone." } },
       choices = {
         { text = "And you think the trees belong to someone.", next = "mill_peace" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     mill_peace = {
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Do many answer your call?", next = "city_answer" },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I had something else on my mind, Sentinel.", next = "BACK" },
       },
     },
     city_answer = {
@@ -253,7 +253,7 @@ P:NPC {
       choices = {
         { text = "Spare those who yield. The Light asks mercy of us.", next = "BACK", reply = "Then you will be welcome at the Hold, paladin, for mercy is hard to carry into the gulch. Elune smiles on the merciful, I think, even when they are not her own.", fx = { opinion = { orcs = "mercy" }, align = { light = 1 } } },
         { text = "An orc who yields today cuts trees tomorrow.", next = "BACK", reply = "A hard truth, paladin, and one I have learned on the riverbank myself. Strike if you must, but do not take any joy in it, for that is how the orcs lost themselves.", fx = { opinion = { orcs = "hate" }, align = { light = -1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
     x_rogue = {
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "xh_default", text = "They do, and you'll see it if you ride through. The bears go hungry where the groves are cleared, the nightsabers move north, and the furbolgs, who were never easy neighbors, grow wilder every season that the axes come closer." } },
       choices = {
         { text = "Then I'll hunt the hunters who drive them out.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me ask you about something else, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -354,7 +354,7 @@ P:NPC {
       choices = {
         { text = "What's the mill like?", next = "gulch_mill" },
         { text = "I've heard the Silverwing are hard to fight.", next = "gulch_elves" },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "Let me ask you about something else, Outrider.", next = "BACK" },
       },
     },
     gulch_mill = {
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "It's true, and I won't lie to a druid about it. Hellscream's warriors killed Cenarius in that forest, and the night elves will never forgive us, but most of the Warsong at the mill never saw that battle, and we fight for wood, not for gods." } },
       choices = {
         { text = "I'll pray the forest forgives you, even if they don't.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else, Outrider.", next = "BACK" },
+        { text = "I'd like to talk about something else, Outrider.", next = "BACK" },
       },
     },
   },

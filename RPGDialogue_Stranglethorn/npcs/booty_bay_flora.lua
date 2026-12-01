@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Which of them is the most valuable?", next = "herbs_lotus" },
         { text = "You must have picked some strange ones out here.", next = "herbs_kelp" },
-        { text = "Something else, Flora.", next = "BACK" },
+        { text = "Let's speak of something else, Flora.", next = "BACK" },
       },
     },
     herbs_lotus = {
@@ -99,7 +99,7 @@ P:NPC {
     },
     herbs_kelp = {
       lines = { { id = "hk_default", text = "Stranglekelp, without a doubt, because you have to dive for it in the bay and the murlocs think it belongs to them. It feels like wet leather and smells like low tide, but the alchemists pay well for it, and Glyx down the stairs will take every strand I bring him once I've rinsed it to his liking." } },
-      choices = { { text = "Something else, Flora.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Flora.", next = "BACK" } },
     },
 
     -- The dangers, and the one stance node
@@ -128,7 +128,7 @@ P:NPC {
     },
     danger_venture = {
       lines = { { id = "dv_default", text = "Nesingwary's people grumble about them, and the Rebel camp in the north fights them when it can, but the goblins in this port won't say a word against another goblin's profit. I've written to the Baron twice, and both times I was thanked very politely for my letter." } },
-      choices = { { text = "Something else, Flora.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Flora.", next = "BACK" } },
     },
 
     -- Why she's here
@@ -207,7 +207,7 @@ P:NPC {
     },
     harbour_raiders = {
       lines = { { id = "hrr_default", text = "Fleet Master Seahorn's sailors promised to keep an eye out for her name, and they meant it, I think, but the sea is very wide and they've the Bloodsail to worry about. Every so often one of them stops at my door to say they've heard nothing, which is kind, and which I dread." } },
-      choices = { { text = "Something else, Flora.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "Can we turn to something else, Flora?", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
     harbour_hope = {
       big = true,
@@ -221,27 +221,27 @@ P:NPC {
     -- Who the player is
     k_herb = {
       lines = { { id = "kh_default", text = "Pick at midday, when the panthers sleep and the Kingsblood's sap runs thickest, and never pull Fadeleaf by the stem, because it turns to slime in your hand. And bring me whatever you can't name, friend, because I've been learning this jungle for six years and it still surprises me." } },
-      choices = { { text = "Something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
     },
     xdruid = {
       lines = { { id = "xd_default", text = "I've felt it near the troll ruins, where nothing grows quite right and the flowers come up the wrong colour. I put it down to old blood in the soil, but I'd sooner hear what a druid makes of it, because I only know plants, and you know what's beneath them." } },
-      choices = { { text = "Something else, Flora.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Flora.", next = "BACK" } },
     },
     xsham = {
       lines = { { id = "xs_default", text = "I believe you, though I can't hear them myself. When the storms come in off the sea, the whole jungle goes quiet in a way I don't like, and the herbs I pick on those days never keep, as though something in them took fright." } },
-      choices = { { text = "Something else, Flora.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Flora.", next = "BACK" } },
     },
     k_nelf = {
       lines = { { id = "kn_default", text = "Clumsily, by your standards, I'm sure, with a knife and a satchel and a lot of apologising. A kaldorei woman came through two summers ago and showed me how to take Wild Steelbloom without killing the plant, and I've taught it that way ever since." } },
-      choices = { { text = "Something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_tauren = {
       lines = { { id = "kt_default", text = "I was raised to thank the Light, friend, but I've taken to saying a word over the plants as I cut them, and I learned that from a tauren who stood where you're standing. I can't say whom I'm thanking, exactly, but it seems wrong to take without saying anything at all." } },
-      choices = { { text = "Something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this another way, Flora.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_troll = {
       lines = { { id = "ktr_default", text = "So I've heard, and the tribes who drove your people out are still sitting on the best Purple Lotus in the south. Tell me, did the Darkspear have a use for Fadeleaf? I've a feeling it was meant for more than the alchemists ever found." } },
-      choices = { { text = "Something else, Flora.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else, Flora?", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

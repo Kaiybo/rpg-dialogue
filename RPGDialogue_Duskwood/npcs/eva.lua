@@ -62,19 +62,19 @@ P:NPC {
     },
     op_light_1 = {
       lines = { { id = "op_light_r1", text = "A good answer, and an honest one, which the Church rarely manages. The cards like you better for it; they turned the Lamp just now, see?" } },
-      choices = { { text = "Something else, Madame.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Madame.", next = "BACK" } },
     },
     op_light_2 = {
       lines = { { id = "op_light_r2", text = "Then the cards will bore you, and you'll come back anyway, because the sceptics always do. The Blade turns up for people like you, and it cuts both ways." } },
-      choices = { { text = "Something else, Madame.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Madame.", next = "BACK" } },
     },
     op_light_3 = {
       lines = { { id = "op_light_r3", text = "My cards are sure of nothing, child; they only see further than you do. Still, I'm flattered, and you may sit a little longer for free." } },
-      choices = { { text = "Something else, Madame.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Madame.", next = "BACK" } },
     },
     op_light_4 = {
       lines = { { id = "op_light_r4", text = "Does she? Then she watches very quietly. The cards turn up the Moon for your people, and it's always half in shadow." } },
-      choices = { { text = "Something else, Madame.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Madame.", next = "BACK" } },
     },
     xwarcl = {
       big = true,
@@ -82,7 +82,7 @@ P:NPC {
       choices = {
         { text = "I'll strike when the time comes. Hesitation kills.", next = "BACK", reply = "Then strike true, warrior, and strike only once, for the thing with many faces will show you a kind one first.", fx = { align = { order = 1 } } },
         { text = "I'll wait and watch. The cards don't decide for me.", next = "BACK", reply = "No, they never do, and I'm glad you know it. Watch closely, though, because waiting too long is a choice as well.", fx = { align = { order = -1 } } },
-        { text = "Something else, Madame.", next = "BACK" },
+        { text = "Let me ask you about something else, Madame.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "I'll face whatever the cards foretold. Fate won't scare me.", next = "BACK", reply = "Brave words, and the cards have heard brave words before. Carry them up into the dark with you, hunter, and see whether they still sound brave there.", fx = { align = { order = 1 } } },
         { text = "Cards are cards. I make my own fate.", next = "BACK", reply = "Many have told me so, and many come back to my table when their own fate runs short. The door will be open when you do.", fx = { align = { order = -1 } } },
-        { text = "Something else, Madame.", next = "BACK" },
+        { text = "Let me ask you about something else, Madame.", next = "BACK" },
       },
     },
     xrogue = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Then I'll choose mercy, whenever I can.", next = "BACK", reply = "Mercy will cost you, child, and you'll pay it gladly or you'll pay it bitterly. The cards will be watching which.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Justice comes first. Mercy is for those who earn it.", next = "BACK", reply = "That is the road most paladins take, and it is a straight one. Mind it doesn't run straight past someone who needed you.", fx = { align = { light = -1 } } },
-        { text = "Something else, madame.", next = "BACK" },
+        { text = "Let me take this another way, madame.", next = "BACK" },
       },
     },
     hu_eva = {
@@ -162,7 +162,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take brave, Madame.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Madame.", next = "BACK" },
+        { text = "Let me ask you about something else, Madame.", next = "BACK" },
       },
     },
     hu_eva_x = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "That sounds rather sad, Madame.", next = "BACK",
           reply = "Sad? It's the only reason anyone in Darkshire gets out of bed, dear, so I'd call it useful." },
-        { text = "Something else, Madame.", next = "BACK" },
+        { text = "Can we turn to something else, Madame?", next = "BACK" },
       },
     },
     hello = {

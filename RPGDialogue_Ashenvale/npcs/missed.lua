@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "f_default", text = "They were hunters and honey gatherers, and they sang at the full moon. Then the water and the roots turned sour, and they grew angry at everything, and now they sing only before they kill.", fx = { learn = { "furbolgs" } } } },
       choices = {
         { text = "Where does the sourness come from?", next = "sour" },
-        { text = "Something else, Krolg.", next = "BACK" },
+        { text = "Let me ask you about something else, Krolg.", next = "BACK" },
       },
     },
     sour = {
@@ -63,14 +63,14 @@ P:NPC {
       lines = { { id = "sp_default", text = "Krolg does not know, and he has asked the spirits many nights. Maybe he drank from a different stream, or maybe he is only stubborn, as his mother always said he was." } },
       choices = {
         { text = "Stubbornness has its uses.", next = "BACK", reply = "Ha! So Krolg's mother also said, when she was not angry with him.", fx = { affinity = 1 } },
-        { text = "Something else, Krolg.", next = "BACK" },
+        { text = "I had something else on my mind, Krolg.", next = "BACK" },
       },
     },
     names = {
       lines = { { id = "n_default", text = "Ran Bloodtooth is the worst, a cruel hunter who has killed many who would not follow, and he camps to the north with the bones of the dead about him. Above him is Chief Murgut, who holds the Foulweald with his totem and his fear." } },
       choices = {
         { text = "What must be done about them?", next = "done" },
-        { text = "Something else, Krolg.", next = "BACK" },
+        { text = "Let's speak of something else, Krolg.", next = "BACK" },
       },
     },
     done = {
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "ot2_default", text = "Krolg could try, but the way is through the green weeping forest, where the demons walk. And Krolg would not leave the frightened ones of the Foulweald alone with Bloodtooth. When the badness is broken here, maybe, Krolg will go north and sing with the Timbermaw." } },
       choices = {
         { text = "I'm a night elf. My people wronged yours, I think.", next = "BACK", reply = "Some of the tall folk, maybe. But the elf woman sent you, and you came. Krolg remembers kindness longer than wrongs.", when = { race = "NightElf" } },
-        { text = "Something else, Krolg.", next = "BACK" },
+        { text = "I have another question for you, Krolg.", next = "BACK" },
       },
     },
     w_song = {
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a beautiful song.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Krolg.", next = "BACK" },
+        { text = "I have another question for you, Krolg.", next = "BACK" },
       },
     },
   },

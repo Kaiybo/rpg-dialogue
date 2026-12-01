@@ -140,7 +140,7 @@ P:NPC {
     },
     flights = {
       lines = { { id = "fl_default", text = "Black scale drinks the heat and gives it back slowly, and that is what you want against fire. Blue and green are rarer out here, and I trade for them when a caravan is foolish enough to come this far." } },
-      choices = { { text = "Something else, Thorkaf.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Thorkaf.", next = "BACK" } },
     },
     whelps = {
       lines = { { id = "w_default", text = "Dangerous, yes, and that is why the armor is worth wearing. A whelp is small, but its mother is not, and the black dragons do not forgive a hunter who gets careless near Lethlor Ravine." } },

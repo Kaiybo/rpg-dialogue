@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not let someone else feed him?", next = "w2_trouble2" },
-        { text = "Something else, Agnar.", next = "BACK" },
+        { text = "Let me take this another way, Agnar.", next = "BACK" },
       },
     },
     w2_trouble2 = {
@@ -47,7 +47,7 @@ P:NPC {
         { id = "w2_trouble2_l", text = "Because he chose me tae grieve at, an' a gryphon's grief is a long thing. His rider fell at Shadra'Alor tae a Vilebranch spear. I'll climb that ledge every mornin' till Thunderclaw decides he's done mournin'." },
       },
       choices = {
-        { text = "Something else, Agnar.", next = "BACK" },
+        { text = "Let me ask you about something else, Agnar.", next = "BACK" },
       },
     },
     dw_spirit = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "That's a fine belief, Agnar. I hope it's true.", next = "BACK", reply = "It's true enough for me, an' the birds behave like it's true. That's all a handler needs.", fx = { align = { light = 1 } } },
         { text = "A beast is a beast. Spirits are a story for children.", next = "BACK", reply = "Say that tae a gryphon an' see where ye land. Ironforge dwarves always want things they can weigh on a scale.", fx = { align = { light = -1 } } },
-        { text = "Something else, Agnar.", next = "BACK" },
+        { text = "Let me take this another way, Agnar.", next = "BACK" },
       },
     },
     dw_ram = {
@@ -123,7 +123,7 @@ P:NPC {
       lines = {
         { id = "fp_default", text = "Ask a night elf, for I'm only a dwarf wi' a pail o' meat. All I know is that they're gentle when they're happy an' fierce when they're no', which is true o' most creatures, dwarves included." },
       },
-      choices = { { text = "Something else, Agnar.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Agnar?", next = "BACK" } },
     },
 
     gryphons = {

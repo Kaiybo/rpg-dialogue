@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Then I'll serve where you put me, General.", next = "BACK", reply = "Good. Discipline on the wall is all I ask, and the gates are where they stay.", fx = { align = { order = 1 } } },
         { text = "Your walls need what I bring, General, gates or not.", next = "BACK", reply = "It may, and I'll use it if the walls are breached. Until then, keep it outside my gates.", fx = { align = { order = -1 } } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let's speak of something else, General.", next = "BACK" },
       },
     },
     xdruid = {
@@ -170,6 +170,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. The gate can spare me a moment more." },
       },
       choices = {
+        { text = "Did you serve under Anduin Lothar, General?", next = "mj_lothar" },
         { text = "Gryan's militia is holding, General, but barely.", next = "dd_marcus_w", when = { questDone = TODO_QUEST("The People's Militia") } },
 
         { text = "The army doesn't seem to be helping Lakeshire.", next = "army" },
@@ -195,6 +196,54 @@ P:NPC {
       },
     },
 
+    mj_lothar = {
+      lines = {
+        { id = "mjl_default", narr = "He straightens his back, as if the old commander might still be watching.", text = "I did, as a young lieutenant in the Second War, from the exodus out of burning Stormwind to the gates of Blackrock Spire. The Lion of Azeroth. He led from the front, slept in the mud with his men, and never once asked a soldier to do what he would not." },
+      },
+      choices = {
+        { text = "How did he die?", next = "mj_lo_death" },
+        { text = "What did you learn from him?", next = "mj_lo_learn" },
+        { text = "A commander belongs at the front, like Lothar.", next = "mj_lo_front", fx = { align = { honor = 1 } } },
+        { text = "A general who dies leaves an army leaderless.", next = "mj_lo_back", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mj_lo_death = {
+      lines = {
+        { id = "mjld_default", text = "At the foot of Blackrock Spire, in single combat with the orc Warchief, Orgrim Doomhammer. I was close enough to hear his blade shatter. Turalyon took up his banner, and we won the war, but I don't think any of us ever stopped feeling we'd lost him." },
+      },
+      choices = {
+        { text = "That's a heavy memory.", next = "BACK", reply = "The heaviest I carry, and I carry a good many.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mj_lo_learn = {
+      lines = {
+        { id = "mjll_default", text = "That a soldier will follow orders, but he will only follow a man he trusts into the fire. Trust is built in the small things. Remembering a name. Sharing a ration. I try to do those things still, though my men are many more now." },
+      },
+      choices = {
+        { text = "Good lessons.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mj_lo_front = {
+      lines = {
+        { id = "mjlf_default", narr = "He nods slowly.", text = "Spoken like a true soldier of Stormwind. Lothar would have liked you. Though I'll admit, at my age, I lead from the gate more than the front, and the gate is quite far enough." },
+      },
+      choices = {
+        { text = "The gate needs leading too.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mj_lo_back = {
+      lines = {
+        { id = "mjlb_default", text = "There is wisdom in that, and I won't pretend otherwise. When Lothar fell, it was Turalyon's steadiness that saved us, not his courage alone. A general must choose his battles, and his death, with care." },
+      },
+      choices = {
+        { text = "Wise words, General.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     army = {
       big = true,
       lines = {
@@ -308,7 +357,7 @@ P:NPC {
     },
     duty_what = {
       lines = { { id = "duty_what_l", text = "What Lothar's soldiers did when the orders ran out: find the nearest people in trouble and stand in front of them. Redridge, if you want my advice; Lakeshire's watch can't hold that bridge alone." } },
-      choices = { { text = "Something else, General.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind, General.", next = "BACK", fx = { affinity = 1 } } },
     },
     scouts = {
       lines = { { id = "scouts_l", text = "I need them everywhere. The army never trained many; a human with a bow and a hound was a poacher, in my day, and now I'd pay one in gold to tell me what the Blackrock orcs are doing in the Redridge hills." } },
@@ -333,7 +382,7 @@ P:NPC {
       lines = { { id = "sentinels_l", text = "So I hear, and I hear they do it well. Your Sentinels are all volunteers and all soldiers, which is more than I can say of the Watch; I'd learn from them if Darnassus weren't so far." } },
       choices = {
         { text = "They'd teach you, if you asked.", next = "sentinels_ask" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I had something else on my mind, General.", next = "BACK" },
       },
     },
     sentinels_ask = {
@@ -524,7 +573,7 @@ P:NPC {
       choices = {
         { text = "Then keep the file thin. I'll give you no reason.", next = "BACK", reply = "That's what they all say, pal, and the thin ones are always the most expensive. Renzik's watchin'.", fx = { align = { order = 1 } } },
         { text = "Files burn, Renzik. Mine especially.", next = "BACK", reply = "Files burn, sure, and Renzik keeps copies, pal, in three places, one of 'em fireproof. Try harder.", fx = { align = { order = -1 } } },
-        { text = "Something else, Renzik.", next = "BACK" },
+        { text = "Can we turn to something else, Renzik?", next = "BACK" },
       },
     },
     xdruid = {
@@ -729,7 +778,7 @@ P:NPC {
       choices = {
         { text = "Understood, Major. I'll keep my hands in sight.", next = "BACK", reply = "Good. Keep them there, and we'll get along.", fx = { align = { order = 1 } } },
         { text = "Your reports tell half of it, Major.", next = "BACK", reply = "Then I'll read the other half too, and I'll keep both eyes on you while I do.", fx = { align = { order = -1 } } },
-        { text = "Something else, Major.", next = "BACK" },
+        { text = "I had something else on my mind, Major.", next = "BACK" },
       },
     },
     xdruid = {
@@ -949,7 +998,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pay for my roll and keep your secret.", next = "BACK", reply = "Thank you, friend. Some secrets taste better with butter.", fx = { align = { honor = 1 } } },
         { text = "Six rolls? I'll take them, and pay you next time.", next = "BACK", reply = "Next time, is it? That's what the last one said, friend, and the one before. Still, take them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Let me take this another way, Thomas.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1061,7 +1110,7 @@ P:NPC {
     },
     shop = {
       lines = { { id = "s_default", text = "A shop waits for customers. A basket goes and finds them. Besides, the rent in this city would make a dwarf weep." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
     flour = {
       lines = { { id = "f_default", text = "It is, and it comes from Elwynn's mills these days. Half the bread in this city was Westfall wheat once, but not since the farms went.",

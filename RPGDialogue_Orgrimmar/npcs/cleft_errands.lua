@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "Have you caught anyone yet?", next = "w2watch2" },
         { text = "That sounds like guard work, not yours.", next = "w2watch2" },
-        { text = "Something else, Drok.", next = "BACK" },
+        { text = "Let's speak of something else, Drok.", next = "BACK" },
       },
     },
     w2watch2 = {
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "Eleven years in the internment camps, friend, in a pen you could cross in twenty steps. When Thrall broke us out, I promised myself I'd never stand still again unless someone made me, and nobody's tried yet." } },
       choices = {
         { text = "Which camp were you in?", next = "camp" },
-        { text = "Something else, Drok.", next = "BACK" },
+        { text = "Let's speak of something else, Drok.", next = "BACK" },
       },
     },
     camp = {
@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help. Peace is worth the quiet work.", next = "BACK", reply = "Keldran will be glad of the help. He's been carrying letters to the coast alone for longer than he'd admit.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The humans caged us. Let them believe what they like.", next = "BACK", reply = "They may, and they will, until the day we need them to believe otherwise. I'd rather plant the seed now.", fx = { align = { light = -1 } } },
-        { text = "Something else, Drok.", next = "BACK", fx = { learn = { "burning_blade" } } },
+        { text = "Let me take this another way, Drok.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     name = {
@@ -157,7 +157,7 @@ P:NPC {
     cleft = {
       lines = { { id = "cl_default", text = "Warlocks on one side, rogues on the other, and poison and reagents sold in between, while everyone pretends not to be listening. I walk the ramp because a man who's always moving is a man nobody bothers to watch." },
       },
-      choices = { { text = "Something else, Drok.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Drok?", next = "BACK" } },
     },
     oldhorde = {
       big = true,
@@ -251,7 +251,7 @@ P:NPC {
       choices = {
         { text = "Then why work so close to them?", next = "w2locks2" },
         { text = "Some doors should stay shut.", next = "w2locks2" },
-        { text = "Something else, Keldran.", next = "BACK" },
+        { text = "I have another question for you, Keldran.", next = "BACK" },
       },
     },
     w2locks2 = {
@@ -291,7 +291,7 @@ P:NPC {
     },
     takata = {
       lines = { { id = "tk_default", text = "A warrior who doesn't care for warlocks and won't pretend to, which makes for honest company beside Maurin. Takata hunts anything demonic in that valley, and hates the smell of centaur dung nearly as much as the Blade." } },
-      choices = { { text = "Something else, Keldran.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Keldran?", next = "BACK" } },
     },
     why = {
       lines = { { id = "wh_default", text = "Because the Alliance is pushing deeper into Kalimdor every season, and they draw conclusions from what they find. If they decide the Horde has bargained with the Burning Legion again, no ambassador in Theramore will ever take our word for anything." } },
@@ -322,7 +322,7 @@ P:NPC {
       choices = {
         { text = "That's not your choice to make. Tell him.", next = "BACK", reply = "Maybe you're right, and maybe I should. But he has a hundred fires, and I'd rather not light another.", fx = { align = { order = 1 } } },
         { text = "Sometimes the work gets done faster without asking.", next = "BACK", reply = "Exactly, and that's how I've always worked. If I'm wrong, the mistake is mine alone.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Keldran.", next = "BACK" },
+        { text = "I had something else on my mind, Keldran.", next = "BACK" },
       },
     },
     magic = {
@@ -331,7 +331,7 @@ P:NPC {
     },
     maurin = {
       lines = { { id = "ma_default", text = "Maurin knows how the Blade's warlocks think, because he once studied what they study, and he's of your people, so he doesn't frighten easily. A sword cuts down the demon, but it takes a warlock to know where the next one will be called." } },
-      choices = { { text = "Something else, Keldran.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Keldran.", next = "BACK" } },
     },
   },
 
@@ -377,7 +377,7 @@ P:NPC {
       choices = {
         { text = "Would the Hand ask that of me?", next = "w2finger2" },
         { text = "That seems a high price for a name.", next = "w2finger2" },
-        { text = "Something else, Therzok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Therzok.", next = "BACK" },
       },
     },
     w2finger2 = {
@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "tz_shenthul2_l", text = "On the other days I do what Shenthul tells me and keep my opinions for the training floor. A clan that cut off its own fingers for its oaths doesn't break them over a difference of temper, recruit." } },
       choices = {
         { text = "Good. The Hand should obey its leader.", next = "BACK" },
-        { text = "Something else, Therzok.", next = "BACK" },
+        { text = "I have another question for you, Therzok.", next = "BACK" },
       },
     },
     tz_pirates = {
@@ -465,7 +465,7 @@ P:NPC {
     },
     satchel = {
       lines = { { id = "sa_default", text = "Then you'll find out how to open it, because that's the second test, and the one that matters. Anyone can kill a fat troll on a beach, but the Hand wants people who can get into what's been shut." } },
-      choices = { { text = "Something else, Therzok.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Therzok?", next = "BACK" } },
     },
     thrall = {
       big = true,
@@ -485,7 +485,7 @@ P:NPC {
     },
     kaplak2 = {
       lines = { { id = "k2_default", text = "Coin, when the work pays, and the Hand at your back when it doesn't. There are rogues in this city who walk alone, and you'll notice they don't walk for very long." } },
-      choices = { { text = "Something else, Therzok.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Therzok.", next = "BACK" } },
     },
   },
 
@@ -534,7 +534,7 @@ P:NPC {
       choices = {
         { text = "And who's been worth watching lately?", next = "w2perch2" },
         { text = "I'd go mad sitting still that long.", next = "w2perch2" },
-        { text = "Something else, Jes'rimon.", next = "BACK" },
+        { text = "Let me ask you about something else, Jes'rimon.", next = "BACK" },
       },
     },
     w2perch2 = {
@@ -559,7 +559,7 @@ P:NPC {
       choices = {
         { text = "Then enjoy it while I'm standing here.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "jr_fl_yes" }, clear = { "jr_fl_no" } } } },
         { text = "I'd rather not come between a troll and his knife-woman.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "jr_fl_no" }, clear = { "jr_fl_yes" } } }, reply = "Smart, mon, very smart. Jediga throw straighter than anybody in the Hand." },
-        { text = "Something else, Jes'rimon.", next = "BACK" },
+        { text = "I have another question for you, Jes'rimon.", next = "BACK" },
       },
     },
     fl_yes = {
@@ -616,7 +616,7 @@ P:NPC {
     },
     ungoro2 = {
       lines = { { id = "u2_default", text = "Just hangin' in the air like they forget to fall, mon, and the goblins in Gadgetzan swear somethin' old be buried down in that crater. Me not care what it be, me only care what the raptors carry." } },
-      choices = { { text = "Something else, Jes'rimon.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Jes'rimon.", next = "BACK" } },
     },
     claws = {
       lines = { { id = "cl_default", text = "Some of them Un'Goro raptors grow claws white as bone instead of black, and a blade carved from one hold an edge like nothin' you ever see. The Hand have clients who like such things, and they pay good coin, especially when it come quick." } },
@@ -638,7 +638,7 @@ P:NPC {
     },
     tablet = {
       lines = { { id = "ta_default", text = "Perfect condition, that tablet, not one chip, and you carry it all that way without droppin' it in the sea. Me already know the buyer, and Jediga get her payment, so everybody be happy." } },
-      choices = { { text = "Something else, Jes'rimon.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Jes'rimon.", next = "BACK" } },
     },
   },
 

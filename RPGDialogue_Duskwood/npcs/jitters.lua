@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll find whatever you saw and put an end to it.", next = "BACK", reply = "You'd go there, on purpose, with your eyes open? Then you're braver than me, and I hope you come back to tell me it's gone.", fx = { align = { honor = 1 } } },
         { text = "I'll stay clear of the Yorgen farm. Some things aren't worth it.", next = "BACK", reply = "That's the wisest thing anyone's said to me since I came to this hill. Stay on the road and keep walking, and don't look at the barn.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jitters.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jitters.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "I'll keep watch tonight, Jitters. You can sleep.", next = "BACK", reply = "You'd do that, for me? I don't think anyone's watched over me since I was a boy, and I might actually close my eyes tonight.", fx = { align = { light = 1 } } },
         { text = "Nothing's there. You've got to stop jumping at shadows.", next = "BACK", reply = "I know, I know there's nothing, but knowing doesn't stop the breathing. Maybe one day it will, if I'm lucky, and I'm never lucky.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jitters.", next = "BACK" },
+        { text = "Let me ask you about something else, Jitters.", next = "BACK" },
       },
     },
     xmage = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "You've suffered enough. I won't be the one to judge you.", next = "BACK", reply = "You won't? Nobody's said that to me before, not once, and I don't know what to do with it. Thank you, I think.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You let a family die. Someone must answer for that.", next = "BACK", reply = "I know, I know someone must, and I've been waiting for it to be me. Just make it quick, whoever it is.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jitters.", next = "BACK" },
+        { text = "Can we turn to something else, Jitters?", next = "BACK" },
       },
     },
     hello = {

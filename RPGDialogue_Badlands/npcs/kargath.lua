@@ -64,11 +64,11 @@ P:NPC {
     },
     flirt_warm = {
       lines = { { id = "flw_default", text = "Ha! Then it's settled, and I'll have Shul'kar keep back the good grog, the jug he hides from Lexlort. Don't tell the ladies at the fire, mind, or I'll never hear the end of it." } },
-      choices = { { text = "Something else, Warlord.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Warlord.", next = "BACK" } },
     },
     flirt_dare = {
       lines = { { id = "fld_default", text = "Now that's how the old clans did their courting, with a trophy and a boast before the fire! Bring me that beard and I'll pour the drink myself, and every grunt in Kargath will know why." } },
-      choices = { { text = "Something else, Warlord.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Warlord.", next = "BACK" } },
     },
     flirt_dead = {
       lines = { { id = "fldd_default", text = "Put me off? Half the company I keep is dead, and they talk better than the living half. Besides, you've a fine pair of eyes, even if they do glow a little in the dark." } },
@@ -85,7 +85,7 @@ P:NPC {
         { text = "Power is power. The old Horde just used it badly.", next = "BACK", reply = "Badly? It burned our homeland and poisoned our blood. You'll forgive me if I don't trust the next orc who says he'll use it better.", fx = { align = { light = -1 } } },
         { text = "Then watch me on the road, Warlord, and judge from that.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Did you drink the demon's blood yourself?", next = "prej_why" },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "I have another question for you, Warlord.", next = "BACK" },
       },
     },
     prej_why = {
@@ -93,13 +93,13 @@ P:NPC {
       choices = {
         { text = "Then you know what it costs. That's wisdom, not prejudice.", next = "BACK", reply = "Wisdom, perhaps, or only scars. Either way, I'll not make the same mistake twice, and I'll not let others make it.", fx = { align = { order = 1 } } },
         { text = "That was the old Horde. Let the old fears die with it.", next = "BACK", reply = "I'd like to let them die, and some nights I almost manage. But the fire was simple, and simple things come back.", fx = { align = { order = -1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "Can we turn to something else, Warlord?", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Ha! Good answer. Go and show me, then, and I'll listen when you come back down that road." } },
       choices = {
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "I have another question for you, Warlord.", next = "BACK" },
       },
     },
     op_warchief = {
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "The old ways had strength. Don't be ashamed of missing them.", next = "BACK", reply = "I'm not ashamed. I miss my wolf, and the old raids, and the simple days, and I'll not lie about it.", fx = { align = { order = -1 } } },
         { text = "Thrall's Horde is better. Leave the old ways to Rend.", next = "BACK", reply = "Better, yes, and I'd die for it. But Rend took the wolves and the war-cries with him, and I miss them sometimes.", fx = { align = { order = 1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "Can we turn to something else, Warlord?", next = "BACK" },
       },
     },
     druid_q = {
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "The Horde needs knives in the dark as much as axes.", next = "BACK", reply = "It does, and I'll use you gladly. Bring me what you hear, and Rend will find his shadows less friendly.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather face Rend's orcs openly, Warlord.", next = "BACK", reply = "Openly, then, and with an axe. You'll find plenty of them on the slopes, and none of them will run.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "Can we turn to something else, Warlord?", next = "BACK" },
       },
     },
     xmage = {
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "Power is power. The Horde should use every weapon.", next = "BACK", reply = "Every weapon, aye, until it turns in your hand. Thrall paid for that lesson, and so did I.", fx = { align = { light = -1 } } },
         { text = "The fel is a tool, never a master. I'll remember.", next = "BACK", reply = "Remember it every day, and you'll be welcome in Kargath. Forget it once, and I'll remind you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "I had something else on my mind, Warlord.", next = "BACK" },
       },
     },
     xhpriest = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "Put me where I'm needed, Warlord. I'll hold the post.", next = "BACK", reply = "Then I'll put you in the healers' tent, and the grunts will sing your name. Hold it well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I heal where I choose, Warlord, not where I'm posted.", next = "BACK", reply = "You choose, do you? Then choose the healers' tent, because that's where the grunts are bleeding.", fx = { align = { order = -1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warlord.", next = "BACK" },
       },
     },
     xcl_lbrs = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "The Alliance is the enemy that matters, Warlord.", next = "BACK", reply = "Today, perhaps. But the Dark Irons will still be in that mountain long after the Alliance has gone home.", fx = { align = { honor = -1 } } },
         { text = "You're right. Blackrock is the real war.", next = "BACK", reply = "It is, and I'm glad you see it. When you're ready to fight it, Kargath will have work for a Blood Guard.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else, Warlord.", next = "BACK" },
+        { text = "I had something else on my mind, Warlord.", next = "BACK" },
       },
     },
     hello = {
@@ -440,7 +440,7 @@ P:NPC {
       lines = {
         { id = "xoh_default", text = "Some, maybe, if Rend were dead and the dragon gone from his ear. I have thought it on long nights, and then the Spire sends another war party down the road, and I stop thinking it." },
       },
-      choices = { { text = "Something else, Warlord.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else, Warlord.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_shaman = {
       lines = {
@@ -555,7 +555,7 @@ P:NPC {
       choices = {
         { text = "My hunts need no embellishing, Hierophant. They speak for themselves.", next = "BACK", reply = "Speak for themselves, do they? How dreadfully modest of you, darling. The fire will be disappointed.", fx = { align = { honor = 1 } } },
         { text = "Keep the kill. I'll tell the story bigger at the fire.", next = "BACK", reply = "Bigger at the fire! Now there's a hunter I'd share a bench with. Do make the basilisk enormous.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Hierophant.", next = "BACK" },
+        { text = "I had something else on my mind, Hierophant.", next = "BACK" },
       },
     },
     xhsham = {
@@ -590,7 +590,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe with me, Hierophant.", next = "BACK", reply = "Safe? Darling, nothing's safe in Kargath, but I'll trust you anyway. It's more fun that way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets are currency. I'll spend this one wisely.", next = "BACK", reply = "Wisely, yes, do, and send me a little of the profit. Secrets are the only coin I've kept from my old life.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Hierophant.", next = "BACK" },
+        { text = "I have another question for you, Hierophant.", next = "BACK" },
       },
     },
     xmage = {
@@ -599,7 +599,7 @@ P:NPC {
       choices = {
         { text = "Shadow is just another school. Fear is foolish.", next = "BACK", reply = "Foolish, darling? Then you've never heard what answers when she calls. I'd fear it a little, if I were you.", fx = { align = { light = -1 } } },
         { text = "She's sensible. Some things answer too readily.", next = "BACK", reply = "Very sensible, and very dull. Still, I've seen things answer her that I'd rather not see twice.", fx = { align = { light = 1 } } },
-        { text = "Something else, Hierophant.", next = "BACK" },
+        { text = "Let me take this another way, Hierophant.", next = "BACK" },
       },
     },
     dd_th_deaths = {
@@ -609,7 +609,7 @@ P:NPC {
       choices = {
         { text = "Whatever it costs, I'll pay it to keep fighting.", next = "BACK", reply = "Spoken like a fool or a hero, and out here I can rarely tell them apart.", fx = { align = { light = -1 } } },
         { text = "Then I'll try to spend my lives more carefully.", next = "BACK", reply = "How very sensible of you. The Dark Lady values the ones who last.", fx = { align = { light = 1 } } },
-        { text = "Something else, Hierophant.", next = "BACK" },
+        { text = "I had something else on my mind, Hierophant.", next = "BACK" },
       },
     },
     hello = {
@@ -853,7 +853,7 @@ P:NPC {
       choices = {
         { text = "I'll clear your path and follow your lead in the mountain.", next = "BACK", reply = "Wonderful, and I'll take notes while you work. Do try not to break the interesting parts.", fx = { align = { order = 1 } } },
         { text = "I'll break golems my own way. You can sort the pieces.", next = "BACK", reply = "Your own way, yes, but please, try to leave me something to study. Pieces are fine, dust is not.", fx = { align = { order = -1 } } },
-        { text = "Something else, Vivian.", next = "BACK" },
+        { text = "Can we turn to something else, Vivian?", next = "BACK" },
       },
     },
     xhsham = {
@@ -1196,7 +1196,7 @@ P:NPC {
       choices = {
         { text = "I can be patient when the Horde needs it.", next = "BACK", reply = "Then you'll do. A mage who can sit still for a week is worth ten who can't.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Patience is for spies. I'd rather burn it all.", next = "BACK", reply = "Burn it all, and the Blackrock will see the fire and come down on us. Patience, or go somewhere else.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lexlort.", next = "BACK" },
+        { text = "I had something else on my mind, Lexlort.", next = "BACK" },
       },
     },
     xlock = {
@@ -1426,7 +1426,7 @@ P:NPC {
       choices = {
         { text = "I'll bring what I can. Kargath's grunts deserve a decent meal.", next = "BACK", reply = "Bring it fresh and I'll stretch it across three suppers. The grunts will be singing your name by the second.", fx = { align = { light = 1 } } },
         { text = "I'll sell what I catch, and the grunts can bid for it.", next = "BACK", reply = "Bid for it? Ha! You've a goblin's head on you. Bring it in, and we'll see what they'll pay.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shul'kar.", next = "BACK" },
+        { text = "I have another question for you, Shul'kar.", next = "BACK" },
       },
     },
     xhsham = {
@@ -1453,7 +1453,7 @@ P:NPC {
       choices = {
         { text = "Under your roof, I'm an honest guest.", next = "BACK", reply = "Good, then you'll be welcome. Honest guests get the bigger bowl.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Dice games are fair game, Shul'kar.", next = "BACK", reply = "Then sit in, and lose like everyone else does. Just don't come crying to me when the grunts cheat back.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Shul'kar.", next = "BACK" },
+        { text = "I have another question for you, Shul'kar.", next = "BACK" },
       },
     },
     xmage = {
@@ -1493,7 +1493,7 @@ P:NPC {
       choices = {
         { text = "Your cooking honors the camps you came out of.", next = "BACK", reply = "Honors them? No, it spites them, and that tastes better. But I take your meaning, and thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Ogres or orcs, the weak get eaten. That's the Badlands.", next = "BACK", reply = "Hard words for an inn. True enough out there, though, so eat while you're one of the strong.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shul'kar.", next = "BACK" },
+        { text = "Let me take this another way, Shul'kar.", next = "BACK" },
       },
     },
     hello = {

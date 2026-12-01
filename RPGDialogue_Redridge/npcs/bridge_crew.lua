@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "I'll guard the scaffolding while you work.", next = "BACK", reply = "That'd be a fine thing, and the lads would work twice as hard with a mage at their backs. Mind the scaffold poles; they burn quick.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather hunt the scouts up in the hills.", next = "BACK", reply = "Up in the hills, eh? Then I'll trust you to thin them out before they reach my scaffolds. Go careful up there.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dmitri.", next = "BACK" },
+        { text = "I have another question for you, Dmitri.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "I'll guard the far end while you build.", next = "BACK", reply = "Then we'll have a span across before the week's out, I'd wager. You'll want a coat; the wind off the lake bites at dawn.", fx = { align = { order = 1 } } },
         { text = "Bridges are builders' work. I'll go hit the orcs at home.", next = "BACK", reply = "Hit them at home, and maybe they'll stay there, I'll grant you that. But a bridge still needs watching while it's built.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dmitri.", next = "BACK" },
+        { text = "Let me ask you about something else, Dmitri.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -61,7 +61,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the gnolls off your stone piles.", next = "BACK", reply = "Thank you, and keep an eye on the piles at dusk, that's when the dogs come sniffing. The tools are worth more than gold to us.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt Bellygrub. The gnolls can steal what they like.", next = "BACK", reply = "Ha, Bellygrub's earned it, and the children will make a song about you. The gnolls are another matter, but I'll take what I can get.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Dmitri.", next = "BACK" },
+        { text = "I have another question for you, Dmitri.", next = "BACK" },
       },
     },
     xrogue = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "That's a fitting memorial. I'll bless that stone.", next = "BACK", reply = "That's kind, and the lads will stop for it, I know they will. Oslow will want to be there.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Stones don't remember. Finish the bridge and move on.", next = "BACK", reply = "We will finish it, friend, but not by forgetting. Every stone above that one is laid for them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Dmitri.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dmitri.", next = "BACK" },
       },
     },
     xapala = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand guard while the crew works.", next = "BACK", reply = "Then this crew will thank you, and so will I, though I'm not one for speeches. The far end is where we need you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Builders should carry their own swords, Dmitri.", next = "BACK", reply = "They do, when they can, but you can't set a stone with a sword in your hand. That's why we ask for guards.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Dmitri.", next = "BACK" },
+        { text = "Let me ask you about something else, Dmitri.", next = "BACK" },
       },
     },
     xdruid = {
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "Keep practising, Jess. Every warrior started with a stick.", next = "BACK", reply = "Really? I'll practise twice as hard, then, and maybe someday I'll show Oslow he's wrong. Not today, though, he's watching.", fx = { align = { honor = 1 } } },
         { text = "Stick to stones, lad. Soldiering's a hard road.", next = "BACK", reply = "That's what Mum says too, and Oslow, and Dmitri. I'll stick to stones, then, but I'll still practise with the stick.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jess.", next = "BACK" },
+        { text = "Can we turn to something else, Jess?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "Watch the beasts from the bridge, Jess. That's the safe way.", next = "BACK", reply = "That's what Dmitri says, but the bridge is awfully far from the good bits. I'll try, though.", fx = { align = { honor = 1 } } },
         { text = "Go see for yourself. You'll never learn on a bridge.", next = "BACK", reply = "Do you think so? I'd love to, really I would, but Oslow would have my ears. Maybe on my day off.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jess.", next = "BACK" },
+        { text = "Let me ask you about something else, Jess.", next = "BACK" },
       },
     },
     xlock = {
@@ -258,7 +258,7 @@ P:NPC {
       choices = {
         { text = "Any prayer meant from the heart is said right, Jess.", next = "BACK", reply = "Really? Then I'll keep saying them, and maybe I'll stop worrying I've got the words wrong. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't stop an orc, Jess. Learn to fight instead.", next = "BACK", reply = "I'd love to learn, honestly, but who'd carry the stones? Maybe both, if Oslow lets me.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jess.", next = "BACK" },
+        { text = "I have another question for you, Jess.", next = "BACK" },
       },
     },
     xapala = {
@@ -267,7 +267,7 @@ P:NPC {
       choices = {
         { text = "That's courage, Jess. Stand by your crew and you'll do fine.", next = "BACK", reply = "I will, I promise, and I'll tell Dmitri you said so. He'll pretend not to care, but he'll be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Run if they come. A dead hero builds no bridges.", next = "BACK", reply = "Run? I couldn't, not with the crew still up there. But I'll think about it, I suppose.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jess.", next = "BACK" },
+        { text = "Let me take this another way, Jess.", next = "BACK" },
       },
     },
     xdruid = {

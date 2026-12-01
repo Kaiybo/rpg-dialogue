@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "You should care who does your work, Raelen.", next = "BACK", reply = "I care that it's done, and done right, and that's all. Everything else is Stormwind's problem.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then we understand each other. Get the timber cut.", next = "BACK", reply = "Good, we'll get on fine, then. The bundles are by the river.", fx = { align = { order = -1 } } },
-        { text = "Something else, Raelen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Raelen.", next = "BACK" },
       },
     },
     xdruid = {
@@ -132,7 +132,7 @@ P:NPC {
       choices = {
         { text = "Stormwind owes you protection. I'll see it given.", next = "BACK", reply = "That would be a first, and I'd be grateful. Tell them the beams won't come otherwise.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait on Stormwind. Arm your lads and fight.", next = "BACK", reply = "I've half a mind to, but my lads are loggers, not soldiers. Still, I'll think on it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Raelen.", next = "BACK" },
+        { text = "I had something else on my mind, Raelen.", next = "BACK" },
       },
     },
     hello = {

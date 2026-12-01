@@ -43,7 +43,7 @@ P:NPC {
         { text = "Could the Brotherhood build its own forge?", next = "w8_frg2" },
         { text = "A forge is only as good as its master.", next = "w8_frg2" },
         { text = "I'm a blacksmith. What makes Dark Iron fire different?", next = "w8_frg2", when = { profession = "Blacksmithing" } },
-        { text = "Something else, Lokhtos.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lokhtos.", next = "BACK" },
       },
     },
     w8_frg2 = {
@@ -98,6 +98,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I'm listening, though not for free forever." },
       },
       choices = {
+        { text = "Does your Emperor know you trade with outsiders?", next = "lo_traitor" },
         { text = "Who are the Thorium Brotherhood?", next = "brotherhood" },
         { text = "You trade under the Emperor's nose.", next = "nose" },
         { text = "What does the Brotherhood want with fiery cores?", next = "cores" },
@@ -107,6 +108,54 @@ P:NPC {
         { text = "How does an outsider start with the Brotherhood?", next = "lk_start" },
         { text = "Do you ever miss working the Emperor's forges?", next = "w8_frg" },
         { text = "I'll leave you to your bargains.", next = "END" },
+      },
+    },
+    lo_traitor = {
+      lines = {
+        { id = "lot_default", narr = "He glances at the drunken guards by the door, then back at you, and smiles thinly.", text = "If he did, I'd be hangin' from a chain over the Molten Span by supper. The Brotherhood broke from Thaurissan's court long ago. We serve the forge, not the Firelord, an' certainly not an Emperor who kneels to him." },
+      },
+      choices = {
+        { text = "So the Brotherhood are rebels?", next = "lo_tr_rebel" },
+        { text = "Why stay in Blackrock, then?", next = "lo_tr_stay" },
+        { text = "Turning on your own king is no honor.", next = "lo_tr_honor", fx = { align = { honor = 1 } } },
+        { text = "A king who bows to a fire god deserves betrayal.", next = "lo_tr_deserve", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    lo_tr_rebel = {
+      lines = {
+        { id = "lotr_default", text = "Rebels is a big word for a handful o' smiths an' smugglers. We trade, we forge, we keep our heads down. One day the Firelord's grip will slip, an' when it does, the Dark Iron will need someone who still remembers what a dwarf's forge is for." },
+      },
+      choices = {
+        { text = "I hope that day comes.", next = "BACK", reply = "Aye. Until then, buy somethin' an' keep yer voice down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    lo_tr_stay = {
+      lines = {
+        { id = "lots_default", text = "Because the best forges in the world are here, under the mountain, an' a smith goes where the fire is. Also, because nowhere else would have us. The Bronzebeards would hang a Dark Iron on sight, Brotherhood or no." },
+      },
+      choices = {
+        { text = "That's a hard place to be.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lo_tr_honor = {
+      lines = {
+        { id = "loth_default", narr = "His jaw tightens.", text = "Honor? Thaurissan's honor is a slave's collar with gold on it. My honor is in the anvil, an' that I've never broken. Mind yer judgments, outsider, in a tavern full o' Dark Iron." },
+      },
+      choices = {
+        { text = "My apologies.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lo_tr_deserve = {
+      lines = {
+        { id = "lotd_default", text = "Quiet! Not so loud. But aye, there's more than one Dark Iron in this hall who'd raise a mug to that, if they weren't so frightened. Here, I'll knock a few copper off yer next purchase." },
+      },
+      choices = {
+        { text = "Much obliged.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     brotherhood = {
@@ -234,7 +283,7 @@ P:NPC {
         { text = "She's probably still there.", next = "w8_if2" },
         { text = "The forge still rings, Kharan.", next = "w8_if2" },
         { text = "I drank at the Stonefire last month.", next = "w8_if2", when = { race = "Dwarf" } },
-        { text = "Something else, Kharan.", next = "BACK" },
+        { text = "I have another question for you, Kharan.", next = "BACK" },
       },
     },
     w8_if2 = {
@@ -409,7 +458,7 @@ P:NPC {
         { text = "Do the others in the cells drill with you?", next = "w8_str2" },
         { text = "That's real discipline, Marshal.", next = "w8_str2" },
         { text = "I'm a warrior. Stormwind trains its soldiers well.", next = "w8_str2", when = { class = "WARRIOR" } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     w8_str2 = {
@@ -576,7 +625,7 @@ P:NPC {
       choices = {
         { text = "Tell me their names.", next = "w8_sct2" },
         { text = "They died with honour.", next = "w8_sct2" },
-        { text = "Something else, commander.", next = "BACK" },
+        { text = "Can we turn to something else, commander?", next = "BACK" },
       },
     },
     w8_sct2 = {
@@ -729,7 +778,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look for the carved fish.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, spirit.", next = "BACK" },
+        { text = "Let's speak of something else, spirit.", next = "BACK" },
       },
     },
     w8_prd = {
@@ -737,7 +786,7 @@ P:NPC {
       choices = {
         { text = "Your name still lives in this city.", next = "w8_prd2" },
         { text = "Pride is what doomed this place.", next = "w8_prd2" },
-        { text = "Something else, spirit.", next = "BACK" },
+        { text = "Can we turn to something else, spirit?", next = "BACK" },
       },
     },
     w8_prd2 = {
@@ -911,7 +960,7 @@ P:NPC {
       choices = {
         { text = "Why does the recipe matter so much?", next = "w8_reg2" },
         { text = "Sounds like a lively crowd.", next = "w8_reg2" },
-        { text = "Something else, Nagmara.", next = "BACK" },
+        { text = "I'd like to talk about something else, Nagmara.", next = "BACK" },
       },
     },
     w8_reg2 = {
@@ -1070,7 +1119,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's make sure they don't.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Dughal.", next = "BACK" },
+        { text = "I have another question for you, Dughal.", next = "BACK" },
       },
     },
     w8_gry = {
@@ -1078,7 +1127,7 @@ P:NPC {
       choices = {
         { text = "A gryphon is hard to kill.", next = "w8_gry2" },
         { text = "I'm sorry, Dughal.", next = "w8_gry2" },
-        { text = "Something else, Dughal.", next = "BACK" },
+        { text = "I had something else on my mind, Dughal.", next = "BACK" },
       },
     },
     w8_gry2 = {
@@ -1235,7 +1284,7 @@ P:NPC {
       },
       choices = {
         { text = "It stands. Hold on to that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tobias.", next = "BACK" },
+        { text = "Let me ask you about something else, Tobias.", next = "BACK" },
       },
     },
     w8_food = {
@@ -1382,7 +1431,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest killers. A strange comfort.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w8_ring = {
@@ -1684,7 +1733,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a terrible thing to remember.", next = "BACK" },
-        { text = "Something else, Crusader.", next = "BACK" },
+        { text = "Let me ask you about something else, Crusader.", next = "BACK" },
       },
     },
     w8_win = {

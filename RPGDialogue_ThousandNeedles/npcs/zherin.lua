@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "Then why stay?", next = "w7_plains2" },
         { text = "You seem to have a knack for this.", next = "w7_plains3" },
-        { text = "Something else, Zherin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zherin.", next = "BACK" },
       },
     },
     w7_plains2 = {
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "c_default", text = "The goblins' racer came around the far turn and a basilisk was sunning itself in the middle of the course. The basilisk didn't move, the racer didn't stop, and the pieces of both were scattered halfway to the gnomes' tents." } },
       choices = {
         { text = "And the driver?", next = "driver" },
-        { text = "Something else, Zherin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zherin.", next = "BACK" },
       },
     },
     driver = {

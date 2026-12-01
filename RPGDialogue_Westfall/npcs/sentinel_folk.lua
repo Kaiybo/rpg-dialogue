@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "Discipline keeps them alive. Gryan's right to be strict.", next = "BACK", reply = "He is, and they love him for it, mostly. I'll tell him you said so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them be loud, Heather. They've earned a little freedom.", next = "BACK", reply = "They're loud enough already, love, believe me. A little freedom goes a long way in my common room.", fx = { align = { order = -1 } } },
-        { text = "Something else, Heather.", next = "BACK" },
+        { text = "Let me take this another way, Heather.", next = "BACK" },
       },
     },
     xdruid = {
@@ -320,7 +320,7 @@ P:NPC {
       choices = {
         { text = "Then I'll bless it all and tend whoever needs it.", next = "BACK", reply = "Bless you, and I'll not write it down. The lads will feel better for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Water's water. Spend the coin on steel instead.", next = "BACK", reply = "Steel doesn't heal a fever, but I take the point. I'll stretch the coin as far as I can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "Let me take this another way, Quartermaster.", next = "BACK" },
       },
     },
     xapala = {
@@ -329,7 +329,7 @@ P:NPC {
       choices = {
         { text = "Give mine to a farmer. I can stand without it.", next = "BACK", reply = "That's generous, and the farmers on the south road will be grateful. I'll write it down.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I fight hardest, so I should be armored first.", next = "BACK", reply = "Everyone fights hardest, to hear them tell it. I'll see what I can do.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lewis.", next = "BACK" },
+        { text = "I have another question for you, Lewis.", next = "BACK" },
       },
     },
     xdruid = {
@@ -402,7 +402,7 @@ P:NPC {
     },
     forms = {
       lines = { { id = "fo_default", text = "Three copies: one goes to the city, one comes back stamped, and the third keeps the stove going, which is the only one that's ever helped." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     message = {
       lines = { { id = "me_default", text = "By gryphon. There's a man in Old Town, Osric Strang, who keeps an armor shop and sends us what he can spare, and while the wagons never reach him, the gryphons do." } },
@@ -492,7 +492,7 @@ P:NPC {
       choices = {
         { text = "Then I'll ride by your rules, Thor.", next = "BACK", reply = "Good, and the birds will thank you for it. Up you go.", fx = { align = { order = 1 } } },
         { text = "What travels with me goes where I go. Your birds can adjust.", next = "BACK", reply = "Then my birds will adjust by dropping you in Elwynn. Your choice, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thor.", next = "BACK" },
+        { text = "Let me ask you about something else, Thor.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -538,7 +538,7 @@ P:NPC {
       choices = {
         { text = "Then I'll tend them here, so they needn't make the ride.", next = "BACK", reply = "That's the best thing I've heard on this hill in a month. Bless you for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If a man can't survive the flight, he couldn't survive the war.", next = "BACK", reply = "Hard words, and wrong ones too, but I've heard them before. I'll keep flying them when I must.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thor.", next = "BACK" },
+        { text = "Let's speak of something else, Thor.", next = "BACK" },
       },
     },
     xapala = {
@@ -547,7 +547,7 @@ P:NPC {
       choices = {
         { text = "Fair enough. Everyone on this hill has a duty, birds included.", next = "BACK", reply = "It is, and mine is keeping these birds alive. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Use every weapon you have, Thor. Send the birds in.", next = "BACK", reply = "Not mine, friend, they're fliers, not soldiers. I'll not lose a bird to a Defias arrow.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Thor.", next = "BACK" },
       },
     },
     hello = {
@@ -643,7 +643,7 @@ P:NPC {
     },
     lost = {
       lines = { { id = "lo_default", text = "Never a rider, but I lost a crate of Lewis's arrows over the Dagger Hills once. Somewhere out there a Defias is very well stocked." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     message = {
       lines = { { id = "ms_default", text = "Then you want Osric Strang, in Old Town. His shop's called Limited Immunity. Pay the bird's fare and I'll have you there before Lewis finishes fretting." } },
@@ -654,7 +654,7 @@ P:NPC {
     },
     dwarf = {
       lines = { { id = "dw_default", text = "Sturdier, maybe, but mine fly through sea wind and dust every day and come home grumbling. That's all the sturdy I need." } },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That's fair. Let's turn to something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     shaman = {
       lines = { { id = "shaman_l", text = "Aye, the birds felt it too; they've been snapping at each other since dawn. If you can tell when the wind turns, you're welcome to stand by the roost and warn me before it does." } },
@@ -772,7 +772,7 @@ P:NPC {
       choices = {
         { text = "I'll say those words, Riell, and I'll say them properly.", next = "BACK", reply = "Thank you, and Gryan will thank you too, though he'll not say it. They're buried on the east slope, under the old fence line.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Words don't help the dead. Keep your eyes on the road.", next = "BACK", reply = "Maybe not, but they help the living. I'll keep watching.", fx = { align = { light = -1 } } },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "Let's speak of something else, scout.", next = "BACK" },
       },
     },
     xapala = {
@@ -781,7 +781,7 @@ P:NPC {
       choices = {
         { text = "Gryan's plan is sound. We push them back, steadily.", next = "BACK", reply = "Steadily, aye, and I'll keep my opinion to myself. Mostly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then I'll break them, and I won't wait for Gryan.", next = "BACK", reply = "Then you'll have a friend in this tower, and Gryan will have a headache. Go break them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Riell.", next = "BACK" },
+        { text = "Let's speak of something else, Riell.", next = "BACK" },
       },
     },
     hello = {
@@ -954,7 +954,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for any string, at your price.", next = "BACK", reply = "That's the right answer, and I'll take it. Strings are extra, as ever.", fx = { align = { honor = 1 } } },
         { text = "I'll take what I need, and the hill can thank me.", next = "BACK", reply = "The hill can thank you after, and you'll pay me before. That's how it works.", fx = { align = { honor = -1 } } },
-        { text = "Something else, William.", next = "BACK" },
+        { text = "Let me take this another way, William.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -988,7 +988,7 @@ P:NPC {
       choices = {
         { text = "My faith is my weapon, William, and it never misses.", next = "BACK", reply = "Then you'll never need a bow from me, and I'll not argue with a priest. Pray for my strings, though; they keep snapping.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith's well enough, but I'd rather carry a good bow.", next = "BACK", reply = "Then you'll want a good one, and I'll find you one. Strings extra.", fx = { align = { light = -1 } } },
-        { text = "Something else, William.", next = "BACK" },
+        { text = "Can we turn to something else, William?", next = "BACK" },
       },
     },
     xapala = {
@@ -997,7 +997,7 @@ P:NPC {
       choices = {
         { text = "That's right and generous. The weak deserve a way to fight.", next = "BACK", reply = "That's what I tell Gina, and she rolls her eyes. Thank you for saying it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge them, William. Charity won't keep your bench open.", next = "BACK", reply = "Gina says the same, and she's usually right. I'll keep giving a few away anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else, William.", next = "BACK" },
+        { text = "Let me take this another way, William.", next = "BACK" },
       },
     },
     xdruid = {

@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Because some of Theramore's soldiers came to Kalimdor to fight orcs and were told to keep the peace instead. A ship that sails out of a Horde-friendly port looks like an enemy to men who are itching for one." } },
       choices = {
         { text = "So it was spite, not orders?", next = "why_end" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     why_end = {
@@ -86,7 +86,7 @@ P:NPC {
         { id = "f_default", text = "One may have: my deckhand Gilthares Firebough, since there are rumors of a prisoner in Northwatch's cells. If he lives, he's spent every day since in an Alliance cell for the crime of hauling barrels." },
         { id = "f_done", when = { questDone = TODO_QUEST("Free From the Hold") }, text = "One did, my deckhand Gilthares Firebough, and he's alive thanks to you. He hauls barrels for me again now, and he whistles while he does it, which I'll allow." },
       },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Captain.", next = "BACK" } },
     },
     exile = {
       lines = { { id = "e_default", text = "Where else would I be, friend? Quel'Thalas burned in the war, and the elves who are left either cling to the Alliance or go their own way. I chose a deck and a crew, and a goblin's coin spends as well as a king's." } },

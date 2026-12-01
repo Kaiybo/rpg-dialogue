@@ -41,7 +41,7 @@ P:NPC {
         { text = "The order still stands in Stormwind.", next = "w8_hand2" },
         { text = "Arthas broke more than a city.", next = "w8_hand2" },
         { text = "I'm a paladin. The oath still holds me.", next = "w8_hand2", when = { class = "PALADIN" } },
-        { text = "Something else, Aurius.", next = "BACK" },
+        { text = "I had something else on my mind, Aurius.", next = "BACK" },
       },
     },
     w8_hand2 = {
@@ -65,6 +65,7 @@ P:NPC {
         { id = "h_again2", text = "I am still here, and the dead are still walking. What else would you ask?" },
       },
       choices = {
+        { text = "What will you do, once the Baron falls?", next = "au_after" },
         { text = "Who is Baron Rivendare?", next = "rivendare" },
         { text = "What is the Medallion of Faith?", next = "medallion" },
         { text = "What was Stratholme like before?", next = "before" },
@@ -74,6 +75,54 @@ P:NPC {
         { text = "What do you need done?", next = "BUSINESS" },
         { text = "What do you remember of the Silver Hand?", next = "w8_hand" },
         { text = "Stay safe, paladin.", next = "END" },
+      },
+    },
+    au_after = {
+      lines = {
+        { id = "aua_default", narr = "He looks down at his gauntlets, scarred and dull with ash.", text = "I have not let myself think past him. If the Light grants it, I will find the chapel where I took my vows and see whether anything of it still stands. Then, perhaps, the Argent Dawn. They are the nearest thing left to the order I served." },
+      },
+      choices = {
+        { text = "Would the Dawn take you?", next = "au_af_dawn" },
+        { text = "Could you ever go home?", next = "au_af_home" },
+        { text = "Vengeance isn't enough. You need something to live for.", next = "au_af_live", fx = { align = { light = 1 } } },
+        { text = "Kill the Baron. Let tomorrow worry about itself.", next = "au_af_kill", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    au_af_dawn = {
+      lines = {
+        { id = "auad_default", text = "They take anyone who will stand against the Scourge, living or not, which is more than the old order could say. I would be one paladin among many there, and after so long alone, that sounds almost like rest." },
+      },
+      choices = {
+        { text = "I hope you find it.", next = "BACK", reply = "So do I. Now, the Baron first.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    au_af_home = {
+      lines = {
+        { id = "auah_default", text = "Home was a farm near Andorhal. The Scourge have it now, and the people I knew there walk its fields with empty eyes. No, I cannot go home. But I can make sure that no one else's home becomes what mine did." },
+      },
+      choices = {
+        { text = "I'm sorry, Aurius.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    au_af_live = {
+      lines = {
+        { id = "aual_default", narr = "He is quiet, and then he nods once.", text = "Uther used to say the same thing to the young knights who burned too hot. I had forgotten it. Thank you for reminding me." },
+      },
+      choices = {
+        { text = "He was a wise man.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    au_af_kill = {
+      lines = {
+        { id = "auak_default", text = "That has been my creed since the city fell. It has kept me alive. I am no longer sure it has kept me well, but that is a question for after." },
+      },
+      choices = {
+        { text = "After, then.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rivendare = {

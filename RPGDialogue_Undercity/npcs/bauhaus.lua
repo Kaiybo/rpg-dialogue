@@ -67,15 +67,15 @@ P:NPC {
     },
     op_forsaken_r1 = {
       lines = { { id = "opfk_r1", text = "That is the view my ledgers take as well, since I keep the old names beside the new ones. Not everyone in the Royal Quarter thanks me for it." } },
-      choices = { { text = "Something else, Overseer.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Overseer.", next = "BACK" } },
     },
     op_forsaken_r2 = {
       lines = { { id = "opfk_r2", text = "A clean break makes for tidy records, I'll allow, and the Dark Lady would agree with you. I still keep the old names, though, in case anyone comes asking." } },
-      choices = { { text = "Something else, Overseer.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Overseer?", next = "BACK" } },
     },
     op_forsaken_r3 = {
       lines = { { id = "opfk_r3", text = "Then you'll find yourself on the right side of the census, which is where everyone ought to want to be." } },
-      choices = { { text = "Something else, Overseer.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Overseer.", next = "BACK" } },
     },
     hello = {
       lines = {

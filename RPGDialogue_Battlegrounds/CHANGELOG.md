@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.9.0 (2026-11-30): Old Names, New Tales
+- Back replies that named the speaker are whole sentences now.
+
 ## 1.8.0 (2026-11-30): Something Else to Say
 - Back replies are whole sentences now; reply paging and warm/cold greetings for quest and service NPCs.
 

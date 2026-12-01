@@ -128,7 +128,7 @@ P:NPC {
 
     manual = {
       lines = { { id = "ma_default", text = "I tried, once, at the top of the hill, and it went one way and I went the other. The goblin in Ratchet said the third chapter's very important, and after that I believed him." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
 
     overseer = {
@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "Work done is its own honour.", next = "BACK", fx = { align = { honor = 1 } }, reply = "That's what I tell myself. Doesn't stop me wanting the nice word." },
         { text = "Let him shout. You did your job.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha! I'll tell him you said so. Maybe from a distance." },
-        { text = "Something else, Gurda.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gurda.", next = "BACK" },
       },
     },
   },
@@ -286,7 +286,7 @@ P:NPC {
       lines = { { id = "ev2_default", text = "I think the Earth Mother does not draw lines between her children the way chieftains do. But I have seen what the Sentinels leave of a lumber crew, and I have seen what the lumber crews leave of the trees, and I cannot make myself choose." } },
       choices = {
         { text = "I'm a druid. Ruul and I walk the same path.", next = "BACK", reply = "Then watch over him for me, if you meet him in the deep woods. He listens better to druids than to sisters.", when = { class = "DRUID" } },
-        { text = "Something else, Yama.", next = "BACK" },
+        { text = "Let me ask you about something else, Yama.", next = "BACK" },
       },
     },
     w_cook = {
@@ -305,7 +305,7 @@ P:NPC {
       },
       choices = {
         { text = "The plains will wait for you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Yama.", next = "BACK" },
+        { text = "Can we turn to something else, Yama?", next = "BACK" },
       },
     },
   },
@@ -481,7 +481,7 @@ P:NPC {
       },
       choices = {
         { text = "A helm before anything else.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Burkrum.", next = "BACK" },
+        { text = "Let me ask you about something else, Burkrum.", next = "BACK" },
       },
     },
   },
@@ -630,7 +630,7 @@ P:NPC {
       choices = {
         { text = "Rules matter, even in war.", next = "BACK", fx = { align = { order = 1 } }, reply = "They do, darling, until the bandages run out. Then they matter a bit less." },
         { text = "Whatever keeps the fighters alive.", next = "BACK", fx = { align = { order = -1 } }, reply = "Now you're speaking my language. Come and see me after your next match." },
-        { text = "Something else, Illiyana.", next = "BACK" },
+        { text = "Let me take this another way, Illiyana.", next = "BACK" },
       },
     },
   },
@@ -790,7 +790,7 @@ P:NPC {
       choices = {
         { text = "Her name will be remembered.", next = "BACK", fx = { align = { honor = 1 } }, reply = "It will, while I stand at this tunnel. Go and earn your own story." },
         { text = "No flag is worth dying for.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Perhaps not. But the forest behind the flag is, and she knew it." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let's speak of something else, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -966,7 +966,7 @@ P:NPC {
       choices = {
         { text = "Loyalty over profit. Wise.", next = "BACK", fx = { align = { order = 1 } }, reply = "Wise, or old-fashioned. My mother would have said the same." },
         { text = "I'd have taken the gold.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then you would make a fine goblin, and a lonely shopkeeper." },
-        { text = "Something else, Dalria.", next = "BACK" },
+        { text = "Let me take this another way, Dalria.", next = "BACK" },
       },
     },
   },
@@ -1138,7 +1138,7 @@ P:NPC {
       },
       choices = {
         { text = "Home has a smell.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Nantar.", next = "BACK" },
+        { text = "I have another question for you, Nantar.", next = "BACK" },
       },
     },
   },
@@ -1336,7 +1336,7 @@ P:NPC {
       choices = {
         { text = "Faith carried her where she needed to go.", next = "BACK", fx = { align = { light = 1 } }, reply = "I want to believe that. Help me find out if it is true." },
         { text = "Faith can blind you.", next = "BACK", fx = { align = { light = -1 } }, reply = "That is what I fear most, and I am ashamed of fearing it." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let's speak of something else, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -1503,7 +1503,7 @@ P:NPC {
       },
       choices = {
         { text = "She'd be proud of this place.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -1661,7 +1661,7 @@ P:NPC {
       lines = { { id = "ew2_default", text = "If the Light lets me, and if there's a horse left there that remembers me. My mother writes when the boats allow it, and her letters are all about the price of bread and the Defias on the Westfall road. It's a comfort, oddly, that home has its own troubles." } },
       choices = {
         { text = "I'm from Stormwind. The Westfall road is still bad.", next = "BACK", reply = "Then tell my mother I'm well, if you ever pass through Goldshire. She lives above the smithy.", when = { race = "Human" } },
-        { text = "Something else, Feero.", next = "BACK" },
+        { text = "Let me ask you about something else, Feero.", next = "BACK" },
       },
     },
     w_hard = {
@@ -1681,7 +1681,7 @@ P:NPC {
       choices = {
         { text = "Loyalty like that is rare.", next = "BACK", fx = { align = { light = 1 } }, reply = "It's not loyalty, friend. It's the Light, wearing Delgren's boots." },
         { text = "Don't follow anyone blindly.", next = "BACK", fx = { align = { light = -1 } }, reply = "I don't. I see exactly where he's going. That's the frightening part." },
-        { text = "Something else, Feero.", next = "BACK" },
+        { text = "I have another question for you, Feero.", next = "BACK" },
       },
     },
   },
@@ -1878,7 +1878,7 @@ P:NPC {
       },
       choices = {
         { text = "Always charge for the boot.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Pixel.", next = "BACK" },
+        { text = "I have another question for you, Pixel.", next = "BACK" },
       },
     },
   },
@@ -2069,7 +2069,7 @@ P:NPC {
       },
       choices = {
         { text = "Good work lasts.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Aayndia.", next = "BACK" },
+        { text = "I had something else on my mind, Aayndia.", next = "BACK" },
       },
     },
   },
@@ -2227,7 +2227,7 @@ P:NPC {
       lines = { { id = "tw2_default", text = "Raene Wolfrunner, who commands the Sentinels and has the patience of an ancient, and Kimlya, who keeps the inn and keeps everyone fed and talking. Between a soldier and an innkeeper, a town can bear a great deal, I've found." } },
       choices = {
         { text = "I'm a night elf. I'll do my share for Astranaar.", next = "BACK", reply = "Then go to Raene, and come back to me first. She'll send you somewhere with claws.", when = { race = "NightElf" } },
-        { text = "Something else, Tandaan.", next = "BACK" },
+        { text = "I had something else on my mind, Tandaan.", next = "BACK" },
       },
     },
     w_tear = {
@@ -2246,7 +2246,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stay clear of that lake.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Tandaan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tandaan.", next = "BACK" },
       },
     },
   },
@@ -2442,7 +2442,7 @@ P:NPC {
       },
       choices = {
         { text = "Every answer is a piece of truth.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Llana.", next = "BACK" },
+        { text = "Can we turn to something else, Llana?", next = "BACK" },
       },
     },
   },
@@ -2637,7 +2637,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll listen for the voice.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Fahran.", next = "BACK" },
+        { text = "Let me take this another way, Fahran.", next = "BACK" },
       },
     },
   },
@@ -2795,7 +2795,7 @@ P:NPC {
       lines = { { id = "ro2_default", text = "Because the lake is giving us enough trouble without a war on the doorstep. The elementals don't care whose side you're on, and I think the orcs have noticed that too. It's not peace, but it's quiet, and quiet lets me brew." } },
       choices = {
         { text = "I'm an alchemist. Quiet is precious to us.", next = "BACK", reply = "Isn't it? One loud noise at the wrong moment and you're scraping your eyebrows off the ceiling.", when = { profession = "Alchemy" } },
-        { text = "Something else, Kylanna.", next = "BACK" },
+        { text = "I have another question for you, Kylanna.", next = "BACK" },
       },
     },
     w_worst = {
@@ -2814,7 +2814,7 @@ P:NPC {
       },
       choices = {
         { text = "A good reminder to keep.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Kylanna.", next = "BACK" },
+        { text = "Let me take this another way, Kylanna.", next = "BACK" },
       },
     },
   },
@@ -2975,7 +2975,7 @@ P:NPC {
       lines = { { id = "od2_default", text = "When the next one comes up from Orgrimmar to replace him, and not a day before, because we'd be cut off without him. He knows it, I think. He still flies every haul I give him, and he still bites me every morning, so he's not done yet." } },
       choices = {
         { text = "I'm a hunter. A beast like that deserves its rest.", next = "BACK", reply = "It does, and it'll get it. You tell Orgrimmar to hurry, if you're going that way.", when = { class = "HUNTER" } },
-        { text = "Something else, Andruk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Andruk.", next = "BACK" },
       },
     },
     w_fav = {
@@ -2995,7 +2995,7 @@ P:NPC {
       choices = {
         { text = "He's earned that flight.", next = "BACK", fx = { align = { honor = 1 } }, reply = "He has. I'll see he gets it, or die arguing with Karang." },
         { text = "A beast is a beast.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Say that to him and see how far he flies you." },
-        { text = "Something else, Andruk.", next = "BACK" },
+        { text = "Let me take this another way, Andruk.", next = "BACK" },
       },
     },
   },
@@ -3190,7 +3190,7 @@ P:NPC {
       },
       choices = {
         { text = "One day you'll go home.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Wik'Tar.", next = "BACK" },
+        { text = "I have another question for you, Wik'Tar.", next = "BACK" },
       },
     },
   },
@@ -3380,7 +3380,7 @@ P:NPC {
       },
       choices = {
         { text = "Her line remembers her.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Kil'Hiwana.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kil'Hiwana.", next = "BACK" },
       },
     },
   },
@@ -3570,7 +3570,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Lardan.", next = "BACK" },
+        { text = "Let's speak of something else, Lardan.", next = "BACK" },
       },
     },
   },
@@ -3763,7 +3763,7 @@ P:NPC {
       },
       choices = {
         { text = "Some flowers should be left.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Cylania.", next = "BACK" },
+        { text = "Let's speak of something else, Cylania.", next = "BACK" },
       },
     },
   },
@@ -3953,7 +3953,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a clever lesson.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Jayla.", next = "BACK" },
+        { text = "I have another question for you, Jayla.", next = "BACK" },
       },
     },
   },
@@ -4303,7 +4303,7 @@ P:NPC {
       },
       choices = {
         { text = "Holding on counts.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Harklan.", next = "BACK" },
+        { text = "Let me ask you about something else, Harklan.", next = "BACK" },
       },
     },
   },
@@ -4654,7 +4654,7 @@ P:NPC {
       },
       choices = {
         { text = "A free creature chose to stay.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Danlaar.", next = "BACK" },
+        { text = "I'd like to talk about something else, Danlaar.", next = "BACK" },
       },
     },
   },
@@ -4843,7 +4843,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold you to that fish.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Ulthaan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ulthaan.", next = "BACK" },
       },
     },
   },
@@ -5204,7 +5204,7 @@ P:NPC {
       },
       choices = {
         { text = "Sisters are the same everywhere.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Therysil.", next = "BACK" },
+        { text = "Can we turn to something else, Therysil?", next = "BACK" },
       },
     },
   },

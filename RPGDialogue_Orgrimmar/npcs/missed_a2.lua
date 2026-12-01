@@ -80,7 +80,7 @@ P:NPC {
     },
     tongue = {
       lines = { { id = "t_default", text = "Ha! No, I do not, and Krathok tells me so every day. An old orc is allowed to complain so long as he obeys, and I have never once failed to obey." } },
-      choices = { { text = "Another matter.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK", fx = { affinity = 1 } } },
     },
     camps = {
       lines = { { id = "c_default", text = "They did, and you need not remind me, because I sat in one with nothing to hammer for years. That is a thing the demon's blood did to us and not the war itself, though I grant you it is hard to pull the two apart.", fx = { learn = { "internment" } } } },
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "Do the grunts ever ask for the old axe back?", next = "w2broken2" },
         { text = "That's a thrifty way to work.", next = "w2broken2" },
-        { text = "Something else, Kelgruk.", next = "BACK" },
+        { text = "Let's speak of something else, Kelgruk.", next = "BACK" },
       },
     },
     w2broken2 = {
@@ -244,7 +244,7 @@ P:NPC {
         { id = "g_warrior", when = { class = "WARRIOR" }, text = "Now and then, for a warrior who has earned it, and I enjoy those days. But you of all people know that the weapon you trust is the one that has never surprised you." },
         { id = "grand_default", text = "Now and then I do, when a champion asks and brings the metal for it. Then I go back to the plain axes, and I find I have not missed anything." },
       },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     borgosh = {
       lines = { { id = "b_default", text = "I think he will do it, though not soon, and I would not say so where he can hear. An orc who wants to make one perfect thing is good to have at the next fire, because his failures are still better than most smiths' best." } },
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Are their machines any good?", next = "w2venture2" },
         { text = "The Horde should drive them out.", next = "w2venture2" },
-        { text = "Something else, Gorina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gorina.", next = "BACK" },
       },
     },
     w2venture2 = {
@@ -528,7 +528,7 @@ P:NPC {
       choices = {
         { text = "What did she want with it?", next = "w2staff2" },
         { text = "So the staves pay better than you admit.", next = "w2staff2" },
-        { text = "Something else, Koru.", next = "BACK" },
+        { text = "Let's speak of something else, Koru.", next = "BACK" },
       },
     },
     w2staff2 = {
@@ -572,7 +572,7 @@ P:NPC {
     },
     smiths = {
       lines = { { id = "s_default", text = "They do, because orcs love an axe as a wolf loves meat. Kelgruk laughs at my maces, and then he sends me every customer who has dulled three of his blades on a dwarf's breastplate." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     staves = {
       lines = {
@@ -704,7 +704,7 @@ P:NPC {
       choices = {
         { text = "Which do you most enjoy fitting?", next = "w2fit2" },
         { text = "Every body is a puzzle, then.", next = "w2fit2" },
-        { text = "Something else, Kiro.", next = "BACK" },
+        { text = "Can we turn to something else, Kiro?", next = "BACK" },
       },
     },
     w2fit2 = {

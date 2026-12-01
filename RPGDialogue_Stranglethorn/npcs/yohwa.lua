@@ -38,7 +38,7 @@ P:NPC {
         { text = "Don't they resent it?", next = "w8_drill2" },
         { text = "Discipline keeps soldiers alive.", next = "w8_drill2" },
         { text = "I'm a warrior. Would you let me drill with them?", next = "w8_drill2", when = { class = "WARRIOR" } },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
     w8_drill2 = {

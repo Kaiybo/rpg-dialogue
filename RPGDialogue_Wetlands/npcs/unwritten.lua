@@ -73,7 +73,7 @@ P:NPC {
         { text = "Have you ever been caught by one?", next = "w8_trap2" },
         { text = "Traps seem cruel to the beast.", next = "w8_trap2" },
         { text = "I'm a hunter. I'd rather track them than trap them.", next = "w8_trap2", when = { class = "HUNTER" } },
-        { text = "Something else, Einar.", next = "BACK" },
+        { text = "Let me take this another way, Einar.", next = "BACK" },
       },
     },
     w8_trap2 = {
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Does anyone ever play with you?", next = "w8_chess2" },
         { text = "Rharen as the pawns? That's cruel.", next = "w8_chess2" },
-        { text = "Something else, Grugelm.", next = "BACK" },
+        { text = "I had something else on my mind, Grugelm.", next = "BACK" },
       },
     },
     w8_chess2 = {
@@ -335,7 +335,7 @@ P:NPC {
       choices = {
         { text = "Who's telling the truth?", next = "w8_tale2" },
         { text = "So a scream won the night.", next = "w8_tale2" },
-        { text = "Something else, Rharen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rharen.", next = "BACK" },
       },
     },
     w8_tale2 = {
@@ -609,7 +609,7 @@ P:NPC {
         { text = "Were we the first, in any way?", next = "w8_seen2" },
         { text = "That's a humbling thought.", next = "w8_seen2" },
         { text = "My people came from the stone, the League believes.", next = "w8_seen2", when = { race = "Dwarf" } },
-        { text = "Something else, Aman.", next = "BACK" },
+        { text = "Let me ask you about something else, Aman.", next = "BACK" },
       },
     },
     w8_seen2 = {

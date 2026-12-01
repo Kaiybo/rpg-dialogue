@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "zl_default", text = "Because a priest of the old ways reads de signs, and the signs have turned red. When the Gurubashi priests called Hakkar back into dis world, every loa who still loves the trolls cried out, and the Zandalar heard them across the whole sea." } },
       choices = {
         { text = "Then tell me about this Hakkar.", next = "hakkar" },
-        { text = "Something else, Emissary.", next = "BACK" },
+        { text = "Let me take this another way, Emissary.", next = "BACK" },
       },
     },
     zandalar_rank = {
@@ -174,7 +174,7 @@ P:NPC {
     },
     yojamba = {
       lines = { { id = "yj_default", text = "Because it is close enough to see de smoke of Zul'Gurub's fires and far enough dat de priests' servants must swim to reach us. Water has always been kind to de Zandalar, stranger, and it keeps de jungle honest." } },
-      choices = { { text = "Something else, Emissary.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Emissary.", next = "BACK" } },
     },
     molthor_ask = {
       lines = { { id = "ma_default", text = "Proof, first, in de coins and bijous of de Gurubashi you cut down, so he knows you have been inside. Then courage, because when you are ready, he will ask you to bring him de heart of de Soulflayer himself." } },
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "Who stands closest to Hakkar?", next = "jindo" },
         { text = "How many does it take to break in?", next = "zg_many" },
-        { text = "Something else, Emissary.", next = "BACK" },
+        { text = "Let me ask you about something else, Emissary.", next = "BACK" },
       },
     },
     jindo = {
@@ -207,7 +207,7 @@ P:NPC {
     },
     zg_many = {
       lines = { { id = "zgm_default", text = "Not one hero, and not five, but many together, all of dem seasoned in battle. Molthor will tell you dat a war band of twenty is a small thing to send against a god, but it is what dis world can spare." } },
-      choices = { { text = "Something else, Emissary.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Emissary.", next = "BACK" } },
     },
 
     bay = {
@@ -221,7 +221,7 @@ P:NPC {
     },
     bay_goblins = {
       lines = { { id = "bg_default", text = "They worship coin de way de Gurubashi worship blood, but coin at least does not eat your soul. De Baron has been courteous, and his cannons point at de sea and not at us, which is all a guest can ask." } },
-      choices = { { text = "Something else, Emissary.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Can we turn to something else, Emissary?", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
 
     k_dark = {
@@ -336,7 +336,7 @@ P:NPC {
     },
     scrolls_who = {
       lines = { { id = "sw_default", text = "Not the magic ones, no, because the last time I tried, the ink caught fire and so did my desk, my sleeve and a very nice ledger. I've got a cousin who buys his blasting powder from Crazk Sparks, the fireworks man, and even he said I should stick to copying." } },
-      choices = { { text = "Something else, Dudd.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Dudd.", next = "BACK" } },
     },
     scrolls_best = {
       lines = { { id = "sb_default", text = "Protection, scholar, by a long way, because anybody going up the jungle road wants a little extra between them and a raptor. Spirit sells to the priests and Intellect sells to the mages, and Agility sells to the rogues, though they always want to pay in favours." } },
@@ -364,7 +364,7 @@ P:NPC {
     },
     maps_found = {
       lines = { { id = "mfd_default", text = "Once, scholar, and it nearly ruined me, because a dwarf dug at one of my Xs and hit a Bloodsail chest that nobody'd buried on purpose. Now every sailor in the Bay thinks my maps are real, and I have to draw 'em even more carefully wrong." } },
-      choices = { { text = "Something else, Dudd.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "I have another question for you, Dudd.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
 
     past = {
@@ -379,7 +379,7 @@ P:NPC {
     },
     past_ship = {
       lines = { { id = "psh_default", text = "Wrote it down as arriving when it was departing, and the Bruisers spent a whole night waiting to unload a ship that was halfway to Ratchet. The Baron said I'd cost him forty gold in overtime, so I paid it off by copying contracts for free, and then I took my handwriting somewhere it'd be appreciated." } },
-      choices = { { text = "Something else, Dudd.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let me ask you about something else, Dudd.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
     past_miss = {
       lines = { { id = "pm_default", text = "I miss the paper, scholar, real Cartel paper, thick as a hide and stamped with the seal. What I don't miss is a supervisor countin' my blots and chargin' me a copper apiece, and on my mother's ledger, there were a lot of blots." } },
@@ -398,7 +398,7 @@ P:NPC {
     },
     cust_smythe = {
       lines = { { id = "cs_default", text = "He's honest, scholar, which is a terrible thing to stand next to while you're selling. He once read my small print aloud to a dwarf, and the dwarf bought the map anyway, so I can't tell if Smythe's my enemy or my best salesman." } },
-      choices = { { text = "Something else, Dudd.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Dudd.", next = "BACK" } },
     },
     cust_garrett = {
       lines = { { id = "cg_default", text = "I don't ask, scholar, because a goblin who asks questions about Garrett's business ends up a footnote. My guess is letters of passage, the kind with a seal that looks very much like a Stormwind one if you don't hold it near a lamp." } },
@@ -407,7 +407,7 @@ P:NPC {
 
     x_caster = {
       lines = { { id = "xc_default", text = "Intellect for the mages, Spirit for the priests, and for the warlocks I've got paper that doesn't scream when you write on it, which you'd be surprised how hard that is to find. All Cartel-certified, scholar, and none of it has whispered to me yet." } },
-      choices = { { text = "Something else, Dudd.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Dudd.", next = "BACK" } },
     },
     x_gnome = {
       lines = { { id = "xg_default", text = "I can read the numbers, scholar, and in Gnomish that's most of it, but the rest looks like somebody spilled a box of gears on the page. If you ever want to sell me a gnomish map, I'll pay well for one that I can sell upside down." } },
@@ -522,7 +522,7 @@ P:NPC {
       lines = { { id = "fd_default", text = "Pix said the chest went missing on my watch, sport, which is technically true, so I hauled crates for the Bruisers until my arms were longer than my legs. I paid off every copper and opened this place with the rest, because after so long picking up other people's stuff, I figured I'd start charging for it." } },
       choices = {
         { text = "You worked it off. That's honest.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Rix.", next = "BACK" },
+        { text = "I had something else on my mind, Rix.", next = "BACK" },
       },
     },
     family_frix = {
@@ -542,7 +542,7 @@ P:NPC {
     },
     rocket_pix = {
       lines = { { id = "rp_default", text = "She said the cabin roof was comin' out of my share, sport, and she's been sayin' it ever since. Then Frix tried to sell the ship's captain a policy against roofs, and that's when they put us ashore with our luggage." } },
-      choices = { { text = "Something else, Rix.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Rix.", next = "BACK" } },
     },
 
     dream = {
@@ -564,7 +564,7 @@ P:NPC {
     },
     sources_pirates = {
       lines = { { id = "sop_default", text = "Not after what they did to our chest, sport, not ever, and I check every seller's coat for a red sash. Graves at the auction house sends me the odd lot nobody claims, and he's the most honest supplier I've got." } },
-      choices = { { text = "Something else, Rix.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "I have another question for you, Rix.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
 
     x_goblin = {
@@ -654,7 +654,7 @@ P:NPC {
     },
     reed_why = {
       lines = { { id = "rw_default", text = "Because the beds are crawling with murlocs, shipmate, and worse things further out, and a captain who loses a hand cutting reeds is a captain who can't hold a wheel. Besides, my crew are sailors, and you couldn't pay a sailor to wade where he can't see the bottom." } },
-      choices = { { text = "Something else, Bloads.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Bloads.", next = "BACK" } },
     },
     reed_more = {
       lines = { { id = "rm_default", text = "Every time the Saltpenny trades shots with a Bloodsail brig, she comes home with a dozen new leaks, shipmate. I've caulked her so often that she's more reed than oak by now, and I'll keep buying bundles as long as you keep bringing them." } },
@@ -682,7 +682,7 @@ P:NPC {
     },
     marque_earn = {
       lines = { { id = "me_default", text = "I brought in a Bloodsail cutter with her hold full of the Baron's own stolen rum, shipmate, and I didn't drink a drop on the way home. He said a man that honest was either a fool or useful, and he's still deciding which." } },
-      choices = { { text = "Something else, Bloads.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "I'd like to talk about something else, Bloads.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
 
     ship = {
@@ -696,7 +696,7 @@ P:NPC {
     },
     ship_coin = {
       lines = { { id = "sc_default", text = "To remind me I started with one penny and a bad name, shipmate. Anything I've got beyond that is the sea's to take back, and knowing that makes a man braver than he's got any right to be." } },
-      choices = { { text = "Something else, Bloads.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Can we turn to something else, Bloads?", next = "BACK", fx = { affinity = 1 } } },
     },
 
     name = {
@@ -716,7 +716,7 @@ P:NPC {
     },
     raiders_join = {
       lines = { { id = "rj_default", text = "Because a Blackwater crew answers to Seahorn, and the Saltpenny answers to me, shipmate. I've had masters before, and I left Westfall to be done with them." } },
-      choices = { { text = "Something else, Bloads.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Bloads.", next = "BACK" } },
     },
 
     x_human = {
@@ -805,7 +805,7 @@ P:NPC {
     },
     road_worst = {
       lines = { { id = "rw_default", text = "The bend below Mizjah Ruins, partner, where the road runs close to the old stones and the trees come right down to the ruts. I've lost three wagons there, and I charge triple on any cargo that has to pass it after dark." } },
-      choices = { { text = "Something else, Ruzzgot.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Ruzzgot?", next = "BACK" } },
     },
     raptors = {
       lines = { { id = "rp_default", text = "Do they ever, partner! A raptor pack will chase a mule for a mile, and the mule knows it, so it bolts, and then I've got a crate of Gadgetzan whiskey rollin' off into the brush. That's why my wagons carry fireworks from Crazk Sparks, because nothin' scatters a pack like a rocket up the backside." } },
@@ -843,7 +843,7 @@ P:NPC {
     },
     kurzen_who = {
       lines = { { id = "kw_default", text = "Soldiers from up north who came to fight the trolls and decided they liked runnin' the jungle themselves, partner. The men at the Rebel Camp say Kurzen went bad, and I say anybody who steals my flour is bad by definition." } },
-      choices = { { text = "Something else, Ruzzgot.", next = "BACK", fx = { learn = { "kurzen" } } } },
+      choices = { { text = "Let's speak of something else, Ruzzgot.", next = "BACK", fx = { learn = { "kurzen" } } } },
     },
     venture = {
       lines = { { id = "vn_default", text = "Don't get me started, partner, because those Venture Company lumber crews tear up the road with their shredders and then send me an invoice for the ruts. Goblins, sure, but goblins who'd sell their own mothers for timber, and charge her for the saw." } },
@@ -862,7 +862,7 @@ P:NPC {
     },
     past_mule = {
       lines = { { id = "pmu_default", text = "Her name's Collateral, partner, because I borrowed against her once and nearly lost her to the bank. She's kicked two raptors to death and bit a Kurzen sergeant, and if you go near her feed bag, she'll make it three." } },
-      choices = { { text = "Something else, Ruzzgot.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you, Ruzzgot.", next = "BACK", fx = { affinity = 1 } } },
     },
     past_scars = {
       lines = { { id = "psc_default", text = "This one's a Bloodscalp axe, this one's a raptor, and this one's a crate of Crazk's fireworks that went off early, partner. Guess which one hurt worst, and then don't ever tell Crazk." } },
@@ -871,7 +871,7 @@ P:NPC {
 
     cargo = {
       lines = { { id = "cg_default", text = "Whatever pays, partner: rum and cloth up the road, hides and ore and jungle herbs back down, and the odd crate I don't open, because the Cartel pays extra for a goblin who doesn't open crates. The Baron gets his cut at the gate either way, so I keep my ledger very tidy." } },
-      choices = { { text = "Something else, Ruzzgot.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Let me ask you about something else, Ruzzgot.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
 
     x_guard = {
@@ -967,7 +967,7 @@ P:NPC {
     },
     chowder_worst = {
       lines = { { id = "cw_default", text = "Menethil Harbor, passenger, where the dwarves put mushrooms in it and called it improvement. I sent it back, and they sent back a bill, and I paid it out of respect for the nerve." } },
-      choices = { { text = "Something else, Grizzlowe.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Grizzlowe.", next = "BACK" } },
     },
 
     ship = {
@@ -986,7 +986,7 @@ P:NPC {
     },
     ship_name = {
       lines = { { id = "sn_default", text = "The Cartel bought her secondhand off a human merchant, passenger, and the name came with the hull, and repainting costs money. Some say there was a maiden, and some say there was a fancy, and the crew says it doesn't matter as long as she floats." } },
-      choices = { { text = "Something else, Grizzlowe.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Grizzlowe.", next = "BACK" } },
     },
 
     crossing = {
@@ -1014,7 +1014,7 @@ P:NPC {
     },
     pirates_attack = {
       lines = { { id = "pa_default", text = "Once, passenger, three years back, a Bloodsail sloop came alongside at dawn. The passengers that morning were mostly orcs and dwarves on their way to fight somebody, and the pirates left in a hurry, missin' a mast." } },
-      choices = { { text = "Something else, Grizzlowe.", next = "BACK", fx = { learn = { "bloodsail" } } } },
+      choices = { { text = "I had something else on my mind, Grizzlowe.", next = "BACK", fx = { learn = { "bloodsail" } } } },
     },
 
     ratchet = {
@@ -1033,7 +1033,7 @@ P:NPC {
 
     x_sick = {
       lines = { { id = "xs_default", text = "Eat light before you sail, passenger, keep your eyes on the horizon and stay near the middle of the deck. And whatever you do, don't have the chowder right before boarding, which pains me to say." } },
-      choices = { { text = "Something else, Grizzlowe.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I had something else on my mind, Grizzlowe.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

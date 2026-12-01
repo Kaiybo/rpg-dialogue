@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "A shortcut. The lifts are too slow.", next = "BACK", reply = "Then you're like every young brave who thinks the canyon is a friend. It isn't, so next time, take the lift, or take a wind rider.", fx = { align = { order = -1 } } },
         { text = "The wind. I'll respect it more now.", next = "BACK", reply = "Good, because the wind deserves respect, and it rewards those who give it. May the Earth Mother catch you next time, if you fall again.", fx = { align = { order = 1 } } },
-        { text = "Something else, Nyse.", next = "BACK" },
+        { text = "Let's speak of something else, Nyse.", next = "BACK" },
       },
     },
     xfpala = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "Your beasts are safe. I'll keep my distance.", next = "BACK", reply = "Then we are friends, and I will keep a pail of water for you whenever you come up the lift.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What serves me goes where I go. That's final.", next = "BACK", reply = "Then you will have to wait at the edge of the mesa, because my beasts were here first and they have done no wrong.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -307,7 +307,7 @@ P:NPC {
       choices = {
         { text = "What happened to his hunter?", next = "w7_fav2" },
         { text = "He's yours now.", next = "w7_fav3" },
-        { text = "Something else, Awenasa.", next = "BACK" },
+        { text = "Let me ask you about something else, Awenasa.", next = "BACK" },
       },
     },
     w7_fav2 = {
@@ -427,7 +427,7 @@ P:NPC {
       choices = {
         { text = "Engineering's more honest than magic.", next = "BACK", reply = "More honest, more measurable and much more repairable, which is three for three, and I'll take that score any day.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic can do things no wrench can.", next = "BACK", reply = "True, and I'd love a spell that tightens bolts, but until somebody writes one, I'll keep my wrench close.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jinky.", next = "BACK" },
+        { text = "Can we turn to something else, Jinky?", next = "BACK" },
       },
     },
     xrogue = {

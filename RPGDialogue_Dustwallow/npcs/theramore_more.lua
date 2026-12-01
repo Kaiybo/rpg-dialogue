@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "The gryphon did the right thing. Deserters should face justice.", next = "BACK", reply = "Aye, an' the bird got an extra fish that night, I'll tell ye. Desertin' on one o' my gryphons, of all things.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "He was brave to try. I'd have picked a slower bird.", next = "BACK", reply = "Ha! Ye'd have needed a slower bird an' a stupider one, an' I've nae got either. They all know the way home.", fx = { align = { order = -1 } } },
-        { text = "Something else, Baldruc.", next = "BACK" },
+        { text = "Let me ask you about something else, Baldruc.", next = "BACK" },
       },
     },
     xmage = {
@@ -275,7 +275,7 @@ P:NPC {
       choices = {
         { text = "That's kind. Hunger makes thieves of honest folk.", next = "BACK", reply = "It does, and I've been hungry myself. Fix the hunger, and you'll find most thieves go back to being soldiers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed them and they'll steal more. Report them.", next = "BACK", reply = "Then I'd have half the garrison in the stocks, and nobody to stand the walls. I'll keep feeding them, thank you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Morgan.", next = "BACK" },
+        { text = "I had something else on my mind, Morgan.", next = "BACK" },
       },
     },
     xmage = {
@@ -535,7 +535,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you what I learn about the Bloodfen poisons.", next = "BACK", reply = "Thank you, that would help more than you'd know. A poison you've seen twice is half beaten, as I said.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Knowing poison is knowing how to use it. I keep mine.", next = "BACK", reply = "Then I'll have to learn it from the patients, as usual. Keep yours, but don't make me treat it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "Let's speak of something else, Doctor.", next = "BACK" },
       },
     },
     xlock = {
@@ -612,7 +612,7 @@ P:NPC {
       choices = {
         { text = "I'll take your advice and be more careful.", next = "BACK", reply = "Good, though I've heard that promise in this tent a hundred times. Prove me wrong, and I'll be delighted.", fx = { align = { order = 1 } } },
         { text = "Risk is the job, Doctor. I'll keep taking it.", next = "BACK", reply = "Then learn to bandage yourself properly, because nobody else will be there to do it. I'll teach you, if you'll stand still.", fx = { align = { order = -1 } } },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "Let me ask you about something else, Doctor.", next = "BACK" },
       },
     },
     triage = {

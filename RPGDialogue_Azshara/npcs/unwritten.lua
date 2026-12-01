@@ -149,7 +149,7 @@ P:NPC {
       choices = {
         { text = "The Light gives back.", next = "BACK", fx = { align = { light = 1 } }, reply = "It does. I only wish it gave back faster, some nights." },
         { text = "You're keeping yourself alive.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps. But I'd rather believe someone was helping." },
-        { text = "Something else, Alexandra.", next = "BACK" },
+        { text = "Let me ask you about something else, Alexandra.", next = "BACK" },
       },
     },
   },
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "Gentleness is strength.", next = "BACK", fx = { align = { light = 1 } }, reply = "I hope so. It's the only strength I've got that the naga can't take." },
         { text = "Watch him closely instead.", next = "BACK", fx = { align = { light = -1 } }, reply = "I do, both ways. Being gentle doesn't mean being blind." },
-        { text = "Something else, Patrick.", next = "BACK" },
+        { text = "Let me ask you about something else, Patrick.", next = "BACK" },
       },
     },
   },
@@ -411,7 +411,7 @@ P:NPC {
       choices = {
         { text = "Knowledge isn't worth any price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Spoken like someone who still has a library. Keep it." },
         { text = "I'd have done the same.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then you're more honest than the others on this beach." },
-        { text = "Something else, Lindros.", next = "BACK" },
+        { text = "Let's speak of something else, Lindros.", next = "BACK" },
       },
     },
   },
@@ -569,7 +569,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a hard lesson.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
   },
@@ -650,7 +650,7 @@ P:NPC {
       lines = { { id = "fi_default", text = "Highborne writings, mostly, and anything that still hums with the old magic. The Explorers' League wants it catalogued, and the mages in Stormwind want it locked away, so I fly the maps and let them argue." } },
       choices = {
         { text = "Who draws the maps, then?", next = "maps" },
-        { text = "Something else, Xiggs.", next = "BACK" },
+        { text = "Let me take this another way, Xiggs.", next = "BACK" },
       },
     },
     maps = {
@@ -692,7 +692,7 @@ P:NPC {
       },
       choices = {
         { text = "Never leave the propeller.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Xiggs.", next = "BACK" },
+        { text = "Can we turn to something else, Xiggs?", next = "BACK" },
       },
     },
   },

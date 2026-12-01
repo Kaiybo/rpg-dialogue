@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Spying on the naga keeps the island safe.", next = "BACK", reply = "It does, and the birds do it better than any scout on foot, so I keep them flying low and silent.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to strike first than to spy.", next = "BACK", reply = "Strike first, and the naga will strike back twice as hard, and it is my birds who will feel it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Fyldren.", next = "BACK" },
+        { text = "Can we turn to something else, Fyldren?", next = "BACK" },
       },
     },
     xapala = {
@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "Trade should be free to all of the Alliance.", next = "BACK", reply = "It should be, and it is, but I keep my ledger all the same, because the boats are not free.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Records are wise. Trust, but keep watch.", next = "BACK", reply = "Exactly. I am glad a newcomer sees it; it took the Stronghold three bad winters to learn.", fx = { align = { order = 1 } } },
-        { text = "Something else, Vivianna.", next = "BACK" },
+        { text = "Let's speak of something else, Vivianna.", next = "BACK" },
       },
     },
     xrogue = {
@@ -514,7 +514,7 @@ P:NPC {
       choices = {
         { text = "The land's magic should be studied and understood.", next = "BACK", reply = "Studied, perhaps, but with respect, and never by tearing it apart to see how it works.", fx = { align = { order = -1 } } },
         { text = "Some magic is meant to be respected, not studied.", next = "BACK", reply = "That is the wiser answer, and the Earth Mother would smile at it, as I do.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Something else, Ruw.", next = "BACK" },
+        { text = "Can we turn to something else, Ruw?", next = "BACK" },
       },
     },
     hello = {
@@ -704,7 +704,7 @@ P:NPC {
       choices = {
         { text = "Patience honours the hunt. I'll learn it.", next = "BACK", reply = "Then you will make a fine skinner, and the beasts will thank you by giving you their best hides.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've no time to waste on hides.", next = "BACK", reply = "Then leave the hides to those who have the time, and the beasts will thank them instead of you.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xdruid = {
@@ -898,7 +898,7 @@ P:NPC {
       choices = {
         { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "Thank you, and the kodo that carried it will thank you too, in its own slow way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You'd charge a starving man for water.", next = "BACK", reply = "I would charge him what the water cost me to bring here, and then I would give him the second cup free.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xdruid = {

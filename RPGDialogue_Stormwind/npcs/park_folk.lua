@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Priestesses who fight? That sounds like a contradiction.", next = "sisterhood_war" },
         { text = "Tell me about Tyrande.", next = "tyrande" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I had something else on my mind, Priestess.", next = "BACK" },
       },
     },
     sisterhood_war = {
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "la_default", text = "High Priestess Laurena has been kinder than I had any right to expect. When one of her students wanders through the Park, or one of mine wanders toward the Cathedral, we send each other word, and between us very few young priests go astray." } },
       choices = {
         { text = "Have you been inside the Cathedral yourself?", next = "cathedral" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let me ask you about something else, Priestess.", next = "BACK" },
       },
     },
     cathedral = {
@@ -158,7 +158,7 @@ P:NPC {
       choices = {
         { text = "Each faith has its own truth. They should stay distinct.", next = "BACK", reply = "Laurena would agree, I think, and then we'd argue for another hour about which of us agreed first. Distinct, yes, but neighbours.", fx = { align = { order = 1 } } },
         { text = "Two names for one mercy. The difference hardly matters.", next = "BACK", reply = "That is a kind thought, and I share it some evenings. On others, I remember that names matter a great deal to those who pray.", fx = { align = { order = -1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I'd like to talk about something else, Priestess.", next = "BACK" },
       },
     },
     elune_moon = {
@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I reach Darnassus from here?", next = "msg_home_road" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I'd like to talk about something else, Priestess.", next = "BACK" },
       },
     },
     msg_home_road = {
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Some priests turn to the shadow instead.", next = "practise_shadow" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let me take this another way, Priestess.", next = "BACK" },
       },
     },
     practise_shadow = {
@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "It has. Humans pray louder, but no less truly.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
         { text = "Mostly it's taught me how much I miss home.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Can we turn to something else, Priestess?", next = "BACK" },
       },
     },
     travels = {
@@ -391,7 +391,7 @@ P:NPC {
       lines = { { id = "sf_default", text = "He came home from the Second War with a bad knee and a worse temper, and he spent ten years after it drilling me in the yard behind our house in Old Town. He's been gone four winters now, and I still keep his sword oiled, though I've had no call to draw it." } },
       choices = {
         { text = "Did he think the war was worth it?", next = "sword_war" },
-        { text = "Something else, Imelda.", next = "BACK" },
+        { text = "I had something else on my mind, Imelda.", next = "BACK" },
       },
     },
     sword_war = {

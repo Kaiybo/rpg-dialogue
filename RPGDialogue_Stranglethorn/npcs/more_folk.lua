@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "x7_patch2_l", text = "On the zeppelin, in a sack Squibby charged me double for, because he said dirt was cargo. The jungle soil is too rich; everything I plant grows tall and weak and rots before it flowers, like a warrior who has never been hungry." } },
       choices = {
         { text = "Hard ground makes strong roots.", next = "BACK", reply = "It does. Durotar taught every orc that, and the peacebloom too." },
-        { text = "Something else, Angrun.", next = "BACK" },
+        { text = "Let me ask you about something else, Angrun.", next = "BACK" },
       },
     },
     x7_kin = {
@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the trade is worth it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w8_nt = {
@@ -73,7 +73,7 @@ P:NPC {
         { text = "Which leaves open only at night?", next = "w8_nt2" },
         { text = "You could ask a hunter to guard you.", next = "w8_nt2" },
         { text = "I'm a druid. The night jungle doesn't frighten me.", next = "w8_nt2", when = { class = "DRUID" } },
-        { text = "Something else, Angrun.", next = "BACK" },
+        { text = "Let's speak of something else, Angrun.", next = "BACK" },
       },
     },
     w8_nt2 = {
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "Old ways often hide good sense.", next = "BACK", reply = "They do. The trolls were here before us, and the jungle has taught them a great deal." },
-        { text = "Something else, Hragran.", next = "BACK" },
+        { text = "I'd like to talk about something else, Hragran.", next = "BACK" },
       },
     },
     x7_bay = {
@@ -247,7 +247,7 @@ P:NPC {
       lines = { { id = "x7_bay2_l", text = "I went, and the goblin thanked me for my fine work and offered me a discount on my own jerkins. I walked out, and I have kept my leather on this side of the jungle ever since." } },
       choices = {
         { text = "You should have charged more to begin with.", next = "BACK", reply = "Perhaps. An orc's price is a promise, and a goblin's price is a guess." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w8_who = {
@@ -256,7 +256,7 @@ P:NPC {
         { text = "Do the trolls in camp ever complain about your work?", next = "w8_who2" },
         { text = "So even warriors come back to you in the end.", next = "w8_who2" },
         { text = "I'm a shaman. Leather suits the spirits better.", next = "w8_who2", when = { class = "SHAMAN" } },
-        { text = "Something else, Hragran.", next = "BACK" },
+        { text = "Can we turn to something else, Hragran?", next = "BACK" },
       },
     },
     w8_who2 = {
@@ -408,7 +408,7 @@ P:NPC {
       lines = { { id = "x7_fruit2_l", text = "Because they are young and they think a warning is a challenge. I sell more bread the week after a zeppelin brings new grunts than in any other week, because none of them can keep anything else down." } },
       choices = {
         { text = "So the red fruit is good for business.", next = "BACK", reply = "Do not say that near Squibby, or he will start selling them." },
-        { text = "Something else, Nargatt.", next = "BACK" },
+        { text = "Let me take this another way, Nargatt.", next = "BACK" },
       },
     },
     x7_dead = {
@@ -426,7 +426,7 @@ P:NPC {
       lines = { { id = "x7_dead2_l", text = "I gave it to the next scout going south, and told him it was from the Undercity. He did not believe me, but he ate it, and he came back, so perhaps it was lucky bread." } },
       choices = {
         { text = "Lucky bread from the dead. I like that.", next = "BACK", reply = "So do I. I keep a loaf aside now whenever the zeppelin comes in." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     w8_sc = {
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "Do they all come back?", next = "w8_sc2" },
         { text = "You worry about them like a mother.", next = "w8_sc2" },
-        { text = "Something else, Nargatt.", next = "BACK" },
+        { text = "Can we turn to something else, Nargatt?", next = "BACK" },
       },
     },
     w8_sc2 = {
@@ -610,7 +610,7 @@ P:NPC {
       choices = {
         { text = "What should I feed a beast here?", next = "hp_feed" },
         { text = "What happens if my beast leaves me?", next = "hp_leave" },
-        { text = "Something else, Zudd.", next = "hello" },
+        { text = "Let's speak of something else, Zudd.", next = "hello" },
       },
     },
     hp_feed = {
@@ -775,7 +775,7 @@ P:NPC {
         { text = "How do I hunt a tiger that hunts me?", next = "hp_tiger" },
         { text = "When should I wear mail?", next = "hp_mail", when = { minLevel = 34 } },
         { text = "What waits at the end of the road?", next = "hp_end", when = { minLevel = 50 } },
-        { text = "Something else, Kragg.", next = "hello" },
+        { text = "I'd like to talk about something else, Kragg.", next = "hello" },
       },
     },
     hp_tiger = {
@@ -923,7 +923,7 @@ P:NPC {
         { text = "So you wasted good steel.", next = "w8_bst2" },
         { text = "A wolf knows what it wants.", next = "w8_bst2" },
         { text = "My beast fights better without anything on it.", next = "w8_bst2", when = { class = "HUNTER" } },
-        { text = "Something else, Krakk.", next = "BACK" },
+        { text = "I have another question for you, Krakk.", next = "BACK" },
       },
     },
     w8_bst2 = {
@@ -942,7 +942,7 @@ P:NPC {
       choices = {
         { text = "What do you do with the dead ones?", next = "d6_ring2" },
         { text = "So that is why you tap them twice.", next = "d6_ring2" },
-        { text = "Something else, Krakk.", next = "BACK" },
+        { text = "I have another question for you, Krakk.", next = "BACK" },
       },
     },
     d6_ring2 = {
@@ -967,7 +967,7 @@ P:NPC {
       },
       choices = {
         { text = "A helm, then. I'll think on it.", next = "BACK" },
-        { text = "Something else, armorer.", next = "BACK" },
+        { text = "Let's speak of something else, armorer.", next = "BACK" },
       },
     },
 
@@ -1102,7 +1102,7 @@ P:NPC {
         { text = "May I see it?", next = "w8_own2" },
         { text = "A new one would serve you better.", next = "w8_own2" },
         { text = "I made my first armor after the camps too.", next = "w8_own2", when = { race = "Orc" } },
-        { text = "Something else, Brawn.", next = "BACK" },
+        { text = "Let me take this another way, Brawn.", next = "BACK" },
       },
     },
     w8_own2 = {
@@ -1121,7 +1121,7 @@ P:NPC {
       choices = {
         { text = "My hides crack when they dry. What am I doing wrong?", next = "d6_wet2", when = { profession = "Leatherworking" } },
         { text = "Did you learn that smoking trick here?", next = "d6_wet2" },
-        { text = "Something else, Brawn.", next = "BACK" },
+        { text = "I have another question for you, Brawn.", next = "BACK" },
       },
     },
     d6_wet2 = {
@@ -1139,7 +1139,7 @@ P:NPC {
       choices = {
         { text = "Good hide is good hide, whoever shot it.", next = "d6_skins2" },
         { text = "Why not hunt the tigers yourself?", next = "d6_skins2" },
-        { text = "Something else, Brawn.", next = "BACK" },
+        { text = "Let me ask you about something else, Brawn.", next = "BACK" },
       },
     },
     d6_skins2 = {
@@ -1281,7 +1281,7 @@ P:NPC {
         { text = "Has anything ever come through the floor?", next = "w8_cau2" },
         { text = "Maybe you should move somewhere with fewer neighbours.", next = "w8_cau2" },
         { text = "I'm an alchemist too. What's your worst explosion?", next = "w8_cau2", when = { profession = "Alchemy" } },
-        { text = "Something else, Jaxin.", next = "BACK" },
+        { text = "Let's speak of something else, Jaxin.", next = "BACK" },
       },
     },
     w8_cau2 = {
@@ -1300,7 +1300,7 @@ P:NPC {
       choices = {
         { text = "My potions keep clouding. Any advice?", next = "d6_herbs2", when = { profession = "Alchemy" } },
         { text = "Purple lotus sounds worth a few trolls.", next = "d6_herbs2" },
-        { text = "Something else, Jaxin.", next = "BACK" },
+        { text = "Let's speak of something else, Jaxin.", next = "BACK" },
       },
     },
     d6_herbs2 = {
@@ -1318,7 +1318,7 @@ P:NPC {
       choices = {
         { text = "What happened on the stairs?", next = "d6_both2" },
         { text = "I'd guess the dwarf lost.", next = "d6_both2" },
-        { text = "Something else, Jaxin.", next = "BACK" },
+        { text = "Let me ask you about something else, Jaxin.", next = "BACK" },
       },
     },
     d6_both2 = {
@@ -1460,7 +1460,7 @@ P:NPC {
         { text = "That's harsh for one mistake.", next = "w8_turn2", fx = { align = { order = -1 } } },
         { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", fx = { align = { order = 1 } } },
         { text = "Did he come back?", next = "w8_turn2" },
-        { text = "Something else, McGavan.", next = "BACK" },
+        { text = "Let me ask you about something else, McGavan.", next = "BACK" },
       },
     },
     w8_turn2 = {
@@ -1476,7 +1476,7 @@ P:NPC {
       choices = {
         { text = "I wear plate every day. What makes mithril better?", next = "d6_mith2", when = { class = "WARRIOR" } },
         { text = "Where does Booty Bay get its mithril?", next = "d6_mith2" },
-        { text = "Something else, McGavan.", next = "BACK" },
+        { text = "I'd like to talk about something else, McGavan.", next = "BACK" },
       },
     },
     d6_mith2 = {
@@ -1494,7 +1494,7 @@ P:NPC {
       choices = {
         { text = "That can't sit well with everyone in the Order.", next = "d6_horde2" },
         { text = "Booty Bay is a fair place to keep such a rule.", next = "d6_horde2" },
-        { text = "Something else, McGavan.", next = "BACK" },
+        { text = "I had something else on my mind, McGavan.", next = "BACK" },
       },
     },
     d6_horde2 = {
@@ -1634,7 +1634,7 @@ P:NPC {
         { text = "What was his secret?", next = "w8_best2" },
         { text = "Patience beats cleverness on the water.", next = "w8_best2" },
         { text = "I fish. Think I could beat him?", next = "w8_best2", when = { profession = "Fishing" } },
-        { text = "Something else, Riggle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Riggle.", next = "BACK" },
       },
     },
     w8_best2 = {
@@ -1653,7 +1653,7 @@ P:NPC {
       choices = {
         { text = "Any tips for an angler entering Sunday?", next = "d6_fish2", when = { profession = "Fishing" } },
         { text = "Are they actually any good to eat?", next = "d6_fish2" },
-        { text = "Something else, Riggle.", next = "BACK" },
+        { text = "I had something else on my mind, Riggle.", next = "BACK" },
       },
     },
     d6_fish2 = {
@@ -1671,7 +1671,7 @@ P:NPC {
       choices = {
         { text = "Has anyone been badly hurt?", next = "d6_coast2" },
         { text = "You're selling danger as entertainment.", next = "d6_coast2" },
-        { text = "Something else, Riggle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Riggle.", next = "BACK" },
       },
     },
     d6_coast2 = {
@@ -1808,7 +1808,7 @@ P:NPC {
       choices = {
         { text = "How many coins have you saved?", next = "w8_pay2" },
         { text = "That's not wages, that's slavery.", next = "w8_pay2" },
-        { text = "Something else, Crosby.", next = "BACK" },
+        { text = "I had something else on my mind, Crosby.", next = "BACK" },
       },
     },
     w8_pay2 = {
@@ -1824,7 +1824,7 @@ P:NPC {
       choices = {
         { text = "Which of them frightens you most?", next = "d6_capt2" },
         { text = "I could slip you out past the guards tonight.", next = "d6_capt2", when = { class = "ROGUE" } },
-        { text = "Something else, Crosby.", next = "BACK" },
+        { text = "Let me ask you about something else, Crosby.", next = "BACK" },
       },
     },
     d6_capt2 = {
@@ -1842,7 +1842,7 @@ P:NPC {
       choices = {
         { text = "That must have been a hard thing to do.", next = "d6_sew2" },
         { text = "Through the nose? Pirates are grim folk.", next = "d6_sew2" },
-        { text = "Something else, Crosby.", next = "BACK" },
+        { text = "I'd like to talk about something else, Crosby.", next = "BACK" },
       },
     },
     d6_sew2 = {
@@ -1984,7 +1984,7 @@ P:NPC {
         { text = "What did you learn about panthers?", next = "w8_nes2" },
         { text = "A quieter rifle sounds useful to me.", next = "w8_nes2" },
         { text = "I could build a silencer for their rifles.", next = "w8_nes2", when = { profession = "Engineering" } },
-        { text = "Something else, Knaz.", next = "BACK" },
+        { text = "I'd like to talk about something else, Knaz.", next = "BACK" },
       },
     },
     w8_nes2 = {
@@ -2003,7 +2003,7 @@ P:NPC {
       choices = {
         { text = "Have you ever tested anything on them?", next = "d6_ogre2" },
         { text = "Mekkatorque would want you home, not watching ogres.", next = "d6_ogre2", when = { race = "Gnome" } },
-        { text = "Something else, Knaz.", next = "BACK" },
+        { text = "Let's speak of something else, Knaz.", next = "BACK" },
       },
     },
     d6_ogre2 = {
@@ -2021,7 +2021,7 @@ P:NPC {
       choices = {
         { text = "Who buys from you way out here?", next = "d6_lift2" },
         { text = "Eighty-seven percent isn't a number I'd trust.", next = "d6_lift2" },
-        { text = "Something else, Knaz.", next = "BACK" },
+        { text = "I'd like to talk about something else, Knaz.", next = "BACK" },
       },
     },
     d6_lift2 = {
@@ -2164,7 +2164,7 @@ P:NPC {
         { text = "That sounds like respect, in its way.", next = "w8_feed2" },
         { text = "Maybe the stew really is that bad.", next = "w8_feed2" },
         { text = "I cook too. Any tricks for jungle meat?", next = "w8_feed2", when = { profession = "Cooking" } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     w8_feed2 = {
@@ -2183,7 +2183,7 @@ P:NPC {
       choices = {
         { text = "Can Kurzen's men still be saved?", next = "d6_kurzen2" },
         { text = "You did right to walk away.", next = "d6_kurzen2" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Can we turn to something else, Corporal?", next = "BACK" },
       },
     },
     d6_kurzen2 = {
@@ -2198,7 +2198,7 @@ P:NPC {
       choices = {
         { text = "Does Brother Nimetz look after the men's spirits?", next = "d6_home2", when = { class = "PRIEST" } },
         { text = "Who keeps the men going, then?", next = "d6_home2" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Let's speak of something else, Corporal.", next = "BACK" },
       },
     },
     d6_home2 = {

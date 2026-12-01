@@ -470,7 +470,7 @@ P:NPC {
       choices = {
         { text = "What sort of nonsense?", next = "w7_train2" },
         { text = "I'd rather a bird that didn't trust strangers.", next = "w7_train3" },
-        { text = "Something else, Baritanas.", next = "BACK" },
+        { text = "I had something else on my mind, Baritanas.", next = "BACK" },
       },
     },
     w7_train2 = {

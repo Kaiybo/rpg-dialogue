@@ -338,7 +338,7 @@ P:NPC {
       choices = {
         { text = "Then I'll trust the wind rider and keep my eyes shut.", next = "BACK", reply = "Many do, and they all land in one piece. Open them over the Barrens, at least, because the view is worth a little fear.", fx = { align = { order = 1 } } },
         { text = "Fear passes. I'll be jumping off the bluffs again by spring.", next = "BACK", reply = "Then I'll see you at the spirit healer's, I expect. Jump if you must, but jump into the lake, not onto the rocks.", fx = { align = { order = -1 } } },
-        { text = "Something else, Tal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Tal.", next = "BACK" },
       },
     },
     fly = {

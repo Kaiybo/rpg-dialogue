@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "sn2_default", text = "Kilram never said he like it, mon, he said it be good for axes. Dat be different. One day when Vosh'gajin be dead and de axes be sold, Kilram go back south where de sun be warm. Until den, de snow and me, we have an arrangement." } },
       choices = {
         { text = "I'm Darkspear. The sun misses you too, cousin.", next = "BACK", reply = "Ha! Den you tell de sun Kilram be coming, mon, just not yet.", when = { race = "Troll" } },
-        { text = "Something else, Kilram.", next = "BACK" },
+        { text = "Let me ask you about something else, Kilram.", next = "BACK" },
       },
     },
   },
@@ -456,7 +456,7 @@ P:NPC {
       lines = { { id = "lssr2_default", text = "Never, darling, which is what makes it such fun. He hates the Scourge with every bone he has, and I hate them with every bone I have left, and we've both decided that's enough to go on. I'd almost call him a friend, though if you tell him, I'll deny it and then hit you." } },
       choices = {
         { text = "Mortal enemies make strange forge-mates.", next = "seril3" },
-        { text = "Something else, Lilith.", next = "BACK" },
+        { text = "I had something else on my mind, Lilith.", next = "BACK" },
       },
     },
     seril3 = {
@@ -475,7 +475,7 @@ P:NPC {
       lines = { { id = "bf2_default", text = "The smell of it, a little, and the sound of the forge on a cold morning, which is half the reason I came somewhere cold. The rest is gone, and I don't mourn it. The Crusade burned what the plague left, and I've no wish to go back and count the ashes." } },
       choices = {
         { text = "I'm Forsaken. Some memories are better buried.", next = "BACK", reply = "Exactly so, darling. We've buried enough to know which ones stay down.", when = { race = "Scourge" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
   },

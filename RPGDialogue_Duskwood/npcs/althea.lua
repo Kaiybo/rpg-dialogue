@@ -85,19 +85,19 @@ P:NPC {
     },
     op_dead_1 = {
       lines = { { id = "op_dead_r1", text = "That's my vote, though I'd not say so in front of the widows. I've put down too many watchers who used to be watchers, and I'll not do it to the same man twice." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_2 = {
       lines = { { id = "op_dead_r2", text = "That's what the burying side says, and I can't say it's wrong, only that it's harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_3 = {
       lines = { { id = "op_dead_r3", text = "Now that's an answer I can act on. Sven Yorgen, out at his camp in the western woods, has been saying the same for years; go and find him, and then go up Forlorn Rowe with a good blade." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_4 = {
       lines = { { id = "op_dead_r4", text = "Then you know better than any of us what Fel is building up there. I'll tell the council a northerner said it, and for once they might listen." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Commander.", next = "BACK" } },
     },
     xcl_scholo = {
       big = true,
@@ -179,7 +179,7 @@ P:NPC {
         { text = "Darkshire needs its own people, not elves.", next = "BACK",
           reply = "Darkshire needs anyone who'll stand a night, and I don't care what shape their ears are. But I take your point, and I'll keep the lamps lit with what I have.",
           fx = { align = { order = 1 }, opinion = { night_elves = "mixed" } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Commander.", next = "BACK" },
       },
     },
     al_xnelf = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "They found a good commander, then.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Commander.", next = "BACK" },
       },
     },
     hu_alt_x = {
@@ -254,7 +254,7 @@ P:NPC {
       choices = {
         { text = "That's a brave sort of pride, Commander.", next = "BACK", fx = { affinity = 1, opinion = { humans = "admire" } },
           reply = "Brave or stubborn, it comes to the same thing on the walls at midnight. I'll take it." },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Commander.", next = "BACK" },
       },
     },
     hello = {
@@ -353,7 +353,7 @@ P:NPC {
     },
     live = {
       lines = { { id = "l_default", text = "Badly, and together, and with more lamp oil than the council ever budgeted for." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1 } } },
     },
     woods_dead = {
       lines = {
@@ -563,7 +563,7 @@ P:NPC {
       lines = { { id = "cwd_default", text = "Everyone thinks so, and the worgen know it too. We lost two watchers last spring in the grey hour, men who'd lowered their shields because the sky was turning pink." } },
       choices = {
         { text = "I'll keep my shield up.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me take this another way, Commander.", next = "BACK" },
       },
     },
     hunter = {

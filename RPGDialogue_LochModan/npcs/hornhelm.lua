@@ -60,7 +60,7 @@ P:NPC {
         { id = "w2_hope_rob_l0", text = "Ironband pays for every stone in coin an' copies every carving in ink, an' what's sold is sold tae museums, no' tae goblins. Mostly. I've a column for the exceptions, an' I dinnae like how long it's gettin'." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -114,7 +114,7 @@ P:NPC {
       choices = {
         { text = "What's he hoping to find?", next = "dig_find" },
         { text = "Results always come slowly on a dig, I'd imagine.", next = "dig_slow" },
-        { text = "Something else, Jern.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jern.", next = "BACK" },
       },
     },
     dig_find = {
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Could someone outside the League be behind it?", next = "powder_spy" },
-        { text = "Something else, Jern.", next = "BACK" },
+        { text = "Let me take this another way, Jern.", next = "BACK" },
       },
     },
     powder_spy = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "Anyone can be fooled by a friendly face.", next = "BACK", reply = "Aye, they can, an' I was. I'll no' let it make me hard, though, for most smiles in this town are honest ones.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "You should have watched him closer.", next = "BACK", reply = "I should have, an' I'll be tellin' myself that for years. Rub it in a wee bit more, if ye like.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jern.", next = "BACK" },
+        { text = "I have another question for you, Jern.", next = "BACK" },
       },
     },
 

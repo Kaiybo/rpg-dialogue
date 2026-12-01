@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Do you regret giving it up?", next = "w7_own2" },
         { text = "You should still keep a hand in.", next = "w7_own3" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I have another question for you, elder.", next = "BACK" },
       },
     },
     w7_own2 = {
@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "How do you spot it?", next = "w7_rare2" },
         { text = "Why not just tell them where it grows?", next = "w7_rare3" },
-        { text = "Something else, Garan.", next = "BACK" },
+        { text = "I'd like to talk about something else, Garan.", next = "BACK" },
       },
     },
     w7_rare2 = {
@@ -422,7 +422,7 @@ P:NPC {
       choices = {
         { text = "Which beast fought the hardest?", next = "w7_hides2" },
         { text = "Keeping hides seems morbid.", next = "w7_hides3" },
-        { text = "Something else, Nawka.", next = "BACK" },
+        { text = "I had something else on my mind, Nawka.", next = "BACK" },
       },
     },
     w7_hides2 = {
@@ -608,7 +608,7 @@ P:NPC {
       choices = {
         { text = "The calves carry stones?", next = "w7_stone2" },
         { text = "That's a lot of work for rocks.", next = "w7_stone3" },
-        { text = "Something else, Vartha.", next = "BACK" },
+        { text = "Let me ask you about something else, Vartha.", next = "BACK" },
       },
     },
     w7_stone2 = {
@@ -808,7 +808,7 @@ P:NPC {
       lines = { { id = "spear_care_d", text = "Oil for the haft and a whetstone for the point, every evening, and a new binding when the wind wears the old one through. The care is part of the watch, and a brave with a dull spear is only standing about." } },
       choices = {
         { text = "Then I'll keep my own weapon sharp.", next = "BACK", reply = "Good. The Bristleback won't wait for you to sharpen it." },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     wolves = {

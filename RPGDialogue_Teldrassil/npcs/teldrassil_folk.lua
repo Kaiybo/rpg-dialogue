@@ -102,6 +102,7 @@ P:NPC {
         { id = "h_again2", text = "Ask what you need to." },
       },
       choices = {
+        { text = "What does a Sentinel swear when she takes the oath?", next = "ky_oath" },
         { text = "Does the Council keep a tally of my deeds?", next = "dd_tally", when = { questDone = TODO_QUEST("The Road to Darnassus") } },
         { text = "What is the Council of the Forest?", next = "council" },
         { text = "What's wrong with helping Zenn?", next = "zenn" },
@@ -115,6 +116,54 @@ P:NPC {
       },
     },
 
+    ky_oath = {
+      lines = {
+        { id = "kyo_default", narr = "She straightens, one hand resting on the glaive at her back.", text = "To guard the forest and its people, under the moon, for as long as I stand. To obey the High Priestess and the Council. And to keep watch even when the watching is dull, which, in Dolanaar, is most of the time." },
+      },
+      choices = {
+        { text = "Is it hard, keeping watch when nothing happens?", next = "ky_oa_dull" },
+        { text = "Why did you take the oath?", next = "ky_oa_why" },
+        { text = "Obedience is a guard's first duty.", next = "ky_oa_obey", fx = { align = { order = 1 } } },
+        { text = "A guard should think for herself, not just obey.", next = "ky_oa_think", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ky_oa_dull = {
+      lines = {
+        { id = "kyod_default", text = "Harder than fighting. A satyr is easy; you see it, you strike. Ten quiet nights in a row, that is the real test. The night you stop watching is the night something comes through the trees." },
+      },
+      choices = {
+        { text = "That's wise.", next = "BACK", reply = "It's not wisdom. It's scars from someone else's quiet night.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ky_oa_why = {
+      lines = {
+        { id = "kyow_default", text = "My mother was a Sentinel at Hyjal, when the Legion came. She came home without her glaive and without her left hand, and she still stood the night watch every evening after. I wanted to be that stubborn." },
+      },
+      choices = {
+        { text = "She sounds remarkable.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ky_oa_obey = {
+      lines = {
+        { id = "kyoo_default", narr = "She nods sharply.", text = "Good. Too many young ones come to the Sentinels wanting glory. Glory gets you killed. Orders get the village home safe." },
+      },
+      choices = {
+        { text = "Well said.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ky_oa_think = {
+      lines = {
+        { id = "kyot_default", text = "She does think. She thinks about the order, and then she follows it, unless the High Priestess is plainly wrong. The High Priestess has not been plainly wrong in ten thousand years. That is a long time to argue with." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     council = {
       lines = { { id = "co_default", text = "Elders of the Sentinels and the druids, who see to the forest's laws while Darnassus sees to the city's. The Arch Druid and the High Priestess have the final word, but the Council has the first, and the first is the one most people hear." } },
       choices = {
@@ -179,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Danlyia did the right thing.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
     },
   },
@@ -578,14 +627,14 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss it, the long life?", next = "ne_hyjal2" },
-        { text = "Something else, Laurna.", next = "BACK" },
+        { text = "Let me ask you about something else, Laurna.", next = "BACK" },
       },
     },
     ne_hyjal2 = {
       lines = {
         { id = "nhy2_default", text = "I miss never being tired. I do not miss watching everyone outside our people grow old while I stayed the same, and now at least I grow old beside them, which feels more like being alive than I expected." },
       },
-      choices = { { text = "Something else, Laurna.", next = "BACK", fx = { affinity = 1, learn = { "nordrassil" } } } },
+      choices = { { text = "I'd like to talk about something else, Laurna.", next = "BACK", fx = { affinity = 1, learn = { "nordrassil" } } } },
     },
   },
 
@@ -742,7 +791,7 @@ P:NPC {
       choices = {
         { text = "Just tell her plainly.", next = "BACK", fx = { align = { order = 1 } }, reply = "Plainly. Yes. I shall practise plainly on the cat tonight." },
         { text = "Send the list. She'll love it.", next = "BACK", fx = { align = { order = -1 } }, reply = "You think so? Oh, you have given me terrible courage." },
-        { text = "Something else, Jannok.", next = "BACK" },
+        { text = "I have another question for you, Jannok.", next = "BACK" },
       },
     },
   },
@@ -893,7 +942,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you tell?", next = "hunt_stable2" },
-        { text = "Something else, Seriadne.", next = "BACK" },
+        { text = "I have another question for you, Seriadne.", next = "BACK" },
       },
     },
     hunt_stable2 = {
@@ -1084,7 +1133,7 @@ P:NPC {
       },
       choices = {
         { text = "Every people wants a grand past.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Daryn.", next = "BACK" },
+        { text = "Let's speak of something else, Daryn.", next = "BACK" },
       },
     },
   },

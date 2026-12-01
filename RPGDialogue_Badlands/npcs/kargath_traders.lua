@@ -94,7 +94,7 @@ P:NPC {
       },
       choices = {
         { text = "Carrying is enough.", next = "BACK" },
-        { text = "Something else, Greth.", next = "BACK" },
+        { text = "Let me take this another way, Greth.", next = "BACK" },
       },
     },
     gt_frost = {
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "That's an honourable choice.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
 

@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Who mends the beds?", next = "w7_hard2" },
         { text = "Make bigger beds.", next = "w7_hard3" },
-        { text = "Something else, Logok.", next = "BACK" },
+        { text = "Let's speak of something else, Logok.", next = "BACK" },
       },
     },
     w7_hard2 = {
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Spies deserve what they get. I'd do it again.", next = "BACK", reply = "Good! Logok will tell the Stonemaul you are a friend, and the Stonemaul like friends who squash things.", fx = { align = { honor = -1 } } },
         { text = "They were only soldiers doing their job, Logok.", next = "BACK", reply = "Hmm. Logok does a job too, and Logok does not sneak. But Logok will think about it while the stew cooks.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Logok.", next = "BACK" },
+        { text = "I have another question for you, Logok.", next = "BACK" },
       },
     },
     name = {
@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "What do you think happened?", next = "w7_lost2" },
         { text = "Riders are replaceable.", next = "w7_lost3" },
-        { text = "Something else, Shardi.", next = "BACK" },
+        { text = "Let's speak of something else, Shardi.", next = "BACK" },
       },
     },
     w7_lost2 = {

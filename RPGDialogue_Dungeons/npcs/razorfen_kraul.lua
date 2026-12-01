@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "You'll be bored in a week.", next = "w8_prof2" },
         { text = "A desk job sounds wise.", next = "w8_prof2" },
-        { text = "Something else, Willix.", next = "BACK" },
+        { text = "Let me take this another way, Willix.", next = "BACK" },
       },
     },
     w8_prof2 = {

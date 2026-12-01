@@ -66,19 +66,19 @@ P:NPC {
     },
     op_orcs_1 = {
       lines = { { id = "op_orcs_r1", text = "That's more or less where I landed, round about the third week. Don't tell the Marshal; he'd have me back on latrine duty for treason." } },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Corporal.", next = "BACK" } },
     },
     op_orcs_2 = {
       lines = { { id = "op_orcs_r2", text = "Maybe, maybe not, but you'll not hear me argue with anybody who wants orcs dead tonight. Ask me again when my head stops ringing." } },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Corporal.", next = "BACK" } },
     },
     op_orcs_3 = {
       lines = { { id = "op_orcs_r3", text = "A soldier's answer, and a good one. That's how I'd have said it before Stonewatch, and it's how I'll say it again once I've slept." } },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Corporal.", next = "BACK" } },
     },
     op_orcs_4 = {
       lines = { { id = "op_orcs_r4", text = "Born here, are you? Then you know the 12th Sabre weren't the first, and they'll not be the last. Walk me home, and we'll both say a few names on the way." } },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Corporal.", next = "BACK" } },
     },
     xcl_ubrs = {
       big = true,
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "I'll go in downwind and take the wolves first.", next = "BACK", reply = "Do that and the orcs lose their noses on the walls, which is half their watch. I'd come with you if my legs were up to it.", fx = { align = { honor = 1 } } },
         { text = "The wolves are only beasts. I want the orcs.", next = "BACK", reply = "Then you'll have the wolves on your back while you fight them, and I've seen how that ends. Kill the beasts first, whatever you think of them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },
     },
     xmage = {

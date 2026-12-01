@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Jesse's climbing must keep you busy.", next = "w8_keep2" },
         { text = "Andrea's a lucky woman.", next = "w8_keep2" },
-        { text = "Something else, James.", next = "BACK" },
+        { text = "I had something else on my mind, James.", next = "BACK" },
       },
     },
     w8_keep2 = {
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you cure them?", next = "crocs_cure" },
-        { text = "Something else, James.", next = "BACK" },
+        { text = "I have another question for you, James.", next = "BACK" },
       },
     },
     crocs_cure = {
@@ -167,7 +167,7 @@ P:NPC {
       lines = {
         { id = "ew_default", text = "There's someone in Menethil he'd rather not meet, and I'll leave it at that, for it's not my tale to tell. He pays his debts and his skins are clean, and that's all a tanner needs to know about a man." },
       },
-      choices = { { text = "Something else, James.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, James.", next = "BACK" } },
     },
 
     trade = {

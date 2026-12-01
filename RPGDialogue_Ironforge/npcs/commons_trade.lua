@@ -774,7 +774,7 @@ P:NPC {
       choices = {
         { text = "An oath sworn together should be kept together, word for word.", next = "BACK", reply = "Word for word, then. I'd rather no' see another pair o' paladins fightin' over a comma.", fx = { align = { honor = 1 } } },
         { text = "Fight over words? The deeds matter. I'd keep it loose.", next = "BACK", reply = "Fair enough, an' I'll write it loose, but dinnae come back here complainin' when yer brothers argue over what it means.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jondor.", next = "BACK" },
+        { text = "Can we turn to something else, Jondor?", next = "BACK" },
       },
     },
     xmage = {
@@ -785,7 +785,7 @@ P:NPC {
       choices = {
         { text = "I'd lead fairly and see everyone fed.", next = "BACK", reply = "That's what I like tae hear, an' I'll write ye down as guild master if ye like, for fed warriors are loyal warriors.", fx = { align = { order = 1 } } },
         { text = "A guild should follow the cleverest. That's me.", next = "BACK", reply = "Ha, every mage says that, an' every guild that follows one ends up very well read an' very hungry, so mind the rations.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -984,7 +984,7 @@ P:NPC {
       choices = {
         { text = "He was right to. The colours deserve to be done properly.", next = "BACK", reply = "He was. That old knight cried when he saw the finished tabard, an' so did I.", fx = { align = { honor = 1 } } },
         { text = "A crest is only cloth. Nobody bleeds for a tabard.", next = "BACK", reply = "No, but many have bled under one, an' I'll no' have ye say it so lightly in my shop, paladin.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lyesa.", next = "BACK" },
+        { text = "Let's speak of something else, Lyesa.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1180,7 +1180,7 @@ P:NPC {
       choices = {
         { text = "Guarding what others trust you with is honourable work.", next = "BACK", reply = "It is, an' my grandmother would have agreed, for she kept those ledgers safe wi' nothin' but a candle an' a paladin at the door.", fx = { align = { honor = 1 } } },
         { text = "Guarding gold is a guard's job. A paladin has better work.", next = "BACK", reply = "Maybe so, but my grandmother would tell ye that paladin saved more than gold that night, an' she'd never forget his name.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Soleil.", next = "BACK" },
+        { text = "Can we turn to something else, Soleil?", next = "BACK" },
       },
     },
     xlock = {

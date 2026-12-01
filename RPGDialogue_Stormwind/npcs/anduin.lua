@@ -76,23 +76,23 @@ P:NPC {
     },
     op_orcs_1 = {
       lines = { { id = "op_orcs_r1", text = "I hoped you'd say that, because I think so too, only I'm not allowed to say it at council. Please don't tell Lady Prestor I agreed with you." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Your Majesty.", next = "BACK" } },
     },
     op_orcs_2 = {
       lines = { { id = "op_orcs_r2", text = "Oh. That's what the nobles say too, and they always say it very loudly. I suppose you've met more orcs than I have, so you'd know." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Your Majesty?", next = "BACK" } },
     },
     op_orcs_3 = {
       lines = { { id = "op_orcs_r3", text = "That's the sort of thing my father would say, I think. I'm going to write it down before I forget it, and then I'll say it at council and see who frowns." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Your Majesty.", next = "BACK" } },
     },
     op_orcs_4 = {
       lines = { { id = "op_orcs_r4", text = "I didn't know they were still fighting anywhere. Nobody tells me about Ashenvale, because they think it's too far away to matter, and I don't think it is." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Your Majesty?", next = "BACK" } },
     },
     op_orcs_5 = {
       lines = { { id = "op_orcs_r5", text = "I'm sorry. Bolvar says the people from the north lost more than anyone, and I shouldn't ask anybody to forgive things I never had to." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Your Majesty.", next = "BACK" } },
     },
     xpt_anduin = {
       big = true,
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "I'll pass on your regards, Your Majesty.", next = "BACK", fx = { affinity = 1 } },
         { text = "Your guards are right to be careful, Your Majesty.", next = "BACK" },
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "Let me take this another way, Your Majesty.", next = "BACK" },
       },
     },
     hu_lordaeron = {
@@ -183,7 +183,7 @@ P:NPC {
           text = "I want them to be brave like the soldiers and kind like the Archbishop, and I'd like them not to be hungry, because I've read the letters from Westfall. Lord Bolvar says that's a good start for a king, and that the hard part is the middle." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "Let me take this another way, Your Majesty.", next = "BACK" },
         { text = "I should let you rule, Your Majesty.", next = "END" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
           text = "It's mostly sitting very still while grown-ups talk, if I'm honest. But Lord Bolvar says a human king must remember his people don't live very long, so every year he wastes is a year they never get back, and that frightens me a little." },
       },
       choices = {
-        { text = "Something else, Your Majesty.", next = "BACK" },
+        { text = "Let me ask you about something else, Your Majesty.", next = "BACK" },
         { text = "I should let you rule, Your Majesty.", next = "END" },
       },
     },
@@ -231,6 +231,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Do you have another question? I like questions, and hardly anybody asks me any." } },
       choices = {
+        { text = "Do you remember your mother, Your Majesty?", next = "an_mother" },
         { text = "Bolvar mentions me in council, Your Majesty?", next = "dd_anduin_e", when = { reputation = { faction = "Stormwind", min = "exalted" } } },
 
         { text = "You must miss your father terribly.", next = "father" },
@@ -257,6 +258,54 @@ P:NPC {
         { text = "What do you want your people to be, Your Majesty?", next = "hu_people", when = { race = "Human" } },
         { text = "What's it like being a human king, Your Majesty?", next = "hu_what", when = { race = { "Dwarf", "Gnome", "NightElf" } } },
         { text = "Long live the king.", next = "END", fx = { affinity = 1 } },
+      },
+    },
+    an_mother = {
+      lines = {
+        { id = "anm_default", narr = "He looks down at his hands, and for a moment he is only a small boy on a very large chair.", text = "A little. Queen Tiffin. She sang to me in the garden, and she smelled like the lavender by the fountain. I was very small when she died. Sometimes I worry I only remember the stories people tell me about her." },
+      },
+      choices = {
+        { text = "What do the stories say?", next = "an_mo_stories" },
+        { text = "Does Highlord Bolvar talk about her?", next = "an_mo_bolvar" },
+        { text = "She watches over you, in the Light.", next = "an_mo_light", fx = { align = { light = 1 } } },
+        { text = "Memories fade. It's all right to let them.", next = "an_mo_fade", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    an_mo_stories = {
+      lines = {
+        { id = "anms_default", text = "That she was kind to everyone, even the servants nobody else noticed. That she laughed loudly, which the nobles thought was improper. Father used to say she was the only person who could make him put his sword down." },
+      },
+      choices = {
+        { text = "She sounds wonderful.", next = "BACK", reply = "I think she was. I try to be kind like her. It's harder than it sounds.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    an_mo_bolvar = {
+      lines = {
+        { id = "anmb_default", text = "Not much. His face goes quiet when I ask. Archbishop Benedictus says some grown-ups keep their sad things locked up so the rest of us don't have to carry them. I think that's very silly, but I don't tell Bolvar so." },
+      },
+      choices = {
+        { text = "That's kind of you.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    an_mo_light = {
+      lines = {
+        { id = "anml_default", text = "That's what the Archbishop says too. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening. I hope it's her." },
+      },
+      choices = {
+        { text = "I'm sure it is.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    an_mo_fade = {
+      lines = {
+        { id = "anmf_default", narr = "He frowns, and his chin juts out stubbornly.", text = "I don't want them to fade. A king should remember the people he's lost. That's what Father would say. I'll write them down, every one, so I can't forget." },
+      },
+      choices = {
+        { text = "That's a good idea, Your Majesty.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     father = {
@@ -367,7 +416,7 @@ P:NPC {
     },
     ironforge_tram = {
       lines = { { id = "it_default", text = "Louder? Then I hope he visits again soon. Bolvar says the dwarves dug the tram so the Alliance could never be cut in two, and I'd love to ride it." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me ask you about something else, Your Majesty.", next = "BACK", fx = { affinity = 1 } } },
     },
     gnomeregan = {
       lines = { { id = "gn_default", text = "The city that got lost? I'm sorry; that's what I heard someone call it, and it's not a very kingly thing to say. Do you miss it, the way I miss my father?" } },
@@ -389,7 +438,7 @@ P:NPC {
     },
     sky_wind = {
       lines = { { id = "sw_default", text = "I'd be frightened of falling off, I think. Maybe I wouldn't be, if I'd grown up there; you probably don't think about it at all." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Can we turn to something else, Your Majesty?", next = "BACK", fx = { affinity = 2 } } },
     },
     pet = {
       lines = { { id = "pt_yes", text = "Yes, please! Does {pet} bite? I won't mind if it does, only a little, and the guards won't see if you're quick about it." } },
@@ -414,7 +463,7 @@ P:NPC {
     },
     sword_stance = {
       lines = { { id = "ss_default", text = "Like this? I'm going to practise it every morning, and then I'll show the Highlord, and he'll pretend to be surprised, the way he always does." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "I'd like to talk about something else, Your Majesty.", next = "BACK", fx = { affinity = 2 } } },
     },
     bear = {
       lines = { { id = "bear_l", text = "A real bear, in the throne room? The Highlord will say no, so please do it quickly, before he looks up from his papers." } },
@@ -425,7 +474,7 @@ P:NPC {
     },
     bear2 = {
       lines = { { id = "bear2_l", text = "That was amazing, and the guards all jumped, did you see? I'm going to remember that forever, even when I'm old and boring like the House of Nobles." } },
-      choices = { { text = "Something else, Your Majesty.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Can we turn to something else, Your Majesty?", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 

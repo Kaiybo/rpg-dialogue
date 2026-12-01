@@ -2,6 +2,66 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.120.0 (2026-11-30): Old Names, New Tales
+- Mupsi Shacklefridd mends Horde and Alliance alike in Ratchet.
+- Senior Sergeant Taiga explains why the tauren join the war in Silithus.
+- Rinling tells how a Zul'Farrak sand troll ran away to join the Darkmoon Faire.
+- Prospector Stonehewer argues the Stormpike claim to Alterac Valley.
+- Sentinel Kyra Starsong explains the Sentinel's oath.
+- Taskmaster Fizzule admits what deep cover costs him.
+- Shay Leafrunner shares her dream of becoming a flower druid.
+- Rejold Barleybrew talks about his rivalry with the Thunderbrews.
+- Elder Starweave speaks of the restless Highborne at Ameth'Aran.
+- Gaeriyan's ghost wonders why he still lingers above Gadgetzan.
+- Elder Riversong tells what Ashenvale's rivers remember of the war.
+- Azj'Tordin talks about spending his newly mortal years.
+- Jin'rokh the Breaker no longer calls Mugamba a person: it is Mount Mugamba on Zandalar.
+- Lanka Farshot teaches the first lesson of the hunt: thank the beast.
+- Lokhtos Darkbargainer explains the Thorium Brotherhood's quiet rebellion.
+- Jeremiah Payson explains why he admires cockroaches.
+- Antur Fallow admits he wants to be a runner, not a trader.
+- Darnath Bladesinger explains why some kaldorei men chose the sword over the Dream.
+- Borstan, Orgrimmar's meat vendor, talks about feeding those who can't pay.
+- Corporal Sethman reads out the missing column of his ledger.
+- Balthule Shadowstrike tells the history of the Tower of Althalaxx.
+- Liladris Moonriver remembers how she met sleepy Kerlonian.
+- Je'neu Sancrea tells how a Darkspear came to the Earthen Ring.
+- Dark Cleric Beryl explains what her students listen for in the shadow.
+- Muglash talks about the naga of Zoram Strand.
+- Lorekeeper Lydros hints at what feeds the Shen'dralar's magic.
+- About 300 more clipped replies ("Another matter.", "Another question.", "Fair.") are whole sentences.
+- About 5,200 clipped "Something else, <name>." replies now read as whole sentences.
+- Aurius in Stratholme thinks about life after the Baron.
+- Varimathras speaks of his dreadlord brothers, Detheroc and Balnazzar.
+- Elril Everlight in Booty Bay now carries a sword, not a hammer (user report).
+- Duke Hydraxis describes what it is to be water.
+- Cliffwatcher Longhorn complains about the Mirage Raceway.
+- General Marcus Jonathan remembers serving under Anduin Lothar.
+- Gornek tells of his own first trial, in an internment camp.
+- Hermit Ortell whispers about the cult's Wind Stones.
+- Gryan Stoutmantle explains the Defias harvest golems.
+- Lieutenant Doren grumbles about Nesingwary's well-supplied hunters.
+- High Executor Darthalia speaks of the war in Alterac Valley.
+- Gar'Thok explains why the orcs settled the red rock of Durotar.
+- Neeru Fireblade explains why Thrall lets the Cleft of Shadow stand.
+- Drum Fel talks about the fight for Arathi Basin.
+- Rok Orhan talks about the uneasy truce with Feathermoon's Sentinels.
+- Sage Truthseeker talks about how the tauren keep their stories.
+- Tenaron Stormgrip remembers the night elves losing their immortality.
+- Archmage Xylem grumbles about his rival, the blue dragon Azuregos.
+- Master Apothecary Faranell explains the Royal Apothecary Society's work.
+- Magistrate Solomon talks about Lakeshire's people and his curfew.
+- Lord Maxwell Tyrosus speaks of Naxxramas hanging over the Plaguelands.
+- Shadow Priest Sarvis remembers his life as a priest of the Light near Brill.
+- Krog speaks of Mok'Morokk and the exiled Stonemaul ogres.
+- Andorgos speaks of what the dragons will do after Ahn'Qiraj.
+- Takata Steelblade explains why the Horde holds Ghost Walker Post.
+- Young King Anduin talks about his mother.
+- Marshal McBride tells how he came to command Northshire.
+- Innkeeper Farley talks about the green adventurers who pass through Goldshire.
+- Mazen Mac'Nadir speaks of the Academy's locked papers on Medivh.
+- No new files: /reload is enough.
+
 ## 0.119.0 (2026-11-30): Something Else to Say
 - Long reply lists now page: past six replies, "There's something else I wanted to ask." shows the rest.
 - Quest and service NPCs that had no mood greetings now greet you warmly or coldly by standing.

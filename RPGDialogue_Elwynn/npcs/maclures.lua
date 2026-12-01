@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "I'll be careful, Pa. Your vines are safe from me.", next = "BACK", reply = "I'll hold you to that, mage, and I'll be watching the rows while you do. One spark and you'll answer to me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little fire might clear out the Defias quicker.", next = "BACK", reply = "And the vines with them, and the barn, and likely my house besides. Keep your fire well away from my land.", fx = { align = { order = -1 } } },
-        { text = "Something else, Pa.", next = "BACK" },
+        { text = "Let's speak of something else, Pa.", next = "BACK" },
       },
     },
     xdruid = {
@@ -280,7 +280,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my manners, Joshua.", next = "BACK", reply = "Good, and I'll keep pouring as long as you do. That's the only rule at this table.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Manners are cheap. Coin's what you really want.", next = "BACK", reply = "Coin's what keeps the vines watered, but manners are what keep Pa from coming out with the pitchfork. Mind both.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Joshua.", next = "BACK" },
+        { text = "Can we turn to something else, Joshua?", next = "BACK" },
       },
     },
     xdruid = {
@@ -337,7 +337,7 @@ P:NPC {
       choices = {
         { text = "Secrets fester in a family. Tell him, Joshua.", next = "BACK", reply = "Tell him? He'd lock her in the cellar and go after Tommy Joe with a pitchfork. I'll keep praying, thank you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep her secret. Love's worth protecting.", next = "BACK", reply = "That's what I tell myself, every night. I'm glad to hear someone else say it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Joshua.", next = "BACK" },
+        { text = "I have another question for you, Joshua.", next = "BACK" },
       },
     },
     xapala = {

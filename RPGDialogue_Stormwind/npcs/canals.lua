@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pay for my bottle and say thank you.", next = "BACK", reply = "Thank you. You're the first from that end of town who's said it.", fx = { align = { honor = 1 } } },
         { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "Then you'll be the hundredth, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Suzetta.", next = "BACK" },
+        { text = "I had something else on my mind, Suzetta.", next = "BACK" },
       },
     },
     xdruid = {
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Then carry on, Emma. I'll not meddle with your work.", next = "BACK", reply = "Good. Somebody's got to carry it, and I'd go mad sitting still.", fx = { align = { order = 1 } } },
         { text = "Your arms won't last forever. Let the spells help.", next = "BACK", reply = "They'll last longer than the mages' promises did up north, dearie. I'll keep carrying.", fx = { align = { order = -1 } } },
-        { text = "Something else, Emma.", next = "BACK" },
+        { text = "Can we turn to something else, Emma?", next = "BACK" },
       },
     },
     xdruid = {
@@ -741,7 +741,7 @@ P:NPC {
       choices = {
         { text = "I could use an hour of quiet. Teach me.", next = "BACK", reply = "Then sit down here and hold this line. The fish will do the teaching.", fx = { align = { light = 1 } } },
         { text = "What rattles in my head is useful, Arnold. I'll keep every word.", next = "BACK", reply = "Then keep them, and keep thinking. I'll keep fishing.", fx = { align = { light = -1 } } },
-        { text = "Something else, Arnold.", next = "BACK" },
+        { text = "I'd like to talk about something else, Arnold.", next = "BACK" },
       },
     },
     xdruid = {
@@ -929,7 +929,7 @@ P:NPC {
       choices = {
         { text = "Here, Morris. No need to pay me back.", next = "BACK", reply = "Bless you, guv! I'll not forget it, not ever.", fx = { align = { light = 1 } } },
         { text = "Earn it first. Carry my bags to the Quarter.", next = "BACK", reply = "Carry your bags? I'll do it, guv, though my back'll complain the whole way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Morris.", next = "BACK" },
+        { text = "Can we turn to something else, Morris?", next = "BACK" },
       },
     },
     xdruid = {
@@ -1132,7 +1132,7 @@ P:NPC {
       choices = {
         { text = "Your mum's right, Billy. Wave from there.", next = "BACK", reply = "All right, hello, little thing! It's waving back, I think, or else it's being rude.", fx = { align = { order = 1 } } },
         { text = "Come closer, Billy. It won't bite much.", next = "BACK", reply = "Really? Mum would kill me, but she'd have to catch me first!", fx = { align = { order = -1 } } },
-        { text = "Something else, Billy.", next = "BACK" },
+        { text = "I have another question for you, Billy.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1316,7 +1316,7 @@ P:NPC {
       choices = {
         { text = "Then the guard should hear about the cold crates.", next = "BACK", reply = "They've heard, and they've signed my report, and nothing's happened. I'll keep signing.", fx = { align = { order = 1 } } },
         { text = "Sign and don't ask, Philmor. Clerks who ask tend to vanish.", next = "BACK", reply = "Wise, or frightened. I've stopped asking which.", fx = { align = { order = -1 } } },
-        { text = "Something else, Philmor.", next = "BACK" },
+        { text = "I have another question for you, Philmor.", next = "BACK" },
       },
     },
     xdruid = {

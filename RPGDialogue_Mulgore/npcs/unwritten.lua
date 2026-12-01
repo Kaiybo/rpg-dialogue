@@ -36,6 +36,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, if you like, though I keep looking at the sun; it moves faster when I'm worried, I swear it does." },
       },
       choices = {
+        { text = "What do you truly want to be, Antur?", next = "an_want" },
         { text = "What is your Rite of Strength?", next = "rite" },
         { text = "Tell me about your father.", next = "father" },
         { text = "Why not do one, then the other?", next = "choose", when = { ["not"] = { questDone = TODO_QUEST("A Task Unfinished") } } },
@@ -46,6 +47,54 @@ P:NPC {
         { text = "Good luck, Antur.", next = "END" },
       },
     },
+    an_want = {
+      lines = {
+        { id = "anw_default", narr = "He looks down at the spear across his knees, then out at the wide green plains below the mesa.", text = "A runner. Not a hunter, not a trader. I want to carry messages between the villages, from Camp Narache to Thunder Bluff and on to the Crossroads. I want to see every hill of Mulgore before I'm old. My father thinks it's a child's dream." },
+      },
+      choices = {
+        { text = "Have you told him?", next = "an_wa_told" },
+        { text = "What draws you to running?", next = "an_wa_why" },
+        { text = "Your family needs you. Take up the trade.", next = "an_wa_duty", fx = { align = { order = 1 } } },
+        { text = "Run, Antur. A life is too short for someone else's dream.", next = "an_wa_run", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    an_wa_told = {
+      lines = {
+        { id = "anwt_default", text = "Once. He went very quiet, and then he asked me to fetch more furs. That was his answer. He isn't cruel, only tired, and afraid that the trade will die with him." },
+      },
+      choices = {
+        { text = "Maybe you can find a way to do both.", next = "BACK", reply = "A runner who carries furs? Perhaps. I hadn't thought of that.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    an_wa_why = {
+      lines = {
+        { id = "anwy_default", text = "When I run, the Earth Mother is under every hoof, and the wind is at my back like my grandmother's hand. I don't feel like I'm leaving anything. I feel like I'm arriving everywhere at once." },
+      },
+      choices = {
+        { text = "That's beautiful.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    an_wa_duty = {
+      lines = {
+        { id = "anwd_default", narr = "His ears droop, but he nods slowly.", text = "That is what the elders would say, too. Perhaps you're right. A tauren who abandons his family is not much of a tauren. I will think on it, after my Rite." },
+      },
+      choices = {
+        { text = "Whatever you choose, choose it fully.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    an_wa_run = {
+      lines = {
+        { id = "anwr_default", text = "You make it sound so simple. Maybe it is. I'll finish my Rite, and then I'll ask Cairne's messengers if they need another pair of hooves. If my father asks, you never heard me say it." },
+      },
+      choices = {
+        { text = "My lips are sealed.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w7_furs = {
       lines = {
         { id = "w7_furs_l1", text = "Prairie wolf, mostly, and two cougar pelts that my father is very proud of. He wants them delivered to Wunna Darkmane in Bloodhoof before the traders from the Crossroads arrive, because she has promised him a good price." },
@@ -53,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Can't someone else carry them?", next = "w7_furs2" },
         { text = "Your father should carry his own furs.", next = "w7_furs3" },
-        { text = "Something else, Antur.", next = "BACK" },
+        { text = "Let's speak of something else, Antur.", next = "BACK" },
       },
     },
     w7_furs2 = {
@@ -315,6 +364,7 @@ P:NPC {
         { id = "h_again2", text = "Anything more? The targets ain't goin' anywhere." },
       },
       choices = {
+        { text = "How did a sand troll end up with the Faire?", next = "ri_how" },
         { text = "Why do you buy engineering parts?", next = "parts" },
         { text = "Why must I keep smiling?", next = "smile" },
         { text = "How did a troll join the Faire?", next = "faire" },
@@ -326,6 +376,54 @@ P:NPC {
         { text = "Maybe later.", next = "END" },
       },
     },
+    ri_how = {
+      lines = {
+        { id = "rih_default", narr = "He spins a little brass target on its post and grins.", text = "Ran away, mon. My tribe in Zul'Farrak, dey wanted me to be a priest and talk to de old gods all day. I wanted to make things go bang. Silas found me in Gadgetzan sellin' fireworks with no eyebrows left, and gave me a job." },
+      },
+      choices = {
+        { text = "Do you miss your tribe?", next = "ri_ho_miss" },
+        { text = "What's Silas like to work for?", next = "ri_ho_silas" },
+        { text = "A troll should honor his tribe's ways.", next = "ri_ho_tribe", fx = { align = { order = 1 } } },
+        { text = "Good for you. Life's too short for someone else's gods.", next = "ri_ho_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ri_ho_miss = {
+      lines = {
+        { id = "rihm_default", text = "De sand, sometimes. De sunsets over de dunes. Not de priests, and not de sacrifices. De Faire be my tribe now, mon. Gnomes, goblins, tauren, all of us travelin' together. Strange tribe, but a happy one." },
+      },
+      choices = {
+        { text = "That sounds like a good tribe.", next = "BACK", reply = "De best, mon. Now, you gonna shoot or what?", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ri_ho_silas = {
+      lines = {
+        { id = "rihs_default", text = "Generous, mysterious, and he always knows when somebody be frownin'. Nobody know where he come from, mon, and nobody ask twice. He pay on time, and he never made me talk to a single god." },
+      },
+      choices = {
+        { text = "Sounds like a good boss.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ri_ho_tribe = {
+      lines = {
+        { id = "riht_default", narr = "He laughs, but there is a little edge to it.", text = "You never met my tribe, mon. Some ways be worth honorin', and some ways be worth runnin' from as fast as your feet carry you. I chose de fireworks. I still got all my fingers, mostly." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ri_ho_free = {
+      lines = {
+        { id = "rihf_default", text = "Ha! Dat be de Faire spirit, mon! Here, have a free shot on de house. Aim for de middle, and pretend it be somebody's old priest." },
+      },
+      choices = {
+        { text = "Don't mind if I do.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w7_shot = {
       lines = {
         { id = "w7_shot_l1", text = "A tauren girl from Bloodhoof, no taller dan my shoulder, who hit every target in a row with a borrowed rifle and den asked if she could try with a bow. She did it again, mon, and I gave her de prize and a little extra to stop." },
@@ -333,7 +431,7 @@ P:NPC {
       choices = {
         { text = "What did she win?", next = "w7_shot2" },
         { text = "She must have cheated.", next = "w7_shot3" },
-        { text = "Something else, Rinling.", next = "BACK" },
+        { text = "Let's speak of something else, Rinling.", next = "BACK" },
       },
     },
     w7_shot2 = {
@@ -466,7 +564,7 @@ P:NPC {
       choices = {
         { text = "The cards tell her to eat soup?", next = "w7_folk2" },
         { text = "You know everyone's tastes.", next = "w7_folk3" },
-        { text = "Something else, Stamp.", next = "BACK" },
+        { text = "I had something else on my mind, Stamp.", next = "BACK" },
       },
     },
     w7_folk2 = {
@@ -622,7 +720,7 @@ P:NPC {
       choices = {
         { text = "Why did you let it go?", next = "w7_hunt2" },
         { text = "You wasted nine days.", next = "w7_hunt3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w7_hunt2 = {
@@ -762,7 +860,7 @@ P:NPC {
       choices = {
         { text = "What does the tree mean?", next = "w7_dream2" },
         { text = "Dreams are only dreams.", next = "w7_dream3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     w7_dream2 = {
@@ -902,7 +1000,7 @@ P:NPC {
       choices = {
         { text = "Is it still there?", next = "w7_star2" },
         { text = "Why trust a star over the weather?", next = "w7_star3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     w7_star2 = {
@@ -1042,7 +1140,7 @@ P:NPC {
       choices = {
         { text = "Why the youngest first?", next = "w7_raise2" },
         { text = "That's a lot of work for a stone.", next = "w7_raise3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     w7_raise2 = {
@@ -1176,7 +1274,7 @@ P:NPC {
       choices = {
         { text = "Will he be a good chieftain one day?", next = "x7_baine2" },
         { text = "I've worked for Baine. He's fair.", next = "x7_baine2", when = { race = "Tauren" } },
-        { text = "Something else, Hulfnar.", next = "BACK" },
+        { text = "I have another question for you, Hulfnar.", next = "BACK" },
       },
     },
     x7_baine2 = {
@@ -1211,7 +1309,7 @@ P:NPC {
       choices = {
         { text = "Can I see one?", next = "w7_quiet2" },
         { text = "Carving seems a quiet pastime for you.", next = "w7_quiet3" },
-        { text = "Something else, Hulfnar.", next = "BACK" },
+        { text = "I have another question for you, Hulfnar.", next = "BACK" },
       },
     },
     w7_quiet2 = {
@@ -1345,7 +1443,7 @@ P:NPC {
       choices = {
         { text = "Baine stomped?", next = "w7_loud2" },
         { text = "You should learn to be quiet.", next = "w7_loud3" },
-        { text = "Something else, Thontek.", next = "BACK" },
+        { text = "Let me take this another way, Thontek.", next = "BACK" },
       },
     },
     w7_loud2 = {
@@ -1542,7 +1640,7 @@ P:NPC {
     },
     centaur = {
       lines = { { id = "ce_default", text = "They are, and the Venture Company's machines bite at the plains as well. Cairne will not let Mulgore fall, but every generation must guard it again, as we did in ours." } },
-      choices = { { text = "Something else, ancestor.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, ancestor.", next = "BACK" } },
     },
     kin = {
       narr = "The light of the spirit dims, then brightens, like a smile.",

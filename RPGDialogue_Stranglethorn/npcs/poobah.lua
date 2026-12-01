@@ -42,7 +42,7 @@ P:NPC {
       lines = { { id = "x7_ships2_l", text = "I suspect, at that distance, I look like a very large and very enthusiastic gorilla, and no sailor in his right mind rows toward one of those. It is a humbling thing for a princess to be mistaken for her own captor." } },
       choices = {
         { text = "You wave with far more grace than any gorilla.", next = "BACK", reply = "Thank you. I have been practising, and the young ones copy me, which does not help.", fx = { affinity = 1 } },
-        { text = "Something else, Princess.", next = "BACK" },
+        { text = "Let me take this another way, Princess.", next = "BACK" },
       },
     },
     x7_free = {
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "x7_free2_l", text = "The young gorilla who learned to bow, I suppose, and the sunsets, which are very fine when one is not being shouted at. I shall leave him my best leaf, for waving at ships, so that someone carries on the custom." } },
       choices = {
         { text = "That's very gracious of you.", next = "BACK", reply = "A princess must be gracious, even in captivity. Especially in captivity, really." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     w8_time = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Do the gorillas listen to your corrections?", next = "w8_time2" },
         { text = "It sounds lonely, Princess.", next = "w8_time2" },
-        { text = "Something else, Princess.", next = "BACK" },
+        { text = "Let me ask you about something else, Princess.", next = "BACK" },
       },
     },
     w8_time2 = {

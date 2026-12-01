@@ -178,7 +178,7 @@ P:NPC {
     },
     brother = {
       lines = { { id = "b_default", text = "All the keepers and dryads are children of Cenarius, so in that way we are kin. He is older and graver than I am, and he lets me fuss over the saplings while he does the worrying for us both." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, then.", next = "BACK" } },
     },
     dust = {
       lines = { { id = "d_default", text = "Not much, you are right, and not quickly. But I found a cactus blooming by the strand last spring, and if a cactus can manage it, I do not see why I should give up." } },

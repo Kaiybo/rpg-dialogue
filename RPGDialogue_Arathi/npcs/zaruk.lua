@@ -171,7 +171,7 @@ P:NPC {
       lines = {
         { id = "ts_default", text = "Its magic can summon the Lady to the surface, once she has the strength to come. Without it, she waits in the dark, and so do we." },
       },
-      choices = { { text = "Something else, Zaruk.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Zaruk.", next = "BACK" } },
     },
 
     drum = {

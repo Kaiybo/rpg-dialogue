@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the road. Lakeshire deserves its ale.", next = "BACK", reply = "Lakeshire does, and I'll drink to you when the casks roll in. Light knows the town needs a reason to cheer.", fx = { align = { honor = 1 } } },
         { text = "I'll clear it, but I'll want the first cask.", next = "BACK", reply = "The first cask, eh? I'll tell you what, I'll raise the first glass in your name, which is the best a dry barkeep can offer.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Daniels.", next = "BACK" },
+        { text = "I have another question for you, Daniels.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt for the soldiers. They've earned a good meal.", next = "BACK", reply = "That's a good heart, friend, and the soldiers will know who fed them. Tell Sherman I sent you.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt, but the price goes up when the road's cut.", next = "BACK", reply = "Everything does when the road's cut, I know it well. Sherman will haggle, but he'll pay.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Daniels.", next = "BACK" },
+        { text = "I had something else on my mind, Daniels.", next = "BACK" },
       },
     },
     xrogue = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Then I'll sit with them a while and listen.", next = "BACK", reply = "That'd be a kindness, and it'd give me a rest from being the only one who listens. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Soldiers should keep their troubles to themselves.", next = "BACK", reply = "Easy said, but they're boys from farms, not stone. Somebody has to hear it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Daniels.", next = "BACK" },
+        { text = "Can we turn to something else, Daniels?", next = "BACK" },
       },
     },
     xapala = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "They need discipline. The Marshal should come down hard.", next = "BACK", reply = "He might, but I'd rather they had a drink and a laugh. Discipline doesn't fill a mug.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them brawl a little. It's better than breaking.", next = "BACK", reply = "That's what I think, as long as they don't break my stools. I've only got the six left.", fx = { align = { order = -1 } } },
-        { text = "Something else, Daniels.", next = "BACK" },
+        { text = "Can we turn to something else, Daniels?", next = "BACK" },
       },
     },
     xdruid = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "You're right to keep them. They've earned it.", next = "BACK", reply = "They have, every one of them, and I'll not hear otherwise. Lakeshire stands on their shoulders.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge them. Kindness doesn't keep an inn open.", next = "BACK", reply = "Then I'd have a full till and an empty town, love. I'll take the soldiers and the risk.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brianna.", next = "BACK" },
+        { text = "Can we turn to something else, Brianna?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "I'll answer the bell while I'm here.", next = "BACK", reply = "Thank you, love, and the guards will be glad of you. The bell's on the corner post, you'll hear it.", fx = { align = { honor = 1 } } },
         { text = "I paid for a room, Brianna. The guards can answer it.", next = "BACK", reply = "You did, and I'll not argue with a paying guest. I'll send the stable boy to bang on the guardhouse door instead.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brianna.", next = "BACK" },
+        { text = "Let me take this another way, Brianna.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -330,7 +330,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt for Breanna's stew. The soldiers need feeding.", next = "BACK", reply = "That's good of you, love, and Breanna will tell you everything wrong with the cut and pay you anyway.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt for my own pot first.", next = "BACK", reply = "Fair enough, a hunter's got to eat. Bring the extra to Breanna if you've any.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brianna.", next = "BACK" },
+        { text = "Let me take this another way, Brianna.", next = "BACK" },
       },
     },
     xmage = {
@@ -355,7 +355,7 @@ P:NPC {
       choices = {
         { text = "I'll be first down those stairs when the bell rings.", next = "BACK", reply = "Then I'll keep the tea on for you, love, and I'll know who's coming down. That's a comfort.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "When that bell rings, I'll be looking after myself.", next = "BACK", reply = "That's honest, at least, and I can't blame you. Just don't knock over my kettle on the way out.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Brianna.", next = "BACK" },
+        { text = "I have another question for you, Brianna.", next = "BACK" },
       },
     },
     xdruid = {

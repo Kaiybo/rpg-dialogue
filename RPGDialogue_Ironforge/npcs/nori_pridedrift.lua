@@ -143,7 +143,7 @@ P:NPC {
       choices = {
         { text = "Go for it. A good brew earns its place anywhere.", next = "BACK", reply = "Och, ye're kind tae say it, an' maybe one day I will, if I can ever get the mornin' brew tae Coldridge before it's cold, never mind Kharanos.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Mind your own valley, Nori, because Kharanos is their ground.", next = "BACK", reply = "Aye, aye, ye're right, an' the Thunderbrews would have my mugs in the snow by noon, but a dwarf can dream o' a wee stall while he's pourin'.", fx = { align = { order = 1 } } },
-        { text = "Something else, Nori.", next = "BACK" },
+        { text = "Can we turn to something else, Nori?", next = "BACK" },
       },
     },
     mugs = {
@@ -157,7 +157,7 @@ P:NPC {
     mugs_cheap = {
       lines = { { id = "mc_default", text = "Cheaper cups crack when the brew goes in, for it's that hot. These were made in Ironforge tae take the heat, an' I paid more fer them than fer the pot." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, then.", next = "BACK" } },
     },
     customers = {
       lines = { { id = "c_default", text = "Durnan in Anvilmar, every mornin' without fail, an' Grelin out by the troll caves, for he says it keeps him awake through the watch. Sten Stoutarm drinks it standin' up at his post, which I take as a compliment." },

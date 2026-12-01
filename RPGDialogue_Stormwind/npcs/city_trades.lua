@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep to the path, Tannysa, and your plants be.", next = "BACK", reply = "Thank you. They will open again once you have passed, and I will not have to coax them.", fx = { align = { light = 1 } } },
         { text = "Your plants will have to grow used to me.", next = "BACK", reply = "Perhaps they will, in a hundred years or so. I would rather not ask them to.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tannysa.", next = "BACK" },
+        { text = "Let's speak of something else, Tannysa.", next = "BACK" },
       },
     },
     xdruid = {
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "Then teach me, Shaina, and I'll learn it properly.", next = "BACK", reply = "Good. Sit down and roll a dozen, and we'll start with the knots.", fx = { align = { honor = 1 } } },
         { text = "I'd rather fix it with a spell, Shaina.", next = "BACK", reply = "And when your spell runs dry halfway through Duskwood, you'll be glad you knew a knot. Learn it anyway.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Shaina.", next = "BACK" },
+        { text = "Can we turn to something else, Shaina?", next = "BACK" },
       },
     },
     xdruid = {
@@ -389,7 +389,7 @@ P:NPC {
       choices = {
         { text = "Then I'll buy a bow and learn to use it properly.", next = "BACK", reply = "Splendid, friend! I'll pick you a good yew stave, and we'll see whether you take to it.", fx = { align = { honor = 1 } } },
         { text = "I've deadlier ways to kill, Frederick. Bows are for lesser folk.", next = "BACK", reply = "Lesser folk? Well, friend, lesser folk have been putting arrows through warlocks for a long time. Mind that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Frederick.", next = "BACK" },
+        { text = "Let me take this another way, Frederick.", next = "BACK" },
       },
     },
     xdruid = {
@@ -564,7 +564,7 @@ P:NPC {
       choices = {
         { text = "That's kind of you, Felicia. I'll remember the rosemary.", next = "BACK", reply = "Do, dear, and come back when you need it. Rosemary's for remembrance, you know.", fx = { align = { light = 1 } } },
         { text = "Apprentices die. That's how the Quarter sorts the weak.", next = "BACK", reply = "Oh, that's a hard thing to say, dear, and I hope you never sell lilies. They were somebody's children.", fx = { align = { light = -1 } } },
-        { text = "Something else, Felicia.", next = "BACK" },
+        { text = "I had something else on my mind, Felicia.", next = "BACK" },
       },
     },
     xdruid = {

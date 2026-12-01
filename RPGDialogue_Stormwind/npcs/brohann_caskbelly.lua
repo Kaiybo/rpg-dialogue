@@ -56,19 +56,19 @@ P:NPC {
     },
     op_league_1 = {
       lines = { { id = "op_league_r1", text = "Spoken like a League {g:lad|lass} already! Go tae the Hall o' Explorers an' say that tae Magellas; he'll have ye diggin' by supper." } },
-      choices = { { text = "Something else, Brohann.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Brohann.", next = "BACK" } },
     },
     op_league_2 = {
       lines = { { id = "op_league_r2", text = "Aye, my mother said the same, an' she said it tae me at the door o' every barrow I ever opened. I'll not say ye're wrong, only that I never once listened." } },
-      choices = { { text = "Something else, Brohann.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Brohann?", next = "BACK" } },
     },
     op_league_3 = {
       lines = { { id = "op_league_r3", text = "Ha! Magni pays, an' Magni grumbles, an' Magni reads every report afore we've dried the ink. Ye've a head fer accounts, I'll give ye that." } },
-      choices = { { text = "Something else, Brohann.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Brohann.", next = "BACK" } },
     },
     op_league_4 = {
       lines = { { id = "op_league_r4", text = "Now there's a true {g:son|daughter} o' Khaz Modan talkin'. The stone remembers us, an' one day we'll read every word o' what it remembers." } },
-      choices = { { text = "Something else, Brohann.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Brohann.", next = "BACK" } },
     },
     hello = {
       hub = true,

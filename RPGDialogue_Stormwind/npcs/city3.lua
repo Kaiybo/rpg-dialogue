@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my power where the law can see it, my lord.", next = "BACK", reply = "How admirably proper of you. The law sees a great deal less than you'd think, but I respect the sentiment.", fx = { align = { order = 1 } } },
         { text = "Then remember my name, my lord, when you need a quiet {g:man|woman}.", next = "BACK", reply = "I've a long memory for useful names, and yours is now among them. Do keep it clean until I call.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Can we turn to something else, my lord?", next = "BACK" },
       },
     },
     xdruid = {
@@ -183,7 +183,7 @@ P:NPC {
     },
     whom = {
       lines = { { id = "w_default", text = "To anyone who asks. That's rather the point of the word." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK" } },
     },
     masons = {
       big = true,
@@ -313,7 +313,7 @@ P:NPC {
       choices = {
         { text = "Leave my little friend be, Dashel, and we'll get on fine.", next = "BACK", reply = "Done, so long as it stops makin' faces at me. Deal's a deal, friend.", fx = { align = { honor = 1 } } },
         { text = "Swing at it, Fist. I'd love to watch what it does back.", next = "BACK", reply = "Ha! Ye'd like that, would ye? I'd lose an eyebrow an' ye'd never stop laughin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Dashel.", next = "BACK" },
+        { text = "Let me take this another way, Dashel.", next = "BACK" },
       },
     },
     xdruid = {
@@ -438,7 +438,7 @@ P:NPC {
     },
     friends_practice = {
       lines = { { id = "fp_default", text = "Tae you, maybe, but they'd call it practice. They call everythin' practice, losin' especially." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
     oldtown = {
       lines = { { id = "ot_default", text = "Oldest part o' the city. The orcs didnae burn it, so nobody rebuilt it, so nobody cleans it, but the best ale's here, an' the worst smell too." } },
@@ -532,7 +532,7 @@ P:NPC {
       choices = {
         { text = "A good smith learns from anyone. Your uncle's wrong.", next = "BACK", reply = "Aye, I think so too, though I'll no' tell him at Winter Veil. He still thinks Stormwind steel bends in the rain.", fx = { align = { order = -1 } } },
         { text = "Dwarven craft belongs in Ironforge, not a human city.", next = "BACK", reply = "Plenty in the Great Forge would agree wi' ye. But they've never seen what Elmore does wi' a shield rim.", fx = { align = { order = 1 } } },
-        { text = "Something else, Furen.", next = "BACK" },
+        { text = "Let's speak of something else, Furen.", next = "BACK" },
       },
     },
     xdsham = {
@@ -553,7 +553,7 @@ P:NPC {
       choices = {
         { text = "I'll pay for a bracer, Furen, and come back to complain.", next = "BACK", reply = "Ha! Fair enough. I'll make it strong enough that ye'll have nothin' tae complain about.", fx = { align = { honor = 1 } } },
         { text = "Keep your bracer. A backfire won't touch me.", next = "BACK", reply = "That's what the last one said, an' he came back wi' a wrist like a burnt sausage. The offer stands.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Furen.", next = "BACK" },
+        { text = "I had something else on my mind, Furen.", next = "BACK" },
       },
     },
     xdruid = {
@@ -786,7 +786,7 @@ P:NPC {
       choices = {
         { text = "Then I'll leave your wards alone, Warden.", next = "BACK", reply = "Thank you. The last mage who poked at them took half his eyebrows home in a bag.", fx = { align = { order = 1 } } },
         { text = "A ward you don't understand isn't a ward at all.", next = "BACK", reply = "You're quite right, and that's what frightens me. I don't understand any of them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Warden.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warden.", next = "BACK" },
       },
     },
     xdruid = {

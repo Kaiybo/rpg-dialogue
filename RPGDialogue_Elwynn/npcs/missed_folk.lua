@@ -205,7 +205,7 @@ P:NPC {
       },
       choices = {
         { text = "A card at midwinter. That's sweet.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Donni.", next = "BACK" },
+        { text = "I have another question for you, Donni.", next = "BACK" },
       },
     },
     d6_wolves = {
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "d6_eastvale2_a", text = "Safe enough, though Marshal Haggard says the prowlers and bears in the woods grow bolder every season. He posts a notice for anyone who will thin them, and I mend the coats of those who answer it, which keeps me busier than I expected." } },
       choices = {
         { text = "Then I'll see the Marshal's notice.", next = "BACK", fx = { learn = { "eastvale" } } },
-        { text = "Something else, Eldrin.", next = "BACK" },
+        { text = "Let's speak of something else, Eldrin.", next = "BACK" },
       },
     },
     d6_finest = {
@@ -560,7 +560,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Something else, Jason.", next = "BACK" },
+        { text = "Let's speak of something else, Jason.", next = "BACK" },
       },
     },
     d6_night = {
@@ -575,7 +575,7 @@ P:NPC {
       lines = { { id = "d6_night2_a", text = "Once, last autumn, three of them on the far end of this very pier, poking at the buckets. I threw a bucket at them and they threw it back, and I've wondered ever since whether that was a fight or a game to them." } },
       choices = {
         { text = "Murlocs with a sense of fair play.", next = "BACK", fx = { learn = { "murlocs_east" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
 
@@ -733,7 +733,7 @@ P:NPC {
       lines = { { id = "d6_thin2_a", text = "Well enough, when the adventurers stay. Most leave for Westfall within the month, and the gnolls come back the week after, so I keep the racks full for whoever's next." } },
       choices = {
         { text = "Then I'll stay a while longer.", next = "BACK", fx = { learn = { "riverpaw" } } },
-        { text = "Something else, Quartermaster.", next = "BACK" },
+        { text = "Let's speak of something else, Quartermaster.", next = "BACK" },
       },
     },
     d6_order = {
@@ -914,7 +914,7 @@ P:NPC {
       },
       choices = {
         { text = "You're more cheerful than you let on.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Hudson.", next = "BACK" },
+        { text = "Let's speak of something else, Hudson.", next = "BACK" },
       },
     },
     d6_rainer = {
@@ -1091,7 +1091,7 @@ P:NPC {
       },
       choices = {
         { text = "You're a patient merchant, Veldan.", next = "BACK" },
-        { text = "Something else, friend.", next = "BACK" },
+        { text = "Let me take this another way, friend.", next = "BACK" },
       },
     },
     d6_west = {

@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "Hadoken followed you?", next = "w7_peers2" },
         { text = "And now they lead, and you sit.", next = "w7_peers3" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Can we turn to something else, elder?", next = "BACK" },
       },
     },
     w7_peers2 = {
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "e_default", text = "The queen of the Northspring, and pure evil, they say, with a heart of crystal instead of flesh. She feels nothing but hate for every living thing, and I find I understand her better than I would like." } },
       choices = {
         { text = "A heart of crystal? Really?", next = "edana_heart" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I had something else on my mind, elder.", next = "BACK" },
       },
     },
     edana_heart = {

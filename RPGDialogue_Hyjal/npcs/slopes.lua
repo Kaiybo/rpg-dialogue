@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "zg2_default", text = "I trust that they want off this mountain alive, and so do I, and the thorns want neither of us to manage it. That's enough to share a fire over. The mountain doesn't care what banner we fly, so for once we don't have to either." } },
       choices = {
         { text = "I'm a druid. I'll help where the Circle can't reach.", next = "BACK", reply = "Then bring a sharp knife as well as a kind heart. Up here, you'll need both.", when = { class = "DRUID" } },
-        { text = "Something else, Thylaen.", next = "BACK" },
+        { text = "Let me ask you about something else, Thylaen.", next = "BACK" },
       },
     },
   },
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "Do you think you'll truly make it back?", next = "w2home2" },
         { text = "I'd go with you. This cold is miserable.", next = "w2home2" },
-        { text = "Something else, Zet'gan.", next = "BACK" },
+        { text = "Can we turn to something else, Zet'gan?", next = "BACK" },
       },
     },
     w2home2 = {
@@ -335,7 +335,7 @@ P:NPC {
       lines = { { id = "cm2_default", text = "Somebody important, an' somebody far away, which be da same thing to a troll in da snow. Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe Thylaen be right, mon. Maybe dat be why we keep comin' back." } },
       choices = {
         { text = "I'm a shaman. The spirits here are restless.", next = "BACK", reply = "Den ask 'em ta let us go, cousin, an' ask nice. I be tired o' dis view.", when = { class = "SHAMAN" } },
-        { text = "Something else, Zet'gan.", next = "BACK" },
+        { text = "Let's speak of something else, Zet'gan.", next = "BACK" },
       },
     },
   },

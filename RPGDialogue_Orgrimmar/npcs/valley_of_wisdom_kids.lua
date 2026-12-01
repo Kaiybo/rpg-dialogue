@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "mi_grow2_l", text = "That's what Mogra said, and then she hit me with a stick, so maybe she's right. Father says I have to learn a trade first anyway, and I said riding is a trade, and he said not the way I do it." } },
       choices = {
         { text = "Your father has a point.", next = "mi_grow3" },
-        { text = "Something else, Migi.", next = "BACK" },
+        { text = "I had something else on my mind, Migi.", next = "BACK" },
       },
     },
     mi_grow3 = {
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "Does Migi really need the second leaf?", next = "w2game2" },
         { text = "That sounds like real healing to me.", next = "w2game2" },
-        { text = "Something else, Puk.", next = "BACK" },
+        { text = "I have another question for you, Puk.", next = "BACK" },
       },
     },
     w2game2 = {
@@ -579,7 +579,7 @@ P:NPC {
       choices = {
         { text = "Don't the others tease you for it?", next = "br_elves2" },
         { text = "Somebody has to be the enemy.", next = "br_elves2" },
-        { text = "Something else, Brog.", next = "BACK" },
+        { text = "I have another question for you, Brog.", next = "BACK" },
       },
     },
     br_elves2 = {
@@ -594,7 +594,7 @@ P:NPC {
       lines = { { id = "br_el3_l", text = "Because Mogra's uncle and my uncle are both in Ashenvale, and they tell it differently, and I want to know which one's true. My uncle says the night elves were only protecting their trees, and that the forest was theirs first, and he says it very quietly, so I think he means it." } },
       choices = {
         { text = "Your uncle sounds like a thoughtful orc.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     br_rocks = {
@@ -612,7 +612,7 @@ P:NPC {
       },
       choices = {
         { text = "Thra seems to win most arguments.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Brog.", next = "BACK" },
+        { text = "Let me ask you about something else, Brog.", next = "BACK" },
       },
     },
     br_trees = {
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "br_bc2_l", text = "My mother, with the leftover leather from her mending, but you mustn't tell Migi, because he says braiding is for babies. He's got one on his own arm that Thra made him, and he never takes it off, so he can't really mean it." } },
       choices = {
         { text = "Your secret's safe, Brog.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     br_druid = {
@@ -776,7 +776,7 @@ P:NPC {
       lines = { { id = "th_ne3_l", text = "He says the night elves need a rock for their moon pool, and I say they've got a whole forest, but he won't stop, and he's nice really, so he can have the spare. Just don't tell him I said he's nice, because then he'll want two." } },
       choices = {
         { text = "I'll fetch your rocks.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Rocks to Rests") } },
-        { text = "Something else, Thra.", next = "BACK" },
+        { text = "Let me take this another way, Thra.", next = "BACK" },
       },
     },
     th_throne = {
@@ -791,7 +791,7 @@ P:NPC {
       lines = { { id = "th_th2_l", text = "Whoever's war chief that day, and that's meant to take turns, but Migi sits on it whenever nobody's looking, so we made a rule that you have to be sitting there when the game starts. Now he comes really early, which is the only time he's ever early for anything." } },
       choices = {
         { text = "Does the real Warchief share his seat?", next = "th_throne3" },
-        { text = "Something else, Thra.", next = "BACK" },
+        { text = "I had something else on my mind, Thra.", next = "BACK" },
       },
     },
     th_throne3 = {
@@ -830,7 +830,7 @@ P:NPC {
       lines = { { id = "th_ga2_l", text = "Then we stop and eat, because that's Migi's favourite rule, and then we start again with the sides swapped, which is my rule, so nobody's always the Alliance. Except Brog, because Brog always wants the night elves no matter what." } },
       choices = {
         { text = "Swapping sides is a fair rule.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     th_bracelet = {

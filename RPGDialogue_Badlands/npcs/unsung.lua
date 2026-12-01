@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then the Horde's smiths deserve your coal at a fair price.", next = "BACK", reply = "Fair price, sure, sure, and fair is what the coal costs me plus a little somethin' for my trouble. That's fair, right, buddy?", fx = { align = { honor = 1 } } },
         { text = "Raid the Dark Irons for iron and never pay goblin prices.", next = "BACK", reply = "Raid the Dark Irons? Buddy, you'll put me out of business! Go on, then, but if you bring back iron, I'm buyin' it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jazzrik.", next = "BACK" },
+        { text = "Let me ask you about something else, Jazzrik.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "Charging the Horde for your dead mule is plain swindling.", next = "BACK", reply = "Swindling's a strong word, friend, I prefer cost recovery. A mule's an asset, and assets need replacin'.", fx = { align = { honor = 1 } } },
         { text = "Charging extra for the mule? That's sharp business, goblin.", next = "BACK", reply = "Sharp business, that's my whole philosophy, buddy! Somebody's gotta pay for the mule, and it ain't gonna be me.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jazzrik.", next = "BACK" },
+        { text = "Let's speak of something else, Jazzrik.", next = "BACK" },
       },
     },
     xhsham = {
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Your powder's safe. I don't rob honest merchants.", next = "BACK", reply = "Glad to hear it, buddy, because I've had enough explosions this month. Honest merchants are a dying breed out here.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Blasting powder? Now that's worth a little risk.", next = "BACK", reply = "Whoa, whoa, hold on there, pal! That powder's spoken for, and the last guy who got curious ain't got eyebrows anymore.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jazzrik.", next = "BACK" },
+        { text = "Let's speak of something else, Jazzrik.", next = "BACK" },
       },
     },
     xlock = {

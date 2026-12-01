@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't wait too long, then.", next = "BACK" },
-        { text = "Something else, Melarith.", next = "BACK" },
+        { text = "Can we turn to something else, Melarith?", next = "BACK" },
       },
     },
     y_village = {
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "You still keep watch, in your way.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Melarith.", next = "BACK" },
+        { text = "Let's speak of something else, Melarith.", next = "BACK" },
       },
     },
   },
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Something else, huntress.", next = "BACK" },
+        { text = "Let's speak of something else, huntress.", next = "BACK" },
       },
     },
     y_amara = {
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "Shalana, by a nose.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Huntress.", next = "BACK" },
+        { text = "I'd like to talk about something else, Huntress.", next = "BACK" },
       },
     },
   },
@@ -409,7 +409,7 @@ P:NPC {
       },
       choices = {
         { text = "One good arm is enough.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me ask you about something else, Sentinel.", next = "BACK" },
       },
     },
     sh_gnarl = {
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep the road clear too.", next = "BACK", fx = { learn = { "furbolgs" } } },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me ask you about something else, Sentinel.", next = "BACK" },
       },
     },
     wound = {
@@ -473,7 +473,7 @@ P:NPC {
       choices = {
         { text = "A soldier belongs on the front.", next = "BACK", fx = { align = { honor = 1 } }, reply = "She does, and with both arms, as soon as you finish fussing over this one." },
         { text = "Every post deserves to be guarded.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Perhaps. But someone else may guard the Temple steps, and gladly." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Can we turn to something else, Sentinel?", next = "BACK" },
       },
     },
   },

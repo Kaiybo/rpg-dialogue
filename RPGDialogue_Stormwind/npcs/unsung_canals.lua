@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Fair. Enchant my blade, and leave the picks alone.", next = "BACK", reply = "Agreed, and gladly. A blade I'll enchant all day; a pick would have the Watch at my door by supper.", fx = { align = { honor = 1 } } },
         { text = "Every lock in the city would open for an enchanted pick.", next = "BACK", reply = "They would, which is exactly why I won't make one. Jessara would never let me hear the end of it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lucan.", next = "BACK" },
+        { text = "Let's speak of something else, Lucan.", next = "BACK" },
       },
     },
     xdruid = {
@@ -236,7 +236,7 @@ P:NPC {
       choices = {
         { text = "I'll keep clear of the counter, Jessara.", next = "BACK", reply = "Thank you. I've had quite enough of that box.", fx = { align = { order = 1 } } },
         { text = "Lucan's work should be tougher than that.", next = "BACK", reply = "Tell him that, and he'll spend an hour explaining why it isn't. I'd rather you didn't.", fx = { align = { order = -1 } } },
-        { text = "Something else, Jessara.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jessara.", next = "BACK" },
       },
     },
     xdruid = {
@@ -413,7 +413,7 @@ P:NPC {
       choices = {
         { text = "Just a pole and patience, then, Catherine.", next = "BACK", reply = "You'll make a fisherman yet, and with fewer burnt candles than my last apprentice.", fx = { align = { order = 1 } } },
         { text = "Something sent into the canal would fish faster, Catherine.", next = "BACK", reply = "Faster, aye, and the Watch would close the canal for a month. Stick to the pole.", fx = { align = { order = -1 } } },
-        { text = "Something else, Catherine.", next = "BACK" },
+        { text = "I'd like to talk about something else, Catherine.", next = "BACK" },
       },
     },
     xdruid = {
@@ -590,7 +590,7 @@ P:NPC {
       choices = {
         { text = "The rain, Lisbeth, I swear it. I'll pay for the pocket.", next = "BACK", reply = "Of course, dear, the rain. I'll sew it twice as deep for the weather.", fx = { align = { honor = 1 } } },
         { text = "An extra pocket for free would be kind.", next = "BACK", reply = "Rema might, if you ask nicely, but I'd charge you for the thread. Business is business.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lisbeth.", next = "BACK" },
+        { text = "Let me ask you about something else, Lisbeth.", next = "BACK" },
       },
     },
     xdruid = {

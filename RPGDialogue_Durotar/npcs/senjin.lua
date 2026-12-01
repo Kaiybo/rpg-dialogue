@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "Let him count. I'll keep walking past him.", next = "BACK", reply = "Brave words, and I like dem, but say dem quieter. The loa of death hear better than he let on.", fx = { align = { order = -1 } } },
         { text = "I'll be more careful. I don't want him counting me.", next = "BACK", reply = "Good, because careful be how a troll gets old, and I be very old. Learn it from me now and save yourself the lesson later.", fx = { align = { order = 1 } } },
-        { text = "Something else, Master.", next = "BACK" },
+        { text = "Can we turn to something else, Master?", next = "BACK" },
       },
     },
     prej_gadrin = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "Do the loa have anything to say about them?", next = "hu_stance" },
         { text = "The Amani fought humans long before that, didn't they?", next = "BACK", reply = "For a thousand years, Arathor against the forest trolls, and the Amani still sing about it. Darkspear be jungle folk, though, and we only met the humans when they came looking for us.", fx = { learn = { "humans" } } },
-        { text = "Something else, Master.", next = "BACK" },
+        { text = "Let's speak of something else, Master.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = {
         { text = "What do the old songs say of them?", next = "kaldorei_songs" },
         { text = "That was ten thousand years ago, Master.", next = "kaldorei_long" },
-        { text = "Something else, Master.", next = "BACK" },
+        { text = "I had something else on my mind, Master.", next = "BACK" },
       },
     },
     kaldorei_songs = {
@@ -322,7 +322,7 @@ P:NPC {
     },
     ho_loyal = {
       lines = { { id = "hol_default", text = "Vol'jin say the same, and he say it with his father's blood on that beach, so Gadrin don't argue. A debt paid proper make you family in the end, mon." } },
-      choices = { { text = "Something else, Master.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Master.", next = "BACK" } },
     },
     ho_alone = {
       lines = { { id = "hoa_default", text = "Zalazane say that too, child, right before he go looking for power of his own. Be careful whose words come out of your mouth." } },
@@ -330,7 +330,7 @@ P:NPC {
     },
     ho_isles = {
       lines = { { id = "hoi_default", text = "Ha! Now that be a Darkspear answer, whoever you are. The orcs be good friends, but friends don't bury our ancestors for us." } },
-      choices = { { text = "Something else, Master.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Master?", next = "BACK" } },
     },
     ho_thrall = {
       lines = { { id = "hot_default", text = "Then you be your chief's student more than mine, and that make this old man proud twice over." } },
@@ -371,7 +371,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll listen for the end of the joke.", next = "BACK", fx = { affinity = 1, learn = { "echo_isles" } } },
-        { text = "Something else, Master.", next = "BACK" },
+        { text = "Let me ask you about something else, Master.", next = "BACK" },
       },
     },
     xwant = {

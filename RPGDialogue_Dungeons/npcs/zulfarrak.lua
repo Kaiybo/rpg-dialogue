@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "What has Murta named them?", next = "w8_long2" },
         { text = "You don't seem too worried.", next = "w8_long2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let me ask you about something else, Sergeant.", next = "BACK" },
       },
     },
     w8_long2 = {
@@ -189,7 +189,7 @@ P:NPC {
         { text = "The trolls didn't search your boots?", next = "w8_boot2" },
         { text = "Walking around on powder seems unwise.", next = "w8_boot2" },
         { text = "I'm an engineer. Show me that charge.", next = "w8_boot2", when = { profession = "Engineering" } },
-        { text = "Something else, Weegli.", next = "BACK" },
+        { text = "Let me take this another way, Weegli.", next = "BACK" },
       },
     },
     w8_boot2 = {

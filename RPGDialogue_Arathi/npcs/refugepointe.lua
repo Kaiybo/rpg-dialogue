@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "Ironforge owes Stromgarde. Paying it back is honourable.", next = "BACK", reply = "Aye, an' I'll tell Malin ye said so, though he'll take the credit. Wizards always do.", fx = { align = { honor = 1 } } },
         { text = "Stromgarde's gone. Take the coin and stop counting debts.", next = "BACK", reply = "Spoken like a sellsword, an' I'd no' blame ye. But I'm a dwarf, an' dwarves keep their ledgers.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Skuerto.", next = "BACK" },
+        { text = "I have another question for you, Skuerto.", next = "BACK" },
       },
     },
     xdsham = {
@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Ironforge's old ways still matter. I honour both.", next = "BACK", reply = "Both, aye, an' that's a better answer than most o' the priests would give ye. The stone doesnae mind which.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The priests were wrong. The earth was always alive.", next = "BACK", reply = "Wrong, maybe, but they were my priests, an' I'll no' hear them mocked. Still, I'll grant the ground up here does seem tae have opinions, an' most of them about me.", fx = { align = { order = -1 } } },
-        { text = "Something else, Skuerto.", next = "BACK" },
+        { text = "I'd like to talk about something else, Skuerto.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Then I'll guard you both. A shield does no good on my back.", next = "BACK", reply = "That's the spirit! A dwarf scout an' a good shield, an' the Witherbark can howl all they like.", fx = { align = { honor = 1 } } },
         { text = "I'll guard you, but the scouting's your problem, dwarf.", next = "BACK", reply = "Fair enough, an' I'll scout like a ghost. Just be ready when they spot us anyway, because they will.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Skuerto.", next = "BACK" },
+        { text = "Let's speak of something else, Skuerto.", next = "BACK" },
       },
     },
     druid_q = {
@@ -76,7 +76,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say the words. Every soldier deserves them.", next = "BACK", reply = "Bless ye. They'd thank ye if they could, an' I'll thank ye for 'em.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are past caring. It's the living who need help.", next = "BACK", reply = "Maybe so, but their mothers aren't. Say the words, an' I'll write the letters.", fx = { align = { light = -1 } } },
-        { text = "Something else, Skuerto.", next = "BACK" },
+        { text = "Can we turn to something else, Skuerto?", next = "BACK" },
       },
     },
     xapala = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "Your master's right. Master your own discipline first.", next = "BACK", reply = "He says that too, nearly word for word. I suppose I'll keep practising my syllables.", fx = { align = { order = 1 } } },
         { text = "Your master's wrong. Learn whatever keeps you alive.", next = "BACK", reply = "Don't tell him I agreed, but I've been thinking the same thing for weeks.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kryten.", next = "BACK" },
+        { text = "Let me take this another way, Kryten.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -446,7 +446,7 @@ P:NPC {
       choices = {
         { text = "Then I'll respect the bird and ride light.", next = "BACK", reply = "Thank you. That bird still hasn't forgiven the footman, and I'd hate for it to start on you.", fx = { align = { honor = 1 } } },
         { text = "The bird can sulk all it likes. It still has to carry me.", next = "BACK", reply = "It has to, aye, but it doesn't have to be gentle about it. Mind your shield over the Span.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Cedrik.", next = "BACK" },
+        { text = "I have another question for you, Cedrik.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -488,7 +488,7 @@ P:NPC {
       choices = {
         { text = "I'll treat your birds with respect, Cedrik.", next = "BACK", reply = "Thank you. They'll notice, believe me; that big grey one bites anyone who doesn't.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The bird will carry me whether it likes it or not.", next = "BACK", reply = "It will, aye, and it may sulk the whole way. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Cedrik.", next = "BACK" },
+        { text = "Let me ask you about something else, Cedrik.", next = "BACK" },
       },
     },
     hello = {
@@ -614,7 +614,7 @@ P:NPC {
         { text = "Charge what the market will bear. They've nowhere else to go.", next = "BACK", reply = "They've nowhere else to go, so they'd burn my wagon instead, and I'd not blame them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then they'll get nothing more from Refuge Pointe. I'll see to it.", next = "BACK", reply = "I'll hold you to that, and I'll know if you don't, because I count. Thank you, {class}.", fx = { align = { order = 1 } } },
         { text = "Can't blame a man for knowing a good market when he sees one.", next = "BACK", reply = "I can blame him, and I do, every evening when I tally up. Mind you don't start admiring them out loud.", fx = { align = { order = -1 } } },
-        { text = "Something else, Vikki.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vikki.", next = "BACK" },
       },
     },
 
@@ -642,7 +642,7 @@ P:NPC {
       choices = {
         { text = "Ration everyone fairly. Nobody fights well hungry.", next = "BACK", reply = "That's how I do it, and the Captain backs me, even when the sergeants come round asking for double.", fx = { align = { light = 1 } } },
         { text = "Feed the fighters first. The rest can tighten their belts.", next = "BACK", reply = "The Captain says the same, and I hate it, but she's right. The fighters eat first.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vikki.", next = "BACK" },
+        { text = "Let me take this another way, Vikki.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -672,7 +672,7 @@ P:NPC {
       choices = {
         { text = "I'll ride the Span road and see your carts safe.", next = "BACK", reply = "Would you? Then I'd have bandages for a month, and the soldiers would have bread.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The road isn't my fight, Vikki. I've a war to win.", next = "BACK", reply = "It's everyone's fight, if the soldiers starve. Still, I'll not hold you here.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Vikki.", next = "BACK" },
+        { text = "Can we turn to something else, Vikki?", next = "BACK" },
       },
     },
     hello = {
@@ -720,7 +720,7 @@ P:NPC {
       choices = {
         { text = "Hunger isn't a crime. You did right.", next = "BACK", reply = "I thought so too, though the Captain grumbled. She paid all the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let one thief go and the rest will follow.", next = "BACK", reply = "Maybe they would, but I'd rather a fed soldier than a hungry one in the cells.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vikki.", next = "BACK" },
+        { text = "I had something else on my mind, Vikki.", next = "BACK" },
       },
     },
     xmage = {

@@ -555,7 +555,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll mind myself.", next = "BACK" },
-        { text = "Something else, Vrok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vrok.", next = "BACK" },
       },
     },
     name = {
@@ -708,7 +708,7 @@ P:NPC {
       },
       choices = {
         { text = "Cloaks for the mountaineers. Good trade.", next = "BACK" },
-        { text = "Something else, Rann.", next = "BACK" },
+        { text = "I had something else on my mind, Rann.", next = "BACK" },
       },
     },
     rf_trouble = {
@@ -726,7 +726,7 @@ P:NPC {
       },
       choices = {
         { text = "Rough but reliable. That's dwarven.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     name = {

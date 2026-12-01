@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "x7_isle2_l", text = "Ready, yes, willing, no. De Zandalar did not cross de sea to watch from de water; we came to give de tribes of de world a chance, and if dey take it, de boats will stay on de beach." } },
       choices = {
         { text = "Then I'll see that they stay there.", next = "BACK", reply = "De bones said you might say dat. I hope dey were right.", fx = { affinity = 1 } },
-        { text = "Something else, seer.", next = "BACK" },
+        { text = "I'd like to talk about something else, seer.", next = "BACK" },
       },
     },
     x7_kin = {
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Sight that shows you blood seems worse.", next = "BACK", reply = "Some nights I tink so too. Den I see a child of de tribes still alive, and I keep lookin'." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w8_bone = {
@@ -67,7 +67,7 @@ P:NPC {
         { text = "Where did you get a Gurubashi priest's finger?", next = "w8_bone2" },
         { text = "Bones fall where they fall. That's chance.", next = "w8_bone2" },
         { text = "The spirits speak to me as well, elder.", next = "w8_bone2", when = { class = "SHAMAN" } },
-        { text = "Something else, Al'tabim.", next = "BACK" },
+        { text = "Can we turn to something else, Al'tabim?", next = "BACK" },
       },
     },
     w8_bone2 = {
@@ -201,7 +201,7 @@ P:NPC {
       lines = { { id = "x7_seer2_l", text = "Like a stone left in de sun, but dey have been in de dark for a thousand years. A Hakkari coin should be cold as a grave, and de ones you bring me now are warm as a hand, and dat is all de vision I need." } },
       choices = {
         { text = "Then the danger is real.", next = "BACK", reply = "It is, friend. Bring me what you find, and I will tell you how close it is." },
-        { text = "Something else, Falthir.", next = "BACK" },
+        { text = "Let's speak of something else, Falthir.", next = "BACK" },
       },
     },
     x7_isle = {
@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "x7_isle2_l", text = "Old blood, from de altars, and a great deal of it. I do not miss seeing, friend; my eyes showed me pretty tings, and my fingers and my nose tell me true ones, and in dis place de true tings matter more." } },
       choices = {
         { text = "A fair trade, then.", next = "BACK", reply = "Not fair, but I have made it mine." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w8_buy = {
@@ -225,7 +225,7 @@ P:NPC {
         { text = "Why would they risk so much for one bijou?", next = "w8_buy2" },
         { text = "You sound almost sorry for them.", next = "w8_buy2" },
         { text = "Some of those relics were Darkspear once.", next = "w8_buy2", when = { race = "Troll" } },
-        { text = "Something else, Falthir.", next = "BACK" },
+        { text = "Let's speak of something else, Falthir.", next = "BACK" },
       },
     },
     w8_buy2 = {
@@ -363,7 +363,7 @@ P:NPC {
         { text = "What does it take, then?", next = "w8_pay2" },
         { text = "I'd fight Hakkar without any reward.", next = "w8_pay2", fx = { align = { order = -1 } } },
         { text = "A fair trade. Blood for gold, and no pretending.", next = "w8_pay2", fx = { align = { order = 1 } } },
-        { text = "Something else, Rin'wosho.", next = "BACK" },
+        { text = "Can we turn to something else, Rin'wosho?", next = "BACK" },
       },
     },
     w8_pay2 = {
@@ -379,7 +379,7 @@ P:NPC {
       choices = {
         { text = "And what did you see in mine?", next = "d6_eye2" },
         { text = "The spirits on this isle feel restless.", next = "d6_eye2", when = { class = "SHAMAN" } },
-        { text = "Something else, Rin'wosho.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rin'wosho.", next = "BACK" },
       },
     },
     d6_eye2 = {
@@ -397,7 +397,7 @@ P:NPC {
       choices = {
         { text = "Goblins do love a copy.", next = "d6_gob2" },
         { text = "You don't trust them at all.", next = "d6_gob2" },
-        { text = "Something else, Rin'wosho.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rin'wosho.", next = "BACK" },
       },
     },
     d6_gob2 = {
@@ -834,7 +834,7 @@ P:NPC {
       choices = {
         { text = "How do the bookies make their odds?", next = "d6_arena2" },
         { text = "I could just steal the chest before you drop it.", next = "d6_arena2", when = { class = "ROGUE" } },
-        { text = "Something else, Short John.", next = "BACK" },
+        { text = "Let me ask you about something else, Short John.", next = "BACK" },
       },
     },
     d6_arena2 = {
@@ -852,7 +852,7 @@ P:NPC {
       choices = {
         { text = "Did the gnome keep the loot?", next = "d6_worst2" },
         { text = "That's a story you've told before.", next = "d6_worst2" },
-        { text = "Something else, Short John.", next = "BACK" },
+        { text = "I had something else on my mind, Short John.", next = "BACK" },
       },
     },
     d6_worst2 = {
@@ -967,7 +967,7 @@ P:NPC {
         { text = "What changed them?", next = "w8_bs2" },
         { text = "You drank with pirates? I'm not surprised.", next = "w8_bs2" },
         { text = "Kul Tiras would hang every one of them.", next = "w8_bs2", when = { race = "Human" } },
-        { text = "Something else, MacKinley.", next = "BACK" },
+        { text = "I have another question for you, MacKinley.", next = "BACK" },
       },
     },
     w8_bs2 = {
@@ -986,7 +986,7 @@ P:NPC {
       choices = {
         { text = "That's a cruel joke on a frightened man.", next = "d6_scare2" },
         { text = "I could collect from Shaky myself, for a cut.", next = "d6_scare2", when = { class = "ROGUE" } },
-        { text = "Something else, Sea Wolf.", next = "BACK" },
+        { text = "Can we turn to something else, Sea Wolf?", next = "BACK" },
       },
     },
     d6_scare2 = {
@@ -1004,7 +1004,7 @@ P:NPC {
       choices = {
         { text = "How do you keep track of it all?", next = "d6_debts2" },
         { text = "You must not be well loved in this town.", next = "d6_debts2" },
-        { text = "Something else, Sea Wolf.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sea Wolf.", next = "BACK" },
       },
     },
     d6_debts2 = {
@@ -1118,7 +1118,7 @@ P:NPC {
       choices = {
         { text = "You can't hide from MacKinley forever.", next = "w8_hide2" },
         { text = "That sounds like a sensible spot.", next = "w8_hide2" },
-        { text = "Something else, Phillipe.", next = "BACK" },
+        { text = "Let me ask you about something else, Phillipe.", next = "BACK" },
       },
     },
     w8_hide2 = {
@@ -1258,7 +1258,7 @@ P:NPC {
         { text = "Does it grieve you to see the forest cut?", next = "w8_old2" },
         { text = "The trees grow back, Elder.", next = "w8_old2" },
         { text = "The druids would mourn what's been lost here.", next = "w8_old2", when = { class = "DRUID" } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w8_old2 = {
@@ -1284,7 +1284,7 @@ P:NPC {
       choices = {
         { text = "What changed your mind about them?", next = "d6_war2" },
         { text = "The Dream feels troubled near this city.", next = "d6_war2", when = { class = "DRUID" } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     d6_war2 = {
@@ -1302,7 +1302,7 @@ P:NPC {
       choices = {
         { text = "What do you seek from those who visit you?", next = "d6_elders2" },
         { text = "A tauren on a roof. I'd like to see that.", next = "d6_elders2" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
     d6_elders2 = {
@@ -1404,7 +1404,7 @@ P:NPC {
         { text = "What else does he talk about?", next = "w8_gob2" },
         { text = "A goblin would charge the sky for rain.", next = "w8_gob2" },
         { text = "My people would never sit on a goblin's roof.", next = "w8_gob2", when = { race = "Tauren" } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
     w8_gob2 = {
@@ -1422,7 +1422,7 @@ P:NPC {
       lines = { { id = "d6_harb3_a", text = "I have watched him walk the high balcony, a small green chief with a great many rings, and he counts his ships the way my father counted the herd. A chief who knows every head he is responsible for is not a bad chief, little one, even if he charges them for the counting." } },
       choices = {
         { text = "A goblin chief. You're generous, Elder.", next = "BACK", fx = { learn = { "revilgaz" } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
     d6_sea = {
@@ -1430,7 +1430,7 @@ P:NPC {
       choices = {
         { text = "Would you have sailed it, in life?", next = "d6_sea2" },
         { text = "The Earth Mother's waters run deep here, Elder.", next = "d6_sea2", when = { race = "Tauren" } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
     d6_sea2 = {
@@ -1448,7 +1448,7 @@ P:NPC {
       choices = {
         { text = "Do you worry about the pirates out there?", next = "d6_harb2" },
         { text = "Booty Bay must look peaceful from up here.", next = "d6_harb2" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     d6_harb2 = {
@@ -1495,7 +1495,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It is a time to remember those who walked before you. The druids of Moonglade call it a kaldorei feast, but every people honours its dead, and the shu'halo sing for theirs beneath the same moon." } },
       choices = {
         { text = "Who should I seek next?", next = "others" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I have another question for you, Elder.", next = "BACK" },
       },
     },
     others = {
@@ -1553,7 +1553,7 @@ P:NPC {
       choices = {
         { text = "A hunt without thanks is just killing.", next = "BACK", reply = "Now you speak like a troll of de old ways.", fx = { align = { light = 1 } } },
         { text = "A kill is a kill. The spirits can't complain.", next = "BACK", reply = "Dey can, mon, and dey do, and it is always de next hunter who hears it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Se'Jib.", next = "BACK" },
+        { text = "Let me ask you about something else, Se'Jib.", next = "BACK" },
       },
     },
     x7_tools = {
@@ -1571,7 +1571,7 @@ P:NPC {
       lines = { { id = "x7_tools2_l", text = "Dat is it exactly, de beast holds itself together for you, and de leather remembers what it was. Bone breaks, yes, so Se'Jib makes a new needle for every hide, and keeps de old ones in a bag for luck." } },
       choices = {
         { text = "A bag of needles for luck. I like that.", next = "BACK", reply = "Se'Jib has three bags now. Luck be heavy, mon." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     w8_paint = {
@@ -1580,7 +1580,7 @@ P:NPC {
         { text = "Does the paint make the armor stronger?", next = "w8_paint2" },
         { text = "It sounds like superstition to me.", next = "w8_paint2" },
         { text = "My grandmother painted her hides that way on the Echo Isles.", next = "w8_paint2", when = { race = "Troll" } },
-        { text = "Something else, Se'Jib.", next = "BACK" },
+        { text = "Let me take this another way, Se'Jib.", next = "BACK" },
       },
     },
     w8_paint2 = {
@@ -1716,7 +1716,7 @@ P:NPC {
       lines = { { id = "x7_fire2_l", text = "Because he's cheap, pal, and nobody else will do it! The Baron says a festival without a little fire ain't a festival, and the insurance on this town's already so high it can't get any higher, so it's basically free." } },
       choices = {
         { text = "Goblin logic at its finest.", next = "BACK", reply = "Thanks, pal! I'm gonna tell the Baron you said that." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     x7_night = {
@@ -1871,7 +1871,7 @@ P:NPC {
       choices = {
         { text = "That's sad, really.", next = "w8_gh2" },
         { text = "Can't you go and haunt somewhere quieter?", next = "w8_gh2" },
-        { text = "Something else, Gremnik.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gremnik.", next = "BACK" },
       },
     },
     w8_gh2 = {
@@ -2021,7 +2021,7 @@ P:NPC {
         { text = "How do you get the faire to work with you?", next = "w8_tok2" },
         { text = "Overpriced trinkets for tired heroes.", next = "w8_tok2" },
         { text = "A rogue appreciates a trinket that fits in a pocket.", next = "w8_tok2", when = { class = "ROGUE" } },
-        { text = "Something else, Landro.", next = "BACK" },
+        { text = "Can we turn to something else, Landro?", next = "BACK" },
       },
     },
     w8_tok2 = {
@@ -2321,7 +2321,7 @@ P:NPC {
         { text = "Did the ship catch fire?", next = "w8_buy2" },
         { text = "Fireworks on a wooden ship sounds insane.", next = "w8_buy2" },
         { text = "A gnome would add a timer to that rocket.", next = "w8_buy2", when = { race = "Gnome" } },
-        { text = "Something else, Ziggle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ziggle.", next = "BACK" },
       },
     },
     w8_buy2 = {

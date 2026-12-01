@@ -49,19 +49,19 @@ P:NPC {
     },
     op_worgen_1 = {
       lines = { { id = "op_worgen_r1", text = "That's the sober answer, and it's kept a lot of watchers alive. Have a drink anyway; you'll need one if you ever hear them up close." } },
-      choices = { { text = "Something else, Smitts.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Smitts.", next = "BACK" } },
     },
     op_worgen_2 = {
       lines = { { id = "op_worgen_r2", text = "That's what the drunk ones say, and I've always liked the drunk ones better. If anybody ever finds a cure, I'll pour for them free until the barrel's dry." } },
-      choices = { { text = "Something else, Smitts.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Smitts.", next = "BACK" } },
     },
     op_worgen_3 = {
       lines = { { id = "op_worgen_r3", text = "Behind a wall and a stout door, and a lamp in the window. You'd make a fine Darkshire citizen; you've already got the habits." } },
-      choices = { { text = "Something else, Smitts.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Smitts.", next = "BACK" } },
     },
     op_worgen_4 = {
       lines = { { id = "op_worgen_r4", text = "Was it, now? Then you're the first to stand at my bar and own a piece of it. Sit down; that one's worth a whole evening, and I'll not charge you for the listening." } },
-      choices = { { text = "Something else, Smitts.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Smitts?", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Then I'll patrol with them, and keep your list short.", next = "BACK", reply = "Then I'll raise a cup tonight and drink to an empty list. That'd be a sight worth seeing in this tavern.", fx = { align = { light = 1 } } },
         { text = "I drink to forget, Smitts. Not to remember.", next = "BACK", reply = "You're in the wrong town for that, friend. Duskwood remembers whether you want it to or not.", fx = { align = { light = -1 } } },
-        { text = "Something else, Smitts.", next = "BACK" },
+        { text = "I had something else on my mind, Smitts.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "I'll tell only what's true. The town's frightened enough.", next = "BACK", reply = "Then you're the rarest thing that's ever sat at my bar, a hunter who doesn't stretch the tale. The regulars will be disappointed.", fx = { align = { honor = 1 } } },
         { text = "A good tale's worth a drink, true or not.", next = "BACK", reply = "Ha, you'll fit in at my bar, then, and I'll start the bidding. Just don't tell them the spider was any bigger than a horse.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Smitts.", next = "BACK" },
+        { text = "Let's speak of something else, Smitts.", next = "BACK" },
       },
     },
     xmage = {
@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "Then I'll find you the truth and face whoever it names.", next = "BACK", reply = "Do that, and I'll know whether I've been right all these years or just stubborn. Either way, I'll owe you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some truths are better left buried, Smitts.", next = "BACK", reply = "Maybe, but they've been buried long enough and I still don't sleep. I'd rather know, whatever it costs me.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Smitts.", next = "BACK" },
+        { text = "Can we turn to something else, Smitts?", next = "BACK" },
       },
     },
     xdruid = {

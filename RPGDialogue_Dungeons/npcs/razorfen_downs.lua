@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "A small hope, but a real one.", next = "BACK" },
-        { text = "Something else, Belnistrasz.", next = "BACK" },
+        { text = "I'd like to talk about something else, Belnistrasz.", next = "BACK" },
       },
     },
     w8_watch = {
@@ -201,7 +201,7 @@ P:NPC {
         { text = "That's a cook's victory, either way.", next = "w8_meal2" },
         { text = "Shark-fin soup? What's the secret?", next = "w8_meal2" },
         { text = "I cook too. I'd love that recipe.", next = "w8_meal2", when = { profession = "Cooking" } },
-        { text = "Something else, Henry.", next = "BACK" },
+        { text = "Can we turn to something else, Henry?", next = "BACK" },
       },
     },
     w8_meal2 = {

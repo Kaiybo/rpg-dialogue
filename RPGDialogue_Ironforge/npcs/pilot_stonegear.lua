@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "And now the Brigade guards Dun Morogh against troggs.", next = "sw_brigade_now" },
-        { text = "Something else, Stone.", next = "BACK", fx = { learn = { "second_war" } } },
+        { text = "Let me take this another way, Stone.", next = "BACK", fx = { learn = { "second_war" } } },
       },
     },
     sw_brigade_now = {
@@ -153,7 +153,7 @@ P:NPC {
       },
       choices = {
         { text = "Quiet work keeps people alive.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Stone.", next = "BACK" },
+        { text = "Let me take this another way, Stone.", next = "BACK" },
       },
     },
   },

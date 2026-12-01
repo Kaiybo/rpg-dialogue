@@ -566,7 +566,7 @@ P:NPC {
       lines = { { id = "x7_dye2_l", text = "Not a chance. I sewed a red lining into Samsa's cloak once, out of sheer boredom, and he wore it inside out for a month so nobody would see. It's still the best stitching I've done in this town." } },
       choices = {
         { text = "A secret lining. I like that.", next = "BACK", reply = "So does Samsa, though he'd never admit it under the Dark Lady's banner." },
-        { text = "Something else, Daryl.", next = "BACK" },
+        { text = "Can we turn to something else, Daryl?", next = "BACK" },
       },
     },
     x7_need = {
@@ -585,7 +585,7 @@ P:NPC {
       choices = {
         { text = "Let them wear what they like. They earned it.", next = "BACK", reply = "Perhaps. I'll still not cut a sleeve to show an elbow.", fx = { align = { order = -1 } } },
         { text = "Dignity matters, even in death.", next = "BACK", reply = "That's the word I'd use, if I were less tired of using it.", fx = { align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w3_finest = {
@@ -743,7 +743,7 @@ P:NPC {
       lines = { { id = "x7_taste2_l", text = "Bitter is the one thing I can taste, as it happens. But a cook is someone who feeds people, not someone who eats, and I've the orcs and the sellswords to feed, so I'm a cook still, whatever the grave says." } },
       choices = {
         { text = "That's a good way to see it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Derak.", next = "BACK" },
+        { text = "Let's speak of something else, Derak.", next = "BACK" },
       },
     },
     x7_south = {
@@ -761,7 +761,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe she remembers you kindly.", next = "BACK", reply = "Maybe. The dead are allowed one comforting lie, I think." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     w3_wolves = {
@@ -922,7 +922,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },
-        { text = "Something else, Aranae.", next = "BACK" },
+        { text = "Can we turn to something else, Aranae?", next = "BACK" },
       },
     },
     d2_danger = {
@@ -1089,7 +1089,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
-        { text = "Something else, Fahrad.", next = "BACK" },
+        { text = "I had something else on my mind, Fahrad.", next = "BACK" },
       },
     },
     d2_find = {
@@ -1935,7 +1935,7 @@ P:NPC {
       lines = { { id = "x7_snow2_l", text = "Every year. The Syndicate send someone in the thaw, as if I wouldn't think of it, and I spend those weeks on the ridge above the path instead of beside it. Last spring's man walked right under me, eating an apple." } },
       choices = {
         { text = "What did you do?", next = "BACK", reply = "Let him finish the apple. Then I asked him to turn round, and he did." },
-        { text = "Something else, Wolfe.", next = "BACK" },
+        { text = "Let's speak of something else, Wolfe.", next = "BACK" },
       },
     },
     x7_ogre = {
@@ -1950,7 +1950,7 @@ P:NPC {
       lines = { { id = "x7_ogre2_l", text = "They turn them. An ogre walks into a thorn wall, walks along it, walks into another, and goes home in a temper, convinced the hill moved. The Syndicate are worse, because they know the hill doesn't move, and that's when they come to me." } },
       choices = {
         { text = "So the hedges for brutes, and you for clever men.", next = "BACK", reply = "That's the arrangement. Simone has the easier half, and she'd tell you otherwise." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     w3_long = {
@@ -2009,7 +2009,7 @@ P:NPC {
       choices = {
         { text = "You make it sound like housekeeping.", next = "BACK", reply = "That's all it is. A tidy approach is a safe house.", fx = { trait = { witty = 1 } } },
         { text = "A warning would be more honourable.", next = "BACK", reply = "It would. It would also tell the next ones where I stand." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     wolf = {
@@ -2037,7 +2037,7 @@ P:NPC {
       lines = { { id = "house2_1", text = "Simone Cantrell planted every hedge on this hill, and she didn't plant them to be pretty. There are three ways through to the door and eleven that only seem to be. I've walked this ground for years and I still follow her markers after dark." } },
       choices = {
         { text = "I'll keep to the path, then.", next = "BACK", reply = "Do. I'd sooner not have to come and cut you out of a bramble." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     syndicate = {
@@ -2182,7 +2182,7 @@ P:NPC {
       choices = {
         { text = "A quiet friendship is still a friendship.", next = "BACK", reply = "It is the only sort I have ever kept.", fx = { affinity = 1 } },
         { text = "Silence can be its own kind of lie.", next = "BACK", reply = "It can. I try to keep mine to the honest sort." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     quel = {
@@ -2212,7 +2212,7 @@ P:NPC {
       lines = { { id = "work2_1", text = "I have not been. If I were, the house would say it had never heard my name, and that is correct and I agreed to it. Carlo Aurelius would be sent for me, or to finish what I had begun, and I should not know which until he arrived." } },
       choices = {
         { text = "You speak of it calmly.", next = "BACK", reply = "It is the arrangement. One does not resent the terms one signed." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     board = {
@@ -2354,7 +2354,7 @@ P:NPC {
       choices = {
         { text = "Aye. The maker isn't the murderer.", next = "BACK", reply = "That's my thinkin' exactly. Have a seat, ye're good company.", fx = { align = { honor = -1 } } },
         { text = "No. You know full well what it's for.", next = "BACK", reply = "I do, aye. I'll no' pretend otherwise, and I'll no' lose sleep either.", fx = { align = { honor = 1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     brew = {
@@ -2382,7 +2382,7 @@ P:NPC {
       lines = { { id = "zan2_1", text = "Like brothers, which is to say we argue daily. He built me a wee copper still that's the best I've ever had, and I brew him somethin' for his headaches. My own brother Dirk's in the same trade as me, and I see less of him than I do of the gnome." } },
       choices = {
         { text = "A good neighbour is worth a brother.", next = "BACK", reply = "Aye, and he's less likely to borrow money." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     cooper = {
@@ -2468,7 +2468,7 @@ P:NPC {
       },
       choices = {
         { text = "Sensible man.", next = "BACK" },
-        { text = "Something else, Zan.", next = "BACK" },
+        { text = "Can we turn to something else, Zan?", next = "BACK" },
       },
     },
     d2_eng = {
@@ -2518,7 +2518,7 @@ P:NPC {
       choices = {
         { text = "It can't. Knowledge belongs to whoever can use it.", next = "BACK", reply = "Exactly, exactly! You may have the good stool.", fx = { align = { order = -1 } } },
         { text = "It can. You choose who gets unseen.", next = "BACK", reply = "Hm. That's Lord Ravenholdt's position too, which is why he keeps the list and I don't.", fx = { align = { order = 1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     locks = {
@@ -2546,7 +2546,7 @@ P:NPC {
       lines = { { id = "gnome2_1", text = "I miss the lifts. And the noise, a whole city humming at once. I was already here when it fell. I heard about the gas a month late, from a pedlar, and I built nothing for a week. Then I built a ventilator, a very good one, far too late for anybody." } },
       choices = {
         { text = "I'm sorry, Zan.", next = "BACK", reply = "Thank you. It's on the top shelf. I oil it. I don't know why." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     try = {
@@ -2613,7 +2613,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll burn some of it out myself.", next = "BACK", reply = "Do it cleanly. My masters would want it done cleanly.", fx = { affinity = 1 } },
-        { text = "Something else, blademaster.", next = "BACK" },
+        { text = "Let me take this another way, blademaster.", next = "BACK" },
       },
     },
     x7_why = {
@@ -2686,7 +2686,7 @@ P:NPC {
       choices = {
         { text = "That is hard teaching, and good.", next = "BACK", reply = "It is the only kind that is still there on the worst day.", fx = { affinity = 1 } },
         { text = "Drill makes soldiers dull.", next = "BACK", reply = "Dull, and alive. I have met the other kind, briefly." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     orc = {
@@ -2716,7 +2716,7 @@ P:NPC {
       lines = { { id = "horde_1", text = "I have thought of it. The Warchief is building something worthy there, they say, and I hear he was himself raised in a human's keep not far from here. But a young Horde wants young teachers, without my years in the pens on them. I would only remind them." } },
       choices = {
         { text = "The young should be reminded.", next = "horde2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     horde2 = {
@@ -2787,7 +2787,7 @@ P:NPC {
       choices = {
         { text = "Mercy makes better enemies into friends.", next = "BACK", reply = "Mercy makes them curious. Curiosity is the beginning of every good recruit.", fx = { align = { light = 1 } } },
         { text = "You should have killed them all.", next = "BACK", reply = "And spend my leisure digging? No, I think not.", fx = { align = { light = -1 } } },
-        { text = "Something else, Carlo.", next = "BACK" },
+        { text = "I'd like to talk about something else, Carlo.", next = "BACK" },
       },
     },
     x7_poison = {
@@ -2805,7 +2805,7 @@ P:NPC {
       lines = { { id = "x7_poison2_l", text = "Most of my work is getting in and out without a quarrel, and a sleeping guard tells no tales and bears no grudge. Fahrad keeps the house's poisons under lock, and he weighs every vial when it comes back, which tells you a great deal about Fahrad." } },
       choices = {
         { text = "It tells me he trusts no one.", next = "BACK", reply = "It tells you he is still alive, which in this house amounts to the same thing." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     w3_leisure = {
@@ -2862,7 +2862,7 @@ P:NPC {
       choices = {
         { text = "The truth. You kill for money, and you know it.", next = "BACK", reply = "I do. It is refreshing to hear it without the gasp.", fx = { align = { honor = 1 } } },
         { text = "Yours will serve. A clean end is a mercy.", next = "BACK", reply = "Then we understand each other, and I shall sleep exactly as well as before.", fx = { align = { honor = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     rules = {
@@ -2890,7 +2890,7 @@ P:NPC {
       lines = { { id = "house2_1", text = "I would sooner cross Fahrad than her hedges. She has laid this whole hillside out like a sentence with only one meaning. I walked into a dead end of hers my first month and stood there till dawn, rather than admit it by calling out." } },
       choices = {
         { text = "Did she ever find out?", next = "BACK", reply = "She brought me breakfast. She had known since midnight." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     two = {
@@ -2961,7 +2961,7 @@ P:NPC {
       lines = { { id = "x7_alterac2_l", text = "Once, at night, to see what grows in a ruin. The gardens of the old palace still put out roses, untended for years, and I took a cutting; it grows by Ravenholdt's east gate now, and it has thorns enough to please me." } },
       choices = {
         { text = "A traitor king's rose guarding a house of thieves.", next = "BACK", reply = "I thought so too. The plants do not care for our histories, and I find that restful." },
-        { text = "Something else, Simone.", next = "BACK" },
+        { text = "Let me ask you about something else, Simone.", next = "BACK" },
       },
     },
     x7_help = {
@@ -2976,7 +2976,7 @@ P:NPC {
       lines = { { id = "x7_help2_l", text = "He knows it very well; it is why he sends them. A sentry who has weeded a terrace on his knees knows every stone on it, and will see at once when one has moved." } },
       choices = {
         { text = "A clever arrangement for both of you.", next = "BACK", reply = "Kang and I agree on very little, but we agree on stones." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     w3_lord = {
@@ -3032,7 +3032,7 @@ P:NPC {
       choices = {
         { text = "A garden that teaches fear without blood.", next = "BACK", reply = "That is the design. I am glad it reads so clearly.", fx = { affinity = 1 } },
         { text = "Thorns alone won't stop the Syndicate.", next = "BACK", reply = "No. They are only the first sentence. The house finishes the thought." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     elf = {
@@ -3062,7 +3062,7 @@ P:NPC {
       lines = { { id = "plants2_1", text = "I sing to it. Do not smile. It is a homesick plant, and so am I, and each evening I tell it of Ashenvale until it forgets the frost. Lord Ravenholdt once asked what it was for. I told him it was the one thing in his garden that defends nothing." } },
       choices = {
         { text = "Every fortress needs one such thing.", next = "BACK", reply = "He said the same, in fewer words, and has never let it be cut." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     roots = {
@@ -3132,7 +3132,7 @@ P:NPC {
       lines = { { id = "x7_bake2_l", text = "They do, the dears, and one of them told me it's the only reason he hasn't run home to Stormwind. I don't know if he was joking. I've started baking two." } },
       choices = {
         { text = "Then you're holding the north post as much as they are.", next = "BACK", reply = "Oh, go on with you. But I'll tell Hemmit you said so.", fx = { affinity = 1 } },
-        { text = "Something else, Tamara.", next = "BACK" },
+        { text = "I had something else on my mind, Tamara.", next = "BACK" },
       },
     },
     x7_home = {
@@ -3204,7 +3204,7 @@ P:NPC {
       choices = {
         { text = "No. A town lives while its people stand.", next = "BACK", reply = "Then I'll stand, and bake, and tell Hemmit a stranger said so.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Yes. Go while the road south is open.", next = "BACK", reply = "You may be right. I'd want to hear it from the Magistrate before I believed it.", fx = { align = { order = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     north = {
@@ -3232,7 +3232,7 @@ P:NPC {
       lines = { { id = "fence_1", text = "Would you? Oh, bless you. It's only that Hemmit won't say he's frightened, and I won't say I am, and so neither of us looks at the fence. If you stood there a quarter hour, I could hang the washing and not keep turning round." } },
       choices = {
         { text = "Hang your washing. I've got the road.", next = "fence2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     fence2 = {
@@ -3343,7 +3343,7 @@ P:NPC {
       },
       choices = {
         { text = "A quiet kind of solidarity.", next = "BACK", reply = "Call it what you like. I call it minding my own business, which is the only business I've got." },
-        { text = "Something else, George.", next = "BACK" },
+        { text = "Can we turn to something else, George?", next = "BACK" },
       },
     },
     hello = {
@@ -3384,7 +3384,7 @@ P:NPC {
       choices = {
         { text = "It's fair. No one owes their death to a cause.", next = "BACK", reply = "That's my view. I'd shake your hand, but two fingers are loose.", fx = { align = { order = -1 } } },
         { text = "It isn't. The Forsaken stand together or fall.", next = "BACK", reply = "So Darthalia would say. She's welcome to walk out here and say it.", fx = { align = { order = 1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     wall = {
@@ -3412,7 +3412,7 @@ P:NPC {
       lines = { { id = "custom2_1", text = "So she does, and so would I, if a human ever wandered up here without drawing a sword first. Thread doesn't care who's sewing. I sold a spool to a dwarf once, at arm's length. Neither of us spoke. It was the most civil trade I've done all year." } },
       choices = {
         { text = "Trade is its own truce.", next = "BACK", reply = "It's the only one I've seen hold.", fx = { affinity = 1 } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     jeffcoat = {
@@ -3475,7 +3475,7 @@ P:NPC {
       lines = { { id = "x7_crows2_l", text = "Half of it, the thieving beggars. But they're the only things in this valley that still come to me of their own accord, so I've taken to leaving a corner of the barley for them and calling it rent." } },
       choices = {
         { text = "A fair rent for the company.", next = "BACK", reply = "That's how I see it. Lydon says they carry the plague, and I say so do I." },
-        { text = "Something else, Craig.", next = "BACK" },
+        { text = "Let me take this another way, Craig.", next = "BACK" },
       },
     },
     x7_grow = {
@@ -3548,7 +3548,7 @@ P:NPC {
       lines = { { id = "farm2_1", text = "That's as may be. Innkeeper Shay takes the black barley for his brew, and he says the orcs can't tell the difference after the second mug. And I got three apples off the old tree last autumn. Small, and grey at the core. But they were apples." } },
       choices = {
         { text = "Three apples is a harvest.", next = "BACK", reply = "It is. I put one on my own grave. Seemed only right.", fx = { affinity = 1 } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     soil = {
@@ -3579,7 +3579,7 @@ P:NPC {
       choices = {
         { text = "The ground is grieving. Give it time.", next = "feel2" },
         { text = "It's poisoned, but not dead. Deep down it lives.", next = "feel2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     feel2 = {
@@ -3652,7 +3652,7 @@ P:NPC {
       lines = { { id = "x7_bell2_l", text = "Nothing kind. Darthalia had the rope tied up the next morning, and it's been tied ever since. I think I rang it so that someone would know I'd come back, and the only ones who came were dead too." } },
       choices = {
         { text = "Someone knew. That's something.", next = "BACK", reply = "I suppose it is. More than the living have managed, at any rate." },
-        { text = "Something else, Shara.", next = "BACK" },
+        { text = "Let me ask you about something else, Shara.", next = "BACK" },
       },
     },
     x7_hears = {
@@ -3726,7 +3726,7 @@ P:NPC {
       lines = { { id = "strahn2_1", text = "That is what I can't let rest. Strahnbrad was a market town. It had no mine and no vault. But it was old, older than Alterac's kings, and men who've lost a kingdom will dig up anything that might buy it back. I'd know what they hope to find before they find it." } },
       choices = {
         { text = "Why does it fall to you to care?", next = "strahn3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     strahn3 = {
@@ -3757,7 +3757,7 @@ P:NPC {
       lines = { { id = "syndicate_1", text = "The leavings of Alterac. Their lords betrayed the Alliance in the Second War and lost everything for it, and they've been thieving in these hills ever since, in orange masks. They hold Durnholde, and Strahnbrad, and the passes. They hate the living kingdoms more than they hate us." } },
       choices = {
         { text = "Enemies of our enemies, then.", next = "BACK", reply = "No. Only more enemies. They'd sell us to Stormwind for a pardon." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     altar = {
@@ -3829,7 +3829,7 @@ P:NPC {
       lines = { { id = "x7_sleep2_l", text = "Craig brings me a turnip now and then, which neither of us can taste, and we sit and watch the road together and don't talk. I count the carts out of habit, and I still feel cheated by every one that goes past free." } },
       choices = {
         { text = "Old habits keep you who you were.", next = "BACK", reply = "Or what's left of it. I'll take that and be glad." },
-        { text = "Something else, Hans.", next = "BACK" },
+        { text = "I'd like to talk about something else, Hans.", next = "BACK" },
       },
     },
     x7_list = {
@@ -3901,7 +3901,7 @@ P:NPC {
       choices = {
         { text = "Tell her nothing. Fear isn't a crime.", next = "BACK", reply = "Hm. My wife would have said the same. She's on the wrong side of the list to say it.", fx = { align = { light = 1 } } },
         { text = "Give her all nine. Debts should be paid.", next = "BACK", reply = "That's what the list is for. I only wanted to hear someone else say it first.", fx = { align = { light = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     toll = {
@@ -3929,7 +3929,7 @@ P:NPC {
       lines = { { id = "names_1", text = "Eager, aren't you? No. Not yet. A list like mine's worth more held than spent. But I'll give you one for nothing: the man who built the barricade is a sergeant now, and he drinks at Anderson's inn most nights. Ask who was a carter's boy in Tarren Mill." } },
       choices = {
         { text = "I'll ask.", next = "BACK", reply = "Do. Tell him Zandin's still keeping the gate." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     sideways = {
@@ -3999,7 +3999,7 @@ P:NPC {
       lines = { { id = "x7_beasts2_l", text = "It did, the first month. Now I use it: when the deer start going round something that isn't me, I know there's someone in the trees. The animals are the best sentries on this road, and they don't even know they're working for the Dark Lady." } },
       choices = {
         { text = "Clever use of a sad thing.", next = "BACK", reply = "That's most of unlife, if you ask me." },
-        { text = "Something else, Tara.", next = "BACK" },
+        { text = "Let me ask you about something else, Tara.", next = "BACK" },
       },
     },
     x7_bow = {
@@ -4017,7 +4017,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience over distance. I'll remember.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     w3_trap = {
@@ -4072,7 +4072,7 @@ P:NPC {
       lines = { { id = "road2_1", text = "Once, in the spring. They came up the riverbed in the rain, when there's no dust and the frogs are loud. Six of ours were dead before I'd turned my head. Deathguard Humbert told me it was no fault of mine. I've not stepped off this spot for longer than an hour since." } },
       choices = {
         { text = "That's a heavy watch to set yourself.", next = "road3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     road3 = {
@@ -4102,7 +4102,7 @@ P:NPC {
       lines = { { id = "before2_1", text = "I'd not loose the arrow myself. That's as far as I've got. If she came up that road with a torch, I'd call it out like any other. It's a hard thing, to keep a watch against people who once gave you tea." } },
       choices = {
         { text = "It should be hard.", next = "BACK", reply = "Yes. The day it's easy, I'll have become something else." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     wind = {

@@ -83,7 +83,7 @@ P:NPC {
     },
     quilboar = {
       lines = { { id = "qu_default", text = "Because they raid the roads and the tauren camps, and they'd raid this one too if we gave them half a chance. The tauren say the Bristleback are bolder than they used to be, and that something in Razorfen is egging them on." } },
-      choices = { { text = "Something else, Logmar.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Logmar.", next = "BACK" } },
     },
     draught = {
       lines = { { id = "dr_default", text = "A healing draught from the trolls at the Malaka'jin, at the foot of the Stonetalon Mountains, strong enough to get a broken grunt on his feet. The first runner we sent for it never came back, and the trolls say goblins did him in on the road." } },
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "gu2_default", text = "Three hundred and forty, from the last ridge to the hut where he fell. I walked it twice, coming out, with a grunt on each shoulder. I could walk it now with my eyes shut, and most nights I do, lying on my back." } },
       choices = {
         { text = "Why haven't you gone back yourself?", next = "guilt3" },
-        { text = "Something else, Logmar.", next = "BACK" },
+        { text = "Let's speak of something else, Logmar.", next = "BACK" },
       },
     },
     guilt3 = {
@@ -217,7 +217,7 @@ P:NPC {
     },
     pendant = {
       lines = { { id = "pe_default", text = "She did, and I wore it under my armour where nobody could see it, so the quilboar never found it; they only took what shone. It's dirty now, caked in Barrens mud, but it's the only thing I've got left that's hers." } },
-      choices = { { text = "Something else, Dogran.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Dogran.", next = "BACK" } },
     },
     raid = {
       lines = { { id = "ra_default", text = "I led the raid, and I counted wrong, and that's all of it. Logmar wanted to wait for more grunts and I told him we didn't need them, so this leg is my own doing." } },
@@ -241,7 +241,7 @@ P:NPC {
       lines = { { id = "ch2_default", text = "There's a Bristleback chieftain who walks through here at dusk to look at me. He's the one who put the spear in my leg. If I can get as far as him with a blade in my good hand, that's an ending an orc can be buried under." } },
       choices = {
         { text = "And what does Zankaja get out of that ending?", next = "choice3" },
-        { text = "Something else, Dogran.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dogran.", next = "BACK" },
       },
     },
     choice3 = {
@@ -374,7 +374,7 @@ P:NPC {
     },
     alone = {
       lines = { { id = "al_default", text = "Because the bones in those hills are my grandmothers', and somebody has to stand near them while they're being dug up. Thunder Bluff sends its sympathy, and sympathy has never stopped a single drill." } },
-      choices = { { text = "Something else, Gann.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Gann.", next = "BACK" } },
     },
     talks = {
       big = true,
@@ -410,7 +410,7 @@ P:NPC {
       lines = { { id = "kz2_default", text = "That they are old, older than tauren, he thinks, and that they might be the bones of the titans' servants. My grandmothers would laugh at that, if they could. He has no idea whose dead he is digging, and he would not care if he did." } },
       choices = {
         { text = "Would it change anything, if he knew?", next = "khaz3" },
-        { text = "Something else, Gann.", next = "BACK" },
+        { text = "I had something else on my mind, Gann.", next = "BACK" },
       },
     },
     khaz3 = {

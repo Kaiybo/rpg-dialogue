@@ -421,7 +421,7 @@ P:NPC {
       choices = {
         { text = "Is she still using it?", next = "w7_best2" },
         { text = "That's a lot of bragging for one gun.", next = "w7_best3" },
-        { text = "Something else, Torq.", next = "BACK" },
+        { text = "Let me ask you about something else, Torq.", next = "BACK" },
       },
     },
     w7_best2 = {

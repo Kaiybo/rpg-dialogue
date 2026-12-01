@@ -131,7 +131,7 @@ P:NPC {
       lines = { { id = "gt2_default", text = "From the rocks to the south and west, and the druids say something has stirred them, the same thing that stirs the hives. I don't know about that. I know that a giant who walks out of a cliff has no business walking, and that the earth is unhappy when it does." } },
       choices = {
         { text = "I'm a warrior. I'll take the blows so others don't.", next = "BACK", reply = "Then come back to me after, and I'll unfold you. That's a promise from one stubborn soul to another.", when = { class = "WARRIOR" } },
-        { text = "Something else, Vargus.", next = "BACK" },
+        { text = "Let me ask you about something else, Vargus.", next = "BACK" },
       },
     },
   },

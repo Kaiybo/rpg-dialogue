@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "lv2_default", text = "A low sound under everything, like a kettle that never boils. The druids say it's the silithid talking to each other, and some of the soldiers say it's something bigger. I try not to think about it, and I make lists instead, of everything the goblin hasn't brought me." } },
       choices = {
         { text = "I'm a night elf. Elune will keep the hum at bay.", next = "BACK", reply = "Oh, I hope so. I light a candle to her every night, just in case.", when = { race = "NightElf" } },
-        { text = "Something else, Mishta.", next = "BACK" },
+        { text = "Let me ask you about something else, Mishta.", next = "BACK" },
       },
     },
   },

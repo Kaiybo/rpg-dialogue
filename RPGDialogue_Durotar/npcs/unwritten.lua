@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "So it worked out in the end?", next = "w2odd2" },
         { text = "Someone in Orgrimmar has a sense of humour.", next = "w2odd2" },
-        { text = "Something else, Yelnagi.", next = "BACK" },
+        { text = "Let's speak of something else, Yelnagi.", next = "BACK" },
       },
     },
     w2odd2 = {
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Tar from the internment camp at Durnholde, where the humans had me caulking their barges for nine years. It never washed off, so now I call it a badge." } },
       choices = {
         { text = "Do you hate the humans for it?", next = "hate" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     hate = {
@@ -644,7 +644,7 @@ P:NPC {
       choices = {
         { text = "Do the tauren still do that?", next = "w2youth2" },
         { text = "It must have been beautiful.", next = "w2youth2" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Let me take this another way, elder.", next = "BACK" },
       },
     },
     w2youth2 = {
@@ -680,7 +680,7 @@ P:NPC {
       choices = {
         { text = "Then perhaps I'll make the journey.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
         { text = "Have you made the journey to Moonglade yourself?", next = "er_elders3" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Can we turn to something else, elder?", next = "BACK" },
       },
     },
     er_elders3 = {
@@ -712,7 +712,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It is the turning of the year, when the old moon gives way to the new. We remember Elune's Omen, who drove the dark from the world long ago, and we honour the elders who carry the memory of those who walked before us." } },
       choices = {
         { text = "And the ancestors themselves?", next = "ancestors" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Can we turn to something else, elder?", next = "BACK" },
       },
     },
     ancestors = {
@@ -777,7 +777,7 @@ P:NPC {
       choices = {
         { text = "What did you tell her after?", next = "w2surprise2" },
         { text = "Then you misjudged her.", next = "w2surprise2" },
-        { text = "Something else, Holgar.", next = "BACK" },
+        { text = "Let's speak of something else, Holgar.", next = "BACK" },
       },
     },
     w2surprise2 = {
@@ -813,7 +813,7 @@ P:NPC {
       choices = {
         { text = "Then I'll face mine.", next = "BACK" },
         { text = "What were you most afraid of, Holgar?", next = "hs_afraid3" },
-        { text = "Something else, Holgar.", next = "BACK" },
+        { text = "Can we turn to something else, Holgar?", next = "BACK" },
       },
     },
     hs_afraid3 = {
@@ -907,7 +907,7 @@ P:NPC {
       choices = {
         { text = "Did she like it?", next = "w2finest2" },
         { text = "No thanks at all?", next = "w2finest2" },
-        { text = "Something else, blood guard.", next = "BACK" },
+        { text = "Let me ask you about something else, blood guard.", next = "BACK" },
       },
     },
     w2finest2 = {
@@ -929,7 +929,7 @@ P:NPC {
       lines = { { id = "hw_hall2_l", text = "De banners of de Horde's champions, mon, de ones who reached de highest ranks in de fields. Only dey can walk in here and be served, so de rest of you look in from de door and dream about it." } },
       choices = {
         { text = "Then I'll earn my way inside.", next = "BACK" },
-        { text = "Something else, blood guard.", next = "BACK" },
+        { text = "I'd like to talk about something else, blood guard.", next = "BACK" },
       },
     },
     hw_others = {
@@ -1049,7 +1049,7 @@ P:NPC {
       choices = {
         { text = "Do you ever sit down?", next = "w2rations2" },
         { text = "Eating scraps seems beneath you.", next = "w2rations2" },
-        { text = "Something else, Manslayer.", next = "BACK" },
+        { text = "I had something else on my mind, Manslayer.", next = "BACK" },
       },
     },
     w2rations2 = {
@@ -1231,7 +1231,7 @@ P:NPC {
       choices = {
         { text = "Do you miss Draenor?", next = "w2memory2" },
         { text = "Rain is rare in Durotar.", next = "w2memory2" },
-        { text = "Something else, ancestor.", next = "BACK" },
+        { text = "I have another question for you, ancestor.", next = "BACK" },
       },
     },
     w2memory2 = {

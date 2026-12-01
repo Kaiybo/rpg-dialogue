@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "Right. A smith should keep his forge clean.", next = "BACK", reply = "It should, and I'll keep mine that way. Find another smith for the marks.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're superstitious, Argus. A mark is only as dangerous as its owner.", next = "BACK", reply = "Superstitious, am I? Maybe so, but I sleep fine at night, and they can cut their own marks.", fx = { align = { light = -1 } } },
-        { text = "Something else, Argus.", next = "BACK" },
+        { text = "I have another question for you, Argus.", next = "BACK" },
       },
     },
     xdruid = {
@@ -87,7 +87,7 @@ P:NPC {
       choices = {
         { text = "I'll bring it after every fight, and pay for the care.", next = "BACK", reply = "Good. Do that, and that blade will outlive most of the men who swing one.", fx = { align = { order = 1 } } },
         { text = "Steel's for using. I'll buy another when this one breaks.", next = "BACK", reply = "Then you'll be buying a lot of steel, friend. I'll be glad of the custom.", fx = { align = { order = -1 } } },
-        { text = "Something else, Argus.", next = "BACK" },
+        { text = "I have another question for you, Argus.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -126,7 +126,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand in front, and bring you the dents after.", next = "BACK", reply = "That's what I like to hear. Bring me every dent, and I'll tell you which one nearly killed you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll stand where it's safest. Plate is for surviving, not for show.", next = "BACK", reply = "That's honest, at least, and I'll make you plate that keeps you alive. Where you stand is your business.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Argus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Argus.", next = "BACK" },
       },
     },
     hello = {

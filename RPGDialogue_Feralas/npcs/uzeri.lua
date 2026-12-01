@@ -74,7 +74,7 @@ P:NPC {
       choices = {
         { text = "So you caught the monkey's spirit?", next = "w7_jar2" },
         { text = "That seems petty.", next = "w7_jar3" },
-        { text = "Something else, witch doctor.", next = "BACK" },
+        { text = "I'd like to talk about something else, witch doctor.", next = "BACK" },
       },
     },
     w7_jar2 = {
@@ -111,7 +111,7 @@ P:NPC {
     },
     muisek_weapon = {
       lines = { { id = "mw_default", text = "Into a weapon, yes, with da right logs and stones and sinew to hold it. A blade with a hippogryph's loyalty, or a staff with a mountain giant's patience, dat's worth a few trips into da hills." } },
-      choices = { { text = "Something else, Uzer'i.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Uzer'i.", next = "BACK" } },
     },
     head = {
       lines = { { id = "hd_default", text = "A head, mon, from some poor dwarf I came across in da forest. He was lost, and now he's found, and Neeru was very pleased with him." } },

@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Then I'll wear it openly, Agustus, and without shame.", next = "BACK", reply = "Good for you, friend. There's no shame in steel, only in going without it when you need it.", fx = { align = { honor = 1 } } },
         { text = "Discreetly, Agustus. Nobody needs to know.", next = "BACK", reply = "Discreet it is, then. I'll fit it under your robes, and nobody will know but you and the Light.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Agustus.", next = "BACK" },
+        { text = "Let's speak of something else, Agustus.", next = "BACK" },
       },
     },
     xdruid = {
@@ -230,7 +230,7 @@ P:NPC {
       choices = {
         { text = "I'll take your blessing, Theresa, and keep it.", next = "BACK", reply = "Good. It's yours to keep, dear, whatever you do with it.", fx = { align = { light = 1 } } },
         { text = "Bless someone who needs it more, Theresa.", next = "BACK", reply = "Everyone needs it, dear, you more than you'd admit. I'll say a quiet one anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, Theresa.", next = "BACK" },
+        { text = "Let's speak of something else, Theresa.", next = "BACK" },
       },
     },
     xdruid = {
@@ -403,7 +403,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my tricks away from your beasts.", next = "BACK", reply = "Thank ye kindly. The cat'll thank ye too, in her way, which is not tae bite ye.", fx = { align = { honor = 1 } } },
         { text = "It was a good joke, though.", next = "BACK", reply = "It was nae a joke tae the cat, an' it's nae a joke tae me. Out o' my stable.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jenova.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jenova.", next = "BACK" },
       },
     },
     xdruid = {
@@ -579,7 +579,7 @@ P:NPC {
       choices = {
         { text = "Lilliam's right. Keep to your accidental explosions.", next = "BACK", reply = "Lilliam's always right, which is very annoying. Accidental explosions it is.", fx = { align = { order = 1 } } },
         { text = "Measure it, Billibub. Notes are cheap.", next = "BACK", reply = "That's what I said! Lilliam said the notes would be the first thing to burn. She's probably right.", fx = { align = { order = -1 } } },
-        { text = "Something else, Billibub.", next = "BACK" },
+        { text = "I have another question for you, Billibub.", next = "BACK" },
       },
     },
     xdruid = {

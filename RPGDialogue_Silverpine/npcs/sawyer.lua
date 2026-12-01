@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest of you, for a bowyer.", next = "BACK", reply = "I'd rather lose a sale than lose a customer, and the dead ones don't come back to complain." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     d2_buyers = {

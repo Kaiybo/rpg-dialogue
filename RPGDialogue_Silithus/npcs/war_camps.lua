@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "mr2_default", text = "Once a month, by way of Gadgetzan, at goblin prices, and it's warm as bathwater by the time it gets here. The lads drink it anyway and sing about Ironforge, and for an evening they forget the bugs. That's worth every copper the goblins charge." } },
       choices = {
         { text = "I'm a dwarf. I'll bring a barrel next time.", next = "morale3", when = { race = "Dwarf" } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
     },
     morale3 = {
@@ -592,7 +592,7 @@ P:NPC {
       lines = { { id = "rc2_default", text = "No, but it puts the crystals in the grunts' hands and keeps them walking when the heat says stop. That's what a general is for. The weight's mine, and I carry it, and the grunts carry the rest." } },
       choices = {
         { text = "I'm Horde. I'll carry my share.", next = "BACK", reply = "Then stop talking to me and carry it. Lok'tar.", when = { faction = "Horde" } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "Let me take this another way, General.", next = "BACK" },
       },
     },
   },

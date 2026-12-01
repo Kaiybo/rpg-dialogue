@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "I'll scout for Stonard, Commander. Send me out.", next = "BACK", reply = "Good. Report everything, and I'll see Stonard remembers your name.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I scout for myself first. Stonard gets what's left.", next = "BACK", reply = "What's left, then, and I'll take it gratefully. Just make sure there's something left.", fx = { align = { order = -1 } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Commander.", next = "BACK" },
       },
     },
     xmage = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Stonard's stood here since the old wars, hasn't it?", next = "hu_stance" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     hu_stance = {
@@ -391,7 +391,7 @@ P:NPC {
       lines = {
         { id = "xtw_default", text = "Ask Fel'zerul, because he's read more of their history than I'd care to. All I know is the Gurubashi threw them out for being too bloody, and when a troll empire calls you too bloody, you've earned the title." },
       },
-      choices = { { text = "Something else, Commander.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else, Commander.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_scourge = {
       lines = {
@@ -617,7 +617,7 @@ P:NPC {
       choices = {
         { text = "Then leave the door shut. Some things should sleep.", next = "BACK", reply = "Wise. I've heard what the green dragons do to anyone who rattles that door, and I'd rather not find out.", fx = { align = { order = 1 } } },
         { text = "Break the lock. Better to know what's there.", next = "BACK", reply = "Better to know, perhaps, until you know. I'll not stop you, but I'll not follow you either.", fx = { align = { order = -1 } } },
-        { text = "Something else, Fel'zerul.", next = "BACK" },
+        { text = "Let me take this another way, Fel'zerul.", next = "BACK" },
       },
     },
     xrogue = {
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "That's how warlocks always start.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Fair enough. I have another question.", next = "BACK", fx = { affinity = 1 } },
       },
     },
 
@@ -882,7 +882,7 @@ P:NPC {
       choices = {
         { text = "Do it Neeka's way. She knows the trade.", next = "BACK", reply = "Her way, then. She's usually right, and she knows it.", fx = { align = { order = 1 } } },
         { text = "Ignore Neeka. Run your own way, Helgrum.", next = "BACK", reply = "My own way? That's what I've been doing, and it gets me chased. But thank you anyway.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Helgrum.", next = "BACK" },
+        { text = "Can we turn to something else, Helgrum?", next = "BACK" },
       },
     },
     xmage = {
@@ -1104,7 +1104,7 @@ P:NPC {
       choices = {
         { text = "He'll know, Bengor. I'll make sure of it.", next = "BACK", reply = "Thank you. Let him know, and let them both know Bengor still remembers.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll fetch the orders. Revenge won't heal you.", next = "BACK", reply = "No, it won't, and I know it. But the orders will, a little.", fx = { align = { light = 1 } } },
-        { text = "Something else, Bengor.", next = "BACK" },
+        { text = "I have another question for you, Bengor.", next = "BACK" },
       },
     },
     hello = {
@@ -1302,7 +1302,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help where I can and leave the rest.", next = "BACK", reply = "That's all I ask, and more than most give. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The scouts aren't my problem, innkeeper.", next = "BACK", reply = "No, but they're mine. I'll feed them without you, then.", fx = { align = { light = -1 } } },
-        { text = "Something else, Karakul.", next = "BACK" },
+        { text = "Let's speak of something else, Karakul.", next = "BACK" },
       },
     },
     xlock = {
@@ -1327,7 +1327,7 @@ P:NPC {
       choices = {
         { text = "Revenge was the least he was owed.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "I hope he finds peace, not just revenge.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, Karakul.", next = "BACK" },
+        { text = "I have another question for you, Karakul.", next = "BACK" },
       },
     },
     hello = {

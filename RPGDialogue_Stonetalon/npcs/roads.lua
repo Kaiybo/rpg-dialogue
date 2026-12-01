@@ -35,7 +35,7 @@ P:NPC {
       choices = {
         { text = "I'll fight them fair, shredder and all.", next = "BACK", reply = "Fair, shredder and all? Pal, you're braver than my accountant, and he's very brave. Just bring back the blueprints in one piece.", fx = { align = { honor = 1 } } },
         { text = "I'll catch them on their lunch break, like you said.", next = "BACK", reply = "That's the spirit, pal, catch 'em with a sandwich in one hand. The blueprints are on their belts, so mind the mustard.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ziz.", next = "BACK" },
+        { text = "Can we turn to something else, Ziz?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt the spiders and leave the forest be.", next = "BACK", reply = "Fine by me, pal, just as long as they stop nesting under my hut. The forest can have whatever's left.", fx = { align = { honor = 1 } } },
         { text = "I'll drive the spiders into the Venture camp.", next = "BACK", reply = "Ha! Now that's what I call a business strategy, pal. Herd 'em right into the Venture camp and watch the operators run.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ziz.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ziz.", next = "BACK" },
       },
     },
     xapriest = {
@@ -133,7 +133,7 @@ P:NPC {
         { id = "crag_default", text = "Sure it is, pal, but nobody looks for a goblin right under their own noses, and the rent's free. Besides, the view of the burning forest is very inspiring, for an engineer." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     gnome = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "I'll fight them openly and give no quarter.", next = "BACK", reply = "Good, for fire gives none either. Strike like a breaking wave, and do not stop until there is only steam.", fx = { align = { honor = 1 } } },
         { text = "I'll take them however I can, fair or not.", next = "BACK", reply = "Fairness means nothing to a flame, so I will not scold you. Use every trick you know and drown them where they stand.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tsunaman.", next = "BACK" },
+        { text = "I had something else on my mind, Tsunaman.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt the flame spirits fairly, as I'd hunt any beast.", next = "BACK", reply = "Then hunt them with patience, as the tide wears down the cliff. They will tire before you do.", fx = { align = { honor = 1 } } },
         { text = "I'll set traps and let them burn themselves out.", next = "BACK", reply = "Trap them, then, and I will not call it shameful. A fire caught in a snare is still a fire that will not reach the trees.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Tsunaman.", next = "BACK" },
+        { text = "Let me take this another way, Tsunaman.", next = "BACK" },
       },
     },
     hello = {
@@ -304,7 +304,7 @@ P:NPC {
         { id = "sunrock_default", text = "Kindly enough, though they keep their cookfires lit, and I keep putting them out. Maggran Earthbinder tells me I frighten the braves, and I tell him the braves should be more frightened of fire." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     tauren = {
@@ -396,7 +396,7 @@ P:NPC {
       choices = {
         { text = "I'll walk in front, Kaya. Nothing will touch you.", next = "BACK", reply = "Thank you, oh, thank you, I'll stay right behind you. The Earth Mother sent you, I think.", fx = { align = { honor = 1 } } },
         { text = "I'll walk you home, but you'll need to keep up.", next = "BACK", reply = "I'll keep up, I promise, even if my legs are shaking. Just don't walk too fast.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kaya.", next = "BACK" },
+        { text = "Let me ask you about something else, Kaya.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -408,7 +408,7 @@ P:NPC {
       choices = {
         { text = "We'll go around the snares, and keep you safe.", next = "BACK", reply = "Thank you, because I've seen what those snares do. My father would be glad you listened.", fx = { align = { honor = 1 } } },
         { text = "We'll cut through the snares. Speed matters more.", next = "BACK", reply = "But the Grimtotem will hear us, I know they will. Please, can we at least go quietly?", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kaya.", next = "BACK" },
+        { text = "Can we turn to something else, Kaya?", next = "BACK" },
       },
     },
     hello = {

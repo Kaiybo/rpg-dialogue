@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "fail_harder_d", text = "Because the shaman now knows what failure feels like, and the fear of it sits in the heart like a stone. The elements test the heart before they test the hands, and a frightened heart is the hardest thing in the world to calm." } },
       choices = {
         { text = "Then I'll calm my heart first.", next = "BACK", reply = "That is the whole of the lesson, said in a breath." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     nowood = {
@@ -130,7 +130,7 @@ P:NPC {
     },
     name = {
       lines = { { id = "na_default", text = "When I was young I tried to weave a fire into a rope to show off for a girl at Bloodhoof, and I burned down half her family's tent. The name was a joke, and then it stuck, and now the young ones think it means something grand." } },
-      choices = { { text = "Something else, Xanis.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Xanis.", next = "BACK" } },
     },
     rise = {
       lines = { { id = "ri_default", text = "The Spirit Rise is where we keep the Pools of Vision and where the dead are remembered, and lately it is also where the Forsaken come to study with the shaman. Some of the elders don't like that, but the spirits haven't complained." } },
@@ -138,7 +138,7 @@ P:NPC {
     },
     kranal = {
       lines = { { id = "kr_default", text = "Kranal Fiss is an orc who lives north of the Crossroads, strong in the ways of the elements and stronger in his opinions. He will send you to Telf Joolam at the Shrine of the Dormant Flame in Durotar, and then you'll walk a long way for a little fire." } },
-      choices = { { text = "Something else, Xanis.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Xanis.", next = "BACK" } },
     },
     islen = {
       lines = { { id = "is_default", text = "Islen Waterseer is the oldest friend I have, and the spirits of water listen to her the way children listen to a grandmother. She lives alone on the coast, among the humans' patrols, and she says she has never once been afraid of them." } },
@@ -185,7 +185,7 @@ P:NPC {
       choices = {
         { text = "Use it? Play one clan against the other?", next = "x7_deso2" },
         { text = "I've been to Shadowprey. It's as bleak as they say.", next = "x7_deso2", when = { minLevel = 30 } },
-        { text = "Something else, Windstrider.", next = "BACK" },
+        { text = "Let me take this another way, Windstrider.", next = "BACK" },
       },
     },
     x7_deso2 = {
@@ -211,7 +211,7 @@ P:NPC {
       lines = { { id = "x7_source2_l", text = "Once! A rider said the Crossroads had been overrun, and I ran every rise with it before the next flight came in to say it was only a quilboar raid on the watering hole. The elders made me run them all again with the truth, slower, which was the worst part." } },
       choices = {
         { text = "Wait for the second rider next time.", next = "BACK", reply = "Now I always do, hero! Well, nearly always." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -289,7 +289,7 @@ P:NPC {
     },
     doubt = {
       lines = { { id = "do_default", text = "Then watch the Hunter Rise bridge at sunset, hero, and you'll see a blur, and that blur will be me. I won't wave, though, because the wind would knock me clean off the bridge." } },
-      choices = { { text = "Something else, Windstrider.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Windstrider?", next = "BACK" } },
     },
     race = {
       lines = {
@@ -401,7 +401,7 @@ P:NPC {
       lines = { { id = "howlong_ungoro_d", text = "Because it grows things that won't grow anywhere else, Private, and the druids want to know why. They've got theories, and I've got dirt under my nails, and between us we're almost making progress." } },
       choices = {
         { text = "Almost is something.", next = "BACK", reply = "Almost is all I ever get. I'm used to it." },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     complain = {
@@ -428,7 +428,7 @@ P:NPC {
     },
     soil2 = {
       lines = { { id = "s2_default", text = "Hamuul talks of the land healing, and of old powers in the crater, and of things buried under Silithus that frighten even the dragons. Mostly I think he wants to grow a better squash, and I'll keep that between us." } },
-      choices = { { text = "Something else, Ghede.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
+      choices = { { text = "I had something else on my mind, Ghede.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     private = {
       lines = { { id = "pr_default", text = "Because I drilled braves for Cairne's war bands against the centaur, and old habits are harder to kill than centaur. Everyone who carries soil for me is a private, and the soil is the sergeant." } },
@@ -452,7 +452,7 @@ P:NPC {
     },
     druids = {
       lines = { { id = "dr_default", text = "Hamuul's druids sent you to help, did they? Then pick up a sack and stop telling me about the Emerald Dream, because the Emerald Dream doesn't carry dirt." } },
-      choices = { { text = "Something else, Ghede.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Ghede.", next = "BACK" } },
     },
   },
 

@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "That must be lonely.", next = "lad_watch2" },
         { text = "Keefer seems the sort to stand by people.", next = "lad_watch2" },
-        { text = "Something else, Sarah.", next = "BACK" },
+        { text = "Can we turn to something else, Sarah?", next = "BACK" },
       },
     },
     lad_watch2 = {

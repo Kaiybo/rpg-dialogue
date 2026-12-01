@@ -139,7 +139,7 @@ P:NPC {
       choices = {
         { text = "Delfrum's probably right.", next = "BACK", fx = { align = { order = 1 } }, reply = "Probably. I'll keep watching the dent all the same." },
         { text = "Trust your instincts, Harlon.", next = "BACK", fx = { align = { order = -1 } }, reply = "I do. That's why I sleep badly." },
-        { text = "Something else, Harlon.", next = "BACK" },
+        { text = "Let's speak of something else, Harlon.", next = "BACK" },
       },
     },
   },
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone's feeding him too.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Kyndri.", next = "BACK" },
+        { text = "Let me take this another way, Kyndri.", next = "BACK" },
       },
     },
   },
@@ -568,7 +568,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe you're right.", next = "BACK" },
-        { text = "Something else, Shaldyn.", next = "BACK" },
+        { text = "Can we turn to something else, Shaldyn?", next = "BACK" },
       },
     },
     wearers = {
@@ -666,7 +666,7 @@ P:NPC {
       },
       choices = {
         { text = "I noticed.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Shaldyn.", next = "BACK" },
+        { text = "Let's speak of something else, Shaldyn.", next = "BACK" },
       },
     },
   },
@@ -849,7 +849,7 @@ P:NPC {
       choices = {
         { text = "A clean cut is its own thanks.", next = "BACK", fx = { align = { order = 1 } }, reply = "Perhaps. I still say mine aloud, and she still rolls her eyes." },
         { text = "The beast deserves a word.", next = "BACK", fx = { align = { order = -1 } }, reply = "That's what I tell her. She says I'm talking to leather." },
-        { text = "Something else, Mavralyn.", next = "BACK" },
+        { text = "I had something else on my mind, Mavralyn.", next = "BACK" },
       },
     },
   },
@@ -1630,7 +1630,7 @@ P:NPC {
       },
       choices = {
         { text = "Darkshore's lucky to have you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Delfrum.", next = "BACK" },
+        { text = "Let me take this another way, Delfrum.", next = "BACK" },
       },
     },
   },
@@ -1710,7 +1710,7 @@ P:NPC {
       choices = {
         { text = "Perfection is worth the effort.", next = "BACK", reply = "So I believe, and so few of my students do.", fx = { align = { order = 1 } } },
         { text = "Good enough has kept me alive.", next = "BACK", reply = "Perhaps. But it will not keep your seams together.", fx = { align = { order = -1 } } },
-        { text = "Something else, Grondal.", next = "BACK" },
+        { text = "I had something else on my mind, Grondal.", next = "BACK" },
       },
     },
     hello = {
@@ -1826,7 +1826,7 @@ P:NPC {
       choices = {
         { text = "That's a strange kind of wisdom.", next = "BACK", fx = { align = { order = -1 } }, reply = "It is, and I would not recommend it to anyone. Except perhaps to Shaldyn." },
         { text = "Perfect work should be left perfect.", next = "BACK", fx = { align = { order = 1 } }, reply = "Perhaps, for braver tailors than I am." },
-        { text = "Something else, Grondal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Grondal.", next = "BACK" },
       },
     },
   },
@@ -1884,7 +1884,7 @@ P:NPC {
       choices = {
         { text = "The League should respect the elves' ruins.", next = "BACK", reply = "I'll pass that on tae Remtravel, if he remembers who I am. He forgets most things, but never a dig.", fx = { align = { order = 1 } } },
         { text = "Old ruins belong to whoever can dig them out.", next = "BACK", reply = "Keep yer voice down in Auberdine, would ye? I've a business tae run, an' the Sentinels have long memories.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gorbold.", next = "BACK" },
+        { text = "Can we turn to something else, Gorbold?", next = "BACK" },
       },
     },
     hello = {
@@ -2004,7 +2004,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { trait = { discreet = 1 } } },
-        { text = "Something else, Gorbold.", next = "BACK" },
+        { text = "Let me take this another way, Gorbold.", next = "BACK" },
       },
     },
   },
@@ -2196,7 +2196,7 @@ P:NPC {
       },
       choices = {
         { text = "Everyone has something to learn.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Thelgrum.", next = "BACK" },
+        { text = "Let's speak of something else, Thelgrum.", next = "BACK" },
       },
     },
   },
@@ -2282,7 +2282,7 @@ P:NPC {
       },
       choices = {
         { text = "Both right. That's a wise view.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Valdaron.", next = "BACK" },
+        { text = "I had something else on my mind, Valdaron.", next = "BACK" },
       },
     },
     vd_tear = {
@@ -2300,7 +2300,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask Thundris about it.", next = "BACK", fx = { learn = { "furbolgs" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     boats = {
@@ -2381,7 +2381,7 @@ P:NPC {
       },
       choices = {
         { text = "Start with one row.", next = "BACK", fx = { trait = { practical = 1 } } },
-        { text = "Something else, Valdaron.", next = "BACK" },
+        { text = "I'd like to talk about something else, Valdaron.", next = "BACK" },
       },
     },
   },
@@ -2555,7 +2555,7 @@ P:NPC {
       },
       choices = {
         { text = "Every beast has its pride.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Jaelysia.", next = "BACK" },
+        { text = "Can we turn to something else, Jaelysia?", next = "BACK" },
       },
     },
   },

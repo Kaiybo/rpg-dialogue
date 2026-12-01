@@ -217,7 +217,7 @@ P:NPC {
       choices = {
         { text = "I'll scout for Freewind, and gladly.", next = "BACK", reply = "Thank you, and bring back the count, because numbers are worth more to Freewind than any trophy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll strike while I'm there.", next = "BACK", reply = "If you must, but come back alive, because a dead scout tells us nothing, however brave.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kanati.", next = "BACK" },
+        { text = "Can we turn to something else, Kanati?", next = "BACK" },
       },
     },
     xlock = {
@@ -880,7 +880,7 @@ P:NPC {
       choices = {
         { text = "Some things should stay troll secrets.", next = "BACK", reply = "Perhaps, perhaps, though I'd love to have a look at the mallet, just for a minute, from a respectful distance.", fx = { align = { order = 1 } } },
         { text = "If there's a secret, it's meant to be found.", next = "BACK", reply = "That's the spirit of Gnomeregan, and I'll put it on a little plaque next to the workbench.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Wizzle.", next = "BACK" },
+        { text = "Let me take this another way, Wizzle.", next = "BACK" },
       },
     },
     xlock = {

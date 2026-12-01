@@ -69,7 +69,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's deal with today's fear.", next = "BACK" },
-        { text = "Something else, Thaelrid.", next = "BACK" },
+        { text = "Let me take this another way, Thaelrid.", next = "BACK" },
       },
     },
     w8_alone = {

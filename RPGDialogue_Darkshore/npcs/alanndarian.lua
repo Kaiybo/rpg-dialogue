@@ -83,7 +83,7 @@ P:NPC {
     },
     d_cure2 = {
       lines = { { id = "dr_cure2", text = "The moonkin say it does, and I've stopped arguing with moonkin, because they're bigger than me and short-tempered lately. It grows only in their caves east of the village, near that old stone where Mathrengyl's young druids go to be knocked over by Lunaclaw, and it cools the blood better than anything I know." } },
-      choices = { { text = "Something else, Alanndarian.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Alanndarian.", next = "BACK" } },
     },
     d_power = {
       big = true,
@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Your salve came first. I'll remember who taught it.", next = "BACK", reply = "Oh, now you'll make me cry into the stew, and it's salty enough already. Thank you, {name}.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A word is quicker than a salve. Times change.", next = "BACK", reply = "They do, and the deer don't care how they're cured. I'll keep my pestle all the same, for the days your word runs out.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Alanndarian.", next = "BACK" },
+        { text = "I have another question for you, Alanndarian.", next = "BACK" },
       },
     },
     deer = {

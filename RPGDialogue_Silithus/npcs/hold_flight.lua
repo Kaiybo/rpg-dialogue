@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "rt2_default", text = "Never over the wall, for they will not go near it, and I do not ask them twice. A beast knows where the ground is wrong. As for goblin healers, they charge a great deal and they keep you alive, which is the bargain most of us make with goblins." } },
       choices = {
         { text = "Then I'll trust the riders' judgment.", next = "routes3" },
-        { text = "Something else, Runk.", next = "BACK" },
+        { text = "I had something else on my mind, Runk.", next = "BACK" },
       },
     },
     routes3 = {
@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "tn2_default", text = "It is, and I do not hide it. But the Earth Mother is here too, under all this sand, and she is troubled by what sleeps beneath the wall. Someone of the people should stand beside her while she is troubled, and it may as well be a slow one." } },
       choices = {
         { text = "I'm tauren. The plains will wait for us both.", next = "tauren3", when = { race = "Tauren" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     tauren3 = {
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "fm2_default", text = "That the hives are restless, that the Circle is worried, and that the Hold still stands. They want to know about the wall most of all, and I tell them what I see from the sky, which is mostly sand and the shapes moving in it at dusk." } },
       choices = {
         { text = "Shapes moving at dusk?", next = "feathermoon3" },
-        { text = "Something else, Cloud.", next = "BACK" },
+        { text = "Let me take this another way, Cloud.", next = "BACK" },
       },
     },
     feathermoon3 = {
@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "bv2_default", text = "Mostly. The druids drew the venom out, and she flies as well as ever, though she won't go near the hives now, and I don't ask her to. Even the bravest are allowed to remember where they were hurt." } },
       choices = {
         { text = "I'm a night elf. Elune bless her for that flight.", next = "BACK", reply = "She'd like that, friend. Give her a scratch under the beak on your way out.", when = { race = "NightElf" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
   },

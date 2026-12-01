@@ -188,7 +188,7 @@ P:NPC {
       lines = { { id = "ksi_d", text = "Because every elder you know either served them or envied them, once, and that is not a thing anyone enjoys remembering. When the Well was lost, the Highborne who survived were cast out across the sea, and the rest of us found it easier to speak as though we had always been druids and Sentinels." } },
       choices = {
         { text = "Cast out where?", next = "kal_silence2" },
-        { text = "Something else, Wynd.", next = "BACK" },
+        { text = "Let's speak of something else, Wynd.", next = "BACK" },
       },
     },
     kal_silence2 = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "Then keep digging. Whatever you find matters.", next = "BACK", reply = "Aye, it matters to me, and to the King. It'll matter to the wildkin too, sadly, for they hate a pick.", fx = { align = { order = -1 } } },
         { text = "The elves won't thank you for digging up their land.", next = "BACK", reply = "No, they won't, and the ones at Everlook have told me so twice. But it's our history too, if the titans made us both.", fx = { align = { order = 1 } } },
-        { text = "Something else, Jaron.", next = "BACK" },
+        { text = "Let me ask you about something else, Jaron.", next = "BACK" },
       },
     },
     op_ask = {
@@ -302,7 +302,7 @@ P:NPC {
       choices = {
         { text = "Wynd's right. Some magic should stay buried.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "You're right. Knowledge belongs to everyone, Jaron.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Jaron.", next = "BACK" },
+        { text = "Can we turn to something else, Jaron?", next = "BACK" },
       },
     },
     hello = {

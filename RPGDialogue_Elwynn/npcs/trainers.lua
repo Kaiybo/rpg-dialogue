@@ -115,7 +115,7 @@ P:NPC {
       choices = {
         { text = "A paladin's duty is the shield, Priestess. Healing is yours.", next = "BACK", reply = "Sammuel would cheer to hear that, and I'll not argue with you both. Only don't be too proud to kneel when someone's bleeding.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We serve one Light. No rule of role binds it.", next = "BACK", reply = "That's what I've always believed, and it's good to hear a paladin say it. The Light doesn't read our titles.", fx = { align = { order = -1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I'd like to talk about something else, Priestess.", next = "BACK" },
       },
     },
     hello = {
@@ -257,7 +257,7 @@ P:NPC {
     },
     kh_first = {
       lines = { { id = "khf_default", text = "Water, like you, from a master in Stormwind who made me conjure a full bucket every morning for a month before he'd teach me anything that burned. I hated him for it, and I've never once gone thirsty on the road." } },
-      choices = { { text = "Something else, Khelden.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Khelden.", next = "BACK" } },
     },
     kh_poly = {
       big = true,
@@ -270,13 +270,13 @@ P:NPC {
     },
     kh_poly2 = {
       lines = { { id = "khp2_default", text = "You could, and the guards in Goldshire would take a very dim view of it, and so would I. Polymorph is for things that want to kill you, not for the miller who shorted you a sack of flour." } },
-      choices = { { text = "Something else, Khelden.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Khelden.", next = "BACK" } },
     },
     kh_school = {
       lines = { { id = "khs_default", text = "None of them yet, because you haven't the fundamentals to choose with. Learn your Frostbolt, your Fireball and your Arcane Missiles until you can cast each one tired and frightened, and then the school will choose you, which is how it ought to go." } },
       choices = {
         { text = "All three, then, until one chooses me.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Khelden.", next = "BACK" },
+        { text = "Let's speak of something else, Khelden.", next = "BACK" },
       },
     },
     kh_human = {
@@ -285,7 +285,7 @@ P:NPC {
       choices = {
         { text = "Then I'll work at it like a harvest.", next = "BACK", reply = "That's exactly the way, a row at a time and no skipping. You'll do well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll never go back to the farm, whatever happens.", next = "BACK", reply = "Mind you don't burn that bridge before you've crossed it, because the farms feed the Sanctum too.", fx = { align = { order = -1 } } },
-        { text = "Something else, Khelden.", next = "BACK" },
+        { text = "Let's speak of something else, Khelden.", next = "BACK" },
       },
     },
     xdsham = {
@@ -609,7 +609,7 @@ P:NPC {
       choices = {
         { text = "The Abbey is right to shelter you. Mercy is wise.", next = "BACK", reply = "They are, and I've told them so, though not in those words. The Abbey's been kinder to me than I deserve.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A house of the Light shouldn't shelter knife-work.", next = "BACK", reply = "Maybe not, but the recruits I've taught are still breathing. Ask the Brothers which they'd prefer.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jorik.", next = "BACK" },
+        { text = "Let me take this another way, Jorik.", next = "BACK" },
       },
     },
     xapala = {
@@ -923,7 +923,7 @@ P:NPC {
     },
     tolerate_point = {
       lines = { { id = "tpt_default", text = "Marshal McBride likes to think he's the one doing the pointing, and I let him think so, because it keeps him calm. The truth is that the Legion will choose the target for all of us one day, and when it does I'd like to be standing on this side of the line." } },
-      choices = { { text = "Something else, then.", next = "BACK", fx = { trait = { curious = 1 } } } },
+      choices = { { text = "Let's speak of something else, then.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     tome = {
       lines = {
@@ -1182,7 +1182,7 @@ P:NPC {
       choices = {
         { text = "Fear is no shame. They need comfort as much as drills.", next = "BACK", reply = "Josetta would agree with you, and so would I, quietly. I'll keep pretending not to notice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A coddled soldier breaks. Let them face their fear alone.", next = "BACK", reply = "Some do break, and I'll not pretend otherwise. But the ones who break alone break worse.", fx = { align = { light = -1 } } },
-        { text = "Something else, Du Lac.", next = "BACK" },
+        { text = "I'd like to talk about something else, Du Lac.", next = "BACK" },
       },
     },
     xapala = {
@@ -1525,7 +1525,7 @@ P:NPC {
       choices = {
         { text = "I will, Josetta. You'll be with me on the road.", next = "BACK", reply = "Thank you, that means more than you know. Go and see the world for both of us.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then leave Goldshire yourself. Don't live through others.", next = "BACK", reply = "You make it sound so easy, and perhaps it is. But the recruits need me, and I'm not brave enough to leave them yet.", fx = { align = { light = -1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I had something else on my mind, Priestess.", next = "BACK" },
       },
     },
     hello = {

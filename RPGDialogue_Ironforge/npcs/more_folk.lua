@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Who is Anthion Harmon?", next = "offer_anthion" },
         { text = "And what's in it for you?", next = "offer_price" },
-        { text = "Something else, Deliana.", next = "BACK" },
+        { text = "Can we turn to something else, Deliana?", next = "BACK" },
       },
     },
     offer_anthion = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Then I'll find him, whatever he's become.", next = "BACK", reply = "Thank you. Bring me word, good or bad, and I'll know what to do next.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "His work matters more than he does, then.", next = "BACK", reply = "That's a cold way to put it, but I won't pretend you're wrong. The work is what he'd want saved.", fx = { align = { light = -1 } } },
-        { text = "Something else, Deliana.", next = "BACK" },
+        { text = "Let's speak of something else, Deliana.", next = "BACK" },
       },
     },
     offer_price = {
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "k_default", text = "That's between me and the king, I'm afraid, and I've been asked not to discuss it on the stair. I'll only say that I've come a long way, and I mean to be heard." } },
       choices = {
         { text = "The thanes keep a lot of people waiting.", next = "king_thanes" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     king_thanes = {
@@ -1397,7 +1397,7 @@ P:NPC {
       lines = { { id = "st_default", text = "There are warlocks in Stormwind, beneath the Slaughtered Lamb, but they're watched closely by the Church. Here, the dwarves care more about whether we pay our rent than what we do with our evenings." } },
       choices = {
         { text = "Who teaches in the Lamb's cellar?", next = "lamb" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     lamb = {
@@ -1477,7 +1477,7 @@ P:NPC {
       lines = { { id = "ss_default", text = "Very few, because a dwarf who feels the pull usually drinks until it goes away. Most who come down these stairs are gnomes from Tinker Town or humans who found Stormwind too watchful, and I turn away the ones who are only angry, since anger is a poor reason to open a door that does not close again." } },
       choices = {
         { text = "At least you turn some away.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     holy = {
@@ -1559,7 +1559,7 @@ P:NPC {
       lines = { { id = "d0tb_default", text = "Beldruk teaches mercy first an' I teach duty first, an' we argue about it over supper twice a week. The young ones hear us both an' come out the better for it, though they think we're a pair o' daft old dwarves." } },
       choices = {
         { text = "They'll understand the argument later.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Valgar.", next = "BACK" },
+        { text = "Let's speak of something else, Valgar.", next = "BACK" },
       },
     },
     d0_war = {
@@ -1711,7 +1711,7 @@ P:NPC {
         { text = "What's the right food?", next = "hp_food" },
         { text = "How does my beast learn new tricks?", next = "hp_tricks" },
         { text = "What if my beast dies in a fight?", next = "hp_dies" },
-        { text = "Something else, Belia.", next = "hello" },
+        { text = "I have another question for you, Belia.", next = "hello" },
       },
     },
     hp_food = {
@@ -1889,7 +1889,7 @@ P:NPC {
       lines = { { id = "d0kr_default", text = "South through the Wetlands, north again by Arathi, then intae Hillsbrad an' up the mountain roads till the Stormpike pickets stop ye. Ask the militia at Southshore for the way; they've watched enough dwarves march past tae draw ye a map." } },
       choices = {
         { text = "A long march for a cold war.", next = "BACK" },
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "I had something else on my mind, Lieutenant.", next = "BACK" },
       },
     },
     d0_clan = {

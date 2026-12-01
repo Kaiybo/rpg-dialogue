@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "The Vilebranch will learn the same lesson again if they come.", next = "BACK", reply = "Dat de talk! De Revantusk remember you, an' we sing you rude songs about de Vilebranch to keep you warm.", fx = { align = { light = -1 } } },
         { text = "I hope some of the Vilebranch turn from those old gods.", next = "BACK", reply = "Hope be cheap, an' I spend it anyway. Maybe one day, but not while dey still keep altars.", fx = { align = { light = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
 

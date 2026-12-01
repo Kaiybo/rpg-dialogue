@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "Which of those is worst for the trees?", next = "forest_worst" },
-        { text = "Something else, Mura.", next = "BACK" },
+        { text = "Let me ask you about something else, Mura.", next = "BACK" },
       },
     },
     forest_worst = {

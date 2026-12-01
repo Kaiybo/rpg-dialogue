@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "Which of them worries you most?", next = "hu_hadrec_2" },
         { text = "Is there any human you'd trust?", next = "hu_hadrec_2" },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "Can we turn to something else, High Executor?", next = "BACK" },
       },
     },
     hu_hadrec_2 = {
@@ -138,7 +138,7 @@ P:NPC {
         { text = "Watch them, but don't start a war the Horde can't finish.", next = "BACK",
           reply = "Prudent, and very like a living strategist. I'll watch them, and when the Dark Lady decides the time has come, I'll stop watching.",
           fx = { align = { order = 1 }, opinion = { humans = "dangerous" } } },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I have another question for you, High Executor.", next = "BACK" },
       },
     },
     hello = {
@@ -424,7 +424,7 @@ P:NPC {
       choices = {
         { text = "He's serving the Dark Lady now. That should be enough.", next = "BACK", reply = "It should be, and for the High Executor it is. I'm an apothecary, though, and we test everything twice.", fx = { align = { order = 1 } } },
         { text = "Then perhaps I'll keep an eye on him for you.", next = "BACK", reply = "Perhaps you will, and perhaps I never asked. Quietly, {class}, and don't let him catch you looking.", fx = { align = { order = -1 } } },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let me ask you about something else, Apothecary.", next = "BACK" },
       },
     },
 
@@ -705,7 +705,7 @@ P:NPC {
       choices = {
         { text = "Would you go back to them if they asked?", next = "hu_dalar_2" },
         { text = "Do you blame them for your death?", next = "hu_dalar_2" },
-        { text = "Something else, Dalar.", next = "BACK" },
+        { text = "Let me ask you about something else, Dalar.", next = "BACK" },
       },
     },
     hu_dalar_2 = {
@@ -721,7 +721,7 @@ P:NPC {
         { text = "They were wrong, but they were your colleagues. That still means something.", next = "BACK",
           reply = "It means I know precisely where they'll make their next mistake, which is a kind of fondness, I suppose. Don't tell Hadrec I said so.",
           fx = { align = { honor = 1 }, opinion = { humans = "mixed" } } },
-        { text = "Something else, Dalar.", next = "BACK" },
+        { text = "Let me take this another way, Dalar.", next = "BACK" },
       },
     },
     hello = {
@@ -1182,7 +1182,7 @@ P:NPC {
       choices = {
         { text = "Then it had earned an end. I was glad to give it.", next = "BACK", reply = "Glad's a strong word for a crypt like this one, but I'll pour you something to go with it, even if neither of us can taste it.", fx = { align = { honor = 1 } } },
         { text = "I wasn't glad. I wanted the Executor's reward, that's all.", next = "BACK", reply = "Honest, at least, and honest's rare in Silverpine. The reward spends the same either way, I suppose.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bates.", next = "BACK" },
+        { text = "Let me take this another way, Bates.", next = "BACK" },
       },
     },
 

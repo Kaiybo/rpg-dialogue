@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "p_default", text = "That's what he said, and I believed him for years. But what about his children? What about me, sitting there with the door barred, wondering which knock would be the one that told me he was dead?" } },
       choices = {
         { text = "Your children? What happened to them?", next = "children" },
-        { text = "Something else, Clarice.", next = "BACK" },
+        { text = "Let's speak of something else, Clarice.", next = "BACK" },
       },
     },
     children = {
@@ -131,7 +131,7 @@ P:NPC {
     },
     fool = {
       lines = { { id = "f_default", text = "A fool and a hero, and I never could tell which was which. People said he died bravely, and I'm sure he did, because he was always braver about other people's lives than about our own." } },
-      choices = { { text = "Something else, Clarice.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Clarice?", next = "BACK" } },
     },
     bluff = {
       lines = { { id = "b_default", text = "Because nobody here knew me before, and nobody here knew him. The tauren treat me like a strange guest, which is better than how the living of Lordaeron would treat me." } },

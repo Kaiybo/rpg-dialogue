@@ -82,7 +82,7 @@ P:NPC {
         { text = "Charge the soldiers double. Where else will they drink out here?", next = "BACK", reply = "I could, and they'd pay it, and then they'd stop coming back. I'd rather keep my customers alive.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let them celebrate. They've earned a night off.", next = "BACK", reply = "That's what I said, and the marshal didn't argue, which is as near as he comes to agreeing.", fx = { align = { order = -1 } } },
         { text = "One night is fine. The Blackrock orcs won't rest.", next = "BACK", reply = "No, they won't, and the watch knew it. They drank in shifts, if you can believe it.", fx = { align = { order = 1 } } },
-        { text = "Something else, Gabrielle.", next = "BACK" },
+        { text = "Let me ask you about something else, Gabrielle.", next = "BACK" },
       },
     },
     hello = {

@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "Spoken like a Warsong, and that's the answer I give the Warchief every season. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
         { text = "We could take less and bleed less for it.", next = "BACK", reply = "Maybe, but the elves would call any axe at all an insult. You'll learn that on the next charge, I think, so watch your flanks.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kadrak.", next = "BACK" },
+        { text = "I have another question for you, Kadrak.", next = "BACK" },
       },
     },
     hu_view = {
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Maybe they do, and I've heard their side, believe me. But Grom and the Warsong spilled their blood in that forest to kill the demon who cursed us, so don't tell me orcs have no claim on Ashenvale." } },
       choices = {
         { text = "What demon?", next = "mannoroth" },
-        { text = "Something else, Kadrak.", next = "BACK" },
+        { text = "Let's speak of something else, Kadrak.", next = "BACK" },
       },
     },
     take = {
@@ -156,7 +156,7 @@ P:NPC {
         { text = "He doomed us first. Dying doesn't wash that away.", next = "go_blame", fx = { affinity = -2, align = { honor = -1 }, opinion = { grom = "blame" } } },
         { text = "Both. He drank first, and he paid it back.", next = "go_both", fx = { affinity = 1, opinion = { grom = "mixed" } } },
         { text = "My father drank too. Grom's death set him free.", next = "go_orc", when = { race = "Orc" }, fx = { affinity = 2, opinion = { grom = "debt" } } },
-        { text = "Something else, Kadrak.", next = "BACK" },
+        { text = "Let's speak of something else, Kadrak.", next = "BACK" },
       },
     },
     go_hero = {

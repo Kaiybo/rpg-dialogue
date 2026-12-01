@@ -37,7 +37,7 @@ P:NPC {
         { text = "Will you sing it for me?", next = "w8_mul2" },
         { text = "This swamp must feel far from home.", next = "w8_mul2" },
         { text = "The grass still grows high in Mulgore, Thund.", next = "w8_mul2", when = { race = "Tauren" } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Let's speak of something else, Corporal.", next = "BACK" },
       },
     },
     w8_mul2 = {

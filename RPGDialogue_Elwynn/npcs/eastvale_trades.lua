@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "I'll help with the beasts and earn their trust.", next = "BACK", reply = "Good, and they'll come round once the bears stop sitting on the bundles. Start up north.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let them be afraid. Fear keeps tongues still.", next = "BACK", reply = "It keeps them still, aye, and it keeps them from buying from you too. Think on that.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rallic.", next = "BACK" },
+        { text = "Let's speak of something else, Rallic.", next = "BACK" },
       },
     },
     xdruid = {
@@ -95,7 +95,7 @@ P:NPC {
       choices = {
         { text = "Then I'll walk out to the crews myself. They needn't ask.", next = "BACK", reply = "That's kind, and they'll grumble and thank you after. The crews are up past the ridge.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man too proud to ask for help can bleed, then.", next = "BACK", reply = "They might, and some have, and I'd rather they didn't. Pride's a poor bandage.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rallic.", next = "BACK" },
+        { text = "Let me take this another way, Rallic.", next = "BACK" },
       },
     },
     xapala = {
@@ -298,7 +298,7 @@ P:NPC {
       choices = {
         { text = "Quiet charity is the best kind. Bless you, Drake.", next = "BACK", reply = "You'll not say a word to the widow, will you? I'd never hear the end of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charity makes beggars. You'd do better to let them work.", next = "BACK", reply = "She works every day she can, friend, and still the shelves go bare. I'll keep doing as I do.", fx = { align = { light = -1 } } },
-        { text = "Something else, Drake.", next = "BACK" },
+        { text = "I'd like to talk about something else, Drake.", next = "BACK" },
       },
     },
     xapala = {
@@ -307,7 +307,7 @@ P:NPC {
       choices = {
         { text = "The law must reach the roads too. Dughan should hear of this.", next = "BACK", reply = "He has, and he's told me he's spread thin. Maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The law won't help you. Hire swords and settle it yourself.", next = "BACK", reply = "I've thought about it, but swords cost more than carts. I'll keep asking the Marshal.", fx = { align = { order = -1 } } },
-        { text = "Something else, Drake.", next = "BACK" },
+        { text = "I'd like to talk about something else, Drake.", next = "BACK" },
       },
     },
     hello = {
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "I'll be careful with fire near the mill.", next = "BACK", reply = "Thank you, and the stacks thank you too. Aim north, at the bears.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little fire never hurt green wood. You worry too much.", next = "BACK", reply = "Green wood's one thing, but a dry stack's another, and it all burns. Keep it away from my mill.", fx = { align = { order = -1 } } },
-        { text = "Something else, Terry.", next = "BACK" },
+        { text = "Let me ask you about something else, Terry.", next = "BACK" },
       },
     },
     xdruid = {
@@ -452,7 +452,7 @@ P:NPC {
       choices = {
         { text = "Next time I'll stand between you and the bear.", next = "BACK", reply = "That's kind of you, and I'll hold you to it next time I'm up there. My lunch will thank you.", fx = { align = { honor = 1 } } },
         { text = "Running was smart. I'd have done the same.", next = "BACK", reply = "Glad to hear it, because the lads thought I was a coward. I'm still alive, which is more than the lunch can say.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Terry.", next = "BACK" },
+        { text = "I'd like to talk about something else, Terry.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -494,7 +494,7 @@ P:NPC {
       choices = {
         { text = "That's a prayer, Terry, and a good one.", next = "BACK", reply = "Thank you, I never thought of it that way. My ma would be pleased.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trees are for cutting. Stormwind needs beams, not acorns.", next = "BACK", reply = "They are, aye, and that's my trade. But I'll leave the young ones all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else, Terry.", next = "BACK" },
+        { text = "I'd like to talk about something else, Terry.", next = "BACK" },
       },
     },
     xapala = {

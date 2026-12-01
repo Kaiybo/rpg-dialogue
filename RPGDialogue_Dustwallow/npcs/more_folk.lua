@@ -67,7 +67,7 @@ P:NPC {
       choices = {
         { text = "And could you keep it down?", next = "w7_how2" },
         { text = "You should try sailing again.", next = "w7_how3" },
-        { text = "Something else, Ignatz.", next = "BACK" },
+        { text = "Let me ask you about something else, Ignatz.", next = "BACK" },
       },
     },
     w7_how2 = {
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "mg2_default", text = "Well enough, and he gives me a bowl of whatever he makes from them, which is worth more than the coin. He didn't know about the raptors, and he'll feel awful when I tell him, and then he'll make me a pie, which almost makes it worth it." } },
       choices = {
         { text = "I cook too. I'd like to try his recipe.", next = "BACK", reply = "Then come back to Theramore with me and ask him! He loves an audience, and he'll talk your ear off.", when = { profession = "Cooking" } },
-        { text = "Something else, Ignatz.", next = "BACK" },
+        { text = "Let me ask you about something else, Ignatz.", next = "BACK" },
       },
     },
   },
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "x7_wyrm2_l", text = "Theramore knows the way a man knows there's rot in his floorboards and keeps walking on them. I sent word once, before I left, and got back a note thanking me for my diligence; I used it to light the stove." } },
       choices = {
         { text = "Somebody in Theramore should listen.", next = "BACK", reply = "Someone in Theramore should do a great many things. I stopped waiting for them." },
-        { text = "Something else, Balos.", next = "BACK" },
+        { text = "Can we turn to something else, Balos?", next = "BACK" },
       },
     },
     x7_again = {
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "Do they want to go back?", next = "w7_days2" },
         { text = "Sounds like you've built a home.", next = "w7_days3" },
-        { text = "Something else, Balos.", next = "BACK" },
+        { text = "Can we turn to something else, Balos?", next = "BACK" },
       },
     },
     w7_days2 = {
@@ -421,7 +421,7 @@ P:NPC {
       choices = {
         { text = "How did you get away?", next = "w7_scar2" },
         { text = "Serves you right for being careless.", next = "w7_scar3" },
-        { text = "Something else, Groy.", next = "BACK" },
+        { text = "I'd like to talk about something else, Groy.", next = "BACK" },
       },
     },
     w7_scar2 = {
@@ -498,7 +498,7 @@ P:NPC {
       lines = { { id = "dk2_default", text = "The best on this dock, and I don't share what I hear for free. The Guard watches the big ships and leaves the little ones alone, which is exactly where the interesting business happens. Captain Vimes knows it and lets it be, so long as nobody bleeds on his planks." } },
       choices = {
         { text = "Then where's the interesting business this week?", next = "docks3" },
-        { text = "Something else, Groy.", next = "BACK" },
+        { text = "Can we turn to something else, Groy?", next = "BACK" },
       },
     },
     docks3 = {
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "se2_default", text = "Because the sea doesn't pay on time and it tried to drown me twice. On dry land, the worst a man can do is cheat me, and I can see that coming. Mostly." } },
       choices = {
         { text = "I'm a rogue. I can see it coming too.", next = "BACK", reply = "Then we understand each other, and I'll be counting my fingers after we shake.", when = { class = "ROGUE" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
   },
@@ -589,7 +589,7 @@ P:NPC {
       choices = {
         { text = "Do you ever keep one?", next = "w7_foals2" },
         { text = "Naming beasts after home is sad.", next = "w7_foals3" },
-        { text = "Something else, Gregor.", next = "BACK" },
+        { text = "Let's speak of something else, Gregor.", next = "BACK" },
       },
     },
     w7_foals2 = {
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "fv2_default", text = "He is, in principle, but I've priced him so high that nobody's bought him yet. I tell myself it's because he's worth it. The stable lads tell me it's because I'm a soft old fool, and they've known me long enough to say it." } },
       choices = {
         { text = "Then keep him. Some things aren't for selling.", next = "favourite3" },
-        { text = "Something else, Gregor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gregor.", next = "BACK" },
       },
     },
     favourite3 = {
@@ -682,7 +682,7 @@ P:NPC {
       lines = { { id = "fd2_default", text = "It did, a terrible thing, and nobody's quite sure who did it. Captain Vimes is looking into it. With the inn gone, the farms along that road have gone quiet, and I've had to pay the ships twice what I'd like. The horses don't know the difference, thank the Light." } },
       choices = {
         { text = "I'm a paladin. A good horse is as dear as a brother.", next = "BACK", reply = "Then you understand me better than the soldiers do, friend. Come and see the grey before you go.", when = { class = "PALADIN" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
   },
@@ -754,7 +754,7 @@ P:NPC {
       choices = {
         { text = "How did you stop it?", next = "w7_worst2" },
         { text = "It sounds like it was bored.", next = "w7_worst3" },
-        { text = "Something else, Michael.", next = "BACK" },
+        { text = "I had something else on my mind, Michael.", next = "BACK" },
       },
     },
     w7_worst2 = {
@@ -921,7 +921,7 @@ P:NPC {
       choices = {
         { text = "Why sharpen the big sticks?", next = "w7_idle2" },
         { text = "Zulrg works hard.", next = "w7_idle3" },
-        { text = "Something else, Zulrg.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zulrg.", next = "BACK" },
       },
     },
     w7_idle2 = {
@@ -1088,7 +1088,7 @@ P:NPC {
       choices = {
         { text = "Does it help him?", next = "w7_off2" },
         { text = "That's a heavy thing to carry.", next = "w7_off3" },
-        { text = "Something else, Byron.", next = "BACK" },
+        { text = "I'd like to talk about something else, Byron.", next = "BACK" },
       },
     },
     w7_off2 = {
@@ -1272,7 +1272,7 @@ P:NPC {
       choices = {
         { text = "On a wall, I'd stay where I'm put.", next = "BACK", reply = "Then you'd be welcome on mine. Know which stance is for which day.", fx = { align = { order = 1 } } },
         { text = "Some fights need a man who goes where the blood is.", next = "BACK", reply = "They do, and those men don't usually see the end of them. I've seen it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     ev_plate = {
@@ -1440,7 +1440,7 @@ P:NPC {
       choices = {
         { text = "Why pray for Arthas?", next = "w7_pray2" },
         { text = "Arthas deserves no prayer.", next = "w7_pray3" },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
     },
     w7_pray2 = {
@@ -1548,7 +1548,7 @@ P:NPC {
       lines = { { id = "fi2_default", text = "Everything I teach is a lesson from Lordaeron, friend. I learned it from Uther's knights, and they learned it from the Archbishop's priests, and I'll pass it on to anyone who'll stand in this yard long enough. The hammer comes last, and it's the least of it." } },
       choices = {
         { text = "I'm a paladin. I learned it the same way.", next = "BACK", reply = "Then you know why it matters. Keep teaching it, wherever you go.", when = { class = "PALADIN" } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
   },
@@ -1621,7 +1621,7 @@ P:NPC {
       choices = {
         { text = "What have you tried?", next = "w7_now2" },
         { text = "Soldiers can stand a bad taste.", next = "w7_now3" },
-        { text = "Something else, Narett.", next = "BACK" },
+        { text = "Let's speak of something else, Narett.", next = "BACK" },
       },
     },
     w7_now2 = {
@@ -1729,7 +1729,7 @@ P:NPC {
       lines = { { id = "dl2_default", text = "I don't know, and I've stopped asking ships' captains. He was a careful man, which gives me some hope. I keep his notebooks on the top shelf, and when I'm stuck on a formula I read them, and his handwriting is still dreadful." } },
       choices = {
         { text = "I'm a mage. Dalaran's scattered folk often turn up again.", next = "BACK", reply = "Then if you ever meet an old alchemist with ink on his sleeves and a short temper, give him my name.", when = { class = "MAGE" } },
-        { text = "Something else, Narett.", next = "BACK" },
+        { text = "Let me take this another way, Narett.", next = "BACK" },
       },
     },
   },
@@ -1800,7 +1800,7 @@ P:NPC {
       choices = {
         { text = "Which ones do you run from?", next = "w7_students2" },
         { text = "Sounds dangerous for students.", next = "w7_students3" },
-        { text = "Something else, Brant.", next = "BACK" },
+        { text = "Let's speak of something else, Brant.", next = "BACK" },
       },
     },
     w7_students2 = {
@@ -1970,7 +1970,7 @@ P:NPC {
       choices = {
         { text = "How did the dwarf get on the roof?", next = "w7_brawl2" },
         { text = "Sounds like a fine night.", next = "w7_brawl3" },
-        { text = "Something else, Lillian.", next = "BACK" },
+        { text = "Let's speak of something else, Lillian.", next = "BACK" },
       },
     },
     w7_brawl2 = {
@@ -2150,7 +2150,7 @@ P:NPC {
       choices = {
         { text = "Is there really no such thing?", next = "w7_odd2" },
         { text = "You should sell them something anyway.", next = "w7_odd3" },
-        { text = "Something else, Balai.", next = "BACK" },
+        { text = "I had something else on my mind, Balai.", next = "BACK" },
       },
     },
     w7_odd2 = {
@@ -2330,7 +2330,7 @@ P:NPC {
       choices = {
         { text = "A pot?", next = "w7_wear2" },
         { text = "That's a clever hat.", next = "w7_wear3" },
-        { text = "Something else, Krak.", next = "BACK" },
+        { text = "Let me ask you about something else, Krak.", next = "BACK" },
       },
     },
     w7_wear2 = {
@@ -2509,7 +2509,7 @@ P:NPC {
       choices = {
         { text = "Is she still alive?", next = "w7_taught2" },
         { text = "She sounds strong.", next = "w7_taught3" },
-        { text = "Something else, Zanara.", next = "BACK" },
+        { text = "I have another question for you, Zanara.", next = "BACK" },
       },
     },
     w7_taught2 = {
@@ -2848,7 +2848,7 @@ P:NPC {
       choices = {
         { text = "Why build here, of all places?", next = "outpost_why" },
         { text = "Mudsprocket? You could have picked something grander.", next = "outpost_name" },
-        { text = "Something else, Drazzit.", next = "BACK" },
+        { text = "Let's speak of something else, Drazzit.", next = "BACK" },
       },
     },
     outpost_why = {
@@ -2910,7 +2910,7 @@ P:NPC {
       choices = {
         { text = "Two engineers dead? That's terrible.", next = "raptor_engineers" },
         { text = "Show me the bounty.", next = "BUSINESS", when = { questBefore = TODO_QUEST("WANTED: Goreclaw the Ravenous") } },
-        { text = "Something else, Drazzit.", next = "BACK" },
+        { text = "Let me take this another way, Drazzit.", next = "BACK" },
       },
     },
     raptor_engineers = {
@@ -3027,7 +3027,7 @@ P:NPC {
       },
       choices = {
         { text = "The raptor wounds? From Goreclaw?", next = "patients_raptor" },
-        { text = "Something else, Gizzix.", next = "BACK" },
+        { text = "Let me ask you about something else, Gizzix.", next = "BACK" },
       },
     },
     patients_raptor = {

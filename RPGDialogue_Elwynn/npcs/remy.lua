@@ -57,19 +57,19 @@ P:NPC {
     },
     op_goblins_1 = {
       lines = { { id = "op_goblins_r1", text = "Honest, he says, honest! Well, perhaps, perhaps, and perhaps I'll go to Booty Bay and learn their tricks, if I can find a cart that won't explode." } },
-      choices = { { text = "Something else, Remy.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Remy?", next = "BACK" } },
     },
     op_goblins_2 = {
       lines = { { id = "op_goblins_r2", text = "Barred! Yes, yes, barred, and then who'll buy my dust, I ask you? Nobody, that's who. Still, you've a fine stern face for a magistrate." } },
-      choices = { { text = "Something else, Remy.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Remy.", next = "BACK" } },
     },
     op_goblins_3 = {
       lines = { { id = "op_goblins_r3", text = "Like me, like me? I have scruples, friend, a great many of them, and I keep them in a little box at home, very safe. Very safe." } },
-      choices = { { text = "Something else, Remy.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Remy.", next = "BACK" } },
     },
     op_goblins_4 = {
       lines = { { id = "op_goblins_r4", text = "Cheaper! Is that so, is that so? Then I'll be wanting a gnome supplier, friend, and you'll tell me where to find one, and I'll tell nobody else." } },
-      choices = { { text = "Something else, Remy.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Remy.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "Make it right, Remy, and you'll sleep better for it.", next = "BACK", reply = "Right, make it right? Remy will think about it, think about it, after supper.", fx = { align = { light = 1 } } },
         { text = "Business is business. Your secret's safe with me.", next = "BACK", reply = "Business, business, exactly! You understand Remy, you do.", fx = { align = { light = -1 } } },
-        { text = "Something else, Remy.", next = "BACK" },
+        { text = "Let me ask you about something else, Remy.", next = "BACK" },
       },
     },
     xapala = {
@@ -146,7 +146,7 @@ P:NPC {
       choices = {
         { text = "Then I'll watch the road, and see the law done.", next = "BACK", reply = "The law, the law, of course, of course! Just don't tell them where you heard it.", fx = { align = { order = 1 } } },
         { text = "Keep your secrets, Remy. I'm not the Marshal.", next = "BACK", reply = "That's a relief, a relief! Remy likes you better already.", fx = { align = { order = -1 } } },
-        { text = "Something else, Remy.", next = "BACK" },
+        { text = "Let's speak of something else, Remy.", next = "BACK" },
       },
     },
     hello = {

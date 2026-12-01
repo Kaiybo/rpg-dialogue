@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he ever go into town?", next = "lar_sv2" },
-        { text = "Something else, Lars.", next = "BACK" },
+        { text = "Can we turn to something else, Lars?", next = "BACK" },
       },
     },
     lar_sv2 = {

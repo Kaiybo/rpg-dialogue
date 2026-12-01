@@ -790,7 +790,7 @@ P:NPC {
     },
     hammer_safe = {
       lines = { { id = "hs_default", text = "No, and I'll thank you to ask me something else." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
 
     tower = {
@@ -826,7 +826,7 @@ P:NPC {
       lines = { { id = "wl_default", text = "Close enough that I'd like you to stand over there; not far, just there." } },
       choices = {
         { text = "It's a tool, Ashe. Like yours.", next = "warlock_tool" },
-        { text = "Fair.", next = "BACK" },
+        { text = "That's fair.", next = "BACK" },
       },
     },
     warlock_tool = {

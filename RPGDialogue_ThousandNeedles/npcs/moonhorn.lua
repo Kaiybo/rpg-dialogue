@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "view_fires_d", text = "More than last season, and last season was more than the one before it. I tell Longhorn each morning and he writes it down, and between the two of us we've got a tally that frightens me." } },
       choices = {
         { text = "Then the tally should go to Thunder Bluff.", next = "BACK", reply = "Longhorn sent it. Whether anyone at the Bluff reads it is another matter." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     view_harpies = {
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "c_default", text = "The Galak used to keep to the canyons below, raiding a caravan now and then. Now they come up onto the mesas in bands, and they don't run when we come out to meet them." } },
       choices = {
         { text = "Something must have changed.", next = "changed" },
-        { text = "Something else, Moonhorn.", next = "BACK" },
+        { text = "Let me take this another way, Moonhorn.", next = "BACK" },
       },
     },
     changed = {

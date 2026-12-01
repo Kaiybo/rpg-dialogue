@@ -73,7 +73,7 @@ P:NPC {
         { id = "op_gnomes_r1", text = "Brilliant, you say! Brilliant engineers don't flood their own city with radiation, pal. I'll overlook it, because you've got honest eyes, but write that one off as a loss." },
       },
       choices = {
-        { text = "Something else, Pozzik.", next = "BACK" },
+        { text = "Let's speak of something else, Pozzik.", next = "BACK" },
       },
     },
     op_gnomes_r2 = {
@@ -81,7 +81,7 @@ P:NPC {
         { id = "op_gnomes_r2", text = "Finally, somebody who gets it! Go tell Fizzle that, would ya, and stand well back, because he's got a temper and a wrench." },
       },
       choices = {
-        { text = "Something else, Pozzik.", next = "BACK" },
+        { text = "I'd like to talk about something else, Pozzik.", next = "BACK" },
       },
     },
     op_gnomes_r3 = {
@@ -89,7 +89,7 @@ P:NPC {
         { id = "op_gnomes_r3", text = "Ha! All right, fair hit, and I'm puttin' that on a sign. Madness is great for ticket sales, kid." },
       },
       choices = {
-        { text = "Something else, Pozzik.", next = "BACK" },
+        { text = "Can we turn to something else, Pozzik?", next = "BACK" },
       },
     },
     op_gnomes_r4 = {
@@ -97,7 +97,7 @@ P:NPC {
         { id = "op_gnomes_r4", text = "Sure, sure, and when you do, I've got a cousin who'll sell ya cleaning supplies on very fair terms. I mean it, kid, good luck." },
       },
       choices = {
-        { text = "Something else, Pozzik.", next = "BACK" },
+        { text = "I had something else on my mind, Pozzik.", next = "BACK" },
       },
     },
     xpt_pozzik = {
@@ -144,7 +144,7 @@ P:NPC {
       choices = {
         { text = "Cheating ruins racing. Win it fairly.", next = "BACK", reply = "Fair's for gnomes, kid, but fine, fine, I'll win fair this season, and you can watch me do it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A good racer uses every trick he's got.", next = "BACK", reply = "There's a racer's heart in you, kid, and I've got a list of tricks that'll make you a legend on the salt.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Pozzik.", next = "BACK" },
+        { text = "Let me ask you about something else, Pozzik.", next = "BACK" },
       },
     },
     xmage = {
@@ -373,7 +373,7 @@ P:NPC {
         { id = "op_goblins_r1", text = "By accident! I'm writing that down in the margin of the Indurium notes, and I'll read it out at the next race." },
       },
       choices = {
-        { text = "Something else, Fizzle.", next = "BACK" },
+        { text = "Can we turn to something else, Fizzle?", next = "BACK" },
       },
     },
     op_goblins_r2 = {
@@ -381,7 +381,7 @@ P:NPC {
         { id = "op_goblins_r2", text = "Results that explode, and the explosions aren't on purpose, which is the important difference! Very well, I'll take your data under advisement." },
       },
       choices = {
-        { text = "Something else, Fizzle.", next = "BACK" },
+        { text = "I have another question for you, Fizzle.", next = "BACK" },
       },
     },
     op_goblins_r3 = {
@@ -389,7 +389,7 @@ P:NPC {
         { id = "op_goblins_r3", text = "Ratchet, yes, and it's very nicely built, and I have absolutely no comment on it." },
       },
       choices = {
-        { text = "Something else, Fizzle.", next = "BACK" },
+        { text = "Let me take this another way, Fizzle.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -427,7 +427,7 @@ P:NPC {
       choices = {
         { text = "You're right. Reliable beats brilliant.", next = "BACK", reply = "Exactly, and I'm so pleased you said it, because I'd like that sentence engraved on the hood of my next car.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic's brilliance is worth the risk.", next = "BACK", reply = "Worth the risk to a mage, perhaps, but my engine can't afford to explode, it's the only one I've got.", fx = { align = { order = -1 } } },
-        { text = "Something else, Fizzle.", next = "BACK" },
+        { text = "Can we turn to something else, Fizzle?", next = "BACK" },
       },
     },
     xlock = {
@@ -675,7 +675,7 @@ P:NPC {
       choices = {
         { text = "I don't fix races, Kravel.", next = "BACK", reply = "No? Well, that's a shame, friend, because ye've got the hands for it, an' the face nobody'd suspect.", fx = { align = { honor = 1 } } },
         { text = "Every race has a price, I suppose.", next = "BACK", reply = "Aye, an' I know most o' them by heart, so if ye ever want tae place a bet, come an' see old Kravel first.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Kravel.", next = "BACK" },
+        { text = "Let's speak of something else, Kravel.", next = "BACK" },
       },
     },
     xlock = {

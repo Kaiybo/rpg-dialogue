@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "And which would you rather have beside you?", next = "w8_best2" },
         { text = "You can't measure a soldier with a ledger.", next = "w8_best2" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     w8_best2 = {
@@ -64,7 +64,7 @@ P:NPC {
       lines = {
         { id = "dd_seth_k2a", text = "I'll write that down in the margin, and Doren can decide, because that's his job and not mine. But I'll sleep better tonight knowing the man at the top of it is gone." },
       },
-      choices = { { text = "Something else, Corporal.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Corporal.", next = "BACK" } },
     },
 
     hello = {
@@ -89,6 +89,7 @@ P:NPC {
         { id = "h_again3", text = "What else? Mind the ink." },
       },
       choices = {
+        { text = "Who is in the missing column of your ledger?", next = "se_missing" },
         { text = "Kurzen is dead, Corporal. It's over.", next = "dd_seth_k", when = { questDone = TODO_QUEST("Colonel Kurzen") } },
 
         { text = "Why does a rebel camp need so much paperwork?", next = "ledger" },
@@ -101,11 +102,59 @@ P:NPC {
       },
     },
 
+    se_missing = {
+      lines = {
+        { id = "sem_default", narr = "He runs a thumb down a page worn soft from handling.", text = "Eleven names. Three went out on the river road and never came back. Four were taken at the Kurzen camp. The rest, I couldn't tell you. The jungle eats men and doesn't leave a note. I read the list every night, so that someone does." },
+      },
+      choices = {
+        { text = "Do any of them ever come back?", next = "se_mi_back" },
+        { text = "Why keep reading the names?", next = "se_mi_why" },
+        { text = "Remember every one. That's what soldiers owe each other.", next = "se_mi_remember", fx = { align = { honor = 1 } } },
+        { text = "Cross them off. The living need your attention more.", next = "se_mi_cross", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    se_mi_back = {
+      lines = {
+        { id = "semb_default", text = "Two have, this year. Private Haskel walked into camp after a month, thin as a reed, and wouldn't say where he'd been. I crossed him off with the best ink I had. Best moment I've had since we deserted." },
+      },
+      choices = {
+        { text = "That's a good memory.", next = "BACK", reply = "It is. I keep the page it's on folded down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    se_mi_why = {
+      lines = {
+        { id = "semw_default", text = "Because Colonel Kurzen never did. He lost men by the dozen and never wrote down a single name. I swore if I ever left his army, I'd do the opposite. It's a small rebellion, but it's mine." },
+      },
+      choices = {
+        { text = "That's not small at all.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    se_mi_remember = {
+      lines = {
+        { id = "semr_default", narr = "He nods, and for a moment can't quite speak.", text = "Yes. That's it exactly. You'd have made a fine clerk, or a fine soldier. I'm not sure there's much difference, out here." },
+      },
+      choices = {
+        { text = "Thank you, Corporal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    se_mi_cross = {
+      lines = {
+        { id = "semc_default", text = "The lieutenant says the same, and he's not wrong. But a column of names takes a minute a night to read. I can spare a minute. I'd want someone to spare one for me." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     ledger = {
       lines = { { id = "le_default", text = "Because the Colonel kept none, at the end, and men started disappearing without anyone knowing when. When we walked away from Kurzen I swore that every soldier in this camp would have his name written down, so that if he goes missing, somebody knows the hour." } },
       choices = {
         { text = "The Colonel kept no records?", next = "kurzen_records" },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "I have another question for you, Corporal.", next = "BACK" },
       },
     },
     kurzen_records = {
@@ -250,7 +299,7 @@ P:NPC {
       choices = {
         { text = "You can read Kurzen's drums?", next = "w8_watch2" },
         { text = "That's a useful skill for a sentry.", next = "w8_watch2" },
-        { text = "Something else, Merle.", next = "BACK" },
+        { text = "I have another question for you, Merle.", next = "BACK" },
       },
     },
     w8_watch2 = {
@@ -407,7 +456,7 @@ P:NPC {
       lines = { { id = "x7_raid2_l", text = "I found the nails a month later, hammered into a troll idol by the river, every one of them, in a spiral. As for the biscuit, they left two sacks of it at the edge of the camp the next week, and I like to think they'd tried it." } },
       choices = {
         { text = "Even trolls won't eat Stormwind biscuit.", next = "BACK", reply = "Now you know why the men are so thin, {class}." },
-        { text = "Something else, Bluth.", next = "BACK" },
+        { text = "I'd like to talk about something else, Bluth.", next = "BACK" },
       },
     },
     x7_home = {
@@ -425,7 +474,7 @@ P:NPC {
       lines = { { id = "x7_home2_l", text = "Some days. I've a sister in Goldshire who thinks I'm a hero or a deserter, depending on her mood. When the Colonel's finished, the Lieutenant says we'll all march home together, and I'll show her which." } },
       choices = {
         { text = "You'll be a hero, Bluth.", next = "BACK", reply = "From your mouth to the Light's ear. I'd settle for not being thin." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     w8_bb = {
@@ -434,7 +483,7 @@ P:NPC {
         { text = "Why not trade with Nesingwary's camp instead?", next = "w8_bb2" },
         { text = "The goblins are bleeding you dry.", next = "w8_bb2" },
         { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2", when = { class = "PRIEST" } },
-        { text = "Something else, Corporal.", next = "BACK" },
+        { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },
     },
     w8_bb2 = {

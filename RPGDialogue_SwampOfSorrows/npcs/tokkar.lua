@@ -38,7 +38,7 @@ P:NPC {
         { text = "So Katar has a soft side.", next = "w8_best2" },
         { text = "Where did you find a claw that size?", next = "w8_best2" },
         { text = "I smith too. Claw holds an edge?", next = "w8_best2", when = { profession = "Blacksmithing" } },
-        { text = "Something else, Tok'Kar.", next = "BACK" },
+        { text = "Let me ask you about something else, Tok'Kar.", next = "BACK" },
       },
     },
     w8_best2 = {

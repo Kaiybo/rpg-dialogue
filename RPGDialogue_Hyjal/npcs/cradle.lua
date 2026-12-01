@@ -469,7 +469,7 @@ P:NPC {
       choices = {
         { text = "I'll come back. The mountain deserves to heal.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I go where I'm needed, not where I'm owed.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Jereman.", next = "BACK" },
+        { text = "Let me ask you about something else, Jereman.", next = "BACK" },
       },
     },
     hello = {

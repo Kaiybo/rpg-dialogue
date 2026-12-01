@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "Do the archmagi mind?", next = "w8_odd2" },
         { text = "That's lovely, actually.", next = "w8_odd2" },
-        { text = "Something else, Arcanist.", next = "BACK" },
+        { text = "Let's speak of something else, Arcanist.", next = "BACK" },
       },
     },
     w8_odd2 = {
@@ -271,7 +271,7 @@ P:NPC {
         { text = "Do any of them stay in Stormwind?", next = "w8_who2" },
         { text = "Stormwind must seem huge to them.", next = "w8_who2" },
         { text = "I'm Skyborne too. What's the trick to Stormwind?", next = "w8_who2", when = { race = "Skyborne" } },
-        { text = "Something else, Denaaris.", next = "BACK" },
+        { text = "Can we turn to something else, Denaaris?", next = "BACK" },
       },
     },
     w8_who2 = {
@@ -498,7 +498,7 @@ P:NPC {
       lines = {
         { id = "skb_default", text = "Then you've paid for it twice, once at market and once by giving it away, and I'm grateful for both. I'll mark your name in the ledger beside the clean bundles, which is a very short list." },
       },
-      choices = { { text = "Something else, Belanaa.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Belanaa.", next = "BACK" } },
     },
     sk_secret = {
       lines = {
@@ -637,7 +637,7 @@ P:NPC {
         { text = "Does it harm them?", next = "w8_grow2" },
         { text = "Sideways plants. That's Dalaran for you.", next = "w8_grow2" },
         { text = "I'm an herbalist. Can I see the silverleaf?", next = "w8_grow2", when = { profession = "Herbalism" } },
-        { text = "Something else, Alfina.", next = "BACK" },
+        { text = "Let me ask you about something else, Alfina.", next = "BACK" },
       },
     },
     w8_grow2 = {
@@ -657,7 +657,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep soil under my hands, whatever the city says.", next = "BACK", reply = "Good, and take a cutting with you when you go. A druid with a pot of earth in their pack is never quite lost.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The arcane has seasons of its own. I've felt them.", next = "BACK", reply = "Perhaps it does, and perhaps that's exactly what my people told themselves before the Well tore the world in two. Feel them carefully.", fx = { align = { light = -1 } } },
-        { text = "Something else, Alfina.", next = "BACK" },
+        { text = "Let me ask you about something else, Alfina.", next = "BACK" },
       },
     },
     d_moon = {
@@ -666,7 +666,7 @@ P:NPC {
       choices = {
         { text = "Then teach from Moonglade, Alfina, not from here.", next = "BACK", reply = "And leave the Skyborne's druids to learn from books in a tower? Someone has to carry the glade to them, and it seems it's me.", fx = { align = { order = 1 } } },
         { text = "Someone must bring the glade to the cities. I'm glad it's you.", next = "BACK", reply = "Thank you, though the glade grumbles about the journey. So do my knees, on all those stairs.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "united" } } },
-        { text = "Something else, Alfina.", next = "BACK" },
+        { text = "Let's speak of something else, Alfina.", next = "BACK" },
       },
     },
     hello = {

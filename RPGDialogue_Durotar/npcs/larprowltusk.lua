@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Don't you get cold?", next = "w2ration2" },
         { text = "I couldn't go a night without a fire.", next = "w2ration2" },
-        { text = "Something else, scout.", next = "BACK" },
+        { text = "Let me ask you about something else, scout.", next = "BACK" },
       },
     },
     w2ration2 = {
@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "pw_default", text = "Gar'Thok in Razor Hill would love that, mon, a big fight on open ground. But every warrior who fall on that ground be one the Horde lose for nothing, when we could have stopped it with a torch." } },
       choices = {
         { text = "Then we stop it with a torch.", next = "bloodshed" },
-        { text = "Something else, Lar.", next = "BACK" },
+        { text = "Let me ask you about something else, Lar.", next = "BACK" },
       },
     },
     bloodshed = {

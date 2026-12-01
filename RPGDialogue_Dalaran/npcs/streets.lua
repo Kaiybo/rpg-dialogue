@@ -39,7 +39,7 @@ P:NPC {
         { text = "An antique's only worth what some fool will pay.", next = "BACK", reply = "Ha! There's truth in that, {g:lad|lass}, but I'll not have ye callin' my customers fools.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then perhaps you shouldn't sell grave-goods, Brammold.", next = "BACK", reply = "Perhaps I shouldn't, an' perhaps I'll think on it, though the margins are awful temptin'. Ye've a conscience on ye, friend.", fx = { align = { light = 1 } } },
         { text = "Quiet urns fetch a better price. You owe me a cut.", next = "BACK", reply = "Ha! A cut, says the hero. I'll stand ye a drink, an' that's the most ye'll get from a Deepmine.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brammold.", next = "BACK" },
+        { text = "Let's speak of something else, Brammold.", next = "BACK" },
       },
     },
 
@@ -283,7 +283,7 @@ P:NPC {
       lines = {
         { id = "bw_default", text = "Some of it works far too well, which is the trouble. I bought a little brass compass from him that points at whatever you've lost, and so far it has found two cats, a spoon and a magus who very much did not want to be found." },
       },
-      choices = { { text = "Something else, Lizi.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Lizi?", next = "BACK" } },
     },
     engineer = {
       lines = {

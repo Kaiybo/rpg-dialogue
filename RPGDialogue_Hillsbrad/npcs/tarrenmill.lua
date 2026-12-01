@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the road red until Southshore breaks.", next = "BACK", reply = "That is the Dark Lady's work, and you do it well. Mind their paladins; they come back up just as stubbornly as we do.", fx = { align = { honor = -1 } } },
         { text = "I fight them fairly. I'll not ambush their wounded.", next = "BACK", reply = "Fair is a living word, {class}. Keep it if you like, but don't let it slow your blade when they come over that hill.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Executor.", next = "BACK" },
+        { text = "Let's speak of something else, Executor.", next = "BACK" },
       },
     },
 
@@ -57,7 +57,7 @@ P:NPC {
         { text = "Then stop waiting. The Forsaken need nobody's approval.", next = "BACK", reply = "Spoken like one of the Dark Lady's own. We earned our freedom in the Undercity's mud, and we owe no one an apology for surviving.", fx = { align = { order = -1 } } },
         { text = "I'll camp where you tell me and keep my nose to myself.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What happened to make you say that?", next = "prej_why" },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I had something else on my mind, High Executor.", next = "BACK" },
       },
     },
     prej_why = {
@@ -65,13 +65,13 @@ P:NPC {
       choices = {
         { text = "One coward doesn't speak for the whole Horde.", next = "BACK", reply = "Perhaps not, but he spoke loudly enough that I heard nothing else that spring. Show me a better orc and I'll gladly revise my opinion.", fx = { align = { honor = 1 } } },
         { text = "Then trust only your own dead. It's the safer bet.", next = "BACK", reply = "It has been safe enough so far. The dead do not run when the militia comes up the road, because the dead have nowhere else to go.", fx = { align = { honor = -1 } } },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "Let me ask you about something else, High Executor.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Do that, and do it twice, and I may start remembering your name instead of your smell." } },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I'd like to talk about something else, High Executor.", next = "BACK" },
       },
     },
     opn_sylvanas = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "opn_sylvanas_r_default", text = "Keep them, then. The dead are patient, and opinions surface eventually." },
       },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I had something else on my mind, High Executor.", next = "BACK" },
       },
     },
     opn_sylvanas_r_loyal = {
@@ -100,7 +100,7 @@ P:NPC {
         { id = "opn_sylvanas_r_loyal", text = "Good. Loyalty is rare among the living and rarer among their allies. I will remember it when the reports are written." },
       },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "Let me ask you about something else, High Executor.", next = "BACK" },
       },
     },
     opn_sylvanas_r_distrust = {
@@ -108,7 +108,7 @@ P:NPC {
         { id = "opn_sylvanas_r_distrust", text = "Watch her, then, from very far away. Tarren Mill is close enough for her to hear it, and I am close enough to tell her." },
       },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I had something else on my mind, High Executor.", next = "BACK" },
       },
     },
     opn_sylvanas_r_useful = {
@@ -116,7 +116,7 @@ P:NPC {
         { id = "opn_sylvanas_r_useful", text = "Useful. That is how the orcs speak of us all. It is honest, at least, and honesty I can use." },
       },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I had something else on my mind, High Executor.", next = "BACK" },
       },
     },
     opn_sylvanas_r_dangerous = {
@@ -124,7 +124,7 @@ P:NPC {
         { id = "opn_sylvanas_r_dangerous", text = "My opinion of Lord Varimathras was not requested, and yours is noted. Do not say it in the Undercity." },
       },
       choices = {
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I have another question for you, High Executor.", next = "BACK" },
       },
     },
     xcl_sm = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "Kill those who fight and spare those who run.", next = "BACK", reply = "That is the order, and you understand it exactly. A survivor who runs to Southshore is worth more to us than a corpse.", fx = { align = { honor = 1 } } },
         { text = "Spare none. Fear spreads faster when no one escapes.", next = "BACK", reply = "Fear spreads fastest when someone is left to carry it, and the Marshal must hear the story. Follow my orders, not your appetite.", fx = { align = { honor = -1 } } },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "Let's speak of something else, High Executor.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -177,7 +177,7 @@ P:NPC {
       choices = {
         { text = "Fear is a weapon. I'll use it well.", next = "BACK", reply = "Then use it on Southshore, and use it well. I want the farmers barring their doors before the sun is down.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll fight soldiers, not frighten farmers.", next = "BACK", reply = "A noble sentiment, and a very living one. The soldiers are farmers here, and you'll learn that soon enough.", fx = { align = { light = 1 } } },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "I have another question for you, High Executor.", next = "BACK" },
       },
     },
     xmage = {
@@ -207,7 +207,7 @@ P:NPC {
       choices = {
         { text = "I'll mend your soldiers, High Executor. That's the work.", next = "BACK", reply = "Good. A soldier mended is a soldier on the ridge tomorrow, and I'd rather spare Lydon the pleasure of his needles.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll heal who I choose. Your line is your affair.", next = "BACK", reply = "Then choose quickly, priest, because the line bleeds whether you approve of it or not. I'll remember who you chose.", fx = { align = { order = -1 } } },
-        { text = "Something else, High Executor.", next = "BACK" },
+        { text = "Let's speak of something else, High Executor.", next = "BACK" },
       },
     },
     hello = {
@@ -251,6 +251,7 @@ P:NPC {
         { id = "h_again2", text = "Continue. You are not dismissed yet." },
       },
       choices = {
+        { text = "What news from the Alterac Mountains?", next = "da_alterac" },
         { text = "Does the Earth Mother turn her back on the Forsaken?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why fight over Southshore?", next = "why" },
         { text = "What are your orders, High Executor?", next = "orders" },
@@ -276,6 +277,54 @@ P:NPC {
         { text = "I served in the Hillsbrad militia, High Executor, against the dead.", next = "xorig_militia", when = { origin = "forsaken_hillsbrad_militia" } },
         { text = "I'll take my leave.", next = "END" },
         { text = "Southshore's soldiers keep coming at Tarren Mill, Executor.", next = "dd_honor", when = { honorKills = { min = 100 } } },
+      },
+    },
+    da_alterac = {
+      lines = {
+        { id = "daa_default", narr = "She turns toward the snow-capped peaks to the north, her voice as cold as they are.", text = "War, as always. The Stormpike dwarves have come digging into the valley, and the Frostwolf clan, who have lived there since before Thrall was born, refuse to be dug out. The Dark Lady sends what she can spare to the Frostwolves. Every corpse in that valley is one less Alliance soldier at my gates." },
+      },
+      choices = {
+        { text = "Why do the Stormpike want the valley?", next = "da_al_why" },
+        { text = "Do the Frostwolves welcome the Forsaken?", next = "da_al_welcome" },
+        { text = "Then send more. Crush the Stormpike.", next = "da_al_crush", fx = { align = { honor = -1 } } },
+        { text = "The Frostwolves' home is worth defending for its own sake.", next = "da_al_home", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    da_al_why = {
+      lines = {
+        { id = "daaw_default", text = "They claim they are hunting relics and iron. Perhaps they are. But a fortress at the head of that valley would look down on the whole of Hillsbrad, and I do not believe dwarves dig that deep for history." },
+      },
+      choices = {
+        { text = "A shrewd guess.", next = "BACK", reply = "I have had a long time to think. The dead do not sleep.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    da_al_welcome = {
+      lines = {
+        { id = "daawe_default", text = "Welcome is a strong word. Drek'Thar tolerates us, for the Warchief's sake. His wolves bristle when my deathguards pass. But he takes our swords, and he does not ask where we got them. That is enough." },
+      },
+      choices = {
+        { text = "An honest alliance, then.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    da_al_crush = {
+      lines = {
+        { id = "daac_default", narr = "Something like a smile tugs at her ruined lips.", text = "With pleasure, if I had the troops to spare. Southshore keeps most of my attention. Go yourself, if you are eager. The Frostwolves always need more blades, and they pay in honor." },
+      },
+      choices = {
+        { text = "Maybe I will.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    da_al_home = {
+      lines = {
+        { id = "daah_default", text = "Sentiment. Still, I lost my home to an army that came in the night and did not leave. I suppose I understand the wolves better than I would like." },
+      },
+      choices = {
+        { text = "That's a hard thing to share.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xorig_militia = {
@@ -608,7 +657,7 @@ P:NPC {
         { id = "opn_plague_r_default", text = "Nobody does. That's why they keep me out here with the birds." },
       },
       choices = {
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "I had something else on my mind, Lydon.", next = "BACK" },
       },
     },
     opn_plague_r_necessary = {
@@ -616,7 +665,7 @@ P:NPC {
         { id = "opn_plague_r_necessary", text = "Necessary. That's the Society's word too, and they say it so often it's lost all its flavour. Not that I'd taste it anyway." },
       },
       choices = {
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "I had something else on my mind, Lydon.", next = "BACK" },
       },
     },
     opn_plague_r_wrong = {
@@ -624,7 +673,7 @@ P:NPC {
         { id = "opn_plague_r_wrong", text = "An abomination! Oh, that's good, say it again more slowly. No, don't; the Executor's listening, and I've no wish to learn what the Society does with traitors on Umpi." },
       },
       choices = {
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "Let's speak of something else, Lydon.", next = "BACK" },
       },
     },
     opn_plague_r_dangerous = {
@@ -632,7 +681,7 @@ P:NPC {
         { id = "opn_plague_r_dangerous", text = "Yes, that's rather the point of it. I've noticed it doesn't care, and I've noticed I don't either, which is the more worrying of the two." },
       },
       choices = {
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "Let me ask you about something else, Lydon.", next = "BACK" },
       },
     },
     opn_plague_r_justice = {
@@ -640,7 +689,7 @@ P:NPC {
         { id = "opn_plague_r_justice", text = "Choke on it. Master Apothecary Faranell would hug you, if he hugged, which he doesn't, because things fall off." },
       },
       choices = {
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "Can we turn to something else, Lydon?", next = "BACK" },
       },
     },
     xfpala = {
@@ -661,7 +710,7 @@ P:NPC {
       choices = {
         { text = "Beasts don't deserve your plague. Test it on the enemy.", next = "BACK", reply = "The enemy is busy fighting me, unfortunately, so the boars will have to do for now. I'll keep your preference in my notes.", fx = { align = { light = 1 } } },
         { text = "Whatever serves the Dark Lady. Test on anything that breathes.", next = "BACK", reply = "Spoken like a true Society man, though you're not one, I think. Rats breathe, and so do boars, and so does a good deal of Southshore.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "Let me ask you about something else, Lydon.", next = "BACK" },
       },
     },
     xhcast = {
@@ -696,7 +745,7 @@ P:NPC {
       choices = {
         { text = "Give me what I need for the blade. I'll use it carefully.", next = "BACK", reply = "Blue, then, and keep it well away from your own fingers. A rogue with a poisoned thumb is a very short story.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd like to know what's in the black bottles, Lydon.", next = "BACK", reply = "So would I, sometimes, and I've been making them for months. Best not to ask questions the Society hasn't answered for me either.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lydon.", next = "BACK" },
+        { text = "Can we turn to something else, Lydon?", next = "BACK" },
       },
     },
     xlock = {
@@ -923,7 +972,7 @@ P:NPC {
       choices = {
         { text = "They'd have burned you without a thought. Don't mourn them.", next = "BACK", reply = "I don't, and that's the trouble. Go on, then; the Deathguard will want to buy you something you can't drink.", fx = { align = { light = -1 } } },
         { text = "It's all right to remember the apples, Shay.", next = "BACK", reply = "Is it? Then I'll remember them, quietly, and you'll keep that between us and the bar.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Something else, Shay.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shay.", next = "BACK" },
       },
     },
 
@@ -951,7 +1000,7 @@ P:NPC {
       choices = {
         { text = "A warrior should master his fears, not shout at them.", next = "BACK", reply = "Tell them that yourself, warrior, and see how far you get. They've been shouting at this bar since before I died.", fx = { align = { order = 1 } } },
         { text = "Let them rage. Fury kept us alive through worse.", next = "BACK", reply = "It kept me in business, at least. Let them rage, and I'll keep pouring.", fx = { align = { order = -1 } } },
-        { text = "Something else, Shay.", next = "BACK" },
+        { text = "I have another question for you, Shay.", next = "BACK" },
       },
     },
     xhcast = {
@@ -978,7 +1027,7 @@ P:NPC {
       choices = {
         { text = "I'll sit near the back door too. Old habits.", next = "BACK", reply = "Then you'll have good company, and you'll be the first one out if Southshore comes knocking. Sensible people, rogues.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll sit in the open. I've nothing to hide.", next = "BACK", reply = "Brave, or careless, and I can never tell the difference with the living. Sit where you like, then, and I'll keep the back door oiled.", fx = { align = { order = 1 } } },
-        { text = "Something else, Shay.", next = "BACK" },
+        { text = "I have another question for you, Shay.", next = "BACK" },
       },
     },
     xmage = {
