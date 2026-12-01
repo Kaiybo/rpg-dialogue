@@ -2284,6 +2284,7 @@ P:NPC {
         { id = "h_again2", text = "What else, little one? The wind and I have time." },
       },
       choices = {
+        { text = "What does the wind tell you, Grandmother?", next = "wt_wind" },
         { text = "What do the winds tell you?", next = "winds" },
         { text = "Why does the festival matter to you?", next = "matters" },
         { text = "You seem amused by all this.", next = "amused" },
@@ -2294,6 +2295,54 @@ P:NPC {
         { text = "Shall we honour the ancestors together?", next = "ytauren", when = { race = "Tauren" } },
         { text = "Why stand here by the Ratchet road, Elder?", next = "w5_road" },
         { text = "Farewell, Elder.", next = "END" },
+      },
+    },
+    wt_wind = {
+      lines = {
+        { id = "wtw_default", narr = "She closes her eyes and tilts her head toward the sea breeze, as if listening to a friend.", text = "Everything, if you are patient. The wind passes over every village and battlefield and grave in Kalimdor, little one. It carries smoke from the Barrens, salt from the sea, and once a year, the songs from Moonglade. An old spirit only has to listen." },
+      },
+      choices = {
+        { text = "What does it say tonight?", next = "wt_wi_tonight" },
+        { text = "Did you listen to it in life too?", next = "wt_wi_life" },
+        { text = "The spirits speak through the wind. Heed them.", next = "wt_wi_heed", fx = { align = { light = 1 } } },
+        { text = "Wind is only wind. Trust your own eyes.", next = "wt_wi_eyes", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    wt_wi_tonight = {
+      lines = {
+        { id = "wtwt_default", text = "That someone in Ratchet is cooking fish badly, that a storm is building past the Merchant Coast, and that you are going to walk a long road soon. The wind is very good at fish and storms. The rest, I add myself." },
+      },
+      choices = {
+        { text = "Ha! That's honest.", next = "BACK", reply = "An old grandmother has earned a little embroidery.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    wt_wi_life = {
+      lines = {
+        { id = "wtwl_default", text = "Every day of it. I was a weather-watcher for my village. I told the hunters when to ride and the families when to take down the tents. I was wrong only twice. Once about rain, and once about a husband." },
+      },
+      choices = {
+        { text = "Only twice? Impressive.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    wt_wi_heed = {
+      lines = {
+        { id = "wtwh_default", narr = "She smiles, warm and crinkled.", text = "Yes, little one. The ancestors are everywhere, but they speak softly. The wind is the loudest voice they have." },
+      },
+      choices = {
+        { text = "I'll listen more closely.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    wt_wi_eyes = {
+      lines = {
+        { id = "wtwe_default", text = "Eyes are good, little one. Use them. But eyes see only what is in front of you, and the wind knows what is coming from behind. A wise traveller uses both." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_road = {
