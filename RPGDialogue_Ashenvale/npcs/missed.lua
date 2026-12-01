@@ -172,6 +172,7 @@ P:NPC {
         { id = "h_again2", text = "I am still here, a little. What would you know?" },
       },
       choices = {
+        { text = "Could the satyrs ever be redeemed?", next = "an_satyr" },
         { text = "What is the Branch of Cenarius?", next = "branch" },
         { text = "Who is Geltharis?", next = "geltharis" },
         { text = "Let me tend your wounds.", next = "wounds" },
@@ -181,6 +182,54 @@ P:NPC {
         { text = "Is there anything you would have me do, besides the Branch?", next = "wish" },
         { text = "What was your favourite place in these woods?", next = "w_place" },
         { text = "Rest now. I will find him.", next = "END" },
+      },
+    },
+    an_satyr = {
+      lines = {
+        { id = "ans_default", narr = "She closes her eyes, and the leaves in her hair tremble.", text = "They were kaldorei once, Highborne who bargained with the Legion and were twisted into these shapes. Father says nothing is beyond the reach of the forest's healing. But I have felt their hands on me, and I do not know if I believe him." },
+      },
+      choices = {
+        { text = "What did Cenarius say of them?", next = "an_sa_father" },
+        { text = "Have any satyrs ever turned back?", next = "an_sa_turned" },
+        { text = "Even they deserve a chance at mercy.", next = "an_sa_mercy", fx = { align = { light = 1 } } },
+        { text = "They chose the Legion. Let them answer for it.", next = "an_sa_answer", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    an_sa_father = {
+      lines = {
+        { id = "ansf_default", text = "That every living thing remembers what it was, somewhere deep in the root. He said the satyrs remember being elves, and that is why they hate the elves so fiercely. Hate, he said, is only grief that has forgotten its name." },
+      },
+      choices = {
+        { text = "That's a wise thing to say.", next = "BACK", reply = "He was very wise. I miss him every day.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    an_sa_turned = {
+      lines = {
+        { id = "anst_default", text = "None that I know of. The druids tell of one, long ago, who wept at the edge of a moonwell and would not drink, and then would not leave. They do not tell how the story ended. I think that means it ended badly." },
+      },
+      choices = {
+        { text = "Maybe it ended kindly.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    an_sa_mercy = {
+      lines = {
+        { id = "ansm_default", narr = "She opens her eyes and looks at you with something like wonder.", text = "You have been through these woods, and still you say that. Father would like you. I will try to believe it too, when I am stronger." },
+      },
+      choices = {
+        { text = "Take your time.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    an_sa_answer = {
+      lines = {
+        { id = "ansa_default", text = "Part of me agrees, the part that still feels the ropes. But the forest does not hate, kind one. It only grows over things. I would rather grow than hate, if I can manage it." },
+      },
+      choices = {
+        { text = "That's admirable.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     branch = {
