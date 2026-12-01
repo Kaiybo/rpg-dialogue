@@ -3,6 +3,7 @@
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
+- Finkle Einhorn explains how he ended up inside the Beast.
 - Elder Stonespire tells what the stones of Winterspring remember.
 - Elder Windtotem tells what the wind carries to her.
 - Elder Winterhoof tells how a tauren spirit came to rest on a Booty Bay roof.
