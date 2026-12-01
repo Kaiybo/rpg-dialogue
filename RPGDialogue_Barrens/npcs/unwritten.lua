@@ -1503,6 +1503,7 @@ P:NPC {
         { id = "h_again2", text = "Something more, or are you just here for the company?" },
       },
       choices = {
+        { text = "Do you mend Horde and Alliance alike?", next = "mp_both" },
         { text = "Who comes to you for mending?", next = "patients" },
         { text = "Why not set up inside Ratchet?", next = "outside" },
         { text = "Do you ever mend people for free?", next = "free" },
@@ -1512,6 +1513,54 @@ P:NPC {
         { text = "A priest could heal them for free.", next = "xpriest", when = { class = "PRIEST" } },
         { text = "Who was the worst patient you ever mended?", next = "w5_worst" },
         { text = "I'm fine, thanks.", next = "END" },
+      },
+    },
+    mp_both = {
+      lines = {
+        { id = "mpb_default", narr = "She snorts and threads a needle without looking at it.", text = "Kid, blood's red on both sides, and coin's gold on both sides. I've stitched an orc grunt and a human footman on the same cot, back to back, while they argued about whose fault the fight was. Neither of 'em left without paying." },
+      },
+      choices = {
+        { text = "Did they ever fight on your cot?", next = "mp_bo_fight" },
+        { text = "Doesn't anyone object?", next = "mp_bo_object" },
+        { text = "A healer owes her skill to anyone who's bleeding.", next = "mp_bo_anyone", fx = { align = { honor = 1 } } },
+        { text = "Smart. Neutrality is just good business.", next = "mp_bo_business", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mp_bo_fight = {
+      lines = {
+        { id = "mpbf_default", text = "Once. I put a stitch in each of 'em that'd come undone if they moved too fast, and told 'em so. Funny how quickly two grown warriors can learn to sit still." },
+      },
+      choices = {
+        { text = "That's devious.", next = "BACK", reply = "That's medicine, kid. Look it up.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mp_bo_object = {
+      lines = {
+        { id = "mpbo_default", text = "The Baron's bruisers made noises, once. Then one of 'em got a harpoon through the leg, and guess who sewed it shut. Nobody's objected since. Ratchet needs me more than it needs a quarrel." },
+      },
+      choices = {
+        { text = "Smart position to be in.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mp_bo_anyone = {
+      lines = {
+        { id = "mpba_default", narr = "She pauses, needle in the air, and gives you a long look.", text = "Huh. Don't go spreading that around, or everyone'll expect it for free. But aye. Somebody's got to keep the fools of this world alive long enough to grow sense." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mp_bo_business = {
+      lines = {
+        { id = "mpbb_default", text = "Now you're talking like a goblin! Business is the only side worth picking. Wars come and go, but someone always needs bandages." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w5_worst = {
