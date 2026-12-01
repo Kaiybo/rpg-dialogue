@@ -891,6 +891,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Elder Dreamseer, and in life I read the dreams of my people for the signs the Earth Mother gave them. Now, for a few nights in the new year, I am the one who visits their sleep." } },
       again = { { id = "h_again", text = "Speak, dreamer. I am listening, even when my eyes are closed." } },
       choices = {
+        { text = "Can dreams be trusted, Elder?", next = "ds_trust" },
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
         { text = "I have come to pay my respects.", next = "respects" },
@@ -900,6 +901,54 @@ P:NPC {
         { text = "What happens when the festival ends?", next = "ymoon" },
         { text = "Do you dream, even now?", next = "w7_dream" },
         { text = "Rest well, Elder.", next = "END" },
+      },
+    },
+    ds_trust = {
+      lines = {
+        { id = "dst_default", narr = "The spirit smiles, and the sand at his hooves stirs in a breeze that isn't there.", text = "Dreams never lie, young one. But they rarely tell the truth plainly, either. A dream of fire may mean a war, or a hearth, or only that you slept too near the coals. The dream is honest. The dreamer is the one who gets it wrong." },
+      },
+      choices = {
+        { text = "What did you dream of me?", next = "ds_tr_me" },
+        { text = "How do you know which meaning is true?", next = "ds_tr_how" },
+        { text = "Dreams are the Earth Mother's voice. Heed them.", next = "ds_tr_heed", fx = { align = { order = 1 } } },
+        { text = "Dreams are just dreams. Trust what you can see.", next = "ds_tr_see", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_me = {
+      lines = {
+        { id = "dstm_default", text = "A road through tall grass, and you walking it alone, and then not alone. I do not know who joined you. Perhaps you will tell me, next festival." },
+      },
+      choices = {
+        { text = "I'll come back and tell you.", next = "BACK", reply = "Good. An old spirit likes to know how his dreams end.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ds_tr_how = {
+      lines = {
+        { id = "dsth_default", text = "You wait. The true meaning reveals itself in time, usually just after it would have been useful. That is the great joke of dreaming. The Earth Mother has a fine sense of humor." },
+      },
+      choices = {
+        { text = "That's frustrating.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ds_tr_heed = {
+      lines = {
+        { id = "dsthe_default", narr = "He nods, pleased.", text = "Then you will find the world speaks to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
+      },
+      choices = {
+        { text = "I'll try that.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ds_tr_see = {
+      lines = {
+        { id = "dsts_default", text = "Ha! A practical one. That is no bad thing. But one night you will dream something you cannot explain, and it will come true, and you will remember an old spirit in the desert who told you so." },
+      },
+      choices = {
+        { text = "We'll see.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     w7_dream = {
