@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Why do your sisters disagree?", next = "hu_view2" },
         { text = "That sounds like admiration and pity in one breath.", next = "hu_view2" },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for the glade's creatures as well.", next = "BACK", reply = "Thank you, {class}, for they deserve it as much as anyone. I pray for them too, every night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts don't need prayers, Conservator, and the balance is enough.", next = "BACK", reply = "Perhaps they do not, but I need them, after the cull. The balance does not ease my conscience.", fx = { align = { light = -1 } } },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let me ask you about something else, Conservator.", next = "BACK" },
       },
     },
     xapala = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "Then you are exactly the help the glade needs. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it threatens your young ones, I'll judge it myself.", next = "BACK", reply = "Then judge carefully, and come to me first if you are unsure. The young ones are my charge as well as yours.", fx = { align = { order = -1 } } },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound unsure of it.", next = "ne_why_tree2" },
-        { text = "Something else, Conservator.", next = "BACK" },
+        { text = "I have another question for you, Conservator.", next = "BACK" },
       },
     },
     ne_why_tree2 = {
@@ -398,7 +398,7 @@ P:NPC {
       choices = {
         { text = "I'll sheathe it as I pass. A courtesy costs nothing.", next = "BACK", reply = "Courtesy is never wasted on an old tree, warrior, and Aldrassil remembers more than you would guess. You have my gratitude, and perhaps its as well.", fx = { align = { order = 1 } } },
         { text = "A tree can't hear steel. I'll train where I like.", next = "BACK", reply = "Perhaps it cannot, but it remembers the war all the same. Train somewhere else, please.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -430,7 +430,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my spells quiet beneath its roots.", next = "BACK", reply = "Patience is easier to keep when it is not tested, and you have spared it a test today. Aldrassil and I are both grateful, mage.", fx = { align = { order = 1 } } },
         { text = "A tree can't mind magic, Melithar.", next = "BACK", reply = "Perhaps it cannot, but I would rather not find out. The High Priestess would not like it either.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xlock = {
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "Homesick for a mountain it never saw.", next = "ne_remember2" },
-        { text = "Something else, Melithar.", next = "BACK" },
+        { text = "Let's speak of something else, Melithar.", next = "BACK" },
       },
     },
     ne_remember2 = {
@@ -684,7 +684,7 @@ P:NPC {
       lines = {
         { id = "wtn2_default", text = "Elanaria trains warriors on the terrace in Darnassus, and she's a proud one who'll test you before she teaches you, which is the right way round. From up here I've watched a great many young warriors run down that path, and the ones who came back were never the fastest." },
       },
-      choices = { { text = "Something else, Tenaron.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Tenaron.", next = "BACK" } },
     },
     hunter_tn = {
       lines = {
@@ -741,6 +741,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. I've been up here a long while; I can listen a while longer." },
       },
       choices = {
+        { text = "What was it like, to lose your immortality?", next = "tn_mortal" },
         { text = "Who leads your people, now that Malfurion sleeps?", next = "op_ask" },
         { text = "What lies beyond the glade?", next = "beyond" },
         { text = "Filling a phial seems a small errand for a first lesson.", next = "crown", when = { any = { { questActive = TODO_QUEST("Crown of the Earth") }, { questDone = TODO_QUEST("Crown of the Earth") } } } },
@@ -760,6 +761,54 @@ P:NPC {
         { text = "Do you hope every young one returns, Tenaron?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "Tell me what our people were, before the Sundering.", next = "ne_were", when = { race = "NightElf", maxLevel = 15 } },
         { text = "I'll go when I'm ready.", next = "END" },
+      },
+    },
+    tn_mortal = {
+      lines = {
+        { id = "tnm_default", narr = "The old elf is quiet for a long moment, watching the leaves of Aldrassil turn in the wind.", text = "Strange, more than terrible. For ten thousand years I never counted my days. When Nordrassil gave its strength to stop Archimonde, the World Tree's blessing went with it. One morning I found a grey hair, and I laughed, and then I wept." },
+      },
+      choices = {
+        { text = "Do you regret the sacrifice?", next = "tn_mo_regret" },
+        { text = "How have your people changed?", next = "tn_mo_changed" },
+        { text = "A short life lived fully is worth more than forever.", next = "tn_mo_short", fx = { align = { light = 1 } } },
+        { text = "Your people should find a way to win it back.", next = "tn_mo_back", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tn_mo_regret = {
+      lines = {
+        { id = "tnmr_default", text = "Never. The Legion would have taken the world. A few centuries of life in exchange for the whole of Azeroth is a bargain any of us would make again. But the young ones who never knew the old way do not always understand what was given." },
+      },
+      choices = {
+        { text = "Then tell them.", next = "BACK", reply = "That is why I sit on this branch and talk to everyone who climbs it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tn_mo_changed = {
+      lines = {
+        { id = "tnmc_default", text = "We are in a hurry, now, which we never were. Young sentinels rush to Ashenvale, young druids rush to the Dream. Everyone wants to do a thousand years of work before the grey comes. I counsel patience, and they look at me as though I were a tree." },
+      },
+      choices = {
+        { text = "Patience is easier for the old.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    tn_mo_short = {
+      lines = {
+        { id = "tnms_default", narr = "He smiles warmly.", text = "Spoken like one of the younger races. Perhaps that is the gift in it, learning from humans and dwarves how to treasure a single season. I am still learning. It is a slow lesson for an old elf." },
+      },
+      choices = {
+        { text = "You'll get there.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tn_mo_back = {
+      lines = {
+        { id = "tnmb_default", text = "Some would agree with you. The Archdruid planted Teldrassil in part for that very hope. But I have seen what happens when our people grasp too hard at power. The Well of Eternity was a reaching too far, and the world broke for it." },
+      },
+      choices = {
+        { text = "I hadn't thought of it that way.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     beyond = {
@@ -864,7 +913,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does no one tell the young ones this?", next = "ne_were2" },
-        { text = "Something else, Tenaron.", next = "BACK" },
+        { text = "Let me take this another way, Tenaron.", next = "BACK" },
       },
     },
     ne_were2 = {
@@ -1261,7 +1310,7 @@ P:NPC {
       choices = {
         { text = "I'll learn what you know first, then go in.", next = "BACK", reply = "I will tell you everything I know, warrior, though it is not much, and most of it is about how much the bites hurt. Listen well, then go.", fx = { align = { order = 1 } } },
         { text = "I'll go in. The studying can come after.", next = "BACK", reply = "Then go quickly, and keep your mouth closed. I will be here when you come back.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1311,7 +1360,7 @@ P:NPC {
       choices = {
         { text = "It wants what I tell it to want. Nothing more.", next = "BACK", reply = "I hope so, for both our sakes. The spiders at least are honest about it.", fx = { align = { order = 1 } } },
         { text = "You're wise to fear it, scholar.", next = "BACK", reply = "Thank you, and I will go on fearing it, from a respectful distance. The spiders are quite enough.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1376,7 +1425,7 @@ P:NPC {
     },
     steps = {
       lines = { { id = "s_default", text = "Inside the tree, everyone asks me about spiders. Out here hardly anyone does, and one at a time suits me far better." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
+      choices = { { text = "That seems fair to me.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     cave = {
       lines = { { id = "c_default", text = "Webwood spiders, their nest, and deep at the back one big enough that the Sentinels name it: Githyiss the Vile. Don't go that far unless you mean to." } },

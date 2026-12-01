@@ -135,18 +135,18 @@ P:NPC {
       lines = { { id = "gate_default", text = "Because those who survived within have no reason left to trust what walks up from the south. I cannot blame them, having walked up from the south myself and seen what else is on the road." } },
       choices = {
         { text = "Have you called to them?", next = "called" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     called = {
       lines = { { id = "c_default", text = "Until my voice gave out, in the first weeks. Either nobody stands watch on the far side, or the watch has been told to hear nothing, and I honestly cannot say which I would find the easier to bear." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     fall = {
       lines = { { id = "f_default", text = "The prince of Lordaeron came north with an army of the dead, wanting the Sunwell for his master's purposes. He burned the forests my people had tended for seven thousand years and broke Silvermoon to reach it, and most of the high elves in the world died in his path." } },
       choices = {
         { text = "And yet you want to go back.", next = "back" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     back = {

@@ -71,7 +71,7 @@ P:NPC {
         { text = "What troubles their sleep?", next = "w8_grn2" },
         { text = "Keep singing to them, Elder.", next = "w8_grn2" },
         { text = "I know some of those songs, Elder.", next = "w8_grn2", when = { race = "NightElf" } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w8_grn2 = {

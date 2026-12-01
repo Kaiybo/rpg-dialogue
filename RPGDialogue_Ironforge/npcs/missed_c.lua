@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "Where do the silithid come from?", next = "from" },
         { text = "I've seen such hives outside the desert.", next = "elsewhere" },
-        { text = "Something else, Emissary.", next = "BACK" },
+        { text = "Can we turn to something else, Emissary?", next = "BACK" },
       },
     },
     from = {
@@ -93,7 +93,7 @@ P:NPC {
       },
       choices = {
         { text = "Your elders' silence would worry me.", next = "silence" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     silence = {
@@ -113,7 +113,7 @@ P:NPC {
     },
     horde = {
       lines = { { id = "ho_default", text = "It is not, and I have kin in Ashenvale who would be ashamed to hear me speak well of any who march under that banner. Yet the silithid do not ask whose forest they devour, and so the Circle does not ask whose hands defend it." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     forge = {
       lines = {
@@ -127,7 +127,7 @@ P:NPC {
         { id = "d_dwarf", when = { race = "Dwarf" }, text = "Because your people know better than any what it is to find something unwelcome when one digs. The silithid are tunnellers, and I had hoped a mountain of miners would understand that danger without my explaining it." },
         { id = "d_default", text = "Because the dwarves are stubborn, well armed and not easily frightened by what lives underground. I would sooner ask for their help while the trouble is still in the desert than beg for it when it has reached greener country." },
       },
-      choices = { { text = "Something else, Emissary.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Emissary.", next = "BACK" } },
     },
   },
   topics = {

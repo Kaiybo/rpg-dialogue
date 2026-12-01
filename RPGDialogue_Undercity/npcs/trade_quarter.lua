@@ -97,6 +97,7 @@ P:NPC {
         { id = "h_again2", text = "Still here? All right, ask your question, but quickly." },
       },
       choices = {
+        { text = "Why cockroaches, of all things?", next = "jp_why" },
         { text = "Why cockroaches, of all things?", next = "roaches" },
         { text = "I can't think who would buy cockroaches.", next = "buyers" },
         { text = "You were Jeremiah Felstone, weren't you?", next = "felstone", when = { questDone = TODO_QUEST("The Jeremiah Blues") } },
@@ -108,6 +109,54 @@ P:NPC {
       },
     },
 
+    jp_why = {
+      lines = {
+        { id = "jpw_default", narr = "He picks one up and lets it run across the back of his rotting hand.", text = "Because they lived. The plague came through, the city fell, the Scourge walked every street, and the roaches carried on as if nothing had happened. I respect that. Most of us didn't manage it half so well." },
+      },
+      choices = {
+        { text = "That's oddly inspiring.", next = "jp_wh_inspire" },
+        { text = "Who buys them?", next = "jp_wh_buy" },
+        { text = "Survival is all that matters, in the end.", next = "jp_wh_survive", fx = { align = { light = -1 } } },
+        { text = "There's more to life than just surviving.", next = "jp_wh_more", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    jp_wh_inspire = {
+      lines = {
+        { id = "jpwi_default", text = "Don't make it sound noble. They're bugs. But on bad nights, when I can't remember why I'm still standing, I watch them scurry about and think, well, if they can, so can I." },
+      },
+      choices = {
+        { text = "Whatever works.", next = "BACK", reply = "Exactly. Whatever works. Now buy one or move along.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jp_wh_buy = {
+      lines = {
+        { id = "jpwb_default", text = "Adventurers who want a pet that won't die on them. Apothecaries, for reasons I don't ask about. And the occasional orc who thinks they're a snack. I tell him they're not, and he buys three anyway." },
+      },
+      choices = {
+        { text = "Good for business, at least.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    jp_wh_survive = {
+      lines = {
+        { id = "jpws_default", narr = "He grunts, the closest thing he has to a laugh.", text = "Now you sound like a roach. That's a compliment, from me. Don't let anyone in this city tell you otherwise." },
+      },
+      choices = {
+        { text = "I'll take it.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jp_wh_more = {
+      lines = {
+        { id = "jpwm_default", text = "Maybe for you. For the rest of us down here, surviving is what we have left. You come back and tell me what more there is, once you've died once. I'll listen." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     roaches = {
       lines = { { id = "ro_default", text = "Because they're the only thing that lived through the plague without complaining. Rats got sick, dogs went mad, birds fell out of the sky, and the roaches just carried on, and I respect that." } },
       choices = {

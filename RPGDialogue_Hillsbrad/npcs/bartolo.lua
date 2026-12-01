@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "x7_wear2_l", text = "Ha! Both, perhaps, but you will only ever hear Bartolo admit the first. And on the coldest night of winter, my friend, Bartolo wears one, at home, where nobody can see, and he sleeps like a king." } },
       choices = {
         { text = "Your secret is safe with me.", next = "BACK", reply = "Bartolo trusts you, for you have the face of a customer." },
-        { text = "Something else, Bartolo.", next = "BACK" },
+        { text = "Let's speak of something else, Bartolo.", next = "BACK" },
       },
     },
     x7_buyers = {

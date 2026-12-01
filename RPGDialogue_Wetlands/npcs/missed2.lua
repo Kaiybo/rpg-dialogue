@@ -73,7 +73,7 @@ P:NPC {
       choices = {
         { text = "Please don't drop on people from the rafters.", next = "w8_hid2" },
         { text = "A cat's a good teacher for hiding.", next = "w8_hid2" },
-        { text = "Something else, Jesse.", next = "BACK" },
+        { text = "Let me ask you about something else, Jesse.", next = "BACK" },
       },
     },
     w8_hid2 = {
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "He's right. You do count for a lot.", next = "w8_frd2" },
         { text = "A priest is an odd best friend for a girl.", next = "w8_frd2" },
-        { text = "Something else, Regina.", next = "BACK" },
+        { text = "I'd like to talk about something else, Regina.", next = "BACK" },
       },
     },
     w8_frd2 = {
@@ -400,7 +400,7 @@ P:NPC {
         { text = "Where did the cannon end up?", next = "w8_hv2" },
         { text = "Sounds like the mule did most of the work.", next = "w8_hv2" },
         { text = "A dwarf's angle is always the right one.", next = "w8_hv2", when = { race = "Dwarf" } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Let's speak of something else, Thomas.", next = "BACK" },
       },
     },
     w8_hv2 = {
@@ -564,7 +564,7 @@ P:NPC {
         { text = "Will you go back to the mines one day?", next = "w8_mine2" },
         { text = "Guarding the pass matters more than ore.", next = "w8_mine2" },
         { text = "I mine too. The copper in Loch Modan is good.", next = "w8_mine2", when = { profession = "Mining" } },
-        { text = "Something else, Thar.", next = "BACK" },
+        { text = "I had something else on my mind, Thar.", next = "BACK" },
       },
     },
     w8_mine2 = {
@@ -731,7 +731,7 @@ P:NPC {
       choices = {
         { text = "What's the count today?", next = "w8_nrv2" },
         { text = "That's no way to live.", next = "w8_nrv2" },
-        { text = "Something else, Roggo.", next = "BACK" },
+        { text = "I have another question for you, Roggo.", next = "BACK" },
       },
     },
     w8_nrv2 = {
@@ -846,7 +846,7 @@ P:NPC {
       choices = {
         { text = "A gnoll licked your boot?", next = "w8_slp2" },
         { text = "You'd be safer at the inn.", next = "w8_slp2" },
-        { text = "Something else, Terl.", next = "BACK" },
+        { text = "I had something else on my mind, Terl.", next = "BACK" },
       },
     },
     w8_slp2 = {
@@ -898,7 +898,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stay well clear of Grim Batol.", next = "BACK", fx = { learn = { "grim_batol" } } },
-        { text = "Something else, Terl.", next = "BACK" },
+        { text = "Let's speak of something else, Terl.", next = "BACK" },
       },
     },
     ta_danger = {

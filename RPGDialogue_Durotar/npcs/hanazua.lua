@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "What do you tell her?", next = "w2food2" },
         { text = "A strange question to ask a wounded troll.", next = "w2food2" },
-        { text = "Something else, Hana'zua.", next = "BACK" },
+        { text = "Can we turn to something else, Hana'zua?", next = "BACK" },
       },
     },
     w2food2 = {
@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "g_default", text = "Gornek send the recruits out and count who come back, and he come by to grunt at my wound every morning. He don't say much, but he leave water, and that be how an orc say he worry." } },
       choices = {
         { text = "Then he's a good leader.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Hana'zua.", next = "BACK" },
+        { text = "Let's speak of something else, Hana'zua.", next = "BACK" },
       },
     },
     heal = {

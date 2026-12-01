@@ -42,6 +42,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. We have time, and in here that is a rare thing to say." },
       },
       choices = {
+        { text = "What will you do when this war is over?", next = "ag_after" },
         { text = "What is imprisoned beneath this temple?", next = "cthun" },
         { text = "Why have the bronze dragons involved themselves?", next = "nozdormu" },
         { text = "What happened in the War of the Shifting Sands?", next = "war" },
@@ -51,6 +52,54 @@ P:NPC {
         { text = "What would happen if I tried to bend time here?", next = "mage_time", when = { class = "MAGE" } },
         { text = "Do you have work for me?", next = "BUSINESS" },
         { text = "Farewell, Andorgos.", next = "END" },
+      },
+    },
+    ag_after = {
+      lines = {
+        { id = "aga_default", narr = "The blue dragon's gaze drifts to the great carved walls, where the old god's servants are etched in their thousands.", text = "Return north, and tell my father's brood what we found beneath these sands. Then, I think, watch. A thing as old as C'Thun does not die quietly, and I mean to be certain these sands stay silent." },
+      },
+      choices = {
+        { text = "You think it could rise again?", next = "ag_af_where" },
+        { text = "Will your flight help mortals again?", next = "ag_af_help" },
+        { text = "The dragonflights should guard the world together, always.", next = "ag_af_together", fx = { align = { order = 1 } } },
+        { text = "Mortals should fight their own wars, without dragons.", next = "ag_af_alone", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ag_af_where = {
+      lines = {
+        { id = "agaw_default", text = "I think it slept for ages before, and no one believed it was there. I would rather keep a long watch over an empty tomb than be wrong a second time." },
+      },
+      choices = {
+        { text = "That's not comforting.", next = "BACK", reply = "It was not meant to be. Comfort is for those who do not have to keep watch.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ag_af_help = {
+      lines = {
+        { id = "agah_default", text = "When the need is great enough, and the Aspects agree. That is rarely, and it is slow. You saw how long it took to forge the Scepter and open these gates. Do not wait for us. We are always late." },
+      },
+      choices = {
+        { text = "Late is better than never.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ag_af_together = {
+      lines = {
+        { id = "agat_default", text = "So Nozdormu's children say, and my own father once agreed. But the flights have not stood together in ten thousand years, not truly. This war was a beginning. I would like to believe it will not be the end." },
+      },
+      choices = {
+        { text = "Then hold on to it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ag_af_alone = {
+      lines = {
+        { id = "agal_default", narr = "He makes a low sound that might be a laugh.", text = "Bold, for someone standing in a temple dragons helped open. But perhaps you are right. Your kind fought here as fiercely as any of us. Perhaps one day you will not need us at all." },
+      },
+      choices = {
+        { text = "Perhaps.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     cthun = {
@@ -278,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them sooner.", next = "BACK", reply = "Perhaps. You mortals always say that, as if time were short. For you, it is." },
-        { text = "Something else, Vethsera.", next = "BACK" },
+        { text = "Let's speak of something else, Vethsera.", next = "BACK" },
       },
     },
     w8_rest = {
@@ -287,7 +336,7 @@ P:NPC {
         { text = "That sounds exhausting.", next = "w8_rest2" },
         { text = "Can the Old God really reach into dreams?", next = "w8_rest2" },
         { text = "A druid guards their dreams too.", next = "w8_rest2", when = { class = "DRUID" } },
-        { text = "Something else, Vethsera.", next = "BACK" },
+        { text = "I had something else on my mind, Vethsera.", next = "BACK" },
       },
     },
     w8_rest2 = {

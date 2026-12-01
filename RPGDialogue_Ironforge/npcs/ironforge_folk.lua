@@ -55,7 +55,7 @@ P:NPC {
         { id = "opn_crusade_r_default", text = "Then keep yer eyes open when ye go north, an' judge 'em by what they do tae the farmers, no' by what they shout." },
       },
       choices = {
-        { text = "Something else, Brandur.", next = "BACK" },
+        { text = "Let me take this another way, Brandur.", next = "BACK" },
       },
     },
     opn_crusade_r_admire = {
@@ -63,7 +63,7 @@ P:NPC {
         { id = "opn_crusade_r_admire", text = "Fightin', aye, an' I'll grant 'em that much. But a paladin's no' measured by how hard he swings; he's measured by who he spares, an' they've stopped sparin' anyone." },
       },
       choices = {
-        { text = "Something else, Brandur.", next = "BACK" },
+        { text = "Let me ask you about something else, Brandur.", next = "BACK" },
       },
     },
     opn_crusade_r_hate = {
@@ -71,7 +71,7 @@ P:NPC {
         { id = "opn_crusade_r_hate", text = "Hard words, an' I've thought 'em myself on a bad night. Just mind ye don't hate 'em the way they hate everyone else, or ye're halfway tae wearin' the tabard." },
       },
       choices = {
-        { text = "Something else, Brandur.", next = "BACK" },
+        { text = "Let me take this another way, Brandur.", next = "BACK" },
       },
     },
     opn_crusade_r_pity = {
@@ -79,7 +79,7 @@ P:NPC {
         { id = "opn_crusade_r_pity", text = "Aye, that's the right of it, an' it's the hardest thing tae hold ontae when one o' them's comin' at ye wi' a torch. Hold ontae it anyway." },
       },
       choices = {
-        { text = "Something else, Brandur.", next = "BACK" },
+        { text = "Let me take this another way, Brandur.", next = "BACK" },
       },
     },
     xpt_brandur = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = {
         { text = "Rohan's right. Faith must be understood before it's wielded.", next = "BACK", reply = "Och, ye've joined his side, have ye, an' now I'll never hear the end o' it, so dinnae tell him ye said that, I beg ye.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You're right, Brandur. Faith is lived, not studied.", next = "BACK", reply = "Ha, ye've a good head on ye, an' I'll be tellin' Rohan ye said so at supper, an' then I'll watch his beard go all prickly.", fx = { align = { order = -1 } } },
-        { text = "Something else, Brandur.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brandur.", next = "BACK" },
       },
     },
     xrogue = {
@@ -270,7 +270,7 @@ P:NPC {
       choices = {
         { text = "The stone doesn't judge. That's why I trust it.", next = "BACK", reply = "Maybe that's a comfort, an' maybe it's a lack, for I'd want somethin' that tells me when I've done wrong, but I'll no' judge yer stone for it.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "Kindness is mine to bring. The stone gives strength.", next = "BACK", reply = "That's a fine answer, an' it means ye'd make a decent paladin if ye ever got tired o' talkin' tae rocks, so keep bringin' it.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Something else, trainer.", next = "BACK" },
+        { text = "I have another question for you, trainer.", next = "BACK" },
       },
     },
   },
@@ -384,7 +384,7 @@ P:NPC {
       choices = {
         { text = "Then I'll visit them in Stormwind. Every child deserves someone to look up to.", next = "BACK", reply = "You'd make their whole month, and some of them would follow you to the door and try to carry your hammer, so be ready for that.", fx = { align = { light = 1 } } },
         { text = "I'm no hero for children. They need parents, not paladins.", next = "BACK", reply = "They do need parents, and that's what breaks my heart, but until they have them, a kind face in armour isn't such a terrible thing.", fx = { align = { light = -1 } } },
-        { text = "Something else, John.", next = "BACK" },
+        { text = "I'd like to talk about something else, John.", next = "BACK" },
       },
     },
     hello = {

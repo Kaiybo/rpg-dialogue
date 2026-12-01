@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "eldre_why_d", text = "Hunger, I think, though they would call it preservation. Shandris's scouts say the ogres of the Gordunni have pushed into the outer courts, and still the ones within will not come out, because what they guard matters more to them than their own lives." } },
       choices = {
         { text = "Then the ogres may do our work for us.", next = "BACK", reply = "Perhaps, though I would not trust an ogre with anything so dangerous." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     fmoon = {
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "mage_jab_d", text = "Some of them say so, and they say it while wearing robes that I or someone like me has bound. A mage casts a spell and it is gone in a breath, but an enchantment stays with its bearer for years, and I know which of the two I would rather answer for." } },
       choices = {
         { text = "Fair enough. You've made your point.", next = "BACK", reply = "Then you have learned more than most of your order do in a season." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     art = {
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Sea giants? Near the coast?", next = "w7_sail2" },
         { text = "You'd see more fish further out.", next = "w7_sail3" },
-        { text = "Something else, Harklane.", next = "BACK" },
+        { text = "Let's speak of something else, Harklane.", next = "BACK" },
       },
     },
     w7_sail2 = {
@@ -370,7 +370,7 @@ P:NPC {
       choices = {
         { text = "The cats dislike fish?", next = "w7_feed2" },
         { text = "An island's no place to keep beasts.", next = "w7_feed3" },
-        { text = "Something else, Antarius.", next = "BACK" },
+        { text = "I have another question for you, Antarius.", next = "BACK" },
       },
     },
     w7_feed2 = {
@@ -537,7 +537,7 @@ P:NPC {
       choices = {
         { text = "What grows on the shore?", next = "w7_supply2" },
         { text = "You must know every ship by sight.", next = "w7_supply3" },
-        { text = "Something else, Jadenvis.", next = "BACK" },
+        { text = "Can we turn to something else, Jadenvis?", next = "BACK" },
       },
     },
     w7_supply2 = {
@@ -696,7 +696,7 @@ P:NPC {
       choices = {
         { text = "Who gathers the honey?", next = "w7_feast2" },
         { text = "That's a lot of trouble for one cake.", next = "w7_feast3" },
-        { text = "Something else, Loorana.", next = "BACK" },
+        { text = "I had something else on my mind, Loorana.", next = "BACK" },
       },
     },
     w7_feast2 = {
@@ -862,7 +862,7 @@ P:NPC {
       choices = {
         { text = "Did you bring it back?", next = "w7_rare2" },
         { text = "It's probably just a common bloom.", next = "w7_rare3" },
-        { text = "Something else, Tarhus.", next = "BACK" },
+        { text = "Let me ask you about something else, Tarhus.", next = "BACK" },
       },
     },
     w7_rare2 = {
@@ -1024,7 +1024,7 @@ P:NPC {
       choices = {
         { text = "Why did the troll leave it?", next = "w7_hard2" },
         { text = "Raptors are just bad-tempered.", next = "w7_hard3" },
-        { text = "Something else, Shyrka.", next = "BACK" },
+        { text = "Let's speak of something else, Shyrka.", next = "BACK" },
       },
     },
     w7_hard2 = {
@@ -1242,7 +1242,7 @@ P:NPC {
         { text = "What the Grimtotem do is no shame of mine.", next = "BACK",
           reply = "No, not yours, and I would not lay it on you. Only remember that the forest does not ask which tribe set the cage, only who opened it.",
           fx = { align = { honor = -1 } } },
-        { text = "Something else, Jannos.", next = "BACK" },
+        { text = "Can we turn to something else, Jannos?", next = "BACK" },
       },
     },
     teach = {
@@ -1385,7 +1385,7 @@ P:NPC {
       choices = {
         { text = "Who usually wins?", next = "w7_angelas2" },
         { text = "She sounds more sensible than you.", next = "w7_angelas3" },
-        { text = "Something else, Troyas.", next = "BACK" },
+        { text = "I had something else on my mind, Troyas.", next = "BACK" },
       },
     },
     w7_angelas2 = {
@@ -1808,7 +1808,7 @@ P:NPC {
       choices = {
         { text = "How long do you rest?", next = "w7_sleep2" },
         { text = "You can't rest while you guard Shay.", next = "w7_sleep3" },
-        { text = "Something else, Rockbiter.", next = "BACK" },
+        { text = "Let me ask you about something else, Rockbiter.", next = "BACK" },
       },
     },
     w7_sleep2 = {
@@ -1968,7 +1968,7 @@ P:NPC {
       choices = {
         { text = "Was he hurt?", next = "w7_careless2" },
         { text = "I'll take that warning seriously.", next = "w7_careless3" },
-        { text = "Something else, Kylanna.", next = "BACK" },
+        { text = "Let me ask you about something else, Kylanna.", next = "BACK" },
       },
     },
     w7_careless2 = {
@@ -2138,7 +2138,7 @@ P:NPC {
       choices = {
         { text = "Can I sit there?", next = "w7_spot2" },
         { text = "One plank's as good as another.", next = "w7_spot3" },
-        { text = "Something else, Brannock.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brannock.", next = "BACK" },
       },
     },
     w7_spot2 = {
@@ -2308,7 +2308,7 @@ P:NPC {
       choices = {
         { text = "Did anyone find out?", next = "w7_worst2" },
         { text = "That's one way to win a treaty.", next = "w7_worst3" },
-        { text = "Something else, Mardrack.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mardrack.", next = "BACK" },
       },
     },
     w7_worst2 = {
@@ -2650,7 +2650,7 @@ P:NPC {
       choices = {
         { text = "What if one comes and you miss?", next = "w7_self2" },
         { text = "A bowyer should hunt every day.", next = "w7_self3" },
-        { text = "Something else, Cawind.", next = "BACK" },
+        { text = "I have another question for you, Cawind.", next = "BACK" },
       },
     },
     w7_self2 = {
@@ -2824,7 +2824,7 @@ P:NPC {
       choices = {
         { text = "Does anything grow there?", next = "w7_wrong2" },
         { text = "You should sell them to the orcs.", next = "w7_wrong3" },
-        { text = "Something else, Bronk.", next = "BACK" },
+        { text = "Let me ask you about something else, Bronk.", next = "BACK" },
       },
     },
     w7_wrong2 = {
@@ -2995,7 +2995,7 @@ P:NPC {
       choices = {
         { text = "Do you fly in storms yourself?", next = "w7_storm2" },
         { text = "They should be trained to fly through it.", next = "w7_storm3" },
-        { text = "Something else, Thyssiana.", next = "BACK" },
+        { text = "Let me take this another way, Thyssiana.", next = "BACK" },
       },
     },
     w7_storm2 = {

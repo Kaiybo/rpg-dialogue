@@ -96,7 +96,7 @@ P:NPC {
     },
     society_back = {
       lines = { { id = "sb_default", text = "Locked doors, a great deal of glassware coming in, and a smell I can't name, though I knew every smell in Lordaeron's sickrooms. The Deathguard bring in prisoners from the Scarlet camps now and then, and they don't go out by the front door." } },
-      choices = { { text = "Something else, Doctor.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Doctor.", next = "BACK" } },
     },
     join = {
       lines = { { id = "jo_default", text = "When I woke, the Society asked for anyone who could read a label and hold a flask steady, and I could do both. Master Apothecary Faranell interviewed me himself, and he asked me exactly one question." } },

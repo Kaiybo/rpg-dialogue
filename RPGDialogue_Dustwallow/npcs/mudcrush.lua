@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "What did the troll do?", next = "w7_best2" },
         { text = "That wasn't fair to the troll.", next = "w7_best3" },
-        { text = "Something else, Mudcrush.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mudcrush.", next = "BACK" },
       },
     },
     w7_best2 = {
@@ -104,7 +104,7 @@ P:NPC {
     },
     eat_stance = {
       lines = { { id = "es_default", text = "Mud eats everything that does not run fast enough, and some things that do. Mud is not clever, but Mud's belly is very clever, and it always gets fed." } },
-      choices = { { text = "Something else, Mudcrush.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Mudcrush.", next = "BACK" } },
     },
     alone = {
       lines = { { id = "a_default", text = "The village is full of ogres who want Mud's food, and Mud wants Mud's food. Out here there is only the road, and the road brings people who bring fishy." } },

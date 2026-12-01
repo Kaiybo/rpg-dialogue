@@ -115,7 +115,7 @@ P:NPC {
     },
     past_miss = {
       lines = { { id = "pam_default", text = "I miss the noise, pal, because Undermine never sleeps and the hammers never stop, and down here it gets so quiet at night I can hear the sharks circling. I'd never go back, mind, because back there I'd be paying rent to somebody." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, then.", next = "BACK" } },
     },
 
     -- Rust
@@ -265,7 +265,7 @@ P:NPC {
       choices = {
         { text = "Slow work is honest work. Ironforge has it right.", next = "BACK", reply = "Honest, slow and broke, pal, that's Ironforge. I'll stick to finishing by lunch, but I'll admit I can't make 'em quite as pretty.", fx = { align = { honor = 1 } } },
         { text = "Speed sells. Ironforge could learn something from you.", next = "BACK", reply = "Thank you! Tell that to the next dwarf who sniffs at my anvil, chum, because I've been sayin' it for years and nobody with a beard ever listens.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else, Brikk.", next = "BACK" },
+        { text = "Let me ask you about something else, Brikk.", next = "BACK" },
       },
     },
     k_gnome = {
@@ -513,7 +513,7 @@ P:NPC {
       choices = {
         { text = "The peace here is worth keeping. I'll honor it.", next = "BACK", reply = "Then you're welcome at my bench as long as you like. The war's over for me, and I'd like it to stay over in this port at least.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Peace or not, I remember who fought whom.", next = "BACK", reply = "So do I, and I still fit your armor carefully. Remembering doesn't mean refusing a man a decent helm, though maybe it ought to sometimes.", fx = { align = { light = -1 } } },
-        { text = "Something else, human.", next = "BACK" },
+        { text = "I'd like to talk about something else, human.", next = "BACK" },
       },
     },
     k_human = {

@@ -55,15 +55,15 @@ P:NPC {
     },
     op_forsaken_r1 = {
       lines = { { id = "opfk_r1", text = "That's the Dawn's whole creed in a sentence, and I'm glad to hear someone say it plainly. I'll tell the grumblers you said so." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, my lord.", next = "BACK" } },
     },
     op_forsaken_r2 = {
       lines = { { id = "opfk_r2", text = "I understand the fear, and I won't call it foolish. But Leonid has bled for this chapel, after his fashion, and I'll judge him by that." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "I have another question for you, my lord.", next = "BACK" } },
     },
     op_forsaken_r3 = {
       lines = { { id = "opfk_r3", text = "Then that is exactly how I'll judge you, and gladly. Light's Hope keeps its door open to anyone who keeps faith with the fight." } },
-      choices = { { text = "Something else, my lord.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, my lord?", next = "BACK" } },
     },
     xpt_company = {
       big = true,
@@ -89,7 +89,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight for the Dawn as Lordaeron's soldiers did.", next = "BACK", reply = "Then you're welcome here. Half my sergeants once wore Lordaeron's colours, and you'll find good company among them.", fx = { align = { order = 1 } } },
         { text = "I fight for myself, my lord, though the Dawn may follow.", next = "BACK", reply = "The Dawn won't mind, so long as you're pointed at the Scourge. Welcome, {class}.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I have another question for you, my lord.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "I'll scout carefully and bring every report to your officers.", next = "BACK", reply = "Good. A careful scout brings back more than reports; {g:he|she} brings back {g:himself|herself}, and I've written too many letters this year as it is.", fx = { align = { order = 1 } } },
         { text = "I'll follow the packs alone and strike when I see fit.", next = "BACK", reply = "Strike when you see fit, but send word before you do. I'd like to know where to send help.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Can we turn to something else, my lord?", next = "BACK" },
       },
     },
     druid_q = {
@@ -118,7 +118,7 @@ P:NPC {
       choices = {
         { text = "Both, I think. The Light and the land stand together.", next = "BACK", reply = "I believe so too, and this ground seems to agree. The shaman who came through last spring said the earth here felt like it was holding its breath, and the priests said much the same about the Light.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land did it alone. Your Light just took the credit.", next = "BACK", reply = "Perhaps it did. If so, the Light won't mind sharing the credit, and neither will I.", fx = { align = { order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     dd_darrow = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "It wasn't your fault. Nobody could have saved them.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Then the Dawn should remember its failures, not bury them.", next = "BACK", fx = { align = { light = -1, order = -1 } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Let me take this another way, my lord.", next = "BACK" },
       },
     },
     hu_tyr = {
@@ -158,7 +158,7 @@ P:NPC {
         { text = "Humanity should purge its own traitors before trusting outsiders.", next = "BACK",
           reply = "You've just described the Scarlet Crusade, friend, and I'd ask you to walk the road to Tyr's Hand before you decide you agree with them.",
           fx = { align = { light = -1 }, opinion = { scarlet_crusade = "understand" } } },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "Can we turn to something else, my lord?", next = "BACK" },
       },
     },
     hu_tyr_x = {
@@ -169,7 +169,7 @@ P:NPC {
       choices = {
         { text = "Not every human here agrees with you, my lord.", next = "BACK",
           reply = "No, and some of them wear red. The rest I hope to persuade one at a time, which is slow, but the Dawn has learned patience." },
-        { text = "Something else, my lord.", next = "BACK" },
+        { text = "I'd like to talk about something else, my lord.", next = "BACK" },
       },
     },
     hello = {
@@ -208,6 +208,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "What else? Speak freely; the chapel keeps no secrets from its own." } },
       choices = {
+        { text = "What is that dark citadel in the sky?", next = "ty_naxx" },
         { text = "Why does the Dawn owe Darrowshire a debt?", next = "dd_darrow", when = { questDone = TODO_QUEST("The Battle of Darrowshire") } },
         { text = "Does the Dawn mean to heal the land, or only hold it?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You must have left the Silver Hand for a reason.", next = "left" },
@@ -231,6 +232,54 @@ P:NPC {
         { text = "How can I help?", next = "END", fx = { affinity = 2, standing = { light_hope = 1 } } },
       },
     },
+    ty_naxx = {
+      lines = {
+        { id = "tyn_default", narr = "He does not need to look up. His jaw sets as if he can feel it overhead.", text = "Naxxramas. Kel'Thuzad's necropolis, risen out of the earth and set floating over the Plaguelands like a crown of bone. From there he commands the Scourge in the Lich King's name. Every night I watch its shadow cross the moon and count my soldiers." },
+      },
+      choices = {
+        { text = "Can it be stormed?", next = "ty_na_storm" },
+        { text = "What waits inside?", next = "ty_na_inside" },
+        { text = "Attack now, before it grows stronger.", next = "ty_na_now", fx = { align = { honor = 1 } } },
+        { text = "Wait. Strike only when victory is certain.", next = "ty_na_wait", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ty_na_storm = {
+      lines = {
+        { id = "tyns_default", text = "With the strongest champions of every race, and the Light's own blessing, perhaps. The Dawn is gathering what it can. We have found a way to reach it, but it will take heroes who are not afraid to walk into the dark and keep walking." },
+      },
+      choices = {
+        { text = "Count me among them.", next = "BACK", reply = "I will hold you to that, champion. Prepare yourself well.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ty_na_inside = {
+      lines = {
+        { id = "tyni_default", text = "Abominations stitched from the dead of Lordaeron. Spiders the size of houses. Death knights who once wore the Silver Hand's colors. And at its heart, Kel'Thuzad himself, who has died once already and did not stay dead." },
+      },
+      choices = {
+        { text = "That's a grim list.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ty_na_now = {
+      lines = {
+        { id = "tynn_default", text = "My heart says the same, every night. But I have buried too many brave fools who charged before they were ready. When we go, we will go once, and we will not come back without his phylactery." },
+      },
+      choices = {
+        { text = "Then let's be ready.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ty_na_wait = {
+      lines = {
+        { id = "tynw_default", narr = "He shakes his head slowly.", text = "Victory is never certain against the Scourge. Every day we wait, more of the living become the dead, and the dead fill its halls. Wisdom is not the same as patience forever." },
+      },
+      choices = {
+        { text = "Fair point, my lord.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     xrogue = {
       big = true,
       lines = { { id = "xrogue_default", text = "The Dawn has a use for anyone who fights the Scourge, and you'd be surprised how many of our best scouts once picked locks for a living. I ask no one what they did before, only what they'll do now, and the dead in Stratholme give us plenty to do." } },
@@ -246,7 +295,7 @@ P:NPC {
       choices = {
         { text = "They did right. People come before institutions.", next = "BACK", reply = "They did, and the Dawn is richer for it. The Kirin Tor mages who came here have saved more lives at the wall than any of their books ever did.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Dalaran needed them too. They should have stayed.", next = "BACK", reply = "Perhaps, and Dalaran would agree. But they came here, and I'll not turn them away.", fx = { align = { order = 1 } } },
-        { text = "Something else, Lord Tyrosus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lord Tyrosus.", next = "BACK" },
       },
     },
     left = {
@@ -533,15 +582,15 @@ P:NPC {
     },
     op_the_light_r1 = {
       lines = { { id = "optl_r1", text = "That's what I pray for, and it means a great deal to hear it from someone else. Perhaps I'm not the last, then, only the first." } },
-      choices = { { text = "Something else, Revered.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Revered.", next = "BACK" } },
     },
     op_the_light_r2 = {
       lines = { { id = "optl_r2", text = "Perhaps I am, and if so I'll be the most grateful accident in Lordaeron. It still answers, whatever the reason, and I'll not waste it." } },
-      choices = { { text = "Something else, Revered.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Revered.", next = "BACK" } },
     },
     op_the_light_r3 = {
       lines = { { id = "optl_r3", text = "Then the Light is kinder than I dared hope, and I've one more reason to stand at this altar. Thank you for telling me." } },
-      choices = { { text = "Something else, Revered.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Revered.", next = "BACK" } },
     },
     xpt_priest = {
       big = true,
@@ -558,7 +607,7 @@ P:NPC {
       choices = {
         { text = "I'll judge you by your deeds, Leonid, not by your face.", next = "BACK", reply = "Thank you, {class}. That's more than I hoped for, and more than most of the living here have managed.", fx = { align = { light = 1 } } },
         { text = "I'm with your soldiers. The dead get no place at my fire.", next = "BACK", reply = "Then sit with them, and I'll keep my fire on the other side. I understand.", fx = { align = { light = -1 } } },
-        { text = "Something else, Revered.", next = "BACK" },
+        { text = "I'd like to talk about something else, Revered.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -570,7 +619,7 @@ P:NPC {
       choices = {
         { text = "My beast will learn to tell friend from foe, given time.", next = "BACK", reply = "I hope so. It would be a kindness to both of us, and to my ankles.", fx = { align = { order = 1 } } },
         { text = "My beast's instincts are sound. I'll let it growl.", next = "BACK", reply = "Wise of you. The horses have the same instinct, and I've the bites to prove it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Revered.", next = "BACK" },
+        { text = "Can we turn to something else, Revered?", next = "BACK" },
       },
     },
     druid_q = {
@@ -587,7 +636,7 @@ P:NPC {
       choices = {
         { text = "A free mind should serve the many. You chose well.", next = "BACK", reply = "Thank you. I'll serve them as well as I can, for as long as the Light keeps answering.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You owe the Dark Lady more than you've given her.", next = "BACK", reply = "Perhaps I do, and I'll repay her when the Scourge is gone. For now, the Dawn needs me.", fx = { align = { light = -1 } } },
-        { text = "Something else, Revered.", next = "BACK" },
+        { text = "Let me take this another way, Revered.", next = "BACK" },
       },
     },
     xhsham = {
@@ -596,7 +645,7 @@ P:NPC {
       choices = {
         { text = "The land holds no grudge. You chose your path well.", next = "BACK", reply = "Thank you. I'll hold on to that on the nights it's hardest, when the soldiers forget to look away.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead belong in the earth, Revered. Even you.", next = "BACK", reply = "Perhaps I do, and perhaps one day I'll go. But not until the Scourge goes first.", fx = { align = { light = -1 } } },
-        { text = "Something else, Revered.", next = "BACK" },
+        { text = "I'd like to talk about something else, Revered.", next = "BACK" },
       },
     },
     dd_zael = {
@@ -609,7 +658,7 @@ P:NPC {
       choices = {
         { text = "Nobody should be raised against their will. I'm glad.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The dead are dead. I did it for Alen's coin.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Leonid.", next = "BACK" },
+        { text = "Let's speak of something else, Leonid.", next = "BACK" },
       },
     },
     hello = {
@@ -677,7 +726,7 @@ P:NPC {
       choices = {
         { text = "I know who I am. The darkness doesn't change that.", next = "BACK", reply = "Good. Hold on to that, and the darkness will stay a tool and never become a master.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Maybe the weapon is who I am now.", next = "BACK", reply = "Then I'll pray it's a weapon pointed the right way. Be careful.", fx = { align = { light = -1 } } },
-        { text = "Something else, Leonid.", next = "BACK" },
+        { text = "Let me take this another way, Leonid.", next = "BACK" },
       },
     },
     light = {

@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "I trusted too much. I'll be more careful.", next = "BACK", reply = "Careful is good, but don't let it become fear. Faith without caution is foolish, and caution without faith is a cage.", fx = { align = { order = 1 } } },
         { text = "Too little. I'll leap with more faith next time.", next = "BACK", reply = "Bold, and perhaps wise, though only the Nether knows. Come back to me when you're ready to test that faith again.", fx = { align = { order = -1 } } },
-        { text = "Something else, Dorn.", next = "BACK" },
+        { text = "Let's speak of something else, Dorn.", next = "BACK" },
       },
     },
     hello = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "What do the Needles say to you?", next = "w7_nook2" },
         { text = "You hide from people.", next = "w7_nook3" },
-        { text = "Something else, Dorn.", next = "BACK" },
+        { text = "I have another question for you, Dorn.", next = "BACK" },
       },
     },
     w7_nook2 = {
@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Some facets a people's traditions can measure, and some we can only hope are there. My tests are for the second kind, the things the elders can't see in you and you might not see in yourself, as the Earth Mother sees the seed before the grass." } },
       choices = {
         { text = "And what if I don't believe in any of it?", next = "believe" },
-        { text = "Something else, Dorn.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dorn.", next = "BACK" },
       },
     },
     believe = {

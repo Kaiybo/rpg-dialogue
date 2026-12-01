@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "I'll stand with your farmers, Deputy.", next = "BACK", reply = "Good, that's all I need, and the farmers will stand taller for it. Find me at the gate when the gnolls come.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather strike the gnoll camps than wait here.", next = "BACK", reply = "I'd rather that too, but I can't spare anyone to go with you. Mind yourself out there, because Hogger's camp bites back.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Deputy.", next = "BACK" },
+        { text = "I had something else on my mind, Deputy.", next = "BACK" },
       },
     },
     xdruid = {

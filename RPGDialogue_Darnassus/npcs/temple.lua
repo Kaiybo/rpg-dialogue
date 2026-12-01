@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "A clean shot, and thanks after. Always.", next = "BACK", reply = "Then she will light your way for as long as you hunt. That is all she has ever asked of us.", fx = { align = { light = 1 } } },
         { text = "I hunt to eat, not to pray.", next = "BACK", reply = "Then eat well, and she will light your way all the same. Elune is not jealous of a full belly.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep walking too.", next = "BACK", fx = { affinity = 2, trait = { patient = 1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "I'd like to talk about something else, Priestess.", next = "BACK" },
       },
     },
 
@@ -291,7 +291,7 @@ P:NPC {
       lines = {
         { id = "go_default", text = "Demons, and the Highborne who welcomed them. The Sisterhood held the line beside the Sentinels when the sky burned, and we've kept the bow and the prayer together ever since." },
       },
-      choices = { { text = "Something else, Priestess.", next = "BACK", fx = { learn = { "highborne" } } } },
+      choices = { { text = "Can we turn to something else, Priestess?", next = "BACK", fx = { learn = { "highborne" } } } },
     },
 
     sisterhood = {
@@ -392,7 +392,7 @@ P:NPC {
       },
       choices = {
         { text = "And Tyrande was one of them.", next = "ne_sister_old2" },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let's speak of something else, Priestess.", next = "BACK" },
       },
     },
     ne_sister_old2 = {
@@ -637,7 +637,7 @@ P:NPC {
       choices = {
         { text = "I want to be heard. Even like this.", next = "BACK", reply = "Then you will be heard, exactly as you are. Elune does not need you to be clean before she listens.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "I don't need a goddess. I've made other arrangements.", next = "BACK", reply = "Your pact will not mourn you when you are gone, but Elune would. I hope you remember that one day.", fx = { align = { light = -1 } } },
-        { text = "Something else, Priestess.", next = "BACK" },
+        { text = "Let me take this another way, Priestess.", next = "BACK" },
       },
     },
     xdruid = {
@@ -832,7 +832,7 @@ P:NPC {
       choices = {
         { text = "I'll watch my companion's back as it watches mine.", next = "BACK", reply = "Then you will both live longer, and that is all any healer wants. Watch each other's flanks.", fx = { align = { honor = 1 } } },
         { text = "My companion can take care of itself.", next = "BACK", reply = "Most of the time, perhaps, but not when the arrows fly. I have seen too many companions bleed out alone.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -1151,7 +1151,7 @@ P:NPC {
       },
       choices = {
         { text = "Some of our people miss the Well.", next = "ne_pool_old2" },
-        { text = "Something else, Lariia.", next = "BACK" },
+        { text = "Let me take this another way, Lariia.", next = "BACK" },
       },
     },
     ne_pool_old2 = {
@@ -1249,7 +1249,7 @@ P:NPC {
       choices = {
         { text = "Rules are rules. Wild things should find their own food.", next = "BACK", reply = "That is what the priestesses say, and I suppose they are right. I will try harder not to drop anything.", fx = { align = { order = 1 } } },
         { text = "Drop all the seeds you like. It hurts nobody.", next = "BACK", reply = "That is exactly what I tell myself, and it is so much nicer coming from you. Please don't tell A'moora.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -1310,7 +1310,7 @@ P:NPC {
       choices = {
         { text = "My work could stand in her light.", next = "BACK", reply = "Then I am glad of it, and I hope the light finds you kindly. Elune will be pleased.", fx = { align = { light = 1 } } },
         { text = "Some work is best done in the dark.", next = "BACK", reply = "Perhaps it is, but please do not tell me about it. I would only have to pray for you even harder.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1388,7 +1388,7 @@ P:NPC {
       lines = {
         { id = "s2b_default", text = "Queen Azshara and her Highborne opened the way for the Burning Legion, and the Sisterhood and the druids drove them back. That's the short version, which is the only one I can say without yawning." },
       },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "queen_azshara" } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 }, learn = { "queen_azshara" } } } },
     },
     training = {
       lines = {
@@ -1423,7 +1423,7 @@ P:NPC {
       },
       choices = {
         { text = "What did they remember most?", next = "ne_books2" },
-        { text = "Something else, Sister.", next = "BACK" },
+        { text = "Let me take this another way, Sister.", next = "BACK" },
       },
     },
     ne_books2 = {
@@ -1752,7 +1752,7 @@ P:NPC {
       choices = {
         { text = "Someone must watch while others pray.", next = "BACK", fx = { align = { light = 1 } }, reply = "Someone must, and Elune sees the watchers too. I believe that." },
         { text = "Close your eyes for once.", next = "BACK", fx = { align = { light = -1 } }, reply = "Not while I wear this armor. Perhaps when I lay it down." },
-        { text = "Something else, Highguard.", next = "BACK" },
+        { text = "I have another question for you, Highguard.", next = "BACK" },
       },
     },
   },

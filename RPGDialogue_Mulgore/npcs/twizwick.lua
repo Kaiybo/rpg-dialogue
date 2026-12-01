@@ -64,7 +64,7 @@ P:NPC {
       choices = {
         { text = "Kodo came up the hill on their own?", next = "w7_buy2" },
         { text = "That doesn't sound like business.", next = "w7_buy3" },
-        { text = "Something else, Twizwick.", next = "BACK" },
+        { text = "Let me ask you about something else, Twizwick.", next = "BACK" },
       },
     },
     w7_buy2 = {
@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "tauren_haggle_d", text = "Not a copper's worth, pal. They name the price they think is fair and they pay it, and if I ask for more they just look at me with those big sad eyes until I feel like a heel. I've lost more profit to guilt up here than I ever lost to bad luck." } },
       choices = {
         { text = "Guilt in a goblin? That's new.", next = "BACK", reply = "Don't tell anybody in Ratchet, or I'll never live it down." },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     dummy = {

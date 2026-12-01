@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Twisting a beast like that is wicked, Winna. Leave the cat be.", next = "BACK", reply = "Wicked is such a strong word, darling, and the cat doesn't seem to mind. Well, it hissed, but it always hisses.", fx = { align = { light = 1 } } },
         { text = "A cat that size at my side? I'd fight beside it gladly.", next = "BACK", reply = "There, you see, a warrior who appreciates progress! I'll save you the first one, if it doesn't eat me.", fx = { align = { light = -1 } } },
-        { text = "Something else, Winna.", next = "BACK" },
+        { text = "I have another question for you, Winna.", next = "BACK" },
       },
     },
     warlock_w = {
@@ -123,7 +123,7 @@ P:NPC {
       },
       choices = {
         { text = "Lucky, I'd say.", next = "BACK", reply = "Spoken like someone with a pulse. Mind you keep it, then." },
-        { text = "Something else, Winna.", next = "BACK" },
+        { text = "Let me take this another way, Winna.", next = "BACK" },
       },
     },
     hello = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "Then I'll hold this post and follow your orders, Trull.", next = "BACK", reply = "Good, and I'll put you where you're needed, which is everywhere. Start with the south road; it's been quiet, and I don't like quiet.", fx = { align = { order = 1 } } },
         { text = "Forget the post. I'll take the fight to Jaedenar myself.", next = "BACK", reply = "Brave, and a fool, and I've buried a few like that. If you go, take a friend and bring back what you see.", fx = { align = { order = -1 } } },
-        { text = "Something else, Trull.", next = "BACK" },
+        { text = "Let me take this another way, Trull.", next = "BACK" },
       },
     },
     xhuntcl = {

@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "And who holds it now?", next = "dw_batol2" },
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "I have another question for you, Longbraid.", next = "BACK" },
       },
     },
     dw_batol2 = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "opn_magni_r_default", text = "Between us an' a lot o' graves, aye. Never mind me; I've been on this wall too long." },
       },
       choices = {
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "Let me ask you about something else, Longbraid.", next = "BACK" },
       },
     },
     opn_magni_r_failed = {
@@ -76,7 +76,7 @@ P:NPC {
         { id = "opn_magni_r_failed", text = "Aye. There, ye've said it, so I don't have tae, an' I'll feel the worse for agreein' wi' ye. Don't say it near Captain Stoutfist in Menethil; he'll throw ye in the harbour." },
       },
       choices = {
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "Can we turn to something else, Longbraid?", next = "BACK" },
       },
     },
     opn_magni_r_loyal = {
@@ -84,7 +84,7 @@ P:NPC {
         { id = "opn_magni_r_loyal", text = "Keeps his word tae the Alliance, an' it's his own people out here payin' for it. I'll hear ye, but ye've no' buried anyone on these walls." },
       },
       choices = {
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "I have another question for you, Longbraid.", next = "BACK" },
       },
     },
     opn_magni_r_stretched = {
@@ -92,7 +92,7 @@ P:NPC {
         { id = "opn_magni_r_stretched", text = "Aye, well. That's what I tell the lads, an' it sounds better when someone else says it. It doesnae bring Dun Modr back, mind." },
       },
       choices = {
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "Let me ask you about something else, Longbraid.", next = "BACK" },
       },
     },
     xpt_warrior = {
@@ -121,7 +121,7 @@ P:NPC {
       choices = {
         { text = "I'll keep hold. I control it, not the reverse.", next = "BACK", reply = "Ye say that, an' I believe ye mean it, as did the last one who said it tae me. Keep sayin' it every mornin', an' keep meanin' it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "When the fighting goes bad, I'll use whatever works.", next = "BACK", reply = "An' that's just how it starts, wi' whatever works. I'll take yer help against the Dark Irons, but I'll be watchin' ye closer than I watch them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "I had something else on my mind, Longbraid.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -179,7 +179,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stay a while and tend them.", next = "BACK", reply = "The Light bless ye for it, for the lads have been patchin' each other wi' spit an' prayer. Go see the ones by the fire first; they've waited longest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Send them all back. Your fighters need to fight.", next = "BACK", reply = "Spoken like someone who's never had tae watch a lad bleed while he held his post. Ye go an' tell them by the fire tae get up, then, for I won't.", fx = { align = { light = -1 } } },
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "I'd like to talk about something else, Longbraid.", next = "BACK" },
       },
     },
     xapala = {
@@ -188,7 +188,7 @@ P:NPC {
       choices = {
         { text = "I'll stand on that bridge with you, Longbraid.", next = "BACK", reply = "Then ye'll stand at my right hand, an' the lads will see it. That's worth more tae me than any reinforcements Ironforge might send.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Holding a lost bridge is folly. Fall back to Menethil.", next = "BACK", reply = "Fall back? An' hand the Dark Irons the whole o' the Wetlands? Ye can go back tae Menethil if ye like, but my dwarves stay.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Longbraid.", next = "BACK" },
+        { text = "Let's speak of something else, Longbraid.", next = "BACK" },
       },
     },
     hello = {
@@ -311,7 +311,7 @@ P:NPC {
       choices = {
         { text = "Then they'll be avenged. I'll see to it.", next = "BACK", reply = "Aye, that's the Garmason way, and you've got the blood for it. Bring me the Dark Iron dead, and I'll name you in the tally.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Revenge has already cost your family plenty.", next = "BACK", reply = "It has, and Rhag says the same when he's had a drink. But I don't know how to stop, and I'm no' sure I want to.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "Let me ask you about something else, Motley.", next = "BACK" },
       },
     },
     dw_feud = {
@@ -328,7 +328,7 @@ P:NPC {
         { id = "dw_feud2_default", text = "It did, and serves them right. Thaurissan called up the Firelord himself to win the war, and Ragnaros burned the land to the south into ash and made the Dark Irons his slaves. They've been mad as hornets ever since, and I'd be too." },
       },
       choices = {
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "Can we turn to something else, Motley?", next = "BACK" },
       },
     },
     xdsham = {
@@ -348,7 +348,7 @@ P:NPC {
       choices = {
         { text = "Don't let it eat you, Motley. That's my trade's lesson.", next = "BACK", reply = "Easy for ye tae say, wi' yer fancy dark books an' yer warnings. It's eatin' me already, if ye want the truth, an' I cannae seem tae stop it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anger keeps you alive out here. Hold on to it.", next = "BACK", reply = "Aye, that's what I keep tellin' Longbraid, an' he never listens. Ye're the first who's said it back tae me, an' I'll no' forget it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "I have another question for you, Motley.", next = "BACK" },
       },
     },
     xmage = {
@@ -357,7 +357,7 @@ P:NPC {
       choices = {
         { text = "Vengeance won't rebuild the Span, Motley.", next = "BACK", reply = "Maybe no', but it'll make sleepin' easier, an' that's somethin'. Let Longbraid worry about stones; I'll worry about the dwarves who broke them.", fx = { align = { light = 1 } } },
         { text = "They'll pay for every stone they broke.", next = "BACK", reply = "Every last stone, an' every dwarf who fell wi' them. Freeze them solid, an' I'll do the breakin' for ye.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "Let me ask you about something else, Motley.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -387,7 +387,7 @@ P:NPC {
       choices = {
         { text = "Vengeance won't bring him back. Grieve first, Motley.", next = "BACK", reply = "I cannae grieve yet, for there's no room for it wi' all this anger in the way. Maybe when it's done, like I said, but no' before.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then make them pay, Motley. They earned it.", next = "BACK", reply = "They did, every one o' them, an' it's good tae hear someone say it plain. Go wi' ma blessin', such as it is.", fx = { align = { light = -1 } } },
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "I have another question for you, Motley.", next = "BACK" },
       },
     },
     xapala = {
@@ -396,7 +396,7 @@ P:NPC {
       choices = {
         { text = "A court, then. Justice should be seen.", next = "BACK", reply = "A court it is, then, if ye can drag them tae one alive. I'll be there in the front row, an' I'll no' be quiet about it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your axe. It's quicker and surer.", next = "BACK", reply = "Ye see it the way I do, then. Courts take months, an' my axe takes a moment.", fx = { align = { order = -1 } } },
-        { text = "Something else, Motley.", next = "BACK" },
+        { text = "I'd like to talk about something else, Motley.", next = "BACK" },
       },
     },
     xdruid = {
@@ -518,7 +518,7 @@ P:NPC {
       choices = {
         { text = "Duty's duty. You'll get home when the job's done.", next = "BACK", reply = "Aye, that's what I tell the raptors, and they don't care either. Still, it's a good thing to hear from kin.", fx = { align = { order = 1 } } },
         { text = "Nobody owns you. Go home if you want to.", next = "BACK", reply = "And leave Whelgar to the raptors? He'd never let me hear the end of it, mostly because he'd be dead.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ormer.", next = "BACK" },
+        { text = "I have another question for you, Ormer.", next = "BACK" },
       },
     },
     xdsham = {
@@ -538,7 +538,7 @@ P:NPC {
       choices = {
         { text = "I'll drive them off, not wipe them out.", next = "BACK", reply = "Drive them off, then, if ye've the patience for it. I warn ye, they've come back angrier every time, an' I've the scars tae prove it.", fx = { align = { light = 1 } } },
         { text = "Not one of them leaves the marsh alive.", next = "BACK", reply = "That's what I needed tae hear. Wipe out the lot, an' maybe my lads can work wi'out lookin' over their shoulders.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Ormer.", next = "BACK" },
+        { text = "Let me take this another way, Ormer.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -576,7 +576,7 @@ P:NPC {
       choices = {
         { text = "I'll go to the ridge and say the words.", next = "BACK", reply = "Thank ye, for they deserve better than a few stones an' my clumsy words. Their names are scratched on the rocks, if ye need them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living diggers need guarding more than the dead.", next = "BACK", reply = "Aye, the livin' need it more, an' I'll no' argue. But I've seen a digger's hands stop shakin' after a word over the bones, so I'll keep sayin' them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ormer.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ormer.", next = "BACK" },
       },
     },
     xapala = {
@@ -585,7 +585,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand in front and hold, Ormer.", next = "BACK", reply = "That's the way tae do it, an' ye've the sense for it. Stand firm, an' the diggers will stand wi' ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll hunt them in the grass before they reach the dig.", next = "BACK", reply = "Huntin' them in the grass is their game, no' ours. Ye'll find more teeth than ye bargained for, but go if ye must.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ormer.", next = "BACK" },
+        { text = "Let's speak of something else, Ormer.", next = "BACK" },
       },
     },
     xdruid = {
@@ -703,7 +703,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll dig if you need me, Prospector.", next = "BACK", reply = "Good! The raptors don't respect a trowel, mind, so keep your axe within reach.", fx = { affinity = 1 } },
-        { text = "Something else, Whelgar.", next = "BACK" },
+        { text = "I had something else on my mind, Whelgar.", next = "BACK" },
       },
     },
     dw_why = {
@@ -733,7 +733,7 @@ P:NPC {
       choices = {
         { text = "Ironforge is the right place for it, Whelgar.", next = "BACK", reply = "It is, an' the scholars there will make sense o' it, which I cannae. I'm glad tae hear ye say so, if I'm honest.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Scholars hoard what they fear. I'd put it to use.", next = "BACK", reply = "Put it tae use? No' while I'm prospector here, ye'll no'. The League's careful wi' what it finds, an' so am I.", fx = { align = { order = -1 } } },
-        { text = "Something else, Whelgar.", next = "BACK" },
+        { text = "I have another question for you, Whelgar.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -783,7 +783,7 @@ P:NPC {
       choices = {
         { text = "Some things are better left in the ground, Prospector.", next = "BACK", reply = "Ye sound like my diggers, an' maybe ye're right. But the League pays me tae dig, so dig I will, uneasy or no'.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Dig it all up. Knowledge shouldn't fear the dark.", next = "BACK", reply = "That's the League's own creed, near enough, an' it's good tae hear it from someone wi' faith. We'll keep at it, then.", fx = { align = { light = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     xapala = {
@@ -792,7 +792,7 @@ P:NPC {
       choices = {
         { text = "Then honour them by finishing the work.", next = "BACK", reply = "Aye, that's what I tell maself every mornin'. I'll finish it, an' I'll make sure their names are on the report.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No find is worth more lives. Pack it up.", next = "BACK", reply = "Pack it up? After all we've lost? Then their deaths would mean nothin', an' I cannae let that be.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     xdruid = {

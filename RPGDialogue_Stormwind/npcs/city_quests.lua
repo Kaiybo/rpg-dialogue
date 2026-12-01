@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "na_default", text = "Because I talked the whole way through a twelve-hour shift at the Institute, and someone called me Shoni the Silent as a joke, and it came out wrong after a few ales. It stuck, and by now I've decided it's a title, and I'd thank you to say it properly." } },
       choices = {
         { text = "Shoni the Shilent. Properly said.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else, Shoni.", next = "BACK" },
+        { text = "I have another question for you, Shoni.", next = "BACK" },
       },
     },
 

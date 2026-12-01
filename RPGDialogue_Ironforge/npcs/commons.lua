@@ -528,7 +528,7 @@ P:NPC {
       choices = {
         { text = "Did the dwarves regret joining the Alliance?", next = "hu_view2" },
         { text = "You sound more tired than angry, Historian.", next = "hu_view2" },
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Can we turn to something else, Historian?", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -806,7 +806,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a grim kind of kinship.", next = "BACK", fx = { learn = { "dark_iron" } } },
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Can we turn to something else, Historian?", next = "BACK" },
       },
     },
     dw_kin_hard = {
@@ -814,7 +814,7 @@ P:NPC {
         { id = "dwkh_default", text = "No, an' I'll no' ask ye for any, for I've buried my partner an' I've no pity left tae spare. Only mind that the line between us an' them was drawn by a war an' a fire, an' no' by the stone we were made from." },
       },
       choices = {
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "I have another question for you, Historian.", next = "BACK" },
       },
     },
     dw_kin_soft = {
@@ -822,7 +822,7 @@ P:NPC {
         { id = "dwks_default", text = "That's a kinder thought than I've heard in this library in a year, an' I hope ye're right. If ever ye meet a Dark Iron who'll lay down his pick an' talk, bring him tae me, an' I'll listen before the guards do." },
       },
       choices = {
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Can we turn to something else, Historian?", next = "BACK" },
       },
     },
     kn_day = {
@@ -831,7 +831,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds slower than digging.", next = "BACK", reply = "It's slower, aye, an' it's where every find actually becomes knowledge. A dug-up relic wi' no reader is just a heavy stone in a crate.", fx = { affinity = 1 } },
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Let me ask you about something else, Historian.", next = "BACK" },
       },
     },
   },
@@ -960,7 +960,7 @@ P:NPC {
       choices = {
         { text = "My oath is to the King's law. I'll keep it steady.", next = "BACK", reply = "That's what His Majesty needs most. A steady paladin in the hall is worth more than ye'd think, wi' the Senate as it is.", fx = { align = { order = 1 } } },
         { text = "My oath is to the Light, Advisor. Not to the Senate.", next = "BACK", reply = "That's an honest answer, an' I'll respect it, but the Light an' the King's law have walked together a long while in this city.", fx = { align = { order = -1 } } },
-        { text = "Something else, Advisor.", next = "BACK" },
+        { text = "I had something else on my mind, Advisor.", next = "BACK" },
       },
     },
     hello = {
@@ -1108,7 +1108,7 @@ P:NPC {
         { id = "tht_default", text = "From under the earth, deeper than any dwarf has dug, an' that's near all anybody knows. They came boilin' up out o' Gnomeregan an' out o' Uldaman at near the same time, an' the League thinks they're tied tae the old titan vaults somehow, though nobody can say how wi'out a trogg willin' tae explain." },
       },
       choices = {
-        { text = "Something else, Advisor.", next = "BACK", fx = { learn = { "troggs" } } },
+        { text = "Let me take this another way, Advisor.", next = "BACK", fx = { learn = { "troggs" } } },
       },
     },
     dw_serve = {
@@ -1179,7 +1179,7 @@ P:NPC {
       choices = {
         { text = "What's wrong with how they build?", next = "hu_view2" },
         { text = "Stormwind looks well enough built to me.", next = "hu_view2" },
-        { text = "Something else, Grand Mason.", next = "BACK" },
+        { text = "I have another question for you, Grand Mason.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -1284,7 +1284,7 @@ P:NPC {
       choices = {
         { text = "Every soldier deserves a blessing in stone, whether they'd want fuss or not.", next = "BACK", reply = "Aye, they do, an' I'll carve a prayer on every one, fuss or no fuss, for the families can always ignore it if they like.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The family knows best. A name is enough to remember.", next = "BACK", reply = "Aye, they do, an' I'll carve what they ask, but I'll say a quiet word over every stone myself, for my own peace.", fx = { align = { light = -1 } } },
-        { text = "Something else, Grand Mason.", next = "BACK" },
+        { text = "Let me ask you about something else, Grand Mason.", next = "BACK" },
       },
     },
     xapala = {
@@ -1363,7 +1363,7 @@ P:NPC {
       },
       choices = {
         { text = "Why go so far for granite?", next = "stone_far" },
-        { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     stone_far = {
@@ -1549,7 +1549,7 @@ P:NPC {
       choices = {
         { text = "The view's worth the ride, Gryth.", next = "BACK", reply = "It is, an' ye'll never forget it, for there's nothin' like Dun Morogh's peaks at dawn from the back o' a gryphon.", fx = { align = { order = 1 } } },
         { text = "Speed matters more than views.", next = "BACK", reply = "Fair enough, but a portal never took anybody tae Thelsamar, so ye'll be back on my birds sooner or later.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hello = {

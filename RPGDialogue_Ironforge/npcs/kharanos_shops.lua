@@ -306,7 +306,7 @@ P:NPC {
       choices = {
         { text = "A fair fight is the only kind worth having, Grawn.", next = "BACK", reply = "Then ye'll get a hammer that'll stand up tae an honest blow. If it breaks, bring it back an' I'll mend it.", fx = { align = { honor = 1 } } },
         { text = "There's no such thing as a fair fight. Only won ones.", next = "BACK", reply = "Then ye'll get a hammer that wins, but dinnae bring it back for mendin' if it broke on somebody's back.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grawn.", next = "BACK" },
+        { text = "I had something else on my mind, Grawn.", next = "BACK" },
       },
     },
     xlock = {
@@ -318,7 +318,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it back from your steel.", next = "BACK", reply = "Thank ye kindly, an' I'll forge ye somethin' on the far side o' the anvil, just in case it's no' only my eyes.", fx = { align = { order = 1 } } },
         { text = "Your eyes are getting old, Grawn.", next = "BACK", reply = "Maybe they are. Old eyes have kept me alive this long, though, so I'll keep my steel away from ye anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -712,7 +712,7 @@ P:NPC {
       choices = {
         { text = "I'll watch over the recruits. It's what a paladin does.", next = "BACK", reply = "Thank ye. There's more young ones goin' out o' Anvilmar than I can count, an' fewer comin' back.", fx = { align = { honor = 1 } } },
         { text = "The recruits are soldiers. They can look after themselves.", next = "BACK", reply = "They're soldiers now, aye, but they're bairns under the mail, an' I'd thank ye no' tae forget it when ye see one in trouble.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Durnan.", next = "BACK" },
+        { text = "Can we turn to something else, Durnan?", next = "BACK" },
       },
     },
     hello = {

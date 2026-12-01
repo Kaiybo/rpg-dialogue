@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Spark works hard. Give the goblin some credit.", next = "BACK", reply = "He does, I'll grant you, in his own loud way. Dadanga's forgiven him already, and I suppose I can try.", fx = { align = { honor = 1 } } },
         { text = "He's a coward and a moaner. Dadanga's worth ten of him.", next = "BACK", reply = "Ha! I'd never say it to his face, but she heard you, and I think she agrees.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Petra.", next = "BACK" },
+        { text = "Let's speak of something else, Petra.", next = "BACK" },
       },
     },
     smoke = {

@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "That's a fine gift.", next = "w7_build2" },
         { text = "Ashenvale wood? How'd you get that?", next = "w7_build3" },
-        { text = "Something else, Mikal.", next = "BACK" },
+        { text = "I have another question for you, Mikal.", next = "BACK" },
       },
     },
     w7_build2 = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "How do you win the negotiation?", next = "w7_cook2" },
         { text = "Children should eat what's put in front of them.", next = "w7_cook3" },
-        { text = "Something else, Mistress Pierce.", next = "BACK" },
+        { text = "I had something else on my mind, Mistress Pierce.", next = "BACK" },
       },
     },
     w7_cook2 = {
@@ -400,7 +400,7 @@ P:NPC {
       choices = {
         { text = "Dragons do have noses.", next = "w7_dragon2" },
         { text = "Maybe you should just run.", next = "w7_dragon3" },
-        { text = "Something else, Sara.", next = "BACK" },
+        { text = "I have another question for you, Sara.", next = "BACK" },
       },
     },
     w7_dragon2 = {
@@ -547,7 +547,7 @@ P:NPC {
       choices = {
         { text = "You should give the button back.", next = "w7_pocket2" },
         { text = "That's a good collection.", next = "w7_pocket3" },
-        { text = "Something else, Dahne.", next = "BACK" },
+        { text = "Let me take this another way, Dahne.", next = "BACK" },
       },
     },
     w7_pocket2 = {
@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "x7_smile2_l", text = "The rude ones most of all, because they're the ones who need it. Lynn says I'd smile at a crocolisk if it came in asking for a room, and, well, I suppose I would, if it paid in advance." } },
       choices = {
         { text = "The world could use more smiles like yours.", next = "BACK", reply = "Oh, you're very kind. Lynn will want to hear you said so.", fx = { affinity = 1 } },
-        { text = "Something else, Jim.", next = "BACK" },
+        { text = "Let me take this another way, Jim.", next = "BACK" },
       },
     },
     x7_road = {
@@ -715,7 +715,7 @@ P:NPC {
       choices = {
         { text = "I'll take the pie.", next = "w7_menu2" },
         { text = "Jim, there's no kitchen here.", next = "w7_menu3" },
-        { text = "Something else, Jim.", next = "BACK" },
+        { text = "I had something else on my mind, Jim.", next = "BACK" },
       },
     },
     w7_menu2 = {
@@ -804,7 +804,7 @@ P:NPC {
       lines = { { id = "x7_trip2_l", text = "Ach, that was nae my ram, whatever she tells ye, though I was sick right beside it. As for home, I'll go when the League sends for me, and nae a day before, and I'll take a barrel of Lillian's ale aboard for courage." } },
       choices = {
         { text = "Courage in a barrel. Very dwarven.", next = "BACK", reply = "It's the only kind that floats, {g:lad|lass}." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     x7_murloc = {
@@ -822,7 +822,7 @@ P:NPC {
       },
       choices = {
         { text = "Let it keep the compass. It's happy.", next = "BACK", reply = "Aye, that's what I decided. The League will dock my pay, mind." },
-        { text = "Something else, Ingo.", next = "BACK" },
+        { text = "Let's speak of something else, Ingo.", next = "BACK" },
       },
     },
     yvaluable = {
@@ -892,7 +892,7 @@ P:NPC {
       choices = {
         { text = "What are your opinions?", next = "w7_league2" },
         { text = "You should send more drawings.", next = "w7_league3" },
-        { text = "Something else, Ingo.", next = "BACK" },
+        { text = "I had something else on my mind, Ingo.", next = "BACK" },
       },
     },
     w7_league2 = {
@@ -977,7 +977,7 @@ P:NPC {
       lines = { { id = "x7_feather2_l", text = "There's a woman who keeps geese behind the barracks, and she sells me the moulted ones in spring. Lasiter's arrows all get goose, and the recruits get gull, and they'll be happier about it once they can hit the straw." } },
       choices = {
         { text = "Good feathers for good archers. That's fair.", next = "BACK", reply = "That's how my father ran it, and his father before." },
-        { text = "Something else, Jensen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jensen.", next = "BACK" },
       },
     },
     x7_gun = {
@@ -995,7 +995,7 @@ P:NPC {
       lines = { { id = "x7_gun2_l", text = "There, you see, someone talks sense at last. A wet bow still shoots, if you've waxed it, but powder in this marsh turns to paste by midday, and I've seen dwarves weep over it." } },
       choices = {
         { text = "Waxed strings and dry arrows. I'll remember.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Jensen.", next = "BACK" },
+        { text = "Let me take this another way, Jensen.", next = "BACK" },
       },
     },
     x7_gun3 = {
@@ -1064,7 +1064,7 @@ P:NPC {
       choices = {
         { text = "What happened to it?", next = "w7_hard2" },
         { text = "Pride's a dangerous thing.", next = "w7_hard3" },
-        { text = "Something else, Jensen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jensen.", next = "BACK" },
       },
     },
     w7_hard2 = {
@@ -1159,7 +1159,7 @@ P:NPC {
       lines = { { id = "x7_storm2_l", text = "Not once. The Lady knows the sea better than any of them; she's a Proudmoore, whatever the old quay families say. The captain and I have an understanding: if the gulls come inland, nobody boards, and I don't care whose dispatches they're carrying." } },
       choices = {
         { text = "The gulls know best.", next = "BACK", reply = "They always do. Watch them, and you'll never drown." },
-        { text = "Something else, Decedra.", next = "BACK" },
+        { text = "Can we turn to something else, Decedra?", next = "BACK" },
       },
     },
     x7_ships = {
@@ -1178,7 +1178,7 @@ P:NPC {
       choices = {
         { text = "Kul Tiras should forgive Theramore.", next = "BACK", reply = "Perhaps one day, though not this year, and perhaps not in my lifetime.", fx = { align = { order = -1 } } },
         { text = "A daughter of Kul Tiras owes her loyalty there.", next = "BACK", reply = "You sound like the sailor. I'll give you the same answer I gave him.", fx = { align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     ymenethil = {
@@ -1239,7 +1239,7 @@ P:NPC {
       choices = {
         { text = "Did the ram sail?", next = "w7_odd2" },
         { text = "That's a busy pier.", next = "w7_odd3" },
-        { text = "Something else, Decedra.", next = "BACK" },
+        { text = "Let's speak of something else, Decedra.", next = "BACK" },
       },
     },
     w7_odd2 = {
@@ -1334,7 +1334,7 @@ P:NPC {
       lines = { { id = "x7_peel2_l", text = "Soft? Ask any of them after a sack of onions in this heat. Half go back to their posts swearing never to sleep again, and one or two ask to stay, and those I keep, because a soldier who likes a kitchen is rarer than a dry boot." } },
       choices = {
         { text = "So the punishment finds you your best help.", next = "BACK", reply = "It does, and don't you tell the captain, or he'll stop sending them." },
-        { text = "Something else, Dwane.", next = "BACK" },
+        { text = "Let me ask you about something else, Dwane.", next = "BACK" },
       },
     },
     x7_cook = {
@@ -1412,7 +1412,7 @@ P:NPC {
       choices = {
         { text = "He ate with the crew?", next = "w7_crew2" },
         { text = "Sounds like you miss him.", next = "w7_crew3" },
-        { text = "Something else, Dwane.", next = "BACK" },
+        { text = "I'd like to talk about something else, Dwane.", next = "BACK" },
       },
     },
     w7_crew2 = {
@@ -1511,7 +1511,7 @@ P:NPC {
       },
       choices = {
         { text = "A town's memory is worth the trouble.", next = "BACK", reply = "I think so. Few others do, until they need a deed found." },
-        { text = "Something else, Clerk.", next = "BACK" },
+        { text = "I had something else on my mind, Clerk.", next = "BACK" },
       },
     },
     x7_entry = {
@@ -1559,7 +1559,7 @@ P:NPC {
       choices = {
         { text = "How many crosses are there?", next = "w7_first2" },
         { text = "That's a grim way to keep a record.", next = "w7_first3" },
-        { text = "Something else, Clerk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Clerk.", next = "BACK" },
       },
     },
     w7_first2 = {

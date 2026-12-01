@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "And how does one learn them?", next = "learn" },
-        { text = "Something else, Clarence.", next = "BACK" },
+        { text = "I had something else on my mind, Clarence.", next = "BACK" },
       },
     },
     learn = {
@@ -277,7 +277,7 @@ P:NPC {
       },
       choices = {
         { text = "Consider me shouted at.", next = "BACK", reply = "Good. It saves me the walk." },
-        { text = "Something else, Florence.", next = "BACK" },
+        { text = "Let's speak of something else, Florence.", next = "BACK" },
       },
     },
     patch = {

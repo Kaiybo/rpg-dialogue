@@ -299,7 +299,7 @@ P:NPC {
       choices = {
         { text = "I'll gather what Dirania needs and bring it back.", next = "BACK", reply = "Thank you, hunter, and Dirania will be so relieved. The great spider is deep in the cave, so be careful.", fx = { align = { honor = 1 } } },
         { text = "I'll take some venom for my own arrows first.", next = "BACK", reply = "Please, the antidote first, and your arrows after. I would like to stop seeing two of everything.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -340,7 +340,7 @@ P:NPC {
       choices = {
         { text = "It'll wait. Rest, and I'll fetch what Dirania needs.", next = "BACK", reply = "Thank you, and I would be grateful if it waited a long way off. The trees spin enough already.", fx = { align = { light = 1 } } },
         { text = "It goes where I go. You'll manage.", next = "BACK", reply = "I will manage, I suppose, though it is not making the trees spin any slower. Please do hurry.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     dd_spiders = {

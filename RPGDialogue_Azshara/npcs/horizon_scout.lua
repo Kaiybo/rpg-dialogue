@@ -45,7 +45,7 @@ P:NPC {
       choices = {
         { text = "I'll respect the water from now on.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I'll swim where I please. The sea won't scare me.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Shandril.", next = "BACK" },
+        { text = "Let's speak of something else, Shandril.", next = "BACK" },
       },
     },
     hello = {
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Stubborn is good, here.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Shandril.", next = "BACK" },
+        { text = "Let me take this another way, Shandril.", next = "BACK" },
       },
     },
   },

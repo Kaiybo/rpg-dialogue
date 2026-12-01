@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Why keep something from that place?", next = "w2keep2" },
         { text = "I'd have thrown mine in the sea too.", next = "w2keep2" },
-        { text = "Something else, Soran.", next = "BACK" },
+        { text = "I'd like to talk about something else, Soran.", next = "BACK" },
       },
     },
     w2keep2 = {
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "so_watch2_l", text = "That you've nothing in your vault you're ashamed of, or you'd be holding the counter tighter. I learned it in the camps, watching the guards decide which of us would eat, and I've never been able to stop." } },
       choices = {
         { text = "That's a hard lesson to have learned.", next = "BACK", fx = { learn = { "internment" } } },
-        { text = "Something else, Soran.", next = "BACK" },
+        { text = "I'd like to talk about something else, Soran.", next = "BACK" },
       },
     },
     so_armory = {
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "You never learned who he was?", next = "hyjal3" },
-        { text = "Something else, Soran.", next = "BACK" },
+        { text = "I had something else on my mind, Soran.", next = "BACK" },
       },
     },
     hyjal3 = {
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "Was the drum worth it?", next = "w2bid2" },
         { text = "Bidding on your own lot seems a little crooked.", next = "w2bid2" },
-        { text = "Something else, Wabang.", next = "BACK" },
+        { text = "I'd like to talk about something else, Wabang.", next = "BACK" },
       },
     },
     w2bid2 = {
@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "wb_peon2_l", text = "The city was finished, and they'd no more rocks for me to carry. Thathung gave me a week to prove I could keep a crowd, and I sold out the floor on the second day, and he's never once complained about the noise since." } },
       choices = {
         { text = "Then you earned the post fairly.", next = "BACK" },
-        { text = "Something else, Wabang.", next = "BACK" },
+        { text = "Let me ask you about something else, Wabang.", next = "BACK" },
       },
     },
     wb_strange = {
@@ -294,7 +294,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you tell him?", next = "war3" },
-        { text = "Something else, Wabang.", next = "BACK" },
+        { text = "Let me take this another way, Wabang.", next = "BACK" },
       },
     },
     war3 = {
@@ -376,7 +376,7 @@ P:NPC {
       choices = {
         { text = "Three nights for one copper?", next = "w2error2" },
         { text = "Everyone makes small mistakes.", next = "w2error2" },
-        { text = "Something else, Grimful.", next = "BACK" },
+        { text = "Let me ask you about something else, Grimful.", next = "BACK" },
       },
     },
     w2error2 = {
@@ -395,7 +395,7 @@ P:NPC {
       lines = { { id = "gf_old2_l", text = "Always, because nobody argues with ink. A grunt will doubt his own memory before he doubts a line in my hand, which is a strange kind of trust, but I'll take it." } },
       choices = {
         { text = "Then the ledger keeps the peace.", next = "BACK" },
-        { text = "Something else, Grimful.", next = "BACK" },
+        { text = "I have another question for you, Grimful.", next = "BACK" },
       },
     },
     gf_thathung = {
@@ -460,7 +460,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the seller?", next = "cheat3" },
-        { text = "Something else, Grimful.", next = "BACK" },
+        { text = "I had something else on my mind, Grimful.", next = "BACK" },
       },
     },
     cheat3 = {
@@ -542,7 +542,7 @@ P:NPC {
       choices = {
         { text = "What did you do with it?", next = "w2gift2" },
         { text = "Worn cloth seems a poor gift.", next = "w2gift2" },
-        { text = "Something else, Vehena.", next = "BACK" },
+        { text = "Can we turn to something else, Vehena?", next = "BACK" },
       },
     },
     w2gift2 = {
@@ -564,7 +564,7 @@ P:NPC {
       lines = { { id = "vh_need2_l", text = "Because a raptor dat wakes alone in de night bites de first thing it sees. Zjolnir says it be a lesson de tribe learned long ago, and de young ones learn it again every season with deir fingers." } },
       choices = {
         { text = "Wool it is, then.", next = "BACK" },
-        { text = "Something else, Vehena.", next = "BACK" },
+        { text = "Let me take this another way, Vehena.", next = "BACK" },
       },
     },
     vh_watchers = {
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "The tribe owes the orcs for those ships.", next = "isles3" },
-        { text = "Something else, Vehena.", next = "BACK" },
+        { text = "Let's speak of something else, Vehena.", next = "BACK" },
       },
     },
     isles3 = {
@@ -712,7 +712,7 @@ P:NPC {
       choices = {
         { text = "Has anyone ever tried to sell you chalk?", next = "w2flux2" },
         { text = "I'd never have thought to smell it.", next = "w2flux2" },
-        { text = "Something else, Sumi.", next = "BACK" },
+        { text = "Can we turn to something else, Sumi?", next = "BACK" },
       },
     },
     w2flux2 = {
@@ -734,7 +734,7 @@ P:NPC {
       lines = { { id = "su_father2_l", text = "He checks everyone's work, mine and Tumi's and every student's, and his own most of all. I used to think he didn't trust us, and now I think he just doesn't trust anything he hasn't seen with his own eyes." } },
       choices = {
         { text = "That's how a master keeps his standards.", next = "BACK" },
-        { text = "Something else, Sumi.", next = "BACK" },
+        { text = "Can we turn to something else, Sumi?", next = "BACK" },
       },
     },
     su_best = {
@@ -791,7 +791,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he say anything?", next = "daughter3" },
-        { text = "Something else, Sumi.", next = "BACK" },
+        { text = "Let me ask you about something else, Sumi.", next = "BACK" },
       },
     },
     daughter3 = {
@@ -886,7 +886,7 @@ P:NPC {
       choices = {
         { text = "Who was he?", next = "w2regret2" },
         { text = "A sale is a sale, surely.", next = "w2regret2" },
-        { text = "Something else, Sovik.", next = "BACK" },
+        { text = "Let me ask you about something else, Sovik.", next = "BACK" },
       },
     },
     w2regret2 = {
@@ -908,7 +908,7 @@ P:NPC {
       lines = { { id = "sv_box2_l", text = "Twice, and both times it was Roxxik, who swore he was just borrowin' a copper for a part. He walked around blue for a week and billed the shop for the soap, and the worst part is Nogg paid it." } },
       choices = {
         { text = "Ha. Roxxik sounds like trouble.", next = "BACK" },
-        { text = "Something else, Sovik.", next = "BACK" },
+        { text = "Let's speak of something else, Sovik.", next = "BACK" },
       },
     },
     sv_nogg = {
@@ -965,7 +965,7 @@ P:NPC {
       },
       choices = {
         { text = "You scratch them yourself.", next = "thund3" },
-        { text = "Something else, Sovik.", next = "BACK" },
+        { text = "I had something else on my mind, Sovik.", next = "BACK" },
       },
     },
     thund3 = {
@@ -1061,7 +1061,7 @@ P:NPC {
       choices = {
         { text = "And do you repeat it?", next = "w2source2" },
         { text = "Scouts gossiping? I don't believe it.", next = "w2source2" },
-        { text = "Something else, Borya.", next = "BACK" },
+        { text = "I have another question for you, Borya.", next = "BACK" },
       },
     },
     w2source2 = {
@@ -1080,7 +1080,7 @@ P:NPC {
       lines = { { id = "br_cart2_l", text = "Not for a month, and the grunts' sergeant made them stand watch in the Valley of Strength so the whole city could see them. They forgave me eventually, though one of them still calls me the sea witch, and I've decided to take it kindly." } },
       choices = {
         { text = "A fair nickname, under the circumstances.", next = "BACK" },
-        { text = "Something else, Borya.", next = "BACK" },
+        { text = "Let me take this another way, Borya.", next = "BACK" },
       },
     },
     br_magar = {
@@ -1137,7 +1137,7 @@ P:NPC {
       },
       choices = {
         { text = "So the whole feud is for show?", next = "feud3" },
-        { text = "Something else, Borya.", next = "BACK" },
+        { text = "I had something else on my mind, Borya.", next = "BACK" },
       },
     },
     feud3 = {
@@ -1233,7 +1233,7 @@ P:NPC {
       choices = {
         { text = "Would you share a bowl?", next = "w2supper2" },
         { text = "I'll take your word for it.", next = "w2supper2" },
-        { text = "Something else, Xen'to.", next = "BACK" },
+        { text = "Let me take this another way, Xen'to.", next = "BACK" },
       },
     },
     w2supper2 = {
@@ -1255,7 +1255,7 @@ P:NPC {
       lines = { { id = "xe_hot2_l", text = "An orc warrior did, last season, and he stood in de Drag shoutin' for de spirits to save him. Zamja poured milk over his face and laughed until she cried, and now he buys two pinches every week, because he says it reminds him he's alive." } },
       choices = {
         { text = "That's one way to feel alive.", next = "BACK" },
-        { text = "Something else, Xen'to.", next = "BACK" },
+        { text = "I had something else on my mind, Xen'to.", next = "BACK" },
       },
     },
     xe_grunts = {
@@ -1336,7 +1336,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they eat it?", next = "supper3" },
-        { text = "Something else, Xen'to.", next = "BACK" },
+        { text = "Let me ask you about something else, Xen'to.", next = "BACK" },
       },
     },
     supper3 = {
@@ -1411,7 +1411,7 @@ P:NPC {
       choices = {
         { text = "Do any of the smiths resent you for it?", next = "w2return2" },
         { text = "A cord on every bad ring is very exact.", next = "w2return2" },
-        { text = "Something else, Sana.", next = "BACK" },
+        { text = "Let me take this another way, Sana.", next = "BACK" },
       },
     },
     w2return2 = {
@@ -1433,7 +1433,7 @@ P:NPC {
       lines = { { id = "sa_morgum2_l", text = "We get along because we have each other's measure. I trust him with the counting box and he trusts me with the customers who want the truth, and Soran trusts us both, which is all the shop needs." } },
       choices = {
         { text = "That's a sound arrangement.", next = "BACK" },
-        { text = "Something else, Sana.", next = "BACK" },
+        { text = "Let me take this another way, Sana.", next = "BACK" },
       },
     },
     sa_smith = {
@@ -1490,7 +1490,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you let her have it?", next = "price3" },
-        { text = "Something else, Sana.", next = "BACK" },
+        { text = "Let me ask you about something else, Sana.", next = "BACK" },
       },
     },
     price3 = {
@@ -1592,7 +1592,7 @@ P:NPC {
       choices = {
         { text = "And which are you?", next = "w2own2" },
         { text = "So there's one in your boot.", next = "w2own2" },
-        { text = "Something else, Kareth.", next = "BACK" },
+        { text = "I have another question for you, Kareth.", next = "BACK" },
       },
     },
     w2own2 = {
@@ -1614,7 +1614,7 @@ P:NPC {
       lines = { { id = "ka_forge2_l", text = "I finish it for the work it'll actually do. Borgosh came down here once to see what I'd done to one of his, and he stood looking at it a long time, and then he said nothing and went back up, which I took as permission." } },
       choices = {
         { text = "That sounds like Borgosh.", next = "BACK" },
-        { text = "Something else, Kareth.", next = "BACK" },
+        { text = "Let me take this another way, Kareth.", next = "BACK" },
       },
     },
     ka_quiet = {
@@ -1679,7 +1679,7 @@ P:NPC {
       },
       choices = {
         { text = "And you sell to that one as well?", next = "ask3" },
-        { text = "Something else, Kareth.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kareth.", next = "BACK" },
       },
     },
     ask3 = {
@@ -1761,7 +1761,7 @@ P:NPC {
       choices = {
         { text = "What made it split?", next = "w2fail2" },
         { text = "I'll look up on my way out.", next = "w2fail2" },
-        { text = "Something else, Katis.", next = "BACK" },
+        { text = "I had something else on my mind, Katis.", next = "BACK" },
       },
     },
     w2fail2 = {
@@ -1783,7 +1783,7 @@ P:NPC {
       lines = { { id = "kt_muragus2_l", text = "Half and half, and we've never argued over it. He sells the staves and I sell the wands, and on the evenings when nobody's in, he reads aloud from the old books my mother left, which I think he does for my sake." } },
       choices = {
         { text = "That's a kindness.", next = "BACK" },
-        { text = "Something else, Katis.", next = "BACK" },
+        { text = "Let's speak of something else, Katis.", next = "BACK" },
       },
     },
     kt_best = {
@@ -1840,7 +1840,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you learn from watching?", next = "cannot3" },
-        { text = "Something else, Katis.", next = "BACK" },
+        { text = "Can we turn to something else, Katis?", next = "BACK" },
       },
     },
     cannot3 = {
@@ -1933,7 +1933,7 @@ P:NPC {
       choices = {
         { text = "Did you try it?", next = "w2order2" },
         { text = "That sounds disgusting.", next = "w2order2" },
-        { text = "Something else, Olvia.", next = "BACK" },
+        { text = "Let me ask you about something else, Olvia.", next = "BACK" },
       },
     },
     w2order2 = {
@@ -1955,7 +1955,7 @@ P:NPC {
       lines = { { id = "ol_block2_l", text = "Three times a day, with salt and boiling water, and no one's ever been sick from my meat. Zamja inspects it now and then when she thinks I'm not looking, and I let her, because her word is worth more to my customers than mine." } },
       choices = {
         { text = "Then your meat is safe.", next = "BACK" },
-        { text = "Something else, Olvia.", next = "BACK" },
+        { text = "Let's speak of something else, Olvia.", next = "BACK" },
       },
     },
     ol_buyers = {
@@ -2012,7 +2012,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the butcher?", next = "clean3" },
-        { text = "Something else, Olvia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Olvia.", next = "BACK" },
       },
     },
     clean3 = {
@@ -2102,7 +2102,7 @@ P:NPC {
       choices = {
         { text = "Why not fill it and go?", next = "w2pack2" },
         { text = "Six years is a long time to wait.", next = "w2pack2" },
-        { text = "Something else, Gotri.", next = "BACK" },
+        { text = "Can we turn to something else, Gotri?", next = "BACK" },
       },
     },
     w2pack2 = {
@@ -2121,7 +2121,7 @@ P:NPC {
       lines = { { id = "go_young2_l", text = "I could, but they'd feel cheated, because they don't know yet what they'll carry. A young one has to fill the little pouch with boar tusks and quilboar trinkets before he understands what a pack is for." } },
       choices = {
         { text = "That's a gentle way to sell.", next = "BACK" },
-        { text = "Something else, Gotri.", next = "BACK" },
+        { text = "I had something else on my mind, Gotri.", next = "BACK" },
       },
     },
     go_far = {
@@ -2186,7 +2186,7 @@ P:NPC {
       },
       choices = {
         { text = "You're afraid the real places would fall short.", next = "never3" },
-        { text = "Something else, Gotri.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gotri.", next = "BACK" },
       },
     },
     never3 = {
@@ -2268,7 +2268,7 @@ P:NPC {
       choices = {
         { text = "Why buy from him at all?", next = "w2source2" },
         { text = "Fish bone ankhs? Do they work?", next = "w2source2" },
-        { text = "Something else, Horthus.", next = "BACK" },
+        { text = "Let me ask you about something else, Horthus.", next = "BACK" },
       },
     },
     w2source2 = {
@@ -2290,7 +2290,7 @@ P:NPC {
       lines = { { id = "ho_scales2_l", text = "Because a mage who buys too little arcane powder learns it at the worst moment, and comes back to tell me so. I'd rather weigh it twice than hear that story again, and I've heard it more than I'd like." } },
       choices = {
         { text = "Then weigh it twice.", next = "BACK" },
-        { text = "Something else, Horthus.", next = "BACK" },
+        { text = "I had something else on my mind, Horthus.", next = "BACK" },
       },
     },
     ho_warlocks = {
@@ -2348,7 +2348,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't resent those who were called?", next = "nomagic3" },
-        { text = "Something else, Horthus.", next = "BACK" },
+        { text = "I have another question for you, Horthus.", next = "BACK" },
       },
     },
     nomagic3 = {
@@ -2444,7 +2444,7 @@ P:NPC {
       choices = {
         { text = "So you know every craft a little.", next = "w2hands2" },
         { text = "Hard hands for a shopkeeper.", next = "w2hands2" },
-        { text = "Something else, Shimra.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shimra.", next = "BACK" },
       },
     },
     w2hands2 = {
@@ -2463,7 +2463,7 @@ P:NPC {
       lines = { { id = "sm_trakgen2_l", text = "He knows, and he pretends not to, and I pretend not to know he knows. It's the oldest arrangement in Orgrimmar, I think, and the store's still standing, so it must work." } },
       choices = {
         { text = "Kindness deserves protecting.", next = "BACK" },
-        { text = "Something else, Shimra.", next = "BACK" },
+        { text = "Can we turn to something else, Shimra?", next = "BACK" },
       },
     },
     sm_runout = {
@@ -2528,7 +2528,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the tailor ever pay?", next = "trakgen3" },
-        { text = "Something else, Shimra.", next = "BACK" },
+        { text = "I have another question for you, Shimra.", next = "BACK" },
       },
     },
     trakgen3 = {
@@ -2610,7 +2610,7 @@ P:NPC {
       choices = {
         { text = "Did he drink it?", next = "w2weary2" },
         { text = "A kind mistake.", next = "w2weary2" },
-        { text = "Something else, Trak'gen.", next = "BACK" },
+        { text = "I have another question for you, Trak'gen.", next = "BACK" },
       },
     },
     w2weary2 = {
@@ -2632,7 +2632,7 @@ P:NPC {
       lines = { { id = "tg_gryshka2_l", text = "The finest, and she'd box my ears for saying so. Make the inn your home, friend, if you haven't, because a bed in Orgrimmar is worth having when the road gets long." } },
       choices = {
         { text = "I'll speak to her.", next = "BACK" },
-        { text = "Something else, Trak'gen.", next = "BACK" },
+        { text = "Let me take this another way, Trak'gen.", next = "BACK" },
       },
     },
     tg_vets = {
@@ -2689,7 +2689,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of him?", next = "generous3" },
-        { text = "Something else, Trak'gen.", next = "BACK" },
+        { text = "I'd like to talk about something else, Trak'gen.", next = "BACK" },
       },
     },
     generous3 = {
@@ -2779,7 +2779,7 @@ P:NPC {
       choices = {
         { text = "What became of them?", next = "w2refuse2" },
         { text = "Maybe it truly was only a design.", next = "w2refuse2" },
-        { text = "Something else, Garyl.", next = "BACK" },
+        { text = "I have another question for you, Garyl.", next = "BACK" },
       },
     },
     w2refuse2 = {
@@ -2798,7 +2798,7 @@ P:NPC {
       lines = { { id = "ga_stitch2_l", text = "It does, and it is, and the guilds wait for it without complaint once I tell them why. A tabard that frays at the edge is a banner that falls in battle, and I'll not have one of mine fall." } },
       choices = {
         { text = "Then your tabards are worth the wait.", next = "BACK" },
-        { text = "Something else, Garyl.", next = "BACK" },
+        { text = "I had something else on my mind, Garyl.", next = "BACK" },
       },
     },
     ga_strange = {
@@ -2855,7 +2855,7 @@ P:NPC {
       },
       choices = {
         { text = "So now you make new banners.", next = "matter3" },
-        { text = "Something else, Garyl.", next = "BACK" },
+        { text = "I had something else on my mind, Garyl.", next = "BACK" },
       },
     },
     matter3 = {

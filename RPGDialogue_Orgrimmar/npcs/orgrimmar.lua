@@ -46,7 +46,7 @@ P:NPC {
       choices = {
         { text = "Grief or hatred, they came with swords. They get swords.", next = "dd_tiragarde2", fx = { align = { light = -1 } } },
         { text = "Then perhaps they could be made to sail home in peace.", next = "dd_tiragarde2", fx = { align = { light = 1 } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },
     },
     dd_tiragarde2 = {
@@ -63,7 +63,7 @@ P:NPC {
       choices = {
         { text = "Kin or not, we both answer to the Warchief.", next = "BACK", reply = "We do, and that's the only kinship the Horde truly needs. Go with honor, and give them my greeting.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My family looks after its own first, Warchief.", next = "BACK", reply = "Then look after them, but remember that the Horde is a family too. I'd ask you not to forget the larger one.", fx = { align = { order = -1 } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me take this another way, Warchief.", next = "BACK" },
       },
     },
     xpt_thrall = {
@@ -73,7 +73,7 @@ P:NPC {
         { text = "A word given is worth more than shared blood, Warchief.", next = "BACK", reply = "It is. Cairne gave me his word when he had nothing to gain from it, and I've built half this Horde on words like his.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Alliances like ours last only as long as they're useful.", next = "BACK", reply = "Some alliances, perhaps, but not this one. I mean to make it last longer than usefulness.", fx = { align = { honor = -1 } } },
         { text = "You seem to trust the Forsaken, Warchief.", next = "xpt_thrall2" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Can we turn to something else, Warchief?", next = "BACK" },
       },
     },
     xpt_thrall2 = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "I fight to protect the Horde, Warchief, not for bloodlust.", next = "BACK", reply = "Then you understand what I've been trying to teach since the camps. Fight for those behind you, and you'll never fight alone.", fx = { align = { honor = 1 } } },
         { text = "A warrior fights for glory, Warchief. Let the peons protect themselves.", next = "BACK", reply = "That's what the demons taught us, and it nearly killed us all. Think on it, warrior.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let's speak of something else, Warchief.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -135,7 +135,7 @@ P:NPC {
       choices = {
         { text = "My companion is my equal, Warchief, not my servant.", next = "BACK", reply = "Then you've learned what the Frostwolves taught me in Alterac. Snowsong never failed me, and I doubt yours will fail you.", fx = { align = { honor = 1 } } },
         { text = "A beast is a tool. I feed it so that it fights.", next = "BACK", reply = "Then it will fight, but it will never love you, and that's a loss. I hope you learn otherwise.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me ask you about something else, Warchief.", next = "BACK" },
       },
     },
     druid_q = {
@@ -386,7 +386,7 @@ P:NPC {
         { text = "I'm Warsong too, Warchief. Grom's clan.", next = "warsong_kin", when = { origin = "orc_warsong_kin" } },
         { text = "I was born in the camps, Warchief. I've no clan.", next = "camp_born", when = { origin = { "orc_camp_born", "orc_camp_primer" } } },
         { text = "Not every orc follows you, though.", next = "dissent" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Can we turn to something else, Warchief?", next = "BACK" },
       },
     },
     grom = {
@@ -401,7 +401,7 @@ P:NPC {
       choices = {
         { text = "The Warsong need a fight, Warchief. Let them have it.", next = "BACK", fx = { trait = { brave = 1 }, opinion = { warsong = "support" } } },
         { text = "The night elves will only send more Sentinels.", next = "BACK", fx = { trait = { cautious = 1 }, opinion = { warsong = "restrain" } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let's speak of something else, Warchief.", next = "BACK" },
       },
     },
     warsong_kin = {
@@ -440,7 +440,7 @@ P:NPC {
         { id = "sp_default", text = "Rend Blackhand, son of the Warchief who led the Horde before Orgrim, who calls himself Warchief and calls me a slave who learned his masters' manners. He sits in Blackrock Spire with the black dragons behind him, and I sent the Kargath expedition into the Badlands to watch him, because I can't spare an army to fetch him.", fx = { learn = { "blackrock" } } },
         { id = "sp_dead", when = { killed = { name = "Rend Blackhand" } }, text = "Rend Blackhand did, until you and yours put an end to him, and now the black dragons hold orcs without a chief, which is either the best news I've had this year or the most dangerous.", fx = { learn = { "blackrock" } } },
       },
-      choices = { { text = "Something else, Warchief.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Warchief.", next = "BACK" } },
     },
     darkspear = {
       lines = {
@@ -452,7 +452,7 @@ P:NPC {
         { text = "What does Vol'jin want for his people?", next = "darkspear2" },
         { text = "I was on that island when your ships came.", next = "sailed", when = { origin = "troll_sailed_with_thrall" } },
         { text = "The Amani trolls fought for the old Horde, as I recall.", next = "trolls_old" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me take this another way, Warchief.", next = "BACK" },
       },
     },
     darkspear2 = {
@@ -464,7 +464,7 @@ P:NPC {
     },
     trolls_old = {
       lines = { { id = "to_default", text = "They did, the Amani of the northern forests, because they hated the elves more than they feared us, and when the war turned they left us to the camps without a backward glance. The Darkspear are another tribe with another debt, and I've learned that trolls, like orcs, should not be judged by their worst chieftains." } },
-      choices = { { text = "Something else, Warchief.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Warchief.", next = "BACK" } },
     },
     sailed = {
       lines = { { id = "sa_default", text = "Then you saw the worst day of my first voyage, and I've never asked a Darkspear what it looked like from the shore. Tell me plainly, did your people think we'd come to save them, or to make them slaves?" } },
@@ -486,14 +486,14 @@ P:NPC {
         { text = "I'd guess Cairne disagrees with you sometimes.", next = "tauren2" },
         { text = "I walked the long road to Mulgore as a calf.", next = "migration", when = { origin = { "tauren_long_migration", "tauren_plains_runner", "tauren_narache_hunter" } } },
         { text = "I was born Grimtotem, Warchief.", next = "grimtotem", when = { origin = "tauren_grimtotem_born" } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I had something else on my mind, Warchief.", next = "BACK" },
       },
     },
     tauren2 = {
       lines = { { id = "tr2_default", text = "Often, and gently, which is worse than shouting because he's usually right. It was Cairne and his Arch Druid who pressed me to take in the Forsaken, and I agreed because I trust his judgement more than my own unease, and I'm still watching to see which of us was wiser." } },
       choices = {
         { text = "And what do you make of the Forsaken?", next = "forsaken_p" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me take this another way, Warchief.", next = "BACK" },
       },
     },
     migration = {
@@ -522,7 +522,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { trait = "discreet" }, { origin = "orc_frostwolf" } } } },
           fail = { next = "sylvanas_no", fx = { affinity = -1 } } },
         { text = "What does she want from the Horde?", next = "forsaken2" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },
     },
     sylvanas_truth = {
@@ -553,7 +553,7 @@ P:NPC {
           fx = { thread = { id = "new_plague", state = "soured" }, affinity = 1, align = { light = 1 } },
           journal = { first = "Told Thrall a plague is a plague, whoever brews it. He didn't look surprised, only tired.",
                       third = "{name} told Thrall a plague is a plague, whoever brews it, and the Warchief did not look surprised." } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I had something else on my mind, Warchief.", next = "BACK" },
       },
     },
     plague_trust = {
@@ -569,7 +569,7 @@ P:NPC {
       choices = {
         { text = "They've bled for the Horde, and that earns their place.", next = "BACK", fx = { affinity = 1, opinion = { forsaken = "trust" } } },
         { text = "The dead serve the dead, Warchief. Keep watching them.", next = "BACK", fx = { trait = { skeptical = 1 }, opinion = { forsaken = "distrust" } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me ask you about something else, Warchief.", next = "BACK" },
       },
     },
     jaina = {
@@ -581,7 +581,7 @@ P:NPC {
         { text = "The peace seems fragile, Warchief.", next = "peace" },
         { text = "Then she has earned the Horde's trust as well.", next = "BACK", fx = { affinity = 1, opinion = { jaina = "trust" } } },
         { text = "I'll trust her when Theramore's walls come down.", next = "BACK", fx = { affinity = -1, opinion = { jaina = "distrust" } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me take this another way, Warchief.", next = "BACK" },
       },
     },
     peace = {
@@ -616,7 +616,7 @@ P:NPC {
       choices = {
         { text = "No one there can have shown you kindness.", next = "taretha" },
         { text = "You must hate the humans for it.", next = "durnholde_hate" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Can we turn to something else, Warchief?", next = "BACK" },
       },
     },
     taretha = {
@@ -644,19 +644,19 @@ P:NPC {
       choices = {
         { text = "Who was your father?", next = "durotan" },
         { text = "I'd guess the Frostwolves still hold the valley.", next = "alterac2" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let's speak of something else, Warchief.", next = "BACK" },
       },
     },
     alterac2 = {
       lines = { { id = "al2_default", text = "They do, and they'll never leave it, because the valley is where Durotan's people learned to live without the fire. I asked Drek'Thar to come south with me, and he told me an old wolf doesn't change its den, which was his way of saying someone must keep the old ways where they were kept." } },
-      choices = { { text = "Something else, Warchief.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Warchief.", next = "BACK" } },
     },
     durotan = {
       lines = { { id = "dt_default", text = "Durotan, chieftain of the Frostwolves, who went to warn Orgrim Doomhammer about Gul'dan and was murdered in the forest for it, along with my mother Draka. Blackmoore's men found me beside them, and I named this land Durotar for him, so that his name would stand somewhere it can never be exiled from." } },
       choices = {
         { text = "He'd be proud of you, Warchief.", next = "BACK", fx = { affinity = 1 } },
         { text = "You must wonder who you'd have been.", next = "durotan2", when = { disposition = { min = 65 } } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I had something else on my mind, Warchief.", next = "BACK" },
       },
     },
     durotan2 = {
@@ -667,28 +667,28 @@ P:NPC {
       lines = { { id = "dm_default", text = "He'd been hiding in the hills, a living legend who'd slipped the camps, and he tested me with weapons before he'd hear a word. We broke the camps open together, and when a knight's lance took him from behind he gave me his hammer, his armour and the Horde in one breath, more than any orc should be handed." } },
       choices = {
         { text = "You can't have felt ready.", next = "doomhammer2" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },
     },
     doomhammer2 = {
       lines = { { id = "dm2_default", text = "No, and I'm not certain I do yet, though I've stopped waiting to feel it. Orgrim led the old Horde through the Second War and lost it, and he told me once that he hoped I'd make a better Horde than he had, so every day I'm trying to answer a question a dead orc asked me." } },
       choices = {
         { text = "You're answering it, Warchief.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "Let me ask you about something else, Warchief.", next = "BACK" },
       },
     },
     kalimdor = {
       lines = { { id = "ka_default", text = "A prophet came to me in a dream and then in the flesh, a man who wore a raven's shape, and told me the old world was doomed and the Horde's future lay across the sea. I believed him because nothing else made sense, and he was right, for the Scourge swallowed Lordaeron not long after our ships left." } },
       choices = {
         { text = "And the Legion followed you here.", next = "hyjal" },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I have another question for you, Warchief.", next = "BACK" },
       },
     },
     hyjal = {
       lines = { { id = "hy_default", text = "It did, and at Mount Hyjal orcs and humans and night elves stood together against Archimonde, which none of us would have believed a year before. I sometimes think it was the only time this world was ever wise, and I'm afraid it won't remember how.", fx = { learn = { "burning_legion" } } } },
       choices = {
         { text = "Then the Horde must remember for it.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },
     },
     burden = {
@@ -703,7 +703,7 @@ P:NPC {
         { text = "Let the chieftains share the weight, Warchief.", next = "BACK", reply = "They do, more than you know. Perhaps I should let them share more of it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Do the elements give you no counsel?", next = "shaman_harder" },
         { text = "I'm one of your students. We listen for you.", next = "student", when = { origin = "orc_thrall_shaman" } },
-        { text = "Something else, Warchief.", next = "BACK" },
+        { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
       },
     },
     student = {
@@ -924,7 +924,7 @@ P:NPC {
       choices = {
         { text = "Put them down quickly. It's the only mercy left.", next = "BACK", reply = "That be the hard answer, and maybe the true one. Gadrin hopes for a cure, but I be the chief, and a chief can't wait on hope forever.", fx = { align = { light = -1 } } },
         { text = "Keep looking for a cure. They're still your people.", next = "BACK", reply = "Gadrin would like you, mon. I hope you be right, because I would rather bring them home than bury them.", fx = { align = { light = 1 } } },
-        { text = "Something else, Vol'jin.", next = "BACK" },
+        { text = "Let's speak of something else, Vol'jin.", next = "BACK" },
       },
     },
     xpt_voljin = {
@@ -933,7 +933,7 @@ P:NPC {
       choices = {
         { text = "I'll stand by my companion as Thrall stood by you.", next = "BACK", reply = "Then you understand the Darkspear, mon. We stand by who stood by us, and we never forget the name.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Debts are for merchants. I fight for what I can take.", next = "BACK", reply = "Then you won't understand us, mon, and we won't trust you. Debts be what keep us alive.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Vol'jin.", next = "BACK" },
+        { text = "Let me ask you about something else, Vol'jin.", next = "BACK" },
       },
     },
     xcl_zg = {
@@ -1019,7 +1019,7 @@ P:NPC {
       choices = {
         { text = "Do the Darkspear hate them for it?", next = "hu_stance" },
         { text = "The old trolls say Arathor fought the Amani for ages.", next = "BACK", reply = "Dey did, and the forest trolls never forgot it, but that be the Amani's grudge, not ours. Darkspear got enough grudges of our own without borrowing.", fx = { learn = { "humans" } } },
-        { text = "Something else, Vol'jin.", next = "BACK" },
+        { text = "Let me ask you about something else, Vol'jin.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -1202,7 +1202,7 @@ P:NPC {
     },
     dl_trust = {
       lines = { { id = "dlt_default", text = "Enough for now, maybe. Vol'jin just remind you that a spear pointed one way can be turned around quick." } },
-      choices = { { text = "Something else, Vol'jin.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Vol'jin.", next = "BACK" } },
     },
     dl_distrust = {
       lines = { { id = "dld_default", text = "Ha! Now you talking like a troll, mon. Keep your eyes open when you walk in the Undercity, and tell me what you see there." } },
@@ -1214,7 +1214,7 @@ P:NPC {
     },
     dl_loyal = {
       lines = { { id = "dll_default", text = "Loyal to her, eh? Then you be loyal to the Horde the same way, and we never have trouble, you and me." } },
-      choices = { { text = "Something else, chief.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, chief.", next = "BACK" } },
     },
     isles = {
       lines = {
@@ -1433,7 +1433,7 @@ P:NPC {
       choices = {
         { text = "Orgnil's right to watch you. You admit your past.", next = "BACK", reply = "He is, and I'd think less of him if he didn't. Watch me too, if you like; I've nothing to hide that the Warchief doesn't already know.", fx = { align = { order = 1 } } },
         { text = "The past's the past. What matters is whose side you're on.", next = "BACK", reply = "A generous view, and a rare one in this city. I'm on the Warchief's side, and I mean to stay there.", fx = { align = { order = -1 } } },
-        { text = "Something else, Neeru.", next = "BACK" },
+        { text = "I had something else on my mind, Neeru.", next = "BACK" },
       },
     },
     xpt_neeru = {
@@ -1561,6 +1561,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Searing Blade", min = 20 } }, text = "The Searing Blade in the chasm beneath the city have lost many of their number, and I hear you were among those responsible. The Warchief's enemies have fewer places to hide now." },
       },
       choices = {
+        { text = "Why does the Warchief allow a place like the Cleft?", next = "ne_cleft" },
         { text = { normal = "You knew Fizzle Darkstorm, Neeru?", polite = "If I may ask, did you know Fizzle Darkstorm, Neeru?", blunt = "You knew Fizzle Darkstorm?" }, next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
         { text = { normal = "Do you watch the Horde's priests as closely as its warlocks?", polite = "If I may ask, do you watch the priests as closely as the warlocks?", blunt = "Do you watch priests as close as warlocks?" }, next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = { normal = "What do you make of the Horde's warlocks, Neeru?", polite = "I'd value your view, sir. What do you make of the Horde's warlocks?", blunt = "What do you think of the warlocks?" }, next = "druid_q", when = { class = "DRUID" } },
@@ -1587,6 +1588,54 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "Such lovely manners, and in the Cleft of Shadow of all places. I do appreciate a guest who knows how to speak to someone of experience." },
         { id = "h_tone_polite2", when = { chance = 0.5, tone = "polite" }, text = "Courtesy costs so little and buys so much, my friend. Remember that, because the Warchief's hall runs on it more than he would ever admit." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "So very direct. The grunts in the Drag talk that way too, and you'll notice none of them are ever invited down here." },
+      },
+    },
+    ne_cleft = {
+      lines = {
+        { id = "nec_default", narr = "He smiles thinly, and the fire in the brazier behind him leans toward you.", text = "Because he is wise enough to know that what is forbidden only goes into the dark and grows. Better to keep the warlocks and the knives where he can see them, under the city, than out in the Barrens where nobody watches. The Cleft is a leash, friend. A long one." },
+      },
+      choices = {
+        { text = "Who holds the leash?", next = "ne_cl_leash" },
+        { text = "Don't the shamans object?", next = "ne_cl_shaman" },
+        { text = "The Horde should root out every warlock.", next = "ne_cl_purge", fx = { align = { order = 1 } } },
+        { text = "Every tool has its use, even dark ones.", next = "ne_cl_tool", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ne_cl_leash = {
+      lines = {
+        { id = "necl_default", text = "The Warchief, of course. And those he trusts to watch on his behalf. I am a humble keeper of the Cleft. I keep the peace, I listen, and I report what I hear. Some days that is a great deal." },
+      },
+      choices = {
+        { text = "A useful job.", next = "BACK", reply = "Useful, and unthanked. As the best jobs often are.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ne_cl_shaman = {
+      lines = {
+        { id = "necs_default", text = "Loudly, and often. They remember what the fel did to our people better than anyone. But the Warchief is a shaman himself, and still he lets the Cleft stand. That should tell you how carefully he weighed it." },
+      },
+      choices = {
+        { text = "It does.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ne_cl_purge = {
+      lines = {
+        { id = "necp_default", narr = "His smile does not move, but his eyes go flat.", text = "And send every one of them to the Burning Blade, who would welcome them with open arms? A fine plan for our enemies. Not so fine for the Horde." },
+      },
+      choices = {
+        { text = "I hadn't thought of that.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ne_cl_tool = {
+      lines = {
+        { id = "nect_default", text = "Exactly so. A blade can cut a throat or bread. It is the hand that matters, and the will behind it. Visit the Cleft any time you like. I suspect you will find it more honest than the market." },
+      },
+      choices = {
+        { text = "I just might.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warlock = {
@@ -1842,7 +1891,7 @@ P:NPC {
       choices = {
         { text = "Let them land. Durotar will bury every one.", next = "BACK", reply = "That's what the loud table says too, and they'll love you for it. I'll keep the stew hot either way.", fx = { align = { honor = -1 } } },
         { text = "I didn't read them. They were for the Warchief.", next = "BACK", reply = "A messenger who doesn't peek, now there's a rare thing. Thrall's lucky in his runners, if nothing else.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Gryshka.", next = "BACK" },
+        { text = "Let me take this another way, Gryshka.", next = "BACK" },
       },
     },
     fl = {
@@ -1988,7 +2037,7 @@ P:NPC {
       choices = {
         { text = "Did they treat you badly?", next = "hu_stance" },
         { text = "My parents were in the camps too.", next = "BACK", when = { race = "Orc" }, reply = "Then sit down, because anyone with camp blood eats first at the Tusk. We came out thin and quiet, and look at us now, loud and fed.", fx = { affinity = 1, opinion = { humans = "distrust" } } },
-        { text = "Something else, Gryshka.", next = "BACK" },
+        { text = "Let's speak of something else, Gryshka.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -2149,7 +2198,7 @@ P:NPC {
       choices = {
         { text = "Why not go back to them?", next = "w2herd2" },
         { text = "It sounds like a good place to be from.", next = "w2herd2" },
-        { text = "Something else, Gamon.", next = "BACK" },
+        { text = "Let's speak of something else, Gamon.", next = "BACK" },
       },
     },
     w2herd2 = {
@@ -2163,7 +2212,7 @@ P:NPC {
       choices = {
         { text = "Then stop standing in their way, Gamon.", next = "BACK", reply = "And where would I stand instead? This is where Tazan pays me. Besides, they'd only come looking.", fx = { align = { light = -1 } } },
         { text = "Come stand somewhere else. I'll watch your back.", next = "BACK", reply = "That's kind of you, friend, truly. But you'll be gone by morning, and I'll be here, so I'd best stay where they know where to find me.", fx = { align = { light = 1 } } },
-        { text = "Something else, Gamon.", next = "BACK" },
+        { text = "I had something else on my mind, Gamon.", next = "BACK" },
       },
     },
     xfpala = {
@@ -2343,7 +2392,7 @@ P:NPC {
       choices = {
         { text = "Does it ever burn out completely?", next = "w2offwatch2" },
         { text = "That sounds like no way to live.", next = "w2offwatch2" },
-        { text = "Something else, grunt.", next = "BACK" },
+        { text = "Let's speak of something else, grunt.", next = "BACK" },
       },
     },
     w2offwatch2 = {

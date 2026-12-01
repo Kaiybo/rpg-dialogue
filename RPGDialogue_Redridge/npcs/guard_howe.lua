@@ -54,7 +54,7 @@ P:NPC {
       lines = {
         { id = "dd_howe_br2a", text = "Now you're talking like Marris, and he's right more often than I'd like to admit. Do it your way, and I'll pray to the Light that it's the way that works." },
       },
-      choices = { { text = "Something else, Howe.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Howe.", next = "BACK" } },
     },
 
     hello = {

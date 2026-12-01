@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "Then milk it is. A clear head keeps a warrior alive.", next = "BACK", reply = "That's the answer, and Ag'tor would say the same. Keep your head clear and your axe sharp.", fx = { align = { order = 1 } } },
         { text = "A warrior fights better with a little fire in the belly.", next = "BACK", reply = "Fire in the belly, and naga in the bedroll. Not in my camp, warrior.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kurll.", next = "BACK" },
+        { text = "Let's speak of something else, Kurll.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Vengeance was owed. I'd do it again.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "I hope it brings the dead some peace, not just Ag'tor.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, Kurll.", next = "BACK" },
+        { text = "I have another question for you, Kurll.", next = "BACK" },
       },
     },
     hello = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "I'll strike first, but I'll face them, not knife them in the back.", next = "BACK", reply = "Good. Strike first and look them in the eye. That's the honest way.", fx = { align = { honor = 1 } } },
         { text = "I'll strike first, and from behind if that's what it takes.", next = "BACK", reply = "Do what you must, but I'd rather you faced them. They'll not respect a back-stabber, and neither will I.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gruul.", next = "BACK" },
+        { text = "I have another question for you, Gruul.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "Not every elf betrayed you. Judge the mage, not her kind.", next = "BACK", reply = "Maybe not, tauren, but they all walk the same woods. I'll judge the mage first and the rest after.", fx = { align = { light = 1 } } },
         { text = "They chose their side. Sharpen the axes, Gruul.", next = "BACK", reply = "They did, and the axes are always sharp. Lok'tar, tauren.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Gruul.", next = "BACK" },
+        { text = "Let me take this another way, Gruul.", next = "BACK" },
       },
     },
     dd_rimtori = {
@@ -321,7 +321,7 @@ P:NPC {
       choices = {
         { text = "Your grudge is earned. Keep it sharp.", next = "BACK", fx = { align = { light = -1 } } },
         { text = "Not every elf is her. Don't let it rot you.", next = "BACK", fx = { align = { light = 1 } } },
-        { text = "Something else, Gruul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gruul.", next = "BACK" },
       },
     },
     hello = {

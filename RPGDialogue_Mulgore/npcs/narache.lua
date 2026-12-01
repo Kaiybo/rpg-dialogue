@@ -58,7 +58,7 @@ P:NPC {
         { id = "op_grimtotem_r1", text = "Strong words, and I'll not punish a brave for saying them. But remember they are still tauren, and the Earth Mother counts their dead as she counts ours." },
       },
       choices = {
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "Let me take this another way, Chief.", next = "BACK" },
       },
     },
     op_grimtotem_r2 = {
@@ -66,7 +66,7 @@ P:NPC {
         { id = "op_grimtotem_r2", text = "The Greatmother believed that, and she'd have been glad to hear you say it. I'm less sure, but I'll keep the fire lit for any who try." },
       },
       choices = {
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "Let me ask you about something else, Chief.", next = "BACK" },
       },
     },
     op_grimtotem_r3 = {
@@ -74,7 +74,7 @@ P:NPC {
         { id = "op_grimtotem_r3", text = "That's how a hunter thinks, and it'll keep you alive on Red Cloud Mesa. A chief has to think further, but it'll do for now." },
       },
       choices = {
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "I had something else on my mind, Chief.", next = "BACK" },
       },
     },
     op_grimtotem_r4 = {
@@ -82,7 +82,7 @@ P:NPC {
         { id = "op_grimtotem_r4", text = "Then you'll be the proof of it, young one, and my braves will watch you closer than they'd ever admit." },
       },
       choices = {
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "Let's speak of something else, Chief.", next = "BACK" },
       },
     },
     xfpala = {
@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "Thank you, stranger, and she thanks you too, I think. The Horde has already taught us one new way, and it sounds like yours.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "Then I'll not press you, and she'll not miss it. Our songs carried her well enough, though I would have welcomed yours.", fx = { align = { light = -1 } } },
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "Can we turn to something else, Chief?", next = "BACK" },
       },
     },
     xrogue = {
@@ -276,7 +276,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll hunt them the way she would.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "I had something else on my mind, Chief.", next = "BACK" },
       },
     },
     greatmother = {
@@ -457,7 +457,7 @@ P:NPC {
       choices = {
         { text = "I'll keep you standing, Grull. Run as far as you like.", next = "BACK", reply = "Then I'll run straight at them and trust you to keep up. My father will scold me, but it'll be worth it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Learn to hunt without a healer, or don't hunt.", next = "BACK", reply = "My father says much the same, and he's usually right. Still, a brave with a healer comes home more often, and I'd like to come home.", fx = { align = { light = -1 } } },
-        { text = "Something else, Grull.", next = "BACK" },
+        { text = "Let me take this another way, Grull.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -553,7 +553,7 @@ P:NPC {
       choices = {
         { text = "Let him tell it his way. Stories keep a camp strong.", next = "BACK", reply = "Ha, that's what my mother says too. A camp needs its stories more than its spears, some nights.", fx = { align = { order = 1 } } },
         { text = "Tell him the truth. It was a short, ugly fight.", next = "BACK", reply = "Most fights are, I think, and I'll tell him you said so. He'll laugh and tell it bigger anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, Grull.", next = "BACK" },
+        { text = "I'd like to talk about something else, Grull.", next = "BACK" },
       },
     },
     hunter = {
@@ -572,7 +572,7 @@ P:NPC {
       choices = {
         { text = "A beast is a brave who never complains. I like that.", next = "BACK", reply = "So do I, though don't tell my father it was Lanka's idea first. Let him have it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Braves with spears are the old way, and the old way isn't enough.", next = "BACK", reply = "Careful, he'll hear you, and he still has a strong arm. But I think you're right, a little.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grull.", next = "BACK" },
+        { text = "I have another question for you, Grull.", next = "BACK" },
       },
     },
     lead = {

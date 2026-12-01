@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "i_default", text = "The tauren call them silithid, mon, and they come up out of mounds in the Field of Giants. Big, hard-shelled, many legs, and they never seem to fight alone." } },
       choices = {
         { text = "Where do they come from?", next = "origin", fx = { learn = { "silithid" } } },
-        { text = "Something else, Korran.", next = "BACK", fx = { learn = { "silithid" } } },
+        { text = "Can we turn to something else, Korran?", next = "BACK", fx = { learn = { "silithid" } } },
       },
     },
     origin = {

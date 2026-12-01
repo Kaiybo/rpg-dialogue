@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be your honest answer, Bishop.", next = "BACK", reply = "Bless you. Commander Ebonlocke will be glad of a straight report for once.", fx = { align = { honor = 1 } } },
         { text = "Honest answers cost extra, Bishop.", next = "BACK", reply = "Then I'll pay what I can, which isn't much, and pray for you with the change.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Bishop.", next = "BACK" },
+        { text = "Can we turn to something else, Bishop?", next = "BACK" },
       },
     },
     xdruid = {
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the city do nothing, Bishop?", next = "hu_duskwood2" },
-        { text = "Something else, Bishop.", next = "BACK" },
+        { text = "Let's speak of something else, Bishop.", next = "BACK" },
       },
     },
     hu_duskwood2 = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "That's a heavy thing to lay on us, Bishop.", next = "BACK",
           reply = "It is, {g:brother|sister}, and I lay it on myself first, every morning, on those same steps." },
-        { text = "Something else, Bishop.", next = "BACK" },
+        { text = "I had something else on my mind, Bishop.", next = "BACK" },
       },
     },
     hello = {
@@ -275,7 +275,7 @@ P:NPC {
     },
     warlock2 = {
       lines = { { id = "warlock2_l", text = "Then come back and tell me so in a year, and in five, and I'll believe you a little more each time. The door of this altar doesn't close, whatever my brothers mutter." } },
-      choices = { { text = "Something else, Bishop.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let's speak of something else, Bishop.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 
@@ -346,7 +346,7 @@ P:NPC {
       choices = {
         { text = "Then let me be the warning. Use it well.", next = "BACK", reply = "You'd make a fine example, my friend, and a good sermon. I'll pray it holds.", fx = { align = { light = 1 } } },
         { text = "My iron holds. Your book is wrong.", next = "BACK", reply = "Perhaps it does, and the book's only a book. I'll pray it stays that way for you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -578,7 +578,7 @@ P:NPC {
       choices = {
         { text = "Then I'll listen, Brother, and help where I can.", next = "BACK", reply = "Thank you. The gnomes are glad of any kind face, and so am I.", fx = { align = { light = 1 } } },
         { text = "The gnomes made their own trouble, Brother.", next = "BACK", reply = "Perhaps they did, my friend, but nobody deserves to lose a whole city. I'll pray for them anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -666,7 +666,7 @@ P:NPC {
         { text = "A moon goddess is no substitute for the Light.", next = "BACK",
           reply = "There are brothers upstairs who'd embrace you for saying so. I'll only say the door stays open to the kaldorei, and to you.",
           fx = { align = { order = 1 }, opinion = { night_elves = "mixed" } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I had something else on my mind, Brother.", next = "BACK" },
       },
     },
     sa_xnelf = {
@@ -886,7 +886,7 @@ P:NPC {
       choices = {
         { text = "I won't tell, Thomas. Go and carry your candles.", next = "BACK", reply = "Thank you! You're nicer than Brother Crowley says. I'll go now.", fx = { align = { light = 1 } } },
         { text = "Crowley's words aren't so bad. Repeat them.", next = "BACK", reply = "I can't! Brother Joshua would wash my mouth with soap. I'd better go.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thomas.", next = "BACK" },
+        { text = "Can we turn to something else, Thomas?", next = "BACK" },
       },
     },
     xdruid = {
@@ -1027,7 +1027,7 @@ P:NPC {
     },
     strict = {
       lines = { { id = "st_default", text = "Brother Joshua, about running, and High Priestess Laurena, about everything else, though she's nice after. The Archbishop isn't strict at all, he just looks sad when you do something wrong, which is worse." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Ha. Let's talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     priest = {
       lines = { { id = "p_default", text = "I hope so, more than anything! Only I'm worried I won't be good enough at the healing part, because I faint when I see blood, a bit. Did you ever faint?" } },
@@ -1138,7 +1138,7 @@ P:NPC {
       choices = {
         { text = "I'll keep away from them, Matron. You have my word.", next = "BACK", reply = "Thank you, {class}. That means more than you'd think.", fx = { align = { light = 1 } } },
         { text = "Children who ask about power always find it, Matron. One way or another.", next = "BACK", reply = "Then I'll pray they ask someone kinder than the Lamb. Please, don't be the one they find.", fx = { align = { light = -1 } } },
-        { text = "Something else, Matron.", next = "BACK" },
+        { text = "Can we turn to something else, Matron?", next = "BACK" },
       },
     },
     xrogue = {
@@ -1306,7 +1306,7 @@ P:NPC {
     },
     druid2 = {
       lines = { { id = "druid2_l", text = "Then come by at Children's Week, when they're all in good spirits, and I'll tell them a friend of the kaldorei is visiting. They'll talk of nothing else for a month." } },
-      choices = { { text = "Something else, Matron.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this another way, Matron.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 
@@ -1370,7 +1370,7 @@ P:NPC {
       choices = {
         { text = "I'll try to meet it halfway, Shellene.", next = "BACK", reply = "That's all I ask, love. The Light will meet you the rest of the way.", fx = { align = { light = 1 } } },
         { text = "The Light can come to me, if it wants me.", next = "BACK", reply = "Oh, it will, love, it always does, usually when you've stopped looking. I'll pray it doesn't take too long about it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shellene.", next = "BACK" },
+        { text = "Let me ask you about something else, Shellene.", next = "BACK" },
       },
     },
     xdruid = {

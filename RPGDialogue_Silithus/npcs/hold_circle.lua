@@ -180,7 +180,7 @@ P:NPC {
       choices = {
         { text = "Killing them was the only way to stop the rituals.", next = "BACK", reply = "I'd say the same, and I'd say it louder than Huum would. The crazies don't stop chanting for anything short of a blade.", fx = { align = { light = -1 } } },
         { text = "I'd rather have captured them and learned their plans.", next = "BACK", reply = "Now you sound like me on a good day! Bring me one alive someday, and I'll have him talking before the sun goes down.", fx = { align = { light = 1 } } },
-        { text = "Something else, Bor.", next = "BACK" },
+        { text = "Let's speak of something else, Bor.", next = "BACK" },
       },
     },
 

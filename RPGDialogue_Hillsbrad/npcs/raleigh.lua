@@ -51,7 +51,7 @@ P:NPC {
         { text = "Keep flinching. What I wield deserves a little fear.", next = "BACK", reply = "Then we're both honest, at least. I'll keep my distance and my prayers, and you'll keep whatever it is that whispers to you.", fx = { align = { light = -1 } } },
         { text = "I'll sit by the door. Take whatever time you need.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Where did they teach you that?", next = "prej_why" },
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "Let's speak of something else, Raleigh.", next = "BACK" },
       },
     },
     prej_why = {
@@ -59,13 +59,13 @@ P:NPC {
       choices = {
         { text = "You followed orders. The blame belongs to the men who gave them.", next = "BACK", reply = "That's kind, and I've told myself the same a hundred nights running. It hasn't helped yet, but perhaps it sounds truer coming from someone else.", fx = { align = { order = 1 } } },
         { text = "You held the torch. Some of that blame is yours to carry.", next = "BACK", reply = "I know it, and I carry it every day. You're the first who's said it to my face, and I think I'm grateful for that.", fx = { align = { order = -1 } } },
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Raleigh.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "That's kind, and it's more patience than I ever showed anyone while I wore the red. Give me a few more visits, and maybe I'll stop counting the steps between us." } },
       choices = {
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "Let me ask you about something else, Raleigh.", next = "BACK" },
       },
     },
     opn_crusade = {
@@ -85,7 +85,7 @@ P:NPC {
         { id = "opn_crusade_r_default", text = "Nor can I, most days, and I was one of them." },
       },
       choices = {
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "Let me ask you about something else, Raleigh.", next = "BACK" },
       },
     },
     opn_crusade_r_hate = {
@@ -93,7 +93,7 @@ P:NPC {
         { id = "opn_crusade_r_hate", text = "Some of the good ones will find their way out, and some will die in the breaking, and those are the ones I'd have to name in my prayers. I don't say you're wrong; I only say it'll cost." },
       },
       choices = {
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "I had something else on my mind, Raleigh.", next = "BACK" },
       },
     },
     opn_crusade_r_pity = {
@@ -101,7 +101,7 @@ P:NPC {
         { id = "opn_crusade_r_pity", text = "Slowly, one Anton at a time. It's not much, but it's what one deserter with a confession can do, and it helps to hear someone call it worth doing." },
       },
       choices = {
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "I had something else on my mind, Raleigh.", next = "BACK" },
       },
     },
     opn_crusade_r_necessary = {
@@ -109,7 +109,7 @@ P:NPC {
         { id = "opn_crusade_r_necessary", text = "It counts, the way a wall counts even when it's built of bones. I said that once, too, and then I watched what they did in the Monastery's cellars." },
       },
       choices = {
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "Let me take this another way, Raleigh.", next = "BACK" },
       },
     },
     xpt_priest = {
@@ -160,7 +160,7 @@ P:NPC {
       choices = {
         { text = "Discipline is no sin. It depends who's giving the orders.", next = "BACK", reply = "Perhaps, but I gave myself to men who'd long since stopped deserving it, and discipline didn't save a single village from us.", fx = { align = { order = 1 } } },
         { text = "A soldier who can't refuse an order is only a weapon.", next = "BACK", reply = "That's what I became, and I'm still learning how to be a man again. Some days it goes better than others.", fx = { align = { order = -1 } } },
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "Let's speak of something else, Raleigh.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep watch for you. No one should be hunted for leaving.", next = "BACK", reply = "You'd do that for a stranger? The Light sends help in strange shapes, it seems, and I'll not turn it away.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Desertion is a crime, even from the Crusade.", next = "BACK", reply = "Perhaps it is, and if they come for me I'll not run a second time. I'd only ask that you judge the Crusade by the same law.", fx = { align = { order = 1 } } },
-        { text = "Something else, Raleigh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Raleigh.", next = "BACK" },
       },
     },
     xlock = {

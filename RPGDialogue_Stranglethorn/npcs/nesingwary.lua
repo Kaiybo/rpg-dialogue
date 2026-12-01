@@ -142,7 +142,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn patience from the master.", next = "BACK", reply = "Ha! That's the spirit, friend, and you'll learn faster than most. Patience first, and the kill will follow when it's ready.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A kill is a kill. The love of it doesn't matter.", next = "BACK", reply = "Then you'll be a fine rogue and a poor hunter, and I'll leave you to it. Just don't rush a panther, for it's the last mistake most folk make.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Nesingwary.", next = "BACK" },
+        { text = "I had something else on my mind, Nesingwary.", next = "BACK" },
       },
     },
     xmage = {
@@ -250,7 +250,7 @@ P:NPC {
       choices = {
         { text = "A beast at your side beats one on your wall.", next = "BACK", reply = "It does, I'll grant you, and I'd say so in the book if Barnil let me. But the wall doesn't need feeding.", fx = { align = { light = 1 } } },
         { text = "A trophy is honest. A tamed beast never chose you.", next = "BACK", reply = "Ha! Now there's a hunter after my own heart, though I'd not say that in front of Ajeck.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hemet.", next = "BACK" },
+        { text = "Let me ask you about something else, Hemet.", next = "BACK" },
       },
     },
     hn_end = {
@@ -283,7 +283,7 @@ P:NPC {
       lines = {
         { id = "wt_default", text = "Still here. That's the answer every morning, and it's a good one, so write it down, the way Barnil does." },
       },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     why_killing = {
       lines = {
@@ -389,7 +389,7 @@ P:NPC {
     },
     rifle_hold = {
       lines = { { id = "rh_default", text = "No, but you may admire it from there, or a little bit closer, but no further than the rug. Barnil'll have to clean it again just from you looking." } },
-      choices = { { text = "Fair.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     k_druid = {
       big = true,
@@ -650,7 +650,7 @@ P:NPC {
       choices = {
         { text = "I'll find every page I can.", next = "BACK", reply = "Bless ye, friend, an' the master will thank ye too. Every page is a day o' his life, so bring 'em back careful.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the monkeys have a few. It's only paper.", next = "BACK", reply = "Only paper? Friend, that's forty years o' the master's life in those pages. Ye'd no' say that if ye'd seen him write them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Barnil.", next = "BACK" },
+        { text = "I have another question for you, Barnil.", next = "BACK" },
       },
     },
     xmage = {
@@ -908,7 +908,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stay out of your way. The hunt is yours.", next = "BACK", reply = "Thank you, it isn't often anyone gives way out here. I'll find him myself, and I'll find him clean.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The jungle doesn't care who claims what.", next = "BACK", reply = "The jungle doesn't, but I do, and so did my father. Stay off his trail, if you'd do me a kindness.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ajeck.", next = "BACK" },
+        { text = "Can we turn to something else, Ajeck?", next = "BACK" },
       },
     },
     xlock = {
@@ -1187,7 +1187,7 @@ P:NPC {
       choices = {
         { text = "Honesty is rare. You were right to leave.", next = "BACK", reply = "I was, and I'm glad someone outside the court sees it. Half my old colleagues still think I came to Stranglethorn on a dare.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A smile is a tool. Nobles use theirs well.", next = "BACK", reply = "They do, and I used mine as well as any of them, to my shame. I'd like to think I've forgotten how.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sir Erlgadin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sir Erlgadin.", next = "BACK" },
       },
     },
     xmage = {

@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep giving you demons to ignore.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "Seems wasteful. A carcass is a carcass, vulture.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Marrosis.", next = "BACK" },
+        { text = "I have another question for you, Marrosis.", next = "BACK" },
       },
     },
     hello = {

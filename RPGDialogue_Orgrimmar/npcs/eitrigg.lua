@@ -48,7 +48,7 @@ P:NPC {
       choices = {
         { text = "The Horde is worth it. I'd die for it again.", next = "BACK", reply = "Then I hope it stays worthy of you, because the Horde I left once wasn't. Thrall's Horde is better, and you keep it that way.", fx = { align = { honor = 1 } } },
         { text = "I die for my own reasons, not the Horde's.", next = "BACK", reply = "An honest answer, and an orc of my age respects honesty more than speeches. Just know your reasons well, so you can live with them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Eitrigg.", next = "BACK" },
+        { text = "Let me ask you about something else, Eitrigg.", next = "BACK" },
       },
     },
     xalt_eitrigg = {
@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "A warrior should hear the hard truths, not the songs.", next = "BACK", reply = "That's what I believe, and it's why I send the others off disappointed. The truth will keep you alive longer than any song.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Songs keep warriors fighting. The truth can wait.", next = "BACK", reply = "They do, and I've sung them too, in my time. But the truth catches up eventually, and it's better to meet it early.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Eitrigg.", next = "BACK" },
+        { text = "Let me ask you about something else, Eitrigg.", next = "BACK" },
       },
     },
     xorig_doom = {
@@ -73,7 +73,7 @@ P:NPC {
       lines = { { id = "xdm2_default", text = "I did both, alone in the hills, while you did yours behind a camp fence. Those of us who remember the demon blood must speak of it plainly to the young ones, so do not let pride keep you quiet." } },
       choices = {
         { text = "I'll speak of it, Eitrigg.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Eitrigg.", next = "BACK" },
+        { text = "I have another question for you, Eitrigg.", next = "BACK" },
       },
     },
     hello = {
@@ -173,7 +173,7 @@ P:NPC {
       choices = {
         { text = "Garona? The half-orc?", next = "garona" },
         { text = "And you didn't die.", next = "tirion" },
-        { text = "Something else, Eitrigg.", next = "BACK" },
+        { text = "Can we turn to something else, Eitrigg?", next = "BACK" },
       },
     },
     garona = {
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Some of them might still be saved.", next = "BACK", reply = "Some might, and I'll keep hoping it. If you ever find one who wants to leave, bring him to me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They chose their side. Let them die on it.", next = "BACK", reply = "Many will, and I'll grieve them anyway, because they're still my blood. That's the shame I carry.", fx = { align = { light = -1 } } },
-        { text = "Something else, Eitrigg.", next = "BACK" },
+        { text = "Let's speak of something else, Eitrigg.", next = "BACK" },
       },
     },
     thrall = {
@@ -300,7 +300,7 @@ P:NPC {
     },
     jaina_respect = {
       lines = { { id = "jr_default", text = "So do I, and so does the Warchief. Honor that costs you your own family is the only kind I fully believe in, because I know what mine cost me." } },
-      choices = { { text = "Something else, Eitrigg.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Eitrigg.", next = "BACK" } },
     },
     jaina_distrust = {
       lines = { { id = "jd_default", text = "Tirion's own people turned on him for my sake, and I call that honor, not betrayal. Think on why you would judge her differently, and whether the reason does you credit." } },

@@ -44,7 +44,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should go into Blackfathom and end it.", next = "BACK", reply = "Brave talk, and maybe one day you do it. Go wit' friends, and listen to de water before you go too deep." },
-        { text = "Something else, Je'neu.", next = "BACK" },
+        { text = "Let me take this another way, Je'neu.", next = "BACK" },
       },
     },
     hello = {
@@ -64,6 +64,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, mon. I got time between da waves." },
       },
       choices = {
+        { text = "How did a Darkspear come to join the Earthen Ring?", next = "je_ring" },
         { text = "Why do the naga keep coming up the Zoram Strand?", next = "dd_naga", when = { questDone = TODO_QUEST("Naga at the Zoram Strand") } },
         { text = "What is the Earthen Ring?", next = "ring" },
         { text = "What's wrong in Blackfathom Deeps?", next = "deeps" },
@@ -76,6 +77,54 @@ P:NPC {
       },
     },
 
+    je_ring = {
+      lines = {
+        { id = "jer_default", narr = "He smiles and runs a hand through the shallow water at his feet.", text = "Slowly, mon. I grew up wit' da loa and da witch doctors on da Echo Isles. Den da orcs come, wit' Thrall and his shamans, an' I hear dem talk to da water like it be an old friend. I wanted dat. So I learn, an' I keep learnin'." },
+      },
+      choices = {
+        { text = "Do you still honor the loa?", next = "je_ri_loa" },
+        { text = "Was it hard, learning the orcs' way?", next = "je_ri_hard" },
+        { text = "Your people's old ways should come first.", next = "je_ri_old", fx = { align = { order = 1 } } },
+        { text = "Good. Take the best of every people's wisdom.", next = "je_ri_best", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    je_ri_loa = {
+      lines = {
+        { id = "jerl_default", text = "Every mornin', mon. Da loa an' da elements, dey not enemies. Da loa be old spirits wit' names. Da elements be older still, an' dey don't need names. I leave a little rum for both, an' nobody complain yet." },
+      },
+      choices = {
+        { text = "Smart way to keep the peace.", next = "BACK", reply = "Peace be cheap when it only cost a little rum, mon.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    je_ri_hard = {
+      lines = {
+        { id = "jerh_default", text = "Da orcs, dey teach by shoutin'. Da water, she teach by drownin' you if you don't listen. I be wet for a whole year before she answer me. But when she did, mon, it be worth every soakin'." },
+      },
+      choices = {
+        { text = "That's dedication.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    je_ri_old = {
+      lines = {
+        { id = "jero_default", text = "Vol'jin say da same, sometimes, an' he be right dat a troll should not forget who he be. But da Echo Isles teach me to listen to da spirits, an' da Ring teach me to listen better. Both be my way now." },
+      },
+      choices = {
+        { text = "That's fair.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    je_ri_best = {
+      lines = {
+        { id = "jerb_default", narr = "He laughs, a deep, warm sound.", text = "Now you talk like da Ring, mon! Orc, tauren, troll, all of us listen to da same spirits wit' different ears. If you ever want to walk dis road, come find me by da water." },
+      },
+      choices = {
+        { text = "I might, someday.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     ring = {
       lines = { { id = "ri_default", text = "We be shamans of many peoples, orc and troll and tauren, who keep da balance between da elements and da world. We don't fight for any warchief, only for da earth and sea and sky, and some in Orgrimmar think dat strange." } },
       choices = {
@@ -175,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "The water needs a friend.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Je'neu.", next = "BACK" },
+        { text = "Let's speak of something else, Je'neu.", next = "BACK" },
       },
     },
   },
@@ -318,7 +367,7 @@ P:NPC {
       choices = {
         { text = "Pride keeps a post standing.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Maybe, mon. Or maybe it keep standin' right up until de day it fall over." },
         { text = "Pride gets people killed.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Dat's what I say, mon. Say it to Karang, and duck." },
-        { text = "Something else, Marukai.", next = "BACK" },
+        { text = "Can we turn to something else, Marukai?", next = "BACK" },
       },
     },
   },
@@ -497,7 +546,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand with you.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Mitsuwa.", next = "BACK" },
+        { text = "Let's speak of something else, Mitsuwa.", next = "BACK" },
       },
     },
   },
@@ -555,6 +604,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. Then we go hunting." },
       },
       choices = {
+        { text = "What do you know about the naga on this strand?", next = "mu_naga" },
         { text = "Why do you hate this hydra so much?", next = "why" },
         { text = "How do you call up a hydra?", next = "brazier", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "Wouldn't it be smarter to leave her be?", next = "leave", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
@@ -564,6 +614,54 @@ P:NPC {
         { text = "What was Gorlash like?", next = "w_gorlash" },
         { text = "I'll help you kill her.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } } },
         { text = "Good hunting, Muglash. Find yourself another hydra.", next = "END", when = { questDone = TODO_QUEST("Vorsha the Lasher") } },
+      },
+    },
+    mu_naga = {
+      lines = {
+        { id = "mun_default", narr = "He spits into the surf and grips his axe a little tighter.", text = "Snake-folk out of the sea, with too many arms and too much magic. They came up through the old ruins on the strand and dug in like ticks. They tend that brazier for Vorsha like priests tending a shrine, and they guard it the same way." },
+      },
+      choices = {
+        { text = "Where did they come from?", next = "mu_na_where" },
+        { text = "Do they serve the hydra?", next = "mu_na_serve" },
+        { text = "Wipe them off the strand. Every one.", next = "mu_na_wipe", fx = { align = { honor = -1 } } },
+        { text = "Kill the hydra first. Fight the naga only if they stand in the way.", next = "mu_na_focus", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mu_na_where = {
+      lines = {
+        { id = "munw_default", text = "The night elves at Astranaar say they were elves once, long ago, before the sea took their city. I don't know if that's true. I know they bleed, and that's all a grunt needs to know about anything." },
+      },
+      choices = {
+        { text = "Practical.", next = "BACK", reply = "Practical keeps you breathing on this beach, friend.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mu_na_serve = {
+      lines = {
+        { id = "muns_default", text = "Serve her, worship her, feed her, I don't know which. When the brazier burns, she comes, and they cheer. That tells me enough. If I kill her, maybe they'll lose heart and crawl back into the sea." },
+      },
+      choices = {
+        { text = "Here's hoping.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mu_na_wipe = {
+      lines = {
+        { id = "munwi_default", narr = "He grins wide, tusks and all.", text = "Now that's talk I like! But there's more of them than there are of us, and they come back with the tide. One beast at a time. Vorsha first, then the rest." },
+      },
+      choices = {
+        { text = "One beast at a time.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mu_na_focus = {
+      lines = {
+        { id = "munf_default", text = "That's a warrior's head on your shoulders. Gorlash would have said the same. He always told me to hunt the beast, not the birds that peck around it." },
+      },
+      choices = {
+        { text = "Wise man, Gorlash.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     why = {
@@ -645,7 +743,7 @@ P:NPC {
       choices = {
         { text = "You honoured him. Let it rest.", next = "BACK", fx = { align = { honor = 1 } }, reply = "I'm trying. The sea's quieter now, at least. So am I." },
         { text = "You owe the dead nothing more.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Maybe. But he'd have laughed at me for saying so." },
-        { text = "Something else, Muglash.", next = "BACK" },
+        { text = "I'd like to talk about something else, Muglash.", next = "BACK" },
       },
     },
   },
@@ -823,7 +921,7 @@ P:NPC {
       },
       choices = {
         { text = "Good to warn your runners.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Locke.", next = "BACK" },
+        { text = "I'd like to talk about something else, Locke.", next = "BACK" },
       },
     },
   },
@@ -875,7 +973,7 @@ P:NPC {
       choices = {
         { text = "We hit the elves where it hurt. Good.", next = "BACK", reply = "Good for the Horde, maybe, but every raid brings a reprisal, and they'll come for these walls next. I'd rather you were here when they do.", fx = { align = { light = -1 } } },
         { text = "I take no joy in killing elves for lumber.", next = "BACK", reply = "Then keep that to yourself in front of the Warsong. They'd not take it kindly, though I don't think you're wrong.", fx = { align = { light = 1 } } },
-        { text = "Something else, Kaylisk.", next = "BACK" },
+        { text = "Let's speak of something else, Kaylisk.", next = "BACK" },
       },
     },
     hello = {
@@ -1173,7 +1271,7 @@ P:NPC {
       },
       choices = {
         { text = "A brave beast for a brave keeper.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Vhulgra.", next = "BACK" },
+        { text = "I had something else on my mind, Vhulgra.", next = "BACK" },
       },
     },
   },
@@ -1313,7 +1411,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kindness.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Qeeju.", next = "BACK" },
+        { text = "I have another question for you, Qeeju.", next = "BACK" },
       },
     },
   },

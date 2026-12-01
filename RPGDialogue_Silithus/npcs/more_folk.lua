@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "ht2_default", text = "Not in the least, but it gives a dwarf something to do with his hands besides fanning himself like a noble lady. The Circle's druids walk about in this as if it were a spring morning, and I've half a mind to ask them their secret." } },
       choices = {
         { text = "I'm a dwarf. I'll wet my beard too.", next = "BACK", reply = "Ha! Then we'll be the two soggiest beards in Silithus, and proud of it.", when = { race = "Dwarf" } },
-        { text = "Something else, Torrig.", next = "BACK" },
+        { text = "Can we turn to something else, Torrig?", next = "BACK" },
       },
     },
     brigade = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "sc2_default", text = "The cult's camps, which move, and the hives, which grow, and the dwarves, who march to the crystals like they own the sand. Last week I counted a new tent at the Twilight's camp to the north, and new robes going in and out of it." } },
       choices = {
         { text = "Does Kirika know?", next = "scout3" },
-        { text = "Something else, Bloodfist.", next = "BACK" },
+        { text = "Let me take this another way, Bloodfist.", next = "BACK" },
       },
     },
     scout3 = {
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "kr2_default", text = "They follow her, which is better. Love is for a chieftain in Orgrimmar who sends you gifts. In Silithus you want a general who will stand in the sand next to you, and Kirika stands there every day, in the worst of the heat." } },
       choices = {
         { text = "I'm an orc. I'd follow a general like that.", next = "BACK", reply = "Then go to her camp and prove it. Lok'tar, warrior.", when = { race = "Orc" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
   },

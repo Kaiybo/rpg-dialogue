@@ -357,7 +357,7 @@ P:NPC {
       lines = { { id = "bf2_default", text = "Only the shape of him, and that he was afraid. I think I was telling him it would be all right, which was the last lie I told while I still had a pulse. I've found the dead are rather better at telling the truth." } },
       choices = {
         { text = "I remember Lordaeron too. It's best left buried.", next = "BACK", reply = "Spoken like one of us. We're the only ones who can say it and mean it.", when = { race = "Scourge" } },
-        { text = "Something else, Pallwick.", next = "BACK" },
+        { text = "Let me take this another way, Pallwick.", next = "BACK" },
       },
     },
   },
@@ -1964,7 +1964,7 @@ P:NPC {
       lines = { { id = "dn2_default", text = "I wait at the Crossroads gate till a patrol goes out and then I ride behind 'em real close, like a very small, very scared extra grunt. The grunts call me their lucky charm, which is nice, 'cause nobody's ever called me lucky before." } },
       choices = {
         { text = "I'm a warrior. Ride behind me, and you'll be safe.", next = "BACK", reply = "Pal, you just made my whole week. I'll hold you to that, and I'll bill the Cartel for the comfort.", when = { class = "WARRIOR" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
   },

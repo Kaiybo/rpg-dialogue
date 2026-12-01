@@ -259,7 +259,7 @@ P:NPC {
     },
     bk_see = {
       lines = { { id = "bks_default", text = "Then you have the right reason, and the right boots for it, if you mend them. My father once walked from Mulgore to the Thousand Needles just to see the mesas, and he called it the best walk of his life." } },
-      choices = { { text = "Something else, Jahan.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Jahan.", next = "BACK" } },
     },
     nargal = {
       lines = { { id = "na_default", text = "Nargal judges a buyer by the grip, and I judge by the boots, and between us we don't miss much. He's a hard one, and he sells weapons to fools on purpose, but he has never once sold a bad blade as a good one." } },
@@ -537,7 +537,7 @@ P:NPC {
     },
     starter_alive = {
       lines = { { id = "sa_default", text = "She is alive, and she's hungry, so I feed her every morning before I feed anyone else. A grunt knocked her off the shelf once, and the whole Crossroads ate flatbread for three days while I coaxed her back, and they still won't let him forget it." } },
-      choices = { { text = "Something else, Moorane.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Moorane.", next = "BACK" } },
     },
     fuss = {
       lines = { { id = "fu_default", text = "Of course I do, somebody has to, and the soldiers here think a strip of dried kodo and a swallow of grog counts as supper. Now look at me, little one, and tell me when you last sat down to a proper meal." } },

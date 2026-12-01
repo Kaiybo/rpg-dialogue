@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Why won't Stormwind help retake Gnomeregan?", next = "hu_view2" },
         { text = "Three refusals. That must sting, High Tinker.", next = "hu_view2" },
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I'd like to talk about something else, High Tinker.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -121,7 +121,7 @@ P:NPC {
         { id = "opn_gnomeregan_r_default", text = "Then I'll do the deciding, which is what they elected me for, and you can tell me afterwards whether I got it right." },
       },
       choices = {
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I have another question for you, High Tinker.", next = "BACK" },
       },
     },
     opn_gnomeregan_r_retake = {
@@ -129,7 +129,7 @@ P:NPC {
         { id = "opn_gnomeregan_r_retake", text = "Yes! Oh, good, I hoped you'd say that, and I'm going to write it down, because I need something cheerful in the file for the next council meeting." },
       },
       choices = {
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I had something else on my mind, High Tinker.", next = "BACK" },
       },
     },
     opn_gnomeregan_r_abandon = {
@@ -137,7 +137,7 @@ P:NPC {
         { id = "opn_gnomeregan_r_abandon", text = "Ah. Well, that's honest, and honesty's a useful measurement even when it's not the one you wanted. I'll keep it on the bench, but I'm still going home." },
       },
       choices = {
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I had something else on my mind, High Tinker.", next = "BACK" },
       },
     },
     opn_gnomeregan_r_seal = {
@@ -145,7 +145,7 @@ P:NPC {
         { id = "opn_gnomeregan_r_seal", text = "Seal it with our own people still inside? No, no, I can't, and I'd thank you not to say that in Tinker Town, because they'd take it rather badly." },
       },
       choices = {
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I have another question for you, High Tinker.", next = "BACK" },
       },
     },
     opn_gnomeregan_r_welcome = {
@@ -153,7 +153,7 @@ P:NPC {
         { id = "opn_gnomeregan_r_welcome", text = "That's very kind, and I'll tell the King you said so, though he'd say it himself. We'll try not to blow up too much of it while we're here." },
       },
       choices = {
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I had something else on my mind, High Tinker.", next = "BACK" },
       },
     },
     xpt_mekkatorque = {
@@ -201,7 +201,7 @@ P:NPC {
       choices = {
         { text = "Then I'll bring them out alive. Mercy first, always.", next = "BACK", reply = "Thank you, oh, thank you, because those sick gnomes were our neighbours once, and I'd like them to have a chance to be again.", fx = { align = { light = 1 } } },
         { text = "If they attack, I'll defend myself. I can't promise more.", next = "BACK", reply = "That's fair, and I wouldn't ask you to die for it, but if you can, please try a little harder than you think you should.", fx = { align = { light = -1 } } },
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "I'd like to talk about something else, High Tinker.", next = "BACK" },
       },
     },
     xcl_gnome = {
@@ -225,7 +225,7 @@ P:NPC {
       choices = {
         { text = "Count me in for Gnomeregan, High Tinker.", next = "BACK", fx = { affinity = 1 } },
         { text = "Standing still for your tests sounds dangerous, High Tinker.", next = "BACK" },
-        { text = "Something else, High Tinker.", next = "BACK" },
+        { text = "Let me ask you about something else, High Tinker.", next = "BACK" },
       },
     },
     hello = {
@@ -1032,7 +1032,7 @@ P:NPC {
       choices = {
         { text = "Knowing a curse is how you break one.", next = "BACK", reply = "It is. I wrote that book tae break curses, no' tae make them, an' I'd like it used that way.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A primer was exactly what I needed.", next = "BACK", reply = "Then I'll be keepin' an ear on ye, for a book I wrote tae warn folk is no' meant tae be a primer for anybody.", fx = { align = { light = -1 }, affinity = -2 } },
-        { text = "Something else, historian.", next = "BACK" },
+        { text = "I had something else on my mind, historian.", next = "BACK" },
       },
     },
     wildhammer = {
@@ -1063,7 +1063,7 @@ P:NPC {
         { id = "thb_default", text = "Khardros Wildhammer held it, and Thaurissan's wife, the sorceress Modgud, fell at its gates and left her curse in the stone. The Wildhammer abandoned it for the Hinterlands, and in my own lifetime the Dragonmaw orcs used it to keep a captured dragonqueen, which tells ye what sort of place it had become." },
       },
       choices = {
-        { text = "Something else, Historian.", next = "BACK", fx = { learn = { "grim_batol" } } },
+        { text = "Can we turn to something else, Historian?", next = "BACK", fx = { learn = { "grim_batol" } } },
       },
     },
     sw = {
@@ -1075,7 +1075,7 @@ P:NPC {
       choices = {
         { text = "And afterward the dwarves fought for the Alliance everywhere.", next = "sw_after" },
         { text = "What of Muradin, Historian?", next = "sw_muradin" },
-        { text = "Something else, Historian.", next = "BACK", fx = { learn = { "second_war" } } },
+        { text = "Let me ask you about something else, Historian.", next = "BACK", fx = { learn = { "second_war" } } },
       },
     },
     sw_after = {
@@ -1083,7 +1083,7 @@ P:NPC {
         { id = "swa_default", text = "Everywhere they were asked and some places they weren't, and my book has a page for every company that marched. When the Alliance began to crack after the war, we stayed in it longer than almost anyone, because a dwarf pays his debts, and then he keeps paying them out of stubbornness." },
       },
       choices = {
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Let me ask you about something else, Historian.", next = "BACK" },
       },
     },
     sw_muradin = {
@@ -1092,7 +1092,7 @@ P:NPC {
       },
       choices = {
         { text = "A blank page is better than a wrong one.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "I have another question for you, Historian.", next = "BACK" },
       },
     },
     moira = {
@@ -1111,7 +1111,7 @@ P:NPC {
         { id = "mom_default", text = "Nothing at all, and I'd thank ye not to repeat that I said so. I only know that Moira was clever and proud and not easily frightened, and that she quarrelled with her father the way clever, proud daughters do, so I'll wait for the end of the story before I write the middle." },
       },
       choices = {
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "Let me take this another way, Historian.", next = "BACK" },
       },
     },
     dw_clan = {
@@ -1132,7 +1132,7 @@ P:NPC {
       choices = {
         { text = "Thermaplugg betrayed us. Write it plainly.", next = "BACK", reply = "Then I'll write it plainly, with yer name beside it as the witness, for a history needs more than one blind dwarf's suspicion. Thank ye.", fx = { align = { order = -1 } } },
         { text = "Write what's proven. The rest can wait.", next = "BACK", reply = "Spoken like a historian, and I'll do just that. Yer High Tinker would approve, I think, though he'd want the numbers checked twice.", fx = { align = { order = 1 } } },
-        { text = "Something else, Historian.", next = "BACK" },
+        { text = "I'd like to talk about something else, Historian.", next = "BACK" },
       },
     },
   },
@@ -1202,7 +1202,7 @@ P:NPC {
       choices = {
         { text = "What's wrong with their view of the titans?", next = "hu_view2" },
         { text = "A human in a tomb sounds like trouble.", next = "hu_view2" },
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "I'd like to talk about something else, High Explorer.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -1271,7 +1271,7 @@ P:NPC {
         { id = "opn_league_r_default", text = "Well, you've given it some thought, which is more than the Senate does." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Can we turn to something else, High Explorer?", next = "BACK" },
       },
     },
     opn_league_r_admire = {
@@ -1279,7 +1279,7 @@ P:NPC {
         { id = "opn_league_r_admire", text = "Now that's a thing I'd like carved over the door! Come back whenever you like, and I'll find you something old to hold." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Let me take this another way, High Explorer.", next = "BACK" },
       },
     },
     opn_league_r_dangerous = {
@@ -1287,7 +1287,7 @@ P:NPC {
         { id = "opn_league_r_dangerous", text = "Hmph. You sound like Senator Stonehallow, and he's a League man himself, which makes it worse. A reason, maybe, but nobody's told me what it was." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Can we turn to something else, High Explorer?", next = "BACK" },
       },
     },
     opn_league_r_useful = {
@@ -1295,7 +1295,7 @@ P:NPC {
         { id = "opn_league_r_useful", text = "They do, and the Mountaineers say so when they remember to. I'd rather we were loved for the halls than the maps, but I'll take thanks where I find it." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Let's speak of something else, High Explorer.", next = "BACK" },
       },
     },
     opn_league_r_intrusive = {
@@ -1303,7 +1303,7 @@ P:NPC {
         { id = "opn_league_r_intrusive", text = "That's fair, and I've heard it from your Sentinels in sharper words. I've told my diggers to ask before they lift anything, and to put it back if the answer's no." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "I have another question for you, High Explorer.", next = "BACK" },
       },
     },
     xpt_magellas = {
@@ -1601,7 +1601,7 @@ P:NPC {
         { id = "sm_default", text = "That's what the discs suggest, and I've had sleepless nights over it. If the stone and the Titans' discs say the same thing, then I've some very uncomfortable letters to write to the Senate." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK", fx = { affinity = 1, learn = { "uldaman" } } },
+        { text = "I have another question for you, High Explorer.", next = "BACK", fx = { affinity = 1, learn = { "uldaman" } } },
       },
     },
     northrend_why = {
@@ -1610,7 +1610,7 @@ P:NPC {
       },
       choices = {
         { text = "Then nobody knows what happened to him.", next = "northrend_hope" },
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "I had something else on my mind, High Explorer.", next = "BACK" },
       },
     },
     northrend_hope = {
@@ -1618,7 +1618,7 @@ P:NPC {
         { id = "nh_default", text = "Nobody who'll say, and the prince came home without him, so I've stopped asking where I might get an answer I'd not like. I keep his letters in the drawer with Brann's, and on a bad night I read them both and pretend the post is only slow." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Can we turn to something else, High Explorer?", next = "BACK" },
       },
     },
     dw_origin = {
@@ -1638,7 +1638,7 @@ P:NPC {
         { id = "dwot_default", text = "That's the League's creed, and I'm glad to hear a dwarf say it aloud in this hall. The King's of the same mind, mostly, though the Senate would sooner we found a nice hoard of gold and stopped asking questions." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Let's speak of something else, High Explorer.", next = "BACK" },
       },
     },
     dw_origin_wait = {
@@ -1646,7 +1646,7 @@ P:NPC {
         { id = "dwow_default", text = "Careful is what I'm always being told to be, and I usually am, whatever my Prospectors say. There are clans in this city whose pride rests on being born of their fathers' fathers, and I'd not take that from them with a bad translation." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "I have another question for you, High Explorer.", next = "BACK" },
       },
     },
     dw_origin_still = {
@@ -1654,7 +1654,7 @@ P:NPC {
         { id = "dwos_default", text = "Ha! That's the best answer I've heard to it, and the shortest, and I may borrow it for the Senate. Whatever we were made from, we've been brewing, feuding and growing beards long enough to call ourselves our own." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else, High Explorer?", next = "BACK", fx = { affinity = 1 } },
       },
     },
     gn_map = {
@@ -1664,7 +1664,7 @@ P:NPC {
       choices = {
         { text = "We'll take it back. The maps will matter then.", next = "gn_map_back", fx = { align = { honor = 1 } } },
         { text = "Gnomeregan's lost. Map something useful instead.", next = "gn_map_back", fx = { align = { honor = -1 } } },
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "I had something else on my mind, High Explorer.", next = "BACK" },
       },
     },
     gn_map_back = {
@@ -1672,7 +1672,7 @@ P:NPC {
         { id = "gnmb_default", text = "Well, the League keeps every map it draws, whatever anyone thinks it's worth today, so they'll be in the drawer the day your people want them. I'd only ask that whoever goes back in brings me a sketch of the lower halls on the way out." },
       },
       choices = {
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Let me take this another way, High Explorer.", next = "BACK" },
       },
     },
     ne_young = {
@@ -1682,7 +1682,7 @@ P:NPC {
       choices = {
         { text = "Eagerness is how the Highborne ruined us. Mind it.", next = "BACK", reply = "I'll mind it, and I'd be glad to hear more of that warning some evening, because the League hasn't one good account of the Highborne between all of us.", fx = { align = { order = 1 } } },
         { text = "Dig, then. Some of our history deserves remembering.", next = "BACK", reply = "Then I'll take that as a blessing, which is more than your Sentinels usually give my diggers in Darkshore.", fx = { align = { order = -1 } } },
-        { text = "Something else, High Explorer.", next = "BACK" },
+        { text = "Let me take this another way, High Explorer.", next = "BACK" },
       },
     },
   },
@@ -1966,7 +1966,7 @@ P:NPC {
         { id = "dwaf_default", text = "There was first, an' there was holdin' it, an' those orcs hid in that valley for years while the rest o' their kind were in the camps. I'll grant ye they've a claim, an' Vanndar won't, so it's as well I'm here readin' an' no' up there decidin'." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     dw_alterac_dig = {
@@ -1974,7 +1974,7 @@ P:NPC {
         { id = "dwad_default", text = "That's Vanndar's view, word for word, an' it's the clan's view, an' most days it's mine. A Stormpike who finds a seam doesnae walk away from it because an orc growls, an' that's both the best an' the worst thing about us." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I had something else on my mind, Prospector.", next = "BACK" },
       },
     },
     dw_alterac_why = {
@@ -1983,7 +1983,7 @@ P:NPC {
       },
       choices = {
         { text = "Older runes. Like the ones you're copying now?", next = "dw_runes" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     dw_runes = {
@@ -1995,7 +1995,7 @@ P:NPC {
       choices = {
         { text = "Whatever it says, write it down true.", next = "BACK", reply = "I always write it true, friend, for a copyist who tidies the truth is no better than a forger, an' I've thrown out apprentices for less.", fx = { align = { order = -1 } } },
         { text = "Some old words are better left unread.", next = "BACK", reply = "Aye, an' then somebody else reads them first, usually a Dark Iron wi' a torch an' bad intentions, so I'll take my chances wi' the readin'.", fx = { align = { order = 1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
   },
@@ -2083,7 +2083,7 @@ P:NPC {
         { id = "opn_senate_r_default", text = "Then ye're luckier than me, an' ye'll sleep better for it." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let me ask you about something else, Senator.", next = "BACK" },
       },
     },
     opn_senate_r_respect = {
@@ -2091,7 +2091,7 @@ P:NPC {
         { id = "opn_senate_r_respect", text = "Ha! I'll have that read intae the minutes, if I can find a clerk who's awake. It's no' often anyone thanks us for sayin' no." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let me ask you about something else, Senator.", next = "BACK" },
       },
     },
     opn_senate_r_useless = {
@@ -2099,7 +2099,7 @@ P:NPC {
         { id = "opn_senate_r_useless", text = "Aye, well, ye're no' the first tae say it, an' some days I'm the second. But the talkin's what keeps the King from sendin' every axe he's got south at once." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let's speak of something else, Senator.", next = "BACK" },
       },
     },
     opn_senate_r_corrupt = {
@@ -2107,7 +2107,7 @@ P:NPC {
         { id = "opn_senate_r_corrupt", text = "Keep yer voice down. I've seen soot on beards that came from no forge o' ours, an' I've said so, an' they laugh at me for it. Ye're the first who hasnae." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let me take this another way, Senator.", next = "BACK" },
       },
     },
     xpt_stonehallow = {
@@ -2201,7 +2201,7 @@ P:NPC {
       choices = {
         { text = "The Senate's way is slow but lawful. I'll stay till they act.", next = "BACK", reply = "Lawful an' slow, aye, an' ye've the patience o' a saint. The diggers will be glad ye're here in the meantime.", fx = { align = { order = 1 } } },
         { text = "Committees won't stop troggs. I'll do what needs doing now.", next = "BACK", reply = "That's the spirit! I'll no' report it, for the Senate would only form a committee tae decide whether tae thank ye.", fx = { align = { order = -1 } } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "I have another question for you, Senator.", next = "BACK" },
       },
     },
     hello = {
@@ -2355,7 +2355,7 @@ P:NPC {
       choices = {
         { text = "The Senate should have helped us sooner.", next = "BACK", reply = "It should have. We were slow, an' I'll carry that shame intae every debate until we make it right.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "Ironforge took us in. We can't ask for more.", next = "BACK", reply = "That's a generous thing tae say, an' a rare one, but ye can ask for more, for allies should give each other everythin' they can.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "I have another question for you, Senator.", next = "BACK" },
       },
     },
     senate_spies = {
@@ -2365,7 +2365,7 @@ P:NPC {
       choices = {
         { text = "Then the Senate should search every forge.", next = "BACK", reply = "An' frighten half the honest smiths in the city intae thinkin' their neighbours are traitors? I've thought it, an' I've decided against it, though some nights I'm no' sure I was right.", fx = { align = { order = 1 } } },
         { text = "Suspicion would do the Dark Irons' work for them.", next = "BACK", reply = "Aye, that's the trap, an' that's why I only say it in the Senate an' no' in the taverns. A city that turns on itself has saved the enemy the walk.", fx = { align = { order = -1 } } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "I had something else on my mind, Senator.", next = "BACK" },
       },
     },
     dw_voice = {
@@ -2376,7 +2376,7 @@ P:NPC {
       choices = {
         { text = "Then the King should have the last word, not the Senate.", next = "dw_voice_king", fx = { align = { order = 1 } } },
         { text = "Then the Senate should listen to more than the great houses.", next = "dw_voice_folk", fx = { align = { order = -1 } } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Can we turn to something else, Senator?", next = "BACK" },
       },
     },
     dw_voice_king = {
@@ -2384,7 +2384,7 @@ P:NPC {
         { id = "dwvk_default", text = "Magni does have it, mostly, an' he's a better king than we deserve. But a king's only one dwarf, an' one dwarf grievin' for a brother an' a daughter can make a hasty choice, so the Senate's there tae slow him down when he needs it." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let me ask you about something else, Senator.", next = "BACK" },
       },
     },
     dw_voice_folk = {
@@ -2392,7 +2392,7 @@ P:NPC {
         { id = "dwvf_default", text = "Ye'd get my vote for that, an' maybe two others, an' the rest would bury it in a committee till the troggs had grown beards. Still, say it louder an' say it often, for that's how anythin' changes in this city, slowly an' by bein' a nuisance." },
       },
       choices = {
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "I have another question for you, Senator.", next = "BACK" },
       },
     },
     hu_nobles = {
@@ -2402,7 +2402,7 @@ P:NPC {
       choices = {
         { text = "The masons were cheated. I don't blame them.", next = "BACK", reply = "Neither do I, entirely, though I'll no' cheer for highwaymen. Pay a mason what ye owe him an' he'll build ye a city; cheat him an' he'll learn tae knock one down.", fx = { align = { order = -1 } } },
         { text = "Cheated or not, they're bandits now. The law comes first.", next = "BACK", reply = "Aye, the law comes first, an' they broke it, an' they'll hang for it if they're caught. I only wish the nobles who drove them tae it had a rope o' their own waitin'.", fx = { align = { order = 1 } } },
-        { text = "Something else, Senator.", next = "BACK" },
+        { text = "Let's speak of something else, Senator.", next = "BACK" },
       },
     },
   },
@@ -2531,7 +2531,7 @@ P:NPC {
       choices = {
         { text = "A true story should include the fear. That's honest.", next = "BACK", reply = "That's my thinkin' too. Let's hear yer story, fear an' all, for those are the ones worth tellin'.", fx = { align = { honor = 1 } } },
         { text = "A soldier's fear is nobody's business. Leave it out.", next = "BACK", reply = "Fair enough, but I've always found the frightened bits make the brave bits braver, so ye might change yer mind by the third pint.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Firebrew.", next = "BACK" },
+        { text = "Let me ask you about something else, Firebrew.", next = "BACK" },
       },
     },
     xlock = {
@@ -2543,7 +2543,7 @@ P:NPC {
       choices = {
         { text = "I'll tell the truth, even if it frightens them.", next = "BACK", reply = "The regulars might grumble, but they'll respect it. An honest, frightenin' story beats a dull, friendly one any night.", fx = { align = { honor = 1 } } },
         { text = "I'll tell them whatever keeps them friendly.", next = "BACK", reply = "That's sense, an' the Stonefire likes a friendly tale, but mind ye dinnae make it too sweet, or they'll know ye're lyin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     dd_fb_balloo = {
@@ -2553,7 +2553,7 @@ P:NPC {
       choices = {
         { text = "The King should hear every family that asks.", next = "BACK", reply = "He should, aye, an' maybe now he will. Ye've set a fine example for the clerks.", fx = { align = { order = -1 } } },
         { text = "The clerks are there for a reason. This was special.", next = "BACK", reply = "Spoken like a clerk! But ye're no' wrong, for the King cannae hear everyone at once.", fx = { align = { order = 1 } } },
-        { text = "Something else, Firebrew.", next = "BACK" },
+        { text = "I had something else on my mind, Firebrew.", next = "BACK" },
       },
     },
     hello = {

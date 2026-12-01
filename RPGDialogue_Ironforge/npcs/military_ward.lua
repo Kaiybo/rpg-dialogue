@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and see for myself.", next = "span_go" },
-        { text = "Something else, Sara.", next = "BACK", fx = { learn = { "thandol_span", "dark_iron" } } },
+        { text = "Let's speak of something else, Sara.", next = "BACK", fx = { learn = { "thandol_span", "dark_iron" } } },
       },
     },
     span_go = {
@@ -683,7 +683,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep training. Show me the footwork.", next = "BACK", reply = "Excellent! Come back between battles, and we'll correct the left foot first. It's always the left foot.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Winning is the lesson. The footwork takes care of itself.", next = "BACK", reply = "Spoken like a warrior who's been lucky. I'll be here when the luck runs out.", fx = { align = { order = -1 } } },
-        { text = "Something else, Bilban.", next = "BACK" },
+        { text = "Let me take this another way, Bilban.", next = "BACK" },
       },
     },
     hello = {
@@ -946,7 +946,7 @@ P:NPC {
       choices = {
         { text = "A loyal mount deserves loyalty back. I'll treat it well.", next = "BACK", reply = "It'll carry ye through fire an' worse for it. A charger that loves ye is worth ten that fear ye.", fx = { align = { light = 1 } } },
         { text = "A mount is a mount. It carries me where I need to go.", next = "BACK", reply = "Aye, it does, an' it'll keep doin' it, until the day it doesnae, an' then ye'll wish ye'd treated it like a friend.", fx = { align = { light = -1 } } },
-        { text = "Something else, Daera.", next = "BACK" },
+        { text = "Let me take this another way, Daera.", next = "BACK" },
       },
     },
     xlock = {

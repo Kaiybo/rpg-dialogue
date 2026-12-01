@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "A smith can't answer for every hand that holds his work.", next = "BACK", reply = "That's what I tell myself on the long nights. It sounds better coming from a dwarf, strangely enough.", fx = { align = { order = -1 } } },
         { text = "You knew whose axe it was. You own that.", next = "BACK", reply = "I own it every day I wake up out here. Maybe you're right, and maybe that's why I'm here and you're not.", fx = { align = { order = 1 } } },
-        { text = "Something else, Martek.", next = "BACK" },
+        { text = "I have another question for you, Martek.", next = "BACK" },
       },
     },
     xfpala = {
@@ -57,7 +57,7 @@ P:NPC {
       choices = {
         { text = "I'll mind the blade's care. A weapon's only as good as its upkeep.", next = "BACK", reply = "That's the first sensible thing a warrior's said to me this month. Oil it nightly, and it'll see you home.", fx = { align = { order = 1 } } },
         { text = "A blade's for killing, not coddling. I'll swing it as I like.", next = "BACK", reply = "Swing it as you like, then, and bring it back to me in pieces. I'll charge you for the pieces.", fx = { align = { order = -1 } } },
-        { text = "Something else, Martek.", next = "BACK" },
+        { text = "Let me ask you about something else, Martek.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -69,7 +69,7 @@ P:NPC {
       choices = {
         { text = "I'll leave the basilisks be, unless they come for me.", next = "BACK", reply = "Wise, for they've a stare that will stop you cold. Take a barbed head anyway, in case they come.", fx = { align = { light = 1 } } },
         { text = "Every basilisk out there is a hide waiting to be sold.", next = "BACK", reply = "Waiting for a hunter with the right head on {g:his|her} arrows, yes. Mind you don't meet its eyes, or you'll be the one waiting.", fx = { align = { light = -1 } } },
-        { text = "Something else, Martek.", next = "BACK" },
+        { text = "Let me take this another way, Martek.", next = "BACK" },
       },
     },
     xhsham = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Honest steel needs no magic. You're right.", next = "BACK", reply = "You've a smith's sense, whatever else you are. Bring me honest ore and I'll show you what fire alone can do.", fx = { align = { order = 1 } } },
         { text = "Magic makes metal better. That's progress, Martek.", next = "BACK", reply = "Progress, until it fails you in a fight. I'll stick with fire and hammer, thank you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Martek.", next = "BACK" },
+        { text = "Let me take this another way, Martek.", next = "BACK" },
       },
     },
     xapriest = {
@@ -131,7 +131,7 @@ P:NPC {
       choices = {
         { text = "Let the Light and the forge both have their due, Martek.", next = "BACK", reply = "Both, then, and I'll grant there's room for the two. Bring me the indurium, and we'll see what the Light thinks.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Good steel matters more than any blessing, Martek.", next = "BACK", reply = "You sound like me, and I'm not sure that's a compliment. Bring me the indurium, and I'll show you good steel.", fx = { align = { light = -1 } } },
-        { text = "Something else, Martek.", next = "BACK" },
+        { text = "I'd like to talk about something else, Martek.", next = "BACK" },
       },
     },
     hello = {
@@ -256,7 +256,7 @@ P:NPC {
       choices = {
         { text = "Your grill's a better peacemaker than any treaty, Rigglefuzz.", next = "BACK", reply = "A peacemaker! I like that, pal, I'm puttin' it on a sign. Peace through wings, two silver a plate.", fx = { align = { light = 1 } } },
         { text = "Next time, let them fight and sell tickets.", next = "BACK", reply = "Tickets! Sparks and sprockets, why didn't I think of that? You've got a goblin's head on you, friend.", fx = { align = { light = -1 } } },
-        { text = "Something else, Rigglefuzz.", next = "BACK" },
+        { text = "Can we turn to something else, Rigglefuzz?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you buzzards, a fair trade for a fair price.", next = "BACK", reply = "A fair trade, a fair price, and a happy cook! Bring 'em fresh, chum, and I'll pay on delivery.", fx = { align = { honor = 1 } } },
         { text = "I'll sell your nesting spots to whoever pays better.", next = "BACK", reply = "Whoa, whoa, those spots are trade secrets, pal! Sell 'em and I'll put you on the menu, ha.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rigglefuzz.", next = "BACK" },
+        { text = "Can we turn to something else, Rigglefuzz?", next = "BACK" },
       },
     },
     xhsham = {

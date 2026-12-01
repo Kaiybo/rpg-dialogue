@@ -147,7 +147,7 @@ P:NPC {
     },
     why = {
       lines = { { id = "wh_default", text = "The Society cares about anything that makes a living body sick, and Thersa is a living body with a very unusual sickness. What poisons a tauren might poison other things, and the Dark Lady has a great many enemies with stomachs." } },
-      choices = { { text = "Something else, Cuely.", next = "BACK", fx = { learn = { "new_plague" } } } },
+      choices = { { text = "Let me take this another way, Cuely.", next = "BACK", fx = { learn = { "new_plague" } } } },
     },
     brother = {
       lines = { { id = "br_default", text = "Fuely studies slimes and oozes, and I study whatever the slimes and oozes do to people, so we share a bench and most of our arguments. We were chemists together in Lordaeron, before, and dying didn't change that much." } },
@@ -155,7 +155,7 @@ P:NPC {
     },
     kin = {
       lines = { { id = "ki_default", text = "In danger? She's been in danger since she drank from that pool, friend, and I'm the one keeping her upright. If you'd like to sit with her while she drinks the elixir, I'd welcome it, since she seems calmer around her own kind." } },
-      choices = { { text = "Something else, Cuely.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Cuely.", next = "BACK" } },
     },
   },
 
@@ -257,7 +257,7 @@ P:NPC {
     },
     ungoro = {
       lines = { { id = "un_default", text = "Then we take the most corrupt of them to Un'Goro Crater, where the primal oozes are as pure as anything left in the world, and we let the two meet. I suspect Lady Sylvanas's hunch was more insightful than even she knew." } },
-      choices = { { text = "Something else, Fuely.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Fuely.", next = "BACK" } },
     },
     devotion = {
       big = true,
@@ -433,7 +433,7 @@ P:NPC {
     },
     question = {
       lines = { { id = "qu_default", text = "I'll ask you only after you've brought me the book and read it, and I won't tell you more than that. Take all the time you need to answer, because there's no pressure to answer quickly, only to answer correctly." } },
-      choices = { { text = "Something else, Parqual.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Parqual.", next = "BACK" } },
     },
     knowledge = {
       big = true,
@@ -453,7 +453,7 @@ P:NPC {
     },
     monastery2 = {
       lines = { { id = "m2_default", text = "Because it tells how the plague began, and who carried it, and the Crusade has taught it wrong for years. A student of lore should know the truth of how this kingdom died, even if, especially if, it makes uncomfortable reading." } },
-      choices = { { text = "Something else, Parqual.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
+      choices = { { text = "I had something else on my mind, Parqual.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
     life = {
       lines = { { id = "li_default", text = "I wrote the histories of a dozen noble houses in Lordaeron, and I could tell you which ones lied about their ancestors. Most of them did, and most of them are standing in this city now, pretending they never had any." } },

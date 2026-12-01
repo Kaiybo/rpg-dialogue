@@ -28,7 +28,7 @@ P:NPC {
       choices = {
         { text = "Glory can be shared. We fight as one shield.", next = "BACK", reply = "Spoken like a Frostwolf, and I'll train you both gladly. One shield, two arms, and nobody counting.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The stronger warrior leads, and glory goes to whoever earns it.", next = "BACK", reply = "Then you'll argue every fight, and one of you will die arguing. Learn to share it, or train somewhere else.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Grezz.", next = "BACK" },
+        { text = "I'd like to talk about something else, Grezz.", next = "BACK" },
       },
     },
     xfpala = {
@@ -352,7 +352,7 @@ P:NPC {
       choices = {
         { text = "A spirit or not, he was killing Sergra's hunters.", next = "BACK", reply = "And that's the only argument Sergra needed. A hunter takes the beast that threatens the camp; the spirits can sort out the rest.", fx = { align = { order = 1 } } },
         { text = "The tauren may be right. I'll honor him in the hunt.", next = "BACK", reply = "Good, because a hunter who honors what he kills hunts longer than one who doesn't. The tauren taught us that, and they were right.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ormak.", next = "BACK" },
+        { text = "Let's speak of something else, Ormak.", next = "BACK" },
       },
     },
     xfpala = {
@@ -692,7 +692,7 @@ P:NPC {
       choices = {
         { text = "We'll honour the spirits and the one who speaks to them.", next = "BACK", reply = "The spirits will thank you for that. Be a companion to them, and never a burden.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The spirits answer strength. That's the way of things.", next = "BACK", reply = "They answer respect, not strength. Learn that, or you'll find them silent when you need them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kardris.", next = "BACK" },
+        { text = "Let's speak of something else, Kardris.", next = "BACK" },
       },
     },
     xcl_mc = {

@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "t_default", text = "For food, you take only what you need and thank the beast. For honor, you choose a worthy foe and face it fairly. For teaching, you hunt to learn the land, and the beast is your elder." } },
       choices = {
         { text = "Which matters most?", next = "most" },
-        { text = "Something else, Melor.", next = "BACK" },
+        { text = "Let me ask you about something else, Melor.", next = "BACK" },
       },
     },
     most = {

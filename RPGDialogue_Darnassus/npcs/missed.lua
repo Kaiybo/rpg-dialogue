@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "A few centuries isn't long, for your people.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "Darnassus is better known than you think.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Silva'las.", next = "BACK" },
+        { text = "I have another question for you, Silva'las.", next = "BACK" },
       },
     },
   },
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take my chances with the cat.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Cyridan.", next = "BACK" },
+        { text = "Let's speak of something else, Cyridan.", next = "BACK" },
       },
     },
   },

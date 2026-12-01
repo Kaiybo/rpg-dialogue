@@ -52,6 +52,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. The tower isn't going anywhere, more's the pity." },
       },
       choices = {
+        { text = "What was the Tower of Althalaxx, before the warlocks came?", next = "ba_tower" },
         { text = "Who are these warlocks?", next = "cult" },
         { text = "A night elf serving a human paladin?", next = "delgren" },
         { text = "Why not go back to Auberdine and report?", next = "stay" },
@@ -62,6 +63,54 @@ P:NPC {
       },
     },
 
+    ba_tower = {
+      lines = {
+        { id = "bat_default", narr = "He peers through the ferns at the dark spire, keeping his voice to a breath.", text = "An old Highborne tower, from before the Sundering. The druids say a sorcerer named Althalaxx studied things there that should never have been studied. It stood empty for ten thousand years. Then these warlocks found it, and the old stones remembered what they were for." },
+      },
+      choices = {
+        { text = "What did Althalaxx study?", next = "ba_to_study" },
+        { text = "Why didn't anyone tear it down?", next = "ba_to_down" },
+        { text = "Pull it down, stone by stone, once the cult is gone.", next = "ba_to_raze", fx = { align = { order = 1 } } },
+        { text = "Cleanse it and keep it. Old places can be redeemed.", next = "ba_to_keep", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ba_to_study = {
+      lines = {
+        { id = "bats_default", text = "Demons, I think, and the ways of calling them. Delgren says the stones themselves are steeped in it, like wine in a cask. A warlock standing inside that tower is twice as strong as one standing outside." },
+      },
+      choices = {
+        { text = "Then they must be stopped quickly.", next = "BACK", reply = "Yes. And quietly, if we can manage it. Keep your voice down.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ba_to_down = {
+      lines = {
+        { id = "batd_default", text = "My people prefer to forget the Highborne ever existed. A tower nobody speaks of is a tower nobody visits, or so they thought. It seems the warlocks read older histories than we do." },
+      },
+      choices = {
+        { text = "Forgetting isn't the same as forgiving.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ba_to_raze = {
+      lines = {
+        { id = "batr_default", text = "That's what Delgren wants, and I agree with him. Some places are too poisoned to save. Better a pile of rubble than a door the next cult can open." },
+      },
+      choices = {
+        { text = "Then let's make rubble.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ba_to_keep = {
+      lines = {
+        { id = "batk_default", narr = "He looks at you in surprise, then thoughtfully back at the tower.", text = "Delgren would say the Light can cleanse anything, given time. I've seen him do stranger things. But I'd want a great many priests standing in that tower before I'd sleep there." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     cult = {
       lines = { { id = "cu_default", text = "They call themselves the Dark Strand, and most of them are humans, come across the sea with the boats and robed like scholars, far too fond of fel fire. But the one they answer to keeps to the top of the tower, and the one time I glimpsed him, he was kaldorei, robed like the Highborne of old." } },
       choices = {
@@ -175,7 +224,7 @@ P:NPC {
       choices = {
         { text = "The Light keeps those who keep watch.", next = "BACK", fx = { align = { light = 1 } }, reply = "I hope so. On the worst nights, I am certain it does." },
         { text = "Prayer won't stop warlocks.", next = "BACK", fx = { align = { light = -1 } }, reply = "No, but it keeps me from running. Someone else can bring the swords." },
-        { text = "Something else, Balthule.", next = "BACK" },
+        { text = "Can we turn to something else, Balthule?", next = "BACK" },
       },
     },
   },

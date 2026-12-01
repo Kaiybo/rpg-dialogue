@@ -1000,7 +1000,7 @@ P:NPC {
         { id = "h_priest", when = { class = "PRIEST" },
           text = "A priest. You'll know what it's like to be asked for blessings in taverns, then, so I'll spare you if you spare me the same." },
         { id = "h_priest_nelf", when = { class = "PRIEST", race = "NightElf" },
-          text = "One of Elune's own, here among the lanterns and the rum. You're looking at my hammer as if it's a riddle, and I promise it's only a hammer, mostly." },
+          text = "One of Elune's own, here among the lanterns and the rum. You're looking at my sword as if it's a riddle, and I promise it's only a sword, mostly." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid, and I can smell the forest on you even through the fish. Sit with me a while, because I miss the trees more than I let on." },
         { id = "h_druid_tauren", when = { class = "DRUID", race = "Tauren" },
@@ -1023,7 +1023,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you a paladin, Elril?", next = "paladin" },
-        { text = "Plate and a hammer seem an odd choice for a night elf.", next = "hammer" },
+        { text = "Plate and a sword seem an odd choice for a night elf.", next = "hammer" },
         { text = "Who are you, really?", next = "who" },
         { text = "What brings a night elf to Booty Bay?", next = "why_here" },
         { text = "Where have your travels taken you?", next = "travels" },
@@ -1047,7 +1047,7 @@ P:NPC {
     paladin = {
       hub = true,
       lines = {
-        { id = "pa_default", text = "Now why would you think a thing like that, just because I wear plate and carry a hammer and stand about looking noble? Everyone knows night elves keep to Elune, though I'll tell you a secret: the Light doesn't check your ears." },
+        { id = "pa_default", text = "Now why would you think a thing like that, just because I wear plate and carry a sword and stand about looking noble? Everyone knows night elves keep to Elune, though I'll tell you a secret: the Light doesn't check your ears." },
         { id = "pa_nelf", when = { race = "NightElf" }, text = "You of all people know our kind keep to Elune, so the question is a cheeky one, and I like you better for asking it. Still, I'll tell you what I tell the humans: the Light doesn't check your ears." },
       },
       again = {
@@ -1075,7 +1075,7 @@ P:NPC {
       },
     },
     paladin_why = {
-      lines = { { id = "pw_default", text = "Because humans see plate and a hammer and fill in the rest with a tabard and a sermon. I let them think it, I'll confess, since a paladin gets fewer pockets picked on these docks than a lone night elf does." } },
+      lines = { { id = "pw_default", text = "Because humans see plate and a sword and fill in the rest with a tabard and a sermon. I let them think it, I'll confess, since a paladin gets fewer pockets picked on these docks than a lone night elf does." } },
       choices = {
         { text = "Letting a lie stand is still a lie, Elril.", next = "BACK", reply = "Perhaps it is, and I'll not argue it with you. But humans hear what they want to hear, and I only stop correcting them.", fx = { align = { honor = 1 } } },
         { text = "A useful mistake. I'd let them believe it too.", next = "BACK", reply = "Then you understand why I smile. A mistake that keeps the Bloodsail wary is the kindest kind.", fx = { align = { honor = -1 }, affinity = 1 } },
@@ -1127,7 +1127,7 @@ P:NPC {
     },
 
     hammer = {
-      lines = { { id = "hm_default", text = "The salt air eats an edge in a week, and a hammer doesn't care how dull it gets, which suits me, since I'm terrible at sharpening anything. As for the plate, a lady in Booty Bay ought to have a little mystery, and plate hides it wonderfully." } },
+      lines = { { id = "hm_default", text = "The salt air eats an edge in a week, so I spend my evenings oiling this sword, which is more care than I give most people. As for the plate, a lady in Booty Bay ought to have a little mystery, and plate hides it wonderfully." } },
       choices = {
         { text = "Why not a glaive, like the Sentinels?", next = "sentinels" },
         { text = "Plate that fits a night elf can't be easy to find.", next = "hammer_dwarf" },
@@ -1207,7 +1207,7 @@ P:NPC {
       },
     },
     bay_ian = {
-      lines = { { id = "bi2_default", text = "Strom watches the room the way a heron watches a pond, and I watch the sea, so between us very little gets past this end of the Bay. He's never once asked me whether I'm a paladin, and for that alone I'd trust him with my purse, though perhaps not my hammer." } },
+      lines = { { id = "bi2_default", text = "Strom watches the room the way a heron watches a pond, and I watch the sea, so between us very little gets past this end of the Bay. He's never once asked me whether I'm a paladin, and for that alone I'd trust him with my purse, though perhaps not my sword." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1263,7 +1263,7 @@ P:NPC {
     },
 
     k_nelf = {
-      lines = { { id = "kn_default", text = "Ishnu-alah, and it is good; I'd forgotten how it feels to hear our tongue from someone who isn't me. Before you ask, as every kaldorei does, no, the Sisterhood didn't give me this hammer, and I'll say no more than that. Tell me, does Teldrassil still smell of new bark?" } },
+      lines = { { id = "kn_default", text = "Ishnu-alah, and it is good; I'd forgotten how it feels to hear our tongue from someone who isn't me. Before you ask, as every kaldorei does, no, the Sisterhood didn't give me this sword, and I'll say no more than that. Tell me, does Teldrassil still smell of new bark?" } },
       choices = {
         { text = "Darnassus is home now. We must look forward.", next = "BACK", reply = "We must, and I'll try to look forward with you. Darnassus is a start, if a young one.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "It'll never replace the old forests.", next = "BACK", reply = "No, it won't, and I'll grieve for them the rest of my days. But a new forest is still a forest.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -1280,14 +1280,14 @@ P:NPC {
       lines = { { id = "kp_default", text = "Do you, now? Then you'll know a paladin can't tell a lie, so if I were one, I'd have to keep very quiet about it, wouldn't I? I've met a few of the Silver Hand on the road and liked them better than I expected, and not one of them has ever caught me glowing." } },
       choices = {
         { text = "The Light chooses whom it will. Ears and all.", next = "BACK", reply = "It does, and I'll thank it for that, ears and all. But I'll not confirm or deny, if you'll forgive me.", fx = { align = { light = 1 }, affinity = 1, learn = { "silver_hand" } } },
-        { text = "Plate and a hammer don't make a paladin.", next = "BACK", reply = "No, they don't, and I've never claimed otherwise. Plate and a hammer make a good guard, and that's all I am.", fx = { align = { light = -1 }, learn = { "silver_hand" } } },
+        { text = "Plate and a sword don't make a paladin.", next = "BACK", reply = "No, they don't, and I've never claimed otherwise. Plate and a sword make a good guard, and that's all I am.", fx = { align = { light = -1 }, learn = { "silver_hand" } } },
         { text = "So that's a yes, then?", next = "paladin_tease" },
       },
     },
     k_priest = {
       lines = {
         { id = "kpr_default", text = "Elune, always, though I've prayed beside priests of the Light in Stormwind's cathedral and found the quiet in there much like the quiet under a moon. Whether the Light ever answered me back is between me and the Light, and the Light has very good manners about these things." },
-        { id = "kpr_nelf", when = { race = "NightElf" }, text = "Elune, as you do, and I'd guess the Sisterhood taught you more of her rites than I ever stayed to learn. If you hear stories about me in the temple, please believe only the ones about the hammer." },
+        { id = "kpr_nelf", when = { race = "NightElf" }, text = "Elune, as you do, and I'd guess the Sisterhood taught you more of her rites than I ever stayed to learn. If you hear stories about me in the temple, please believe only the ones about the sword." },
       },
       choices = {
         { text = "The Light and the moon are one warmth, shared.", next = "BACK", reply = "Perhaps they are, and that's the warmth I felt in the cathedral. Elune and the Light seem to like the same sort of quiet.", fx = { align = { light = 1 }, learn = { "sisterhood_of_elune" } } },
@@ -1380,7 +1380,7 @@ P:NPC {
     silver_hand = { { id = "tp_silver_hand", text = "Good people, and terribly earnest. They've never once asked me to join, which I find a little hurtful." } },
     sisterhood_of_elune = { { id = "tp_sisterhood", text = "They taught me the rites, and I walked away before the vows. They were kinder about it than I deserved." } },
     elune = { { id = "tp_elune", text = "Elune is the light I was raised under, in a temple in Ashenvale, and I still pray to her every night by the water. The moon looks the same from Booty Bay, and that's a comfort." } },
-    holy_light = { { id = "tp_holy_light", text = "I carry a hammer and wear plate, and people here assume it's for the Light. I've let them, because the Light and the moon seem to want the same things from the people who serve them." } },
+    holy_light = { { id = "tp_holy_light", text = "I carry a sword and wear plate, and people here assume it's for the Light. I've let them, because the Light and the moon seem to want the same things from the people who serve them." } },
     tyrande = {
       { id = "tp_tyrande", text = "Tyrande Whisperwind is the High Priestess of Elune, and the Sentinels follow her as they always have. I've never spoken with her, but I heard her bless the temple once, and I've never forgotten it." },
       { id = "tp_tyrande2", when = { race = "NightElf" }, text = "You've stood in her temple too, I'd guess, and felt the moonlight come through the roof. Tell me, does Darnassus feel like home yet, or is the tree still a stranger?" },

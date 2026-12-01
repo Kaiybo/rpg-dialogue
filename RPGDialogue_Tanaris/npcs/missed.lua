@@ -38,6 +38,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, while the elixir still holds you here." },
       },
       choices = {
+        { text = "Why do you linger here, instead of moving on?", next = "ga_linger" },
         { text = "Donova Snowden sent me about Linken's sword.", next = "sword", when = { any = { { questActive = TODO_QUEST("Meet at the Grave") }, { questActive = TODO_QUEST("A Grave Situation") }, { questDone = TODO_QUEST("A Grave Situation") } } } },
         { text = "Why can only the dead see you?", next = "seen" },
         { text = "How did you die?", next = "died" },
@@ -48,12 +49,60 @@ P:NPC {
         { text = "Rest well, Gaeriyan.", next = "END" },
       },
     },
+    ga_linger = {
+      lines = {
+        { id = "gal_default", narr = "The spirit's outline wavers like heat over sand.", text = "I have asked myself that every evening for longer than I can count. Some unfinished thing holds me, I think. A word I never said, or a debt I never paid. I have forgotten which, but the holding has not forgotten me." },
+      },
+      choices = {
+        { text = "Is it lonely?", next = "ga_li_lonely" },
+        { text = "What do you watch for, from this cliff?", next = "ga_li_watch" },
+        { text = "Let go. Whatever it was, it can't matter now.", next = "ga_li_go", fx = { align = { light = 1 } } },
+        { text = "Hold on until you remember. Unfinished is unfinished.", next = "ga_li_hold", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ga_li_lonely = {
+      lines = {
+        { id = "gall_default", text = "Less than you would think. The goblins below are loud enough for a whole graveyard, and every so often someone like you drinks something foolish and comes to talk. The dead are not lonely. We are only patient." },
+      },
+      choices = {
+        { text = "I'm glad I came, then.", next = "BACK", reply = "So am I. Come again, but not too soon, and not for good.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ga_li_watch = {
+      lines = {
+        { id = "galw_default", text = "The road from the north, where travellers come over the dunes. One day, I think, someone I knew will walk it, and I will remember what I was waiting for. Until then, I watch the sand blow." },
+      },
+      choices = {
+        { text = "I hope they come.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ga_li_go = {
+      lines = {
+        { id = "galg_default", narr = "He is quiet a long moment.", text = "Perhaps you are right. It is strange advice to hear from the living, but kind. I will try, some evening when the wind is soft. Not tonight." },
+      },
+      choices = {
+        { text = "When you're ready.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ga_li_hold = {
+      lines = {
+        { id = "galh_default", text = "That is what I have told myself all these years. It has kept me here, which is either loyal or foolish. I have had time to decide which and still have not." },
+      },
+      choices = {
+        { text = "Maybe it's both.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     gy = {
       lines = { { id = "gy_d", text = "Most of those under the stones died much as I did, only with a goblin's bill in their pockets. There are Wastewander bandits there, and prospectors who trusted a stranger's map, and a few who walked west to Zul'Farrak and were carried home in pieces." } },
       choices = {
         { text = "Zul'Farrak seems to claim a great many.", next = "gy_zf" },
         { text = "Do any of them linger, as you do?", next = "gy_linger" },
-        { text = "Something else, Gaeriyan.", next = "BACK" },
+        { text = "I had something else on my mind, Gaeriyan.", next = "BACK" },
       },
     },
     gy_zf = {
@@ -95,14 +144,14 @@ P:NPC {
       lines = { { id = "s_default", text = "The blade was meant to be more than it is, and what would finish it was put in the ground for safekeeping by someone who did not trust the living with it. I watched it buried, as I watch everything here, and nobody thought to hide it from a ghost." } },
       choices = {
         { text = "Where was it buried?", next = "where" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     where = {
       lines = { { id = "w_default", text = "In the graveyard at Gadgetzan there is one stone that does not sit like the rest, and nobody lies beneath it. Go to that gravestone, and look under it for what the sword is wanting." } },
       choices = {
         { text = "Why tell me, after keeping it so long?", next = "whytell" },
-        { text = "Another question.", next = "BACK" },
+        { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     whytell = {
@@ -111,15 +160,15 @@ P:NPC {
     },
     seen = {
       lines = { { id = "se_default", text = "I do not know that I chose it. I think that when one has been dead as long as I have, one grows thin to living eyes, as an old path grows over, and only those who walk on the same side can still make it out." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     died = {
       lines = { { id = "d_default", text = "Thirst, and a wrong turning, and the pride that would not let me admit to either until it was too late. There was no town here then to walk towards, only the dunes and the trolls of Zul'Farrak, who gave no water to strangers." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     town = {
       lines = { { id = "t_default", text = "It is loud, and it sells water at a price that would have saved my life and emptied my purse. I do not grudge the goblins their walls, for I would have given a great deal to see a lamp on this horizon on my last night." } },
-      choices = { { text = "Another question.", next = "BACK" } },
+      choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
   },
   topics = {

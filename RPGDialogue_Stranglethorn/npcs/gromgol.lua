@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "I'll find their plans and bring them back.", next = "BACK", reply = "Do that, and you will save more grunts than a hundred axes. Bring me their plans, and I will see you honored at the fire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to strike them first, before they can plan.", next = "BACK", reply = "A good instinct, but blind, and blind strikes in this jungle end in a cookpot. Find their plans first, then we strike together.", fx = { align = { order = -1 } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let's speak of something else, Commander.", next = "BACK" },
       },
     },
     xlock = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "Do they ever come against Grom'gol?", next = "hu_stance" },
         { text = "The rebels deserted their own colonel, I hear.", next = "BACK", reply = "So they say, and I'll give them that much: they saw a mad commander and walked away from him. Plenty of orcs wish they'd done the same with Gul'dan.", fx = { learn = { "humans" } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me take this another way, Commander.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do the elves hate Grom so much?", next = "grom_cenarius" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Commander.", next = "BACK" },
       },
     },
     grom_cenarius = {
@@ -258,7 +258,7 @@ P:NPC {
       lines = {
         { id = "rw_default", text = "We came here to supply Stonard, not to make war on every tribe in the jungle, and I warned them. They kept on ambushing my caravans, so now I warn them with axes." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK", fx = { affinity = 1 } } },
     },
     road_stonard = {
       lines = {
@@ -579,7 +579,7 @@ P:NPC {
       choices = {
         { text = "I'll find him and bring him home.", next = "BACK", reply = "You do dat, and Nimboya sing your name at every fire from here to the Echo Isles. Bring him home whole, mon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Rescues are risky. Maybe trade for him instead.", next = "BACK", reply = "Trade? Mon, the Bloodscalp don't trade, they take heads and keep 'em. Nimboya try talking once, and lose two good scouts.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Nimboya.", next = "BACK" },
+        { text = "Let me take this another way, Nimboya.", next = "BACK" },
       },
     },
     xlock = {
@@ -722,7 +722,7 @@ P:NPC {
       lines = {
         { id = "yc_default", text = "It be an old way, older than Nimboya and older than Orgrimmar, and I don't argue it with strangers. What matter now be bringing him home, not how he come to be gone." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
+      choices = { { text = "That's fair. Let me ask you something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
     },
     yenniku_trust = {
       lines = {
@@ -926,7 +926,7 @@ P:NPC {
       choices = {
         { text = "I'll respect the spirits and their shrines.", next = "BACK", reply = "Good, mon, dat be the right respect. The spirits be watching, and they remember who mind their manners.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The shrines are fair game. Spirits or no spirits.", next = "BACK", reply = "Then the spirits be watching you real close, mon, and Kin'weelay not want to be you when they get angry.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kin'weelay.", next = "BACK" },
+        { text = "I had something else on my mind, Kin'weelay.", next = "BACK" },
       },
     },
     xmage = {
@@ -1274,7 +1274,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt them quietly and help the jungle heal.", next = "BACK", reply = "Then hunt quietly and with care, and the jungle will count you a friend. Each tainted beast laid to rest is a little of the old curse lifted.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Leave the beasts be. The jungle's cruelty is its own.", next = "BACK", reply = "The jungle's cruelty is not its own here, rogue, it was poured into it by troll priests. Leave the beasts alone and the curse only spreads further.", fx = { align = { light = -1 } } },
-        { text = "Something else, Far Seer.", next = "BACK" },
+        { text = "I have another question for you, Far Seer.", next = "BACK" },
       },
     },
     xmage = {
@@ -1303,7 +1303,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound almost sympathetic to them.", next = "hu_stance" },
-        { text = "Something else, Far Seer.", next = "BACK" },
+        { text = "I had something else on my mind, Far Seer.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -1376,7 +1376,7 @@ P:NPC {
       choices = {
         { text = "You sound ashamed.", next = "grudge_shame" },
         { text = "Grom broke the curse afterward. Doesn't that count?", next = "grudge_grom" },
-        { text = "Something else, Far Seer.", next = "BACK" },
+        { text = "I have another question for you, Far Seer.", next = "BACK" },
       },
     },
     grudge_shame = {
@@ -1588,7 +1588,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you an honest one, then.", next = "BACK", reply = "An honest one, from a rogue? Now that is a story by itself, and I'll pour the ale while you tell it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The best stories are the ones nobody can prove.", next = "BACK", reply = "Ha! Those are the best kind, and the grunts love nothing better. Tell me one, and I swear by my mother's axe it stays in this inn.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thulbek.", next = "BACK" },
+        { text = "I have another question for you, Thulbek.", next = "BACK" },
       },
     },
     xmage = {

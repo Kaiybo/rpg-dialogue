@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "I'll fight your war openly, Duke, and stand by what I've done.", next = "BACK", reply = "Stand by it, then, and the sea will stand by you. Honesty is rare among land-folk.", fx = { align = { honor = 1 } } },
         { text = "I'll fight it for the reward, and keep my own counsel.", next = "BACK", reply = "Keep your counsel, mortal, and I will keep my rewards. That is a fair trade.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Duke.", next = "BACK" },
+        { text = "I'd like to talk about something else, Duke.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -205,6 +205,7 @@ P:NPC {
         { id = "h_again3", when = { disposition = { min = 70 } }, text = "Speak freely. You have earned that much." },
       },
       choices = {
+        { text = "What is it like, to be made of water?", next = "hx_water" },
         { text = "Who are the Waterlords?", next = "lords" },
         { text = "Are the Waterlords at war with someone, Duke?", next = "war" },
         { text = "What do you want from mortals?", next = "mortals" },
@@ -226,6 +227,54 @@ P:NPC {
       },
     },
 
+    hx_water = {
+      lines = {
+        { id = "hxw_default", narr = "The elemental's body ripples, and for a moment you see the sky reflected in its chest.", text = "You ask what it is like to be the thing you drink, and wash in, and drown in. It is to be patient, mortal. A drop wears a mountain to sand. I have watched coastlines move. Your kingdoms are a single wave to me." },
+      },
+      choices = {
+        { text = "Do you feel anything at all?", next = "hx_wa_feel" },
+        { text = "Then why care what mortals do?", next = "hx_wa_care" },
+        { text = "Patience is wisdom. Calm waters run deep.", next = "hx_wa_calm", fx = { align = { order = 1 } } },
+        { text = "I'd rather be the storm than the still pond.", next = "hx_wa_storm", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hx_wa_feel = {
+      lines = {
+        { id = "hxwf_default", text = "I feel the tides pull, and the cold of the deep, and the heat of fire against me like a wound. That last one most of all. Every flame that burns in the Molten Core is an insult I feel in my depths." },
+      },
+      choices = {
+        { text = "Then let's put those flames out.", next = "BACK", reply = "That is precisely why I speak with you at all, small one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hx_wa_care = {
+      lines = {
+        { id = "hxwc_default", text = "I do not care what mortals do. I care what fire does. You are useful because you can walk where water cannot, into the mountain, into the heat. Do not mistake usefulness for affection." },
+      },
+      choices = {
+        { text = "Understood.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    hx_wa_calm = {
+      lines = {
+        { id = "hxwca_default", narr = "The ripples across its surface slow, almost approvingly.", text = "A rare thing, a mortal who understands depth. Most of your kind thrash and splash and call it living. You may yet be worth the tide's attention." },
+      },
+      choices = {
+        { text = "I'm honored.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hx_wa_storm = {
+      lines = {
+        { id = "hxws_default", text = "The storm and the pond are the same water, mortal, in different moods. But I understand you. Your kind burns quickly, like fire. That is why fire's servants find so many of you willing." },
+      },
+      choices = {
+        { text = "That's not why I said it.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     lords = {
       big = true,
       lines = {
@@ -570,7 +619,7 @@ P:NPC {
       choices = {
         { text = "Then I'll trust your eyes and strike where you tell me.", next = "BACK", reply = "Then you'll live, warrior, and the Legion's servants won't. That is all I ask.", fx = { align = { order = 1 } } },
         { text = "I'll trust my own blade. I don't take orders from anyone.", next = "BACK", reply = "Then your blade will swing at shadows while the real thing stands behind you. Your choice.", fx = { align = { order = -1 } } },
-        { text = "Something else, Loramus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Loramus.", next = "BACK" },
       },
     },
     hunter_lo = {
@@ -1066,7 +1115,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt it. A wrong thing has no place in the sea.", next = "BACK", reply = "Then the one will remember you, druid, and the deep folk will too. Hunt it well.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your sons are your affair. I keep to my own waters.", next = "BACK", reply = "Then keep to them, druid, and the one will keep to the one's. The tide remembers who stayed.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lord Arkkoroc.", next = "BACK" },
+        { text = "Let's speak of something else, Lord Arkkoroc.", next = "BACK" },
       },
     },
     hello = {

@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Doesn't that wear you down?", next = "w7_after2" },
         { text = "You could ask to be posted elsewhere.", next = "w7_after3" },
-        { text = "Something else, Windfeather.", next = "BACK" },
+        { text = "I had something else on my mind, Windfeather.", next = "BACK" },
       },
     },
     w7_after2 = {
@@ -141,7 +141,7 @@ P:NPC {
       choices = {
         { text = "There's no shame in fear. He did his part.", next = "BACK", reply = "He did, and I've told him so, though he doesn't hear it yet. Maybe someday he'll walk the ravine road again, and I'll be glad to walk it with him.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A brave who won't fight isn't a brave.", next = "BACK", reply = "Don't say that where he can hear it, please. He fought, and he bled for it, and the fear he carries now was earned the hard way.", fx = { align = { light = -1 } } },
-        { text = "Something else, Windfeather.", next = "BACK" },
+        { text = "I had something else on my mind, Windfeather.", next = "BACK" },
       },
     },
     cost = {

@@ -193,7 +193,7 @@ P:NPC {
       choices = {
         { text = "Then I'll try to deserve a place on that list.", next = "BACK", reply = "You've made a good start by asking. Go and keep making it; the list is short, and I'd like it longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A borrowed reputation still opens doors. I'll use it.", next = "BACK", reply = "That's honest, at least. Mind you don't spend it faster than you earn your own, because names wear thin.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "Let me ask you about something else, Highlord.", next = "BACK" },
       },
     },
     hu_varian = {
@@ -203,7 +203,7 @@ P:NPC {
       },
       choices = {
         { text = "And if he never comes home?", next = "hu_varian2" },
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "Can we turn to something else, Highlord?", next = "BACK" },
       },
     },
     hu_varian2 = {
@@ -243,7 +243,7 @@ P:NPC {
           text = "Because I'm told the kingdom can't afford to do otherwise, and the people telling me are better at sums than I am. A soldier learns to trust his quartermaster, friend, though I sometimes wonder whether that's a habit a regent ought to keep." },
       },
       choices = {
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "I'd like to talk about something else, Highlord.", next = "BACK" },
         { text = "I'll take my leave, Highlord.", next = "END" },
       },
     },
@@ -253,7 +253,7 @@ P:NPC {
           text = "Stubborn, short-lived and quarrelsome, and I love them for every bit of it. We've lost two kingdoms in my lifetime and raised one of them again, and I think what makes a human is that we never quite believe a thing is finished." },
       },
       choices = {
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "Let me ask you about something else, Highlord.", next = "BACK" },
         { text = "I'll take my leave, Highlord.", next = "END" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
         { text = "Then send me where the hole is worst.", next = "soldier_where" },
         { text = "I'll go where the crown sends me, Highlord.", next = "BACK", reply = "Good. Report to the barracks, and I'll make sure the orders are worth following.", fx = { affinity = 2, align = { order = 2 } } },
         { text = "I'll go where people need me, orders or not.", next = "BACK", reply = "I'd rather you did both, but I'll not fault you for that. Just remember that orders are often how the people who need you get help at all.", fx = { align = { order = -2 } } },
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "Let me ask you about something else, Highlord.", next = "BACK" },
       },
     },
     soldier_where = {
@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Then learn us as we are, the empty throne included. The Kirin Tor vouched for your High Order, and in this court that still carries weight, though I'll admit I know less about your people than I'd like." } },
       choices = {
         { text = "What would you like to know?", next = "highorder_ask" },
-        { text = "Something else, Highlord.", next = "BACK" },
+        { text = "I had something else on my mind, Highlord.", next = "BACK" },
       },
     },
     highorder_ask = {
@@ -589,7 +589,7 @@ P:NPC {
     },
     shaman_tired = {
       lines = { { id = "st_default", text = "Then the earth and I agree on something. If Ironforge vouches for you, so will I; just keep the drums out of the Keep." } },
-      choices = { { text = "Something else, Highlord.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I'd like to talk about something else, Highlord.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
 

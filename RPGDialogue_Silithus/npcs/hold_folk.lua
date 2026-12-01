@@ -479,7 +479,7 @@ P:NPC {
       choices = {
         { text = "The bugs first, then. The Alliance can wait.", next = "BACK", reply = "Good, that is the Warchief's order and a soldier's sense. The Alliance will still be there when the hives are ash.", fx = { align = { order = 1 } } },
         { text = "If a dwarf crosses me, truce or not, I'll answer.", next = "BACK", reply = "Then answer outside the walls, and don't come to me when the Circle throws you out of the Hold. I won't speak for you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Krug.", next = "BACK" },
+        { text = "Let me take this another way, Krug.", next = "BACK" },
       },
     },
     b1_1 = {

@@ -42,7 +42,7 @@ P:NPC {
       choices = {
         { text = "Patience and powder. That's the dwarven way, and the best one.", next = "BACK", reply = "Ha! Ye'll do. Patience an' powder have filled more larders in Khaz Modan than all the gryphons ever hatched.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Wildhammers have the right idea. Hunt free, hunt fast.", next = "BACK", reply = "Fast, aye, an' loud, an' half the herd's gone before they land. Still, I'll no' say they cannae shoot, for they can, curse them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I have another question for you, Marek.", next = "BACK" },
       },
     },
     dw_elves = {
@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "You sound bitter about it, Marek.", next = "BACK", reply = "Bitter? No, just old, an' I remember who stood wi' us. That's all a lodge like this is, a memory wi' a roof on it." },
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "Let me ask you about something else, Marek.", next = "BACK" },
       },
     },
     opn_elves = {
@@ -81,7 +81,7 @@ P:NPC {
         { id = "opn_elves_r_default", text = "Huntin' it is. Ye'll learn more from a bear than from me about elves anyway." },
       },
       choices = {
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marek.", next = "BACK" },
       },
     },
     opn_elves_r_distrust = {
@@ -89,7 +89,7 @@ P:NPC {
         { id = "opn_elves_r_distrust", text = "Ha! Hold a grudge like a dwarf, do ye? I'll drink tae that, though I'll drink tae the rangers too, for they never left the lodge till they were called home." },
       },
       choices = {
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I had something else on my mind, Marek.", next = "BACK" },
       },
     },
     opn_elves_r_pity = {
@@ -97,7 +97,7 @@ P:NPC {
         { id = "opn_elves_r_pity", text = "Aye, they have, an' I'll no' kick a beast that's already down. Their rangers still come through now an' then, an' they look like folk who've buried everyone they knew." },
       },
       choices = {
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marek.", next = "BACK" },
       },
     },
     opn_elves_r_admire = {
@@ -105,7 +105,7 @@ P:NPC {
         { id = "opn_elves_r_admire", text = "Best I've seen too, though I'll deny I said it if Daryl asks. Proud's no crime in a hunter, so long as ye can back it up." },
       },
       choices = {
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I had something else on my mind, Marek.", next = "BACK" },
       },
     },
     opn_elves_r_kin = {
@@ -113,7 +113,7 @@ P:NPC {
         { id = "opn_elves_r_kin", text = "Cousins, is it? I didnae know yer folk still claimed 'em. Gently, then, an' I'm sorry for yer loss." },
       },
       choices = {
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I had something else on my mind, Marek.", next = "BACK" },
       },
     },
     dd_mk_chal = {
@@ -123,7 +123,7 @@ P:NPC {
       choices = {
         { text = "Then set me the harder test. I'll meet it.", next = "BACK", reply = "Bold. Hunt the loch's big crocolisks first, then come back an' tell me it was nothin'.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Boasting's half the fun of the hunt, Marek.", next = "BACK", reply = "Half the fun an' all the trouble. Daryl's the same, an' he's been bitten twice this year.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "Let me ask you about something else, Marek.", next = "BACK" },
       },
     },
     hello = {
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you wrestled one yourself?", next = "crocs_story" },
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "I had something else on my mind, Marek.", next = "BACK" },
       },
     },
     crocs_story = {
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you make of the elves, Marek?", next = "opn_elves" },
-        { text = "Something else, Marek.", next = "BACK" },
+        { text = "Let me take this another way, Marek.", next = "BACK" },
       },
     },
 
@@ -417,7 +417,7 @@ P:NPC {
       choices = {
         { text = "A real hunter lets his kills do the boasting.", next = "BACK", reply = "Well, of course they do, but my kills need a bit of help to be heard all the way in Ironforge. Someone has to tell the stories properly.", fx = { align = { honor = 1 } } },
         { text = "Boast away. A legend is half the hunt.", next = "BACK", reply = "Exactly! Finally, someone who understands! You and I should hunt together sometime, if you can keep up.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Daryl.", next = "BACK" },
+        { text = "Let me ask you about something else, Daryl.", next = "BACK" },
       },
     },
 
@@ -467,7 +467,7 @@ P:NPC {
       lines = {
         { id = "bt_default", text = "What bet? There was no bet. If I said something about a shirt, it was a figure of speech, and a hunter of my standing doesn't hand his shirt to anyone." },
       },
-      choices = { { text = "Something else, Daryl.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Daryl.", next = "BACK" } },
     },
 
     hunter = {

@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "What do I do once I'm in among them?", next = "w_charge2" },
-        { text = "Something else, Frang.", next = "BACK" },
+        { text = "Let me ask you about something else, Frang.", next = "BACK" },
       },
     },
     w_charge2 = {
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "Guarding your brothers matters more than glory.", next = "BACK", reply = "It does, and the ones who learn it live longest. I've never once buried a grunt who kept his shield up for his brother.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Glory is what a warrior fights for. Let them charge.", next = "BACK", reply = "Let them charge, and I'll be digging graves all season. Guard first, and let the glory find them if they live long enough.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "Something else, trainer.", next = "BACK" },
+        { text = "Let me take this another way, trainer.", next = "BACK" },
       },
     },
     den = {

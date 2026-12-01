@@ -106,7 +106,7 @@ P:NPC {
       choices = {
         { text = "A charger's trust is sacred. I'll never break it.", next = "BACK", reply = "A charger that trusts ye will carry ye through fire. I'd like tae think yours will come home in one piece.", fx = { align = { light = 1 } } },
         { text = "A charger is a tool of war. It must serve.", next = "BACK", reply = "Aye, it is, an' it will, but it serves better when it loves ye, so treat it kindly an' ye'll find it serves twice as well.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ulbrek.", next = "BACK" },
+        { text = "I have another question for you, Ulbrek.", next = "BACK" },
       },
     },
     xrogue = {

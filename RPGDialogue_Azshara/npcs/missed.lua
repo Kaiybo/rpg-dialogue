@@ -115,20 +115,20 @@ P:NPC {
       lines = { { id = "d_default", text = "I think he is curious, and that in a mage the two are seldom far apart. He has done no harm that I have seen, and I will say in fairness that he speaks of the old magic with more caution than the Highborne ever did." } },
       choices = {
         { text = "Then why keep watching?", next = "why" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "w_default", text = "Because the Highborne were cautious too, at the beginning. My people learned what follows from ten thousand years of mourning it, and so we watch even those who mean well." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     coast = {
       lines = { { id = "c_default", text = "The shining edge of an empire, named for the queen who ruled it. The towers of Eldarath stood where the naga crawl now, and when the Well of Eternity broke, the sea took all of it in a single night." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     ask = {
       lines = { { id = "a_default", text = "I have spoken with his apprentices, which tells me more than he would. Nyrill is honest and a little frightened of his master, and when a student like that stops being frightened, I shall know it is time to climb." } },
-      choices = { { text = "Another matter.", next = "BACK" } },
+      choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     w_night = {
       lines = {
@@ -147,7 +147,7 @@ P:NPC {
       choices = {
         { text = "Keep watching. Someone must.", next = "BACK", fx = { align = { order = 1 } }, reply = "I will, until there's nothing left to watch, or no one left to watch it." },
         { text = "It's Xylem's tower, not yours.", next = "BACK", fx = { align = { order = -1 } }, reply = "It was ours before it was his. That's rather the point." },
-        { text = "Something else, Coral.", next = "BACK" },
+        { text = "I have another question for you, Coral.", next = "BACK" },
       },
     },
   },
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Never give your name.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Nyrill.", next = "BACK" },
+        { text = "I had something else on my mind, Nyrill.", next = "BACK" },
       },
     },
   },

@@ -71,7 +71,7 @@ P:NPC {
       choices = {
         { text = "Could I hold it?", next = "w7_bow2" },
         { text = "It must be very old.", next = "w7_bow3" },
-        { text = "Something else, Skorn.", next = "BACK" },
+        { text = "I had something else on my mind, Skorn.", next = "BACK" },
       },
     },
     w7_bow2 = {
@@ -240,7 +240,7 @@ P:NPC {
       choices = {
         { text = "Did he like it?", next = "w7_customer2" },
         { text = "That's an odd request.", next = "w7_customer3" },
-        { text = "Something else, Varg.", next = "BACK" },
+        { text = "I have another question for you, Varg.", next = "BACK" },
       },
     },
     w7_customer2 = {
@@ -413,7 +413,7 @@ P:NPC {
       choices = {
         { text = "Do they keep bad dreams away?", next = "w7_wait2" },
         { text = "The tauren elders may not like it.", next = "w7_wait3" },
-        { text = "Something else, Var'jun.", next = "BACK" },
+        { text = "I have another question for you, Var'jun.", next = "BACK" },
       },
     },
     w7_wait2 = {
@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "priests_urkyo_d", text = "Strict, ya, but fair, and he laugh more than you think. He say the loa got a sense of humour, and a priest who can't take a joke from the spirits won't last long in the old ways." } },
       choices = {
         { text = "Then I'd like to meet him.", next = "BACK", reply = "Go to the Valley of Spirits in Orgrimmar, mon. He be glad of anyone who wants to learn." },
-        { text = "Another question.", next = "BACK" },
+        { text = "I have another question for you.", next = "BACK" },
       },
     },
     hiding = {
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "Will you sing it?", next = "w7_sing2" },
         { text = "Kodo don't need songs.", next = "w7_sing3" },
-        { text = "Something else, Kar.", next = "BACK" },
+        { text = "Can we turn to something else, Kar?", next = "BACK" },
       },
     },
     w7_sing2 = {
@@ -645,7 +645,7 @@ P:NPC {
     ko_grave = {
       lines = { { id = "kog_default", text = "Once, as a young bull, when I followed my grandmother's old kodo south to see where she would lie. The bones stretch farther than the eye can follow, and I sat with her until the sun went down, and I have never ridden that way since." } },
       choices = {
-        { text = "Something else, Kar.", next = "BACK" },
+        { text = "Let's speak of something else, Kar.", next = "BACK" },
         { text = "Farewell, Kar.", next = "END" },
       },
     },
@@ -752,7 +752,7 @@ P:NPC {
       choices = {
         { text = "Do the beasts take to new hunters?", next = "w7_kept2" },
         { text = "That's a lot of trouble.", next = "w7_kept3" },
-        { text = "Something else, Seikwa.", next = "BACK" },
+        { text = "Can we turn to something else, Seikwa?", next = "BACK" },
       },
     },
     w7_kept2 = {

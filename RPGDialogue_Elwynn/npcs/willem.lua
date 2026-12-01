@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "I'll take the bandanas and clear the vineyard.", next = "BACK", reply = "That's what I want to hear, and the Marshal will be glad of the count. Mind the ones in the rows.", fx = { align = { honor = 1 } } },
         { text = "I'll take the bandanas. The vineyard's not my concern.", next = "BACK", reply = "The bandanas will do, friend, and the vineyard will clear itself if you take enough. Off you go.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "Let me take this another way, Willem.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = {
         { text = "Fear is a wound like any other. I'll see to them.", next = "BACK", reply = "Thank you. Milly's family will be glad of it, because the Light knows they need some rest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "No blood, no wound. Let the Marshal handle the rest.", next = "BACK", reply = "You've not met Milly, then, after a week of no sleep. I'll leave it to the Marshal.", fx = { align = { light = -1 } } },
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "I'd like to talk about something else, Willem.", next = "BACK" },
       },
     },
     xapala = {
@@ -134,7 +134,7 @@ P:NPC {
       choices = {
         { text = "Then I'll serve him as long as he needs me.", next = "BACK", reply = "Good, he needs every one of you. Report to him when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I came to protect people, not to follow a Marshal.", next = "BACK", reply = "Following him is how you protect people round here, friend. But I'll not argue the point.", fx = { align = { order = -1 } } },
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "I'd like to talk about something else, Willem.", next = "BACK" },
       },
     },
     hu_home = {
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "The city could use some of the valley's sense.", next = "hu_home2" },
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "Let's speak of something else, Willem.", next = "BACK" },
       },
     },
     hu_home2 = {
@@ -174,7 +174,7 @@ P:NPC {
         { text = "Talk to them first. Some of them might come home.", next = "BACK",
           reply = "Talk to a Defias? Well, there's no law against it, though Padfoot's not much of a talker. I'll think on it, truly I will.",
           fx = { align = { order = -1 } } },
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "Can we turn to something else, Willem?", next = "BACK" },
       },
     },
     hu_what = {
@@ -183,7 +183,7 @@ P:NPC {
           text = "Oh, that's a good one! I'd say it's knowing everyone in your valley by name and still wanting to see what's over the next hill, and then coming home to complain about it, which I suppose makes us the ones stuck halfway." },
       },
       choices = {
-        { text = "Something else, Willem.", next = "BACK" },
+        { text = "Let me take this another way, Willem.", next = "BACK" },
         { text = "Just passing through.", next = "END" },
       },
     },

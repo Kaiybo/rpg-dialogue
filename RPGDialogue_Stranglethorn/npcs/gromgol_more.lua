@@ -83,7 +83,7 @@ P:NPC {
       choices = {
         { text = "I'll trust your word. You know your zeppelin.", next = "BACK", reply = "That's what I like, a passenger with faith! It's an investment that pays off right up to the landing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll check the engine myself, just in case.", next = "BACK", reply = "Sure, pal, go ahead, but if anything falls off, you're payin' for it. It probably wasn't important anyway.", fx = { align = { order = -1 } } },
-        { text = "Something else, Nez'raz.", next = "BACK" },
+        { text = "I have another question for you, Nez'raz.", next = "BACK" },
       },
     },
     xmage = {
@@ -224,7 +224,7 @@ P:NPC {
       choices = {
         { text = "Do you sing to them, as Durik says?", next = "w8_wet2" },
         { text = "They're just beasts, surely.", next = "w8_wet2" },
-        { text = "Something else, Thysta.", next = "BACK" },
+        { text = "I'd like to talk about something else, Thysta.", next = "BACK" },
       },
     },
     w8_wet2 = {
@@ -289,7 +289,7 @@ P:NPC {
       choices = {
         { text = "I'll clear the archers from the ridges.", next = "BACK", reply = "Do that and every rider here will owe you a drink. Bring me their bows and I will hang them by the roost for the trolls to see.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fly higher. That's the simplest answer.", next = "BACK", reply = "Higher means colder, and the beasts tire, and the wind pushes us off course over the sea. I will keep flying low and fast, and pray the archers sleep.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thysta.", next = "BACK" },
+        { text = "Let me take this another way, Thysta.", next = "BACK" },
       },
     },
     xlock = {
@@ -420,7 +420,7 @@ P:NPC {
       choices = {
         { text = "Why give peons credit at all?", next = "w8_cust2" },
         { text = "A camp needs its peons.", next = "w8_cust2" },
-        { text = "Something else, Uthok.", next = "BACK" },
+        { text = "Let's speak of something else, Uthok.", next = "BACK" },
       },
     },
     w8_cust2 = {
@@ -487,7 +487,7 @@ P:NPC {
       choices = {
         { text = "I'll help you guard the crates.", next = "BACK", reply = "A strong arm is always welcome beside the crates. The trolls do not expect a guard who stays awake, so we will surprise them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A few lost crates won't sink Grom'gol.", next = "BACK", reply = "Not one, perhaps, but enough of them would, and every crate lost is a grunt who goes without. I will keep sleeping beside mine.", fx = { align = { order = -1 } } },
-        { text = "Something else, Uthok.", next = "BACK" },
+        { text = "Let me take this another way, Uthok.", next = "BACK" },
       },
     },
     xmage = {

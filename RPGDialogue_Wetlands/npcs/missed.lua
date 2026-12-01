@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Who owes you the most?", next = "w8_led2" },
         { text = "Gruham sounds soft-hearted.", next = "w8_led2" },
-        { text = "Something else, Derina.", next = "BACK" },
+        { text = "Let me ask you about something else, Derina.", next = "BACK" },
       },
     },
     w8_led2 = {
@@ -226,7 +226,7 @@ P:NPC {
       choices = {
         { text = "Your mam is right this time.", next = "w8_murl2" },
         { text = "Maybe it did want to be friends.", next = "w8_murl2" },
-        { text = "Something else, Gimlok.", next = "BACK" },
+        { text = "Let me take this another way, Gimlok.", next = "BACK" },
       },
     },
     w8_murl2 = {

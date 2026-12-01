@@ -31,7 +31,7 @@ P:NPC {
       choices = {
         { text = "The grunt let you strike him?", next = "w2spoon2" },
         { text = "A spoon is a fine weapon in the right hands.", next = "w2spoon2" },
-        { text = "Something else, Matron.", next = "BACK" },
+        { text = "I have another question for you, Matron.", next = "BACK" },
       },
     },
     w2spoon2 = {
@@ -53,7 +53,7 @@ P:NPC {
       lines = { { id = "mb_tosamina2_l", text = "At the wolf kennels, most often, where Ogunaro lets them pet the pups until I come for them. He pretends to be angry with them, but he saves the gentlest pup for the smallest child, every time." } },
       choices = {
         { text = "Ogunaro has a soft heart, then.", next = "BACK" },
-        { text = "Something else, Matron.", next = "BACK" },
+        { text = "Let me ask you about something else, Matron.", next = "BACK" },
       },
     },
     mb_fear = {
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Some lost their parents in the camps, some in the fighting at Hyjal, and some to the centaur and the quilboar since we came to this land. The Horde made a home of Durotar, but a home still costs blood to keep." } },
       choices = {
         { text = "What becomes of them when they're grown?", next = "grown" },
-        { text = "Something else, Matron.", next = "BACK" },
+        { text = "Let's speak of something else, Matron.", next = "BACK" },
       },
     },
     grown = {
@@ -112,7 +112,7 @@ P:NPC {
     },
     otherpath = {
       lines = { { id = "op_default", text = "So I say, though not too loudly in this city. A smith or a cook or a shaman serves the Horde as well as any grunt, and lives a good deal longer doing it." } },
-      choices = { { text = "Something else, Matron.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "Let me take this another way, Matron.", next = "BACK", fx = { affinity = 1 } } },
     },
     help = {
       lines = { { id = "hp_default", text = "In the week of the children, when the city honors its orphans, I let grown warriors take one of my little ones out to see the world. Come back then and I will find you a child who needs showing it.", fx = { learn = { "childrens_week" } } } },
@@ -123,7 +123,7 @@ P:NPC {
     },
     fought = {
       lines = { { id = "f_default", text = "I carried an axe in the Second War, and I carried the demon blood in me like the rest. When Thrall freed us, I found I had no more stomach for killing and a great deal of it for raising, so here I am." } },
-      choices = { { text = "Something else, Matron.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Matron.", next = "BACK" } },
     },
     orphan = {
       lines = { { id = "o_default", text = "Then you know what these little ones carry, and you know they can carry it a long way. Grow strong and come back to show them so, {class}, because that is worth more to them than coin." } },
@@ -338,7 +338,7 @@ P:NPC {
       choices = {
         { text = "Do you lose many shipments?", next = "w2fresh2" },
         { text = "Salt for flowers? Unusual.", next = "w2fresh2" },
-        { text = "Something else, Apothecary.", next = "BACK" },
+        { text = "Let me take this another way, Apothecary.", next = "BACK" },
       },
     },
     w2fresh2 = {
@@ -493,7 +493,7 @@ P:NPC {
       choices = {
         { text = "Did they forgive you?", next = "w2meal2" },
         { text = "I've eaten worse in the field.", next = "w2meal2" },
-        { text = "Something else, Bloodguard.", next = "BACK" },
+        { text = "Let me take this another way, Bloodguard.", next = "BACK" },
       },
     },
     w2meal2 = {
@@ -613,7 +613,7 @@ P:NPC {
       choices = {
         { text = "Did you land it in the end?", next = "w2fish2" },
         { text = "I think the elders made it larger.", next = "w2fish2" },
-        { text = "Something else, Chief.", next = "BACK" },
+        { text = "Let me ask you about something else, Chief.", next = "BACK" },
       },
     },
     w2fish2 = {
@@ -652,7 +652,7 @@ P:NPC {
     },
     chosen = {
       lines = { { id = "c_default", text = "Because I am too old to fight and too stubborn to stay at home. Cairne knows that an idle tauren is a sad thing, so he gave me work." } },
-      choices = { { text = "Something else, Chief.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Chief.", next = "BACK" } },
     },
     tribe = {
       lines = { { id = "tribe_default", text = "A small tribe of fishers who joined Cairne in the long walk to Mulgore. We were never many, but we were never hungry either, so long as there was a river." } },
@@ -731,7 +731,7 @@ P:NPC {
       choices = {
         { text = "What's on the chart so far?", next = "w2patient2" },
         { text = "Do you worry about him?", next = "w2patient2" },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "I have another question for you, Doctor.", next = "BACK" },
       },
     },
     w2patient2 = {
@@ -862,7 +862,7 @@ P:NPC {
       choices = {
         { text = "Does the stone help with healing?", next = "w2pouch2" },
         { text = "A stone is a heavy thing to carry for comfort.", next = "w2pouch2" },
-        { text = "Something else, Healer.", next = "BACK" },
+        { text = "Let me ask you about something else, Healer.", next = "BACK" },
       },
     },
     w2pouch2 = {
@@ -894,7 +894,7 @@ P:NPC {
     },
     mother = {
       lines = { { id = "m_default", text = "She runs between Camp Taurajo and the Crossroads still, though her knees complain. If you see a tauren running faster than she ought to, it is likely her." } },
-      choices = { { text = "Something else, Healer.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Healer.", next = "BACK" } },
     },
     worth = {
       lines = { { id = "w_default", text = "I do not know, friend, and that is the truth. I only know that the wounded will come whether it is worth it or not, and I will be ready for them." } },
@@ -1107,7 +1107,7 @@ P:NPC {
       choices = {
         { text = "Why not wear something more practical?", next = "w2gown2" },
         { text = "You mend it yourself? I'm surprised.", next = "w2gown2" },
-        { text = "Something else, my lady.", next = "BACK" },
+        { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
     w2gown2 = {
@@ -1355,7 +1355,7 @@ P:NPC {
       choices = {
         { text = "Prove it, then.", next = "w2hide2" },
         { text = "You make it sound like drill.", next = "w2hide2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let me take this another way, Sergeant.", next = "BACK" },
       },
     },
     w2hide2 = {
@@ -1479,7 +1479,7 @@ P:NPC {
       choices = {
         { text = "May I see one?", next = "w2carve2" },
         { text = "A guard should keep her hands free.", next = "w2carve2" },
-        { text = "Something else, Stoneguard.", next = "BACK" },
+        { text = "Can we turn to something else, Stoneguard?", next = "BACK" },
       },
     },
     w2carve2 = {
@@ -1600,7 +1600,7 @@ P:NPC {
       choices = {
         { text = "So how do you get a number?", next = "w2count2" },
         { text = "Maybe 'a lot' is good enough.", next = "w2count2" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     w2count2 = {
@@ -1738,7 +1738,7 @@ P:NPC {
       choices = {
         { text = "Do the goblins think you're mad?", next = "w2bow2" },
         { text = "Guns hit harder, though.", next = "w2bow2" },
-        { text = "Something else, Kolark.", next = "BACK" },
+        { text = "Let me ask you about something else, Kolark.", next = "BACK" },
       },
     },
     w2bow2 = {
@@ -1861,7 +1861,7 @@ P:NPC {
       choices = {
         { text = "Is he a true seer?", next = "w2sayge2" },
         { text = "A tent full of questions sounds like a trick.", next = "w2sayge2" },
-        { text = "Something else, Kruban.", next = "BACK" },
+        { text = "I have another question for you, Kruban.", next = "BACK" },
       },
     },
     w2sayge2 = {
@@ -1988,7 +1988,7 @@ P:NPC {
       choices = {
         { text = "Would you ever go back?", next = "w2miss2" },
         { text = "A good workshop isn't worth a bad boss.", next = "w2miss2" },
-        { text = "Something else, Rilli.", next = "BACK" },
+        { text = "Let me take this another way, Rilli.", next = "BACK" },
       },
     },
     w2miss2 = {
@@ -2112,7 +2112,7 @@ P:NPC {
       choices = {
         { text = "So you avoid fast poisons altogether?", next = "w2trust2" },
         { text = "A fast poison ends a fight quickly.", next = "w2trust2" },
-        { text = "Something else, Zando'zan.", next = "BACK" },
+        { text = "Let me ask you about something else, Zando'zan.", next = "BACK" },
       },
     },
     w2trust2 = {
@@ -2236,7 +2236,7 @@ P:NPC {
       choices = {
         { text = "And what do you do with the names?", next = "w2heroes2" },
         { text = "Keeping a book of names sounds like a spy.", next = "w2heroes2" },
-        { text = "Something else, Mokvar.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mokvar.", next = "BACK" },
       },
     },
     w2heroes2 = {
@@ -2473,7 +2473,7 @@ P:NPC {
       choices = {
         { text = "Who do they buy it for?", next = "w2pricey2" },
         { text = "A snowglobe for a warlord? Unlikely.", next = "w2pricey2" },
-        { text = "Something else, Kaymard.", next = "BACK" },
+        { text = "I had something else on my mind, Kaymard.", next = "BACK" },
       },
     },
     w2pricey2 = {
@@ -2597,7 +2597,7 @@ P:NPC {
       choices = {
         { text = "Did the kodo like it?", next = "w2odd2" },
         { text = "A gift for a kodo seems a waste.", next = "w2odd2" },
-        { text = "Something else, Penney.", next = "BACK" },
+        { text = "Let me ask you about something else, Penney.", next = "BACK" },
       },
     },
     w2odd2 = {
@@ -2724,7 +2724,7 @@ P:NPC {
       choices = {
         { text = "How do you know they're good?", next = "w2treats2" },
         { text = "Treats from the dead feel risky.", next = "w2treats2" },
-        { text = "Something else, Rachelle.", next = "BACK" },
+        { text = "Let's speak of something else, Rachelle.", next = "BACK" },
       },
     },
     w2treats2 = {
@@ -2859,7 +2859,7 @@ P:NPC {
       choices = {
         { text = "Do ogres really weep at them?", next = "w2seller2" },
         { text = "Toffee that hard sounds dangerous.", next = "w2seller2" },
-        { text = "Something else, Alowicious.", next = "BACK" },
+        { text = "I have another question for you, Alowicious.", next = "BACK" },
       },
     },
     w2seller2 = {
@@ -2999,7 +2999,7 @@ P:NPC {
       choices = {
         { text = "Have you ever got close?", next = "w2colour2" },
         { text = "Nobody would notice a missing blue.", next = "w2colour2" },
-        { text = "Something else, Kizzak.", next = "BACK" },
+        { text = "Let me ask you about something else, Kizzak.", next = "BACK" },
       },
     },
     w2colour2 = {
@@ -3136,7 +3136,7 @@ P:NPC {
       choices = {
         { text = "Did you manage it?", next = "w2long2" },
         { text = "Half a year for one staff seems slow.", next = "w2long2" },
-        { text = "Something else, Ukra'nor.", next = "BACK" },
+        { text = "Can we turn to something else, Ukra'nor?", next = "BACK" },
       },
     },
     w2long2 = {
@@ -3274,7 +3274,7 @@ P:NPC {
       choices = {
         { text = "Are you winning overall?", next = "w2bet2" },
         { text = "Betting on the underdog is a fool's game.", next = "w2bet2" },
-        { text = "Something else, Shim'la.", next = "BACK" },
+        { text = "I have another question for you, Shim'la.", next = "BACK" },
       },
     },
     w2bet2 = {
@@ -3404,7 +3404,7 @@ P:NPC {
       choices = {
         { text = "Could I try some?", next = "w2mug2" },
         { text = "That sounds like poison.", next = "w2mug2" },
-        { text = "Something else, Doyo'da.", next = "BACK" },
+        { text = "Let me take this another way, Doyo'da.", next = "BACK" },
       },
     },
     w2mug2 = {
@@ -3533,7 +3533,7 @@ P:NPC {
       choices = {
         { text = "Did anyone ever follow the map?", next = "w2odd2" },
         { text = "Selling the same skull four times is a swindle.", next = "w2odd2" },
-        { text = "Something else, Kozish.", next = "BACK" },
+        { text = "Let's speak of something else, Kozish.", next = "BACK" },
       },
     },
     w2odd2 = {
@@ -3660,7 +3660,7 @@ P:NPC {
       choices = {
         { text = "Is that really what happened?", next = "w2sarok2" },
         { text = "I think Sarok might remember it differently.", next = "w2sarok2" },
-        { text = "Something else, Goma.", next = "BACK" },
+        { text = "I have another question for you, Goma.", next = "BACK" },
       },
     },
     w2sarok2 = {
@@ -3789,7 +3789,7 @@ P:NPC {
       choices = {
         { text = "Will you tell it to me?", next = "w2story2" },
         { text = "What does Goma say when it ends?", next = "w2story2" },
-        { text = "Something else, Sarok.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sarok.", next = "BACK" },
       },
     },
     w2story2 = {
@@ -3916,7 +3916,7 @@ P:NPC {
       choices = {
         { text = "Why does an axe need a name?", next = "w2axe2" },
         { text = "Name it after your father.", next = "w2axe2" },
-        { text = "Something else, Zazo.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zazo.", next = "BACK" },
       },
     },
     w2axe2 = {
@@ -4057,7 +4057,7 @@ P:NPC {
       choices = {
         { text = "Do you ever speak to one another?", next = "w2elders2" },
         { text = "It must be lonely, standing apart.", next = "w2elders2" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
     w2elders2 = {
@@ -4076,7 +4076,7 @@ P:NPC {
       lines = { { id = "ed_orcs2_l", text = "That I was a tauren like any other, who loved her herd and buried too many of them. The orcs understand that better than they let on, for they too have buried more than they can count." } },
       choices = {
         { text = "The orcs and tauren have more in common than it seems.", next = "BACK" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     ed_young = {
@@ -4123,7 +4123,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "Because here the Horde decides its future, and the future should hear from the past now and then. Thrall listens to his elders, and that is rare in a young chieftain." } },
       choices = {
         { text = "What would you tell the Warchief?", next = "advice" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
     },
     advice = {
@@ -4614,7 +4614,7 @@ P:NPC {
       choices = {
         { text = "Have they ever caught a stable boy?", next = "w2feed2" },
         { text = "A raptor knows only hunger.", next = "w2feed2" },
-        { text = "Something else, Raider.", next = "BACK" },
+        { text = "Let me ask you about something else, Raider.", next = "BACK" },
       },
     },
     w2feed2 = {
@@ -4749,7 +4749,7 @@ P:NPC {
       choices = {
         { text = "Who does that work?", next = "w2fit2" },
         { text = "Why not have tauren smiths make it?", next = "w2fit2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let me take this another way, Sergeant.", next = "BACK" },
       },
     },
     w2fit2 = {

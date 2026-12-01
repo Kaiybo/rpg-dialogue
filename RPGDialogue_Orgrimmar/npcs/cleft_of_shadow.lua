@@ -48,7 +48,7 @@ P:NPC {
     },
     w2rav2 = {
       lines = { { id = "w2r2_default", text = "I let them go, and I listen when they come back, because a human rogue in his cups will tell a troll things he'd never tell his own king. Ravenholdt thinks it's using us, friend, and I'm content to let it think so for as long as the gossip keeps flowing." } },
-      choices = { { text = "Clever. I'll keep that in mind.", next = "BACK" }, { text = "Something else, Shenthul.", next = "BACK" } },
+      choices = { { text = "Clever. I'll keep that in mind.", next = "BACK" }, { text = "I had something else on my mind, Shenthul.", next = "BACK" } },
     },
     sh_hand = {
       lines = { { id = "sh_hand_l", text = "They do, and they're the best two I've ever had. Ormok teaches the knife and Gest teaches the waiting, and between them they make a rogue I can send anywhere without worrying what comes back." } },
@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "sh_neeru2_l", text = "I think everyone in the Cleft is playing at least two sides, and Neeru knows I'm watching him. If his friends from the Searing Blade ever come up out of Ragefire, he'll be the first to tell me, because he knows he'll be the first I come for." } },
       choices = {
         { text = "Then I'll watch him too.", next = "BACK", fx = { learn = { "burning_blade" } } },
-        { text = "Something else, Shenthul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shenthul.", next = "BACK" },
       },
     },
     hello = {
@@ -144,7 +144,7 @@ P:NPC {
     },
     trust = {
       lines = { { id = "tr_default", text = "He trusts that we're useful, which is better than being trusted, if you ask me. Trust can be broken, but usefulness only runs out, and I don't intend to let mine run out." } },
-      choices = { { text = "Something else, Shenthul.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Shenthul.", next = "BACK" } },
     },
     forsaken = {
       big = true,

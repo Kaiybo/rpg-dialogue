@@ -251,7 +251,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think they remember?", next = "ne_hippo2" },
-        { text = "Something else, Vesprystus.", next = "BACK" },
+        { text = "I have another question for you, Vesprystus.", next = "BACK" },
       },
     },
     ne_hippo2 = {
@@ -338,7 +338,7 @@ P:NPC {
       choices = {
         { text = "Discipline, then. I'll draw it your way.", next = "BACK", reply = "Then the Sentinels will be glad to have you on the line beside them. A thousand identical draws is how a forest is held.", fx = { align = { order = 1 } } },
         { text = "My instincts have kept me alive this long.", next = "BACK", reply = "They have, out in the wild, where only you need to live. In a line of Sentinels your instincts must match everyone else's, or someone dies.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "Teach me, then. I'll stand and listen.", next = "BACK", reply = "Good, because the lessons I teach your sort are the ones that keep you alive when everything else has gone. Stand here and watch my feet.", fx = { align = { order = 1 } } },
         { text = "What I bring holds the line for me. I need no blade.", next = "BACK", reply = "Then pray it never falls, because it will not mourn you when it does. I teach the grip for the day it does.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -660,7 +660,7 @@ P:NPC {
       },
       choices = {
         { text = "A breath longer than feels right.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Jeen'ra.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jeen'ra.", next = "BACK" },
       },
     },
     ne_oldforest = {

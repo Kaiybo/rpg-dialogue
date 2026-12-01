@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "Then I'll respect the water from now on.", next = "BACK", reply = "Good, that's the first lesson, an' the only one that matters. Keep yer boots light an' yer breath long.", fx = { align = { order = 1 } } },
         { text = "The sea had its turn. Next time I'll swim harder.", next = "BACK", reply = "Ha! That's what every drowned sailor said the first time. I like ye, but I'll not lend ye a boat.", fx = { align = { order = -1 } } },
-        { text = "Something else, Shakes.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shakes.", next = "BACK" },
       },
     },
 
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "A reef can't just appear out of nowhere.", next = "wreck_reef" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me take this another way, Captain.", next = "BACK" },
       },
     },
     wreck_reef = {
@@ -148,7 +148,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he blame you?", next = "ob_steelgut_blame" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
 
@@ -294,7 +294,7 @@ P:NPC {
       lines = {
         { id = "oln_default", text = "Ha! I've stared down Bloodsail captains and a naga sea witch this week, matey, and you're nowhere near as frightening as either. My letters are my business until Seahorn reads one." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, then.", next = "BACK" } },
     },
     ob_steelgut_blame = {
       big = true,
@@ -415,7 +415,7 @@ P:NPC {
       lines = {
         { id = "sb_default", text = "Some days. He gave the signal an' I followed it, as I would again, for that's the code. But he's the one sleepin' in a dry hammock while my boys sleep in the reef." },
       },
-      choices = { { text = "Something else, Captain.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Captain.", next = "BACK" } },
     },
 
     naga = {
@@ -460,7 +460,7 @@ P:NPC {
         { text = "What was life like aboard the Folly?", next = "sg_life" },
         { text = "You look like you've fought the Bloodsail, Captain.", next = "sg_bloodsail" },
         { text = "Does a dwarf captain mind Horde passengers?", next = "sg_horde", when = { faction = "Horde" } },
-        { text = "Something else, Captain.", next = "hello" },
+        { text = "I have another question for you, Captain.", next = "hello" },
       },
     },
     sg_seahorn = {
@@ -505,7 +505,7 @@ P:NPC {
       lines = {
         { id = "sld_default", text = "Fourteen, an' lied tae me that he was sixteen, an' I let him, because he could tie a knot faster than any dwarf alive. His mother's in Menethil, an' I've no' found the words for her yet, so dinnae ask me what I'll say." },
       },
-      choices = { { text = "Something else, Captain.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
+      choices = { { text = "I'd like to talk about something else, Captain.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     sg_bloodsail = {
       lines = {
@@ -561,7 +561,7 @@ P:NPC {
       lines = {
         { id = "ssn_default", text = "Have ye now. Everybody's seen strange things, {g:lad|lass}, but no' everybody's sat by this fire wonderin' if they're mad, so leave it be." },
       },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, then.", next = "BACK" } },
     },
   },
 

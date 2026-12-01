@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "And after Lordaeron fell?", next = "hu_view2" },
         { text = "Lordaeron's lords are mostly dead now, High Thane.", next = "hu_view2" },
-        { text = "Something else, High Thane.", next = "BACK" },
+        { text = "Let me ask you about something else, High Thane.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -113,7 +113,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep them in their ruins as long as I'm here.", next = "BACK", reply = "That's the spirit o' the Wildhammer. My gryphons will spot for ye whenever ye ride out.", fx = { align = { order = 1 } } },
         { text = "It was their land first. Maybe that should count for something.", next = "BACK", reply = "Maybe it should, an' I've thought it myself on a long patrol. Then they come for my riders with spears, an' I stop thinkin' it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Falstad.", next = "BACK" },
+        { text = "Let's speak of something else, Falstad.", next = "BACK" },
       },
     },
 
@@ -124,7 +124,7 @@ P:NPC {
         { text = "Grudges keep a clan proud. I'd not drop it either.", next = "BACK", reply = "Ha! Somebody from Ironforge wi' sense! Keep yer grudge an' I'll keep mine, an' we'll fight the trolls together in between.", fx = { align = { order = -1 } } },
         { text = "Tease away. I'll still out-drink you.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What do your folk really think of Ironforge?", next = "prej_why" },
-        { text = "Something else, Falstad.", next = "BACK" },
+        { text = "Let's speak of something else, Falstad.", next = "BACK" },
       },
     },
     prej_why = {
@@ -132,13 +132,13 @@ P:NPC {
       choices = {
         { text = "The mountain kept us alive when Lordaeron fell.", next = "BACK", reply = "It did, an' I'll no' mock that, for there's many a Wildhammer alive because Ironforge kept its gates. Still, ye miss a grand view.", fx = { align = { order = 1 } } },
         { text = "Aye, I miss the sky too, some days.", next = "BACK", reply = "Then come up an' have a look, {g:lad|lass}! There's a gryphon here wi' yer name on her saddle, if ye've the stomach.", fx = { align = { order = -1 } } },
-        { text = "Something else, Falstad.", next = "BACK" },
+        { text = "Let's speak of something else, Falstad.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Ha! A Bronzebeard who drinks! Ye'll have tae prove it in my keep, an' I'll be keepin' count." } },
       choices = {
-        { text = "Something else, Falstad.", next = "BACK" },
+        { text = "I had something else on my mind, Falstad.", next = "BACK" },
       },
     },
     opn_magni = {
@@ -158,7 +158,7 @@ P:NPC {
         { id = "opn_magni_r_default", text = "Wise. Dwarf feuds outlast everyone who starts 'em, an' most who finish 'em too." },
       },
       choices = {
-        { text = "Something else, Thane.", next = "BACK" },
+        { text = "I have another question for you, Thane.", next = "BACK" },
       },
     },
     opn_magni_r_respect = {
@@ -166,7 +166,7 @@ P:NPC {
         { id = "opn_magni_r_respect", text = "Closer! Ha, ye sound like a Bronzebeard envoy. I'll stand beside 'em in a war, an' I have, but I'll no' stand under their mountain." },
       },
       choices = {
-        { text = "Something else, Thane.", next = "BACK" },
+        { text = "Let me ask you about something else, Thane.", next = "BACK" },
       },
     },
     opn_magni_r_stuffy = {
@@ -174,7 +174,7 @@ P:NPC {
         { id = "opn_magni_r_stuffy", text = "Ha! That's the truest thing a flatlander's said in my hall this season. Thulfram, a mug for this one, an' put it on the Bronzebeards' tab!" },
       },
       choices = {
-        { text = "Something else, Thane.", next = "BACK" },
+        { text = "Can we turn to something else, Thane?", next = "BACK" },
       },
     },
     opn_magni_r_loyal = {
@@ -182,7 +182,7 @@ P:NPC {
         { id = "opn_magni_r_loyal", text = "Careful. The Wildhammer bled for the Alliance in the Second War an' sent Kurdran Wildhammer through the Dark Portal wi' it, so dinnae lecture me on keepin' faith." },
       },
       choices = {
-        { text = "Something else, Thane.", next = "BACK" },
+        { text = "I have another question for you, Thane.", next = "BACK" },
       },
     },
     xpt_dwarf = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight beside the Wildhammer, Thane, and follow your lead.", next = "BACK", reply = "Then ye'll fly wi' my riders, an' the Vilebranch'll learn what a shaman on a gryphon can do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight, Thane, but I'll go where the spirits send me.", next = "BACK", reply = "The spirits an' the Thane want the same thing, {g:lad|lass}, so ye'll find little tae choose between us. Go where they send ye.", fx = { align = { order = -1 } } },
-        { text = "Something else, Thane.", next = "BACK" },
+        { text = "I have another question for you, Thane.", next = "BACK" },
       },
     },
     xapriest = {
@@ -611,7 +611,7 @@ P:NPC {
       choices = {
         { text = "Did the humans ever honour the gryphons?", next = "hu_view2" },
         { text = "You've a long memory for birds, Gryphon Master.", next = "hu_view2" },
-        { text = "Something else, Gryphon Master.", next = "BACK" },
+        { text = "Let me ask you about something else, Gryphon Master.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -681,7 +681,7 @@ P:NPC {
       },
       choices = {
         { text = "The Wildhammers stood with Ironforge in the Second War, though.", next = "BACK", reply = "Aye, we did, an' our riders fought the Horde's dragons over Khaz Modan while yer lot held the gates. Allies, then, an' cousins, but never subjects." },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "Can we turn to something else, Talonaxe?", next = "BACK" },
       },
     },
     dw_wild = {
@@ -700,7 +700,7 @@ P:NPC {
         { text = "Then keep the sky wild. Gryphons don't need gnomish gadgets.", next = "BACK", reply = "That's it exactly! The sky's no' a workshop, an' my birds agree wi' me.", fx = { align = { order = -1 } } },
         { text = "I'll keep my tools packed and stay downwind.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Did the gryphons come back?", next = "prej_why" },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "Can we turn to something else, Talonaxe?", next = "BACK" },
       },
     },
     prej_why = {
@@ -708,13 +708,13 @@ P:NPC {
       choices = {
         { text = "That gnome should answer for it, not every gnome.", next = "BACK", reply = "Aye, ye're right, an' I'll own it. But she still won't let anyone ride her, an' that's hard tae forgive.", fx = { align = { honor = 1 } } },
         { text = "Blame's easier spread wide. I understand that.", next = "BACK", reply = "Easier, aye, an' I'm ashamed of it some days. Still, my birds are owed somethin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "I'd like to talk about something else, Talonaxe.", next = "BACK" },
       },
     },
     prej_ok = {
       lines = { { id = "prejok_default", text = "Aye, well, that's sensible, an' sensible's rarer than ye'd think. Mind ye, if anythin' ticks, ye're out." } },
       choices = {
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "I had something else on my mind, Talonaxe.", next = "BACK" },
       },
     },
     xpt_company = {
@@ -750,7 +750,7 @@ P:NPC {
       choices = {
         { text = "Then I'll follow your rules to the letter, Gryphon Master.", next = "BACK", reply = "Good, an' ye'll live longer for it. My birds remember the riders who listen.", fx = { align = { order = 1 } } },
         { text = "Gryphon or not, I'll fight where I choose.", next = "BACK", reply = "Then ye'll fight on yer own two feet, for none o' my birds will carry ye. Choose wisely.", fx = { align = { order = -1 } } },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "I had something else on my mind, Talonaxe.", next = "BACK" },
       },
     },
     xapriest = {
@@ -768,7 +768,7 @@ P:NPC {
       choices = {
         { text = "The chick comes first. Glory can wait, Talonaxe.", next = "BACK", reply = "Aye, that's my thinkin', an' the chick will thank ye when he's grown.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll smash their altars first. The chick can wait.", next = "BACK", reply = "Then ye'll find the chick dead when ye're done, an' I'll find ye a very long walk home.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "I had something else on my mind, Talonaxe.", next = "BACK" },
       },
     },
     xlock = {
@@ -780,7 +780,7 @@ P:NPC {
       choices = {
         { text = "I'll give her nest a wide berth, then.", next = "BACK", reply = "Good. She'll thank ye by no' eatin' ye, which is the best thanks she gives anybody, me included.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then keep her leashed. I go where I need to.", next = "BACK", reply = "She'll no' be leashed, {g:lad|lass}, she's a gryphon. Go round, or go home.", fx = { align = { order = -1 } } },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "Let me take this another way, Talonaxe.", next = "BACK" },
       },
     },
     hello = {
@@ -914,7 +914,7 @@ P:NPC {
         { text = "Don't flatter us. We'd not let your gryphons near Ashenvale.", next = "BACK",
           reply = "Ha! An' I'd no' let yer hippogryphs near my aerie, so we're square. Two proud peoples on two cliffs, glarin' at each other, an' that's as close tae friendship as it gets in the Hinterlands.",
           fx = { align = { honor = -1 } } },
-        { text = "Something else, Gryphon Master.", next = "BACK" },
+        { text = "Let's speak of something else, Gryphon Master.", next = "BACK" },
       },
     },
     ne_elves = {
@@ -931,7 +931,7 @@ P:NPC {
         { text = "They're as proud as any Bronzebeard, and twice as cold.", next = "BACK",
           reply = "Proud, aye, I'll give ye proud, an' cold enough at first. But warm up a Sentinel an' she'll drink ye under the table in that flowery wine o' theirs, an' I've the headache tae prove it.",
           fx = { align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Talonaxe.", next = "BACK" },
+        { text = "Let's speak of something else, Talonaxe.", next = "BACK" },
       },
     },
     ne_like = {
@@ -1008,7 +1008,7 @@ P:NPC {
         { id = "dw_exile2_default", text = "They did once, before they shut themselves up in the mountain wi' their forges an' their kings. The Bronzebeards call what we do backsliding, an' they say it wi' a sneer, but there's dwarves in Ironforge who come tae me in secret tae learn the old ways." },
       },
       choices = {
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "Let me ask you about something else, Fraggar.", next = "BACK" },
       },
     },
     opn_trolls = {
@@ -1028,7 +1028,7 @@ P:NPC {
         { id = "opn_trolls_r_default", text = "Nor can I, most days. My eyes are bad an' my heart's worse at it." },
       },
       choices = {
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "I had something else on my mind, Fraggar.", next = "BACK" },
       },
     },
     opn_trolls_r_hate = {
@@ -1036,7 +1036,7 @@ P:NPC {
         { id = "opn_trolls_r_hate", text = "Ye'll be welcome at the bar wi' that, an' I'll no' argue wi' a dwarf's grief. But the spirits dinnae care whose blood it is on the altar, an' I'd rather ye listened tae them than tae the riders." },
       },
       choices = {
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "I have another question for you, Fraggar.", next = "BACK" },
       },
     },
     opn_trolls_r_some_good = {
@@ -1044,7 +1044,7 @@ P:NPC {
         { id = "opn_trolls_r_some_good", text = "Aye. Dinnae say it too loud near Talonaxe, but aye. The spirits'll be glad o' ye, an' so am I." },
       },
       choices = {
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "I'd like to talk about something else, Fraggar.", next = "BACK" },
       },
     },
     opn_trolls_r_pity = {
@@ -1052,7 +1052,7 @@ P:NPC {
         { id = "opn_trolls_r_pity", text = "Pity's a heavy thing tae carry intae Jintha'Alor, {g:lad|lass}. Carry it anyway, but carry an axe beside it." },
       },
       choices = {
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "I have another question for you, Fraggar.", next = "BACK" },
       },
     },
     xpt_shaman = {
@@ -1085,7 +1085,7 @@ P:NPC {
       choices = {
         { text = "I'd fight only to stop the blood rites, nothing more.", next = "BACK", reply = "That's all the spirits ask. Ye'll find them on yer side.", fx = { align = { light = 1 } } },
         { text = "Blood is blood. I'll shed what I must and not count it.", next = "BACK", reply = "Then the spirits will count it for ye, an' they're no' kind accountants. Mind yourself.", fx = { align = { light = -1 } } },
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "Let me ask you about something else, Fraggar.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1115,7 +1115,7 @@ P:NPC {
       choices = {
         { text = "Light and land together, Fraggar. That's how it should be.", next = "BACK", reply = "Aye, together, an' it's good tae hear it from a paladin. Ironforge could learn from ye.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Light stands alone. Spirits are a lesser thing.", next = "BACK", reply = "So the priests tell me, an' they've been tellin' me for sixty years. I'll keep listenin' tae the wind.", fx = { align = { order = -1 } } },
-        { text = "Something else, Fraggar.", next = "BACK" },
+        { text = "I have another question for you, Fraggar.", next = "BACK" },
       },
     },
     hello = {
@@ -1307,7 +1307,7 @@ P:NPC {
       choices = {
         { text = "Ironforge ale, and I'll fight anyone who disagrees.", next = "BACK", reply = "Ha! Sit down, sit down, I'll no' have a brawl over Thunderbrew. Ye can have yer cellar-water, an' I'll pity ye quietly.", fx = { align = { order = 1 } } },
         { text = "Wildhammer honey ale. No contest.", next = "BACK", reply = "Now that's a guest wi' taste! Drink up, an' don't let the riders hear ye; they'll want ye at their table till dawn.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, Thulfram.", next = "BACK" },
+        { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
     },
     dd_sharpbeak = {
@@ -1315,7 +1315,7 @@ P:NPC {
       choices = {
         { text = "Any creature that loyal deserves rescuing. I'd do it again.", next = "BACK", reply = "Spoken like a Wildhammer, whatever ye were born. The riders'll no' forget it, an' neither will I.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It was a job, and the Peak paid well for it.", next = "BACK", reply = "Aye, well, keep that last bit tae yerself in here, or ye'll be drinkin' alone. The birds dinnae care, but the riders do.", fx = { align = { light = -1 } } },
-        { text = "Something else, Thulfram.", next = "BACK" },
+        { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
     },
 
@@ -1352,7 +1352,7 @@ P:NPC {
       choices = {
         { text = "A true warrior tells it straight. There's no need to boast.", next = "BACK", reply = "Straight it is, then, an' I'll pour ye a quiet one. The riders could learn from ye.", fx = { align = { honor = 1 } } },
         { text = "A good tale's worth stretching. Pour another.", next = "BACK", reply = "That's the Wildhammer way! Pour another an' tell me yer best one.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Thulfram.", next = "BACK" },
+        { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
     },
     xhuntcl = {

@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "You chose a good life. Gold isn't everything.", next = "BACK", reply = "You sound like my mother, and she was right about most things, sweetheart. I eat, I sleep and I fish, and that's a better deal than most goblins ever get.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Your cousins have a point. Gold buys good sleep too.", next = "BACK", reply = "Ha! My cousins buy good sleep and then lie awake countin' it, sweetheart. I'll keep my hammock and my fishin' line, thanks.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Myizz.", next = "BACK" },
+        { text = "Let me ask you about something else, Myizz.", next = "BACK" },
       },
     },
 
@@ -1021,7 +1021,7 @@ P:NPC {
         { text = "Who would buy a drowned man's boots?", next = "w8_un2" },
         { text = "That's a grim way to stock a shop.", next = "w8_un2" },
         { text = "Every lot sells eventually. That's the Cartel way.", next = "w8_un2", when = { race = "Goblin" } },
-        { text = "Something else, Graves.", next = "BACK" },
+        { text = "Let's speak of something else, Graves.", next = "BACK" },
       },
     },
     w8_un2 = {
@@ -1040,7 +1040,7 @@ P:NPC {
       choices = {
         { text = "Who bought a mermaid with half a face?", next = "d6_odd2" },
         { text = "You sound sorry to see her go.", next = "d6_odd2" },
-        { text = "Something else, Graves.", next = "BACK" },
+        { text = "I have another question for you, Graves.", next = "BACK" },
       },
     },
     d6_odd2 = {
@@ -1062,7 +1062,7 @@ P:NPC {
       choices = {
         { text = "Has nobody ever tried?", next = "d6_peace2" },
         { text = "Does Stormwind coin spend the same as Horde gold?", next = "d6_peace2", when = { faction = "Alliance" } },
-        { text = "Something else, Graves.", next = "BACK" },
+        { text = "I had something else on my mind, Graves.", next = "BACK" },
       },
     },
     d6_peace2 = {
@@ -1124,7 +1124,7 @@ P:NPC {
       choices = {
         { text = "Thirty days is decent of you. Keep doing it.", next = "BACK", reply = "Decent, friend, and expensive, as the Cartel likes to remind me. Four in eleven years is four I'd not want on my conscience, so the shelf stays.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "The dead don't need their things. Sell them sooner.", next = "BACK", reply = "They don't, and neither does the Cartel's ledger, but the widows sometimes do. I'll keep my thirty days and my sleep, friend.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Graves.", next = "BACK" },
+        { text = "Let me take this another way, Graves.", next = "BACK" },
       },
     },
     gloom = {
@@ -1182,7 +1182,7 @@ P:NPC {
         { text = "Why would Seahorn want their charts?", next = "w8_sea2" },
         { text = "You'll get yourself killed talking like that.", next = "w8_sea2" },
         { text = "A rogue could fetch those charts cheaper.", next = "w8_sea2", when = { class = "ROGUE" } },
-        { text = "Something else, Kresky.", next = "BACK" },
+        { text = "Can we turn to something else, Kresky?", next = "BACK" },
       },
     },
     w8_sea2 = {
@@ -1231,7 +1231,7 @@ P:NPC {
       lines = { { id = "sp_default", text = "Okay, okay, so it's brass, Stormwind make, with a little anchor scratched by the eyepiece, chief, which is a navy thing. So some Stormwind officer lost it to the Bloodsail, and the Bloodsail lost it to the Blackwater, and now it's sittin' in my house with a reserve price of four gold." } },
       choices = {
         { text = "Shouldn't it go back to the Stormwind navy?", next = "spyglass_back" },
-        { text = "Something else, Kresky.", next = "BACK" },
+        { text = "Can we turn to something else, Kresky?", next = "BACK" },
       },
     },
     spyglass_back = {
@@ -1338,7 +1338,7 @@ P:NPC {
         { text = "Why does blood make the bids go up?", next = "w8_ar2" },
         { text = "I'd sooner win the chest than buy it.", next = "w8_ar2" },
         { text = "I've fought in that pit myself.", next = "w8_ar2", when = { class = "WARRIOR" } },
-        { text = "Something else, O'reely.", next = "BACK" },
+        { text = "Let me take this another way, O'reely.", next = "BACK" },
       },
     },
     w8_ar2 = {
@@ -1433,7 +1433,7 @@ P:NPC {
       choices = {
         { text = "Graves is right. Honest records matter more than tales.", next = "BACK", reply = "Graves'd hug you for that, champ, if Graves ever hugged anybody. But nobody ever bought a ledger for the story in it.", fx = { align = { honor = 1 } } },
         { text = "A good story sells. Stretch it all you like.", next = "BACK", reply = "Now that's the spirit, champ! Granddad had a story for every lot, and the bids went up every time he told one.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Something else, O'reely.", next = "BACK" },
+        { text = "Let's speak of something else, O'reely.", next = "BACK" },
       },
     },
     strange = {

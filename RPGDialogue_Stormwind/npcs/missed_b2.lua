@@ -220,7 +220,7 @@ P:NPC {
       lines = { { id = "d6_hard3_a", text = "Don't tell Lisbeth, or she'll never stop saying it. If Mistress Larson's proud then I suppose I have to keep coming in, and keep threading, at least until a gryphon rider needs a coat mended." } },
       choices = {
         { text = "A gryphon rider will need one someday.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     d6_cust = {

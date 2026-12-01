@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep the gnolls in line myself.", next = "BACK", reply = "I won't stop you, and I'll see that Ginro knows it. Mind the southern camps, though; they fight dirty and they fight in packs.", fx = { align = { order = -1 } } },
         { text = "The General is right. The naga come first.", next = "BACK", reply = "She usually is, which is the most annoying thing about her. I'm glad someone outside the Sentinels sees it.", fx = { align = { order = 1 } } },
-        { text = "Something else, Latronicus.", next = "BACK" },
+        { text = "I had something else on my mind, Latronicus.", next = "BACK" },
       },
     },
     naga = {
@@ -146,7 +146,7 @@ P:NPC {
     },
     shandris = {
       lines = { { id = "sh_default", text = "Does she now? Then she's been sleeping more than she lets on, which I'll take up with her. The General and I have kept this island watched since the day we landed, and neither of us has slept well since." } },
-      choices = { { text = "Something else, Latronicus.", next = "BACK", fx = { affinity = 1 } } },
+      choices = { { text = "I have another question for you, Latronicus.", next = "BACK", fx = { affinity = 1 } } },
     },
     vestia = {
       lines = { { id = "v_default", text = "My wife, a fine priestess for this community and one of the most learned scholars you'll find anywhere. When I bring home something I don't understand, which is often, it goes to Vestia." } },

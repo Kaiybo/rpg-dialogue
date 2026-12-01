@@ -62,7 +62,7 @@ P:NPC {
       choices = {
         { text = "Then I'll earn the saber's trust before I ask it to fight.", next = "BACK", reply = "That is the right order of things, and the sabers will sense it. Sit with them first, and the charge will come when they are ready.", fx = { align = { order = 1 } } },
         { text = "A mount is a mount. It'll charge when I tell it to.", next = "BACK", reply = "Then you'll find yourself thrown into a snowbank with the Winterfall laughing at you. A frostsaber is not a mount, warrior; it is a partner, and it chooses you back.", fx = { align = { order = -1 } } },
-        { text = "Something else, Rivern.", next = "BACK" },
+        { text = "Let me take this another way, Rivern.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -122,7 +122,7 @@ P:NPC {
       choices = {
         { text = "I'll give the sabers a wide berth from now on.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "A beast is a beast. I won't apologize for surviving.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Rivern.", next = "BACK" },
+        { text = "Can we turn to something else, Rivern?", next = "BACK" },
       },
     },
     hello = {
@@ -287,7 +287,7 @@ P:NPC {
         { id = "cold_default", text = "The same way the sabers do, by not complaining about it. You learn to love the snow here or you go home to Darnassus, and I've never wanted to go home." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     elf = {
@@ -377,7 +377,7 @@ P:NPC {
       choices = {
         { text = "I'll fight the Winterfall and earn the Timbermaw's trust fairly.", next = "BACK", reply = "Salfa will count every bead and every deed, and the elders will hear. Honest work makes the Timbermaw remember you kindly.", fx = { align = { honor = 1 } } },
         { text = "I'll take the beads however I can. Deeds are deeds.", next = "BACK", reply = "Deeds are deeds, yes, but how you do them matters to Salfa and to the elders. Do not make Salfa sorry he asked.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Salfa.", next = "BACK" },
+        { text = "Let's speak of something else, Salfa.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -389,7 +389,7 @@ P:NPC {
       choices = {
         { text = "The Winterfall were your kin. I'll hunt them only as needed.", next = "BACK", reply = "Salfa is grateful, and the spirits are too, Salfa thinks. Some of those in the camps once sat by Salfa's fire.", fx = { align = { light = 1 } } },
         { text = "Mad beasts get put down. I'll hunt every one I find.", next = "BACK", reply = "Salfa understands, and Salfa cannot stop you, but Salfa will grieve each one you bring down. Some of them were Salfa's friends.", fx = { align = { light = -1 } } },
-        { text = "Something else, Salfa.", next = "BACK" },
+        { text = "Let's speak of something else, Salfa.", next = "BACK" },
       },
     },
     druid_q = {
@@ -449,7 +449,7 @@ P:NPC {
       choices = {
         { text = "I'm honoured. The Timbermaw will always have my help.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I only did what paid. Don't make it more than that.", next = "BACK", fx = { align = { order = -1, honor = -1 } } },
-        { text = "Something else, Salfa.", next = "BACK" },
+        { text = "Let me ask you about something else, Salfa.", next = "BACK" },
       },
     },
     hello = {
@@ -533,7 +533,7 @@ P:NPC {
         { id = "everlook_default", text = "A little, for the goblins will trade with anyone and the Timbermaw need iron. Salfa does not like their noise, but their coin is honest enough." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     shaman = {
@@ -618,7 +618,7 @@ P:NPC {
       choices = {
         { text = "I'll stand beside you until every torch is lit, Ranshalla.", next = "BACK", reply = "Oh, thank you, I'll feel so much braver with someone at my back. I'll light them as quickly as I can, I promise.", fx = { align = { honor = 1 } } },
         { text = "I'll go ahead and ambush whatever's waiting before it ambushes us.", next = "BACK", reply = "That's brave of you, though I'd rather you stayed near enough to hear me call. Don't go too far ahead, please.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ranshalla.", next = "BACK" },
+        { text = "I had something else on my mind, Ranshalla.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -741,7 +741,7 @@ P:NPC {
         { id = "danger_default", text = "Wild beasts mostly, and the Winterfall furbolgs, and sometimes worse things drawn to old magic. I'll do my part with prayers if you'll do yours with steel." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     priest = {
@@ -862,7 +862,7 @@ P:NPC {
       choices = {
         { text = "I won't pry. Some power is meant to sleep.", next = "BACK", reply = "Then you have more sense than most who reach these caves, druid. The Circle taught you well.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Knowledge hoarded by dragons helps no one. Mortals deserve to know.", next = "BACK", reply = "They deserve to know, perhaps, but they rarely deserve to hold. I watched the Highborne hold it, and I watched their city sink beneath the sea.", fx = { align = { order = -1 } } },
-        { text = "Something else, Haleh.", next = "BACK" },
+        { text = "Let me ask you about something else, Haleh.", next = "BACK" },
       },
     },
     hello = {
@@ -994,7 +994,7 @@ P:NPC {
       choices = {
         { text = "Then I'll call him out openly and face him myself.", next = "BACK", reply = "Then you are braver than any satyr in these hills, and he will respect it, though not enough to spare you. Strike first, and strike true.", fx = { align = { honor = 1 } } },
         { text = "Then I'll let him come to me and strike while he gloats.", next = "BACK", reply = "Clever, and demons are vain enough to fall for it. Only do not gloat back, for they hear every word.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Lorax.", next = "BACK" },
+        { text = "Let me take this another way, Lorax.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1051,7 +1051,7 @@ P:NPC {
       choices = {
         { text = "Regret is a beginning. Even you can still do some good.", next = "BACK", reply = "A beginning, yes, and I've been beginning a long time. Perhaps with your help I'll finally get somewhere.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You chose your bargain, satyr. Live with it.", next = "BACK", reply = "I am living with it, druid, which is the cruellest part. But I'll keep trying all the same.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lorax.", next = "BACK" },
+        { text = "Let me ask you about something else, Lorax.", next = "BACK" },
       },
     },
     hello = {
@@ -1125,7 +1125,7 @@ P:NPC {
         { id = "winterspring_default", text = "Because demons hate the cold nearly as much as I do, and the snow covers tracks. It's a miserable place, and that's the best thing I can say for it." },
       },
       choices = {
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     warlock = {
@@ -1218,7 +1218,7 @@ P:NPC {
       choices = {
         { text = "I'll pay full price. A warrior shouldn't cheat the cook.", next = "BACK", reply = "You're a gem, friend, and I wish all my warriors thought like you. Eat hearty, and go knock some furbolg heads.", fx = { align = { honor = 1 } } },
         { text = "I'll eat now and settle up after the next furbolg camp.", next = "BACK", reply = "After? I've heard that one, chum, and half of 'em never came back from the camp. Silver first, then soup.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Himmik.", next = "BACK" },
+        { text = "Let's speak of something else, Himmik.", next = "BACK" },
       },
     },
     xhuntcl = {

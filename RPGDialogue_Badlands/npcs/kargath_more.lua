@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Send me where you need me, Neeka. I'll follow the plan.", next = "BACK", reply = "That's what I like to hear. I'll have a scout mark the ogre camps for you by sundown.", fx = { align = { order = 1 } } },
         { text = "Point me at the ogres, and I'll decide how to clear them.", next = "BACK", reply = "Decide how, by all means, but tell me where you've been after. A plan nobody shares is just a guess.", fx = { align = { order = -1 } } },
-        { text = "Something else, Neeka.", next = "BACK" },
+        { text = "Let's speak of something else, Neeka.", next = "BACK" },
       },
     },
     xhsham = {
@@ -86,7 +86,7 @@ P:NPC {
       choices = {
         { text = "Then I'll be a scout, for Kargath's sake.", next = "BACK", reply = "Then start with the dust by the north wall, because that's where the most feet pass. Tell me what you read there.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hiding keeps me alive. The camp can read its own dust.", next = "BACK", reply = "It does, I'll grant you, and I'll not ask you to stop. But a scout who reads nothing is only half a scout.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Neeka.", next = "BACK" },
+        { text = "Can we turn to something else, Neeka?", next = "BACK" },
       },
     },
     xlock = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "I'll follow your advice and the coyotes' trails.", next = "BACK", reply = "Good. A scout who listens lives long enough to give advice of her own.", fx = { align = { order = 1 } } },
         { text = "I'll take the high ground anyway. It's faster.", next = "BACK", reply = "Faster down, certainly. I'll send someone to look for you at the bottom.", fx = { align = { order = -1 } } },
-        { text = "Something else, Neeka.", next = "BACK" },
+        { text = "Let me ask you about something else, Neeka.", next = "BACK" },
       },
     },
     hello = {
@@ -340,7 +340,7 @@ P:NPC {
       choices = {
         { text = "I'll take only what you need, and leave the rest be.", next = "BACK", reply = "Good, mon, that be the way of a hunter who respect the land. Jarkal pay you well for what you bring.", fx = { align = { light = 1 } } },
         { text = "I'll take every gizzard I find. Waste nothing, spare nothing.", next = "BACK", reply = "Waste nothing, ya, but spare nothing? The loa don't like greed, mon. Take what you need and a little more.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jarkal.", next = "BACK" },
+        { text = "I had something else on my mind, Jarkal.", next = "BACK" },
       },
     },
     druid_q = {
@@ -608,7 +608,7 @@ P:NPC {
       choices = {
         { text = "Then I'll respect the rider and keep my kit light.", next = "BACK", reply = "Good, and they'll thank you for it, though they won't say so. Light kit, quick flight.", fx = { align = { order = 1 } } },
         { text = "A rider that can't carry a warrior isn't much of a mount.", next = "BACK", reply = "They carry warriors every day, and they carry them well. Treat them right, and you'll see.", fx = { align = { order = -1 } } },
-        { text = "Something else, Gorrik.", next = "BACK" },
+        { text = "Can we turn to something else, Gorrik?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -620,7 +620,7 @@ P:NPC {
       choices = {
         { text = "Proud beasts deserve respect. I'll keep mine out of their way.", next = "BACK", reply = "Good. They'll notice, and next time they might carry you without trying to bite your ear off.", fx = { align = { light = 1 } } },
         { text = "My beast goes where it likes. Your riders can learn manners.", next = "BACK", reply = "Then your beast will learn manners from a rider's beak. Keep it on a leash near the roost.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gorrik.", next = "BACK" },
+        { text = "Let me take this another way, Gorrik.", next = "BACK" },
       },
     },
     xhsham = {
@@ -650,7 +650,7 @@ P:NPC {
       choices = {
         { text = "I'll cool the shade, then. Your riders deserve it.", next = "BACK", reply = "You'd do that? Then you're the riders' new favourite, and mine too, but watch out for the sneezing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wind riders can bear the heat. Toughen them up.", next = "BACK", reply = "Toughen them? They're tough enough already, outsider. I'll keep my shade, and my riders.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gorrik.", next = "BACK" },
+        { text = "Can we turn to something else, Gorrik?", next = "BACK" },
       },
     },
     xrogue = {
@@ -811,7 +811,7 @@ P:NPC {
       choices = {
         { text = "Every arrow should count. I'll hunt only what Kargath needs.", next = "BACK", reply = "That's what I like to hear. I'll mark you down as one of the few hunters who listens.", fx = { align = { order = 1 } } },
         { text = "I'll shoot what I please. Arrows can be recovered or replaced.", next = "BACK", reply = "Recovered or replaced? Replaced costs me, and recovered means walking into a basilisk nest. Shoot carefully.", fx = { align = { order = -1 } } },
-        { text = "Something else, Grawl.", next = "BACK" },
+        { text = "Let's speak of something else, Grawl.", next = "BACK" },
       },
     },
     xhsham = {
@@ -838,7 +838,7 @@ P:NPC {
       choices = {
         { text = "I'll share what I conjure with the patrols.", next = "BACK", reply = "The patrols will toast your name with it. A full skin on the Gorge road is the difference between coming back and not.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My water's mine. The grunts can pay you.", next = "BACK", reply = "Then the grunts will pay me, and you can keep your water. Fair enough.", fx = { align = { light = -1 } } },
-        { text = "Something else, Grawl.", next = "BACK" },
+        { text = "I have another question for you, Grawl.", next = "BACK" },
       },
     },
     xrogue = {

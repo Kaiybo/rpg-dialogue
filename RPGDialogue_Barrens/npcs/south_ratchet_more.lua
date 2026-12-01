@@ -80,7 +80,7 @@ P:NPC {
     },
     chen2 = {
       lines = { { id = "c2_default", text = "Once, when I was still my mentor's apprentice in Durotar and fetching his water, and he patted me on the head and told me never to brew angry. I've broken most rules in my life, but I've never broken that one." } },
-      choices = { { text = "Something else, Drohn.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Drohn.", next = "BACK" } },
     },
     stormstout = {
       lines = { { id = "st_default", text = "Five savannah lion tusks, five plainstrider kidneys, and one thunder lizard horn, and don't ask me what the kidneys do, because my mentor never told me either. Chen said a good brew should taste like the land it came from, and this one tastes like the Barrens, kick and all." } },
@@ -104,7 +104,7 @@ P:NPC {
     },
     trogg = {
       lines = { { id = "tr_default", text = "Terrible, friend, the worst thing I ever brewed, and Chen taught my mentor the recipe as a joke, I'm sure of it. The troggs loved it, though, and that's how my mentor got out of a cave in the Badlands with his head still on." } },
-      choices = { { text = "Something else, Drohn.", next = "BACK", fx = { learn = { "troggs" } } } },
+      choices = { { text = "I have another question for you, Drohn.", next = "BACK", fx = { learn = { "troggs" } } } },
     },
     drinkers = {
       lines = { { id = "dk_default", text = "Sailors, grunts and anybody waiting on a boat, which in Ratchet is everybody sooner or later. The goblins drink it fastest, the orcs drink it loudest, and the tauren drink it slowest and tell me what herbs I've left out, which I resent and then fix." } },
@@ -210,7 +210,7 @@ P:NPC {
     },
     caverns = {
       lines = { { id = "ca_default", text = "West of the Crossroads, down in the oasis with the big skull-shaped mouth, and you'll hear it moanin' before you see it. He'll be hidin' in some corner near the entrance, since he can't run far with a bottle that heavy." } },
-      choices = { { text = "Something else, Bigglefuzz.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Bigglefuzz.", next = "BACK" } },
     },
     port = {
       lines = { { id = "po_default", text = "Ninety-nine years old, pal, and worth more than this crane, and it was a gift for Gazlowe from somebody in Booty Bay who wants a favour. If he finds out it's gone, I'm sweepin' the docks for the rest of my natural life, and I've got a lot of life left." } },
@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "ga2_default", text = "He's a fair boss, pal, fairest in the Cartel, and that's the trouble! A mean boss, you can hate. Gazlowe just looks at ya, real disappointed, and then he does the arithmetic out loud on what ya cost him. I'd rather be yelled at, I say, I'd pay to be yelled at." } },
       choices = {
         { text = "Then why not simply tell him?", next = "gazlowe3" },
-        { text = "Something else, Bigglefuzz.", next = "BACK" },
+        { text = "Let me take this another way, Bigglefuzz.", next = "BACK" },
       },
     },
     gazlowe3 = {
@@ -362,7 +362,7 @@ P:NPC {
     },
     ecac = {
       lines = { { id = "ec_default", text = "It keeps the pirates' guard beasts busy while you get to work, and if anything unusually hostile comes after ya on that ship, use it and run. It's only exploded on one customer, and he was standin' on it wrong." } },
-      choices = { { text = "Something else, Wrenix.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Wrenix.", next = "BACK" } },
     },
     zando = {
       lines = { { id = "za_default", text = "Zando'zan of the Shattered Hand, in Orgrimmar, a troll who sees visions and shouts about daggers and poison and the Warchief's back. He sends me his recruits to toughen 'em up, and the sharks have been eatin' very well this season." } },
@@ -387,13 +387,13 @@ P:NPC {
     },
     name = {
       lines = { { id = "na_default", text = "My grandpa was Wrenix the Wretched, and his dad, and it's good for business, because nobody ever suspects a fella called Wretched of havin' money. Besides, Wrenix the Wonderful was already taken by a cousin in Gadgetzan." } },
-      choices = { { text = "Something else, Wrenix.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Wrenix.", next = "BACK" } },
     },
     sharks2 = {
       lines = { { id = "sh2_default", text = "Sure I do, pal, I ain't made of clockwork. There was one kid, an orc, big ears, real polite, called me sir. He asked if the pirates kept dogs, and I said probably not. They got a parrot the size of a wolf on that boat. I think about the parrot." } },
       choices = {
         { text = "And you still told the next one it was safe.", next = "sharks3" },
-        { text = "Something else, Wrenix.", next = "BACK" },
+        { text = "Let me ask you about something else, Wrenix.", next = "BACK" },
       },
     },
     sharks3 = {

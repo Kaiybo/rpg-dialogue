@@ -1022,7 +1022,7 @@ P:NPC {
       },
       choices = {
         { text = "A prince of ruins. That's a heavy crown.", next = "BACK" },
-        { text = "Something else, Lieutenant.", next = "BACK" },
+        { text = "I have another question for you, Lieutenant.", next = "BACK" },
       },
     },
     threat = {

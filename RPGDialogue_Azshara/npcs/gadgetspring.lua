@@ -139,7 +139,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things shouldn't be fixed.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Jubie.", next = "BACK" },
+        { text = "I have another question for you, Jubie.", next = "BACK" },
       },
     },
   },
@@ -184,7 +184,7 @@ P:NPC {
       choices = {
         { text = "I'll keep them off your beach, Blimo.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "You should move somewhere safer, friend.", next = "BACK", fx = { align = { honor = -1 } } },
-        { text = "Something else, Blimo.", next = "BACK" },
+        { text = "Can we turn to something else, Blimo?", next = "BACK" },
       },
     },
     hello = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Home is where the explosions are.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Blimo.", next = "BACK" },
+        { text = "I had something else on my mind, Blimo.", next = "BACK" },
       },
     },
   },

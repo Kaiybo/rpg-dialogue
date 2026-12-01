@@ -59,7 +59,7 @@ P:NPC {
       choices = {
         { text = "Steel early makes warriors who fear nothing.", next = "BACK", reply = "Fearing nothing is how my brother died. I want warriors who fear the right things.", fx = { align = { order = -1 } } },
         { text = "Wood first is the wise way.", next = "BACK", reply = "It is the Ragetotem way, and we are still here to argue about it.", fx = { align = { order = 1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -210,7 +210,7 @@ P:NPC {
       lines = { { id = "x7_down2_l", text = "Safer than they were. The Venture Company's machines came close enough last summer that I could hear them from her grave, and the braves of Bloodhoof drove them back toward the Rolling Plains, but the noise still comes on the wind some nights." } },
       choices = {
         { text = "The dead should rest in quiet. I'm sorry.", next = "BACK", reply = "Thank you. She would have said the dead are patient, and the goblins are not, and patience wins.", fx = { affinity = 1 } },
-        { text = "Something else, Kon.", next = "BACK" },
+        { text = "Let me take this another way, Kon.", next = "BACK" },
       },
     },
     x7_road = {
@@ -225,7 +225,7 @@ P:NPC {
       lines = { { id = "x7_road2_l", text = "Then you saw Mulgore as it wishes to be seen, which is a gift of a kind. Look again on your way down, and look at the edges of things; that is where the trouble always waits." } },
       choices = {
         { text = "I'll look at the edges next time.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     x7_road3 = {
@@ -810,7 +810,7 @@ P:NPC {
       lines = { { id = "x7_walk2_l", text = "My father's, and he took it from the herds, which never graze the same grass twice in a week. The Bluffwatchers laughed at it at first, and now they do the same with their posts." } },
       choices = {
         { text = "Your father sounds like he noticed everything.", next = "BACK", reply = "He did, and he said the wind did most of the noticing for him." },
-        { text = "Something else, hunter.", next = "BACK" },
+        { text = "Let me take this another way, hunter.", next = "BACK" },
       },
     },
     x7_hunt = {
@@ -829,7 +829,7 @@ P:NPC {
       choices = {
         { text = "A hunt should waste nothing.", next = "BACK", reply = "That is the Sagewind way, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
         { text = "A hunter takes what he needs and leaves the rest.", next = "BACK", reply = "Taking only what you need is not the same as using all that you take, but perhaps you have not lived lean winters.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     hello = {

@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "I'll drive them off, and the fishermen can judge me after.", next = "BACK", reply = "Do that and they'll judge you kindly, I promise you, because a full net forgives a great deal. Just keep whatever walks behind you off my boats.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't need the docks to like me, only to keep quiet.", next = "BACK", reply = "Silence you'll have, then, since that's mostly what fishermen give anyway. Just don't be surprised if they cross themselves when you pass.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Baren.", next = "BACK" },
+        { text = "Let me take this another way, Baren.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = {
         { text = "I'll stand the dock at dusk. Your boats will come home.", next = "BACK", reply = "Then I'll put a lantern out for you and count my boats with a lighter heart tonight. The murlocs won't know what hit them.", fx = { align = { honor = 1 } } },
         { text = "Murlocs are a fisherman's problem. I've orcs to fight.", next = "BACK", reply = "Fair enough for a soldier, though the orcs don't eat our fish and the murlocs do. I'll manage with my boathook, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Baren.", next = "BACK" },
+        { text = "Can we turn to something else, Baren?", next = "BACK" },
       },
     },
     xrogue = {
@@ -93,7 +93,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for him every time I cross the lake.", next = "BACK", reply = "That's kind, and I'll tell his widow you said it. Sometimes a stranger's prayer goes further than ours ever did.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Stop counting him, Baren. The lake isn't giving him back.", next = "BACK", reply = "Maybe not, but my hand writes his name before I can stop it. A dockmaster counts every boat out and back, and his never came back.", fx = { align = { light = -1 } } },
-        { text = "Something else, Dockmaster.", next = "BACK" },
+        { text = "Let's speak of something else, Dockmaster.", next = "BACK" },
       },
     },
     xapala = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand the dusk watch with you, Baren.", next = "BACK", reply = "That's more than I'd hoped for, and the lads will be glad of the company. Bring a lantern, and watch the pilings when the bell goes.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Murlocs are your trouble, Baren. I've orcs to see to.", next = "BACK", reply = "Aye, everyone's got orcs to see to, and that's why the murlocs keep coming. Go on, then, and I'll keep my hook sharp.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Baren.", next = "BACK" },
+        { text = "I had something else on my mind, Baren.", next = "BACK" },
       },
     },
     hello = {

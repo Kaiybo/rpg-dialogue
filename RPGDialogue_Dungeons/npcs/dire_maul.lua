@@ -40,7 +40,7 @@ P:NPC {
         { text = "That's a librarian's answer.", next = "w8_fire2" },
         { text = "Can a ghost even carry a book?", next = "w8_fire2" },
         { text = "I'm a mage. I'd save the spellbooks.", next = "w8_fire2", when = { class = "MAGE" } },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Let me take this another way, Lorekeeper.", next = "BACK" },
       },
     },
     w8_fire2 = {
@@ -64,6 +64,7 @@ P:NPC {
         { id = "h_again2", text = "The books are patient. I am nearly so." },
       },
       choices = {
+        { text = "What keeps the Shen'dralar's magic alive, all these years?", next = "ly_source" },
         { text = "What is this place?", next = "athenaeum" },
         { text = "How did you become a ghost?", next = "ghost" },
         { text = "What happened to the rest of the city?", next = "city" },
@@ -73,6 +74,54 @@ P:NPC {
         { text = "What do you need done?", next = "BUSINESS" },
         { text = "Which book here would you save first from a fire?", next = "w8_fire" },
         { text = "I'll leave you to your shelves.", next = "END" },
+      },
+    },
+    ly_source = {
+      lines = {
+        { id = "lys_default", narr = "His fingers stop on the spine of the book he was shelving.", text = "A question I am not permitted to answer, and one you have asked anyway. Very well. The prince keeps something bound beneath the western wings, and he draws from it. Its name is Immol'thar. That is all I will say aloud." },
+      },
+      choices = {
+        { text = "A demon? Feeding your people?", next = "ly_so_demon" },
+        { text = "Do you agree with the prince?", next = "ly_so_agree" },
+        { text = "Any power is worth keeping, if it saves your people.", next = "ly_so_power", fx = { align = { light = -1 } } },
+        { text = "Magic drawn from a demon will damn you all.", next = "ly_so_damn", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ly_so_demon = {
+      lines = {
+        { id = "lysd_default", text = "We lost the Well, and the hunger did not leave us when it did. Prince Tortheldrin found another way to feed it. I have read every book in this library, and none of them tells me whether he was wise or merely desperate." },
+      },
+      choices = {
+        { text = "Maybe both.", next = "BACK", reply = "Maybe both. Most of history is written in that ink.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ly_so_agree = {
+      lines = {
+        { id = "lysa_default", text = "I keep the books. I do not keep the prince's conscience. But I will tell you that I have not slept soundly since the binding, and I am not certain the dead can sleep at all." },
+      },
+      choices = {
+        { text = "That's an honest answer.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ly_so_power = {
+      lines = {
+        { id = "lysp_default", narr = "He regards you for a long, unreadable moment.", text = "Spoken like a Highborne of the old court. I am not sure whether to welcome you or warn you. Perhaps I will do both." },
+      },
+      choices = {
+        { text = "I'll take both.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ly_so_damn = {
+      lines = {
+        { id = "lysdm_default", text = "Perhaps it already has. The ogres in the gardens, the ghosts in the halls, the silence in this city. A people does not fall so far without help. Some of it, I think, came from within." },
+      },
+      choices = {
+        { text = "Then something must be done.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     athenaeum = {
@@ -220,7 +269,7 @@ P:NPC {
       choices = {
         { text = "What kind of bird?", next = "w8_see2" },
         { text = "That's a sad view, old one.", next = "w8_see2" },
-        { text = "Something else, Ironbark.", next = "BACK" },
+        { text = "Let me take this another way, Ironbark.", next = "BACK" },
       },
     },
     w8_see2 = {
@@ -374,7 +423,7 @@ P:NPC {
       },
       choices = {
         { text = "Then it will die.", next = "BACK" },
-        { text = "Something else, ancient one.", next = "BACK" },
+        { text = "Let's speak of something else, ancient one.", next = "BACK" },
       },
     },
     w8_star = {
@@ -510,7 +559,7 @@ P:NPC {
         { text = "Can the volumes be rewritten?", next = "w8_dmg2" },
         { text = "Ogres don't know any better.", next = "w8_dmg2" },
         { text = "A rogue might steal back what ogres took.", next = "w8_dmg2", when = { class = "ROGUE" } },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Can we turn to something else, Lorekeeper?", next = "BACK" },
       },
     },
     w8_dmg2 = {
@@ -657,7 +706,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that, Lorekeeper.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     w8_read = {
@@ -665,7 +714,7 @@ P:NPC {
       choices = {
         { text = "That's a lonely library.", next = "w8_read2" },
         { text = "Perhaps outsiders will read them now.", next = "w8_read2" },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Let's speak of something else, Lorekeeper.", next = "BACK" },
       },
     },
     w8_read2 = {
@@ -804,7 +853,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe in this aisle.", next = "BACK" },
-        { text = "Something else, Mykos.", next = "BACK" },
+        { text = "Let me take this another way, Mykos.", next = "BACK" },
       },
     },
     w8_cat = {
@@ -813,7 +862,7 @@ P:NPC {
         { text = "Where should it be filed?", next = "w8_cat2" },
         { text = "A Highborne with a pet bear?", next = "w8_cat2" },
         { text = "I'm a hunter. I'd like to read about that bear.", next = "w8_cat2", when = { class = "HUNTER" } },
-        { text = "Something else, Lorekeeper.", next = "BACK" },
+        { text = "Let me take this another way, Lorekeeper.", next = "BACK" },
       },
     },
     w8_cat2 = {
@@ -956,7 +1005,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring you something next time.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, provisioner.", next = "BACK" },
+        { text = "I'd like to talk about something else, provisioner.", next = "BACK" },
       },
     },
     w8_tab = {
@@ -1005,7 +1054,7 @@ P:NPC {
     },
     want = {
       lines = { { id = "wa_default", text = "Books, mostly, and the strength to fetch them from places we can no longer reach. The library was once whole, and they mean to make it so again before there is no one left to read it." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I have another question for you, then.", next = "BACK" } },
     },
     few = {
       lines = { { id = "f_default", text = "The pylons take their due, and so does the prince's demon. Every season there are fewer of us at the tables, and no one speaks of the empty chairs." } },
@@ -1088,7 +1137,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect the door.", next = "BACK" },
-        { text = "Something else, Zealot.", next = "BACK" },
+        { text = "Let's speak of something else, Zealot.", next = "BACK" },
       },
     },
     x6_why = {
@@ -1259,7 +1308,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps all three.", next = "BACK" },
-        { text = "Something else, Falrin.", next = "BACK" },
+        { text = "I had something else on my mind, Falrin.", next = "BACK" },
       },
     },
     w8_chm = {
@@ -1268,7 +1317,7 @@ P:NPC {
         { text = "That sounds dangerous.", next = "w8_chm2" },
         { text = "Why not take the books somewhere safer?", next = "w8_chm2" },
         { text = "I'm an enchanter. Show me one of these old charms.", next = "w8_chm2", when = { profession = "Enchanting" } },
-        { text = "Something else, Falrin.", next = "BACK" },
+        { text = "Let me ask you about something else, Falrin.", next = "BACK" },
       },
     },
     w8_chm2 = {
@@ -1421,7 +1470,7 @@ P:NPC {
       choices = {
         { text = "Can they be laid to rest?", next = "w8_mist2" },
         { text = "That sounds like a haunting.", next = "w8_mist2" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
     w8_mist2 = {

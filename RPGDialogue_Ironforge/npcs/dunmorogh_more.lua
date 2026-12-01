@@ -175,7 +175,7 @@ P:NPC {
       },
       choices = {
         { text = "Where's your crew now?", next = "dw_pick_crew" },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "I'd like to talk about something else, Foreman.", next = "BACK" },
       },
     },
     dw_pick_crew = {
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help you take it back.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
-        { text = "Something else, Foreman.", next = "BACK" },
+        { text = "Can we turn to something else, Foreman?", next = "BACK" },
       },
     },
   },
@@ -285,7 +285,7 @@ P:NPC {
       lines = { { id = "d0wn_default", text = "My box of tools, which the trolls have, and my gauges, which the trolls also have, and a workbench somewhere warm, which Tinker Town might have if I ever get there. Everyone says Mekkatorque is finding work for all of us, so I'm trying very hard to believe it." } },
       choices = {
         { text = "He is. Tinker Town needs every pair of hands.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Felix.", next = "BACK" },
+        { text = "Let me ask you about something else, Felix.", next = "BACK" },
       },
     },
     d0_cold = {

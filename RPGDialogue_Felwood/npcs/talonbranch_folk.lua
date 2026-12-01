@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "Then the corrupted should be put down before it spreads.", next = "BACK", reply = "That is the hunter's answer, and some days I cannot argue with it. I only pray we can still tell the sick from the lost.", fx = { align = { light = -1 } } },
         { text = "If they were poisoned, maybe they can be cured.", next = "BACK", reply = "The Circle believes so, and I hold to that hope as well. Speak with Kelek Skykeeper here; he knows the furbolgs better than anyone.", fx = { align = { light = 1 } } },
-        { text = "Something else, Taronn.", next = "BACK" },
+        { text = "I had something else on my mind, Taronn.", next = "BACK" },
       },
     },
     hello = {

@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "You were seeking truth. That's no crime.", next = "BACK", reply = "It's no crime, no, but it's a door, and I walked through it gladly. Be careful which doors you open, {g:kinsman|kinswoman}.", fx = { align = { light = 1 } } },
         { text = "You betrayed your own people. Own it.", next = "BACK", reply = "I own it every night, with the wind in the rocks for company. You needn't remind me, but I don't blame you for trying.", fx = { align = { light = -1 } } },
-        { text = "Something else, Theldurin.", next = "BACK" },
+        { text = "I have another question for you, Theldurin.", next = "BACK" },
       },
     },
     hello = {

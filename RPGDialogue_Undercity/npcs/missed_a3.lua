@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do when you caught him?", next = "BACK", reply = "I told the Deathguard where he slept. They did the rest, and I didn't ask about it." },
-        { text = "Something else, Winslow.", next = "BACK" },
+        { text = "Let's speak of something else, Winslow.", next = "BACK" },
       },
     },
     ylife = {
@@ -868,7 +868,7 @@ P:NPC {
     },
     daggers = {
       lines = { { id = "da_default", text = "They are quicker, and they're final, and that's the fault in them for my line of work. A dead debtor pays nothing, even in this city, and my callers want their silver far more than they want a corpse." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "That's fair. Let's turn to something else.", next = "BACK" } },
     },
   },
   topics = {

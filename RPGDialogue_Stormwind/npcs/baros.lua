@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "They should, and I'll sleep easier for it. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
         { text = "Show me the old plans, Baros. I'll find those doors myself.", next = "BACK", reply = "You'll not find them in this office, and if you go poking under the Lamb, you'll be on your own when the floor gives.", fx = { align = { order = -1 } } },
-        { text = "Something else, Baros.", next = "BACK" },
+        { text = "I have another question for you, Baros.", next = "BACK" },
       },
     },
     xdruid = {
@@ -185,7 +185,7 @@ P:NPC {
         { text = "Allies who won't trade aren't much of allies.", next = "BACK",
           reply = "That's what the House of Nobles says, only louder and with worse grammar. I'll admit I've said it myself, after a long day.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Architect.", next = "BACK" },
+        { text = "Can we turn to something else, Architect?", next = "BACK" },
       },
     },
     bx_xnelf = {

@@ -69,7 +69,7 @@ P:NPC {
     boar_odd = {
       lines = { { id = "boar_odd_d", text = "No stranger than a moon or a stag, and Agamaggan bled for this world when the Legion first came. I did not come to judge the quilboar's faith, only to learn it, though I confess I did not expect to find it so twisted." } },
       choices = {
-        { text = "Fair. Something else.", next = "BACK" },
+        { text = "That's fair. Let me ask you something else.", next = "BACK" },
         { text = "I meant no insult to their spirit.", next = "BACK", reply = "I know. Few strangers mean it, and most still manage it." },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "moon_ne_d", text = "Ishnu-alah, {g:brother|sister}. The moon shines on these briars as it shines on Teldrassil, but here its light turns grey before it touches the ground, and I have prayed under it every night without feeling her answer." } },
       choices = {
         { text = "Elune hears, even when she's silent.", next = "BACK", reply = "You are kind to remind me. I will keep praying, and keep watching." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     found = {
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "Stormhide is a fine name.", next = "w7_name2" },
         { text = "Nyse is right. Let it name itself.", next = "w7_name3" },
-        { text = "Something else, Elu.", next = "BACK" },
+        { text = "Let's speak of something else, Elu.", next = "BACK" },
       },
     },
     w7_name2 = {
@@ -404,7 +404,7 @@ P:NPC {
       choices = {
         { text = "Who buys bootlaces out here?", next = "w7_stock2" },
         { text = "None of that sounds like it works.", next = "w7_stock3" },
-        { text = "Something else, Wizlo.", next = "BACK" },
+        { text = "I have another question for you, Wizlo.", next = "BACK" },
       },
     },
     w7_stock2 = {
@@ -581,7 +581,7 @@ P:NPC {
       choices = {
         { text = "What did the pages say?", next = "w7_left2" },
         { text = "Paper. That's all dwarves leave.", next = "w7_left3" },
-        { text = "Something else, Moktar.", next = "BACK" },
+        { text = "I have another question for you, Moktar.", next = "BACK" },
       },
     },
     w7_left2 = {
@@ -759,7 +759,7 @@ P:NPC {
       choices = {
         { text = "That's a kind thing to do.", next = "w7_first2" },
         { text = "Why remember a calf over chieftains?", next = "w7_first3" },
-        { text = "Something else, Montarr.", next = "BACK" },
+        { text = "I have another question for you, Montarr.", next = "BACK" },
       },
     },
     w7_first2 = {
@@ -930,7 +930,7 @@ P:NPC {
       choices = {
         { text = "Is he still in Mulgore?", next = "w7_teach2" },
         { text = "He sounds cruel.", next = "w7_teach3" },
-        { text = "Something else, Starn.", next = "BACK" },
+        { text = "I have another question for you, Starn.", next = "BACK" },
       },
     },
     w7_teach2 = {
@@ -1102,7 +1102,7 @@ P:NPC {
       choices = {
         { text = "Can you tell what I've forgotten?", next = "w7_buy2" },
         { text = "Clever trick, for a merchant.", next = "w7_buy3" },
-        { text = "Something else, Jawn.", next = "BACK" },
+        { text = "I have another question for you, Jawn.", next = "BACK" },
       },
     },
     w7_buy2 = {
@@ -1273,7 +1273,7 @@ P:NPC {
       choices = {
         { text = "Who was the dwarf?", next = "w7_guests2" },
         { text = "Motega's right. You'll go broke.", next = "w7_guests3" },
-        { text = "Something else, Laer.", next = "BACK" },
+        { text = "Let me take this another way, Laer.", next = "BACK" },
       },
     },
     w7_guests2 = {
@@ -1455,7 +1455,7 @@ P:NPC {
       choices = {
         { text = "Was he all right?", next = "w7_boom2" },
         { text = "Sounds like your fault, not his.", next = "w7_boom3" },
-        { text = "Something else, Synge.", next = "BACK" },
+        { text = "I have another question for you, Synge.", next = "BACK" },
       },
     },
     w7_boom2 = {
@@ -1635,7 +1635,7 @@ P:NPC {
       choices = {
         { text = "Isn't that a bit grim?", next = "w7_crash2" },
         { text = "Smart money.", next = "w7_crash3" },
-        { text = "Something else, Riznek.", next = "BACK" },
+        { text = "I have another question for you, Riznek.", next = "BACK" },
       },
     },
     w7_crash2 = {
@@ -1806,7 +1806,7 @@ P:NPC {
       choices = {
         { text = "So the desert is better for business?", next = "w7_shop2" },
         { text = "You'd be happier somewhere cool.", next = "w7_shop3" },
-        { text = "Something else, Brivelthwerp.", next = "BACK" },
+        { text = "I had something else on my mind, Brivelthwerp.", next = "BACK" },
       },
     },
     w7_shop2 = {

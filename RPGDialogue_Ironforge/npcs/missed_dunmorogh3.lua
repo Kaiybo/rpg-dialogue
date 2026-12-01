@@ -191,7 +191,7 @@ P:NPC {
       lines = { { id = "d0wc_default", text = "That they're no' raidin', which frightened me more than if they were. They watch the gates, they count the patrols, an' they send runners south, so somebody under Blackrock wants tae know how Ironforge guards its door." } },
       choices = {
         { text = "Then Tiza must hear of it.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "Something else, Narm.", next = "BACK" },
+        { text = "I'd like to talk about something else, Narm.", next = "BACK" },
       },
     },
     d0_wounds = {
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "d0tp_default", text = "Nobody an' everybody. Each family that lost somebody sends somethin', an' the ones who lost nobody send somethin' anyway, for luck, an' in nineteen years o' keepin' this table I've never once been short." } },
       choices = {
         { text = "Then I'll bring something next year.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Wagner.", next = "BACK" },
+        { text = "Can we turn to something else, Wagner?", next = "BACK" },
       },
     },
     d0_seats = {

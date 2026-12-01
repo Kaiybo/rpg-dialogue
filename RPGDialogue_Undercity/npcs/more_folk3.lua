@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll trust his judgement.", next = "BACK" },
-        { text = "Something else, Louis.", next = "BACK" },
+        { text = "Let's speak of something else, Louis.", next = "BACK" },
       },
     },
     d2_buyers = {
@@ -117,7 +117,7 @@ P:NPC {
       choices = {
         { text = "That's a rare kind of conscience.", next = "BACK", reply = "It's a late one. I'd have been a richer man with none.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Sentiment is bad for business.", next = "BACK", reply = "So Gordon tells me, weekly. He's doing better than I am." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     gordon = {
@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "gone3_1", text = "The oldest single stroke is a girl called Wren, who bought a short sword with her first wages and went to the Bulwark. That was two winters back. I've not put the second stroke through, and I've not given up either." } },
       choices = {
         { text = "She may yet walk in for a whetstone.", next = "BACK", reply = "That's what I tell the chalk." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     notch = {
@@ -215,7 +215,7 @@ P:NPC {
       },
       choices = {
         { text = "Grim work in Silverpine.", next = "BACK" },
-        { text = "Something else, Lauren.", next = "BACK" },
+        { text = "Let me take this another way, Lauren.", next = "BACK" },
       },
     },
     d2_worst = {
@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "And you've fitted properly ever since.", next = "BACK", reply = "Every one. I'd sooner be rude than be wrong again.", fx = { affinity = 1 } },
         { text = "No fit would have saved them from the Scourge.", next = "BACK", reply = "That's likely true. I'd still rather it hadn't been my seams." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     makers = {
@@ -313,7 +313,7 @@ P:NPC {
       lines = { { id = "gusset_1", text = "Then stand still, and mind your horns on the lamp. Four gussets, two at the ribs and two under the arms, and I'll double the lacing. It's the most leather I've used on one customer, and I shall quite enjoy the puzzle of it." } },
       choices = {
         { text = "Have you fitted many of the living Horde?", next = "gusset2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     gusset2 = {
@@ -448,7 +448,7 @@ P:NPC {
       lines = { { id = "polish2_1", text = "That's what I think, the first one, I mean. Mr. Ellingson says the second, and he's right too, I suppose. Only, when you've already died once, you need a reason to walk out and risk it again, and looking like a soldier is a reason." } },
       choices = {
         { text = "Then you're arming more than their bodies.", next = "BACK", reply = "I hadn't put it that way. I'll remember that.", fx = { affinity = 1 } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     walter = {
@@ -479,7 +479,7 @@ P:NPC {
       lines = { { id = "dent2_1", text = "And it held! That's the whole thing, isn't it. Some smith you never met made that plate properly, years ago, and so you're here talking to me. I think about that when I'm selling. Somebody's going to be standing up, later, because of this stall." } },
       choices = {
         { text = "They will. Sell it well.", next = "BACK", reply = "I shall. Thank you for telling me." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     orcplate = {
@@ -546,7 +546,7 @@ P:NPC {
       },
       choices = {
         { text = "He'll learn.", next = "BACK", reply = "He'll have to, or he'll be no use to anyone. Don't tell him I said he might." },
-        { text = "Something else, Walter.", next = "BACK" },
+        { text = "Can we turn to something else, Walter?", next = "BACK" },
       },
     },
     d2_vanbrunt = {
@@ -615,7 +615,7 @@ P:NPC {
       choices = {
         { text = "That your work was sound. The betrayal wasn't yours.", next = "BACK", reply = "Hmph. That's what the Weldon boy says. I didn't expect to hear it twice.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "That steel serves whoever wears it.", next = "BACK", reply = "Aye. It's the truth, and I've never liked it.", fx = { align = { light = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     boy = {
@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "work2_1", text = "One suit, done right, for one deathguard, the way I did for the guard. Measured standing and kneeling, the plates lapped so that nothing catches. I've the steel set by for it. I've not yet met the soldier I'd spend it on, and I'm in no hurry to choose." } },
       choices = {
         { text = "The right one will walk in.", next = "BACK", reply = "Hmph. They'd best walk in quietly. I'll hear it if they don't." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     rock = {
@@ -780,7 +780,7 @@ P:NPC {
       choices = {
         { text = "She's your lantern, then.", next = "BACK", reply = "She'd say she's my keeper. But yes.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "You could stand up to her once.", next = "BACK", reply = "I could. I'd rather have my nutmeg where she can find it." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     spice = {
@@ -811,7 +811,7 @@ P:NPC {
       choices = {
         { text = "It's gone flat. She's right.", next = "pepper2" },
         { text = "It's mild, but it's sound.", next = "pepper2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     pepper2 = {
@@ -945,7 +945,7 @@ P:NPC {
       lines = { { id = "read2_1", text = "This week, a great many crates of vials, and coarse thread, and salt. That's something being bottled, something being bagged, and something being preserved. I don't know more than that, and I've decided I'm happier not adding it up." } },
       choices = {
         { text = "You could tell the Deathstalkers what you see.", next = "read3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     read3 = {
@@ -976,7 +976,7 @@ P:NPC {
       lines = { { id = "bartlett_1", key = true, text = "Daniel Bartlett, yes, across the ring. We sell much the same. He's a gloomy soul and he's certain every crate will be the last. I buy from him when I'm short and he buys from me, and each of us is sure the other overcharges." } },
       choices = {
         { text = "Do you?", next = "BACK", reply = "Of course. So does he. It comes out even." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     dye = {
@@ -1110,7 +1110,7 @@ P:NPC {
       lines = { { id = "risen2_1", text = "Whether it hurts. Whether their family's alive. Whether they'll be like this for good. I say no, I don't know, and yes, in that order. I don't soften the last one. It's kinder to know it at my counter than to work it out alone." } },
       choices = {
         { text = "Do they thank you for the truth?", next = "risen3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     risen3 = {
@@ -1141,7 +1141,7 @@ P:NPC {
       lines = { { id = "drink_1", text = "For the weight of a cup in the hand, mostly, and to sit with a friend across it. Innkeeper Norman pours the proper stuff. I sell a rough ale and Tirisfal's own moonshine, and half my customers never finish the bottle, they only like to have opened one." } },
       choices = {
         { text = "A habit can be a comfort.", next = "BACK", reply = "That's all I sell, when you come down to it. Habits, by the loaf." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     candle = {
@@ -1288,7 +1288,7 @@ P:NPC {
       choices = {
         { text = "Caution has kept you whole.", next = "BACK", reply = "Whole's a strong word, in this city. It's kept me in one heap.", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "You can't live your whole life afraid of powder.", next = "BACK", reply = "I've managed two lives at it so far." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     buyers = {
@@ -1318,7 +1318,7 @@ P:NPC {
       lines = { { id = "jars2_1", text = "Because if it's truly what he said, opening it is the last thing I do. If it's not, I paid forty silver for air. As long as the lid's on, I've neither been robbed nor burned, and I find I can live with not knowing." } },
       choices = {
         { text = "That's one way to be at peace.", next = "BACK", reply = "It's the only one I've found that works." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     ankh = {
@@ -1412,7 +1412,7 @@ P:NPC {
       },
       choices = {
         { text = "Being right is cold comfort.", next = "BACK" },
-        { text = "Something else, Daniel.", next = "BACK" },
+        { text = "Let's speak of something else, Daniel.", next = "BACK" },
       },
     },
     d2_eng = {
@@ -1462,7 +1462,7 @@ P:NPC {
       choices = {
         { text = "You. Readiness is never wasted.", next = "BACK", reply = "Thank you. You're the first to say so, and I expect you'll be the last.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Her. Dread is no way to spend eternity.", next = "BACK", reply = "Perhaps not. But I've eternity's worth of thread, and she hasn't.", fx = { align = { order = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     stock = {
@@ -1491,7 +1491,7 @@ P:NPC {
       lines = { { id = "roads_1", text = "Bad, and worsening. The Bulwark holds, for now. The Scarlets are thick as flies north of Brill. The Silverpine road has those wolf-men on it, and the Tarren Mill carts go under guard or not at all." } },
       choices = {
         { text = "Yet the carts still come through.", next = "roads2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     roads2 = {
@@ -1625,7 +1625,7 @@ P:NPC {
       lines = { { id = "colours2_1", text = "I leave the strip in. Some of the companies are only one name now, or none. I've a page for a band called the Lanterns, six of them, who went into the Plaguelands in yellow and gold. Nobody's come for a spare in a year. I still think it was a lovely yellow." } },
       choices = {
         { text = "You keep them so they're not forgotten.", next = "colours3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     colours3 = {
@@ -1655,7 +1655,7 @@ P:NPC {
       lines = { { id = "drakul_1", text = "He's a dear, in a dusty sort of way. Very exact. He once sent a company back three times because the ninth signature was smudged. But he remembers every founding day, and I've caught him standing at the back when they first put the tabards on." } },
       choices = {
         { text = "He's softer than he looks.", next = "BACK", reply = "Don't tell him I told you. He thinks nobody's noticed." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     green = {
@@ -1791,7 +1791,7 @@ P:NPC {
       choices = {
         { text = "You saved who could be saved. That's command.", next = "BACK", reply = "That's what I told the lads who lived. It's good to hear it from outside.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "A soldier holds his ground.", next = "BACK", reply = "Aye. I've said the same to recruits. It was a different thing, standing on it.", fx = { align = { order = 1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     ring = {
@@ -1819,7 +1819,7 @@ P:NPC {
       lines = { { id = "lucian2_1", text = "So he tells me. I don't doubt it. Only, a soldier knows his enemy's face, and Lucian isn't always told whose throat it is. He comes by on feast days and we don't speak of work. I've a sword put aside for him, if he ever wants an honest trade." } },
       choices = {
         { text = "Keep it oiled. He may yet ask.", next = "BACK", reply = "Every week, recruit. Every week." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     war = {
@@ -1952,7 +1952,7 @@ P:NPC {
       lines = { { id = "history2_1", text = "I knew the houses. I fitted the fathers, and often the grandfathers. When a deathguard brings me a sabre out of some burned hall, I can generally tell him whose hand it was made for, and I confess that part is harder than I allow the customers to see." } },
       choices = {
         { text = "You're selling your old patrons' swords.", next = "history3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     history3 = {
@@ -1983,7 +1983,7 @@ P:NPC {
       lines = { { id = "fenner2_1", text = "It is entirely one. When the alarm sounded in the spring, Fenner was at the stair with a pike before I had found my gloves. I stood behind him. I should stand behind him again, and I should not at all mind which gloves." } },
       choices = {
         { text = "Then you rate him higher than his wares.", next = "BACK", reply = "Considerably. Pray do not tell him." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     gentry2 = {
@@ -2117,7 +2117,7 @@ P:NPC {
       lines = { { id = "strange2_1", text = "That's the sad part. We haven't any. We carry Lordaeron's swords, a dead kingdom's pattern, made for living arms. I've been sketching what ours ought to be. Lighter, since we don't tire, and hooked, for pulling down a thing that won't stay down." } },
       choices = {
         { text = "Has anyone forged your sketch?", next = "strange3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     strange3 = {
@@ -2152,7 +2152,7 @@ P:NPC {
       choices = {
         { text = "No. Fondness is rare here. Keep it.", next = "BACK", reply = "I shall. I'll tell her a customer ruled in my favour.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "She's right. Trinkets won't win the war.", next = "BACK", reply = "Hm. That's exactly her tone, too. I'll keep my axes, all the same.", fx = { align = { light = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     cord = {
@@ -2287,7 +2287,7 @@ P:NPC {
       choices = {
         { text = "That's sound soldier's reasoning.", next = "BACK", reply = "Tell the deathguard captains. I've told them till my jaw came loose.", fx = { affinity = 1 } },
         { text = "A fortnight's training makes a fortnight's soldier.", next = "BACK", reply = "And a fortnight's soldier with a musket still kills a ghoul. I'll take it." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     powder = {
@@ -2317,7 +2317,7 @@ P:NPC {
       lines = { { id = "bow_1", text = "Don't give it up! Carry both. A bow for when you want to be quiet, and a gun for when quiet's already failed and something large is running at you. There's a moment for each, and nobody ever regretted the second one being loud." } },
       choices = {
         { text = "Which would you trust at eighty paces?", next = "bow2" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     bow2 = {
@@ -2452,7 +2452,7 @@ P:NPC {
       choices = {
         { text = "He's lucky in you.", next = "BACK", reply = "He is. I've it written down somewhere, in case he ever asks.", fx = { affinity = 1 } },
         { text = "You should let the coal run out once.", next = "BACK", reply = "I should. But then there'd be no swords for the Bulwark, and it would be on my ledger." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     coal = {
@@ -2483,7 +2483,7 @@ P:NPC {
       lines = { { id = "burn_1", text = "I'd heard your smiths speak to the fire. I thought it was a story. James talks to his, mind, though only to swear at it. If there's a courtesy that makes coal burn hotter, I'd pay to learn it." } },
       choices = {
         { text = "Greet the flame, and never spit in it.", next = "BACK", reply = "That's cheap enough. I'll pass it to James, and see whether the swearing counts against us." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     wool2 = {
@@ -2618,7 +2618,7 @@ P:NPC {
       choices = {
         { text = "Older than the kingdom itself.", next = "BACK", reply = "Aye. Folk build on top of things. I've stopped being surprised at what's under.", fx = { affinity = 1 } },
         { text = "Old stone is only stone.", next = "BACK", reply = "So I tell the apprentices. Then I send them down in pairs." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     brom = {
@@ -2649,7 +2649,7 @@ P:NPC {
       lines = { { id = "leave_1", text = "Does it? I'd hoped so. I only say \"by your leave\" and tap the wall twice. It's what my gran did at the pit head, and she said it was for luck. Maybe it was the same thing all along, and we'd just forgotten who we were asking." } },
       choices = {
         { text = "The old ways remember more than we do.", next = "BACK", reply = "They do. I'll keep tapping." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     ore = {
@@ -2782,7 +2782,7 @@ P:NPC {
       choices = {
         { text = "I'd have liked to hear the cattle ring.", next = "BACK", reply = "You'd have gone home with a cow you didn't want. Everyone did.", fx = { affinity = 1 } },
         { text = "The dead don't need theatre.", next = "BACK", reply = "The dead need it more than anybody, friend. What else have we got?" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     lots = {
@@ -2813,7 +2813,7 @@ P:NPC {
       lines = { { id = "pelts_1", text = "The leatherworkers, on the first day of the week, when Arthur Moore sends his list round. List heavy hides on a Sunday night and you'll have three of them bidding by Monday noon. Never sell to the first offer. The first offer is only somebody testing whether you're tired." } },
       choices = {
         { text = "Sunday night. I'll remember.", next = "BACK", reply = "Do. And start low. A low start draws a crowd." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     seven2 = {
@@ -2946,7 +2946,7 @@ P:NPC {
       choices = {
         { text = "A bell of your own. I respect that.", next = "BACK", reply = "Thank you. It rings in six minutes.", fx = { affinity = 1 } },
         { text = "You could try slowing down.", next = "BACK", reply = "I tried it for a week once. I counted ceiling stones. Never again." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     price = {
@@ -2977,7 +2977,7 @@ P:NPC {
       lines = { { id = "stacks_1", text = "Because a crafter needs twenty, or forty, or sixty, and can do the sum in their head. List seventeen and they have to think, and a buyer who has to think moves on to the next line. Make it easy to buy, and it gets bought." } },
       choices = {
         { text = "Easy to buy. Understood.", next = "BACK", reply = "Good. That took under a minute. You're improving." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     price3 = {
@@ -3111,7 +3111,7 @@ P:NPC {
       choices = {
         { text = "Harmless gossip keeps a town together.", next = "BACK", reply = "That's just what I say! It's the mortar, dear.", fx = { affinity = 1 } },
         { text = "Gossip has a way of turning harmful.", next = "BACK", reply = "I know. That's why I only hint. Mostly." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     hint = {
@@ -3141,7 +3141,7 @@ P:NPC {
       lines = { { id = "sea2_1", text = "To own something that came from under a sun, I think. It sits in a crypt somewhere, I expect, with a candle by it. One of them brings it out on feast days and taps it, very badly. I've heard him. It's the nicest sound in the quarter." } },
       choices = {
         { text = "Then the drum found a good home.", next = "BACK", reply = "I think so too. I do like it when a lot lands well." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     regulars = {
@@ -3275,7 +3275,7 @@ P:NPC {
       choices = {
         { text = "Yes. Equal terms are where justice begins.", next = "BACK", reply = "Then you understand why I will not bend them, for anyone.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Fees aren't justice. Mercy matters more.", next = "BACK", reply = "Mercy is a magistrate's luxury. I was only ever the bailiff.", fx = { align = { order = -1 } } },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     fail = {
@@ -3304,7 +3304,7 @@ P:NPC {
       lines = { { id = "fingers_1", text = "I would recover the goods. If the fingers are closed around them at the time, that is the thief's decision and not mine. I have never yet needed a second visit to the same hand." } },
       choices = {
         { text = "Then I'll keep mine to myself.", next = "BACK", reply = "That is the correct conclusion, and you reached it quickly. I note it in your favour." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     fail2 = {
@@ -3437,7 +3437,7 @@ P:NPC {
       choices = {
         { text = "You're kinder than you let on.", next = "BACK", reply = "Keep your voice down. I've a reputation.", fx = { affinity = 1 } },
         { text = "A sigh is a poor welcome.", next = "BACK", reply = "It's an honest one. They'll get worse from the market." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     worst = {
@@ -3467,7 +3467,7 @@ P:NPC {
       lines = { { id = "orc_1", text = "I could weep for joy, if I'd still the means. An orc comes up, says \"sell this,\" puts down the deposit, and leaves. It's like a cool cloth on the forehead." } },
       choices = {
         { text = "Then sell this, Rhyker.", next = "BACK", reply = "Ha. Deposit first. There, you see? Lovely." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     bank = {
@@ -3600,7 +3600,7 @@ P:NPC {
       choices = {
         { text = "It's being heard. That's what it was for.", next = "BACK", reply = "Yes. Yes, that's the right way to think of it. Thank you.", fx = { affinity = 1 } },
         { text = "You should never fall for the stock.", next = "BACK", reply = "I know. I do it weekly. It's why I took the job." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     own = {
@@ -3631,7 +3631,7 @@ P:NPC {
       lines = { { id = "wand_1", text = "The hum! Oak hums low and steady, and anything fancier sings higher. And lesser magic has a little flutter in it, like a moth. I've held ten thousand wands. Thaddeus Webb tests me with a blindfold on feast days, and I've only missed twice." } },
       choices = {
         { text = "That's a remarkable ear.", next = "BACK", reply = "It's a greedy one. It wants to hear all of them." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     buyers = {
@@ -3763,7 +3763,7 @@ P:NPC {
       lines = { { id = "book2_1", text = "Linen cloth doubled the week the Scourge pushed at the Bulwark, because of the bandages. Iron tripled when the Warchief sent to arm Tarren Mill. And there was a month when nobody listed herbs from the Plaguelands at all, and I knew before the criers did that the gatherers weren't coming back." } },
       choices = {
         { text = "You saw the losses in the prices.", next = "book3" },
-        { text = "Another matter.", next = "BACK" },
+        { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
     book3 = {
@@ -3794,7 +3794,7 @@ P:NPC {
       lines = { { id = "mage_1", text = "Runecloth is dearer here than in Orgrimmar, most weeks, by a fifth. Peacebloom's the other way about. A mage with a portal and a full pack could do very nicely, carrying each to where it's wanted. It's honest. You'd only be selling the walk." } },
       choices = {
         { text = "I'll think on it. A portal's cheap enough.", next = "BACK", reply = "Check my book before you go. I'll tell you which way the gap runs today." },
-        { text = "Another matter.", next = "BACK" },
+        { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
     weather2 = {

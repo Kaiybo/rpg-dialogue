@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "Because the Thunderbrews think they own beer, that's why. Every caravan out o' Ironforge carries their name on the casks, an' every traveller in Kharanos drinks at their distillery, an' nobody ever stops at Brewnall to see what real brewin' tastes like." } },
       choices = {
         { text = "Has it always been this bad?", next = "feud_old" },
-        { text = "Something else, Marleth.", next = "BACK" },
+        { text = "I have another question for you, Marleth.", next = "BACK" },
       },
     },
     feud_old = {
@@ -415,6 +415,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away. Brewin's mostly waitin', an' waitin's better with company." },
       },
       choices = {
+        { text = "How do you get on with the Thunderbrews?", next = "rj_thunder" },
         { text = "What is the perfect stout?", next = "perfect" },
         { text = "Why shimmerweed?", next = "weed" },
         { text = "Stealing from the Frostmane? Isn't that dangerous?", next = "steal" },
@@ -424,6 +425,54 @@ P:NPC {
         { text = "Where does a Kharanos brewer get his barley?", next = "d0_barley" },
         { text = "Kharanos seems a hard town for a brewer.", next = "d0_town" },
         { text = "Good luck with the stout.", next = "END" },
+      },
+    },
+    rj_thunder = {
+      lines = {
+        { id = "rjt_default", narr = "He puffs out his cheeks and glares down the road toward the distillery.", text = "Oh, splendidly, so long as nobody mentions the Thunderbrew Lager. They've the biggest still in Dun Morogh an' a name that sells itself. I've a kettle, a hunch, an' a recipe that's almost there. Almost." },
+      },
+      choices = {
+        { text = "Is it a friendly rivalry?", next = "rj_th_friendly" },
+        { text = "What makes your brew different?", next = "rj_th_diff" },
+        { text = "Stick to the old recipes. They're old because they work.", next = "rj_th_old", fx = { align = { order = 1 } } },
+        { text = "Experiment! The perfect stout won't brew itself.", next = "rj_th_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    rj_th_friendly = {
+      lines = {
+        { id = "rjtf_default", text = "Friendly enough. Every winter we each bring a cask to the Thunderbrew common room, an' the whole of Kharanos votes. They've won eleven years runnin'. This year, mark me, it's mine." },
+      },
+      choices = {
+        { text = "I'll vote for yours.", next = "BACK", reply = "Ha! A bribe, then. Here, have a taste. No, wait, not that one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rj_th_diff = {
+      lines = {
+        { id = "rjtd_default", text = "Heart, mostly. The Thunderbrews brew for coin. I brew because my grandmother brewed, an' her grandfather before her, an' not one of 'em ever made the perfect stout. I mean to be the first." },
+      },
+      choices = {
+        { text = "That's a fine reason.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    rj_th_old = {
+      lines = {
+        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "That's what my da said, an' his stout was fine. Just fine. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    rj_th_new = {
+      lines = {
+        { id = "rjtn_default", text = "Now ye're talkin' like a true Barleybrew! Shimmerweed, troll spices, a dash o' something I won't name. Some of it's poison, some of it's glory, an' the only way to find out is to brew it." },
+      },
+      choices = {
+        { text = "Here's to glory.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     d0_barley = {
@@ -438,7 +487,7 @@ P:NPC {
       lines = { { id = "d0br_default", text = "Worse every month. Mountaineer Kadrell keeps the far end safe at Thelsamar, but between the South Gate an' Kharanos there's only the odd patrol, an' my last wagon came in wi' a trogg's tooth stuck in the axle." } },
       choices = {
         { text = "I'll keep an eye out for your wagons.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "Let's speak of something else, Rejold.", next = "BACK" },
       },
     },
     d0_town = {
@@ -465,7 +514,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "Dark as a mine shaft, smooth as a polished anvil, an' with a taste at the back that ye can't quite name, so ye have to keep drinkin' to work it out. My da said it couldn't be done, an' I mean to prove him wrong over his grave with a mug in my hand." } },
       choices = {
         { text = "Your father didn't believe in you?", next = "father" },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "I'd like to talk about something else, Rejold.", next = "BACK" },
       },
     },
     father = {
@@ -516,7 +565,7 @@ P:NPC {
       choices = {
         { text = "An oath's an oath. Brew until you win.", next = "BACK", reply = "That's what I tell myself every mornin', an' then I taste yesterday's batch an' tell myself again. Thank ye, friend, I needed hearin' it from somebody else.", fx = { align = { honor = 1 } } },
         { text = "Your father's oath shouldn't cost you your life's joy.", next = "BACK", reply = "Joy? Brewin' is the joy, friend, it's the losin' I could do without. Still, there's sense in that, an' my wife would kiss ye for sayin' it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Rejold.", next = "BACK" },
+        { text = "Let me ask you about something else, Rejold.", next = "BACK" },
       },
     },
   },
@@ -622,7 +671,7 @@ P:NPC {
       choices = {
         { text = "I'll help with the cure, then, not just the killing.", next = "BACK", reply = "Oh, wonderful! Every helper raises our odds by at least four percent, and I've done the sums.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're past saving. Mercy is a quick blade.", next = "BACK", reply = "I hope you're wrong. I'll keep working as if you are, if that's all right with you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ozzie.", next = "BACK" },
+        { text = "Can we turn to something else, Ozzie?", next = "BACK" },
       },
     },
     hello = {

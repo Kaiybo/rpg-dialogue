@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Barak Kodobane at the Forgotten Pools, Verog the Dervish at the Stagnant Oasis, and Hezrul Bloodmark over all of them from the Lushwater. Each one's a strand in the same rope, so cut enough strands and the rope snaps." } },
       choices = {
         { text = "Which one first?", next = "first" },
-        { text = "Something else, Regthar.", next = "BACK" },
+        { text = "Let me ask you about something else, Regthar.", next = "BACK" },
       },
     },
     first = {
@@ -165,7 +165,7 @@ P:NPC {
     },
     lantigah = {
       lines = { { id = "la_default", text = "He's a peon with sharp eyes and a sharper tongue, and he keeps my camp. He walks the perimeter at night and complains about the pigs, and I've never once had a centaur reach my door, so he can complain all he likes." } },
-      choices = { { text = "Something else, Regthar.", next = "BACK" } },
+      choices = { { text = "Let me ask you about something else, Regthar.", next = "BACK" } },
     },
     fighting = {
       lines = { { id = "fi_default", text = "Get close and stay close, because a centaur at range is a centaur with a spear in your gut. They're strong in the charge and clumsy when they have to turn, so make them turn." } },

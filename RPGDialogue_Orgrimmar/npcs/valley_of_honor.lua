@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "Two camps at either end of a narrow valley, and a banner in each one. You steal theirs, you carry it home, and you keep yours from being stolen while you do it, which sounds simple until a night elf comes out of the shadows behind you." } },
       choices = {
         { text = "Who carries the banner?", next = "gulch_carrier" },
-        { text = "Something else, Brakgul.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brakgul.", next = "BACK" },
       },
     },
     gulch_carrier = {
@@ -102,7 +102,7 @@ P:NPC {
         { text = "They murder woodcutters. They deserve what they get.", next = "eo_hate", fx = { align = { honor = -1 }, opinion = { night_elves = "hate" } } },
         { text = "The forest is theirs. We shouldn't be in Ashenvale.", next = "eo_wrong", fx = { affinity = -1, opinion = { ashenvale = "wrong" } } },
         { text = "My people called them friends once. I mourn that.", next = "eo_tauren", when = { race = "Tauren" }, fx = { opinion = { night_elves = "mixed" } } },
-        { text = "Something else, Brakgul.", next = "BACK" },
+        { text = "Can we turn to something else, Brakgul?", next = "BACK" },
       },
     },
     eo_respect = {
@@ -132,7 +132,7 @@ P:NPC {
     },
     outriders = {
       lines = { { id = "ou_default", text = "Wolf riders and woodcutters from the old Warsong clan, the ones who stayed loyal to Grom Hellscream's memory. They work the logging camps in Ashenvale and they fight like their chieftain did, which is to say without stopping." } },
-      choices = { { text = "Something else, Brakgul.", next = "BACK", fx = { learn = { "warsong" } } } },
+      choices = { { text = "Let's speak of something else, Brakgul.", next = "BACK", fx = { learn = { "warsong" } } } },
     },
     tauren = {
       big = true,
@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "Do you still ride her?", next = "w2mywolf2" },
         { text = "So she teaches as well as you do.", next = "w2mywolf2" },
-        { text = "Something else, Kildar.", next = "BACK" },
+        { text = "Let me ask you about something else, Kildar.", next = "BACK" },
       },
     },
     w2mywolf2 = {
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "kd_ogunaro2_l", text = "By temper first and size second, because a big wolf that won't listen is just a big problem. He sends me the pups when they're ready, and I find out which ones will carry a rider and which ones will carry a grudge." } },
       choices = {
         { text = "And the ones with a grudge?", next = "BACK", reply = "They go to the hunters, who don't mind a wolf with opinions. Everyone gets the wolf they deserve, in the end.", fx = { affinity = 1 } },
-        { text = "Something else, Kildar.", next = "BACK" },
+        { text = "Let's speak of something else, Kildar.", next = "BACK" },
       },
     },
     kd_hard = {
@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "wo_default", text = "Because we always have, back on Draenor where the Frostwolves raised them from pups. A wolf isn't a horse; he chooses you as much as you choose him, and he'll bite whoever comes for you without being told." } },
       choices = {
         { text = "What happened to the wolves after the war?", next = "wolves_camps" },
-        { text = "Something else, Kildar.", next = "BACK" },
+        { text = "Let me take this another way, Kildar.", next = "BACK" },
       },
     },
     wolves_camps = {
@@ -301,7 +301,7 @@ P:NPC {
         { id = "bu_default", text = "Ogunaro sells them over at the kennels, but only to orcs, and to anyone else the city counts as a true friend. A troll or a tauren will have to earn Orgrimmar's trust first, and that's not a thing gold can buy." },
         { id = "bu_exalted", when = { reputation = { faction = "Orgrimmar", min = "exalted" } }, text = "Ogunaro will sell you one, since the whole city knows your name by now. Not many who aren't orcs get that far, so be proud of it." },
       },
-      choices = { { text = "Something else, Kildar.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Kildar?", next = "BACK" } },
     },
     forsaken = {
       big = true,
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "gr_default", text = "He takes the loud ones and I take the quiet ones, though somehow they all end up loud by the end. He thinks I'm too gentle, and I think he's going to lose his voice one of these days." } },
       choices = {
         { text = "Have the two of you ever sparred?", next = "grezz_spar" },
-        { text = "Something else, Sorek.", next = "BACK" },
+        { text = "Let's speak of something else, Sorek.", next = "BACK" },
       },
     },
     grezz_spar = {
@@ -438,7 +438,7 @@ P:NPC {
       },
       choices = {
         { text = "Why Ruga? I thought the tauren kept to Mulgore.", next = "w_ruga", when = { minLevel = 18 } },
-        { text = "Something else, Sorek.", next = "BACK" },
+        { text = "Let me ask you about something else, Sorek.", next = "BACK" },
       },
     },
     w_ruga = {
@@ -473,7 +473,7 @@ P:NPC {
     },
     frostwolf_home = {
       lines = { { id = "fh_default", fx = { learn = { "alterac" } }, text = "He went back to Alterac, to Drek'Thar and the clan, because he said the mountains needed him more than a city of stone. I hear the Frostwolves are fighting dwarves for their valley now, and I'd wager he's standing very still in the snow, waiting for his moment." } },
-      choices = { { text = "Something else, Sorek.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Sorek.", next = "BACK" } },
     },
     watch = {
       lines = {
@@ -587,7 +587,7 @@ P:NPC {
     },
     best = {
       lines = { { id = "be_default", text = "The one you know best, and the fools who pick the one that looks best die holding it. Hanashi will tell you it's the staff, and I'll tell you it's the axe, and we're both a little bit wrong." } },
-      choices = { { text = "Something else, Sayoc.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Sayoc.", next = "BACK" } },
     },
     show = {
       lines = { { id = "sh_default", text = "A sword a merchant tried to sell me, with three rubies in the hilt and an edge you couldn't cut bread with. I'd sooner face a centaur with a fence post than with a weapon somebody made to be looked at." } },
@@ -1007,7 +1007,7 @@ P:NPC {
     },
     where_cousin = {
       lines = { { id = "wc_default", text = "From the testing, which is different, because he tests them so you don't have to, and that's a service worth paying for. Anyway, that model's discontinued now, and the replacement's a much better product." } },
-      choices = { { text = "Something else, Kaja.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
+      choices = { { text = "Can we turn to something else, Kaja?", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
     orcs = {
       lines = { { id = "or_default", text = "They like axes, and they like hitting things up close, which is very honorable and very bad for my business. But the trolls love a good rifle, the Forsaken love anything that kills from far away, and the hunters buy everything I've got." } },

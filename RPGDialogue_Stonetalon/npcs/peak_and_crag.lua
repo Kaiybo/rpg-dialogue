@@ -158,7 +158,7 @@ P:NPC {
       lines = { { id = "kp2_default", text = "He said that goblins are like a fire in summer grass, quick and loud, and gone long before the roots notice. Then he asked me for water. I think he's right about the roots, but I'm not a root, and I'd like them gone sooner." } },
       choices = {
         { text = "I'm a druid. I'll speak with the Keeper myself.", next = "BACK", reply = "Then bring water, and clear your afternoon. Maybe your week.", when = { class = "DRUID" } },
-        { text = "Something else, Chylina.", next = "BACK" },
+        { text = "I had something else on my mind, Chylina.", next = "BACK" },
       },
     },
   },
@@ -302,7 +302,7 @@ P:NPC {
       lines = { { id = "by2_default", text = "Takes them apart, so he says, to learn how to stop them. Mostly he comes back singed and delighted. Kaela Shadowspear keeps him in check, and buys his robes for him when he forgets, which is more often than not." } },
       choices = {
         { text = "Then Kaela must be a patient woman.", next = "buyers3" },
-        { text = "Something else, Illyanie.", next = "BACK" },
+        { text = "I'd like to talk about something else, Illyanie.", next = "BACK" },
       },
     },
     buyers3 = {
@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "dn2_default", text = "Because the priestesses like to look like priestesses, and I like to be paid. I line it with my mountain wool, and then it's pretty and useful both, which is the only kind of thing I want my name on." } },
       choices = {
         { text = "I'm a priest. Pretty and useful suits me.", next = "BACK", reply = "Then you'll be my favourite customer today. Let me see your hems.", when = { class = "PRIEST" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
   },

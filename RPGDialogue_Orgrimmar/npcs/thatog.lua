@@ -85,7 +85,7 @@ P:NPC {
       choices = {
         { text = "Who are his friends?", next = "migi_friends" },
         { text = "Is he a good boy?", next = "migi_good" },
-        { text = "Something else, Thatog.", next = "BACK" },
+        { text = "Let me ask you about something else, Thatog.", next = "BACK" },
       },
     },
     migi_friends = {

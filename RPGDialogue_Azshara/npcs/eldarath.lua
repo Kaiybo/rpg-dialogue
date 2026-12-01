@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Then I'll strike only what must be struck.", next = "BACK", reply = "That is the wise way, and the coursers will thank you for it. Not everything here is an enemy.", fx = { align = { light = 1 } } },
         { text = "In a fight, I won't stop to ask which ones deserve it.", next = "BACK", reply = "Ogtinc understands, but Ogtinc hopes you will look before you swing. Some of them were beautiful once.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ogtinc.", next = "BACK" },
+        { text = "Let me take this another way, Ogtinc.", next = "BACK" },
       },
     },
     tauren_og = {
@@ -512,7 +512,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go with friends and a plan. Bravery isn't foolishness.", next = "BACK", reply = "There's a warrior who'll come back, and I'm glad of it. Bring the friends by the shop after, and we'll see about those scales.", fx = { align = { order = 1 } } },
         { text = "I'll take my chances alone. Glory doesn't share well.", next = "BACK", reply = "Then I'll write your name now and save myself the trouble. Glory doesn't skin dragons, friend.", fx = { align = { order = -1 } } },
-        { text = "Something else, Peter.", next = "BACK" },
+        { text = "Let me ask you about something else, Peter.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -591,7 +591,7 @@ P:NPC {
       choices = {
         { text = "I'll bring the scales. Leave my name off.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "If I die, I die. Write me in.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "Something else, Peter.", next = "BACK" },
+        { text = "Can we turn to something else, Peter?", next = "BACK" },
       },
     },
     hello = {
@@ -729,7 +729,7 @@ P:NPC {
       choices = {
         { text = "I'll get it back because it's right, not for your coin.", next = "BACK", reply = "Not for coin? Partner, you're a terrible {g:businessman|businesswoman}, and I love you for it. I'll owe you one, which is a very rare thing.", fx = { align = { honor = 1 } } },
         { text = "I'll get it back, but the price just went up.", next = "BACK", reply = "Of course it did, of course it did, everybody's a businessman when Kim'jael's in trouble. Fine, fine, name your price.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Kim'jael.", next = "BACK" },
+        { text = "Let me take this another way, Kim'jael.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -978,7 +978,7 @@ P:NPC {
       choices = {
         { text = "I'll stand at the barricade with your crew until the naga break.", next = "BACK", reply = "Then the Light bless you, and we'll stand together. My crew could use a steady arm at the barricade.", fx = { align = { honor = 1 } } },
         { text = "I'll pick them off from the cliffs. Your crew can hold the line.", next = "BACK", reply = "That'll do nicely, and my lookouts will be glad of it. Every naga down before the surf is one less at the barricade.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     warrior_bl = {
@@ -1180,7 +1180,7 @@ P:NPC {
       choices = {
         { text = "I'll guard whoever takes the rubbings and keep to the job.", next = "BACK", reply = "That's a proper job well done, an' Tymor will be glad o' it. Keep the scholar breathin' an' I'll fly ye both home.", fx = { align = { order = 1 } } },
         { text = "I'll go in swinging and take the rubbings myself after.", next = "BACK", reply = "Ha! That's the dwarven way, an' I'll not argue. Just don't smudge the charcoal, ye great lump.", fx = { align = { order = -1 } } },
-        { text = "Something else, Xiggs.", next = "BACK" },
+        { text = "I'd like to talk about something else, Xiggs.", next = "BACK" },
       },
     },
     xhuntcl = {

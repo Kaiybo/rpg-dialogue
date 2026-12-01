@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Then perhaps you should find better suppliers.", next = "BACK", reply = "Perhaps I should, and perhaps you'll keep that remark between the two of us. Is that a deal? Lovely.", fx = { align = { honor = 1 } } },
         { text = "I could keep my blade away from your suppliers, for a price.", next = "BACK", reply = "Now you're talking like a proper Undercity shopkeeper. I'll think on it, and you'll forget we spoke, won't you?", fx = { align = { honor = -1 } } },
-        { text = "Something else, Andron.", next = "BACK" },
+        { text = "I had something else on my mind, Andron.", next = "BACK" },
       },
     },
 

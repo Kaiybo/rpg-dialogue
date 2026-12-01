@@ -44,7 +44,7 @@ P:NPC {
     },
     th_scry2 = {
       lines = { { id = "ths2_default", text = "Twice, and the second time he wrote a rude word across it in shadow, which told me a great deal more about him than he intended. A man who can't resist answering is a man who can be read." } },
-      choices = { { text = "Something else, Theocritus.", next = "BACK", fx = { learn = { "morganth" } } } },
+      choices = { { text = "I have another question for you, Theocritus.", next = "BACK", fx = { learn = { "morganth" } } } },
     },
     th_turn = {
       big = true,
@@ -52,7 +52,7 @@ P:NPC {
       choices = {
         { text = "Then patience is the cure, and I'll learn it.", next = "BACK", reply = "It is the only cure I know of, and it tastes dreadful, so take it daily.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Sanctum drove him to it by holding back.", next = "BACK", reply = "So he said, I'm sure, and so would you, if you went the same way. Don't.", fx = { align = { order = -1 } } },
-        { text = "Something else, Theocritus.", next = "BACK" },
+        { text = "Let's speak of something else, Theocritus.", next = "BACK" },
       },
     },
     th_teach = {
@@ -63,14 +63,14 @@ P:NPC {
       choices = {
         { text = "Then tell me about the gnoll pendants.", next = "study", when = { questDone = TODO_QUEST("Morganth") } },
         { text = "I'll hold you to that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Theocritus.", next = "BACK" },
+        { text = "I'd like to talk about something else, Theocritus.", next = "BACK" },
       },
     },
     th_gnome = {
       lines = { { id = "thg_default", text = "Your people knew a great deal about precision and very little about restraint, and between my servants and your Academy's old texts I've learned more from gnomes than from half of Dalaran. Don't repeat that downstairs, or they'll want a raise." } },
       choices = {
         { text = "My lips are sealed, Theocritus.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Theocritus.", next = "BACK" },
+        { text = "Let me ask you about something else, Theocritus.", next = "BACK" },
       },
     },
     op_kirintor = {
@@ -163,7 +163,7 @@ P:NPC {
       choices = {
         { text = "Then he must be stopped before anyone else pays.", next = "BACK", reply = "Precisely, and that is why I watch. Go to Redridge, and do be thorough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let Redridge deal with him. Stormwind's walls will hold.", next = "BACK", reply = "Walls held against the orcs too, until they didn't. Do try to think beyond the gate.", fx = { align = { light = -1 } } },
-        { text = "Something else, Theocritus.", next = "BACK" },
+        { text = "Let me ask you about something else, Theocritus.", next = "BACK" },
       },
     },
     hello = {

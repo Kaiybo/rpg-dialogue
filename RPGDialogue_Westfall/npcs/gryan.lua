@@ -60,19 +60,19 @@ P:NPC {
     },
     op_bolvar_1 = {
       lines = { { id = "op_bolvar_r1", text = "I've told myself the same on bad nights, and it helps a little. If you see him again, tell him the hill still holds, and that we'd hold better with fifty spears." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Commander.", next = "BACK" } },
     },
     op_bolvar_2 = {
       lines = { { id = "op_bolvar_r2", text = "Careful, now; I said that once in Stormwind and they've not asked me back since. You're not wrong, mind, and that's the part that stings." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Commander.", next = "BACK" } },
     },
     op_bolvar_3 = {
       lines = { { id = "op_bolvar_r3", text = "No, and I can't either, and that's why I've a captain and a scout and a hill full of farmers. I'll give him that much, and grudge him the rest." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Commander.", next = "BACK" } },
     },
     op_bolvar_4 = {
       lines = { { id = "op_bolvar_r4", text = "Then I'll trust your judgement, since it's the Order's judgement too. Light keep him honest in that chair, because it's a heavier one than any armour." } },
-      choices = { { text = "Something else, Commander.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Commander.", next = "BACK" } },
     },
     xcl_stocks = {
       big = true,
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "And the House of Nobles let it happen?", next = "hu_famine2" },
-        { text = "Something else, Stoutmantle.", next = "BACK" },
+        { text = "I have another question for you, Stoutmantle.", next = "BACK" },
       },
     },
     hu_famine2 = {
@@ -165,7 +165,7 @@ P:NPC {
           text = "To my mind it means you don't get long, so you'd best spend it on someone else. My farmers have nothing, and still they stand watch on this hill for neighbours who've already fled, and if that isn't what we're for, I don't know what is." },
       },
       choices = {
-        { text = "Something else, Stoutmantle.", next = "BACK" },
+        { text = "Let me take this another way, Stoutmantle.", next = "BACK" },
         { text = "I'll be on my way.", next = "END" },
       },
     },
@@ -223,6 +223,7 @@ P:NPC {
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away; I'm up until the watch changes anyway." },
       },
       choices = {
+        { text = "Where did those harvest golems come from?", next = "gy_golems" },
         { text = "Your fields are sick, Stoutmantle. The soil itself is starving.", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Westfall looks like it's been left to rot.", next = "westfall" },
         { text = "Why doesn't Stormwind help?", next = "stormwind" },
@@ -251,6 +252,54 @@ P:NPC {
       },
     },
 
+    gy_golems = {
+      lines = {
+        { id = "gyg_default", narr = "He looks out over the dead fields, where a rusted figure creaks along a furrow in the distance.", text = "Goblin work, bought with Defias coin. They were made to bring in a harvest without farmhands. Now the Brotherhood sets them loose to guard the fields they stole, and they cut down anyone who walks a row without leave." },
+      },
+      choices = {
+        { text = "Can they be stopped?", next = "gy_go_stop" },
+        { text = "Why would goblins sell to the Defias?", next = "gy_go_goblins" },
+        { text = "Smash every one. Machines have no place on a farm.", next = "gy_go_smash", fx = { align = { order = 1 } } },
+        { text = "Take them back and put them to honest work.", next = "gy_go_reclaim", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gy_go_stop = {
+      lines = {
+        { id = "gygs_default", text = "With a hammer and a good arm, aye. They're strong but stupid, and the Defias don't maintain them well. Bring me their gears and springs and I'll see they don't get rebuilt. The militia's paying for every one." },
+      },
+      choices = {
+        { text = "I'll bring you what I can.", next = "BACK", reply = "Good. Every golem down is one less row the Brotherhood can claim.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gy_go_goblins = {
+      lines = {
+        { id = "gygg_default", text = "Goblins would sell a shovel to the man digging their own grave, if the coin was good. The Venture Company doesn't ask what a golem is for. It asks how many you want and whether you'll pay in gold or in gems." },
+      },
+      choices = {
+        { text = "That sounds like goblins.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gy_go_smash = {
+      lines = {
+        { id = "gygsm_default", narr = "He nods grimly.", text = "My grandfather farmed this land with an ox and a plough, and nobody starved. These clanking things put honest men out of work before they ever turned on us. I'll not weep for a single one." },
+      },
+      choices = {
+        { text = "Then let's smash them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gy_go_reclaim = {
+      lines = {
+        { id = "gygr_default", text = "There's a thought. A golem that brings in the harvest for widows instead of guarding it for thieves. If you can find a tinker who'll unbreak what the Defias did to them, I'll find the fields." },
+      },
+      choices = {
+        { text = "I'll keep an eye out.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     westfall = {
       lines = {
         { id = "w_default", key = true,
@@ -373,7 +422,7 @@ P:NPC {
     },
     wiley = {
       lines = { { id = "wi_default", text = "I saved his neck once, and he's never forgiven me for it. Some men can't bear to owe a debt, even a kind one." } },
-      choices = { { text = "Ha. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     watchers_truth = {
       lines = {
@@ -514,7 +563,7 @@ P:NPC {
     },
     noble_defend = {
       lines = { { id = "nd_default", text = "Some of my farmers still send the city a tithe. I'll believe in the ones who remember us when something comes back down that road." } },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "That's fair. Let's turn to something else.", next = "BACK" } },
     },
 
     solomon = {
@@ -672,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever meet Lord Uther?", next = "gr_uther" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
     gr_uther = {
@@ -735,7 +784,7 @@ P:NPC {
       },
       choices = {
         { text = "And the scout who never sleeps?", next = "gr_galiaan" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Commander.", next = "BACK" },
       },
     },
     gr_galiaan = {
@@ -841,7 +890,7 @@ P:NPC {
         { id = "gxl3_default", text = "Then I was wrong, and I'll say so in front of the whole hill, and it'll cost me. That's the price of mercy out here, and I'd sooner pay it now and then than become the sort of man who never has to." },
       },
       choices = {
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I had something else on my mind, Commander.", next = "BACK" },
       },
     },
 

@@ -829,7 +829,7 @@ P:NPC {
         { text = "Why mark a target before shooting?", next = "hp_mark" },
         { text = "How do I hide from what's tracking me?", next = "hp_feign", when = { minLevel = 20 } },
         { text = "Where does the trail end, for the best of us?", next = "hp_end", when = { minLevel = 50 } },
-        { text = "Something else, Einris.", next = "hello" },
+        { text = "I had something else on my mind, Einris.", next = "hello" },
       },
     },
     hp_mark = {
@@ -1019,7 +1019,7 @@ P:NPC {
         { text = "Quiver or ammo pouch?", next = "hp_quiver" },
         { text = "What's the Aspect of the Hawk worth?", next = "hp_hawk" },
         { text = "What should a great shot carry at the end?", next = "hp_end", when = { minLevel = 50 } },
-        { text = "Something else, Ulfir.", next = "hello" },
+        { text = "Let me take this another way, Ulfir.", next = "hello" },
       },
     },
     hp_quiver = {
@@ -1219,7 +1219,7 @@ P:NPC {
         { text = "Tell me about playing dead.", next = "hp_feign", when = { minLevel = 20 } },
         { text = "When should I give up leather for mail?", next = "hp_mail", when = { minLevel = 30 } },
         { text = "How do I keep my beast alive?", next = "hp_mend" },
-        { text = "Something else, Thorfin.", next = "hello" },
+        { text = "I had something else on my mind, Thorfin.", next = "hello" },
       },
     },
     hp_trap = {
@@ -2308,7 +2308,7 @@ P:NPC {
       },
       choices = {
         { text = "Good answer for the would-be bandit.", next = "BACK", fx = { learn = { "defias" } } },
-        { text = "Something else, Rebecca.", next = "BACK" },
+        { text = "Let me take this another way, Rebecca.", next = "BACK" },
       },
     },
     d6_best = {

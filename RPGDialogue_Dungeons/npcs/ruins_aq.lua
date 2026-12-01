@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's finish it.", next = "BACK" },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I'd like to talk about something else, General.", next = "BACK" },
       },
     },
     w8_keep = {
@@ -80,7 +80,7 @@ P:NPC {
         { text = "That's a heavy reason to carry.", next = "w8_keep2" },
         { text = "Do they ever want to give up?", next = "w8_keep2" },
         { text = "I'm a Sentinel's kin. We'll fight beside you.", next = "w8_keep2", when = { race = "NightElf" } },
-        { text = "Something else, General.", next = "BACK" },
+        { text = "I have another question for you, General.", next = "BACK" },
       },
     },
     w8_keep2 = {

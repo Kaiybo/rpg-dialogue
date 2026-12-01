@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "It will. Justice was done, and that helps.", next = "BACK", reply = "I hope you're right. My brother deserved justice, and now he has it, even if he isn't here to see it.", fx = { align = { order = 1 } } },
         { text = "It doesn't have to. Grieve as long as you need.", next = "BACK", reply = "Thank you for saying that. Everyone else tells me I should be happy now, but you're the first who understands.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lakota.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lakota.", next = "BACK" },
       },
     },
     hello = {
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Because he wanted me, and because the Grimtotem think they can take whatever they want from the other tribes. He keeps telling me I'll learn to love him, as though that were the kind of thing anyone learns." } },
       choices = {
         { text = "Has he hurt you?", next = "hurt" },
-        { text = "Something else, Lakota.", next = "BACK" },
+        { text = "Let me take this another way, Lakota.", next = "BACK" },
       },
     },
     hurt = {

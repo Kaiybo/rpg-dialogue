@@ -51,7 +51,7 @@ P:NPC {
       choices = {
         { text = "Family keeps us rooted, as the tribes keep the tauren.", next = "BACK", reply = "That is so, and a tauren knows it in his bones. A tree with deep roots bends in the storm and does not break, and so does a family.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I walk my own road, kin or not.", next = "BACK", reply = "Then walk it well, and walk it with your eyes open. Even a lone bull on the plains is grateful when the herd is near.", fx = { align = { order = -1 } } },
-        { text = "Something else, High Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, High Chieftain?", next = "BACK" },
       },
     },
     op_sylvanas = {
@@ -73,7 +73,7 @@ P:NPC {
         { id = "op_sylvanas_r1", text = "You've a generous heart, and so have I, though I'll keep my eyes open for the both of us." },
       },
       choices = {
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, Chieftain?", next = "BACK" },
       },
     },
     op_sylvanas_r2 = {
@@ -81,7 +81,7 @@ P:NPC {
         { id = "op_sylvanas_r2", text = "Hard words, and I hear them more often than I'd like. Still, I won't turn away a whole people for what I fear in their queen." },
       },
       choices = {
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me ask you about something else, Chieftain.", next = "BACK" },
       },
     },
     op_sylvanas_r3 = {
@@ -89,7 +89,7 @@ P:NPC {
         { id = "op_sylvanas_r3", text = "Useful is how most alliances begin, young one, though I pray it isn't how this one ends." },
       },
       choices = {
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I had something else on my mind, Chieftain.", next = "BACK" },
       },
     },
     op_sylvanas_r4 = {
@@ -97,7 +97,7 @@ P:NPC {
         { id = "op_sylvanas_r4", text = "Then serve her well, and serve the Horde beside her, and you'll have a friend in Mulgore whichever way the wind blows." },
       },
       choices = {
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me ask you about something else, Chieftain.", next = "BACK" },
       },
     },
     op_sylvanas_r5 = {
@@ -105,7 +105,7 @@ P:NPC {
         { id = "op_sylvanas_r5", text = "So do I, calf, every night at the fire on the High Rise." },
       },
       choices = {
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I had something else on my mind, Chieftain.", next = "BACK" },
       },
     },
     xpt_cairne = {
@@ -115,7 +115,7 @@ P:NPC {
         { text = "They deserve a place among us. I'd trust mine with my life.", next = "BACK", reply = "Then they are fortunate in you, and so is the Horde. Bring them to my fire one evening; I would hear their stories myself.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead belong in the earth, Chieftain, not in the Horde.", next = "BACK", reply = "Many of my own elders would agree, and I do not scorn them for it. But the earth did not take them back, and until it does, someone must give them ground to stand on.", fx = { align = { light = -1 } } },
         { text = "Your elders must still oppose them.", next = "xpt_cairne2" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, Chieftain?", next = "BACK" },
       },
     },
     xpt_cairne2 = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "Humility and thanks. I'll remember both on every hunt.", next = "BACK", reply = "Then the herds will thank you, and so will I. The plainstriders near Bloodhoof Village have grown too many this year, if you are looking for a hunt.", fx = { align = { light = 1 } } },
         { text = "The hunt teaches strength, Chieftain, nothing more.", next = "BACK", reply = "Strength is part of it, and the beasts teach that lesson hard. But a strong hunter who forgets gratitude soon finds the plains have nothing left to give him.", fx = { align = { light = -1 } } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me take this another way, Chieftain.", next = "BACK" },
       },
     },
     xrogue = {
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "How did Thrall come into it?", next = "walk_thrall" },
         { text = "It must have cost you dearly, Chieftain.", next = "walk2" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Chieftain.", next = "BACK" },
       },
     },
     walk_thrall = {
@@ -235,7 +235,7 @@ P:NPC {
       choices = {
         { text = "We sang because you told us Mulgore was waiting.", next = "BACK", fx = { affinity = 2 } },
         { text = "I still dream of the dust some nights.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let's speak of something else, Chieftain.", next = "BACK" },
       },
     },
     o_narache = {
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "on2_default", text = "Then she walks the plains with An'she's light on her back, and every plainstrider you take with thanks is a word sent after her. The tauren do not believe our dead go far, young one, so speak to her when you hunt, and she'll hear you." } },
       choices = {
         { text = "I will, Chieftain. Thank you.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, Chieftain?", next = "BACK" },
       },
     },
     o_runner = {
@@ -309,7 +309,7 @@ P:NPC {
       choices = {
         { text = "Do the other elders share your caution?", next = "op_sylvanas" },
         { text = "An open hand and open eyes. I'll remember that.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me take this another way, Chieftain.", next = "BACK" },
       },
     },
     ld_voljin = {
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "ldh_default", text = "Hamuul is the oldest friend I have left on this Bluff, and the bravest, because he went to the night elves and asked to learn their ways when some of our own elders called it shameful. Malfurion Stormrage said yes, which surprised us all, and now there are young druids on Elder Rise again." } },
       choices = {
         { text = "Why would the elders call it shameful?", next = "ld_hamuul2" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Chieftain.", next = "BACK" },
       },
     },
     ld_hamuul2 = {
@@ -338,7 +338,7 @@ P:NPC {
       choices = {
         { text = "My people mean the tauren no harm, Chieftain.", next = "ld_alliance2", when = { faction = "Alliance" } },
         { text = "The Horde should drive the dwarves out.", next = "ld_alliance2", when = { faction = "Horde" } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "I have another question for you, Chieftain.", next = "BACK" },
       },
     },
     ld_alliance2 = {
@@ -366,7 +366,7 @@ P:NPC {
         { text = "The centaur will never leave you be.", next = "bd_centaur" },
         { text = "Do some tauren want to reclaim the old lands?", next = "bd_lands" },
         { text = "And what weighs on you yourself, Chieftain?", next = "bd_age" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me ask you about something else, Chieftain.", next = "BACK" },
       },
     },
     bd_grimtotem = {
@@ -416,7 +416,7 @@ P:NPC {
       lines = { { id = "bdc_default", text = "Not while either of us lives, I think, because the centaur have hated the tauren longer than our oldest songs reach back. The Kolkar still ride the Barrens, the Galak raid the Needles, and the Magram and Gelkis fight each other in Desolace when they are not fighting us, and not one of them has ever asked for peace." } },
       choices = {
         { text = "I'd guess you've offered them peace before.", next = "bd_centaur2" },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let me take this another way, Chieftain.", next = "BACK" },
       },
     },
     bd_centaur2 = {
@@ -435,7 +435,7 @@ P:NPC {
       choices = {
         { text = "You chose rightly, Chieftain. The Horde stood with you.", next = "BACK", fx = { affinity = 1 } },
         { text = "Then go hunt. The council can argue without you.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, Chieftain?", next = "BACK" },
       },
     },
     bd_lands = {
@@ -453,7 +453,7 @@ P:NPC {
       lines = { { id = "bdl2_default", text = "The high mesas of Thousand Needles, where the Grimtotem already camp, and the Stonetalon peaks, where the night elves and the goblins quarrel over the trees, and the green hills of Feralas, where our people are few. Each of those lands has someone living on it now, and that is the part of the argument Magatha never speaks aloud." } },
       choices = {
         { text = "So the argument is about blood, not land.", next = "BACK", fx = { trait = { skeptical = 1 } } },
-        { text = "Something else, Chieftain.", next = "BACK" },
+        { text = "Let's speak of something else, Chieftain.", next = "BACK" },
       },
     },
     hu_cairne = {
@@ -468,7 +468,7 @@ P:NPC {
       choices = {
         { text = "Which face do you see more often now?", next = "hu_cairne_2" },
         { text = "And Northwatch Hold, in the Barrens?", next = "hu_cairne_2" },
-        { text = "Something else, High Chieftain.", next = "BACK" },
+        { text = "Let's speak of something else, High Chieftain.", next = "BACK" },
       },
     },
     hu_cairne_2 = {
@@ -487,7 +487,7 @@ P:NPC {
         { text = "I was human once. Their kindness didn't save me from them.", next = "BACK", when = { race = "Scourge" },
           reply = "No, and I won't tell you it should have. Keep your grief, young one, but don't let it choose your enemies for you; the Lich King would like that very much.",
           fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else, High Chieftain.", next = "BACK" },
+        { text = "Can we turn to something else, High Chieftain?", next = "BACK" },
       },
     },
     hello = {
@@ -909,7 +909,7 @@ P:NPC {
         { id = "op_night_elves_r1", text = "Generous to me, at least, and I've tried to pass it on. I'm glad you've seen that side of them." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me take this another way, Arch Druid.", next = "BACK" },
       },
     },
     op_night_elves_r2 = {
@@ -917,7 +917,7 @@ P:NPC {
         { id = "op_night_elves_r2", text = "Some of them do, and Fandral most of all, I'm sorry to say. But Malfurion said yes when he could have said no, so I can't speak of all of them that way." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me take this another way, Arch Druid.", next = "BACK" },
       },
     },
     op_night_elves_r3 = {
@@ -925,7 +925,7 @@ P:NPC {
         { id = "op_night_elves_r3", text = "Over a few trees, and over a few thousand, and over Cenarius's blood, spilled by the Warsong. There's grief on both sides of that forest, and I'd ask you not to add to it." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Can we turn to something else, Arch Druid?", next = "BACK" },
       },
     },
     op_night_elves_r4 = {
@@ -933,7 +933,7 @@ P:NPC {
         { id = "op_night_elves_r4", text = "That's a kinder thing than I've heard from most of your people. Take it home to Darnassus with you, if they'll hear it." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "I have another question for you, Arch Druid.", next = "BACK" },
       },
     },
     op_night_elves_r5 = {
@@ -941,7 +941,7 @@ P:NPC {
         { id = "op_night_elves_r5", text = "They did, and I hope you'll thank them for it some day in Moonglade, as I did." },
       },
       choices = {
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "I had something else on my mind, Arch Druid.", next = "BACK" },
       },
     },
     xpt_hamuul = {
@@ -950,7 +950,7 @@ P:NPC {
       choices = {
         { text = "Nature's knowledge belongs to everyone who would protect it.", next = "BACK", reply = "I believe so too, and I've spent my life trying to prove it. Tell your friend to carry that belief to Moonglade, and to carry it gently.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The elves are right to guard their secrets carefully.", next = "BACK", reply = "They have their reasons, older than any tree in Mulgore, and I respect them. But a secret kept too long becomes a wall, and walls keep out friends as well as enemies.", fx = { align = { order = 1 } } },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Can we turn to something else, Arch Druid?", next = "BACK" },
       },
     },
     xcl_wc = {
@@ -1049,7 +1049,7 @@ P:NPC {
       choices = {
         { text = "Is their hurry a bad thing?", next = "hu_hamuul_2" },
         { text = "The elves say humans cut the forests bare.", next = "hu_hamuul_2" },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let me ask you about something else, Arch Druid.", next = "BACK" },
       },
     },
     hu_hamuul_2 = {
@@ -1065,7 +1065,7 @@ P:NPC {
         { text = "A hasty people with axes and wizards needs watching.", next = "BACK",
           reply = "Watching, yes, as you'd watch a grass fire on the horizon, without hating the grass. The elves watched for ten thousand years, and I'm not sure it taught them kindness.",
           fx = { align = { order = 1 }, opinion = { humans = "dangerous" } } },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Can we turn to something else, Arch Druid?", next = "BACK" },
       },
     },
     hello = {
@@ -1252,7 +1252,7 @@ P:NPC {
         { text = "My people need no elven teachers. We have our own ways.", next = "BACK",
           reply = "You do, and they're strong ones, and the Earth Mother hears them too. I only meant that the door would be open if you ever wanted it.",
           fx = { align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "Something else, Arch Druid.", next = "BACK" },
+        { text = "Let's speak of something else, Arch Druid.", next = "BACK" },
       },
     },
     pupil = {
@@ -1743,7 +1743,7 @@ P:NPC {
     },
     d_tbear2 = {
       lines = { { id = "dr_tb2_default", text = "Magatha loudest of all, though she says it to wound Hamuul rather than to honor the old ways. A few of the Wildmane and the Ragetotem say it gently, over the fire, and those are the ones I listen to." } },
-      choices = { { text = "Something else, Turak.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Turak.", next = "BACK" } },
     },
     d_nodruid = {
       big = true,
@@ -1759,7 +1759,7 @@ P:NPC {
         { text = "Every people has its own path. This one's yours.", next = "BACK",
           reply = "That's a generous thing to say, and I'll take it as it's meant. Walk your own path well, friend, and the Earth Mother will see it.",
           fx = { affinity = 1, align = { order = 1 }, opinion = { druids = "balance" } } },
-        { text = "Something else, Turak.", next = "BACK" },
+        { text = "Let me take this another way, Turak.", next = "BACK" },
       },
     },
     ne_turak = {
@@ -1776,7 +1776,7 @@ P:NPC {
         { text = "The tauren needed no teachers. The Earth Mother taught us first.", next = "BACK",
           reply = "So I believe, in my quieter hours, and I said it once in Moonglade, which made me no friends there. Still, the bear's shape came to us through Malfurion's hand, and balance asks me to remember both halves of that.",
           fx = { align = { order = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Turak.", next = "BACK" },
+        { text = "I'd like to talk about something else, Turak.", next = "BACK" },
       },
     },
     ne_turak_hamuul = {
@@ -1790,7 +1790,7 @@ P:NPC {
         { text = "Let them sulk. The tauren don't need their blessing.", next = "BACK",
           reply = "We don't, and they know it, which may be the very thing they can't forgive. But I would ask you not to say it on Elder Rise, where Hamuul can hear; it would grieve him.",
           fx = { align = { light = -1 } } },
-        { text = "Something else, Turak.", next = "BACK" },
+        { text = "Let me take this another way, Turak.", next = "BACK" },
       },
     },
     ne_turak_ash = {
@@ -1801,7 +1801,7 @@ P:NPC {
         { text = "Then the Circle should answer for its Sentinels.", next = "BACK",
           reply = "The Circle and the Sentinels are not one thing, though from the wrong end of a bow they look it. I've carried that same complaint to Hamuul more than once, for whatever an old trainer's word is worth in Moonglade.",
           fx = { opinion = { night_elves = "distrust" } } },
-        { text = "Something else, Turak.", next = "BACK" },
+        { text = "Let me take this another way, Turak.", next = "BACK" },
       },
     },
     forms = {
@@ -1937,7 +1937,7 @@ P:NPC {
       choices = {
         { text = "Land should be shared among the tribes, Elder Crone.", next = "BACK", reply = "Shared, {g:he|she} says, as if the centaur ever shared anything with us. Sharing is for those who can afford it, child, and the tauren never could.", fx = { align = { light = 1 } } },
         { text = "The strong keep what they hold. That's the old way.", next = "BACK", reply = "It is, and the only way that ever kept the tauren alive. Cairne has forgotten it, but the Grimtotem never did.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "Can we turn to something else, Elder Crone?", next = "BACK" },
       },
     },
     op_cairne = {
@@ -2000,7 +2000,7 @@ P:NPC {
         { text = "Cairne was right, and the elders should follow him.", next = "BACK", reply = "Then you've learned your lessons well from the Bloodhoof, child. Follow him, then, and see where his handshakes lead.", fx = { align = { order = 1 } } },
         { text = "Perhaps the elders deserve a stronger voice than Cairne allows.", next = "BACK", reply = "Now you're starting to see what I see from up here. The elders have voices, child, and they're being drowned out by orc drums.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who would you rather see lead the tauren?", next = "xpt_magatha2" },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "Let's speak of something else, Elder Crone.", next = "BACK" },
       },
     },
     xpt_magatha2 = {
@@ -2107,7 +2107,7 @@ P:NPC {
       choices = {
         { text = "You blame the humans for the orcs, then?", next = "hu_magatha_2" },
         { text = "What is Theramore to the Grimtotem?", next = "hu_magatha_2" },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "I had something else on my mind, Elder Crone.", next = "BACK" },
       },
     },
     hu_magatha_2 = {
@@ -2126,7 +2126,7 @@ P:NPC {
         { text = "They'd burn me too. On that, at least, we agree.", next = "BACK", when = { race = "Scourge" },
           reply = "There, you see? Even the dead know better than Cairne. Mind you, child, I'm not sure the Grimtotem want you either, but we'll speak of that another day.",
           fx = { opinion = { humans = "hate" } } },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "Can we turn to something else, Elder Crone?", next = "BACK" },
       },
     },
     hello = {
@@ -2201,7 +2201,7 @@ P:NPC {
         { text = "The tauren were here first. Let the elves keep their island.", next = "BACK",
           reply = "Well said, and more sensibly than anything I hear from the High Rise. Their island is welcome to them, and the high places of the mountains are welcome to us.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "Let me take this another way, Elder Crone.", next = "BACK" },
       },
     },
     ne_magatha_admire = {
@@ -2211,7 +2211,7 @@ P:NPC {
       choices = {
         { text = "Then the Grimtotem and the elves aren't so different.", next = "BACK",
           reply = "Careful, child. Say that in the hills and my own people will throw you off a cliff, and I'm not certain I'd trouble myself to stop them." },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "I had something else on my mind, Elder Crone.", next = "BACK" },
       },
     },
     ne_magatha_land = {
@@ -2225,7 +2225,7 @@ P:NPC {
         { text = "Then take the peak from them, if you want it.", next = "BACK",
           reply = "Ha! Not today, and not with Cairne's braves watching the bridges. But you have a better sense of things than most of the young ones who climb up here to gawk.",
           fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "I have another question for you, Elder Crone.", next = "BACK" },
       },
     },
     dd_grimtotem = {
@@ -2236,7 +2236,7 @@ P:NPC {
       choices = {
         { text = "Then they're outlaws, and I'll keep hunting them.", next = "BACK", reply = "Hunt whomever you like, little hero. The mountains are wide and full of places to fall, and the Earth Mother keeps no ledger of who pushed whom.", fx = { align = { order = 1 } } },
         { text = "I don't care who sends them. I care who pays me.", next = "BACK", reply = "Now that is an honest answer, and a rare one up here. Keep it close, and one day we may find we have business together.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elder Crone.", next = "BACK" },
+        { text = "Can we turn to something else, Elder Crone?", next = "BACK" },
       },
     },
     shaman = {
@@ -2552,7 +2552,7 @@ P:NPC {
       choices = {
         { text = "Did he complain about the stew?", next = "hu_pala_2" },
         { text = "Why do you let them in at all?", next = "hu_pala_2" },
-        { text = "Something else, Pala.", next = "BACK" },
+        { text = "I had something else on my mind, Pala.", next = "BACK" },
       },
     },
     hu_pala_2 = {
@@ -2568,7 +2568,7 @@ P:NPC {
         { text = "A guest is a guest. Northwatch isn't his fault.", next = "BACK",
           reply = "That's what I told them, and they grumbled and went to bed. A traveller who's welcomed tells it in Theramore, and that does more good than a dozen spears.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { humans = "respect" } } },
-        { text = "Something else, Pala.", next = "BACK" },
+        { text = "Let me take this another way, Pala.", next = "BACK" },
       },
     },
     hello = {
@@ -2626,7 +2626,7 @@ P:NPC {
       choices = {
         { text = "Vengeance gave Auld peace. Sometimes it does.", next = "BACK", reply = "Maybe it did, and I won't argue with what I saw. I only hope it lasts longer than the bowl of stew did.", fx = { align = { light = -1 } } },
         { text = "That wasn't peace. It was only quiet.", next = "BACK", reply = "You may be right, and I've seen that kind of quiet before, in widows and old warriors. I'll keep an eye on the corner by the wind.", fx = { align = { light = 1 } } },
-        { text = "Something else, Pala.", next = "BACK" },
+        { text = "I have another question for you, Pala.", next = "BACK" },
       },
     },
     forsaken = {

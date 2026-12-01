@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Then we go in and burn the Council out.", next = "BACK", reply = "One day, with more than two friends and a paladin's courage. Not yet, and not alone, please.", fx = { align = { order = -1 } } },
         { text = "The Sentinels should take it, properly, with a plan.", next = "BACK", reply = "Talonbranch hasn't the numbers, and Darnassus sends no more. But I'll say it to them again, and say that you agreed.", fx = { align = { order = 1 } } },
-        { text = "Something else, Jessir.", next = "BACK" },
+        { text = "Let me ask you about something else, Jessir.", next = "BACK" },
       },
     },
     hello = {

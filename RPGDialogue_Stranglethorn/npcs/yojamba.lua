@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "hk_default", text = "A god of blood, worshipped by de Gurubashi when deir empire ruled dis jungle. He fed on deir sacrifices and grew fat on dem, and when he began to eat his own priests, de Gurubashi rose up and cast him out, and deir empire broke apart in de doing." } },
       choices = {
         { text = "And now his priests have brought him back.", next = "hakkar_back" },
-        { text = "Something else, Molthor.", next = "BACK" },
+        { text = "Let's speak of something else, Molthor.", next = "BACK" },
       },
     },
     hakkar_back = {
@@ -168,7 +168,7 @@ P:NPC {
       choices = {
         { text = "Were the trolls and the elves at war?", next = "kaldorei_war" },
         { text = "These days they speak of balance and nature.", next = "kaldorei_balance" },
-        { text = "Something else, Molthor.", next = "BACK" },
+        { text = "Can we turn to something else, Molthor?", next = "BACK" },
       },
     },
     kaldorei_war = {
@@ -197,7 +197,7 @@ P:NPC {
       choices = {
         { text = "Old enmities can wait. Hakkar threatens us all.", next = "BACK", reply = "Dat is de answer I hoped for, and not de one I expected. Fight well in Zul'Gurub, and de Zandalar will remember your name before your people's.", fx = { align = { honor = 1 } } },
         { text = "My ancestors were right to drive yours back.", next = "BACK", reply = "Den we understand each other, and dat is better dan pretending. Kill de priests all de same, elf, and we can argue about de old wars after.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Molthor.", next = "BACK" },
+        { text = "I have another question for you, Molthor.", next = "BACK" },
       },
     },
     darkspear = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "Who reads these reports?", next = "w8_rep2" },
         { text = "Write that I talk too much and kill well.", next = "w8_rep2" },
-        { text = "Something else, Exzhal.", next = "BACK" },
+        { text = "Let me ask you about something else, Exzhal.", next = "BACK" },
       },
     },
     w8_rep2 = {
@@ -279,7 +279,7 @@ P:NPC {
       choices = {
         { text = "You and Molthor don't agree much.", next = "d6_molthor2" },
         { text = "I am Darkspear. The Zandalar are my elders too.", next = "d6_molthor2", when = { race = "Troll" } },
-        { text = "Something else, Exzhal.", next = "BACK" },
+        { text = "Let me ask you about something else, Exzhal.", next = "BACK" },
       },
     },
     d6_molthor2 = {
@@ -297,7 +297,7 @@ P:NPC {
       choices = {
         { text = "Which of them is the worst?", next = "d6_priests2" },
         { text = "Five priests and a god. That's a war.", next = "d6_priests2" },
-        { text = "Something else, Exzhal.", next = "BACK" },
+        { text = "Let me take this another way, Exzhal.", next = "BACK" },
       },
     },
     d6_priests2 = {
@@ -456,7 +456,7 @@ P:NPC {
       choices = {
         { text = "Is it safe for an outsider to drink?", next = "d6_elix2" },
         { text = "It sounds like alchemy with a prayer on top.", next = "d6_elix2" },
-        { text = "Something else, Vinchaxa.", next = "BACK" },
+        { text = "Let me ask you about something else, Vinchaxa.", next = "BACK" },
       },
     },
     d6_elix2 = {
@@ -472,7 +472,7 @@ P:NPC {
       choices = {
         { text = "And the Darkspear?", next = "d6_fall2" },
         { text = "My people were driven out in that breaking.", next = "d6_fall2", when = { race = "Troll" } },
-        { text = "Something else, Vinchaxa.", next = "BACK" },
+        { text = "I have another question for you, Vinchaxa.", next = "BACK" },
       },
     },
     d6_fall2 = {
@@ -575,14 +575,14 @@ P:NPC {
 
   impression = {
     first = "He deals only with warriors, and I had better be one.",
-    third = "{name} met Jin'rokh the Breaker on Yojamba Isle, envoy of Mugamba, the Fist of Rastakhan, who arms warriors and paladins for Zul'Gurub.",
+    third = "{name} met Jin'rokh the Breaker on Yojamba Isle, a Zandalari warrior who arms warriors and paladins for Zul'Gurub.",
   },
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, warrior, and you smell of battle. Good. Jin'rokh does not waste words on many, but he will waste a few on you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Did you kill anything since I last saw you, or did you only talk? Speak, and be brief." },
     { id = "dp_rep_zt_h", when = { rep = { faction = "Zandalar Tribe", min = "Honored" } }, text = "De Zandalar honour you, and so Jin'rokh honour you. Come, see what I forge." },
-    { id = "g_default", text = "I am Jin'rokh de Breaker, envoy of Mugamba, de Fist of Rastakhan. My dealings are with warriors and paladins, so tell me which you are." },
+    { id = "g_default", text = "I am Jin'rokh de Breaker, warrior of de Zandalar. My dealings are with warriors and paladins, so tell me which you are." },
     { id = "g_back", when = { metBefore = true }, text = "You again, mon. Did you kill anything since I last saw you, or only talk?" },
   },
 
@@ -601,7 +601,7 @@ P:NPC {
         { text = "You burn their bones? That's grim.", next = "w8_forge2" },
         { text = "Then the enemy forges your armor for you.", next = "w8_forge2" },
         { text = "A paladin wonders if such steel is cursed.", next = "w8_forge2", when = { class = "PALADIN" } },
-        { text = "Something else, Jin'rokh.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jin'rokh.", next = "BACK" },
       },
     },
     w8_forge2 = {
@@ -627,7 +627,7 @@ P:NPC {
       choices = {
         { text = "What should a warrior fear most in there?", next = "d6_fought2" },
         { text = "I've fought Bloodscalp and Skullsplitter already.", next = "d6_fought2", when = { class = "WARRIOR" } },
-        { text = "Something else, Jin'rokh.", next = "BACK" },
+        { text = "Let me ask you about something else, Jin'rokh.", next = "BACK" },
       },
     },
     d6_fought2 = {
@@ -653,7 +653,7 @@ P:NPC {
         { text = "What makes a warrior worthy in your eyes?", next = "d6_only2" },
         { text = "So everyone fights for the Zandalar in their own way.", next = "d6_only2" },
         { text = "Who are Falthir and Maywiki?", next = "d6_only3" },
-        { text = "Something else, Jin'rokh.", next = "BACK" },
+        { text = "Let me take this another way, Jin'rokh.", next = "BACK" },
       },
     },
     d6_only2 = {
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "What are the Paragons of Power?", next = "paragons" },
-        { text = "Who is Mugamba?", next = "mugamba" },
+        { text = "What is this Mugamba your armor is named for?", next = "mugamba" },
         { text = "What is a dire troll?", next = "dire" },
         { text = "What armor does the tribe make for my kind?", next = "armor", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Have you fought inside Zul'Gurub yourself?", next = "d6_fought" },
@@ -710,7 +710,7 @@ P:NPC {
     },
 
     mugamba = {
-      lines = { { id = "mu_default", text = "De Fist of Rastakhan, de greatest warrior of de Zandalar, and my master. He would have come himself, but de king keeps his fist close, and so he sent me, which he says is like sending a smaller fist." } },
+      lines = { { id = "mu_default", text = "Mount Mugamba, de great mountain of Zandalar, where our warriors climb to prove dey are worthy. De armor I give carries its name, so whoever wears it carries a little of dat mountain on dem. Wear it like you earned it." } },
       choices = {
         { text = "Is that a compliment?", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },

@@ -49,7 +49,7 @@ P:NPC {
       choices = {
         { text = "Do the humans here treat you badly?", next = "hu_shizzle_2" },
         { text = "Why would they think it's a bomb?", next = "hu_shizzle_2" },
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "I have another question for you, Shizzle.", next = "BACK" },
       },
     },
     hu_shizzle_2 = {
@@ -65,7 +65,7 @@ P:NPC {
         { text = "Humans use goblins and forget them. Bill them first, Shizzle.", next = "BACK",
           reply = "Bill first, build later! Pal, I should've had that tattooed on my wrench years ago. You're a natural.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "distrust" } } },
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "I had something else on my mind, Shizzle.", next = "BACK" },
       },
     },
     hu_shizzle_x = {
@@ -79,7 +79,7 @@ P:NPC {
         { text = "I don't want your parts, Shizzle. I want to see it fly.", tag = "Persuade", next = "hu_shizzle_soft",
           check = { pass = { any = { { disposition = { min = 50 } }, { trait = "curious" } } } },
           fail = { next = "hu_shizzle_fail", fx = { affinity = -1 } } },
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "Let me ask you about something else, Shizzle.", next = "BACK" },
       },
     },
     hu_shizzle_soft = {
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "Let me take this another way, Shizzle.", next = "BACK" },
       },
     },
     hu_shizzle_fail = {
@@ -98,7 +98,7 @@ P:NPC {
           text = "That's what the scientist said too, right before he asked for my spare rotor. I'll think about it, pal, from a safe distance." },
       },
       choices = {
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "I had something else on my mind, Shizzle.", next = "BACK" },
         { text = "I'll be going.", next = "END" },
       },
     },
@@ -150,7 +150,7 @@ P:NPC {
       choices = {
         { text = "Then stop flying where they hunt.", next = "BACK", reply = "Stop flying? That's like tellin' a goblin to stop counting, pal, it's never gonna happen. I'll fly higher, though, and faster, and maybe with a bigger gun on it.", fx = { align = { order = 1 } } },
         { text = "Bolt a cannon on the flyer and let them come.", next = "BACK", reply = "Now you're talkin' my language! A rocket on each wing, a little extra weight, a lot of extra boom; I'll draw up the plans tonight.", fx = { align = { order = -1 } } },
-        { text = "Something else, Shizzle.", next = "BACK" },
+        { text = "I'd like to talk about something else, Shizzle.", next = "BACK" },
       },
     },
     stranded = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "I hunt them for the leather. It's good business.", next = "BACK", reply = "Now there's a sensible customer! You and me are gonna get along fine, as long as you remember my cut.", fx = { align = { honor = -1 } } },
         { text = "I hunt them to keep the Refuge safe, not for coin.", next = "BACK", reply = "Sure, sure, very noble, and the leather's just a lucky accident. If you ever change your mind about the accident, come see me.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Quixxil.", next = "BACK" },
+        { text = "Let me take this another way, Quixxil.", next = "BACK" },
       },
     },
     fixer = {
@@ -403,7 +403,7 @@ P:NPC {
       lines = { { id = "wd2_default", text = "Listen, listen, the Expedition eats because of me, the rope holds because of me, and the eggheads get their crystals because I know a fella. If somebody wants to tell him, go ahead, and then you go find rope in a crater full of raptors." } },
       choices = {
         { text = "I'm a rogue. I can see why you two get along.", next = "BACK", reply = "Ha! Takes one to know one, pal. Don't go pickin' my pockets, I already picked 'em myself.", when = { class = "ROGUE" } },
-        { text = "Something else, Quixxil.", next = "BACK" },
+        { text = "I had something else on my mind, Quixxil.", next = "BACK" },
       },
     },
   },
@@ -548,7 +548,7 @@ P:NPC {
       lines = { { id = "kd2_default", text = "Somethin' from the flyin' lizards, the pterrordaxes, last I heard, or maybe it was crystals. It changes. The point is, friend, if that thing ever gets off the ground, everybody who ever lent him a bolt is gonna be in the history books, and I lent him a whole sword." } },
       choices = {
         { text = "Then let's hope it flies. Something else.", next = "kid3" },
-        { text = "Something else, Gibbert.", next = "BACK" },
+        { text = "Let me ask you about something else, Gibbert.", next = "BACK" },
       },
     },
     kid3 = {

@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Has Ironforge asked Stormwind for soldiers?", next = "hu_view2" },
         { text = "You sound like you're still waiting for them.", next = "hu_view2" },
-        { text = "Something else, Mountaineer.", next = "BACK" },
+        { text = "I have another question for you, Mountaineer.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I'll find your spy and bring him in alive.", next = "BACK", reply = "Alive, aye, so the King's questioners can have him. Good dwarf.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Spies don't deserve a trial. I'll deal with him.", next = "BACK", reply = "Careful, kin. A dead spy tells us nothin', an' Ironforge wants tae know who sent him.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "Let me ask you about something else, Kadrell.", next = "BACK" },
       },
     },
     opn_orcs = {
@@ -130,7 +130,7 @@ P:NPC {
         { id = "opn_orcs_r_default", text = "The loch it is, then. It's a safer subject, unless ye're a fish." },
       },
       choices = {
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "I have another question for you, Kadrell.", next = "BACK" },
       },
     },
     opn_orcs_r_hate = {
@@ -138,7 +138,7 @@ P:NPC {
         { id = "opn_orcs_r_hate", text = "Ha! I'll tell him a {class} agreed wi' him, an' he'll be insufferable at supper for a week. There's catapults on the bottom o' this loch that'd agree wi' ye too." },
       },
       choices = {
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "Let's speak of something else, Kadrell.", next = "BACK" },
       },
     },
     opn_orcs_r_pity = {
@@ -146,7 +146,7 @@ P:NPC {
         { id = "opn_orcs_r_pity", text = "Mam'll be glad tae hear it, though I'll no' tell da. I've never met one, ye see, so I don't know what tae think, only what they think." },
       },
       choices = {
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "Let me take this another way, Kadrell.", next = "BACK" },
       },
     },
     opn_orcs_r_wary = {
@@ -154,7 +154,7 @@ P:NPC {
         { id = "opn_orcs_r_wary", text = "Aye, an' Kalimdor's a long way off, an' I'd like it tae stay that way. That's the sort o' answer my captain gives when he doesnae want tae argue." },
       },
       choices = {
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "Let me ask you about something else, Kadrell.", next = "BACK" },
       },
     },
     opn_orcs_r_respect = {
@@ -162,7 +162,7 @@ P:NPC {
         { id = "opn_orcs_r_respect", text = "Have ye now? Ye'll have tae tell me about it some time, quietly, an' no' anywhere near the Stoutlager." },
       },
       choices = {
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kadrell.", next = "BACK" },
       },
     },
     xdsham = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = {
         { text = "Watch all you like, Kadrell. My secrets are no danger to Loch Modan.", next = "BACK", reply = "Good, then ye'll no' mind me standin' about. I'll be quiet about it, mostly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Spend your watch on the Dark Irons. Watching me will only unsettle you.", next = "BACK", reply = "Unsettle me, will it? Maybe, an' I'll be glad tae stop when the spy's in irons. Till then, I watch everyone.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kadrell.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -229,7 +229,7 @@ P:NPC {
       choices = {
         { text = "I'll look in on each of them, Kadrell.", next = "BACK", reply = "Bless ye for that, for they'll no' ask, an' they need it. Start wi' old Hilda by the well; she's been alone longest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Widows have family for that. I've a road to clear.", next = "BACK", reply = "Family, aye, if they've any left. The road's important, I'll grant, but it'll keep for an hour.", fx = { align = { light = -1 } } },
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "I have another question for you, Kadrell.", next = "BACK" },
       },
     },
     xapala = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = {
         { text = "Take him alive to Ironforge. Justice should be done properly.", next = "BACK", reply = "Properly, aye, an' I'll be glad tae hand him over. The lads will grumble, but they'll have their day when the King's judges hear it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the lads have him. He'd do worse to them.", next = "BACK", reply = "They'd thank ye for it, an' I'd look the other way, maybe. But Ironforge wants him, an' Ironforge gets him.", fx = { align = { order = -1 } } },
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "Let me take this another way, Kadrell.", next = "BACK" },
       },
     },
     xcl_ulda = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = {
         { text = "Then I'll come back in spring and kill them again.", next = "BACK", reply = "That's the spirit, an' I'll put ye on the board in chalk so it's easy tae change the date.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They're vermin, but I take no joy in the killing.", next = "BACK", reply = "No, nor do I, though I'd never say it in front o' the captain. It's work that wants doin', that's all.", fx = { align = { light = 1 } } },
-        { text = "Something else, Kadrell.", next = "BACK" },
+        { text = "I have another question for you, Kadrell.", next = "BACK" },
       },
     },
     hello = {
@@ -495,7 +495,7 @@ P:NPC {
         { text = "Then it's worth every risk. Dig on.", next = "BACK", reply = "Ha! That's the League spirit, an' Magni would knight ye for it. Mind ye, the troggs are a risk I'd happily do without.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Heirs or not, we're still dwarves. A tablet changes nothing.", next = "BACK", reply = "Hm, a practical sort, like my mother. Maybe so, but I'd still like tae know, an' so would ye, if ye're honest.", fx = { align = { order = 1 } } },
         { text = "What about Muradin? Does the League look for him too?", next = "dw_muradin" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me take this another way, Prospector.", next = "BACK" },
       },
     },
     dw_muradin = {
@@ -503,7 +503,7 @@ P:NPC {
         { id = "dw_muradin_default", text = "The King's brother went north tae Northrend wi' the human prince an' never came home, an' the word that came back says he died in the ice. Brann's off on his own wanderin's, an' Magni's been a sadder king since. We dig for the past partly so the King has some good news now an' then." },
       },
       choices = {
-        { text = "Something else, Ironband.", next = "BACK" },
+        { text = "I had something else on my mind, Ironband.", next = "BACK" },
       },
     },
     prej = {
@@ -545,7 +545,7 @@ P:NPC {
         { id = "opn_dig_r_default", text = "Aye, an' the League decides from a warm hall in Ironforge. Never mind me; I'm only tired." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     opn_dig_r_admire = {
@@ -553,7 +553,7 @@ P:NPC {
         { id = "opn_dig_r_admire", text = "That's what I tell myself at dawn, an' it's good tae hear it from someone else for a change. I'll keep diggin', then, an' keep a sword by the trowels." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I'd like to talk about something else, Prospector.", next = "BACK" },
       },
     },
     opn_dig_r_dangerous = {
@@ -561,7 +561,7 @@ P:NPC {
         { id = "opn_dig_r_dangerous", text = "Shut? We're the ones who opened it, so we're the ones who have tae stand in it. I hear ye, mind, an' I'll no' pretend I've an answer that'd satisfy ye." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let's speak of something else, Prospector.", next = "BACK" },
       },
     },
     opn_dig_r_useful = {
@@ -569,7 +569,7 @@ P:NPC {
         { id = "opn_dig_r_useful", text = "A garrison! I've asked for one twice, an' Captain Rugelfuss sends me his regrets an' a Mountaineer wi' a cold. Still, ye're right, an' I'll ask again." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     opn_dig_r_careless = {
@@ -577,7 +577,7 @@ P:NPC {
         { id = "opn_dig_r_careless", text = "Listen tae it, aye, an' if it says anythin' useful, ye'll come straight back an' tell me, for I've been listenin' for months an' all I hear is troggs." },
       },
       choices = {
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Can we turn to something else, Prospector?", next = "BACK" },
       },
     },
     xlock = {
@@ -588,7 +588,7 @@ P:NPC {
       choices = {
         { text = "Anything I find goes to the League, whatever it whispers.", next = "BACK", reply = "Good, that's the League's way, an' it's mine. Ye'll have yer name in the report for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What I find in the dark is mine. It listens to me.", next = "BACK", reply = "Then ye'll no' be diggin' in my site, friend. Anythin' that whispers goes tae Ironforge, an' that's flat.", fx = { align = { order = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -647,7 +647,7 @@ P:NPC {
       choices = {
         { text = "Then I'll say the rites over him properly.", next = "BACK", reply = "Would ye? Then Agmond can rest, an' so can I. Thank ye, from the bottom o' my heart.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "He's gone, Prospector. The dig is his memorial now.", next = "BACK", reply = "His memorial, aye, an' a fine one it'll be when we've finished. But he deserves the rites too, an' I'll see he gets them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Can we turn to something else, Prospector?", next = "BACK" },
       },
     },
     xapala = {
@@ -656,7 +656,7 @@ P:NPC {
       choices = {
         { text = "Then I'll guard the dig while you work.", next = "BACK", reply = "Then ye're the help I've been prayin' for. Stand guard, an' we'll find what's down there.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Pack up when it's dangerous. Courage is for soldiers.", next = "BACK", reply = "Courage is for everyone, friend, an' the League's got its share. We'll no' pack up while there's work tae do.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ironband.", next = "BACK" },
+        { text = "I have another question for you, Ironband.", next = "BACK" },
       },
     },
     xcl_ulda = {
@@ -959,7 +959,7 @@ P:NPC {
       choices = {
         { text = "That's an honest kind of grieving. I'll sing with them.", next = "BACK", reply = "Ye'd sing wi' them? Then ye're welcome at my bar any night, an' I'll pull up a stool for ye by the hearth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Ale doesn't heal grief, Hearthstove. It only hides it.", next = "BACK", reply = "It doesnae, aye, but it gets them through the night. I'll let the morning take care o' the rest.", fx = { align = { light = -1 } } },
-        { text = "Something else, Hearthstove.", next = "BACK" },
+        { text = "I had something else on my mind, Hearthstove.", next = "BACK" },
       },
     },
     xapala = {
@@ -968,7 +968,7 @@ P:NPC {
       choices = {
         { text = "Two rounds is too many. Stop it before it starts.", next = "BACK", reply = "Too many, aye, an' I've thought so too. But they need the first round, an' I need the coin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them settle it. A good brawl clears the air.", next = "BACK", reply = "It does, an' my chairs pay for it. Still, they're better friends after, so I let them.", fx = { align = { order = -1 } } },
-        { text = "Something else, Hearthstove.", next = "BACK" },
+        { text = "Let me ask you about something else, Hearthstove.", next = "BACK" },
       },
     },
     dd_hs_dam = {
@@ -978,7 +978,7 @@ P:NPC {
       choices = {
         { text = "The dam's safe. That's reward enough for me.", next = "BACK", reply = "Spoken like a Mountaineer, an' I'll tell Hinderweir ye said so. He'll go red tae the beard.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tell Hinderweir the next round should be mine to drink, not his.", next = "BACK", reply = "Ha! I'll tell him, an' I'll watch his face while I do it. That alone's worth the trouble.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Something else, Hearthstove.", next = "BACK" },
+        { text = "Let's speak of something else, Hearthstove.", next = "BACK" },
       },
     },
     hello = {
@@ -1076,7 +1076,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find out for myself.", next = "BACK", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Hearthstove.", next = "BACK" },
+        { text = "Let me take this another way, Hearthstove.", next = "BACK" },
       },
     },
     regulars = {
@@ -1164,7 +1164,7 @@ P:NPC {
       choices = {
         { text = "Juniper, of course. Anything else is heresy.", next = "BACK", reply = "Ha! A dwarf after my own heart, an' ye'll be welcome in my kitchen any day. Don't tell Hearthstove; he's a caraway man.", fx = { affinity = 1 } },
         { text = "Caraway. My mother would never touch juniper.", next = "BACK", reply = "Well, I'll no' speak ill o' yer mam, but I'll pray for her. Caraway, honestly." },
-        { text = "Something else, Vidra.", next = "BACK" },
+        { text = "Let me take this another way, Vidra.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1185,7 +1185,7 @@ P:NPC {
       choices = {
         { text = "I'll fetch the makings for the town, Vidra.", next = "BACK", reply = "Bless ye, love, the whole town will thank ye. Bring it fresh, an' I'll make ye the first link.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep your sausages. I've lost my appetite.", next = "BACK", reply = "Lost it? Ye'll find it again the first time ye smell them fryin'. Everyone does.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Vidra.", next = "BACK" },
+        { text = "I have another question for you, Vidra.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1232,7 +1232,7 @@ P:NPC {
       choices = {
         { text = "I won't say a word. That's real goodness, Vidra.", next = "BACK", reply = "Thank ye, an' that's all I ask. The widows dinnae want thanks, only a full plate an' nobody talkin' about it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Charity's well enough, but you can't feed everyone.", next = "BACK", reply = "No, but I can feed these ones, an' that's enough for me. Ye'd do the same if ye saw their faces.", fx = { align = { light = -1 } } },
-        { text = "Something else, Vidra.", next = "BACK" },
+        { text = "I'd like to talk about something else, Vidra.", next = "BACK" },
       },
     },
     xapala = {
@@ -1241,7 +1241,7 @@ P:NPC {
       choices = {
         { text = "You'll not need either. I'll keep them from your door.", next = "BACK", reply = "Bless ye, love, an' I'll save ye a link for every trogg ye stop. My cleaver can rest, then.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then you'll manage on your own, Vidra.", next = "BACK", reply = "I will, an' I'll enjoy it, too. The first trogg through my door gets the cleaver.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Vidra.", next = "BACK" },
+        { text = "Can we turn to something else, Vidra?", next = "BACK" },
       },
     },
     hello = {
@@ -1399,7 +1399,7 @@ P:NPC {
         { id = "opn_wildhammer_r_default", text = "A careful answer. You'd make a fine captain, which I mean as a warning." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     opn_wildhammer_r_respect = {
@@ -1407,7 +1407,7 @@ P:NPC {
         { id = "opn_wildhammer_r_respect", text = "Grim Batol was a long time ago and a long way from the Valley of Kings. The captain will grant it was well fought, and note that it is not on his roster." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     opn_wildhammer_r_distrust = {
@@ -1415,7 +1415,7 @@ P:NPC {
         { id = "opn_wildhammer_r_distrust", text = "The captain could not possibly agree with you in uniform. He will, however, buy you a drink at the Stoutlager when he is out of it." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },
     opn_wildhammer_r_kin = {
@@ -1423,7 +1423,7 @@ P:NPC {
         { id = "opn_wildhammer_r_kin", text = "They do, don't they? I'd never thought of it that way. Madoran and Khardros, looking south together, and neither one of them willing to turn his head." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let me take this another way, Captain.", next = "BACK" },
       },
     },
     opn_wildhammer_r_proud = {
@@ -1431,7 +1431,7 @@ P:NPC {
         { id = "opn_wildhammer_r_proud", text = "The captain meant no offence to any clan of the Alliance, and he will mind his roster. He would mind it better still if a few of your cousins were on it." },
       },
       choices = {
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     xdsham = {
@@ -1449,7 +1449,7 @@ P:NPC {
       choices = {
         { text = "I'll go where you send me, Captain.", next = "BACK", reply = "Good, then I'll send you to the western statues, where the packs are thickest. My mountaineers will be glad of you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll choose my own ground, Captain.", next = "BACK", reply = "Your own ground, is it? Then choose it well, and don't come crying to me when the troggs choose it for you.", fx = { align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1508,7 +1508,7 @@ P:NPC {
       choices = {
         { text = "Let me sit with them. Weary souls need tending too.", next = "BACK", reply = "They would thank you, though they'd never say it. Go and sit with them tonight, under the statues, and let them talk if they want to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Soldiers must be hard. Comfort only makes them soft.", next = "BACK", reply = "Hard, yes, but not brittle. You'd know the difference if you'd seen a soldier break.", fx = { align = { light = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     xapala = {
@@ -1517,7 +1517,7 @@ P:NPC {
       choices = {
         { text = "Then I'll clear every trogg from the kings' feet.", next = "BACK", reply = "Clear them, and I'll see the statues scrubbed of trogg filth by the end of the week. The kings of Ironforge shouldn't have vermin at their feet.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Statues are only stone, Captain. Spend your soldiers elsewhere.", next = "BACK", reply = "Only stone? Those are the kings of Khaz Modan, and I'll spend what I must to keep them clean.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
     dd_rg_deaths = {
@@ -1527,7 +1527,7 @@ P:NPC {
       choices = {
         { text = "Your dwarves deserved that chance. I'll learn caution.", next = "BACK", reply = "Good. Caution's no' cowardice, whatever the young ones say over their ale.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If something brings me back, I see no point being careful.", next = "BACK", reply = "Aye, until one day it won't, an' ye'll no' get a warnin' first. Mind that, {class}.", fx = { align = { order = -1 } } },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
     },
     hello = {
@@ -1744,7 +1744,7 @@ P:NPC {
       choices = {
         { text = "Who decided to send your inspector away?", next = "hu_view2" },
         { text = "That sounds like Ironforge's choice, not Stormwind's.", next = "hu_view2" },
-        { text = "Something else, Chief Engineer.", next = "BACK" },
+        { text = "Let me take this another way, Chief Engineer.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -1861,7 +1861,7 @@ P:NPC {
       choices = {
         { text = "Then I'll pray for the dam, and for your sleep.", next = "BACK", reply = "Thank you, that's kind of you. My sleep could use it more than the dam does.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't hold water. Check your sluice gates.", next = "BACK", reply = "I check them every morning, and every night, and twice on a bad day. Pray for them anyway, if you've a prayer spare.", fx = { align = { light = -1 } } },
-        { text = "Something else, Chief Engineer.", next = "BACK" },
+        { text = "Can we turn to something else, Chief Engineer?", next = "BACK" },
       },
     },
     xapala = {
@@ -1870,7 +1870,7 @@ P:NPC {
       choices = {
         { text = "Report him in triplicate. The law will deal with him.", next = "BACK", reply = "Triplicate, yes, quite right. Captain Rugelfuss likes his forms, and so do I.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the forms. Throw him off the dam.", next = "BACK", reply = "Throw him off? I'd never manage it, and I'd have to fill out the forms anyway. Bring him to Rugelfuss.", fx = { align = { order = -1 } } },
-        { text = "Something else, Hinderweir.", next = "BACK" },
+        { text = "Let me ask you about something else, Hinderweir.", next = "BACK" },
       },
     },
     dd_hw_di = {
@@ -1880,7 +1880,7 @@ P:NPC {
       choices = {
         { text = "Ironforge should march on Blackrock and end it.", next = "BACK", reply = "Aye, an' many a dwarf has said so over a pint. The King says the mountain's too strong yet, an' I'll no' argue wi' Magni.", fx = { align = { honor = 1 } } },
         { text = "Better to catch their spies quietly than fight in the open.", next = "BACK", reply = "Quiet suits me fine, so long as the quiet ends wi' them in irons an' my dam still standin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Chief Engineer.", next = "BACK" },
+        { text = "Can we turn to something else, Chief Engineer?", next = "BACK" },
       },
     },
     hello = {
@@ -2037,7 +2037,7 @@ P:NPC {
         { text = "That's elven arrogance. Your dam's a marvel.", next = "BACK",
           reply = "It is a marvel, an' thank ye for sayin' so! Seven Hinderweirs an' no' a drop leaked, an' I'd like tae see a tree do that.",
           fx = { align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
-        { text = "Something else, Chief Engineer.", next = "BACK" },
+        { text = "Let me take this another way, Chief Engineer.", next = "BACK" },
       },
     },
     ne_said = {

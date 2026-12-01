@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Then I'll keep my hands honest in your shop.", next = "BACK", reply = "That's all I ask, and you're welcome back any time. The marsh is enough of a thief for one shop.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The marsh steals more than I ever could. Watch the barrels.", next = "BACK", reply = "It does, and I watch the barrels more than I watch the customers. Thank you for the warning, though, I suppose.", fx = { align = { order = -1 } } },
-        { text = "Something else, Charity.", next = "BACK" },
+        { text = "Let me ask you about something else, Charity.", next = "BACK" },
       },
     },
     xmage = {
@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "Leather keeps me fast. Plate is for those who stand still.", next = "BACK", reply = "For a rogue, aye, and I'll not argue it. Piter's got the blades, and the marsh has the rest.", fx = { align = { honor = -1 } } },
         { text = "Plate keeps the line. I respect the Guard's armor.", next = "BACK", reply = "Thank you, friend, that's kind. The guard's armour keeps this city standing, and I'm proud to make it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Something else, Hans.", next = "BACK" },
+        { text = "Let me ask you about something else, Hans.", next = "BACK" },
       },
     },
     xmage = {
@@ -511,7 +511,7 @@ P:NPC {
       choices = {
         { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "It is, and I'll sell you one I'm proud of. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The quick strike is all that matters. Fair has no place in fog.", next = "BACK", reply = "That's a rogue's answer, and I'll not argue with it. Quick it is, then, and balanced.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Piter.", next = "BACK" },
+        { text = "I had something else on my mind, Piter.", next = "BACK" },
       },
     },
     xmage = {

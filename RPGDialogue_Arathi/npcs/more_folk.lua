@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "You look, I'll shoot. Agreed.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "Let me take this another way, Lolo.", next = "BACK" },
       },
     },
     x_big = {
@@ -99,7 +99,7 @@ P:NPC {
       choices = {
         { text = "The sea doesn't just go away on its own.", next = "ships_naga" },
         { text = "Did anyone from those ships live?", next = "ships_steelgut" },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "Let me ask you about something else, Lolo.", next = "BACK" },
       },
     },
     ships_naga = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "A lookout who's right deserves an apology. Ask for one.", next = "BACK", reply = "Lolo will ask! Lolo has never asked the captain for anything except more biscuits, so this will be very brave.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The captain's word stands. A good crewman lets it go.", next = "BACK", reply = "Yes, that is what Lolo thinks too. The captain has enough to be sad about without Lolo being sad at him.", fx = { align = { order = 1 } } },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "I'd like to talk about something else, Lolo.", next = "BACK" },
       },
     },
     ships_doubt = {
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Sounds like a good bargain.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "Let's speak of something else, Lolo.", next = "BACK" },
       },
     },
     raiders_machine = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Seeing is the hard part. Counting is easy.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Lolo.", next = "BACK" },
+        { text = "Let's speak of something else, Lolo.", next = "BACK" },
       },
     },
 
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "So the goggles find the gems for you?", next = "goggles_how" },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "I had something else on my mind, Doctor.", next = "BACK" },
       },
     },
     goggles_how = {
@@ -300,7 +300,7 @@ P:NPC {
       choices = {
         { text = "They paid for the work. Hand it over honestly.", next = "BACK", reply = "Oh, honestly, every last gem, I promise you! I'd sooner hand O'Breen a live coal than a short count.", fx = { align = { honor = 1 } } },
         { text = "One gem would never be missed, Doctor.", next = "BACK", reply = "One gem would be missed by a pirate who can count to ten, and they all can, when it's gems! No, no, thank you.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "I'd like to talk about something else, Doctor.", next = "BACK" },
       },
     },
 
@@ -328,7 +328,7 @@ P:NPC {
         { id = "sk_default", text = "Exactly, exactly! You understand. The Professor is brilliant, but if nobody minds his machines, they mind themselves, and that never ends well." },
       },
       choices = {
-        { text = "Something else, Doctor.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else, Doctor.", next = "BACK", fx = { affinity = 1 } },
       },
     },
     swim_machine = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone should keep an eye on him.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "I had something else on my mind, Doctor.", next = "BACK" },
       },
     },
 
@@ -379,7 +379,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the second theory to yourself.", next = "BACK" },
-        { text = "Something else, Doctor.", next = "BACK" },
+        { text = "Let me take this another way, Doctor.", next = "BACK" },
       },
     },
 
@@ -464,7 +464,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever walked off with a crate?", next = "w2_larder2" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I have another question for you, Sergeant.", next = "BACK" },
       },
     },
     w2_larder2 = {
@@ -474,7 +474,7 @@ P:NPC {
       choices = {
         { text = "A month's labour sounds about right for a theft like that.", next = "BACK", reply = "That's what I said. Hang a hungry man and you've lost a soldier as well as the oats.", fx = { align = { order = 1 } } },
         { text = "I'd have let him go. A homesick man is no use to anyone.", next = "BACK", reply = "Then you'd have taught every homesick man in the camp what a sack of oats is worth. No, soldier.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "Let's speak of something else, Sergeant.", next = "BACK" },
       },
     },
     hello = {
@@ -509,7 +509,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Forsaken want the same.", next = "basin_defilers" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
     basin_defilers = {
@@ -550,7 +550,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look him up.", next = "BACK" },
-        { text = "Something else, Sergeant.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
     },
 
@@ -1972,7 +1972,7 @@ P:NPC {
       },
       choices = {
         { text = "Squinting is how wars are won.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Androd.", next = "BACK" },
+        { text = "Let me take this another way, Androd.", next = "BACK" },
       },
     },
     hides = {
@@ -2878,7 +2878,7 @@ P:NPC {
       },
       choices = {
         { text = "It is praise.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Tunkk.", next = "BACK" },
+        { text = "Let me ask you about something else, Tunkk.", next = "BACK" },
       },
     },
     hides = {

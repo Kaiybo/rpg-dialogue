@@ -94,7 +94,7 @@ P:NPC {
       choices = {
         { text = "Did you mend it?", next = "w7_repair2" },
         { text = "He should have seen the healers first.", next = "w7_repair3" },
-        { text = "Something else, Worb.", next = "BACK" },
+        { text = "Let me ask you about something else, Worb.", next = "BACK" },
       },
     },
     w7_repair2 = {
@@ -232,7 +232,7 @@ P:NPC {
       choices = {
         { text = "Where were you going?", next = "w7_oldest2" },
         { text = "You remember a drum, not a face?", next = "w7_oldest3" },
-        { text = "Something else, Sage.", next = "BACK" },
+        { text = "Let me ask you about something else, Sage.", next = "BACK" },
       },
     },
     w7_oldest2 = {
@@ -417,7 +417,7 @@ P:NPC {
       choices = {
         { text = "What stories do you tell?", next = "w7_day2" },
         { text = "That's a lazy life.", next = "w7_day3" },
-        { text = "Something else, Orik'ando.", next = "BACK" },
+        { text = "Let's speak of something else, Orik'ando.", next = "BACK" },
       },
     },
     w7_day2 = {
@@ -555,7 +555,7 @@ P:NPC {
       choices = {
         { text = "Seventeen? Really?", next = "w7_pass2" },
         { text = "That's a strange hobby.", next = "w7_pass3" },
-        { text = "Something else, Blaise.", next = "BACK" },
+        { text = "Can we turn to something else, Blaise?", next = "BACK" },
       },
     },
     w7_pass2 = {
@@ -701,7 +701,7 @@ P:NPC {
       choices = {
         { text = "That's disgusting.", next = "w7_eat2" },
         { text = "Smart business.", next = "w7_eat3" },
-        { text = "Something else, Griniblix.", next = "BACK" },
+        { text = "I have another question for you, Griniblix.", next = "BACK" },
       },
     },
     w7_eat2 = {

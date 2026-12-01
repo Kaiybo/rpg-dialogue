@@ -81,7 +81,7 @@ P:NPC {
       choices = {
         { text = "I'll find them and bring you the truth along with their heads.", next = "BACK", reply = "Good. Truth and heads, both, and I'll know what to do with each.", fx = { align = { honor = 1 } } },
         { text = "I'll find them and finish them before they ever see me.", next = "BACK", reply = "Then do it quick and clean, hunter, and tell me how many. I want to know the price they paid.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ag'tor.", next = "BACK" },
+        { text = "Can we turn to something else, Ag'tor?", next = "BACK" },
       },
     },
     warrior_ag = {
@@ -140,7 +140,7 @@ P:NPC {
       choices = {
         { text = "I'll tend your wounded. That comes before any vengeance.", next = "BACK", reply = "Good. My grunts will be grateful, even if they're too proud to say it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mending is slow. Better to hunt down the elves who did this.", next = "BACK", reply = "It is, and I'll not pretend otherwise. But the living need you more than the dead need vengeance.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ag'tor.", next = "BACK" },
+        { text = "Let me take this another way, Ag'tor.", next = "BACK" },
       },
     },
     hello = {
@@ -329,7 +329,7 @@ P:NPC {
       choices = {
         { text = "I fight for the Horde's honour, not for your profit.", next = "BACK", reply = "Honour doesn't buy grog, and grog's forbidden here anyway. Still, I'll take whatever you bring.", fx = { align = { honor = 1 } } },
         { text = "Then let's talk about my cut, partner.", next = "BACK", reply = "Now we're talking, partner. Ten percent, and you carry the heavy ones.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jediga.", next = "BACK" },
+        { text = "I had something else on my mind, Jediga.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -646,7 +646,7 @@ P:NPC {
       choices = {
         { text = "Trust the beasts. They know danger better than we do.", next = "BACK", reply = "I do, and twice now they've refused to fly into weather that would have killed us both.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Beasts should be trained past their fear. Push them harder.", next = "BACK", reply = "You can try, druid, and they'll throw you off. Some fear is worth listening to.", fx = { align = { order = 1 } } },
-        { text = "Something else, Kroum.", next = "BACK" },
+        { text = "Let's speak of something else, Kroum.", next = "BACK" },
       },
     },
     hello = {
@@ -718,7 +718,7 @@ P:NPC {
       choices = {
         { text = "Duty is its own honour.", next = "BACK", fx = { align = { honor = 1 } }, reply = "It is. Doesn't make the salt taste any better." },
         { text = "You should ask for a transfer.", next = "BACK", fx = { align = { honor = -1 } }, reply = "And leave the grunts with a worse master? No." },
-        { text = "Something else, Kroum.", next = "BACK" },
+        { text = "I have another question for you, Kroum.", next = "BACK" },
       },
     },
   },

@@ -108,7 +108,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn to respect the heights.", next = "BACK", reply = "Good, that's the first lesson, an' the cheapest one ye'll ever get. Off ye go, an' watch yer feet.", fx = { align = { order = 1 } } },
         { text = "Falling's quick. I'll take the risk for the view.", next = "BACK", reply = "Ha! Spoken like a rider who's no' been one long. Ye'd fit right in here, an' that's no' entirely praise.", fx = { align = { order = -1 } } },
-        { text = "Something else, Doran.", next = "BACK" },
+        { text = "I have another question for you, Doran.", next = "BACK" },
       },
     },
 

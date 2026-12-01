@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Would have? What happened?", next = "w2deal2" },
         { text = "Two silver to a thirsty troll. That's robbery.", next = "w2deal2" },
-        { text = "Something else, Dran.", next = "BACK" },
+        { text = "Let me take this another way, Dran.", next = "BACK" },
       },
     },
     w2deal2 = {
@@ -141,7 +141,7 @@ P:NPC {
     },
     son_nice = {
       lines = { { id = "sn_default", text = "Of course he's nicer than me, I raised him to be nice so I could be the one who counts the money. That's called division of labor, and it's the secret of every successful family business." } },
-      choices = { { text = "Something else, Dran.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Dran.", next = "BACK" } },
     },
     necklace = {
       lines = { { id = "ne_default", text = "A necklace from Uldaman, an old one, broken into pieces and scattered around the dig. Put it together, find the right gem, and you've got somethin' the collectors in Booty Bay will fight each other over. If a troll called Jarkal Mossmeld offers you more for it, don't listen." } },
@@ -207,7 +207,7 @@ P:NPC {
       choices = {
         { text = "Who bought it?", next = "w2chicken2" },
         { text = "Copper eggs sound like a bargain.", next = "w2chicken2" },
-        { text = "Something else, Malton.", next = "BACK" },
+        { text = "Let me ask you about something else, Malton.", next = "BACK" },
       },
     },
     w2chicken2 = {
@@ -289,7 +289,7 @@ P:NPC {
     },
     bin_dad = {
       lines = { { id = "bd_default", text = "He checks it once a year and shouts for an hour, and then he forgets about it again. Between you and me, buddy, I think he knows exactly what I'm doing and just likes the shouting." } },
-      choices = { { text = "Something else, Malton.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Malton.", next = "BACK" } },
     },
     goblins = {
       lines = { { id = "go_default", fx = { learn = { "ratchet" } }, text = "Gazlowe's goblins built half this city, friend, and they left more scrap behind than they used. Dad bought a cart of it off them in Ratchet, and Dad's been shouting at the Drag ever since." } },
@@ -480,7 +480,7 @@ P:NPC {
       choices = {
         { text = "Is that fair to Whuut?", next = "w2batch2" },
         { text = "Fire oil for burning a forest seems a grim order.", next = "w2batch2" },
-        { text = "Something else, Yelmak.", next = "BACK" },
+        { text = "Let me take this another way, Yelmak.", next = "BACK" },
       },
     },
     w2batch2 = {
@@ -747,7 +747,7 @@ P:NPC {
       choices = {
         { text = "So you're really saving yourself the counting.", next = "w2one2" },
         { text = "Some of us can only afford one.", next = "w2one2" },
-        { text = "Something else, Felika.", next = "BACK" },
+        { text = "Let me ask you about something else, Felika.", next = "BACK" },
       },
     },
     w2one2 = {

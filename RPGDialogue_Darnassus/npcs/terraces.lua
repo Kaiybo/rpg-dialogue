@@ -415,7 +415,7 @@ P:NPC {
       choices = {
         { text = "I'll hold my ground, whatever falls beside me.", next = "BACK", reply = "That is the warrior's heart, hunter, and you have it. Your companion will be proud of you.", fx = { align = { honor = 1 } } },
         { text = "If the fight's lost, I'll run and fight another day.", next = "BACK", reply = "Sometimes that is wisdom, and sometimes it is a death sentence for the one you leave. Learn to tell the difference.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -758,7 +758,7 @@ P:NPC {
       choices = {
         { text = "Have you worked with a human smith?", next = "hu_view2" },
         { text = "Most kaldorei seem to find humans tiresome.", next = "hu_view2" },
-        { text = "Something else, Mathiel.", next = "BACK" },
+        { text = "I'd like to talk about something else, Mathiel.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -1275,7 +1275,7 @@ P:NPC {
       choices = {
         { text = "I'll hold my ground. Watch me.", next = "BACK", reply = "I will, mage, and I will tell my students when you do. They need to see it.", fx = { align = { honor = 1 } } },
         { text = "I'd rather be wise than brave.", next = "BACK", reply = "Wisdom and bravery are not enemies, mage. The wisest choice I ever made was also the most frightening one.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1416,7 +1416,7 @@ P:NPC {
       choices = {
         { text = "I'll go and help Tharnariun with his bears.", next = "BACK", reply = "Then I will tell the Terrace a hero has gone to Darkshore. Tharnariun will be glad of the help.", fx = { align = { honor = 1 } } },
         { text = "Mad bears are more trouble than they're worth.", next = "BACK", reply = "Perhaps, but someone has to help them, and Tharnariun cannot do it alone. Think on it, hunter.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1469,7 +1469,7 @@ P:NPC {
       choices = {
         { text = "I fight for the Alliance. The honours are only noise.", next = "BACK", reply = "Noise is my trade, friend, so I'll keep making it for you whether you like it or not!", fx = { align = { honor = 1 } } },
         { text = "Shout it louder. Let the Horde hear it too.", next = "BACK", reply = "I'll try, though my voice only carries as far as Rut'theran on a still night. Perhaps the hippogryphs will take it further!", fx = { align = { honor = -1 } } },
-        { text = "Something else, Herald.", next = "BACK" },
+        { text = "Let's speak of something else, Herald.", next = "BACK" },
       },
     },
     hello = {
@@ -1764,7 +1764,7 @@ P:NPC {
       },
       choices = {
         { text = "You care for your customers.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Mydrannul.", next = "BACK" },
+        { text = "I have another question for you, Mydrannul.", next = "BACK" },
       },
     },
   },
@@ -1855,7 +1855,7 @@ P:NPC {
       choices = {
         { text = "If I'm in the Barrens, I'll look for his trail.", next = "BACK", reply = "Thank you, hunter, and I will be grateful forever. His trail would be easy to miss.", fx = { align = { honor = 1 } } },
         { text = "I won't go hunting for a lost scholar.", next = "BACK", reply = "I understand, and I will not ask it of you. But I hope someone does.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -2143,7 +2143,7 @@ P:NPC {
       choices = {
         { text = "Take your time. Good work can't be rushed.", next = "BACK", reply = "You are right, and Telonis would agree with you. I will be patient.", fx = { align = { order = 1 } } },
         { text = "Rules are made for breaking. Try it.", next = "BACK", reply = "Oh, I could never, Telonis would be so cross with me. But it does sound exciting.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     hello = {

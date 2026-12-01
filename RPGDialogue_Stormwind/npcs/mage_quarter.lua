@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "mgp2_default", text = "Some do, I'm sorry to say. A gnoll I once held for an hour on the Westfall road fled from every flock it saw for the rest of that summer, and a farmer there swore to me it was the most useful thing a mage had ever done for him." } },
       choices = {
         { text = "Then I'll use it with care.", next = "BACK", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "Let's speak of something else, Master Dumas.", next = "BACK" },
       },
     },
     mg_evoc = {
@@ -79,7 +79,7 @@ P:NPC {
       choices = {
         { text = "Fire is honest. It does exactly what I ask.", next = "BACK", reply = "It does what you ask and then a little more, every time, and that little more is what I watch for. Go carefully.", fx = { align = { order = -1 } } },
         { text = "Then I'll keep it on a short leash.", next = "BACK", reply = "Good, and check the leash every morning. Fire is patient about finding the frayed places.", fx = { align = { order = 1 } } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "I have another question for you, Master Dumas.", next = "BACK" },
       },
     },
     mg_frost = {
@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the cold in my hands, not my heart.", next = "BACK", reply = "That's well put, and I may steal it for a lecture. You'll be a better mage for meaning it.", fx = { align = { light = 1 } } },
         { text = "A cold heart keeps a mage alive.", next = "BACK", reply = "Alive, perhaps, and very lonely. I've known frost mages who won every fight and lost every friend.", fx = { align = { light = -1 } } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "I have another question for you, Master Dumas.", next = "BACK" },
       },
     },
     mg_arcane = {
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Discipline will be enough. It has to be.", next = "BACK", reply = "It has to be, and it often is, so long as you never mistake it for something you've finished learning.", fx = { align = { order = 1 } } },
         { text = "The arcane is meant to be pushed, not feared.", next = "BACK", reply = "That's what the bright ones always say, and some of them are right. I'd simply like to meet more of the ones who were right and lived.", fx = { align = { order = -1 } } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "I had something else on my mind, Master Dumas.", next = "BACK" },
       },
     },
     mg_tabetha = {
@@ -109,7 +109,7 @@ P:NPC {
     },
     mg_wand = {
       lines = { { id = "mgw_default", text = "Because mana runs out and a wand doesn't, and when you're empty in the middle of a fight, a wand is the difference between a mage and a corpse. Tabetha will make you gather the makings yourself, and she's right to, because a wand you gathered is a wand you understand." } },
-      choices = { { text = "Something else, Master Dumas.", next = "BACK", fx = { learn = { "dalaran" } } } },
+      choices = { { text = "Let's speak of something else, Master Dumas.", next = "BACK", fx = { learn = { "dalaran" } } } },
     },
     mg_sixty = {
       big = true,
@@ -122,13 +122,13 @@ P:NPC {
     },
     mg_stay = {
       lines = { { id = "mgst_default", text = "Every spring, and every spring a new crop of apprentices arrives who'll set the city alight if nobody stops them. I tell myself that's duty, and on good days I believe it." } },
-      choices = { { text = "Something else, Master Dumas.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Master Dumas?", next = "BACK" } },
     },
     mg_dwarf = {
       lines = { { id = "mgd_default", text = "Then you're rarer than an apology from the Kirin Tor, and twice as welcome. Your people never wanted much to do with the arcane, so the dwarves who study it do so out of sheer stubbornness, which is the best reason I know." } },
       choices = {
         { text = "Stubbornness got me this far.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "I have another question for you, Master Dumas.", next = "BACK" },
       },
     },
     mg_nelf = {
@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "I study it so my people needn't fear it forever.", next = "BACK", reply = "That's a burden and a brave one, and I'll help you carry it where I can. Bring me your questions first, before you bring them to a book.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My elders' fear wasted ten thousand years.", next = "BACK", reply = "Perhaps it did, but their fear also kept the Legion out of the world for most of them. I'd not throw it all away in one generation.", fx = { align = { order = -1 } } },
-        { text = "Something else, Master Dumas.", next = "BACK" },
+        { text = "Let me ask you about something else, Master Dumas.", next = "BACK" },
       },
     },
     mg_learn = {
@@ -151,7 +151,7 @@ P:NPC {
     },
     mg_owe = {
       lines = { { id = "mgo_default", text = "Protection, honesty about what we're doing, and a warning when we've made a mess. Dalaran forgot the second, and the whole of Lordaeron paid for it." } },
-      choices = { { text = "Something else, Master Dumas.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Master Dumas.", next = "BACK" } },
     },
     xpt_maginor = {
       big = true,
@@ -475,7 +475,7 @@ P:NPC {
     },
     el_nova2 = {
       lines = { { id = "eln2_default", text = "Forty years, near enough, but I'm an elf, and we learn slowly because we believe we have time. You'll learn it in a season, because you know you haven't, and that's the one advantage your people have over mine." } },
-      choices = { { text = "Something else, Elsharin.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Elsharin.", next = "BACK" } },
     },
     el_blink = {
       big = true,
@@ -488,7 +488,7 @@ P:NPC {
     },
     el_blink2 = {
       lines = { { id = "elb2_default", text = "One of mine, from the top of the Sanctum, and he caught himself with Slow Fall just above the canal and landed in a barge full of cabbages. The bargeman still won't carry anything for the Quarter, and I think that's entirely fair." } },
-      choices = { { text = "Something else, Elsharin.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Can we turn to something else, Elsharin?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     el_nelf = {
       big = true,
@@ -496,7 +496,7 @@ P:NPC {
       choices = {
         { text = "I'll study it with the restraint the Highborne never had.", next = "BACK", reply = "Then you'll honour both our peoples, and shame neither. Come to me whenever the habits stir.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My elders' fear was a mistake, and I'll prove it.", next = "BACK", reply = "Perhaps you will, cousin, but prove it slowly. The last kaldorei who hurried to prove something drowned a continent.", fx = { align = { order = -1 } } },
-        { text = "Something else, Elsharin.", next = "BACK" },
+        { text = "Let me take this another way, Elsharin.", next = "BACK" },
       },
     },
     xdsham = {
@@ -645,7 +645,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep that between us.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Elsharin.", next = "BACK" },
+        { text = "Let me take this another way, Elsharin.", next = "BACK" },
       },
     },
     stay = {
@@ -775,7 +775,7 @@ P:NPC {
     },
     la_chart = {
       lines = { { id = "lac_default", text = "Dalaran's portal masters, before the Second War, when they still thought every kingdom ought to be a step away from every other. Stormwind and Ironforge are fixed, and lately Darnassus, and I'd very much like to fix Theramore, if Lady Proudmoore would only answer my letters." } },
-      choices = { { text = "Something else, Larimaine.", next = "BACK", fx = { learn = { "dalaran" } } } },
+      choices = { { text = "I'd like to talk about something else, Larimaine.", next = "BACK", fx = { learn = { "dalaran" } } } },
     },
     la_wait = {
       big = true,
@@ -783,7 +783,7 @@ P:NPC {
       choices = {
         { text = "That's fair. I'll be patient.", next = "BACK", reply = "Thank you, and I mean that. Patience is the first thing I teach and the last thing most students learn.", fx = { align = { order = 1 } } },
         { text = "I'm strong enough now. You're simply cautious.", next = "BACK", reply = "Everyone who has ever said that to me was wrong, and I have a very long memory for names.", fx = { align = { order = -1 } } },
-        { text = "Something else, Larimaine.", next = "BACK" },
+        { text = "I'd like to talk about something else, Larimaine.", next = "BACK" },
       },
     },
     la_strangers = {
@@ -797,11 +797,11 @@ P:NPC {
     },
     la_charge = {
       lines = { { id = "lach_default", text = "I charge the Sanctum, in ledgers, which is worse than silver because ledgers last forever. I've opened exactly four portals for private citizens in my life, and three of them were for my mother." } },
-      choices = { { text = "Something else, Larimaine.", next = "BACK", fx = { trait = { witty = 1 } } } },
+      choices = { { text = "Let me ask you about something else, Larimaine.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     la_darn = {
       lines = { { id = "lad_default", text = "In Darnassus itself, from Elissa Dumas in the Temple of the Moon, because the kaldorei won't have the anchoring taught anywhere but under their own tree. She's very good and very lonely, so take her a decent tin of Stormwind tea when you go." } },
-      choices = { { text = "Something else, Larimaine.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Larimaine.", next = "BACK" } },
     },
     la_gnome = {
       big = true,
@@ -809,7 +809,7 @@ P:NPC {
       choices = {
         { text = "Gnomish engineering was simply ahead of its time.", next = "BACK", reply = "Ahead of its time and behind on its safety records, if what I read was true. Still, I'd like to see the schematics.", fx = { align = { order = -1 } } },
         { text = "You're right. A mind is steadier than a machine.", next = "BACK", reply = "Thank you, and I'll thank you not to tell your cousins in Tinker Town I said it so smugly.", fx = { align = { order = 1 } } },
-        { text = "Something else, Larimaine.", next = "BACK" },
+        { text = "Can we turn to something else, Larimaine?", next = "BACK" },
       },
     },
     xdsham = {
@@ -1035,7 +1035,7 @@ P:NPC {
       choices = {
         { text = "The Sanctum should have shut you down long ago.", next = "BACK", reply = "Perhaps it should have, but Dumas is wiser than you think, and he'd rather have a floor between us than a war.", fx = { align = { light = 1 } } },
         { text = "Better you down here than scattered and hidden. That's sense.", next = "BACK", reply = "You understand the arrangement better than most of the Sanctum, and I'll tell Dumas so if he ever asks.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -1324,7 +1324,7 @@ P:NPC {
     },
     ur_mg2 = {
       lines = { { id = "urm2_default", text = "Two, and both came down for the same reason, because the Sanctum had told them there was a door they mustn't open. One went home again within the week, and the other is in Zardeth's records under a name I won't say aloud, so draw your own conclusions." } },
-      choices = { { text = "Something else, Ursula.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Ursula.", next = "BACK" } },
     },
     ur_morg = {
       big = true,
@@ -1332,7 +1332,7 @@ P:NPC {
       choices = {
         { text = "The Sanctum should have watched its own more closely.", next = "BACK", reply = "Yes, it should, and Andromath knows it, which is why he looks so grey these days.", fx = { align = { order = 1 } } },
         { text = "Morganth chose his road. Nobody else is to blame.", next = "BACK", reply = "That's the warlock's creed, and I'll not argue with it. A choice made is a choice owned.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ursula.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ursula.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1350,7 +1350,7 @@ P:NPC {
       choices = {
         { text = "Corruption must be rooted out, wherever it grows.", next = "BACK", reply = "Root it out, then, and look first at your own forests. I'll watch with interest.", fx = { align = { order = 1 } } },
         { text = "Each walks their own path, and falls by their own choices.", next = "BACK", reply = "We agree on that much, and I'll take my own falls without blaming anyone else.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1649,7 +1649,7 @@ P:NPC {
         { text = "A warlock should learn every incantation properly, page by page.", next = "BACK", reply = "Oh, splendid! The proper way is slower, but nobody ends up as a smoking crater.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Just skip to the last page and say the big words loudly.", next = "BACK", reply = "Well, that's certainly one way to meet a demon, though not the way I'd recommend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Does the Sanctum know they share a binder?", next = "sp_mg2" },
-        { text = "Something else, Spackle.", next = "BACK" },
+        { text = "Let me take this another way, Spackle.", next = "BACK" },
       },
     },
     sp_mg2 = {
@@ -1658,14 +1658,14 @@ P:NPC {
       choices = {
         { text = "There's a world of difference. You call things in.", next = "BACK", reply = "We do, and you set them on fire when they arrive, so I'd say we're a very tidy partnership, really.", fx = { align = { light = 1 } } },
         { text = "You're right. It's one art, underlined differently.", next = "BACK", reply = "Exactly! I'll write that on the shop sign, though perhaps on the inside, where Master Dumas won't see it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Spackle.", next = "BACK" },
+        { text = "Let's speak of something else, Spackle.", next = "BACK" },
       },
     },
     sp_gn = {
       lines = { { id = "spg_default", text = "Shared a floor, a kettle and a great many arguments, and I miss every single one of them! The Academy drew a chalk line down the middle of our corridor that nobody ever respected, and I've never heard better debates than the ones we had standing on either side of it." } },
       choices = {
         { text = "I miss those arguments too.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Something else, Spackle.", next = "BACK" },
+        { text = "Let me ask you about something else, Spackle.", next = "BACK" },
       },
     },
     xdsham = {

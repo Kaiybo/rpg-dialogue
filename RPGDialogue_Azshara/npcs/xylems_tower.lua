@@ -110,7 +110,7 @@ P:NPC {
       choices = {
         { text = "I'll go for your shard, and for the apprentice he ate.", next = "BACK", reply = "How very noble of you, and he'd have appreciated the thought, I'm sure. Do bring the shard back first, though.", fx = { align = { light = 1 } } },
         { text = "I'll go for the shard. The apprentice was your problem.", next = "BACK", reply = "He was, and frankly a disappointing one, but don't let him hear me say so. He's probably still listening, in there.", fx = { align = { light = -1 } } },
-        { text = "Something else, Archmage.", next = "BACK" },
+        { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -212,6 +212,7 @@ P:NPC {
         { id = "h_again3", when = { disposition = { min = 70 } }, text = "Ask me anything, {name}. Within reason, and the reason is mine." },
       },
       choices = {
+        { text = "There's a blue dragon in these ruins. Do you know him?", next = "xy_azure" },
         { text = "Does the Highborne magic here twist the elements, Archmage?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You must study something important up here.", next = "study" },
         { text = "Who is Morphaz?", next = "morphaz" },
@@ -238,6 +239,54 @@ P:NPC {
       },
     },
 
+    xy_azure = {
+      lines = {
+        { id = "xya_default", narr = "The archmage's lip curls, and the runes on his sleeves flicker with irritation.", text = "Azuregos. A great blue lizard who believes every scrap of Highborne magic in Azshara belongs to his flight by right of being large. He has twice burned my best survey teams off a dig site and called it guardianship." },
+      },
+      choices = {
+        { text = "Maybe he's protecting the world from that magic.", next = "xy_az_protect" },
+        { text = "Have you ever spoken to him?", next = "xy_az_spoken" },
+        { text = "Knowledge belongs to those who seek it, not to dragons.", next = "xy_az_seek", fx = { align = { order = -1 } } },
+        { text = "Some magic should stay guarded, even from archmages.", next = "xy_az_guard", fx = { align = { order = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    xy_az_protect = {
+      lines = {
+        { id = "xyap_default", text = "From whom? From me? I am a scholar of the Kirin Tor, not some fumbling warlock in a cellar. The dragons hoard power and call it wisdom. Mortals study it and are called reckless. I find the distinction convenient for the dragons." },
+      },
+      choices = {
+        { text = "You have a point.", next = "BACK", reply = "I usually do. It rarely helps.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    xy_az_spoken = {
+      lines = {
+        { id = "xyas_default", text = "Once, at length. He was condescending, I was correct, and the conversation ended with a frost breath that cost me a very good robe. We have communicated by mutual avoidance ever since." },
+      },
+      choices = {
+        { text = "That sounds about right for a dragon.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    xy_az_seek = {
+      lines = {
+        { id = "xyase_default", narr = "He brightens immediately.", text = "Precisely! You understand. If you happen to wander near the dragon's favorite ruins with a notebook and keen eyes, I would pay handsomely for what you see. Discreetly, of course." },
+      },
+      choices = {
+        { text = "I'll keep my eyes open.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    xy_az_guard = {
+      lines = {
+        { id = "xyag_default", text = "You sound like the Council of Six on a timid day. Guarded by whom, and answerable to whom? A dragon answers to no one. I at least answer to Dalaran, however reluctantly." },
+      },
+      choices = {
+        { text = "That's a fair question.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     study = {
       big = true,
       lines = {
@@ -282,7 +331,7 @@ P:NPC {
     },
     tablet_fail = {
       lines = { { id = "tf_default", text = "I want to read it, which is what one does with writing. If you were hoping for a confession, try the priests in Stormwind; they're better at that sort of thing." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
 
     morphaz = {
@@ -617,7 +666,7 @@ P:NPC {
       choices = {
         { text = "I'll be polite to the Archmage, which is more than you are.", next = "BACK", reply = "Ha! You'll find that I don't need to be, since I'm the one who sends you up. Be polite to him, or don't come back down.", fx = { align = { order = 1 } } },
         { text = "I'll be whatever I like to the Archmage. Just send me up.", next = "BACK", reply = "Very well, but don't blame me when you come down as a newt. He has a short temper with your sort.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sanath.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sanath.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -686,7 +735,7 @@ P:NPC {
       choices = {
         { text = "Your word holds you. Keep it, even if he's wrong.", next = "BACK", reply = "I will, and it's good to hear someone say it. I gave it before the tower had a roof, and I'll not break it now that it has one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If his work endangers the land, walk away. No oath is worth that.", next = "BACK", reply = "It's not so simple, druid, but I'll think on it. Perhaps one day I'll walk.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sanath.", next = "BACK" },
+        { text = "I'd like to talk about something else, Sanath.", next = "BACK" },
       },
     },
     hello = {

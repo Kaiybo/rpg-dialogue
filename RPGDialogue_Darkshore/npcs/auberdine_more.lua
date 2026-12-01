@@ -395,7 +395,7 @@ P:NPC {
       choices = {
         { text = "I'll supply Auberdine before I sell anywhere else.", next = "BACK", reply = "Then Auberdine will be grateful, hunter, and so will the Sentinels in winter. Every hide counts.", fx = { align = { honor = 1 } } },
         { text = "I sell to whoever pays the most.", next = "BACK", reply = "Then I hope Auberdine pays well enough, because we need you. I will not beg.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -445,7 +445,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help where I can, Sentinel.", next = "BACK", reply = "Then start at the well by the inn, and the Sentinels will thank you. They drink more than you'd think, for people who barely sweat.", fx = { align = { order = 1 } } },
         { text = "I'm no water-carrier. I came here to fight.", next = "BACK", reply = "Then fight, and I will find someone else to carry water. The Dark Strand will be glad of you.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     dd_strand = {
@@ -454,7 +454,7 @@ P:NPC {
       },
       choices = {
         { text = "A night elf leading them? That's a bitter thing.", next = "BACK", reply = "Bitter, and shameful. The Highborne made the same choice once, and the whole world paid for it. Keep your blade ready." },
-        { text = "Something else, Sentinel.", next = "BACK" },
+        { text = "Let me take this another way, Sentinel.", next = "BACK" },
       },
     },
     hello = {

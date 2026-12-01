@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "The weak deserve a protector. I'll walk this road when I can.", next = "BACK", reply = "That's good of you, and the road will be the safer for it, though I hope you'll teach the odd traveller a trick or two while you're at it.", fx = { align = { light = 1 } } },
         { text = "You're right. Teach them, and they'll protect themselves.", next = "BACK", reply = "Exactly, and you'd be amazed what a dry bedroll and a good fire can do, so spread the word, and the road will look after itself.", fx = { align = { light = -1 } } },
-        { text = "Something else, Eric.", next = "BACK" },
+        { text = "Let me take this another way, Eric.", next = "BACK" },
       },
     },
     xlock = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "I'll scout them for you, Sten.", next = "BACK", reply = "Come back wi' the count an' all yer fingers. I need tae know where they're comin' from more than I need heroes.", fx = { align = { order = 1 } } },
         { text = "I'll find them my own way, in my own time.", next = "BACK", reply = "Fair enough, but the troggs dinnae keep yer time, so dinnae take too long, or there'll be fewer recruits tae report back tae.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     hello = {
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "A good lesson for a training camp.", next = "anv_lesson" },
-        { text = "Something else, Sten.", next = "BACK" },
+        { text = "Let me take this another way, Sten.", next = "BACK" },
       },
     },
     anv_lesson = {
@@ -448,7 +448,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll remember it for them.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Sten.", next = "BACK" },
+        { text = "I have another question for you, Sten.", next = "BACK" },
       },
     },
     dw_first = {
@@ -458,7 +458,7 @@ P:NPC {
       choices = {
         { text = "I'll come back with a better story than most.", next = "BACK", reply = "That's the spirit, an' I'll hold ye tae it, for I've heard every trogg story there is an' I'd like a new one.", fx = { trait = { brave = 1 } } },
         { text = "I'd rather come back with all my fingers.", next = "BACK", reply = "Now that's the wisest thing a recruit's said tae me this month. Keep yer fingers an' yer head, an' the story will take care o' itself.", fx = { trait = { cautious = 1 } } },
-        { text = "Something else, Sten.", next = "BACK" },
+        { text = "I had something else on my mind, Sten.", next = "BACK" },
       },
     },
   },
@@ -561,7 +561,7 @@ P:NPC {
       choices = {
         { text = "By the book, then. The Senate should decide the war.", next = "BACK", reply = "I'll put that in my report. A paladin who respects the Senate is rarer than ye'd think, an' twice as welcome.", fx = { align = { order = 1 } } },
         { text = "The trolls attack dwarves. That's vote enough for me.", next = "BACK", reply = "Aye, an' I'll no' fault the feelin', but the Senate counts the votes, an' I'd rather no' explain why a paladin started a war wi'out one.", fx = { align = { order = -1 } } },
-        { text = "Something else, Envoy.", next = "BACK" },
+        { text = "Let me take this another way, Envoy.", next = "BACK" },
       },
     },
     xlock = {
@@ -704,7 +704,7 @@ P:NPC {
         { id = "dwtf_default", text = "Fair or no', they've a grievance, an' I'll put that in my report, though the Senate will skip that page. It doesnae make them less dangerous tae the recruits, mind, so dinnae go tellin' a Frostmane ye understand him; he'll take it for weakness an' put a spear in ye." },
       },
       choices = {
-        { text = "Something else, Envoy.", next = "BACK" },
+        { text = "Let me ask you about something else, Envoy.", next = "BACK" },
       },
     },
     dw_trolls_hard = {
@@ -712,7 +712,7 @@ P:NPC {
         { id = "dwth_default", text = "Aye, they answer for it, an' that's why I'm sittin' out here in the cold countin' them. But mark this, {g:lad|lass}: a troll wi' a grievance fights harder than one without, so the more ye understand them, the fewer recruits I bury." },
       },
       choices = {
-        { text = "Something else, Envoy.", next = "BACK" },
+        { text = "Let me take this another way, Envoy.", next = "BACK" },
       },
     },
     dw_trolls_war = {
@@ -720,7 +720,7 @@ P:NPC {
         { id = "dwtw_default", text = "That was the Amani, the forest trolls o' the Hinterlands, an' they marched wi' the Horde an' burned the elves' forests for it. The Wildhammer fought them through every glen up there an' still do, an' I've heard it said they'd sooner fight a troll than share a drink wi' a Bronzebeard, which tells ye how much they hate trolls." },
       },
       choices = {
-        { text = "Something else, Envoy.", next = "BACK", fx = { learn = { "frostmane" } } },
+        { text = "Can we turn to something else, Envoy?", next = "BACK", fx = { learn = { "frostmane" } } },
       },
     },
   },
@@ -841,7 +841,7 @@ P:NPC {
       choices = {
         { text = "We watch until they strike. The Senate's word stands until then.", next = "BACK", reply = "Then we understand each other. I'll call for ye if they come down, for I'd rather have a paladin than a vote.", fx = { align = { order = 1 } } },
         { text = "Waiting for them to strike first is how villages burn.", next = "BACK", reply = "Aye, I know it, an' I've lost sleep over it, but I'll no' start a war on a feelin', so I'll be watchin' twice as hard.", fx = { align = { order = -1 } } },
-        { text = "Something else, Senir.", next = "BACK" },
+        { text = "I had something else on my mind, Senir.", next = "BACK" },
       },
     },
     hello = {
@@ -915,7 +915,7 @@ P:NPC {
         { id = "ha_default", text = "I was sensible enough to stay out. There's a difference, an' it's mostly whether ye come back, so go in yerself, if ye doubt me." },
       },
       choices = {
-        { text = "Fair.", next = "BACK", fx = { affinity = 1 } },
+        { text = "That's fair.", next = "BACK", fx = { affinity = 1 } },
         { text = "I will.", next = "BACK", fx = { trait = { brave = 1 } } },
       },
     },
@@ -1018,7 +1018,7 @@ P:NPC {
       choices = {
         { text = "What did you do about the watered ale?", next = "hu_view2" },
         { text = "Perhaps they just can't handle dwarven strength.", next = "hu_view2" },
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "I have another question for you, Ragnar.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -1109,7 +1109,7 @@ P:NPC {
         { id = "opn_darkiron_r_default", text = "Then have a pint an' think on it, an' if ye decide ye hate 'em, have another." },
       },
       choices = {
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "I have another question for you, Ragnar.", next = "BACK" },
       },
     },
     opn_darkiron_r_hate = {
@@ -1117,7 +1117,7 @@ P:NPC {
         { id = "opn_darkiron_r_hate", text = "Ha! That's the spirit, an' if ye bring back my recipe while ye're rootin', there's a barrel in it for yer name on the wall." },
       },
       choices = {
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "I have another question for you, Ragnar.", next = "BACK" },
       },
     },
     opn_darkiron_r_kin = {
@@ -1125,7 +1125,7 @@ P:NPC {
         { id = "opn_darkiron_r_kin", text = "Kin, ye say? Hmph, ye've a softer heart than a Thunderbrew, an' I'll no' say that tae anyone in Kharanos who lost a cousin at the Loch." },
       },
       choices = {
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "I have another question for you, Ragnar.", next = "BACK" },
       },
     },
     opn_darkiron_r_enslaved = {
@@ -1133,7 +1133,7 @@ P:NPC {
         { id = "opn_darkiron_r_enslaved", text = "The fire lord, aye. I've heard the tales an' I don't like 'em, so I'll stick tae hatin' the dwarves, if it's all the same tae ye." },
       },
       choices = {
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "Let me take this another way, Ragnar.", next = "BACK" },
       },
     },
     xdsham = {
@@ -1388,7 +1388,7 @@ P:NPC {
       choices = {
         { text = "And the Barleybrews? They say theirs is better.", next = "dw_ale_rival" },
         { text = "A brew's only as good as the company drinking it.", next = "BACK", reply = "Spoken like a dwarf wi' a heart, an' I'll drink tae it, though I'll add that bad company drinks good ale too, an' I'm glad o' their coin.", fx = { affinity = 1 } },
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "Let me take this another way, Ragnar.", next = "BACK" },
       },
     },
     dw_ale_rival = {
@@ -1398,7 +1398,7 @@ P:NPC {
       choices = {
         { text = "Thunder Ale it is. The Barleybrews can boil their boots.", next = "BACK", reply = "Ha! Now that's a customer worth keepin'. Ye'll drink in my hall any time, an' ye'll say that louder next time Rejold's in.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A friendly rivalry makes both brews better.", next = "BACK", reply = "Friendly, {g:he|she} says! Well, maybe it is, under all the shoutin', an' I'll admit my stout's never been better than the year Rejold almost beat it.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Ragnar.", next = "BACK" },
+        { text = "I had something else on my mind, Ragnar.", next = "BACK" },
       },
     },
     dw_home = {
@@ -1534,7 +1534,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take the corner table tonight and see to them.", next = "BACK", reply = "Bless ye. I'll bring ye a bowl o' stew while ye work; the worst o' them need a healer more than my ale.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Ale won't mend a trogg bite. They need a healer, not a mug.", next = "BACK", reply = "Aye, an' that's why I keep the corner table free, so a healer can find them, but the ale helps them sit still while ye work.", fx = { align = { light = -1 } } },
-        { text = "Something else, Belm.", next = "BACK" },
+        { text = "I had something else on my mind, Belm.", next = "BACK" },
       },
     },
     xapala = {
@@ -1564,7 +1564,7 @@ P:NPC {
       choices = {
         { text = "They're just trolls, Belm. Nothing to fear.", next = "BACK", reply = "Just trolls, says you! Tell that tae the herders who lost their rams. Still, I like the confidence.", fx = { align = { order = -1 } } },
         { text = "Keep the young ones fearing it. That cave is dangerous.", next = "BACK", reply = "Aye, that's my thinkin' too. A wee bit o' fear keeps a bairn on the road.", fx = { align = { order = 1 } } },
-        { text = "Something else, Belm.", next = "BACK" },
+        { text = "Let me ask you about something else, Belm.", next = "BACK" },
       },
     },
     hello = {
@@ -1689,7 +1689,7 @@ P:NPC {
       choices = {
         { text = "That was a kindness. They won't have forgotten it.", next = "BACK", reply = "It wasnae kindness, it was just what ye do, but I'll take the thanks on their behalf. A few o' them still send a letter at Winter Veil, an' I keep every one.", fx = { align = { light = 1 } } },
         { text = "Their own engineers poisoned that city. Dwarves paid the price.", next = "BACK", reply = "Maybe so, an' I've heard that said at this bar by louder dwarves than you, but ye didnae see their faces. When a body's cold, ye give them a bed first an' argue about blame after.", fx = { align = { light = -1 } } },
-        { text = "Something else, Belm.", next = "BACK" },
+        { text = "Let's speak of something else, Belm.", next = "BACK" },
       },
     },
     dw_roof = {
@@ -1698,7 +1698,7 @@ P:NPC {
       },
       choices = {
         { text = "Where are the best stories told, in here?", next = "dw_roof_stories" },
-        { text = "Something else, Belm.", next = "BACK" },
+        { text = "I had something else on my mind, Belm.", next = "BACK" },
       },
     },
     dw_roof_stories = {
@@ -1706,7 +1706,7 @@ P:NPC {
         { id = "dwrs_default", text = "Corner table by the hearth, after the third round, when the old mountaineers start on the Second War an' the young ones start on the troggs. Mind ye only believe half o' each, an' never believe a word about Muradin from anybody who didnae sail wi' him." },
       },
       choices = {
-        { text = "Something else, Belm.", next = "BACK" },
+        { text = "Can we turn to something else, Belm?", next = "BACK" },
       },
     },
   },

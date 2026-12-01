@@ -41,7 +41,7 @@ P:NPC {
       choices = {
         { text = "Strangers become kin once they've shared the hunt.", next = "BACK", reply = "They do, and the fire burns warmer for every new face around it. Hunt beside us long enough, and Taurajo will call you kin without your asking.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some strangers stay strangers. I trust my own judgment.", next = "BACK", reply = "Trust it, then, but let it grow with the seasons, as the grass does. I've misjudged a stranger or two myself, and I was glad to be wrong.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Jorn.", next = "BACK" },
+        { text = "Let me take this another way, Jorn.", next = "BACK" },
       },
     },
     xcl_rfk = {
@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "Then I'll guard your students' lives as you guard their lessons.", next = "BACK", reply = "Then you'll be welcome at my side, and the young ones will be glad of you. I've sung over too many young ones who hunted bravely and never came home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Impatient students learn from their wounds. I'd let them.", next = "BACK", reply = "Some lessons cost blood, it's true, but I'd rather they paid in scratches than in graves. Stay near enough to keep it to scratches, if you can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Jorn.", next = "BACK" },
+        { text = "Can we turn to something else, Jorn?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Must the hunt end in a death to teach?", next = "j_hawk2" },
-        { text = "Something else, teacher.", next = "hunter" },
+        { text = "Let me ask you about something else, teacher.", next = "hunter" },
       },
     },
     j_hawk2 = {
@@ -223,7 +223,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take only the old ones, and give thanks.", next = "hunter", reply = "That is the way of Taurajo, and you walk it well. The Earth Mother sees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A lesson that kills nothing is soon forgotten.", next = "hunter", reply = "Sometimes, young one, and that is why I send you. But I hope you remember the watching too.", fx = { align = { light = -1 } } },
-        { text = "Something else, teacher.", next = "hunter" },
+        { text = "Let's speak of something else, teacher.", next = "hunter" },
       },
     },
     j_after = {
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "Hunting in Ashenvale will anger the night elves.", next = "j_ash" },
-        { text = "Something else, teacher.", next = "hunter" },
+        { text = "Let me take this another way, teacher.", next = "hunter" },
       },
     },
     j_ash = {
@@ -242,7 +242,7 @@ P:NPC {
       choices = {
         { text = "Their forest is theirs. We should hunt elsewhere.", next = "hunter", reply = "There are tauren who say the same, and I respect them. But the Horde must eat, young one, and the Barrens are not enough.", fx = { align = { order = -1 } } },
         { text = "The Horde must eat. We hunt where we must.", next = "hunter", reply = "So we do, and quietly, and with thanks. Remember that the elves are watching, and so is the Earth Mother.", fx = { align = { order = 1 } } },
-        { text = "Something else, teacher.", next = "hunter" },
+        { text = "Let me take this another way, teacher.", next = "hunter" },
       },
     },
     pet = {
@@ -327,7 +327,7 @@ P:NPC {
       choices = {
         { text = "We go to break Charlga's hold on your people, Mangletooth.", next = "BACK", reply = "*snort* Free them? The tall one talks like a cow-folk, and Mangletooth likes it anyway. Go, and break the chains, and the Razormane will remember.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "We go for plunder. Your people are your own problem.", next = "BACK", reply = "*snort* Plunder, plunder, always plunder with the tall ones. Fine, take the shiny things, and let the squealing be loud enough for Mangletooth to hear.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mangletooth.", next = "BACK" },
+        { text = "Let's speak of something else, Mangletooth.", next = "BACK" },
       },
     },
     xcl_rfk = {
@@ -358,7 +358,7 @@ P:NPC {
       choices = {
         { text = "Whatever your priests serve, I'll still tend your sores.", next = "BACK", reply = "*snort* Bless Mangletooth? No tall one ever offered that before. Keep it short, and don't let the cow-folk see, or they'll think Mangletooth went soft.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A Razormane in chains has earned his sores.", next = "BACK", reply = "*snort* Earned, yes, earned from the tauren spears and earned well. Mangletooth wears his bruises proudly, which is more than the priest can say.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mangletooth.", next = "BACK" },
+        { text = "Let me take this another way, Mangletooth.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -543,7 +543,7 @@ P:NPC {
       choices = {
         { text = "A priest's true weapon is the healing, not the staff.", next = "BACK", reply = "Spoken like a true healer, and I'll note it beside the knife and the mace. Still, I've seen the staff, and the healing didn't crack that skull.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A good staff settles arguments faster than prayers do.", next = "BACK", reply = "Ha! That's what the troll told me, almost word for word. I'll put you down as agreeing with him, then, and leave the sermons to the shaman.", fx = { align = { light = -1 } } },
-        { text = "Something else, Tatternack.", next = "BACK" },
+        { text = "I had something else on my mind, Tatternack.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -712,7 +712,7 @@ P:NPC {
       choices = {
         { text = "No, but it stops them taking more.", next = "BACK", reply = "That's true, and it's why I don't blame him or you. The Earth Mother's ground should not be dug for gold, and someone had to stand against it.", fx = { align = { light = -1 } } },
         { text = "I know. I hope he finds peace now.", next = "BACK", reply = "So do I, and I think he might, with time. Kind words like yours help more than you'd think.", fx = { align = { light = 1 } } },
-        { text = "Something else, Byula.", next = "BACK" },
+        { text = "I have another question for you, Byula.", next = "BACK" },
       },
     },
     xpt_byula = {
@@ -754,7 +754,7 @@ P:NPC {
       choices = {
         { text = "I'll sit by your fire and tend whoever limps in.", next = "BACK", reply = "Then the Earth Mother has sent you, and I'll bring you a bowl for your trouble. The herders will grumble and then they'll thank you, in that order.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Scars teach herders to walk faster. Let them keep learning.", next = "BACK", reply = "They do learn, but some of them learn slowly, and I'd rather they lived long enough to finish. Be kinder than that, if you can.", fx = { align = { light = -1 } } },
-        { text = "Something else, Byula.", next = "BACK" },
+        { text = "Can we turn to something else, Byula?", next = "BACK" },
       },
     },
     xwarcl = {

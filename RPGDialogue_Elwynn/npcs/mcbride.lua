@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help steady them when the panic comes.", next = "BACK", reply = "I'd be grateful for it, because a calm voice saves more lives than a sharp blade. Stay close to the new ones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Panic culls the weak, Marshal. Better here than at the front.", next = "BACK", reply = "That's a hard view, and I don't share it. Every recruit I lose here is one less man at the front, so I'll train them, not cull them.", fx = { align = { light = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me take this another way, Marshal.", next = "BACK" },
       },
     },
     xapala = {
@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Then I'll stand on the line, Marshal.", next = "BACK", reply = "Good, then I'll know where to find you when it counts. The recruits fight better with a paladin beside them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll serve where my conscience sends me, Marshal.", next = "BACK", reply = "Then I hope your conscience sends you to the line, because that's where I need you. I'll not order a paladin, but I'll ask.", fx = { align = { order = -1 } } },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
     hu_valley = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Defias by the vineyards, Marshal?", next = "hu_valley2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
     hu_valley2 = {
@@ -172,7 +172,7 @@ P:NPC {
           text = "We're short-lived and we know it, so we build in a hurry, fight in a hurry and pray in between. The brothers would say we're the Light's stubbornest children, and I'd say we're too busy to be anything else." },
       },
       choices = {
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "I had something else on my mind, Marshal.", next = "BACK" },
         { text = "That's all, Marshal.", next = "END" },
       },
     },
@@ -256,6 +256,7 @@ P:NPC {
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "You can save the bowing for the brothers, recruit. Tell me what you need and I'll tell you what I can spare." },
       },
       choices = {
+        { text = "How did you come to be marshal of Northshire?", next = "mb_post" },
         { text = { normal = "I found Rolf's men by the lake, Marshal. I'm sorry.",
                  polite = "I found Rolf's men by the lake, Marshal. I'm truly sorry, sir.",
                  blunt = "Rolf's men are dead by the lake. I'm sorry." }, next = "dd_rolf", when = { questDone = TODO_QUEST("Discover Rolf's Fate") } },
@@ -333,6 +334,54 @@ P:NPC {
       },
     },
 
+    mb_post = {
+      lines = {
+        { id = "mbp_default", narr = "He straightens a little, as soldiers do when asked about their service.", text = "Twenty years in the Stormwind army, most of them in Lordaeron during the Second War. When I came home, the Highlord offered me a command at the front or a valley full of recruits and monks. I took the valley. I'd had enough of fronts." },
+      },
+      choices = {
+        { text = "Do you ever regret it?", next = "mb_po_regret" },
+        { text = "What's the hardest part of the job?", next = "mb_po_hard" },
+        { text = "Training the young is as honorable as any war.", next = "mb_po_honor", fx = { align = { honor = 1 } } },
+        { text = "A soldier belongs at the front, not minding monks.", next = "mb_po_front", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mb_po_regret = {
+      lines = {
+        { id = "mbpr_default", text = "Some nights, when word comes from the north and I'm reading it from a desk instead of a saddle. Then the morning comes, and a recruit who couldn't lift a shield in spring brings me a kobold's candle. I don't regret it then." },
+      },
+      choices = {
+        { text = "That's a good morning.", next = "BACK", reply = "The best kind. Now go make me another one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mb_po_hard = {
+      lines = {
+        { id = "mbph_default", text = "Writing the letters. Every recruit who leaves this valley is somebody's child, and not all of them come home. I write to every family myself. The Highlord says I don't have to. I say I do." },
+      },
+      choices = {
+        { text = "You do, Marshal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mb_po_honor = {
+      lines = {
+        { id = "mbpho_default", text = "I've come round to that view, though it took me years. Any fool can swing a sword. Teaching a farm lad when to hold it back, that's the hard part, and the part that keeps him alive." },
+      },
+      choices = {
+        { text = "Wise words, Marshal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mb_po_front = {
+      lines = {
+        { id = "mbpf_default", narr = "His jaw tightens, but his voice stays level.", text = "I've been to the front, recruit. I've buried more friends than you've met. Every soldier who walks out of this valley alive and able is a front I don't have to hold myself. Mind your tongue." },
+      },
+      choices = {
+        { text = "Yes, Marshal. My apologies.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     kobolds = {
       lines = {
         { id = "k_default", text = "Laugh if you like, but they've moved into Echo Ridge Mine and they come out bolder every week. I'd rather do my laughing after." },
@@ -562,7 +611,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes, Marshal.", next = "BACK" },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     warlock = {
@@ -577,13 +626,13 @@ P:NPC {
     },
     warlock2 = {
       lines = { { id = "warlock2_l", text = "Because the orcs had warlocks, and we lost the First War. That's all the answer I've ever been given, and it's enough to keep me writing the letters." } },
-      choices = { { text = "Something else, Marshal.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Marshal.", next = "BACK" } },
     },
     rogue = {
       lines = { { id = "rogue_l", text = "It was. Jorik Kerridan insists, and I've stopped arguing; a recruit who can't read a cipher can't find his teacher, and that's apparently the first lesson." } },
       choices = {
         { text = "Did you read it before you sent it?", next = "rogue2" },
-        { text = "Something else, Marshal.", next = "BACK" },
+        { text = "Let me take this another way, Marshal.", next = "BACK" },
       },
     },
     rogue2 = {

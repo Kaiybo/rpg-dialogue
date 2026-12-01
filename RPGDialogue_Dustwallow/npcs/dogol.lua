@@ -70,7 +70,7 @@ P:NPC {
       choices = {
         { text = "Why not mine the old shaft yourself?", next = "w7_iron2" },
         { text = "Melting enemy swords seems fitting.", next = "w7_iron3" },
-        { text = "Something else, Do'gol.", next = "BACK" },
+        { text = "I'd like to talk about something else, Do'gol.", next = "BACK" },
       },
     },
     w7_iron2 = {
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "cw_default", text = "The ogres at the gate, and some of the orcs, when they stop being proud. The humans in Theramore have shields too, and Do'gol saw one once, and it was thin as a leaf, so Do'gol does not worry about the humans." } },
       choices = {
         { text = "Thin shields can still turn a blade.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Do'gol.", next = "BACK" },
+        { text = "Let's speak of something else, Do'gol.", next = "BACK" },
       },
     },
     spiders = {
@@ -141,7 +141,7 @@ P:NPC {
     },
     krog = {
       lines = { { id = "k_default", text = "Krog is an orc who thinks too much, and he walks up and down worrying about humans. But Krog is fair to ogres, and he does not shout, so Do'gol does what Krog asks." } },
-      choices = { { text = "Something else, Do'gol.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, Do'gol.", next = "BACK" } },
     },
     smith = {
       lines = { { id = "sm_default", text = "No secret, only more hitting. Heat it more than you think, hit it more than you think, and never let anybody else quench it for you, because they will do it wrong." } },

@@ -43,7 +43,7 @@ P:NPC {
       choices = {
         { text = "Why did the hunter leave?", next = "hu_view2" },
         { text = "He went in first. That counts for something.", next = "hu_view2" },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
     hu_view2 = {
@@ -102,7 +102,7 @@ P:NPC {
       choices = {
         { text = "She deserves the truth, Ryedol, whatever it is.", next = "BACK", reply = "Aye, she does, an' ye're right tae push me. Find out what happened in that digsite, an' I'll write her the truth myself.", fx = { align = { honor = 1 } } },
         { text = "Tell her he's still digging. Spare her until you know.", next = "BACK", reply = "It's a kind lie, an' I've told it before. I'll tell it once more, an' pray ye make it true.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
-        { text = "Something else, Ryedol.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ryedol.", next = "BACK" },
       },
     },
     op_league = {
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it in check down there, Prospector.", next = "BACK", reply = "Good, for I'll no' have it scarin' off the diggers or breakin' the relics. Mind it close.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll let it loose on the troggs and see what's left.", next = "BACK", reply = "An' what's left o' the relics too? Keep it away from the carvin's, or I'll have yer head for it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "Can we turn to something else, Prospector?", next = "BACK" },
       },
     },
     xcl_ulda = {
@@ -215,7 +215,7 @@ P:NPC {
       choices = {
         { text = "Some doors should stay shut, Ryedol.", next = "BACK", reply = "Maybe. But the League never met a door it didnae want tae open, an' I'm League tae the bone.", fx = { align = { order = 1 } } },
         { text = "Then we keep digging and kill whatever comes up.", next = "BACK", reply = "That's the spirit, an' that's Hammertoe talkin' through ye, I swear it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Prospector.", next = "BACK" },
+        { text = "I had something else on my mind, Prospector.", next = "BACK" },
       },
     },
     hello = {
@@ -419,7 +419,7 @@ P:NPC {
       choices = {
         { text = "I'll stand guard, but only if you follow safe procedure.", next = "BACK", reply = "Safe procedure! Yes, of course, absolutely, I'll write it down. Lucien will be thrilled.", fx = { align = { order = 1 } } },
         { text = "Forget procedure. I'll smash them and you can measure the pieces.", next = "BACK", reply = "Smash them? That would rather ruin the data! Though I suppose the pieces would be measurable. No, no, procedure.", fx = { align = { order = -1 } } },
-        { text = "Something else, Lotwil.", next = "BACK" },
+        { text = "Let me take this another way, Lotwil.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -431,7 +431,7 @@ P:NPC {
       choices = {
         { text = "Leave my beast out of your experiments, Lotwil.", next = "BACK", reply = "Of course, of course, your beast is entirely its own creature. I'll find a goat instead.", fx = { align = { light = 1 } } },
         { text = "If it helps the Assembly, my beast can wear your device.", next = "BACK", reply = "Marvellous! The device only tingles slightly, and the fur grows back within a week. Mostly.", fx = { align = { light = -1 } } },
-        { text = "Something else, Lotwil.", next = "BACK" },
+        { text = "Let me ask you about something else, Lotwil.", next = "BACK" },
       },
     },
     druid_q = {
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll start one tonight.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Lotwil.", next = "BACK" },
+        { text = "Let me ask you about something else, Lotwil.", next = "BACK" },
       },
     },
     assembly = {
@@ -593,7 +593,7 @@ P:NPC {
       lines = {
         { id = "ac_default", text = "Great things? From whom, I wonder, since the only people who've heard of us are Lucien and Servo. That's very kind of you, but you needn't flatter a gnome to get a straight answer." },
       },
-      choices = { { text = "Fair. Something else.", next = "BACK" } },
+      choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
     k_mage = {
       lines = {

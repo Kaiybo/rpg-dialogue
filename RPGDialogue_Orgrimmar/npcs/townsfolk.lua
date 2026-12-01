@@ -427,7 +427,7 @@ P:NPC {
       choices = {
         { text = "Hurry. I'd do it again to save the time.", next = "BACK", reply = "Then you'll be back at that spirit healer soon enough. My wind riders are faster than falling, and they don't hurt as much.", fx = { align = { order = -1 } } },
         { text = "Pride. I'll take the long way next time.", next = "BACK", reply = "Good, because the long way is how old riders get old. Or you could just fly, which is what I'm here for.", fx = { align = { order = 1 } } },
-        { text = "Something else, Doras.", next = "BACK" },
+        { text = "I had something else on my mind, Doras.", next = "BACK" },
       },
     },
     xfpala = {
@@ -780,7 +780,7 @@ P:NPC {
         { text = "Cairne is the wisest chieftain the Horde has.", next = "po_cairne", fx = { affinity = 1, opinion = { cairne = "admire", tauren = "respect" } } },
         { text = "I'd not turn my back on a troll.", next = "po_trolls", fx = { trait = { skeptical = 1 }, opinion = { trolls = "distrust" } } },
         { text = "My people came for help, and stayed for the Warchief's honor.", next = "po_tauren", when = { race = "Tauren" }, fx = { affinity = 2, opinion = { warchief = "respect" } } },
-        { text = "Something else, Urtrun.", next = "BACK" },
+        { text = "Let me ask you about something else, Urtrun.", next = "BACK" },
       },
     },
     po_loyal = {
@@ -872,7 +872,7 @@ P:NPC {
       choices = {
         { text = "I fight to win. Coming home is a bonus.", next = "BACK", reply = "That's how the young ones talk, until they bury a friend. I hope you never have to learn it the way I did.", fx = { align = { order = -1 } } },
         { text = "I bring my companions home first, then count kills.", next = "BACK", reply = "Then you're worth more than any list says. Keep that, and you'll make an officer one day.", fx = { align = { order = 1 } } },
-        { text = "Something else, Overlord.", next = "BACK" },
+        { text = "Let's speak of something else, Overlord.", next = "BACK" },
       },
     },
     prej_runthak = {
@@ -1057,7 +1057,7 @@ P:NPC {
         { text = "Some are honorable. A human freed the Warchief.", next = "hu_respect", fx = { align = { light = 1 }, opinion = { humans = "respect" } } },
         { text = "They're dangerous, and there are more of them. Keep watch.", next = "hu_danger", fx = { trait = { cautious = 1 }, opinion = { humans = "dangerous" } } },
         { text = "Their own prince burned my city. I trust none of them.", next = "hu_undead_r", when = { race = "Scourge" }, fx = { opinion = { humans = "distrust" } } },
-        { text = "Something else, Overlord.", next = "BACK" },
+        { text = "Can we turn to something else, Overlord?", next = "BACK" },
       },
     },
     hu_hate = {

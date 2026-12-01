@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Of course, Auntie. I'll leave it outside.", next = "BACK", reply = "Thank you, dear, and mind it doesn't eat the chickens. Sit down and I'll cut you a slice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It goes where I go, Auntie. It always will.", next = "BACK", reply = "Then it can sit by the door and behave itself, and you'll get no pie for it. Rules are rules.", fx = { align = { order = -1 } } },
-        { text = "Something else, Auntie.", next = "BACK" },
+        { text = "Let's speak of something else, Auntie.", next = "BACK" },
       },
     },
     xdruid = {
@@ -107,7 +107,7 @@ P:NPC {
       choices = {
         { text = "Forgive first, Auntie. Let them answer to their own hearts.", next = "BACK", reply = "Easy for you to say, dear, it's not your necklace. I'll think on it, though.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some families earn suspicion. Keep your guard up.", next = "BACK", reply = "I will, and gladly. You've a good head on you, dear.", fx = { align = { light = -1 } } },
-        { text = "Something else, Auntie.", next = "BACK" },
+        { text = "Let me take this another way, Auntie.", next = "BACK" },
       },
     },
     xapala = {
@@ -355,7 +355,7 @@ P:NPC {
       choices = {
         { text = "I'd sooner catch it and return it properly.", next = "BACK", reply = "That's more decent than I'd manage, I'll admit. Do it however you like, so long as she stays off my field.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A sheep it is. The Brackwells won't miss a pig.", next = "BACK", reply = "Ha! I like the way you think. The Brackwells will never know the difference, I promise.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Ma.", next = "BACK" },
+        { text = "I had something else on my mind, Ma.", next = "BACK" },
       },
     },
     xwarcl = {
@@ -394,7 +394,7 @@ P:NPC {
       choices = {
         { text = "Then make peace, Ma. The young ones deserve better.", next = "BACK", reply = "They do, and I'd like to see it, but I'm not the one who can make it happen. Maybe the young ones will.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Old wounds run deep. Some things can't be mended.", next = "BACK", reply = "They do, and I'll not pretend otherwise. But Gramma keeps hoping, and so do I, a little.", fx = { align = { light = -1 } } },
-        { text = "Something else, Ma.", next = "BACK" },
+        { text = "Let me ask you about something else, Ma.", next = "BACK" },
       },
     },
     xapala = {
@@ -403,7 +403,7 @@ P:NPC {
       choices = {
         { text = "There should be. A neighbor must answer for his beast.", next = "BACK", reply = "There should, and I've told the Marshal so till I'm blue in the face, and he just laughs and asks after the carrots.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The law can't fix this. Deal with the pig yourself.", next = "BACK", reply = "That's what I'm asking you to do, dear. Off you go.", fx = { align = { order = -1 } } },
-        { text = "Something else, Ma.", next = "BACK" },
+        { text = "Let me ask you about something else, Ma.", next = "BACK" },
       },
     },
     hu_farm = {
@@ -413,7 +413,7 @@ P:NPC {
       },
       choices = {
         { text = "The Westfall farms had it worse, I hear.", next = "hu_farm2" },
-        { text = "Something else, Ma.", next = "BACK" },
+        { text = "I'd like to talk about something else, Ma.", next = "BACK" },
       },
     },
     hu_farm2 = {
@@ -633,7 +633,7 @@ P:NPC {
       choices = {
         { text = "I believe you, Billy. Knowing things isn't stealing.", next = "BACK", reply = "Thank you! Nobody ever believes me, but you do. I'll tell you anything you want for a pie.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Knowing where things go sounds suspicious, Billy.", next = "BACK", reply = "Everybody says that, but I'm only clever. Ask anyone. Well, don't ask anyone.", fx = { align = { order = 1 } } },
-        { text = "Something else, Billy.", next = "BACK" },
+        { text = "I had something else on my mind, Billy.", next = "BACK" },
       },
     },
     xdruid = {
@@ -681,7 +681,7 @@ P:NPC {
       choices = {
         { text = "Keep praying, Billy, and tell the truth. Both help.", next = "BACK", reply = "I will, I promise, both of them. Mostly the pie one, though.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers don't fix anything, Billy. Clear your own name.", next = "BACK", reply = "I'm trying, honest! It's hard when you're a Maclure.", fx = { align = { light = -1 } } },
-        { text = "Something else, Billy.", next = "BACK" },
+        { text = "I have another question for you, Billy.", next = "BACK" },
       },
     },
     xapala = {

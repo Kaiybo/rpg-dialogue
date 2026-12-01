@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "One day they'll swim again.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Yalda.", next = "BACK" },
+        { text = "I had something else on my mind, Yalda.", next = "BACK" },
       },
     },
   },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Good for Onu.", next = "BACK" },
-        { text = "Something else, Ullanna.", next = "BACK" },
+        { text = "Let me take this another way, Ullanna.", next = "BACK" },
       },
     },
     y_hist = {
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "Weave the green soon.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Ullanna.", next = "BACK" },
+        { text = "Let me ask you about something else, Ullanna.", next = "BACK" },
       },
     },
   },

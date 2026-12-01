@@ -44,7 +44,7 @@ P:NPC {
       choices = {
         { text = "He was lost long before I found him. It was mercy.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "He was dangerous. I'd do it again without regret.", next = "BACK", fx = { align = { light = -1 } } },
-        { text = "Something else, Pelluk.", next = "BACK" },
+        { text = "Let's speak of something else, Pelluk.", next = "BACK" },
       },
     },
     hello = {

@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Then whatever fouls it is still out there.", next = "BACK", reply = "Or under us, in the roots. Keep listening as you travel, and tell me if any other well tastes of what the third one does.", fx = { affinity = 1 } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     hello = {
@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll guard them as carefully as you do.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Corithras.", next = "BACK" },
+        { text = "I had something else on my mind, Corithras.", next = "BACK" },
       },
     },
   },
@@ -337,7 +337,7 @@ P:NPC {
       choices = {
         { text = "I'll pray for every one I'm forced to fell.", next = "BACK", reply = "Then Elune will hear you, and so will they, I think. That is more mercy than most offer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pity won't stop a furbolg's club, so I'll save my prayers.", next = "BACK", reply = "No, it will not, and I would not ask you to die for my pity. Save your prayers, then, and I will say them for you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Athridas.", next = "BACK" },
+        { text = "I have another question for you, Athridas.", next = "BACK" },
       },
     },
     xapala = {
@@ -355,7 +355,7 @@ P:NPC {
       choices = {
         { text = "I'll fight them, but I won't take joy in it.", next = "BACK", reply = "Then you are the warrior I hoped you would be. Joy has no place in a fight like this.", fx = { align = { honor = 1 } } },
         { text = "A foe is a foe, whatever they once were.", next = "BACK", reply = "Then fight them, and I will not stop you. But I will grieve for what they were.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
     xlock = {
@@ -397,7 +397,7 @@ P:NPC {
       choices = {
         { text = "I'll fight carefully. They're sick, not wicked.", next = "BACK", reply = "Thank you, mage. If we find the cure, I want there to be furbolgs left to give it to.", fx = { align = { light = 1 } } },
         { text = "If they attack me, they burn, sick or not.", next = "BACK", reply = "Then they will burn, and I will grieve them. Only do not seek them out.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     hello = {
@@ -494,7 +494,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret not taking the vow?", next = "ne_claw2" },
-        { text = "Something else, Athridas.", next = "BACK" },
+        { text = "I have another question for you, Athridas.", next = "BACK" },
       },
     },
     ne_claw2 = {
@@ -765,7 +765,7 @@ P:NPC {
       },
       choices = {
         { text = "And you believe they can be saved?", next = "ne_before2" },
-        { text = "Something else, Tallonkai.", next = "BACK" },
+        { text = "I had something else on my mind, Tallonkai.", next = "BACK" },
       },
     },
     ne_before2 = {
@@ -1093,7 +1093,7 @@ P:NPC {
       choices = {
         { text = "I'll rest first. Ashenvale can wait a night.", next = "BACK", reply = "Good, and you will reach Ashenvale all the stronger. Sleep well, warrior.", fx = { align = { order = 1 } } },
         { text = "No bed for me. The front won't wait.", next = "BACK", reply = "Then go, and take some tea with you for the road. Ashenvale will still be there tomorrow.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -1147,7 +1147,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you the truth, if you want it.", next = "BACK", reply = "Only if you want to tell it. I am happy either way.", fx = { align = { honor = 1 } } },
         { text = "Better you don't know. Pour the tea.", next = "BACK", reply = "Then I will pour it, and ask nothing. That is what my inn is for.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     dd_ursal = {
@@ -1156,7 +1156,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think the Gnarlpine can be gentle again?", next = "dd_ursal2" },
-        { text = "Something else, Keldamyr.", next = "BACK" },
+        { text = "Can we turn to something else, Keldamyr?", next = "BACK" },
       },
     },
     dd_ursal2 = {

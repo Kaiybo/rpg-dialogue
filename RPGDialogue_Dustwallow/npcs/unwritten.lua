@@ -75,7 +75,7 @@ P:NPC {
       choices = {
         { text = "How do you keep it alive?", next = "w7_roof2" },
         { text = "Plants on a roof in a swamp?", next = "w7_roof3" },
-        { text = "Something else, Uma.", next = "BACK" },
+        { text = "Can we turn to something else, Uma?", next = "BACK" },
       },
     },
     w7_roof2 = {
@@ -198,7 +198,7 @@ P:NPC {
       choices = {
         { text = "Did you fix them?", next = "w7_strange2" },
         { text = "You should've said no.", next = "w7_strange3" },
-        { text = "Something else, Marie.", next = "BACK" },
+        { text = "Let's speak of something else, Marie.", next = "BACK" },
       },
     },
     w7_strange2 = {
@@ -325,7 +325,7 @@ P:NPC {
       choices = {
         { text = "Have you ever cooked together?", next = "w7_morgan2" },
         { text = "Sounds like a petty feud.", next = "w7_morgan3" },
-        { text = "Something else, Craig.", next = "BACK" },
+        { text = "I have another question for you, Craig.", next = "BACK" },
       },
     },
     w7_morgan2 = {
@@ -455,7 +455,7 @@ P:NPC {
       choices = {
         { text = "What did you tell him?", next = "w7_funny2" },
         { text = "Theramore is small.", next = "w7_funny3" },
-        { text = "Something else, Helenia.", next = "BACK" },
+        { text = "Let me ask you about something else, Helenia.", next = "BACK" },
       },
     },
     w7_funny2 = {
@@ -611,7 +611,7 @@ P:NPC {
       choices = {
         { text = "Have you ever done it?", next = "w7_vimes2" },
         { text = "He sounds like a good officer.", next = "w7_vimes3" },
-        { text = "Something else, Timothy.", next = "BACK" },
+        { text = "I'd like to talk about something else, Timothy.", next = "BACK" },
       },
     },
     w7_vimes2 = {
@@ -737,7 +737,7 @@ P:NPC {
       choices = {
         { text = "Why not?", next = "w7_easier2" },
         { text = "I'll change my socks.", next = "w7_easier3" },
-        { text = "Something else, Helaina.", next = "BACK" },
+        { text = "Can we turn to something else, Helaina?", next = "BACK" },
       },
     },
     w7_easier2 = {
@@ -882,7 +882,7 @@ P:NPC {
       choices = {
         { text = "Why was it so hard?", next = "w7_report2" },
         { text = "Reports are just paper.", next = "w7_report3" },
-        { text = "Something else, lieutenant.", next = "BACK" },
+        { text = "Can we turn to something else, lieutenant?", next = "BACK" },
       },
     },
     w7_report2 = {
@@ -1142,7 +1142,7 @@ P:NPC {
       choices = {
         { text = "Has Talks-Loud ever lost?", next = "w7_mace2" },
         { text = "That's a silly name.", next = "w7_mace3" },
-        { text = "Something else, big one.", next = "BACK" },
+        { text = "I have another question for you, big one.", next = "BACK" },
       },
     },
     w7_mace2 = {
@@ -1232,7 +1232,7 @@ P:NPC {
     xorc = {
       lines = { { id = "xxorc_d", text = "Throm-ka, little orc! Rexxar was half orc and Enforcer likes orcs very much, because orcs hit hard and do not talk too long. You stay in Brackenwall as long as you like." } },
       choices = {
-        { text = "Something else, big one.", next = "BACK" },
+        { text = "I have another question for you, big one.", next = "BACK" },
       },
     },
   },
@@ -1276,7 +1276,7 @@ P:NPC {
       lines = { { id = "x7_lair2_l", text = "Her lair, and her brood, and her temper, which is older than your kingdoms. I am the door, mortal, and a door decides who is worth the trouble of opening it for; most of your kind are not." } },
       choices = {
         { text = "Then I'll prove I'm worth the trouble.", next = "BACK", reply = "Many have said so. Some of their skulls are in the corner." },
-        { text = "Something else, dragon.", next = "BACK" },
+        { text = "Let me take this another way, dragon.", next = "BACK" },
       },
     },
     x7_rise = {
@@ -1452,7 +1452,7 @@ P:NPC {
       choices = {
         { text = "What happened in Lordaeron?", next = "w7_lead2" },
         { text = "Some would want vengeance.", next = "w7_lead3" },
-        { text = "Something else, Falgran.", next = "BACK" },
+        { text = "Can we turn to something else, Falgran?", next = "BACK" },
       },
     },
     w7_lead2 = {
@@ -1591,7 +1591,7 @@ P:NPC {
       choices = {
         { text = "Did he say anything?", next = "w7_linen2" },
         { text = "You need a real patient.", next = "w7_linen3" },
-        { text = "Something else, Tamberlyn.", next = "BACK" },
+        { text = "Let me ask you about something else, Tamberlyn.", next = "BACK" },
       },
     },
     w7_linen2 = {

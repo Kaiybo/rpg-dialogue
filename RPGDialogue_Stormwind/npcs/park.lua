@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Then I'll take only what I must, Sheldras.", next = "BACK", reply = "Then the forest will keep a place for you, even in this city of stone. Walk lightly.", fx = { align = { honor = 1 } } },
         { text = "The city's slow, Sheldras. I'll take what I like.", next = "BACK", reply = "The city is slow, but it is not deaf, and neither is the forest. Remember that when you are taken in turn.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Sheldras.", next = "BACK" },
+        { text = "Let's speak of something else, Sheldras.", next = "BACK" },
       },
     },
     xmage = {
@@ -244,7 +244,7 @@ P:NPC {
       choices = {
         { text = "Stone or tree, the balance is the same.", next = "BACK", reply = "It is, and you'll find that the old druids in Moonglade agree with you, even if the young ones in Darnassus don't.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll go to Darnassus and learn it properly.", next = "BACK", reply = "Go, and give Mathrengyl my greetings. Come back and tell me if the Enclave taught you anything I didn't.", fx = { align = { order = 1 } } },
-        { text = "Something else, Sheldras.", next = "BACK" },
+        { text = "Can we turn to something else, Sheldras?", next = "BACK" },
       },
     },
     d_human = {
@@ -430,7 +430,7 @@ P:NPC {
       choices = {
         { text = "I'll tell you what I know, and leave the moss alone.", next = "BACK", reply = "Then you are more sensible than I feared. Leave the moss to me, and I will let you know what feeds it.", fx = { align = { light = 1 } } },
         { text = "Whatever feeds it is my business, Shylamiir.", next = "BACK", reply = "Then I will find out on my own, as I always do, and I will not thank you for the trouble.", fx = { align = { light = -1 } } },
-        { text = "Something else, Shylamiir.", next = "BACK" },
+        { text = "Let's speak of something else, Shylamiir.", next = "BACK" },
       },
     },
     xmage = {

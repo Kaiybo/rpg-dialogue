@@ -40,7 +40,7 @@ P:NPC {
       choices = {
         { text = "What will the visions show me?", next = "x7_next2" },
         { text = "I've already walked the Rite of Vision.", next = "x7_next2", when = { minLevel = 8 } },
-        { text = "Something else, Seer.", next = "BACK" },
+        { text = "Let's speak of something else, Seer.", next = "BACK" },
       },
     },
     x7_next2 = {
@@ -66,7 +66,7 @@ P:NPC {
       choices = {
         { text = "A rite must be finished, whatever else happens.", next = "BACK", reply = "It must. A promise half kept is a promise broken, whatever the reason.", fx = { align = { honor = 1 } } },
         { text = "A friend's wound comes before any rite.", next = "BACK", reply = "Hawkwind still says so, and he is chief of Narache, so perhaps we were both right.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Seer.", next = "BACK" },
+        { text = "I have another question for you, Seer.", next = "BACK" },
       },
     },
     hello = {
@@ -105,7 +105,7 @@ P:NPC {
       choices = {
         { text = "Did the land ever recover?", next = "w7_ruin2" },
         { text = "The quilboar only did what beasts do.", next = "w7_ruin3" },
-        { text = "Something else, Seer.", next = "BACK" },
+        { text = "Can we turn to something else, Seer?", next = "BACK" },
       },
     },
     w7_ruin2 = {
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Strength is the first Rite, then Vision, then Wisdom, as the Earth Mother set them. Each one teaches the next, so a brave who skips strength will never have the vision to see what it is for." } },
       choices = {
         { text = "And what is strength for?", next = "rite2" },
-        { text = "Something else, Seer.", next = "BACK" },
+        { text = "Let me ask you about something else, Seer.", next = "BACK" },
       },
     },
     rite2 = {

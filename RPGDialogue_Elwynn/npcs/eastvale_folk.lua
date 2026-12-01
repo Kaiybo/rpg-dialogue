@@ -47,7 +47,7 @@ P:NPC {
       lines = {
         { id = "dd_rolf_sara2a", text = "Well, the timber will wait till morning, and so will I. Thank you for bringing Thomas an answer, because a guard who doesn't know is worse company than one who's grieving." },
       },
-      choices = { { text = "Something else, Sara.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, Sara.", next = "BACK" } },
     },
 
     xdsham = {
@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "Make it plain, then. I'll not frighten the loggers.", next = "BACK", reply = "Plain grey, then, and a nice collar, and the loggers will think you're a scribe. That's the sort of respectable I like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Make it dark. Let them wonder what I am.", next = "BACK", reply = "Dark, with a wide hood, and they'll whisper about you all winter. I'll not stop you, but don't tell them I sewed it.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sara.", next = "BACK" },
+        { text = "I have another question for you, Sara.", next = "BACK" },
       },
     },
     xdruid = {
@@ -116,7 +116,7 @@ P:NPC {
       choices = {
         { text = "The truth must come out, whoever it touches.", next = "BACK", reply = "It must, I suppose, but I'd hate to be the one who tells it. Maybe you'll find out before I have to.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Leave it be, Sara. A man's past is his own.", next = "BACK", reply = "That's what I keep telling myself, and it's good to hear someone say it. I'll keep my eyes on my needle.", fx = { align = { order = -1 } } },
-        { text = "Something else, Sara.", next = "BACK" },
+        { text = "Let me take this another way, Sara.", next = "BACK" },
       },
     },
     hello = {
@@ -303,7 +303,7 @@ P:NPC {
       choices = {
         { text = "I'd sooner carry the water myself, Gerard.", next = "BACK", reply = "Suit yourself, friend, and I'll be glad of the company on the walk. The pails don't get any lighter.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I know something that could fetch it, if you don't mind the smell.", next = "BACK", reply = "I've smelled worse in the bottom rows after a boar's been through. I'll think on it, and I'll not tell Pa.", fx = { align = { light = -1 } } },
-        { text = "Something else, Gerard.", next = "BACK" },
+        { text = "Can we turn to something else, Gerard?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -439,7 +439,7 @@ P:NPC {
       lines = {
         { id = "wr_default", text = "Folk say there's murlocs up the streams to the east. I don't know what murlocs do in water, and I don't want to drink it to find out." },
       },
-      choices = { { text = "Fair.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
+      choices = { { text = "Fair enough, then.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
     },
 
     billy = {

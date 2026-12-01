@@ -100,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Selling to the Defias aids them, Antonio. It must stop.", next = "BACK", reply = "Stop, is it? And who'll keep the bandits from slitting my purse when I stop? I'll think on it, but a peddler can't afford enemies on both sides of the road.", fx = { align = { order = 1 } } },
         { text = "A man must eat. I won't judge you for it.", next = "BACK", reply = "That's kinder than I expected from somebody in plate. I'll not forget it, and I'll not sell them anything sharper than boots, I promise you that much.", fx = { align = { order = -1 } } },
-        { text = "Something else, Antonio.", next = "BACK" },
+        { text = "Can we turn to something else, Antonio?", next = "BACK" },
       },
     },
     hello = {

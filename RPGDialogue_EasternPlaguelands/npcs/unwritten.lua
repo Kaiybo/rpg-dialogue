@@ -823,7 +823,7 @@ P:NPC {
       lines = { { id = "ch_default", text = "It has, and not by luck. Light's Hope stands on hallowed ground, where the Scourge's power falters. The Argent Dawn kept the faith here when there was little else left to keep." } },
       choices = {
         { text = "Who commands the Dawn here, besides you?", next = "dawn" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Let me ask you about something else, Commander.", next = "BACK" },
       },
     },
     dawn = {
@@ -1157,7 +1157,7 @@ P:NPC {
     },
     rivals2 = {
       lines = { { id = "r2_default", text = "Honorable enough. He has never lied to me, and I have never cut his throat while he slept. In these lands, that is nearly friendship." } },
-      choices = { { text = "Ha. Something else.", next = "BACK" } },
+      choices = { { text = "Ha! Let me ask you about something else.", next = "BACK" } },
     },
   },
   topics = {

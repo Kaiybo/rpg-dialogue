@@ -56,7 +56,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight for those who can't.", next = "BACK", reply = "Then you're closer to the Light than you know, and I'll be proud to stand beside you.", fx = { align = { light = 1 } } },
         { text = "I fight for myself. The Light can watch.", next = "BACK", reply = "It does watch, child, and it's patient with you. So am I, and I'll be here on the day you find you're fighting for more than yourself.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -195,7 +195,7 @@ P:NPC {
       lines = {
         { id = "lm_default", text = "Whoever's next to you; that's the trick of it. Nobody carries their own for long, if they let anyone near." },
       },
-      choices = { { text = "Something else, Brother.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Brother.", next = "BACK" } },
     },
 
     path = {

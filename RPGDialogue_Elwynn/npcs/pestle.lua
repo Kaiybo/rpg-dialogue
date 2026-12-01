@@ -50,7 +50,7 @@ P:NPC {
       choices = {
         { text = "Better your candles than theirs. You're doing good.", next = "BACK", reply = "I like to think so, and it helps me sleep, a little, so long as I don't ask what they light them for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You shouldn't wonder, William. It's not your business.", next = "BACK", reply = "You're probably right, and I'll try to stop. It's hard not to wonder, with all that chanting.", fx = { align = { light = -1 } } },
-        { text = "Something else, William.", next = "BACK" },
+        { text = "Can we turn to something else, William?", next = "BACK" },
       },
     },
     xwarcl = {

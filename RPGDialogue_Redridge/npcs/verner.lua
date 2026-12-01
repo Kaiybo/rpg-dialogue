@@ -72,7 +72,7 @@ P:NPC {
       choices = {
         { text = "I'll bring you every scrap I find.", next = "BACK", reply = "That's a kindness, and the horses will thank you, or the smith will anyway. Even a rusted gnoll's blade is better than nothing in this forge.", fx = { align = { honor = 1 } } },
         { text = "I'll keep what I find. Iron's worth coin.", next = "BACK", reply = "Suit yourself, though iron's worth more on a soldier than in a purse. Sell it to someone who'll turn it into gnoll-killers, at least.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Verner.", next = "BACK" },
+        { text = "Can we turn to something else, Verner?", next = "BACK" },
       },
     },
     xrogue = {
@@ -111,7 +111,7 @@ P:NPC {
       choices = {
         { text = "Every creature deserves a prayer. I'll say one for them.", next = "BACK", reply = "That's a kinder thought than I've managed lately. Say one for the foals, and I'll say one for the gnolls, and we'll see whose is answered.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to pray the gnolls choke, as you say.", next = "BACK", reply = "Now there's a prayer I can get behind. Put a word in for my fences while you're at it.", fx = { align = { light = -1 } } },
-        { text = "Something else, Verner.", next = "BACK" },
+        { text = "Let me take this another way, Verner.", next = "BACK" },
       },
     },
     xapala = {
@@ -120,7 +120,7 @@ P:NPC {
       choices = {
         { text = "I'll drive the gnolls off your hill myself.", next = "BACK", reply = "Do that, and I'll sing your praises to every horse in Lakeshire, and the folk besides. The foals have had enough of being dinner.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your horses, your trouble, Verner. Build a better fence.", next = "BACK", reply = "A better fence, says the stranger, while the Guard takes every nail I make. I'll build it from wishes, then.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Verner.", next = "BACK" },
+        { text = "Let me take this another way, Verner.", next = "BACK" },
       },
     },
     hello = {

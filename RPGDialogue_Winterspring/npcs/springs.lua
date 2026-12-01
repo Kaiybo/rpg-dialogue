@@ -54,7 +54,7 @@ P:NPC {
       choices = {
         { text = "Then I'll fight them hard but cleanly. They're sick, not wicked.", next = "BACK", reply = "That's a warrior's heart wi' a healer's sense in it, an' I'm glad o' both. Clean an' quick is the kindest thing ye can give a sick beast.", fx = { align = { light = 1 } } },
         { text = "Sick or not, they're dangerous. I'll cut them down without pity.", next = "BACK", reply = "I'll no' argue they're dangerous, but pity costs ye nothin' an' it's all they've got left. Mind yer temper doesnae turn ye into what the firewater turned them into.", fx = { align = { light = -1 } } },
-        { text = "Something else, Donova.", next = "BACK" },
+        { text = "Let's speak of something else, Donova.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "hst_d", text = "Funny ye should ask, for there's a fellow walks the high road who's the friendliest soul ye ever met, all smiles an' good mornin's, an' every beast in the valley runs from him. Even the frostsabers, an' they fear nothin'. I put it down tae his cologne, but I've a feelin' a hunter might think otherwise." } },
       choices = {
         { text = "Beasts don't flee from cologne. I'll look into him.", next = "BACK", reply = "Then take care, for a man who smiles that much is hidin' his teeth.", fx = { trait = { curious = 1 } } },
-        { text = "Something else, Donova.", next = "BACK" },
+        { text = "Let's speak of something else, Donova.", next = "BACK" },
       },
     },
   },
@@ -343,7 +343,7 @@ P:NPC {
       choices = {
         { text = "I'll take the E'ko with respect for the spirits, Mau'ari.", next = "BACK", reply = "Den you be a warrior de spirits like, mon, and dat be rarer than you think. Respect cost you nothing and it keep de cold ones off your back.", fx = { align = { light = 1 } } },
         { text = "Spirits or not, I'll take whatever makes me stronger.", next = "BACK", reply = "Ha, honest at least, mon, and strength be a fine thing to want. Just remember de spirits got long memories, and dey know who took without a thank you.", fx = { align = { light = -1 } } },
-        { text = "Something else, Mau'ari.", next = "BACK" },
+        { text = "I have another question for you, Mau'ari.", next = "BACK" },
       },
     },
     hunter_ma = {

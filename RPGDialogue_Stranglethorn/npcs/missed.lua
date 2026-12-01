@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "It better be, pal. That secret's worth more than the fish." },
-        { text = "Something else, Jang.", next = "BACK" },
+        { text = "Can we turn to something else, Jang?", next = "BACK" },
       },
     },
     x7_ratchet = {
@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "x7_ratchet2_l", text = "Somebody rich who doesn't want anyone knowing they eat contest fish, is my guess, a trade prince or somebody's admiral. I'll cut him out one day, pal, the year my contract runs out, and he'll know it's coming, and he'll respect me for it." } },
       choices = {
         { text = "Goblins respect anyone who out-deals them.", next = "BACK", reply = "Now you're talkin' my language, friend." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     w8_fish = {
@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "You might be good at it.", next = "w8_fish2" },
         { text = "Smart. The money's in the buying.", next = "w8_fish2" },
-        { text = "Something else, Jang.", next = "BACK" },
+        { text = "I had something else on my mind, Jang.", next = "BACK" },
       },
     },
     w8_fish2 = {
@@ -179,7 +179,7 @@ P:NPC {
       lines = { { id = "x7_hex2_l", text = "A bundle of feathers and bone hangs at every landing, and when one of Hakkar's people passes, de feathers turn black by mornin'. Two turned last moon, {class}, and Falthir smelled de blood on de wind de same night." } },
       choices = {
         { text = "Then the isle is watched.", next = "BACK", reply = "It is, and it watches back. Dat is what charms are for." },
-        { text = "Something else, Maywiki.", next = "BACK" },
+        { text = "I had something else on my mind, Maywiki.", next = "BACK" },
       },
     },
     x7_loud = {
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "And some don't come back.", next = "w8_hear2" },
         { text = "That sounds like a hard way to learn.", next = "w8_hear2" },
-        { text = "Something else, Maywiki.", next = "BACK" },
+        { text = "Let me take this another way, Maywiki.", next = "BACK" },
       },
     },
     w8_hear2 = {

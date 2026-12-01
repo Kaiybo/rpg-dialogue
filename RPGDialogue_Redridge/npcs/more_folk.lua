@@ -888,7 +888,7 @@ P:NPC {
       lines = { { id = "d6_night2_a", text = "Eleven last night, up from seven at harvest, so there are more of them than there were. I tell the Marshal the count every morning, and he writes it down without saying anything, which tells me he's counting too." } },
       choices = {
         { text = "Eleven fires. I'll keep that in mind.", next = "BACK", fx = { learn = { "redridge_gnolls" } } },
-        { text = "Something else, Ashlock.", next = "BACK" },
+        { text = "Let me ask you about something else, Ashlock.", next = "BACK" },
       },
     },
 
@@ -1049,7 +1049,7 @@ P:NPC {
       },
       choices = {
         { text = "A town that mends its own coats. I like that.", next = "BACK" },
-        { text = "Something else, Amy.", next = "BACK" },
+        { text = "Let me take this another way, Amy.", next = "BACK" },
       },
     },
     d6_fall = {
@@ -1215,7 +1215,7 @@ P:NPC {
       choices = {
         { text = "Do you miss it?", next = "d6_shop2" },
         { text = "I'm a tailor too. How did you lose it?", next = "d6_shop2", when = { profession = "Tailoring" } },
-        { text = "Something else, Franklin.", next = "BACK" },
+        { text = "Can we turn to something else, Franklin?", next = "BACK" },
       },
     },
     d6_shop2 = {
@@ -1240,7 +1240,7 @@ P:NPC {
       lines = { { id = "d6_mend2_a", text = "So far, and he's been up to the Stonewatch road twice since and come back both times. I've three other soldiers asking whether I can sew an arrow into theirs, and I've told them they'll have to get shot first, which seems to have cooled their interest." } },
       choices = {
         { text = "That's a sound policy.", next = "BACK", fx = { learn = { "stonewatch_keep" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
 
@@ -1401,7 +1401,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the red pepper, then.", next = "BACK" },
-        { text = "Something else, Gloria.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gloria.", next = "BACK" },
       },
     },
     d6_spice = {
@@ -1416,7 +1416,7 @@ P:NPC {
       lines = { { id = "d6_spice2_a", text = "Their beasts lick it and they camp beside it, dear, and nobody's brave enough to argue with a gnoll over salt. If someone ever cleared them off that hill, I'd fill a cart and salt every ham in Lakeshire for free, and I'd say so to the Marshal's face." } },
       choices = {
         { text = "Then I'll see about those gnolls.", next = "BACK", fx = { learn = { "redridge_gnolls" } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
 
@@ -1577,7 +1577,7 @@ P:NPC {
       },
       choices = {
         { text = "Practical leather for a practical town.", next = "BACK" },
-        { text = "Something else, Clyde.", next = "BACK" },
+        { text = "Can we turn to something else, Clyde?", next = "BACK" },
       },
     },
     d6_war = {

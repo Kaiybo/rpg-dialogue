@@ -74,15 +74,15 @@ P:NPC {
     },
     op_tithe_1 = {
       lines = { { id = "op_tithe_r1", text = "That's what my father would have said, and he's long in the ground, so I'll take it as his vote. The tithe goes up the road next week, light as it is." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, then.", next = "BACK" } },
     },
     op_tithe_2 = {
       lines = { { id = "op_tithe_r2", text = "Ha! Salma will kiss you, and Gryan will scowl at you, and I'll lie awake a night or two. You might be right, which is the worst part." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, then.", next = "BACK" } },
     },
     op_tithe_3 = {
       lines = { { id = "op_tithe_r3", text = "Now that's a thought I hadn't had, and I've had most of them, sitting here. The Militia eat what they're given and say thank you, which is more than Stormwind Keep ever did." } },
-      choices = { { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, then.", next = "BACK" } },
     },
     xdsham = {
       big = true,
@@ -101,7 +101,7 @@ P:NPC {
       choices = {
         { text = "I'll aim carefully and leave the ploughing to you.", next = "BACK", reply = "Good, and I'll hold you to that, because every row out there is a winter's bread. Knock them down and leave the rest to me.", fx = { align = { order = 1 } } },
         { text = "If the field burns, at least the watchers burn too.", next = "BACK", reply = "Burn my field and you can plough it yourself next spring. Mind where you aim.", fx = { align = { order = -1 } } },
-        { text = "Something else, Saldean.", next = "BACK" },
+        { text = "Can we turn to something else, Saldean?", next = "BACK" },
       },
     },
     xwarcl = {
@@ -155,7 +155,7 @@ P:NPC {
       choices = {
         { text = "That's faith holding you up, Saldean. Don't let go of it.", next = "BACK", reply = "I'll try, though some mornings it's hard to say which of us is holding which. Salma would say faith, and she's usually right.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "That's your own stubbornness. Give yourself the credit.", next = "BACK", reply = "Ha, I'll take that, since nobody else will give me credit for anything. Salma will say otherwise.", fx = { align = { light = -1 } } },
-        { text = "Something else, Saldean.", next = "BACK" },
+        { text = "Let's speak of something else, Saldean.", next = "BACK" },
       },
     },
     xapala = {
@@ -164,7 +164,7 @@ P:NPC {
       choices = {
         { text = "The Silver Hand stands with those who stay. So will I.", next = "BACK", reply = "Then you're welcome at my table, and Salma will make sure you leave full. The Silver Hand's always welcome out here.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A lone farm out here isn't worth defending, Saldean.", next = "BACK", reply = "It's worth defending to me, and to Salma, and to my grandfather in the ground. That's enough.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Saldean.", next = "BACK" },
+        { text = "Can we turn to something else, Saldean?", next = "BACK" },
       },
     },
     hu_bread = {
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "And now the Keep sends nothing back.", next = "hu_bread2" },
-        { text = "Something else, Saldean.", next = "BACK" },
+        { text = "I have another question for you, Saldean.", next = "BACK" },
       },
     },
     hu_bread2 = {

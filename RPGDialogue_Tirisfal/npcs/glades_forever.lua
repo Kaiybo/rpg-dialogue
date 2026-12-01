@@ -846,7 +846,7 @@ P:NPC {
       },
       choices = {
         { text = "That's the best case against flying I've heard.", next = "BACK", reply = "I've had a long time on this platform to perfect it. The goblins have heard it too, and they offered me a discount.", fx = { affinity = 1 } },
-        { text = "Something else, Deyrek.", next = "BACK" },
+        { text = "I have another question for you, Deyrek.", next = "BACK" },
       },
     },
     tally = {
@@ -1039,7 +1039,7 @@ P:NPC {
       },
       choices = {
         { text = "A wise dog learns the first time.", next = "BACK", reply = "He's wiser than I am, then, because I still go and watch them every week." },
-        { text = "Something else, Relreo.", next = "BACK" },
+        { text = "I have another question for you, Relreo.", next = "BACK" },
       },
     },
     ring = {
@@ -1225,7 +1225,7 @@ P:NPC {
       },
       choices = {
         { text = "That's all a wall is for.", next = "BACK", reply = "It is. People think a wall is to keep things out, but mostly it's so you needn't look at them." },
-        { text = "Something else, Adelbert.", next = "BACK" },
+        { text = "I'd like to talk about something else, Adelbert.", next = "BACK" },
       },
     },
     goeast = {
@@ -1402,7 +1402,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take your thanks east with me.", next = "BACK", reply = "Do, if you're going. And look back at the wall once, so I can tell Adelbert I saw you wave." },
-        { text = "Something else, Rickard.", next = "BACK" },
+        { text = "Let me ask you about something else, Rickard.", next = "BACK" },
       },
     },
     ridge = {

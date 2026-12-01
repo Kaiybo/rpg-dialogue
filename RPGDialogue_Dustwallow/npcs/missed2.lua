@@ -103,7 +103,7 @@ P:NPC {
       choices = {
         { text = "Have you ever been wrong about one?", next = "w7_keep2" },
         { text = "That's harsh.", next = "w7_keep3" },
-        { text = "Something else, Combat Master.", next = "BACK" },
+        { text = "Let me ask you about something else, Combat Master.", next = "BACK" },
       },
     },
     w7_keep2 = {
@@ -248,7 +248,7 @@ P:NPC {
       choices = {
         { text = "Teach me one of them.", next = "w7_after2" },
         { text = "Forms won't save you in a real fight.", next = "w7_after3" },
-        { text = "Something else, Szigeti.", next = "BACK" },
+        { text = "I'd like to talk about something else, Szigeti.", next = "BACK" },
       },
     },
     w7_after2 = {
@@ -394,7 +394,7 @@ P:NPC {
       choices = {
         { text = "Does it work?", next = "w7_speech2" },
         { text = "That's not much of a speech.", next = "w7_speech3" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },
     w7_speech2 = {
@@ -540,7 +540,7 @@ P:NPC {
       choices = {
         { text = "Did you keep the note?", next = "w7_sara2" },
         { text = "She'll make a fine guard.", next = "w7_sara3" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     w7_sara2 = {
@@ -631,7 +631,7 @@ P:NPC {
       choices = {
         { text = "With your fists? Truly?", next = "x7_patrol2" },
         { text = "That sounds like luck more than strength.", next = "x7_patrol2" },
-        { text = "Something else, Jarad.", next = "BACK" },
+        { text = "I have another question for you, Jarad.", next = "BACK" },
       },
     },
     x7_patrol2 = {
@@ -642,7 +642,7 @@ P:NPC {
       choices = {
         { text = "Strength is fine, but trust your comrades more.", next = "BACK", reply = "I'm learning. Slowly. Don't tell Lana she was right.", fx = { align = { order = 1 } } },
         { text = "A strong arm settles most things. You did fine.", next = "BACK", reply = "That's what I keep saying! Nobody in this yard listens.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     hello = {
@@ -675,7 +675,7 @@ P:NPC {
       choices = {
         { text = "Does the dock master mind?", next = "w7_lift2" },
         { text = "Strength alone won't beat Kahil.", next = "w7_lift3" },
-        { text = "Something else, Jarad.", next = "BACK" },
+        { text = "Let me take this another way, Jarad.", next = "BACK" },
       },
     },
     w7_lift2 = {
@@ -788,7 +788,7 @@ P:NPC {
       lines = { { id = "x7_lady2_l", text = "She sent down a note asking whether Kahil was all right, and another asking that the rail be mended. The captain kept the first one, and I think he sleeps with it under his pillow." } },
       choices = {
         { text = "She cares for her guards, then.", next = "BACK", reply = "She knows every one of our names, which is more than some captains manage." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     x7_team = {
@@ -843,7 +843,7 @@ P:NPC {
       choices = {
         { text = "Do you ever regret it?", next = "w7_else2" },
         { text = "Sailmaking sounds safer.", next = "w7_else3" },
-        { text = "Something else, Lana.", next = "BACK" },
+        { text = "I have another question for you, Lana.", next = "BACK" },
       },
     },
     w7_else2 = {
@@ -959,7 +959,7 @@ P:NPC {
       },
       choices = {
         { text = "Add that I'm hard to read.", next = "BACK", reply = "I'll add that you said so, which is not the same thing." },
-        { text = "Something else, Tark.", next = "BACK" },
+        { text = "Let me ask you about something else, Tark.", next = "BACK" },
       },
     },
     x7_ships = {
@@ -974,7 +974,7 @@ P:NPC {
       lines = { { id = "x7_ships2_l", text = "Kul Tiras doesn't send timber here any more, and the Lady doesn't seem in a hurry to ask. I think she'd sooner have fishing boats than warships, and as a shipwright I can't say she's wrong; a fishing boat has never started a war." } },
       choices = {
         { text = "A town should still be able to defend itself.", next = "BACK", reply = "It should, and the mages in the tower are our real fleet, I suppose." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     ychange = {
@@ -1044,7 +1044,7 @@ P:NPC {
       choices = {
         { text = "Does it work on everyone?", next = "w7_predict2" },
         { text = "That's a cold way to see people.", next = "w7_predict3" },
-        { text = "Something else, Tark.", next = "BACK" },
+        { text = "I have another question for you, Tark.", next = "BACK" },
       },
     },
     w7_predict2 = {
@@ -1219,7 +1219,7 @@ P:NPC {
       choices = {
         { text = "That's simple advice.", next = "w7_hold2" },
         { text = "You should hit back harder.", next = "w7_hold3" },
-        { text = "Something else, Edward.", next = "BACK" },
+        { text = "I'd like to talk about something else, Edward.", next = "BACK" },
       },
     },
     w7_hold2 = {
@@ -1325,7 +1325,7 @@ P:NPC {
       choices = {
         { text = "Do you miss that life?", next = "w7_alleys2" },
         { text = "Once a thief, always a thief.", next = "w7_alleys3" },
-        { text = "Something else, Kahil.", next = "BACK" },
+        { text = "I'd like to talk about something else, Kahil.", next = "BACK" },
       },
     },
     w7_alleys2 = {
@@ -1438,7 +1438,7 @@ P:NPC {
       choices = {
         { text = "What's the best lesson you've found?", next = "x7_read2" },
         { text = "Wars aren't won in books.", next = "x7_read2" },
-        { text = "Something else, Narrisha.", next = "BACK" },
+        { text = "Let's speak of something else, Narrisha.", next = "BACK" },
       },
     },
     x7_read2 = {
@@ -1460,7 +1460,7 @@ P:NPC {
       lines = { { id = "x7_kahil2_l", text = "In a long fight in the marsh, it might be the only way that works. An ogre swings until it's tired, and Kahil would still be dancing; I just wish he didn't lose every copper at the dice table afterwards." } },
       choices = {
         { text = "Every fighter has a weakness.", next = "BACK", reply = "His is a pair of bone dice. Mine, Tark tells me, is Lana." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
     yleave = {
@@ -1530,7 +1530,7 @@ P:NPC {
       choices = {
         { text = "Do you resent him?", next = "w7_criton2" },
         { text = "He was right to test you.", next = "w7_criton3" },
-        { text = "Something else, Narrisha.", next = "BACK" },
+        { text = "I'd like to talk about something else, Narrisha.", next = "BACK" },
       },
     },
     w7_criton2 = {
@@ -1622,7 +1622,7 @@ P:NPC {
       lines = { { id = "x7_teach2_l", text = "Farran says the same: just shoot beside them and let them copy. I tried it once, and the lad next to me hit the barracks roof, so I've been waiting for my nerve to come back." } },
       choices = {
         { text = "One roof isn't a reason to stop.", next = "BACK", reply = "That's fair. I'll try again on a dry day, with the roof well out of range." },
-        { text = "Something else, Lasiter.", next = "BACK" },
+        { text = "Let me take this another way, Lasiter.", next = "BACK" },
       },
     },
     x7_face = {
@@ -1640,7 +1640,7 @@ P:NPC {
       },
       choices = {
         { text = "Aim for the tusks, then.", next = "BACK", reply = "I always do. They're the only part that isn't the captain." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     ybow = {
@@ -1710,7 +1710,7 @@ P:NPC {
       choices = {
         { text = "That's impressive.", next = "w7_long2" },
         { text = "Murlocs are easy targets.", next = "w7_long3" },
-        { text = "Something else, Lasiter.", next = "BACK" },
+        { text = "Can we turn to something else, Lasiter?", next = "BACK" },
       },
     },
     w7_long2 = {
@@ -1800,7 +1800,7 @@ P:NPC {
       choices = {
         { text = "Magic must be watched. You're right.", next = "BACK", reply = "It must. Elune gave us the night so that someone would be awake to do it.", fx = { align = { light = 1 } } },
         { text = "Their magic keeps Theramore safe. Trust it.", next = "BACK", reply = "I trust the Lady. Magic I have never trusted, and I am too old to start.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     x7_stair = {
@@ -1971,7 +1971,7 @@ P:NPC {
       lines = { { id = "x7_tide2_l", text = "It keeps the ogres off, and the raptors, and it would keep an army off too, for half a day. That's the point of Sentry Point, if you like: the sea guards the causeway while I guard the road, and between us Theramore gets its warning." } },
       choices = {
         { text = "The sea makes a good sentry.", next = "BACK", reply = "Better than some of mine. It never sleeps and it never complains." },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
     },
     x7_vimes = {
@@ -1988,7 +1988,7 @@ P:NPC {
       lines = { { id = "x7_vimes2_l", text = "That some of the men who've gone over to the deserters were men he trained himself. He won't say it, but I've seen him read the rolls from Lost Point, and he reads every name twice." } },
       choices = {
         { text = "A commander who cares for his men is rare.", next = "BACK", reply = "It is. It's also how a commander ends up tired." },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     yhorde = {
@@ -2057,7 +2057,7 @@ P:NPC {
       choices = {
         { text = "Has the beacon ever been lit?", next = "w7_men2" },
         { text = "That's not much of a garrison.", next = "w7_men3" },
-        { text = "Something else, Captain.", next = "BACK" },
+        { text = "I have another question for you, Captain.", next = "BACK" },
       },
     },
     w7_men2 = {

@@ -32,7 +32,7 @@ P:NPC {
       choices = {
         { text = "And when the crowd won't bid at all?", next = "x7_price2" },
         { text = "I'd have priced that brass bird higher.", next = "x7_price2" },
-        { text = "Something else, Stampi.", next = "BACK" },
+        { text = "Let me ask you about something else, Stampi.", next = "BACK" },
       },
     },
     x7_price2 = {
@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "x7_regular2_l", text = "I never ask the apothecary, and he never tells. The grandmother I have asked, and she says a calf with a whistle is a calf who can be found when it wanders, which is wiser than anything I have ever said at the block." } },
       choices = {
         { text = "That's the best reason to buy anything.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Something else, Stampi.", next = "BACK" },
+        { text = "I'd like to talk about something else, Stampi.", next = "BACK" },
       },
     },
     hello = {

@@ -56,19 +56,19 @@ P:NPC {
     },
     op_gnomes_1 = {
       lines = { { id = "op_gnomes_r1", text = "That's Gaxim's view exactly, though he usually adds 'and then they explode'. I'll tell him you said it; he collects compliments the way I collect scales." } },
-      choices = { { text = "Something else, Collin.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Collin.", next = "BACK" } },
     },
     op_gnomes_2 = {
       lines = { { id = "op_gnomes_r2", text = "It's the very thing I worry about with my own craft: power first, understanding later. I'd only add that they were betrayed from inside, and that's harder to guard against." } },
-      choices = { { text = "Something else, Collin.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, Collin?", next = "BACK" } },
     },
     op_gnomes_3 = {
       lines = { { id = "op_gnomes_r3", text = "Their flying machines, yes, and their cannons, all through the war against the Horde. A sensible answer, and the one I'd give at court." } },
-      choices = { { text = "Something else, Collin.", next = "BACK" } },
+      choices = { { text = "I have another question for you, Collin.", next = "BACK" } },
     },
     op_gnomes_4 = {
       lines = { { id = "op_gnomes_r4", text = "Forgive me, I put that badly. Gaxim speaks of the traitor's name the way some men speak of the plague, and I should have remembered it." } },
-      choices = { { text = "Something else, Collin.", next = "BACK" } },
+      choices = { { text = "Let's speak of something else, Collin.", next = "BACK" } },
     },
     hello = {
       hub = true,

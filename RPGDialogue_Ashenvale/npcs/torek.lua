@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "I hunted to honour the beasts, as Senani does.", next = "BACK", reply = "Then do it her way, and I'll do it mine. The elves won't know the difference either way.", fx = { align = { honor = 1 } } },
         { text = "Then let the elves read the message in their blood.", next = "BACK", reply = "Lok'tar! That's a warrior's answer. Come back when you're ready to hit the outpost again.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Torek.", next = "BACK" },
+        { text = "I have another question for you, Torek.", next = "BACK" },
       },
     },
     hello = {

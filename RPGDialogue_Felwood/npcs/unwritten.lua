@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "He died well.", next = "BACK", fx = { align = { honor = 1 } }, reply = "He did. That is the only comfort a warrior's son is given." },
         { text = "No axe is worth a father.", next = "BACK", fx = { align = { honor = -1 } }, reply = "No. But he chose his road, and I chose mine." },
-        { text = "Something else, Altsoba.", next = "BACK" },
+        { text = "I have another question for you, Altsoba.", next = "BACK" },
       },
     },
   },
@@ -241,7 +241,7 @@ P:NPC {
       lines = { { id = "bf2_default", text = "Shrines more than towns, and the Ruins of Constellas, where kaldorei once studied the stars. The satyrs hold Constellas now, and they have made a mockery of what was taught there. I walked its halls once, long ago, and I would rather not see them again as they are." } },
       choices = {
         { text = "Then remember them as they were.", next = "before3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
     before3 = {
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "fs2_default", text = "Because no one else will. The other elders keep watch over cities and great halls, where a blessing is easy to give. Felwood needs one more than any of them, and I would not have the ancestors look down and see it forgotten by their own children." } },
       choices = {
         { text = "I'm a night elf. Thank you for not forgetting.", next = "festival3", when = { race = "NightElf" } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     festival3 = {
@@ -283,7 +283,7 @@ P:NPC {
       },
       choices = {
         { text = "She'll find you one day.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },
   },
@@ -425,7 +425,7 @@ P:NPC {
       },
       choices = {
         { text = "Remember him with laughter.", next = "BACK", fx = { trait = { kind = 1 } } },
-        { text = "Something else, Arko'narin.", next = "BACK" },
+        { text = "Let me take this another way, Arko'narin.", next = "BACK" },
       },
     },
   },

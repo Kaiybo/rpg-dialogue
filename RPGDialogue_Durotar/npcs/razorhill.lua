@@ -127,7 +127,7 @@ P:NPC {
       choices = {
         { text = "Lady Proudmoore says her father acted alone.", next = "hu_stance" },
         { text = "I want to clear Tiragarde Keep myself.", next = "BACK", reply = "Then talk to me about the Betrayers when you're ready, and bring a shield. The Kul Tirans fight like men with nowhere left to run, which is what they are.", fx = { learn = { "theramore" } } },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "I'd like to talk about something else, Commander.", next = "BACK" },
       },
     },
     hu_stance = {
@@ -168,6 +168,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Kul Tiras", min = 30 } }, text = "The Kul Tiras marines at Tiragarde Keep are short of men, my scouts tell me, and I know who to thank for it. Keep pressing them, and they'll be sailing home before winter." },
       },
       choices = {
+        { text = "Why did the orcs settle such a harsh land?", next = "gt_land" },
         { text = "What do you make of humans, Commander?", next = "hu_view" },
         { text = "Where does Razor Hill need a priest most, Commander?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "The spirits could help guard Razor Hill, Commander.", next = "xhsham", when = { class = "SHAMAN" } },
@@ -188,6 +189,54 @@ P:NPC {
       again = {
         { id = "h_again", text = "What else? Make it a report, not a story; deeds speak louder here." },
         { id = "h_again2", text = "Go on. The next runner from Sen'jin is due, and you have until he arrives." },
+      },
+    },
+    gt_land = {
+      lines = {
+        { id = "gtl_default", narr = "He scoops up a handful of red dirt and lets it run through his fingers.", text = "Because nobody else wanted it. The Warchief named it Durotar, for his father, and said a land this hard would keep us hard. No soft valleys to make us lazy, no rich fields to make our neighbours jealous. Just rock, scorpids, and the sea." },
+      },
+      choices = {
+        { text = "Was Thrall right?", next = "gt_la_right" },
+        { text = "What grows here, then?", next = "gt_la_grow" },
+        { text = "A people should earn their land, not take it.", next = "gt_la_earn", fx = { align = { honor = 1 } } },
+        { text = "The Horde should take the greener lands by force.", next = "gt_la_take", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gt_la_right = {
+      lines = {
+        { id = "gtlr_default", text = "He usually is, curse him. My grunts grumble about the heat every summer, and every summer they grow tougher. The young ones born here have never known a camp or a cage. They only know this red earth, and they love it." },
+      },
+      choices = {
+        { text = "That's worth a lot.", next = "BACK", reply = "It's worth everything. Now get back to work.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gt_la_grow = {
+      lines = {
+        { id = "gtlg_default", text = "Not much without sweat. Some grain in the valleys, cactus apples, and whatever the trolls coax out of the Echo Isles. We trade with the tauren for the rest. Hunger is a good teacher, if you survive the lessons." },
+      },
+      choices = {
+        { text = "Hard lessons.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gt_la_earn = {
+      lines = {
+        { id = "gtle_default", narr = "He grunts in approval.", text = "Aye. We took enough land that wasn't ours in the old days, and look where it got us. Pens and chains. This land we built with our own hands. Nobody will ever say we stole it." },
+      },
+      choices = {
+        { text = "That's something to be proud of.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gt_la_take = {
+      lines = {
+        { id = "gtlt_default", text = "The old Horde would have agreed with you, and we all know how that ended. The Warchief says we fight to defend, not to conquer. Until he says otherwise, Razor Hill holds what it has." },
+      },
+      choices = {
+        { text = "Understood.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     warrior = {
@@ -212,7 +261,7 @@ P:NPC {
       choices = {
         { text = "What were they like as allies?", next = "hyjal_allies" },
         { text = "And now they kill our woodcutters.", next = "hyjal_now" },
-        { text = "Something else, Commander.", next = "BACK" },
+        { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
     hyjal_allies = {
@@ -266,11 +315,11 @@ P:NPC {
     },
     ko_war = {
       lines = { { id = "kow_default", text = "That's what half my grunts say at the fire, and it's why they're grunts and not commanders. Theramore has walls and ships and Lady Proudmoore, and Razor Hill has me." } },
-      choices = { { text = "Something else, commander.", next = "BACK" } },
+      choices = { { text = "I had something else on my mind, commander.", next = "BACK" } },
     },
     ko_hold = {
       lines = { { id = "koh_default", text = "Good report. The marines at Tiragarde are Admiral Proudmoore's leftovers, not Theramore's, and I'll pull them out one at a time without the Warchief losing any sleep over it." } },
-      choices = { { text = "Something else, commander.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, commander.", next = "BACK" } },
     },
     ko_wait = {
       lines = { { id = "kowt_default", text = "Nazgrel would have liked you. Still, a wall that never sends anyone out gets climbed sooner or later, so don't sit on it too long." } },
@@ -738,7 +787,7 @@ P:NPC {
       choices = {
         { text = "They built a fort on our coast. They earned every arrow.", next = "BACK", reply = "That's how the barracks sees it too, and I won't argue with paying customers. Durotar was empty rock when we came, and it's ours now.", fx = { align = { light = -1 } } },
         { text = "Some of them were only sailors. I take no joy in it.", next = "BACK", reply = "Then you're softer than the grunts, but I don't hold it against you. I've buried enough of my own to know a dead sailor leaves someone waiting too.", fx = { align = { light = 1 } } },
-        { text = "Something else, Grosk.", next = "BACK" },
+        { text = "Let's speak of something else, Grosk.", next = "BACK" },
       },
     },
     fl = {
@@ -960,7 +1009,7 @@ P:NPC {
       choices = {
         { text = "Every one I put down is one less hand on a key.", next = "BACK", reply = "That's how it feels, though I know it isn't quite true. Still, I'll write it down that way tonight, because I'd like to sleep.", fx = { align = { honor = -1 } } },
         { text = "They aren't the camp guards, Brakk. Those men are gone.", next = "BACK", reply = "You're right, and I know it with my head, if not with my gut. Thank you for saying it plainly; I'll try to remember it.", fx = { align = { honor = 1 } } },
-        { text = "Something else, Brakk.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brakk.", next = "BACK" },
       },
     },
     xfpala = {

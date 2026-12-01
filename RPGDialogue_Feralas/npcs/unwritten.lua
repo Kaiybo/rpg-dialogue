@@ -34,6 +34,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Azj'Tordin, once of the Shen'dralar. I fled the city you call Dire Maul, and in fleeing I gave up the magic that kept me young, so every day I live now is a day I chose." } },
       again = { { id = "h_again", text = "Ask, then. I have time, though each hour of it costs me now, and I find I do not mind the price." } },
       choices = {
+        { text = "What will you do with the years you have left?", next = "az_years" },
         { text = "Why did you flee Eldre'Thalas?", next = "flee" },
         { text = "Who are the Shen'dralar?", next = "shendralar" },
         { text = "What did the imp take?", next = "book" },
@@ -44,6 +45,54 @@ P:NPC {
         { text = "Farewell, elder.", next = "END" },
       },
     },
+    az_years = {
+      lines = {
+        { id = "azy_default", narr = "He turns his hand over and studies the fine new lines across his palm.", text = "Read, slowly. Watch a sunrise without wondering how to bottle it. Perhaps write down what the Shen'dralar truly did, so that no one is fooled into admiring us. After ten thousand years of hoarding time, I find I want to spend it." },
+      },
+      choices = {
+        { text = "Write it down? Even the shameful parts?", next = "az_ye_write" },
+        { text = "Does growing old frighten you?", next = "az_ye_old" },
+        { text = "A short honest life is better than an endless stolen one.", next = "az_ye_honest", fx = { align = { light = 1 } } },
+        { text = "You gave up immortality. That seems foolish.", next = "az_ye_fool", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    az_ye_write = {
+      lines = {
+        { id = "azyw_default", text = "Especially those. A people that writes only its glories teaches its children to repeat its crimes. If my book is ever read in Darnassus, let them see what hunger does to the wise. Perhaps it will spare one of them." },
+      },
+      choices = {
+        { text = "That's a worthy book.", next = "BACK", reply = "It will be a short one, if Pusillin steals it again.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    az_ye_old = {
+      lines = {
+        { id = "azyo_default", text = "It should. Instead I find it strangely restful. Every ache tells me I am still here, and that the hunger no longer owns me. I would rather be an old elf with a sore back than a young one in chains." },
+      },
+      choices = {
+        { text = "That's a good way to see it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    az_ye_honest = {
+      lines = {
+        { id = "azyh_default", narr = "He smiles, and for a moment looks far younger than his years.", text = "Yes. I wish someone had told me that eight thousand years ago. I would not have listened, but I wish they had told me." },
+      },
+      choices = {
+        { text = "Better late than never.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    az_ye_fool = {
+      lines = {
+        { id = "azyf_default", text = "Perhaps. Go into Eldre'Thalas and look at the ones who kept it. Look at their eyes, and the thing in the cellars they feed on. Then come back and tell me which of us was the fool." },
+      },
+      choices = {
+        { text = "Fair point.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w7_old = {
       lines = {
         { id = "w7_old_l1", text = "The aches, first, which I had read about for ten thousand years and never once imagined. Then the way that food tastes better, now that it matters whether I eat it; and the way the sunlight feels warmer, now that I will not see an endless number of mornings." },
@@ -51,7 +100,7 @@ P:NPC {
       choices = {
         { text = "Do you regret leaving?", next = "w7_old2" },
         { text = "You'll die out here, alone.", next = "w7_old3" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "Let's speak of something else, elder.", next = "BACK" },
       },
     },
     w7_old2 = {
@@ -76,7 +125,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Prince Tortheldrin keeps our people alive with the power of a demon bound beneath the city. He calls it survival, and I came to call it slavery, so I walked out of the gates before he could stop me." } },
       choices = {
         { text = "A demon, bound under the city?", next = "demon" },
-        { text = "Something else, elder.", next = "BACK" },
+        { text = "I have another question for you, elder.", next = "BACK" },
       },
     },
     demon = {
@@ -125,7 +174,7 @@ P:NPC {
     },
     forgive = {
       lines = { { id = "fo_default", text = "Your priestesses have been kinder to me than I deserve, child of Elune, and I will not argue theology with kindness. Whether the moon forgives us, I leave to the moon." } },
-      choices = { { text = "Something else, elder.", next = "BACK" } },
+      choices = { { text = "Let me take this another way, elder.", next = "BACK" } },
     },
   },
   topics = {
@@ -175,7 +224,7 @@ P:NPC {
       choices = {
         { text = "Weren't you frightened?", next = "w7_camp2" },
         { text = "You're lucky to be alive.", next = "w7_camp3" },
-        { text = "Something else, Erik.", next = "BACK" },
+        { text = "I have another question for you, Erik.", next = "BACK" },
       },
     },
     w7_camp2 = {
@@ -322,7 +371,7 @@ P:NPC {
       choices = {
         { text = "What does my page say?", next = "w7_book2" },
         { text = "You could write a guide for travellers.", next = "w7_book3" },
-        { text = "Something else, Paige.", next = "BACK" },
+        { text = "I'd like to talk about something else, Paige.", next = "BACK" },
       },
     },
     w7_book2 = {
@@ -469,7 +518,7 @@ P:NPC {
       choices = {
         { text = "Is it worth all that?", next = "w7_ship2" },
         { text = "Seems simpler to sell locally.", next = "w7_ship3" },
-        { text = "Something else, Kristy.", next = "BACK" },
+        { text = "I have another question for you, Kristy.", next = "BACK" },
       },
     },
     w7_ship2 = {
@@ -743,6 +792,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Shay, and I like flowers, and Rockbiter likes sitting very still. That's why I keep getting lost, which isn't really getting lost, it's exploring." } },
       again = { { id = "h_again", text = "What else? I want to go see the purple ones by the ruins." } },
       choices = {
+        { text = "What do you want to be when you're grown?", next = "sh_grown" },
         { text = "Do you miss your mother when she's away?", next = "ysha_miss" },
         { text = "Who is Rockbiter?", next = "rockbiter" },
         { text = "These ruins aren't safe for you.", next = "safe" },
@@ -751,6 +801,54 @@ P:NPC {
         { text = "Ishnu-alah, little one. Does Elune watch over you?", next = "elune", when = { race = "NightElf" } },
         { text = "I can turn into a cat, you know.", next = "druid", when = { class = "DRUID" } },
         { text = "Off you go, then.", next = "END" },
+      },
+    },
+    sh_grown = {
+      lines = {
+        { id = "shg_default", narr = "She spins in a little circle, scattering petals from her hands.", text = "A druid! A flower druid, if that's a thing, and if it isn't I'll be the first. I'll know the name of every bloom in Feralas, and I'll grow them all over the ruins so the ogres sneeze." },
+      },
+      choices = {
+        { text = "Is a flower druid really a thing?", next = "sh_gr_thing" },
+        { text = "What does your mother think?", next = "sh_gr_mother" },
+        { text = "First learn to stay where you're told.", next = "sh_gr_stay", fx = { align = { order = 1 } } },
+        { text = "Go wherever the flowers take you, Shay.", next = "sh_gr_wander", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    sh_gr_thing = {
+      lines = {
+        { id = "shgt_default", text = "Rockbiter says druids turn into bears and birds, not flowers. But I asked a tree once, and it didn't say no. That's practically a yes." },
+      },
+      choices = {
+        { text = "Practically.", next = "BACK", reply = "See? You understand. Rockbiter never understands.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sh_gr_mother = {
+      lines = {
+        { id = "shgm_default", text = "She says I can be anything, as long as I come home for supper. She's away a lot. When she comes back, I'm going to give her the biggest bunch of flowers in the whole forest." },
+      },
+      choices = {
+        { text = "She'll love them.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    sh_gr_stay = {
+      lines = {
+        { id = "shgs_default", narr = "She sticks out her tongue.", text = "You sound like Rockbiter. Fine, fine. I'll stay where I'm told. Until I see a purple one." },
+      },
+      choices = {
+        { text = "That's a start, I suppose.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    sh_gr_wander = {
+      lines = {
+        { id = "shgw_default", text = "That's the best thing anyone's ever said to me! You can come too, if you like. But you have to be the one who explains it to Rockbiter after." },
+      },
+      choices = {
+        { text = "Deal.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     rockbiter = {
@@ -888,7 +986,7 @@ P:NPC {
       choices = {
         { text = "What became of the cloak?", next = "w7_piece2" },
         { text = "That's a strange way to honour it.", next = "w7_piece3" },
-        { text = "Something else, Caryssia.", next = "BACK" },
+        { text = "I'd like to talk about something else, Caryssia.", next = "BACK" },
       },
     },
     w7_piece2 = {
@@ -1034,7 +1132,7 @@ P:NPC {
       choices = {
         { text = "Is there no healing for it?", next = "w7_patrol2" },
         { text = "At least you're still serving.", next = "w7_patrol3" },
-        { text = "Something else, Rendow.", next = "BACK" },
+        { text = "I have another question for you, Rendow.", next = "BACK" },
       },
     },
     w7_patrol2 = {
@@ -1183,7 +1281,7 @@ P:NPC {
       choices = {
         { text = "Sing one about thread.", next = "w7_song2" },
         { text = "Elune hears every song.", next = "w7_song3" },
-        { text = "Something else, Brienna.", next = "BACK" },
+        { text = "Can we turn to something else, Brienna?", next = "BACK" },
       },
     },
     w7_song2 = {
@@ -1464,7 +1562,7 @@ P:NPC {
       choices = {
         { text = "What changed?", next = "w7_before2" },
         { text = "Some of your clan still sing.", next = "w7_before3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let's speak of something else, Elder.", next = "BACK" },
       },
     },
     w7_before2 = {

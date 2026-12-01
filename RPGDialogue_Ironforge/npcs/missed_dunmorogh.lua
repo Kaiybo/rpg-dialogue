@@ -233,7 +233,7 @@ P:NPC {
     },
     dwarves2 = {
       lines = { { id = "d2_default", text = "Badly, though politely, because a dwarf can be rude and polite in the same breath. They think a warlock is something you'd find under a Dark Iron forge, and the rare dwarf who takes it up keeps it from his own clan, which tells you everything." } },
-      choices = { { text = "Then you're braver than they are.", next = "BACK", reply = "I'm more desperate than they are, which looks the same from a distance.", fx = { trait = { kind = 1 } } }, { text = "Something else, then.", next = "BACK" } },
+      choices = { { text = "Then you're braver than they are.", next = "BACK", reply = "I'm more desperate than they are, which looks the same from a distance.", fx = { trait = { kind = 1 } } }, { text = "Let me take this another way, then.", next = "BACK" } },
     },
     post = {
       lines = { { id = "p_default", text = "Because this is where the young ones start, and a young warlock with nobody to teach them is a danger to everyone within thirty yards. I'd rather be in a proper laboratory, but I'd rather still that nobody's apprentice gets eaten." } },

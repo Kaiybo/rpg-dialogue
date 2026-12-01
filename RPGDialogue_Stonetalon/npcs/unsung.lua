@@ -68,7 +68,7 @@ P:NPC {
       choices = {
         { text = "If that day comes, I'll answer it alongside the Sentinels.", next = "BACK", reply = "Then I'll know your face when the day comes, and I'll be glad of it. Elune keep your blade sharp until then.", fx = { align = { honor = 1 } } },
         { text = "Your wars aren't mine. I fight for my own cause.", next = "BACK", reply = "Then go with your own cause, and may it be a good one. The Sentinels will fight for the mountain whether or not you stand with them.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Teloren.", next = "BACK" },
+        { text = "I had something else on my mind, Teloren.", next = "BACK" },
       },
     },
     xhuntcl = {
@@ -80,7 +80,7 @@ P:NPC {
       choices = {
         { text = "I'll keep the cliffs clear while your birds rest.", next = "BACK", reply = "Then you have my thanks, and so will the birds. Two of them came back last week with talon marks along their flanks.", fx = { align = { honor = 1 } } },
         { text = "Harpies are a soldier's problem. I'll hunt elsewhere.", next = "BACK", reply = "As you like, though the harpies make no such distinction. I'll keep my birds close to the roost until someone else comes.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Teloren.", next = "BACK" },
+        { text = "I had something else on my mind, Teloren.", next = "BACK" },
       },
     },
     xrogue = {

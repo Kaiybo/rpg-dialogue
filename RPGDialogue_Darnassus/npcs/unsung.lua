@@ -77,7 +77,7 @@ P:NPC {
       choices = {
         { text = "Those eggs should have been burned in Shadowglen.", next = "BACK", reply = "They should have, and I have said so to the owner, at length. The smell lingered for a week.", fx = { align = { order = 1 } } },
         { text = "I'd have tried it too. Spider eggs fetch good coin.", next = "BACK", reply = "Then I hope you have a better vault than mine to keep them in. I am still finding webs in the corners.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -502,7 +502,7 @@ P:NPC {
       choices = {
         { text = "A blade on the hip is wise. I'll carry one.", next = "BACK", reply = "Good, and you will be glad of it when a saber closes the distance. Keep it on the side you do not draw your arrows from.", fx = { align = { order = 1 } } },
         { text = "My bow and my companion are all I need.", next = "BACK", reply = "They are, until the bowstring snaps and your companion is down. Then you will wish you had listened.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xmage = {
@@ -897,7 +897,7 @@ P:NPC {
       choices = {
         { text = "I'll let her set the pace and learn it.", next = "BACK", reply = "Good, and she will teach you more than I could. Most of my students only learn that after their third fall.", fx = { align = { order = 1 } } },
         { text = "She'll learn my pace, not the other way round.", next = "BACK", reply = "Then you will have a very long argument with her, and she will win. Sabers always win.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -931,7 +931,7 @@ P:NPC {
       choices = {
         { text = "Teach me. I'll learn the saber's way.", next = "BACK", reply = "Then you will learn the saber's way, and she will forgive you the rest. Come back tomorrow.", fx = { align = { order = 1 } } },
         { text = "I'll have a steed of my own soon, and it won't sulk.", next = "BACK", reply = "You will, and I hope it is patient with you. Sabers are not the only creatures who sulk.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     hello = {
@@ -1013,7 +1013,7 @@ P:NPC {
       },
       choices = {
         { text = "Nine falls and one sulk. Fair.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Something else, Jartsam.", next = "BACK" },
+        { text = "I'd like to talk about something else, Jartsam.", next = "BACK" },
       },
     },
   },
@@ -1299,7 +1299,7 @@ P:NPC {
       choices = {
         { text = "Proud colors. A hunter shouldn't hide what they stand for.", next = "BACK", reply = "Then I will make it proud, and the forest will know who you are. Green and silver, perhaps, like the moon through the leaves.", fx = { align = { honor = 1 } } },
         { text = "Forest colors. I'd rather the game never saw me.", next = "BACK", reply = "Then greens and browns it is, and I will try not to weep over it. The game will thank me.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -1410,7 +1410,7 @@ P:NPC {
       },
       choices = {
         { text = "Sometimes less says more.", next = "BACK", fx = { trait = { patient = 1 } } },
-        { text = "Something else, Shalumon.", next = "BACK" },
+        { text = "Let's speak of something else, Shalumon.", next = "BACK" },
       },
     },
   },
@@ -1699,7 +1699,7 @@ P:NPC {
       choices = {
         { text = "Then I'll learn, so I'm standing when it needs me.", next = "BACK", reply = "Good, and your companion will thank you for it. Stand, and it will stand with you.", fx = { align = { honor = 1 } } },
         { text = "My companion takes the blows. I just shoot.", next = "BACK", reply = "Until it falls, and then you will be standing alone. Learn to mend it.", fx = { align = { honor = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xrogue = {

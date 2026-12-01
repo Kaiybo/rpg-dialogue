@@ -47,7 +47,7 @@ P:NPC {
       choices = {
         { text = "Is the city really so bad?", next = "w7_end2" },
         { text = "Some would envy a quiet life.", next = "w7_end3" },
-        { text = "Something else, Bor'zehn.", next = "BACK" },
+        { text = "Let me ask you about something else, Bor'zehn.", next = "BACK" },
       },
     },
     w7_end2 = {
@@ -237,7 +237,7 @@ P:NPC {
       choices = {
         { text = "And if you see it before you hear it?", next = "w7_tell2" },
         { text = "I'd just shoot whatever comes.", next = "w7_tell3" },
-        { text = "Something else, Nag'zehn.", next = "BACK" },
+        { text = "I have another question for you, Nag'zehn.", next = "BACK" },
       },
     },
     w7_tell2 = {
@@ -557,7 +557,7 @@ P:NPC {
       choices = {
         { text = "Why slower?", next = "w7_dread2" },
         { text = "It's not your fault what the message says.", next = "w7_dread3" },
-        { text = "Something else, Grish.", next = "BACK" },
+        { text = "I have another question for you, Grish.", next = "BACK" },
       },
     },
     w7_dread2 = {
@@ -703,7 +703,7 @@ P:NPC {
       lines = { { id = "fwind_listen_d", text = "He listens the way the young listen to the old, which is to say politely and then as he pleases. I do not mind it, for he keeps the post well, and a leader who obeyed every wind would never stand still long enough to lead." } },
       choices = {
         { text = "Wise of you not to mind.", next = "BACK" },
-        { text = "Another question.", next = "BACK" },
+        { text = "May I ask you something else?", next = "BACK" },
       },
     },
     fwind_climb = {
@@ -853,7 +853,7 @@ P:NPC {
       choices = {
         { text = "Why would he do that?", next = "w7_zamek2" },
         { text = "Sounds like he got you good.", next = "w7_zamek3" },
-        { text = "Something else, Rizzle.", next = "BACK" },
+        { text = "Can we turn to something else, Rizzle?", next = "BACK" },
       },
     },
     w7_zamek2 = {
@@ -1026,7 +1026,7 @@ P:NPC {
       choices = {
         { text = "A sundial? Really?", next = "w7_fast2" },
         { text = "Maybe they really were faster.", next = "w7_fast3" },
-        { text = "Something else, Miglen.", next = "BACK" },
+        { text = "Can we turn to something else, Miglen?", next = "BACK" },
       },
     },
     w7_fast2 = {
@@ -1159,7 +1159,7 @@ P:NPC {
       choices = {
         { text = "Why duck?", next = "w7_dispute2" },
         { text = "You should use Miglen's timer.", next = "w7_dispute3" },
-        { text = "Something else, Kronkrider.", next = "BACK" },
+        { text = "Let's speak of something else, Kronkrider.", next = "BACK" },
       },
     },
     w7_dispute2 = {
@@ -1304,7 +1304,7 @@ P:NPC {
       choices = {
         { text = "Does it work?", next = "w7_loud2" },
         { text = "Fobeed scares the vultures, I bet.", next = "w7_loud3" },
-        { text = "Something else, Fobeed.", next = "BACK" },
+        { text = "Let's speak of something else, Fobeed.", next = "BACK" },
       },
     },
     w7_loud2 = {
@@ -1487,7 +1487,7 @@ P:NPC {
       choices = {
         { text = "That's helpful of you.", next = "w7_rest2" },
         { text = "They're just using you.", next = "w7_rest3" },
-        { text = "Something else, Zuzubee.", next = "BACK" },
+        { text = "I'd like to talk about something else, Zuzubee.", next = "BACK" },
       },
     },
     w7_rest2 = {
@@ -1941,7 +1941,7 @@ P:NPC {
       choices = {
         { text = "Could the sea ever return?", next = "w7_salt2" },
         { text = "Shells won't bring anything back.", next = "w7_salt3" },
-        { text = "Something else, Quentin.", next = "BACK" },
+        { text = "I have another question for you, Quentin.", next = "BACK" },
       },
     },
     w7_salt2 = {
@@ -2118,7 +2118,7 @@ P:NPC {
       choices = {
         { text = "What happened to it?", next = "w7_sea2" },
         { text = "It's hard to picture, with all this salt.", next = "w7_sea3" },
-        { text = "Something else, Elder.", next = "BACK" },
+        { text = "Let me ask you about something else, Elder.", next = "BACK" },
       },
     },
     w7_sea2 = {
@@ -2281,7 +2281,7 @@ P:NPC {
       choices = {
         { text = "How do you tell?", next = "w7_lift2" },
         { text = "I'd trust my eyes, not my ears.", next = "w7_lift3" },
-        { text = "Something else, brave.", next = "BACK" },
+        { text = "Let me ask you about something else, brave.", next = "BACK" },
       },
     },
     w7_lift2 = {
@@ -2452,7 +2452,7 @@ P:NPC {
     },
     raceway = {
       lines = { { id = "ra_default", text = "Fond enough to share their crumbs, bawk. The goblins think I'm lucky, so they rub my head before every race, and the gnomes keep trying to measure me for some reason. It beats lugging reagents up a tower." } },
-      choices = { { text = "Something else, Plucky.", next = "BACK" } },
+      choices = { { text = "I'd like to talk about something else, Plucky.", next = "BACK" } },
     },
     mage = {
       lines = { { id = "mg_default", text = "Please don't! Bawk! I mean, thank you, truly, but I did it to myself on purpose, and if I'm a man again the Magus will find me by supper. Let me be a chicken a while longer." } },

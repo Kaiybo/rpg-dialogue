@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you do on those mornings?", next = "hu_light2" },
-        { text = "Something else, Your Grace.", next = "BACK" },
+        { text = "I had something else on my mind, Your Grace.", next = "BACK" },
       },
     },
     hu_light2 = {
@@ -149,7 +149,7 @@ P:NPC {
         { text = "The Church can't take sides in the city's quarrels.", next = "BACK",
           reply = "That's what we told ourselves, and it's partly true, because a Church that takes sides soon has half a congregation. But it's a comfortable truth, and I've learned to distrust those.",
           fx = { align = { order = 1 } } },
-        { text = "Something else, Your Grace.", next = "BACK" },
+        { text = "I had something else on my mind, Your Grace.", next = "BACK" },
       },
     },
     hu_what = {
@@ -158,7 +158,7 @@ P:NPC {
           text = "Hope, child, mostly, and the strength to bear what can't be mended. Our lives are short and our griefs are long, and the Light is how a human learns to carry the one through the other." },
       },
       choices = {
-        { text = "Something else, Your Grace.", next = "BACK" },
+        { text = "Let's speak of something else, Your Grace.", next = "BACK" },
         { text = "Thank you, Your Grace.", next = "END" },
       },
     },
@@ -423,7 +423,7 @@ P:NPC {
     },
     warlock_keep = {
       lines = { { id = "warlock_keep_l", text = "Then the door stays open all the same, and I'll pray you never need it as badly as I fear you might. Mind what answers when you call, child; not everything that answers is listening." } },
-      choices = { { text = "Something else, Your Grace.", next = "BACK", fx = { trait = { cautious = 1 } } } },
+      choices = { { text = "I'd like to talk about something else, Your Grace.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     elune = {
       lines = { { id = "elune_l", text = "So I'm told, and the kaldorei who come here to light candles at the sunset bell seem to find something under this roof all the same. I don't think the moon and the Light quarrel nearly as much as their priests do." } },
@@ -434,7 +434,7 @@ P:NPC {
     },
     elune_one = {
       lines = { { id = "elune_one_l", text = "I'd like to think so, though I'd not say it too loudly near Bishop Farthing. Come and light a candle at the bell, if you like; nobody will ask which of them it's for." } },
-      choices = { { text = "Something else, Your Grace.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Can we turn to something else, Your Grace?", next = "BACK", fx = { affinity = 2 } } },
     },
     rogue = {
       big = true,
@@ -458,7 +458,7 @@ P:NPC {
     },
     shaman_object = {
       lines = { { id = "shaman_object_l", text = "I object to cruelty, and to pride, and to very long sermons. Listen to your stones kindly and you'll have no quarrel with me." } },
-      choices = { { text = "Something else, Your Grace.", next = "BACK", fx = { affinity = 2 } } },
+      choices = { { text = "Let me take this another way, Your Grace.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
 
@@ -646,7 +646,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go looking myself, Gazin, without coin.", next = "BACK", reply = "Ye'd do that? Then ye're a better friend tae Henze than the whole Quarter. Thank ye.", fx = { align = { honor = 1 } } },
         { text = "The Quarter's right. Nobody works for free.", next = "BACK", reply = "They're no' wrong, I suppose, but it's a cold way tae run a city. I'll keep prayin'.", fx = { align = { honor = -1 } } },
-        { text = "Something else, Gazin.", next = "BACK" },
+        { text = "I'd like to talk about something else, Gazin.", next = "BACK" },
       },
     },
     xdruid = {
@@ -856,7 +856,7 @@ P:NPC {
       choices = {
         { text = "I'll keep it hidden, Stephanie. They've seen enough.", next = "BACK", reply = "Thank you, love. They've seen far too much already.", fx = { align = { light = 1 } } },
         { text = "They'll see worse in this world. Better they learn now.", next = "BACK", reply = "They will, love, and I'll be up with them every night. Keep it hidden anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, Stephanie.", next = "BACK" },
+        { text = "I had something else on my mind, Stephanie.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1082,7 +1082,7 @@ P:NPC {
       choices = {
         { text = "Your dad means well, Timmy. Keep her away from it.", next = "BACK", reply = "All right. I'll keep her in my coat when things like that go by.", fx = { align = { light = 1 } } },
         { text = "Your dad doesn't know everything, Timmy. Grown-ups rarely do.", next = "BACK", reply = "He doesn't! He doesn't know about cats at all. You're right.", fx = { align = { light = -1 } } },
-        { text = "Something else, Timmy.", next = "BACK" },
+        { text = "I had something else on my mind, Timmy.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1291,7 +1291,7 @@ P:NPC {
       choices = {
         { text = "Then I'll try to give it less to be patient with.", next = "BACK", reply = "That would be a kindness to both of you, and to my healers. Thank you.", fx = { align = { light = 1 } } },
         { text = "Patience suits me. I'll keep working in the dark.", next = "BACK", reply = "Then I'll keep healing you when you come in at night, and I'll not ask why.", fx = { align = { light = -1 } } },
-        { text = "Something else, High Priestess.", next = "BACK" },
+        { text = "I have another question for you, High Priestess.", next = "BACK" },
       },
     },
     xmage = {
@@ -1459,7 +1459,7 @@ P:NPC {
     },
     warlock2 = {
       lines = { { id = "warlock2_l", text = "Of course you are; they always are. Bring them, or come yourself, and nobody under this roof will ask which it was." } },
-      choices = { { text = "Something else, High Priestess.", next = "BACK" } },
+      choices = { { text = "Can we turn to something else, High Priestess?", next = "BACK" } },
     },
     druid = {
       lines = { { id = "druid_l", text = "When they let us, which isn't often; your people heal each other with the moon and the root, and you look at our bandages as if they were quaint. I'd trade lessons, if any of you would sit still long enough." } },
@@ -1557,7 +1557,7 @@ P:NPC {
       choices = {
         { text = "Then I'll try letting go, Brother.", next = "BACK", reply = "That's all it asks. Kneel when you're ready, and see what happens.", fx = { align = { light = 1 } } },
         { text = "I'd rather keep my grip, Brother.", next = "BACK", reply = "Then keep your grip, and I'll keep praying for you. There's room for both.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -1893,7 +1893,7 @@ P:NPC {
       choices = {
         { text = "It hurts, Brother, and what whispers back rarely tells the truth.", next = "BACK", reply = "Then I'll pray for you twice, and I'll stop asking. That's terrible.", fx = { align = { light = 1 } } },
         { text = "It tells truths you'd rather not hear, Brother.", next = "BACK", reply = "Those are the worst kind, aren't they? I'll not ask more.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "Let me take this another way, Brother.", next = "BACK" },
       },
     },
     xdruid = {
@@ -2096,7 +2096,7 @@ P:NPC {
       choices = {
         { text = "Then the Crusade and I will keep our distance.", next = "BACK", reply = "That would be best for both of us. Stay away from the north.", fx = { align = { light = 1 } } },
         { text = "Your Crusade would burn the whole north to save it.", next = "BACK", reply = "To save it, yes, if that's what it takes. Better a burned land than a dead one.", fx = { align = { light = -1 } } },
-        { text = "Something else, Brother.", next = "BACK" },
+        { text = "I have another question for you, Brother.", next = "BACK" },
       },
     },
     xdruid = {

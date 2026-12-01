@@ -128,7 +128,7 @@ P:NPC {
         { text = "A friendly rivalry keeps the fish fresh.", next = "BACK", reply = "Ha! You're right. Nessa keeps me honest, in her way.", fx = { align = { honor = 1 } } },
         { text = "I'd undercut Nessa and take all her customers.", next = "BACK", reply = "That's not friendly, that's cruel. Buy your fish and go.", fx = { align = { honor = -1 } } },
         { text = "Was Murkdeep really sinking boats?", next = "dd_murk2" },
-        { text = "Something else, Laird.", next = "BACK" },
+        { text = "I have another question for you, Laird.", next = "BACK" },
       },
     },
     dd_murk2 = {
@@ -290,7 +290,7 @@ P:NPC {
       choices = {
         { text = "I'll stock up. Better safe than parched.", next = "BACK", reply = "Good. It's strange, I know, but the coast is very dry for something so wet.", fx = { align = { order = 1 } } },
         { text = "The land provides. I'll find what we need.", next = "BACK", reply = "It does, mostly, but not near the Blackwood camps. Be careful what you drink.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
@@ -531,7 +531,7 @@ P:NPC {
       choices = {
         { text = "Thank you. A little kindness goes a long way.", next = "BACK", reply = "It does, and it costs me nothing but a cup. Come back any time.", fx = { align = { light = 1 } } },
         { text = "Your kindness is wasted on me, Taldan.", next = "BACK", reply = "Perhaps it is, but I'd rather waste it than keep it. Come back anyway.", fx = { align = { light = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     hello = {
@@ -669,7 +669,7 @@ P:NPC {
       choices = {
         { text = "I'll carry a spear for when the bear gets close.", next = "BACK", reply = "Good. A bear can't maul what it can't reach.", fx = { align = { order = 1 } } },
         { text = "Close quarters is my companion's job.", next = "BACK", reply = "Then I hope your companion is very big, hunter. Bears are bigger.", fx = { align = { order = -1 } } },
-        { text = "Something else, then.", next = "BACK" },
+        { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
     xrogue = {
