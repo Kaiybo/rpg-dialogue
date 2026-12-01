@@ -11,7 +11,7 @@ name: GitHub release
 on:
   push:
     branches:
-      - claude/import
+      - main
   workflow_dispatch:
     inputs:
       curse_tag:

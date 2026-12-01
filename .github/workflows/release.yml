@@ -1,5 +1,5 @@
 # Builds the zip with the BigWigs packager and uploads it to CurseForge (and Wago).
-# - Every push to claude/import: an alpha build (only players who opt into alphas get it).
+# - Every push to main: an alpha build (only players who opt into alphas get it).
 #   Pushes that only change docs, tools, tests or the CurseForge kit are skipped.
 # - A tag like v0.67.0: a release (v0.67.0-beta1 makes a beta), plus a GitHub release.
 # No checks run first (the user skips validation).
@@ -11,7 +11,7 @@ name: Package and release
 on:
   push:
     branches:
-      - claude/import
+      - main
     tags:
       - "v*"
     paths-ignore:
