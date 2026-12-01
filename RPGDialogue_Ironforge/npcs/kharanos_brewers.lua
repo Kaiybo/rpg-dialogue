@@ -276,6 +276,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then, I've nothin' else to do but stand here an' suffer." },
       },
       choices = {
+        { text = "Rejold says he'll win the winter vote this year.", next = "jv_vote" },
         { text = "Why can't you drink any of it?", next = "orders" },
         { text = "What's down here worth guarding?", next = "barrels" },
         { text = "What do you think of the Barleybrews?", next = "barleybrews" },
@@ -288,6 +289,54 @@ P:NPC {
       },
     },
 
+    jv_vote = {
+      lines = {
+        { id = "jvv_default", narr = "He snorts so hard his beard bounces.", text = "Barleybrew says that every year! Eleven winters runnin', the Thunderbrew cask has won, an' eleven winters runnin' he's sworn the next one's his. His stout tastes like a wet boot that's been told about hops. Ye can quote me." },
+      },
+      choices = {
+        { text = "Have you ever tasted his newest batch?", next = "jv_vo_taste" },
+        { text = "What's the secret to your lager?", next = "jv_vo_secret" },
+        { text = "Tradition wins. The old Thunderbrew recipe is the best.", next = "jv_vo_old", fx = { align = { order = 1 } } },
+        { text = "Maybe Rejold's experiments will surprise you.", next = "jv_vo_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    jv_vo_taste = {
+      lines = {
+        { id = "jvvt_default", text = "Once, in secret, behind the inn. It was... no' terrible. Don't ye dare tell him that. If Barleybrew ever finds out a Thunderbrew drank his stout an' didn't spit, I'll never hear the end o' it." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK", reply = "It had better be. I know where ye drink.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jv_vo_secret = {
+      lines = {
+        { id = "jvvs_default", text = "Patience, an' a cellar colder than a frost giant's heart, an' a recipe four hundred years old. Ye'll get no more than that from me, no' if ye bring a whole keg o' gold." },
+      },
+      choices = {
+        { text = "Worth a try, at least.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    jv_vo_old = {
+      lines = {
+        { id = "jvvo_default", narr = "He slaps the nearest barrel proudly.", text = "Now that's a sensible head on yer shoulders! Four hundred years an' never a bad batch. Barleybrew can chase his shimmerweed an' troll spices. We'll keep winnin'." },
+      },
+      choices = {
+        { text = "To the Thunderbrews!", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jv_vo_new = {
+      lines = {
+        { id = "jvvn_default", text = "Surprise me? He'll poison half o' Kharanos first. But aye, maybe. Every few hundred years somethin' new comes along that's worth the drinkin'. Just no' this year. This year's mine." },
+      },
+      choices = {
+        { text = "We'll see.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     orders = {
       lines = { { id = "or_default", text = "Ragnar's orders. Last spring I had one wee taste from each barrel to make sure they'd come along proper, an' by the time I'd finished the row I'd sung the whole o' the Ballad o' Khaz Modan to the rats. Ragnar says that's not what a guard's for." } },
       choices = {
