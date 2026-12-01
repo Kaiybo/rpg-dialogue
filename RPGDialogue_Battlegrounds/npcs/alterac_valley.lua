@@ -3001,6 +3001,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, and then go to the field. I have spent enough of my life sitting still." },
       },
       choices = {
+        { text = "Why feed your wind riders the flesh of dead dwarves?", next = "gu_flesh" },
         { text = "How were you captured?", next = "captured" },
         { text = "Why soldiers' flesh?", next = "flesh" },
         { text = "What are the war riders?", next = "riders" },
@@ -3011,6 +3012,54 @@ P:NPC {
       },
     },
 
+    gu_flesh = {
+      lines = {
+        { id = "guf_default", narr = "He scratches the neck of a wyvern tethered nearby, and it chuffs at him.", text = "Because a war rider fed on its enemy's flesh flies harder at that enemy. It is an old way, older than the Horde. And because there is little else to feed them, up here in the snow. The dwarves would do no different, if their gryphons ate orc." },
+      },
+      choices = {
+        { text = "Do the gryphons eat orc?", next = "gu_fl_gryphon" },
+        { text = "How did you come to lead the riders?", next = "gu_fl_lead" },
+        { text = "War is war. Use what the battlefield gives you.", next = "gu_fl_war", fx = { align = { honor = -1 } } },
+        { text = "There should be some honor even for the enemy's dead.", next = "gu_fl_honor", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gu_fl_gryphon = {
+      lines = {
+        { id = "gufg_default", text = "I have never asked, and I do not want to know. Some things a soldier is better off not learning. The dwarves have their Wing Commanders and I have mine, and we meet in the air." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK", reply = "Now, bring me what I asked for, and my riders will remind them we are here.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gu_fl_lead = {
+      lines = {
+        { id = "gufl_default", text = "I was a rider in Durotar, carrying messages over the canyons. When the Frostwolves called for help, Thrall sent wings. I was the only one fool enough to volunteer for a cold valley full of dwarves. Then they caught me, and here we are." },
+      },
+      choices = {
+        { text = "At least you're free now.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gu_fl_war = {
+      lines = {
+        { id = "gufw_default", narr = "He grins, showing his tusks.", text = "Spoken like a grunt of the old Horde. Drek'Thar would scold you for it, but my riders would cheer. Bring me the flesh, and we'll see who cheers louder." },
+      },
+      choices = {
+        { text = "I'll bring it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gu_fl_honor = {
+      lines = {
+        { id = "gufh_default", text = "Honor? I spent a month in their cell listening to them sing about cutting off orc ears. I'll give their dead to my wyverns and sleep soundly. But I'll not desecrate them beyond that, if it eases you." },
+      },
+      choices = {
+        { text = "It does, a little.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     captured = {
       lines = {
         { id = "ca_default", text = "Shot down over Stonehearth by dwarven guns, and dragged into their bunker. The dwarves fed me bread and called it mercy." },
