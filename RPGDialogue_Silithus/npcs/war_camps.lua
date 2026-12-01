@@ -505,6 +505,7 @@ P:NPC {
         { id = "h_again2", text = "What else? Speak while you walk." },
       },
       choices = {
+        { text = "Why fight the dwarves, when the silithid threaten us all?", next = "ki_why" },
         { text = "Why does the Horde want silithyst?", next = "why" },
         { text = "What do you think of the dwarves?", next = "dwarves" },
         { text = "Do you answer to the Circle here?", next = "circle" },
@@ -517,6 +518,54 @@ P:NPC {
       },
     },
 
+    ki_why = {
+      lines = {
+        { id = "kiw_default", narr = "She folds her arms and stares out at the dunes, where a dust cloud marks a distant patrol.", text = "Because when the silithid are gone, someone will hold this desert, and it will not be the dwarves. Every stone of silithyst we bring in is power for the Horde after the war. The Alliance knows it too. That is why they race us." },
+      },
+      choices = {
+        { text = "Shouldn't we beat the silithid first?", next = "ki_wh_first" },
+        { text = "Do you hate the dwarves?", next = "ki_wh_hate" },
+        { text = "Plan for the war after this one. You're right.", next = "ki_wh_plan", fx = { align = { honor = -1 } } },
+        { text = "Fight the real enemy together, and settle the rest later.", next = "ki_wh_together", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ki_wh_first = {
+      lines = {
+        { id = "kiwf_default", text = "We are. Every soldier I send to the hives is one I can't send to the dunes. I do both because I have no choice. The Warchief wants the silithid dead and the dwarves second. I give him both, or I give him nothing." },
+      },
+      choices = {
+        { text = "That's a hard balance.", next = "BACK", reply = "It is. Now go and tip it our way.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ki_wh_hate = {
+      lines = {
+        { id = "kiwh_default", text = "No. I respect them. They dig faster than anyone I've ever seen, and they fight like cornered badgers. That's exactly why I can't let them win. You never let a worthy enemy get ahead of you." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ki_wh_plan = {
+      lines = {
+        { id = "kiwp_default", narr = "She gives a short, approving nod.", text = "Exactly. Wars end, but deserts stay. Bring me silithyst, and the Horde will remember who held Silithus when it mattered." },
+      },
+      choices = {
+        { text = "I'll bring it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ki_wh_together = {
+      lines = {
+        { id = "kiwt_default", text = "In the gates of Ahn'Qiraj, yes. We'll stand beside them when the scarabs swarm. But out here, on the dunes, it's every army for itself. Don't confuse a truce with a friendship, soldier." },
+      },
+      choices = {
+        { text = "Understood, General.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w9_org = {
       lines = { { id = "w9_org_d", text = "Recruits, too young, and rations, too few, and once a month a letter asking why I need more of both. The Warchief has a whole Horde to feed, so I do not blame him, but I do keep the letters, and I count them." } },
       choices = {
